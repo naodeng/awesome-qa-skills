@@ -6102,7 +6102,7 @@
       },
       "eval_execution": {
         "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but the declared claude_code engine is unavailable in the current environment (BLOCKED), so no real model execution has been recorded."
+        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but claude_code is unavailable and codex quota is exhausted (reported reset 2026-12-01 11:15), so no real model execution has been recorded."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7235,7 +7235,7 @@
       },
       "eval_execution": {
         "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but the declared claude_code engine is unavailable in the current environment (BLOCKED), so no real model execution has been recorded."
+        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but claude_code is unavailable and codex quota is exhausted (reported reset 2026-12-01 11:15), so no real model execution has been recorded."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7276,7 +7276,7 @@
       },
       "eval_execution": {
         "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but the declared claude_code engine is unavailable in the current environment (BLOCKED), so no real model execution has been recorded."
+        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but claude_code is unavailable and codex quota is exhausted (reported reset 2026-12-01 11:15), so no real model execution has been recorded."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7317,7 +7317,7 @@
       },
       "eval_execution": {
         "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but the declared claude_code engine is unavailable in the current environment (BLOCKED), so no real model execution has been recorded."
+        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but claude_code is unavailable and codex quota is exhausted (reported reset 2026-12-01 11:15), so no real model execution has been recorded."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7358,7 +7358,7 @@
       },
       "eval_execution": {
         "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but the declared claude_code engine is unavailable in the current environment (BLOCKED), so no real model execution has been recorded."
+        "reason": "Eval cases and structural checks are present; skill-up validate and dry-run pass, but claude_code is unavailable and codex quota is exhausted (reported reset 2026-12-01 11:15), so no real model execution has been recorded."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [

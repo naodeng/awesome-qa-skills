@@ -17,7 +17,8 @@
       "binary": "codex",
       "version": "codex-cli 0.171.0",
       "status": "BLOCKED",
-      "reason": "codex exec fails to initialize in-process app-server client: Operation not permitted (os error 1)"
+      "reason": "codex exec initializes only with wider sandbox permissions and the account has hit its usage limit; the CLI reports retry after 2026-12-01 11:15",
+      "quota_reset_reported": "2026-12-01 11:15"
     },
     "model_credential_env_names_present": 0
   },
@@ -122,13 +123,13 @@
   "status": "BLOCKED",
   "blockers": [
     "declared engine claude_code has no claude binary or model credentials",
-    "codex is installed but cannot initialize its app-server client in the current sandbox",
+    "codex initializes under wider sandbox permissions but its account usage limit is exhausted",
     "therefore no eval case was executed and no PASS/FAIL result is claimed"
   ],
   "next_commands": [
     "SKILL_UP_ENGINE=claude_code bash scripts/run_skill_eval.sh skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml",
-    "bash scripts/run_skill_eval.sh skills/en/testing-types/agent-task-success-evaluation/evals/eval.yaml",
-    "python3 scripts/compare_skill_eval_runs.py --help"
+    "SKILL_UP_ENGINE=codex bash scripts/run_skill_eval.sh skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml  # only after quota reset; label engine=codex",
+    "bash scripts/run_skill_eval.sh skills/en/testing-types/agent-task-success-evaluation/evals/eval.yaml"
   ],
   "closure_requirements": [
     "record skill-up version, engine, provider, requested/observed model, skill commit, eval dataset, judge and time window",
