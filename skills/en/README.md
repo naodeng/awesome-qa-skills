@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **180** Skills: 15 workflows + 159 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **183** Skills: 15 workflows + 162 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -91,6 +91,9 @@ Each language provides **180** Skills: 15 workflows + 159 testing types + 6 Skil
 | Mobile Testing (English) | [`mobile-testing`](testing-types/mobile-testing/) |
 | Accessibility Testing (English) | [`accessibility-testing`](testing-types/accessibility-testing/) |
 | Security Testing (English) | [`security-testing`](testing-types/security-testing/) |
+| Test Execution Evidence Collection | [`test-execution-evidence-collection`](testing-types/test-execution-evidence-collection/) |
+| Test Result Provenance Review | [`test-result-provenance-review`](testing-types/test-result-provenance-review/) |
+| Test Evidence Integrity Review | [`test-evidence-integrity-review`](testing-types/test-evidence-integrity-review/) |
 
 #### Release, Defects, and Reporting
 

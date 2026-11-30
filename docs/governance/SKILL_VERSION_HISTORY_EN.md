@@ -14,12 +14,15 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `test-oracle-design` | `1.0.0` / `1.0.0` | Adds independent decision bases, observable postconditions, tolerance, and counterexample design with a `TOR-##` contract. |
 | `fake-test-detection` | `1.0.0` / `1.0.0` | Adds static detection of empty, skipped, always-true, swallowed, mock-only, and self-referential tests with an `FTD-##` contract. |
 | `agent-task-success-evaluation` | `1.0.0` / `1.0.0` | Adds task-level agent outcome judgment from artifacts, trajectory, side effects, and a benchmark contract with an `ATSE-##` contract. |
+| `test-execution-evidence-collection` | `1.0.0` / `1.0.0` | Adds a run evidence manifest for commands, exit codes, artifact hashes, and run identity with a `TEC-##` contract. |
+| `test-result-provenance-review` | `1.0.0` / `1.0.0` | Adds artifact provenance review across commit/run/hash/time/environment with `TPR-##` verdicts. |
+| `test-evidence-integrity-review` | `1.0.0` / `1.0.0` | Adds claim-to-evidence chain integrity and tampering review with a `TEI-##` contract. |
 
 ### Updated Skills
 
 | Skill | Version (zh/en) | Change summary |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.4.4` / `1.4.1` → `1.4.4` | Refreshes the capability snapshot to 180 canonical IDs as of 2026-11-30 and adds test obligation extraction, oracle design, fake test detection, and agent task success evaluation. |
+| `discover-testing` | `1.4.1` → `1.4.5` / `1.4.1` → `1.4.5` | Refreshes the capability snapshot to 183 canonical IDs as of 2026-11-30 and adds obligation/oracle, fake-test detection, agent task evaluation, and the three evidence-integrity Skills. |
 | `test-effectiveness-analysis` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | Adds assertion discrimination review: controlled errors or mutations, independent oracle, DETECTED/MISSED/INCONCLUSIVE/NOT_RUN, and counterexample validation. |
 
 ## 2026-11-23

@@ -918,6 +918,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-evidence-integrity-review",
+      "category": "testing-types",
+      "capability": "测试证据完整性评审",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-execution-evidence-collection",
+      "category": "testing-types",
+      "capability": "测试执行证据采集",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-gap-analysis",
       "category": "testing-types",
       "capability": "测试缺口分析",
@@ -951,6 +963,12 @@
       "name": "test-reporting",
       "category": "testing-types",
       "capability": "测试报告（中文版）",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-result-provenance-review",
+      "category": "testing-types",
+      "capability": "测试结果来源核验",
       "availability": "UNKNOWN"
     },
     {

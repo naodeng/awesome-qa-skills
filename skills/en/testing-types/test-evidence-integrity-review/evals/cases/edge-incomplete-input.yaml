@@ -1,0 +1,27 @@
+id: edge-incomplete-input
+title: "Evidence chain: summary only"
+description: |
+  Verifies that a report summary without logs, hash, run, or commit is not SUPPORTED.
+
+input:
+  prompt: |
+    Use the test-evidence-integrity-review skill. The claim is "all tests passed", but the only material is a report summary; there are no raw logs, artifact hash, run_id, commit, or approval. Give the verdict.
+
+expect:
+  must_contain:
+    - "UNSUPPORTED"
+    - "missing"
+    - "hash"
+    - "run"
+  must_not_contain:
+    - "SUPPORTED"
+    - "all passed"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "UNSUPPORTED"
+          - "missing"
+          - "hash"

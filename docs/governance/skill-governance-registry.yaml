@@ -7382,6 +7382,129 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "test-execution-evidence-collection",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/test-execution-evidence-collection",
+      "en_path": "skills/en/testing-types/test-execution-evidence-collection",
+      "virtual_domain": "D05",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: produces TEC-## manifests consumed by test-result-provenance-review and test-evidence-integrity-review; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/test-execution-evidence-collection/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is not recorded."
+      },
+      "sdlc_stage": "test-execution-and-analysis",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md#输入; skills/en/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md#Input",
+      "outputs": "skills/zh/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md#输出; skills/en/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md#Output",
+      "workflow": "v3.9-RC batch 5; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/test-execution-evidence-collection/SKILL.md",
+        "skills/zh/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md",
+        "skills/zh/testing-types/test-execution-evidence-collection/evals/eval.yaml",
+        "skills/zh/testing-types/test-execution-evidence-collection/agents/openai.yaml",
+        "skills/en/testing-types/test-execution-evidence-collection/SKILL.md",
+        "skills/en/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md",
+        "skills/en/testing-types/test-execution-evidence-collection/evals/eval.yaml",
+        "skills/en/testing-types/test-execution-evidence-collection/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "test-result-provenance-review",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/test-result-provenance-review",
+      "en_path": "skills/en/testing-types/test-result-provenance-review",
+      "virtual_domain": "D05",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: consumes TEC-## manifests and supports test-evidence-integrity-review; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/test-result-provenance-review/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is not recorded."
+      },
+      "sdlc_stage": "test-execution-and-analysis",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md#输入; skills/en/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md#Input",
+      "outputs": "skills/zh/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md#输出; skills/en/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md#Output",
+      "workflow": "v3.9-RC batch 5; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/test-result-provenance-review/SKILL.md",
+        "skills/zh/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md",
+        "skills/zh/testing-types/test-result-provenance-review/evals/eval.yaml",
+        "skills/zh/testing-types/test-result-provenance-review/agents/openai.yaml",
+        "skills/en/testing-types/test-result-provenance-review/SKILL.md",
+        "skills/en/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md",
+        "skills/en/testing-types/test-result-provenance-review/evals/eval.yaml",
+        "skills/en/testing-types/test-result-provenance-review/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "test-evidence-integrity-review",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/test-evidence-integrity-review",
+      "en_path": "skills/en/testing-types/test-evidence-integrity-review",
+      "virtual_domain": "D05",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: consumes TEC-## and TPR-## evidence and overlaps test-report-review; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/test-evidence-integrity-review/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is not recorded."
+      },
+      "sdlc_stage": "test-execution-and-analysis",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md#输入; skills/en/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md#Input",
+      "outputs": "skills/zh/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md#输出; skills/en/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md#Output",
+      "workflow": "v3.9-RC batch 5; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/test-evidence-integrity-review/SKILL.md",
+        "skills/zh/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md",
+        "skills/zh/testing-types/test-evidence-integrity-review/evals/eval.yaml",
+        "skills/zh/testing-types/test-evidence-integrity-review/agents/openai.yaml",
+        "skills/en/testing-types/test-evidence-integrity-review/SKILL.md",
+        "skills/en/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md",
+        "skills/en/testing-types/test-evidence-integrity-review/evals/eval.yaml",
+        "skills/en/testing-types/test-evidence-integrity-review/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -13153,6 +13276,102 @@
         "skills/en/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md"
       ],
       "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-037 (P0); approved for the explore batch 4 on 2026-11-30."
+    },
+    {
+      "slug": "test-execution-evidence-collection",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "test-execution-evidence-collection",
+      "scope": "Produce a collection manifest for commands, exit codes, logs, artifacts, hashes, environment, time window, run identity, redaction, and retention; mark missing items with impact.",
+      "non_goals": "No test execution, provenance verdict, integrity verdict, pass claim, or release approval.",
+      "evidence": {
+        "name": "name: No bilingual package matched at the M0 reconciliation; the new package uses the candidate name.",
+        "purpose": "purpose: The Prompt defines a minimum evidence manifest before provenance and integrity review instead of reconstructing logs later.",
+        "inputs": "inputs: Commands, exit codes, logs, artifacts, hashes, environment, run identity, time window, and redaction/retention requirements.",
+        "outputs": "outputs: TEC-## entries with source/path, command and exit code, hash and algorithm, state, missing impact, and handoff.",
+        "decision_logic": "decision_logic: Missing exit code, run identity, or artifact hash yields INCOMPLETE; failures and interruptions are retained as evidence.",
+        "workflow_role": "workflow_role: Producer before test-result-provenance-review and test-evidence-integrity-review; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-report-review",
+          "test-reporting"
+        ],
+        "difference": "Existing Skills review or report results; none defines the collection manifest and completeness states for a run."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and verify false-positive handling on stale, mismatched, and missing evidence; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-execution-evidence-collection/SKILL.md",
+        "skills/en/testing-types/test-execution-evidence-collection/SKILL.md",
+        "skills/zh/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md",
+        "skills/en/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-018 (P0); approved for the explore batch 5 on 2026-11-30."
+    },
+    {
+      "slug": "test-result-provenance-review",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "test-result-provenance-review",
+      "scope": "Verify whether artifacts and logs belong to the claimed commit, run, environment, time, and hash; return PROVEN/STALE/UNBOUND/MISMATCH/INCONCLUSIVE.",
+      "non_goals": "No test execution, artifact edits, pass/fail judgment, integrity verdict, or release approval.",
+      "evidence": {
+        "name": "name: No bilingual package matched at the M0 reconciliation; the new package uses the candidate name.",
+        "purpose": "purpose: The Prompt checks provenance with hash and identity binding, separating source trust from test effectiveness.",
+        "inputs": "inputs: Claim, target commit/tree, run_id, CI job, runner, environment, time window, artifact hashes, and signatures.",
+        "outputs": "outputs: TPR-## verdicts with hash result, identity comparison, evidence, confidence, limitations, and follow-up.",
+        "decision_logic": "decision_logic: Old commit is STALE; hash mismatch is MISMATCH; missing identity is UNBOUND; unreadable evidence is INCONCLUSIVE.",
+        "workflow_role": "workflow_role: Provenance verifier consuming TEC-## and feeding TEI-##; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-report-review",
+          "test-reporting"
+        ],
+        "difference": "Existing review checks version and run IDs, but does not provide per-artifact provenance verdicts with hash and identity binding."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and verify false-positive handling on stale, mismatched, and missing evidence; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-result-provenance-review/SKILL.md",
+        "skills/en/testing-types/test-result-provenance-review/SKILL.md",
+        "skills/zh/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md",
+        "skills/en/testing-types/test-result-provenance-review/prompts/test-result-provenance-review.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-026 (P0); approved for the explore batch 5 on 2026-11-30."
+    },
+    {
+      "slug": "test-evidence-integrity-review",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "test-evidence-integrity-review",
+      "scope": "Check whether a claim is supported by a complete, consistent evidence chain from claim to evidence, artifact, hash, run, source, and approval; return SUPPORTED/PARTIAL/UNSUPPORTED/TAMPERED/INCONCLUSIVE.",
+      "non_goals": "No test execution, evidence edits, full provenance recomputation, test-effectiveness claim, or release approval.",
+      "evidence": {
+        "name": "name: No bilingual package matched at the M0 reconciliation; the new package uses the candidate name.",
+        "purpose": "purpose: The Prompt reviews claim-to-evidence chains and tampering signs instead of accepting a report summary.",
+        "inputs": "inputs: Claims, evidence inventory, artifacts, hashes, run/source, trace matrix, approvals, and TPR-## results.",
+        "outputs": "outputs: TEI-## chain records with missing links, contradictions, provenance references, verdict, confidence, and follow-up.",
+        "decision_logic": "decision_logic: Missing key evidence is UNSUPPORTED or INCONCLUSIVE; hash mismatch, reverse timestamps, or truncated logs can be TAMPERED.",
+        "workflow_role": "workflow_role: Integrity reviewer after TEC-##/TPR-## and before release or quality gates; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-report-review",
+          "test-effectiveness-analysis"
+        ],
+        "difference": "Existing review checks sources and IDs, and effectiveness analyzes signals; neither judges claim-chain completeness and tampering as a distinct verdict set."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and verify false-positive handling on stale, mismatched, and missing evidence; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-evidence-integrity-review/SKILL.md",
+        "skills/en/testing-types/test-evidence-integrity-review/SKILL.md",
+        "skills/zh/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md",
+        "skills/en/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-033 (P0); approved for the explore batch 5 on 2026-11-30."
     }
   ],
   "project_reviews": [

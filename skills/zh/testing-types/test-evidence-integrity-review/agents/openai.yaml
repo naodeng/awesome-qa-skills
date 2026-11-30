@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-evidence-integrity-review
+interface:
+  display_name: "测试证据完整性评审"
+  short_description: "核验主张背后的证据链是否完整、一致、未被篡改"
+  default_prompt: "Use the test-evidence-integrity-review skill to check whether a claim is supported by a complete and consistent evidence chain."
+policy:
+  allow_implicit_invocation: true

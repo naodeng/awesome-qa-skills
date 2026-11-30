@@ -23,12 +23,12 @@
 
 ## 项目包含什么
 
-每种语言有 **180 个 Skill**，中英文合计 **360 个 Skill 目录**：
+每种语言有 **183 个 Skill**，中英文合计 **366 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 159 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 162 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **180** 个 Skill：15 个工作流、159 个测试类型和 6 个 Skill Engineering；中英文合计 **360** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **183** 个 Skill：15 个工作流、162 个测试类型和 6 个 Skill Engineering；中英文合计 **366** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -205,6 +205,9 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 移动端测试 <!-- data-skill:mobile-testing --> | [`mobile-testing`](skills/zh/testing-types/mobile-testing/) | 覆盖功能、兼容性、性能、网络和安全的 iOS/Android 测试。 |
 | 可访问性测试 <!-- data-skill:accessibility-testing --> | [`accessibility-testing`](skills/zh/testing-types/accessibility-testing/) | 按 WCAG、键盘导航和辅助技术场景设计可访问性测试。 |
 | 安全测试 <!-- data-skill:security-testing --> | [`security-testing`](skills/zh/testing-types/security-testing/) | 围绕 OWASP 风险、漏洞扫描和渗透场景设计安全测试。 |
+| 测试执行证据采集 <!-- data-skill:test-execution-evidence-collection --> | [`test-execution-evidence-collection`](skills/zh/testing-types/test-execution-evidence-collection/) | 定义命令、退出码、产物哈希与运行身份的采集清单。 |
+| 测试结果来源核验 <!-- data-skill:test-result-provenance-review --> | [`test-result-provenance-review`](skills/zh/testing-types/test-result-provenance-review/) | 核验产物是否属于被主张的 commit、run、环境与时间。 |
+| 测试证据完整性评审 <!-- data-skill:test-evidence-integrity-review --> | [`test-evidence-integrity-review`](skills/zh/testing-types/test-evidence-integrity-review/) | 核验主张背后的证据链是否完整、一致、未被篡改。 |
 
 ##### 发布、缺陷与报告
 

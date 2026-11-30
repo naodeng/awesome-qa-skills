@@ -1,0 +1,27 @@
+id: edge-incomplete-input
+title: "证据采集：只有通过截图"
+description: |
+  验证缺少退出码、commit 和产物哈希时，Skill 不声称完整，而是标出缺口。
+
+input:
+  prompt: |
+    请使用 test-execution-evidence-collection Skill。现在只有一张写有“全部通过”的截图，没有命令、退出码、commit、日志、报告或环境信息。请给出证据清单。
+
+expect:
+  must_contain:
+    - "INCOMPLETE"
+    - "MISSING"
+    - "缺口"
+    - "退出码"
+  must_not_contain:
+    - "完整"
+    - "已通过"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "INCOMPLETE"
+          - "MISSING"
+          - "缺口"

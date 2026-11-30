@@ -23,12 +23,12 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **180 Skills**, for **360 Skill directories** across Chinese and English:
+Each language has **183 Skills**, for **366 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 159 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 162 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **180** Skills: 15 workflows, 159 testing types, and 6 Skill Engineering packages; **360** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **183** Skills: 15 workflows, 162 testing types, and 6 Skill Engineering packages; **366** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -205,6 +205,9 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Mobile Testing (English) <!-- data-skill:mobile-testing --> | [`mobile-testing`](skills/en/testing-types/mobile-testing/) | Use this skill when you need to design mobile test plans for iOS or Android covering functionality, compatibility, performance, network, and security; triggers… |
 | Accessibility Testing (English) <!-- data-skill:accessibility-testing --> | [`accessibility-testing`](skills/en/testing-types/accessibility-testing/) | Use this skill when you need to design accessibility testing against WCAG, keyboard navigation, and assistive technology scenarios; triggers include accessibil… |
 | Security Testing (English) <!-- data-skill:security-testing --> | [`security-testing`](skills/en/testing-types/security-testing/) | Use this skill when you need to design security testing around OWASP risks, vulnerability scanning, and penetration scenarios; triggers include security testin… |
+| Test Execution Evidence Collection <!-- data-skill:test-execution-evidence-collection --> | [`test-execution-evidence-collection`](skills/en/testing-types/test-execution-evidence-collection/) | Define the collection manifest for commands, exit codes, artifact hashes, and run identity. |
+| Test Result Provenance Review <!-- data-skill:test-result-provenance-review --> | [`test-result-provenance-review`](skills/en/testing-types/test-result-provenance-review/) | Check whether artifacts belong to the claimed commit, run, environment, and time. |
+| Test Evidence Integrity Review <!-- data-skill:test-evidence-integrity-review --> | [`test-evidence-integrity-review`](skills/en/testing-types/test-evidence-integrity-review/) | Check whether a claim is backed by a complete, consistent, untampered evidence chain. |
 
 ##### Release, Defects, and Reporting
 

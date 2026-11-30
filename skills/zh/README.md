@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **180** 个 Skill：15 workflows + 159 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **183** 个 Skill：15 workflows + 162 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -91,6 +91,9 @@
 | 移动端测试（中文版） | [`mobile-testing`](testing-types/mobile-testing/) |
 | 可访问性测试（中文版） | [`accessibility-testing`](testing-types/accessibility-testing/) |
 | 安全测试（中文版） | [`security-testing`](testing-types/security-testing/) |
+| 测试执行证据采集 | [`test-execution-evidence-collection`](testing-types/test-execution-evidence-collection/) |
+| 测试结果来源核验 | [`test-result-provenance-review`](testing-types/test-result-provenance-review/) |
+| 测试证据完整性评审 | [`test-evidence-integrity-review`](testing-types/test-evidence-integrity-review/) |
 
 #### 发布、缺陷与报告
 

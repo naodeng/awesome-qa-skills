@@ -2,7 +2,7 @@
 
 # Complete Skills Index
 
-Each language contains 15 workflows, 159 testing types, and 6 Skill Engineering packages: 180 per language and 360 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
+Each language contains 15 workflows, 162 testing types, and 6 Skill Engineering packages: 183 per language and 366 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
 
 See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and composition navigation; it is metadata, not an installation dependency or automatic execution chain.
 
@@ -91,6 +91,9 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `mobile-testing` | [中文](../../skills/zh/testing-types/mobile-testing/) | [English](../../skills/en/testing-types/mobile-testing/) |
 | `accessibility-testing` | [中文](../../skills/zh/testing-types/accessibility-testing/) | [English](../../skills/en/testing-types/accessibility-testing/) |
 | `security-testing` | [中文](../../skills/zh/testing-types/security-testing/) | [English](../../skills/en/testing-types/security-testing/) |
+| `test-execution-evidence-collection` | [中文](../../skills/zh/testing-types/test-execution-evidence-collection/) | [English](../../skills/en/testing-types/test-execution-evidence-collection/) |
+| `test-result-provenance-review` | [中文](../../skills/zh/testing-types/test-result-provenance-review/) | [English](../../skills/en/testing-types/test-result-provenance-review/) |
+| `test-evidence-integrity-review` | [中文](../../skills/zh/testing-types/test-evidence-integrity-review/) | [English](../../skills/en/testing-types/test-evidence-integrity-review/) |
 
 #### Release, Defects, and Reporting
 

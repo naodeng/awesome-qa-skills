@@ -918,6 +918,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-evidence-integrity-review",
+      "category": "testing-types",
+      "capability": "Test Evidence Integrity Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-execution-evidence-collection",
+      "category": "testing-types",
+      "capability": "Test Execution Evidence Collection",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-gap-analysis",
       "category": "testing-types",
       "capability": "Test Gap Analysis",
@@ -951,6 +963,12 @@
       "name": "test-reporting",
       "category": "testing-types",
       "capability": "Test Reporting",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-result-provenance-review",
+      "category": "testing-types",
+      "capability": "Test Result Provenance Review",
       "availability": "UNKNOWN"
     },
     {
