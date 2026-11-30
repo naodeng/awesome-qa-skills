@@ -112,12 +112,66 @@
       "validate": "PASS",
       "execution": "BLOCKED",
       "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-execution-evidence-collection",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/test-execution-evidence-collection/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-execution-evidence-collection",
+      "language": "en",
+      "eval": "skills/en/testing-types/test-execution-evidence-collection/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-result-provenance-review",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/test-result-provenance-review/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-result-provenance-review",
+      "language": "en",
+      "eval": "skills/en/testing-types/test-result-provenance-review/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-evidence-integrity-review",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/test-evidence-integrity-review/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-evidence-integrity-review",
+      "language": "en",
+      "eval": "skills/en/testing-types/test-evidence-integrity-review/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
     }
   ],
   "totals": {
-    "targets": 10,
-    "cases": 42,
-    "validated": 10,
+    "targets": 16,
+    "cases": 62,
+    "validated": 16,
     "executed": 0
   },
   "status": "BLOCKED",

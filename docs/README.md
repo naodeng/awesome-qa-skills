@@ -46,7 +46,7 @@
 - [v3.9-RC 第二批：无效测试检测（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-2.md)：QA-013 的双语实现、`FTD-##` 合同与误报边界。
 - [v3.9-RC 第三批：断言区分度与义务覆盖（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-3.md)：QA-014 增强 `test-effectiveness-analysis`，QA-016 判为 `MATCH`。
 - [v3.9-RC 第四批：Agent 任务成功评估（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-4.md)：QA-037 落地、`ATSE-##` 合同与 Agent 基准契约。
-- [v3.9-RC 证据阶段就绪检查（2026-11-30）](./reviews/2026-11-30-v3.9-rc-evidence-readiness.md)：42 个用例配置通过校验，但模型引擎不可用，状态 `BLOCKED`。
+- [v3.9-RC 证据阶段就绪检查（2026-11-30）](./reviews/2026-11-30-v3.9-rc-evidence-readiness.md)：62 个用例配置通过校验，但模型引擎不可用，状态 `BLOCKED`。
 - [v3.9-RC M0 门禁收口（2026-11-30）](./reviews/2026-11-30-v3.9-rc-m0-closeout.md)：30 份 QD 契约对齐、实施 DAG 与审批记录；不批准新契约。
 - [v3.9-RC 第五批：测试证据完整性（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-5.md)：采集、来源核验、完整性评审三项 Skill 与 TEC/TPR/TEI 合同。
 - [GitHub 项目与 QA Skills 迭代方向调研（2026-10-25）](./reviews/2026-10-25-github-qa-skills-iteration-research.md)：相邻项目对照、README/Topics 审查和优先级路线。
