@@ -16,6 +16,7 @@ cases:
     - evals/cases/edge-incomplete-input.yaml
     - evals/cases/edge-scope-boundary.yaml
     - evals/cases/domain-method-regression.yaml
+    - evals/cases/assertion-discrimination.yaml
   defaults:
     timeout_seconds: 180
     max_turns: 8

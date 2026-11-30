@@ -19,6 +19,7 @@
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
 | `discover-testing` | `1.4.1` → `1.4.3` / `1.4.1` → `1.4.3` | 能力快照更新到 2026-11-30 的 179 个 canonical ID，加入测试义务提取、Oracle 设计与无效测试检测。 |
+| `test-effectiveness-analysis` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | 增加断言区分度复核：受控错误/变异、独立 Oracle、DETECTED/MISSED/INCONCLUSIVE/NOT_RUN 与反例验证。 |
 
 ## 2026-11-23
 

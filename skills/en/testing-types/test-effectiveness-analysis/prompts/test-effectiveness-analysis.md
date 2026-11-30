@@ -39,10 +39,24 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Historical escapes retain observation window, exposure, detection/misses, and sources. Controlled fault injections use separate denominators, controls, environment, and mutation identity; do not pool them into production-defect rates.
 3. Verify failures came from the intended business assertion; environment errors/timeouts are not automatically valid detections. Give candidate causes/minimal independent checks without claiming causation from correlation.
 4. Report detected/missed/unexecuted faults by class with residual uncertainty, prioritizing critical oracles. Without fault/escape data deliver an evaluation plan, not effectiveness proof.
+5. Assertion discrimination review: select high-risk assertions, define a controlled error or mutation, confirm the correct implementation passes and the controlled error must fail the assertion, and record mutation identity, independent oracle, environment, run identity, and actual result.
+
+### Assertion Discrimination Review
+
+For every high-risk assertion answer at least:
+
+1. Does the assertion observe a business result, state change, or side effect, or only a status code or log line?
+2. Which controlled error or mutation must fail while the correct implementation still passes?
+3. Is the expected value derived from an independent oracle rather than the implementation under test or the same data source?
+4. Did the failure come from the intended assertion? Environment errors, timeouts, and setup failures are not DETECTED.
+5. Is the result DETECTED, MISSED, INCONCLUSIVE, or NOT_RUN? Without run evidence only the latter two are allowed.
+
+The discrimination conclusion covers only the reviewed assertion and controlled error; it does not generalize to the whole suite or production quality.
 
 ## Minimum Coverage Checklist
 
 - test signal, risk coverage, missed-detection limit, false signal, validation plan
+- high-risk assertion, controlled error or mutation, independent oracle, discrimination state
 - confirmed facts, working assumptions, open questions, evidence quality, and recency
 - high-risk paths, blockers, stop/escalation/rollback or human-handoff conditions
 - smallest validation action, owner role, close condition, residual risk, and Human decision
@@ -67,6 +81,10 @@ Describe scenarios, triggers, expected behavior, impact, priority, and evidence 
 Each finding must include:
 
 - object/rule
+- assertion and observation point
+- controlled error or mutation
+- expected failure and actual result
+- discrimination state (DETECTED/MISSED/INCONCLUSIVE/NOT_RUN)
 - source
 - trigger or applicability
 - expected concern/rationale
@@ -92,4 +110,5 @@ The output must keep these sections separate: facts, evidence-backed inferences,
 - Make high-risk paths concrete with failure modes, expected behavior, and evidence.
 - Never infer numbers, root causes, or system behavior without support.
 - Static analysis, plans, or dry runs are not proof of real execution, all tests passing, or release approval.
+- Assertion-discrimination conclusions must bind to a specific assertion, controlled error, and run evidence; pass rates or coverage cannot substitute.
 - Let an executor act without guessing and a reviewer trace the boundary between facts, inferences, recommendations, and Human decisions.

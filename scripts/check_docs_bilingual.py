@@ -169,6 +169,10 @@ PROJECT_PAIRS = (
         "docs/reviews/2026-11-30-v3.9-rc-batch-2_EN.md",
     ),
     (
+        "docs/reviews/2026-11-30-v3.9-rc-batch-3.md",
+        "docs/reviews/2026-11-30-v3.9-rc-batch-3_EN.md",
+    ),
+    (
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design.md",
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design_EN.md",
     ),

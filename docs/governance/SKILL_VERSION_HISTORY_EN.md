@@ -19,6 +19,7 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | Skill | Version (zh/en) | Change summary |
 | --- | --- | --- |
 | `discover-testing` | `1.4.1` → `1.4.3` / `1.4.1` → `1.4.3` | Refreshes the capability snapshot to 179 canonical IDs as of 2026-11-30 and adds test obligation extraction, oracle design, and fake test detection. |
+| `test-effectiveness-analysis` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | Adds assertion discrimination review: controlled errors or mutations, independent oracle, DETECTED/MISSED/INCONCLUSIVE/NOT_RUN, and counterexample validation. |
 
 ## 2026-11-23
 

@@ -3,7 +3,7 @@ name: test-effectiveness-analysis
 description: Use this skill when you need evidence-bounded the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans; triggers include 测试有效性 and test effectiveness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -18,6 +18,7 @@ metadata:
 
 - Use this skill when you need evidence-bounded analysis, design, or validation preparation for the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans.
 - Use it to review a plan, result, or metric and turn the review into executable improvements.
+- Use it when an assertion must be checked against a controlled error, not merely against a green test run.
 - Use it when input is incomplete but a bounded first pass with assumptions, gaps, and human-decision boundaries is still useful.
 
 ## Output Format Options
@@ -48,6 +49,7 @@ metadata:
 2. Historical escapes retain observation window, exposure, detection/misses, and sources. Controlled fault injections use separate denominators, controls, environment, and mutation identity; do not pool them into production-defect rates.
 3. Verify failures came from the intended business assertion; environment errors/timeouts are not automatically valid detections. Give candidate causes/minimal independent checks without claiming causation from correlation.
 4. Report detected/missed/unexecuted faults by class with residual uncertainty, prioritizing critical oracles. Without fault/escape data deliver an evaluation plan, not effectiveness proof.
+5. Assertion discrimination: bind high-risk assertions to controlled errors or mutations, confirm the correct implementation passes and the controlled error must fail, and record mutation identity, independent oracle, environment, and result as DETECTED/MISSED/INCONCLUSIVE/NOT_RUN. Pass rates do not prove assertion effectiveness.
 
 ## Core Constraints
 
@@ -60,6 +62,7 @@ metadata:
 ## Delivery Checklist
 
 - [ ] Covered test signal, risk coverage, missed-detection limit, false signal, validation plan, with source, evidence state, and validation method for each.
+- [ ] Recorded the controlled error, expected failure, independent oracle, and discrimination state for high-risk assertions.
 - [ ] Separated facts, inferences, candidate recommendations, gaps, and Human decisions.
 - [ ] Gave high-risk items P0/P1/P2/P3 or an equivalent priority, owner role, and close condition.
 - [ ] Did not turn plans, static checks, or dry runs into test execution, all-passed, or release-approved claims.
