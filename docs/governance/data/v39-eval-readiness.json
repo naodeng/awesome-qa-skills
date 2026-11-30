@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "scope": "v3.9-RC evidence phase: QA-003, QA-004, QA-013, QA-037 and QA-014 enhancement",
+  "runner": {
+    "name": "skill-up",
+    "version": "0.15.0",
+    "required_engine": "claude_code"
+  },
+  "engine_probe": {
+    "claude_code": {
+      "binary": "MISSING",
+      "status": "BLOCKED",
+      "reason": "claude CLI is not installed and no model credentials are set"
+    },
+    "codex": {
+      "binary": "codex",
+      "version": "codex-cli 0.171.0",
+      "status": "BLOCKED",
+      "reason": "codex exec fails to initialize in-process app-server client: Operation not permitted (os error 1)"
+    },
+    "model_credential_env_names_present": 0
+  },
+  "targets": [
+    {
+      "skill": "test-obligation-extraction",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-obligation-extraction",
+      "language": "en",
+      "eval": "skills/en/testing-types/test-obligation-extraction/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-oracle-design",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/test-oracle-design/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-oracle-design",
+      "language": "en",
+      "eval": "skills/en/testing-types/test-oracle-design/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "fake-test-detection",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/fake-test-detection/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "fake-test-detection",
+      "language": "en",
+      "eval": "skills/en/testing-types/fake-test-detection/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "agent-task-success-evaluation",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/agent-task-success-evaluation/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "agent-task-success-evaluation",
+      "language": "en",
+      "eval": "skills/en/testing-types/agent-task-success-evaluation/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-effectiveness-analysis",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/test-effectiveness-analysis/evals/eval.yaml",
+      "cases": 5,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-effectiveness-analysis",
+      "language": "en",
+      "eval": "skills/en/testing-types/test-effectiveness-analysis/evals/eval.yaml",
+      "cases": 5,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    }
+  ],
+  "totals": {
+    "targets": 10,
+    "cases": 42,
+    "validated": 10,
+    "executed": 0
+  },
+  "status": "BLOCKED",
+  "blockers": [
+    "declared engine claude_code has no claude binary or model credentials",
+    "codex is installed but cannot initialize its app-server client in the current sandbox",
+    "therefore no eval case was executed and no PASS/FAIL result is claimed"
+  ],
+  "next_commands": [
+    "SKILL_UP_ENGINE=claude_code bash scripts/run_skill_eval.sh skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml",
+    "bash scripts/run_skill_eval.sh skills/en/testing-types/agent-task-success-evaluation/evals/eval.yaml",
+    "python3 scripts/compare_skill_eval_runs.py --help"
+  ],
+  "closure_requirements": [
+    "record skill-up version, engine, provider, requested/observed model, skill commit, eval dataset, judge and time window",
+    "archive every case output and judge result under the run directory; no manual pass claims",
+    "update registry eval_execution from NOT_RUN only with archived run evidence",
+    "keep quality_score NOT_SCORED until a separate nine-dimension review exists"
+  ]
+}

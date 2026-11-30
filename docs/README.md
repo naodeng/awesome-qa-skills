@@ -46,6 +46,7 @@
 - [v3.9-RC 第二批：无效测试检测（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-2.md)：QA-013 的双语实现、`FTD-##` 合同与误报边界。
 - [v3.9-RC 第三批：断言区分度与义务覆盖（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-3.md)：QA-014 增强 `test-effectiveness-analysis`，QA-016 判为 `MATCH`。
 - [v3.9-RC 第四批：Agent 任务成功评估（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-4.md)：QA-037 落地、`ATSE-##` 合同与 Agent 基准契约。
+- [v3.9-RC 证据阶段就绪检查（2026-11-30）](./reviews/2026-11-30-v3.9-rc-evidence-readiness.md)：42 个用例配置通过校验，但模型引擎不可用，状态 `BLOCKED`。
 - [GitHub 项目与 QA Skills 迭代方向调研（2026-10-25）](./reviews/2026-10-25-github-qa-skills-iteration-research.md)：相邻项目对照、README/Topics 审查和优先级路线。
 - [AI Native QA 扩展空间（2026-10-16）](./reviews/2026-10-16-ai-native-qa-development-landscape.md)：工作流闭环设计与项目扩展方向的历史快照。
 - [Generated 文档](./generated/)：由脚本从事实源生成；不要直接编辑生成文件。

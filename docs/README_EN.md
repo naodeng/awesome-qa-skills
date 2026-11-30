@@ -46,6 +46,7 @@ Browse project documentation by task and topic. New users can start with the roo
 - [v3.9-RC batch 2: fake test detection (2026-11-30)](./reviews/2026-11-30-v3.9-rc-batch-2_EN.md): bilingual QA-013 implementation, `FTD-##` contract, and false-positive boundaries.
 - [v3.9-RC batch 3: assertion discrimination and obligation coverage (2026-11-30)](./reviews/2026-11-30-v3.9-rc-batch-3_EN.md): QA-014 enhances `test-effectiveness-analysis`; QA-016 is `MATCH`.
 - [v3.9-RC batch 4: agent task success evaluation (2026-11-30)](./reviews/2026-11-30-v3.9-rc-batch-4_EN.md): QA-037 delivery, `ATSE-##` contract, and the agent benchmark contract.
+- [v3.9-RC evidence-phase readiness check (2026-11-30)](./reviews/2026-11-30-v3.9-rc-evidence-readiness_EN.md): 42 cases validate, but no model engine is available, so the status is `BLOCKED`.
 - [GitHub landscape and QA Skills iteration research (2026-10-25)](./reviews/2026-10-25-github-qa-skills-iteration-research_EN.md): adjacent-project comparison, README/Topics review, and prioritized roadmap.
 - [AI Native QA opportunities (2026-10-16)](./reviews/2026-10-16-ai-native-qa-development-landscape_EN.md): a historical snapshot of workflow-loop design and project extension directions.
 - [Generated documents](./generated/): created from source-of-truth files by scripts; do not edit generated files directly.
