@@ -42,6 +42,7 @@
 
 - [项目评审记录](./reviews/)：按日期归档的审查和研究结果。
 - [v3.9-RC 候选对账（2026-11-30）](./reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md)：341 个复审候选与现行 176 个逻辑 Skill 的六维证据对账，未批准任何候选。
+- [v3.9-RC 首批语义评审与实施（2026-11-30）](./reviews/2026-11-30-v3.9-rc-first-batch.md)：QA-003/004 的六维评审与双语落地，另含 4 项候选的评审结论。
 - [GitHub 项目与 QA Skills 迭代方向调研（2026-10-25）](./reviews/2026-10-25-github-qa-skills-iteration-research.md)：相邻项目对照、README/Topics 审查和优先级路线。
 - [AI Native QA 扩展空间（2026-10-16）](./reviews/2026-10-16-ai-native-qa-development-landscape.md)：工作流闭环设计与项目扩展方向的历史快照。
 - [Generated 文档](./generated/)：由脚本从事实源生成；不要直接编辑生成文件。

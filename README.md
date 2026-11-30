@@ -23,12 +23,12 @@
 
 ## 项目包含什么
 
-每种语言有 **176 个 Skill**，中英文合计 **352 个 Skill 目录**：
+每种语言有 **178 个 Skill**，中英文合计 **356 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 155 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 157 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **176** 个 Skill：15 个工作流、155 个测试类型和 6 个 Skill Engineering；中英文合计 **352** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **178** 个 Skill：15 个工作流、157 个测试类型和 6 个 Skill Engineering；中英文合计 **356** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -191,6 +191,8 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 基于模型测试 <!-- data-skill:model-based-testing --> | [`model-based-testing`](skills/zh/testing-types/model-based-testing/) | 从状态、流程或行为模型派生可追溯测试。 |
 | 基于属性测试 <!-- data-skill:property-based-testing --> | [`property-based-testing`](skills/zh/testing-types/property-based-testing/) | 用不变量、生成策略和收缩规则验证属性。 |
 | 变形测试 <!-- data-skill:metamorphic-testing --> | [`metamorphic-testing`](skills/zh/testing-types/metamorphic-testing/) | 在缺少可靠预言机时用输入变换和关系断言验证结果。 |
+| 测试义务提取 <!-- data-skill:test-obligation-extraction --> | [`test-obligation-extraction`](skills/zh/testing-types/test-obligation-extraction/) | 把需求、验收标准和业务规则拆成可独立判定、可追溯的测试义务。 |
+| 测试 Oracle 设计 <!-- data-skill:test-oracle-design --> | [`test-oracle-design`](skills/zh/testing-types/test-oracle-design/) | 为测试义务定义独立判定依据、可观察后置条件、反例与盲区。 |
 
 ##### 测试执行与分析
 

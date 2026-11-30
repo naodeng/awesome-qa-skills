@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **176** Skills: 15 workflows + 155 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **178** Skills: 15 workflows + 157 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -77,6 +77,8 @@ Each language provides **176** Skills: 15 workflows + 155 testing types + 6 Skil
 | Model-Based Testing | [`model-based-testing`](testing-types/model-based-testing/) |
 | Property-Based Testing | [`property-based-testing`](testing-types/property-based-testing/) |
 | Metamorphic Testing | [`metamorphic-testing`](testing-types/metamorphic-testing/) |
+| Test Obligation Extraction | [`test-obligation-extraction`](testing-types/test-obligation-extraction/) |
+| Test Oracle Design | [`test-oracle-design`](testing-types/test-oracle-design/) |
 
 #### Test Execution and Analysis
 

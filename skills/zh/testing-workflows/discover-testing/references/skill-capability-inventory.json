@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-23",
+  "snapshot_date": "2026-11-30",
   "source_revision": "UNCOMMITTED_WORKTREE",
   "source": "awesome-qa-skills canonical catalog; snapshot of the working tree; update when names change",
   "installation_evidence": "UNKNOWN",
@@ -915,6 +915,18 @@
       "name": "test-maintenance-cost-analysis",
       "category": "testing-types",
       "capability": "测试维护成本分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-obligation-extraction",
+      "category": "testing-types",
+      "capability": "测试义务提取",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-oracle-design",
+      "category": "testing-types",
+      "capability": "测试 Oracle 设计",
       "availability": "UNKNOWN"
     },
     {

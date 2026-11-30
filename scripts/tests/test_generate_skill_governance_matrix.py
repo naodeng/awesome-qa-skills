@@ -11,8 +11,12 @@ from scripts import generate_project_4_skill_card_closeout as project_4_closeout
 from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPECTED_LOGICAL_SKILL_COUNT = 176
-EXPECTED_CANDIDATE_COUNT = 122
+EXPECTED_LOGICAL_SKILL_COUNT = 178
+EXPECTED_CANDIDATE_COUNT = 124
+V39_CANDIDATE_SLUGS = {
+    "test-obligation-extraction",
+    "test-oracle-design",
+}
 PROJECT_4_CANDIDATE_SLUGS = {
     "ai-agent-testing",
     "agent-tool-testing",
@@ -524,6 +528,18 @@ class GovernanceMatrixTest(unittest.TestCase):
                 target_paths = candidate["target_evidence_paths"]
                 self.assertTrue(target_paths)
                 self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
+                continue
+            if candidate["slug"] in V39_CANDIDATE_SLUGS:
+                self.assertEqual(candidate["decision_state"], "REVIEWED_WITH_LIMITATION")
+                self.assertIn("awesome-qa-skills-global-review-v3.9-RC", candidate["candidate_source"])
+                self.assertTrue(candidate.get("scope"))
+                self.assertTrue(candidate.get("non_goals"))
+                self.assertTrue(candidate.get("capability_match"))
+                target_paths = candidate["target_evidence_paths"]
+                self.assertTrue(target_paths)
+                self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
+                for field in matrix.MATCH_FIELDS:
+                    self.assertNotIn("UNASSESSED", candidate["evidence"][field])
                 continue
             self.assertEqual(candidate["decision_state"], "REVIEWED_WITH_LIMITATION")
             self.assertTrue(candidate["candidate_source"].startswith(

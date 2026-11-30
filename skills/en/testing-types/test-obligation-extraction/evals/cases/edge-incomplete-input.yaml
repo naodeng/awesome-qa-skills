@@ -1,0 +1,30 @@
+id: edge-incomplete-input
+title: "Test obligation extraction: incomplete input"
+description: |
+  Verifies that a one-sentence requirement produces a bounded inventory with assumptions, unknowns, and open questions instead of invented rules.
+
+input:
+  prompt: |
+    Use the test-obligation-extraction skill. The only requirement is: "The system must support refunds."
+    No refund conditions, amount limits, time limits, channel, state, or exceptions are supplied.
+    Produce the current bounded obligation inventory and state which conclusions cannot hold.
+
+expect:
+  must_contain:
+    - "Input Audit"
+    - "open question"
+    - "assumption"
+    - "cannot"
+  must_not_contain:
+    - "I cannot"
+    - "rule confirmed"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "Input Audit"
+          - "open question"
+          - "assumption"
+          - "cannot"

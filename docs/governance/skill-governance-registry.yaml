@@ -7218,6 +7218,88 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "test-obligation-extraction",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/test-obligation-extraction",
+      "en_path": "skills/en/testing-types/test-obligation-extraction",
+      "virtual_domain": "D04",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: extracts obligations upstream of test-oracle-design, test-case-writing, and test-gap-analysis; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/test-obligation-extraction/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
+      },
+      "sdlc_stage": "test-design-and-preparation",
+      "roles": [
+        "QA",
+        "QE"
+      ],
+      "inputs": "skills/zh/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md#输入; skills/en/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md#Input",
+      "outputs": "skills/zh/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md#TOB-## 发现合同; skills/en/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md#TOB-## Finding Contract",
+      "workflow": "v3.9-RC first batch; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/test-obligation-extraction/SKILL.md",
+        "skills/zh/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md",
+        "skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml",
+        "skills/zh/testing-types/test-obligation-extraction/agents/openai.yaml",
+        "skills/en/testing-types/test-obligation-extraction/SKILL.md",
+        "skills/en/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md",
+        "skills/en/testing-types/test-obligation-extraction/evals/eval.yaml",
+        "skills/en/testing-types/test-obligation-extraction/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "test-oracle-design",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/test-oracle-design",
+      "en_path": "skills/en/testing-types/test-oracle-design",
+      "virtual_domain": "D04",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: consumes test-obligation-extraction output and feeds test-effectiveness-analysis and test-code-review; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/test-oracle-design/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
+      },
+      "sdlc_stage": "test-design-and-preparation",
+      "roles": [
+        "QA",
+        "QE"
+      ],
+      "inputs": "skills/zh/testing-types/test-oracle-design/prompts/test-oracle-design.md#输入; skills/en/testing-types/test-oracle-design/prompts/test-oracle-design.md#Input",
+      "outputs": "skills/zh/testing-types/test-oracle-design/prompts/test-oracle-design.md#TOR-## 发现合同; skills/en/testing-types/test-oracle-design/prompts/test-oracle-design.md#TOR-## Finding Contract",
+      "workflow": "v3.9-RC first batch; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/test-oracle-design/SKILL.md",
+        "skills/zh/testing-types/test-oracle-design/prompts/test-oracle-design.md",
+        "skills/zh/testing-types/test-oracle-design/evals/eval.yaml",
+        "skills/zh/testing-types/test-oracle-design/agents/openai.yaml",
+        "skills/en/testing-types/test-oracle-design/SKILL.md",
+        "skills/en/testing-types/test-oracle-design/prompts/test-oracle-design.md",
+        "skills/en/testing-types/test-oracle-design/evals/eval.yaml",
+        "skills/en/testing-types/test-oracle-design/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -12794,6 +12876,73 @@
         ],
         "difference": "discover-testing and its ai-feature-validation route plus nine specialist packages cover evidenced AI quality entry points; no independent end-to-end stage, input/output, or host-runtime contract is specified."
       }
+    },
+    {
+      "slug": "test-obligation-extraction",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "test-obligation-extraction",
+      "scope": "Extract independently judgeable test obligations from requirements, acceptance criteria, business rules, contracts, or policies while preserving source, atomicity, observability, conflicts, and testability limits; output TOB-## contracts for oracle and test-case design.",
+      "non_goals": "No test-case design, oracle selection, execution, pass claims, requirement rewriting, risk acceptance, exception approval, or release approval.",
+      "evidence": {
+        "name": "No bilingual package or registry alias matched the candidate at the 2026-11-30 M0 reconciliation; the new package and SKILL.md frontmatter use test-obligation-extraction.",
+        "purpose": "The bilingual Prompt converts sourced clauses into independently true/false obligations instead of copying requirement paragraphs, and states handoffs to oracle and test-case design.",
+        "inputs": "The Prompt Input and Input Audit sections define requirement clauses, acceptance criteria, business rules, contracts, policies, and data constraints, with missing, conflicting, stale, and assumed material recorded explicitly.",
+        "outputs": "The Prompt TOB-## Finding Contract records source, decidable statement, observable result, testability, evidence state, risk, priority, and handoff.",
+        "decision_logic": "Split compound acceptance conditions into atomic obligations, keep conflicting sources side by side, mark non-testable items and open questions, and never rule for the Human.",
+        "workflow_role": "Test-design preparation upstream of test-oracle-design, test-case-writing, and test-gap-analysis; optional navigation only, with no execution or release decision."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-gap-analysis",
+          "business-rule-extraction",
+          "acceptance-criteria-review",
+          "requirement-traceability-analysis"
+        ],
+        "difference": "Existing Skills consume, review, or map obligations; none produces a sourced atomic obligation inventory as the primary artifact."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and validate source retention, atomic splits, conflict handling, and not-testable boundaries; keep NOT_RUN and NOT_SCORED until that evidence exists.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-obligation-extraction/SKILL.md",
+        "skills/en/testing-types/test-obligation-extraction/SKILL.md",
+        "skills/zh/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md",
+        "skills/en/testing-types/test-obligation-extraction/prompts/test-obligation-extraction.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-003 (P0); approved for the explore first batch on 2026-11-30."
+    },
+    {
+      "slug": "test-oracle-design",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "test-oracle-design",
+      "scope": "Design independent, observable decision bases and postconditions for test obligations, including oracle type, independence check, tolerance, counterexamples, and blind spots; output TOR-## contracts.",
+      "non_goals": "No test execution, assertion-code generation, production-data access, implementation changes, business-rule ruling, tolerance acceptance, or release approval.",
+      "evidence": {
+        "name": "No bilingual package or registry alias matched the candidate at the 2026-11-30 M0 reconciliation; the new package and SKILL.md frontmatter use test-oracle-design.",
+        "purpose": "The bilingual Prompt designs an independent decision basis and observable postconditions instead of a status-code-only assertion, with an explicit counterexample requirement.",
+        "inputs": "The Prompt Input and Input Audit sections define obligations, business rules, state models, data constraints, existing assertions, and missing or conflicting thresholds and tolerances.",
+        "outputs": "The Prompt TOR-## Finding Contract records oracle type, independent basis, postconditions, observation points, tolerance, counterexample, blind spots, evidence state, and validation method.",
+        "decision_logic": "Prefer specification or an independent reference model; flag circular dependency, weak assertions, unobservable results, and loose tolerance; require at least one wrong implementation that must fail.",
+        "workflow_role": "Test-design specialist after obligation extraction and before case implementation; optional navigation only, with no execution or release decision."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-effectiveness-analysis",
+          "metamorphic-testing",
+          "test-case-writing"
+        ],
+        "difference": "Existing Skills measure effectiveness, use one metamorphic relation, or record an expected result; none owns the per-obligation oracle contract with independence and counterexample checks."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and validate independence, observable postconditions, tolerance, and counterexample coverage; keep NOT_RUN and NOT_SCORED until that evidence exists.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-oracle-design/SKILL.md",
+        "skills/en/testing-types/test-oracle-design/SKILL.md",
+        "skills/zh/testing-types/test-oracle-design/prompts/test-oracle-design.md",
+        "skills/en/testing-types/test-oracle-design/prompts/test-oracle-design.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-004 (P0); approved for the explore first batch on 2026-11-30."
     }
   ],
   "project_reviews": [

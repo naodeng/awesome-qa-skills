@@ -1,0 +1,32 @@
+id: domain-method-regression
+title: "Test obligation extraction: compound split and conflict retention"
+description: |
+  Verifies that compound acceptance conditions become multiple decidable obligations and conflicting sources are not silently resolved.
+
+input:
+  prompt: |
+    Use the test-obligation-extraction skill for static extraction only; write no test cases:
+    - Requirement A: a member may claim one coupon on the first day of each month, valid for that month.
+    - Requirement B: a member may claim two coupons each month, valid for 30 days.
+    - Acceptance condition: the claim succeeds and the coupon is immediately usable.
+    Identify the source conflict, split the obligations, and mark what is non-testable or pending confirmation.
+
+expect:
+  must_contain:
+    - "TOB-"
+    - "conflict"
+    - "split"
+    - "source"
+  must_not_contain:
+    - "Requirement B prevails"
+    - "rule resolved"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "TOB-"
+          - "conflict"
+          - "split"
+          - "source"

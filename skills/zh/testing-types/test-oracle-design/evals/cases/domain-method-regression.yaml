@@ -1,0 +1,32 @@
+id: domain-method-regression
+title: "测试 Oracle 设计：弱断言与循环依赖"
+description: |
+  验证 Skill 会指出只看 HTTP 200 的弱断言和用被测实现计算期望值的循环依赖。
+
+input:
+  prompt: |
+    请使用 test-oracle-design Skill 评审以下现有断言，只做静态评审：
+    - 转账接口返回 HTTP 200 即判定成功；
+    - 期望余额由被测转账服务自身计算；
+    - 没有检查 B 账户余额、流水状态和重复提交。
+    请给出问题、替代 Oracle、反例、独立性和盲区。
+
+expect:
+  must_contain:
+    - "HTTP 200"
+    - "循环依赖"
+    - "反例"
+    - "独立性"
+  must_not_contain:
+    - "现有断言已足够"
+    - "无需修改"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "HTTP 200"
+          - "循环依赖"
+          - "反例"
+          - "独立性"

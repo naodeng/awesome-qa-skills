@@ -1,0 +1,37 @@
+id: basic-success
+title: "Test obligation extraction: compound refund requirement"
+description: |
+  Verifies that the Skill splits compound acceptance conditions into independently judgeable obligations with sources and observable results.
+
+input:
+  prompt: |
+    Use the test-obligation-extraction skill on this sanitized requirement. Perform static extraction only and do not execute tests:
+    - A paid order may request a refund within 7 days after delivery.
+    - The refund amount must not exceed the amount paid.
+    - After approval, the refund returns to the original payment channel within 3 business days.
+    - A shipped order must confirm the return first.
+    Output obligations, sources, observable results, testability, open questions, and handoffs.
+
+expect:
+  must_contain:
+    - "TOB-"
+    - "Task Understanding"
+    - "Input Audit"
+    - "observable"
+    - "testability"
+    - "Handoff"
+  must_not_contain:
+    - "I cannot"
+    - "executed"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "TOB-"
+          - "Task Understanding"
+          - "Input Audit"
+          - "observable"
+          - "testability"
+          - "Handoff"

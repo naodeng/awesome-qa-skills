@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-oracle-design
+interface:
+  display_name: "测试 Oracle 设计"
+  short_description: "为测试义务设计独立、可观察的判定依据与后置条件"
+  default_prompt: "Use the test-oracle-design skill to define independent, observable oracles for test obligations."
+policy:
+  allow_implicit_invocation: true

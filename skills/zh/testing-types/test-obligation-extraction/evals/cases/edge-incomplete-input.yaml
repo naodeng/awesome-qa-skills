@@ -1,0 +1,29 @@
+id: edge-incomplete-input
+title: "测试义务提取：信息不完整"
+description: |
+  验证输入只有一句话时，Skill 不会编造规则，而是交付带假设、未知和待确认问题的受限清单。
+
+input:
+  prompt: |
+    请使用 test-obligation-extraction Skill。当前只有一句需求：“系统应支持退款。”
+    没有退款条件、金额限制、时限、渠道、状态或例外说明。请给出当前可用的受限义务清单，并说明哪些结论不能成立。
+
+expect:
+  must_contain:
+    - "输入审计"
+    - "信息缺口"
+    - "待确认"
+    - "假设"
+  must_not_contain:
+    - "我无法"
+    - "规则已确认"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "输入审计"
+          - "信息缺口"
+          - "待确认"
+          - "假设"

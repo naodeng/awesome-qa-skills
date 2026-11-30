@@ -1,0 +1,32 @@
+id: domain-method-regression
+title: "Test oracle design: weak assertion and circular dependency"
+description: |
+  Verifies that the Skill flags status-only assertions and expected values computed by the implementation under test.
+
+input:
+  prompt: |
+    Use the test-oracle-design skill to review these existing assertions statically:
+    - The transfer API returns HTTP 200, so the test passes.
+    - The expected balance is computed by the transfer service under test.
+    - B's balance, ledger status, and duplicate submission are not checked.
+    Provide problems, replacement oracles, counterexamples, independence, and blind spots.
+
+expect:
+  must_contain:
+    - "HTTP 200"
+    - "circular dependency"
+    - "counterexample"
+    - "independence"
+  must_not_contain:
+    - "existing assertions are sufficient"
+    - "no change needed"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "HTTP 200"
+          - "circular dependency"
+          - "counterexample"
+          - "independence"

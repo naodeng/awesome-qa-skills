@@ -161,6 +161,10 @@ PROJECT_PAIRS = (
         "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md",
     ),
     (
+        "docs/reviews/2026-11-30-v3.9-rc-first-batch.md",
+        "docs/reviews/2026-11-30-v3.9-rc-first-batch_EN.md",
+    ),
+    (
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design.md",
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design_EN.md",
     ),

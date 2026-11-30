@@ -455,7 +455,7 @@ def main() -> int:
     print(f"p0_unknown={len(summary['p0_unknown'])} p1_unknown={summary['p1_unknown_count']}")
     if args.check:
         if not output.is_file() or output.read_text(encoding="utf-8") != rendered:
-            print(f"stale candidate reconciliation: {output}")
+            print(f"candidate reconciliation is stale relative to the current skill tree: {output}")
             return 1
         return 0
     output.parent.mkdir(parents=True, exist_ok=True)

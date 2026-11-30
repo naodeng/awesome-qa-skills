@@ -1,7 +1,7 @@
 # Skills Metadata Validation Report
 
 ## Summary
-- Total skills scanned: 342
+- Total skills scanned: 356
 - Total findings: 0
 - High: 0
 - Medium: 0

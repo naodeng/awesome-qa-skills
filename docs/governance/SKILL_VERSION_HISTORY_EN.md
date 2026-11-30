@@ -4,6 +4,21 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-11-30
+
+### New Skills / Workflows
+
+| Skill | Initial version (zh/en) | Change summary |
+| --- | --- | --- |
+| `test-obligation-extraction` | `1.0.0` / `1.0.0` | Adds decomposition of requirements, acceptance criteria, and business rules into independently judgeable, traceable test obligations with a `TOB-##` contract. |
+| `test-oracle-design` | `1.0.0` / `1.0.0` | Adds independent decision bases, observable postconditions, tolerance, and counterexample design with a `TOR-##` contract. |
+
+### Updated Skills
+
+| Skill | Version (zh/en) | Change summary |
+| --- | --- | --- |
+| `discover-testing` | `1.4.1` → `1.4.2` / `1.4.1` → `1.4.2` | Refreshes the capability snapshot to 178 canonical IDs as of 2026-11-30 and adds test obligation extraction and oracle design. |
+
 ## 2026-11-23
 
 ### New Skills / Workflow
