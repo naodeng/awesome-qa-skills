@@ -48,6 +48,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-task-success-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 任务成功评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-tool-testing",
       "category": "testing-types",
       "capability": "Agent 工具调用测试",

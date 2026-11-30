@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **179** Skills: 15 workflows + 158 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **180** Skills: 15 workflows + 159 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -288,6 +288,7 @@ Each language provides **179** Skills: 15 workflows + 158 testing types + 6 Skil
 | --- | --- |
 | AI Agent Testing | [`ai-agent-testing`](testing-types/ai-agent-testing/) |
 | Agent Tool Testing | [`agent-tool-testing`](testing-types/agent-tool-testing/) |
+| Agent Task Success Evaluation | [`agent-task-success-evaluation`](testing-types/agent-task-success-evaluation/) |
 | MCP Server Testing | [`mcp-server-testing`](testing-types/mcp-server-testing/) |
 | Prompt Injection Testing | [`prompt-injection-testing`](testing-types/prompt-injection-testing/) |
 | Agent Loop Testing | [`agent-loop-testing`](testing-types/agent-loop-testing/) |

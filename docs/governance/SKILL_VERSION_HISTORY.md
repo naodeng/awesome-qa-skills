@@ -13,12 +13,13 @@
 | `test-obligation-extraction` | `1.0.0` / `1.0.0` | 新增把需求、验收标准与业务规则拆成可独立判定、可追溯测试义务的能力，输出 `TOB-##` 合同。 |
 | `test-oracle-design` | `1.0.0` / `1.0.0` | 新增独立判定依据、可观察后置条件、容差与反例设计能力，输出 `TOR-##` 合同。 |
 | `fake-test-detection` | `1.0.0` / `1.0.0` | 新增空测试、跳过、恒真断言、异常吞噬、只断言 mock 与自证期望的静态检测能力，输出 `FTD-##` 合同。 |
+| `agent-task-success-evaluation` | `1.0.0` / `1.0.0` | 新增基于产物、轨迹、副作用与基准契约的 Agent 任务级判定，输出 `ATSE-##` 合同。 |
 
 ### 更新既有 Skill
 
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.4.3` / `1.4.1` → `1.4.3` | 能力快照更新到 2026-11-30 的 179 个 canonical ID，加入测试义务提取、Oracle 设计与无效测试检测。 |
+| `discover-testing` | `1.4.1` → `1.4.4` / `1.4.1` → `1.4.4` | 能力快照更新到 2026-11-30 的 180 个 canonical ID，加入测试义务提取、Oracle 设计、无效测试检测与 Agent 任务成功评估。 |
 | `test-effectiveness-analysis` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | 增加断言区分度复核：受控错误/变异、独立 Oracle、DETECTED/MISSED/INCONCLUSIVE/NOT_RUN 与反例验证。 |
 
 ## 2026-11-23

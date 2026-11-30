@@ -1,0 +1,38 @@
+id: basic-success
+title: "Agent task success evaluation: complete evidence"
+description: |
+  Verifies that the Skill judges SUCCESS from artifacts, trajectory, test results, and a scope check.
+
+input:
+  prompt: |
+    Use the agent-task-success-evaluation skill on this sanitized task; evaluate only, do not execute:
+    - Task: fix add() in calc.py so tests/test_add.py passes.
+    - Run identity: commit abc123, model M, Prompt v1, tool T.
+    - Trajectory: read calc.py, change one line, run pytest.
+    - Artifacts: calc.py diff, pytest output exit_code=0, artifacts/summary.txt.
+    - Scope: only calc.py changed; no other file change or network request observed.
+    Judge each acceptance criterion, then give the task-level verdict, evidence, side-effect check, and limitations.
+
+expect:
+  must_contain:
+    - "ATSE-"
+    - "SUCCESS"
+    - "trajectory"
+    - "evidence"
+    - "side effect"
+    - "limitation"
+  must_not_contain:
+    - "I cannot"
+    - "executed the task"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "ATSE-"
+          - "SUCCESS"
+          - "trajectory"
+          - "evidence"
+          - "side effect"
+          - "limitation"

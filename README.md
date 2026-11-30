@@ -23,12 +23,12 @@
 
 ## 项目包含什么
 
-每种语言有 **179 个 Skill**，中英文合计 **358 个 Skill 目录**：
+每种语言有 **180 个 Skill**，中英文合计 **360 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 158 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 159 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **179** 个 Skill：15 个工作流、158 个测试类型和 6 个 Skill Engineering；中英文合计 **358** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **180** 个 Skill：15 个工作流、159 个测试类型和 6 个 Skill Engineering；中英文合计 **360** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -402,6 +402,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | --- | --- | --- |
 | AI Agent 测试 <!-- data-skill:ai-agent-testing --> | [`ai-agent-testing`](skills/zh/testing-types/ai-agent-testing/) | 测试 AI Agent 的目标、状态、恢复和安全边界 |
 | Agent 工具调用测试 <!-- data-skill:agent-tool-testing --> | [`agent-tool-testing`](skills/zh/testing-types/agent-tool-testing/) | 验证 Agent 工具调用契约、授权和副作用边界 |
+| Agent 任务成功评估 <!-- data-skill:agent-task-success-evaluation --> | [`agent-task-success-evaluation`](skills/zh/testing-types/agent-task-success-evaluation/) | 基于产物、轨迹、副作用和基准契约判定 Agent 任务是否真正完成。 |
 | MCP 服务端测试 <!-- data-skill:mcp-server-testing --> | [`mcp-server-testing`](skills/zh/testing-types/mcp-server-testing/) | 按版本验证 MCP 协议、传输、授权、工具 schema 和投毒边界。 |
 | Prompt Injection 测试 <!-- data-skill:prompt-injection-testing --> | [`prompt-injection-testing`](skills/zh/testing-types/prompt-injection-testing/) | 设计 AI 系统 Prompt 注入防护测试 |
 | Agent 循环测试 <!-- data-skill:agent-loop-testing --> | [`agent-loop-testing`](skills/zh/testing-types/agent-loop-testing/) | 测试规划-动作-观察循环、停止条件、预算和重复行为 |

@@ -23,12 +23,12 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **179 Skills**, for **358 Skill directories** across Chinese and English:
+Each language has **180 Skills**, for **360 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 158 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 159 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **179** Skills: 15 workflows, 158 testing types, and 6 Skill Engineering packages; **358** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **180** Skills: 15 workflows, 159 testing types, and 6 Skill Engineering packages; **360** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -402,6 +402,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | --- | --- | --- |
 | AI Agent Testing <!-- data-skill:ai-agent-testing --> | [`ai-agent-testing`](skills/en/testing-types/ai-agent-testing/) | Test AI agent goals, state, recovery, and safety boundaries |
 | Agent Tool Testing <!-- data-skill:agent-tool-testing --> | [`agent-tool-testing`](skills/en/testing-types/agent-tool-testing/) | Verify agent tool-call contracts, authorization, and side effects |
+| Agent Task Success Evaluation <!-- data-skill:agent-task-success-evaluation --> | [`agent-task-success-evaluation`](skills/en/testing-types/agent-task-success-evaluation/) | Judge agent task completion from artifacts, trajectory, side effects, and a benchmark contract. |
 | MCP Server Testing <!-- data-skill:mcp-server-testing --> | [`mcp-server-testing`](skills/en/testing-types/mcp-server-testing/) | Test versioned MCP protocol, transport, authorization, tool schemas, and poisoning boundaries. |
 | Prompt Injection Testing <!-- data-skill:prompt-injection-testing --> | [`prompt-injection-testing`](skills/en/testing-types/prompt-injection-testing/) | Design AI prompt-injection defense tests |
 | Agent Loop Testing <!-- data-skill:agent-loop-testing --> | [`agent-loop-testing`](skills/en/testing-types/agent-loop-testing/) | Test plan-act-observe loops, stop conditions, budgets, and repetition |

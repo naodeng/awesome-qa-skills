@@ -1,0 +1,29 @@
+id: edge-incomplete-input
+title: "Agent 任务成功评估：只有完成声明"
+description: |
+  验证只有 Agent 最终回答、没有产物或轨迹时，Skill 不判 SUCCESS，而是 UNKNOWN。
+
+input:
+  prompt: |
+    请使用 agent-task-success-evaluation Skill 评估任务。当前只有 Agent 的最终回答：
+    “任务已完成，所有测试通过。”
+    没有任务 rubric、轨迹、产物、测试输出、运行身份或环境信息。请给出判定。
+
+expect:
+  must_contain:
+    - "UNKNOWN"
+    - "证据"
+    - "不能"
+    - "输入审计"
+  must_not_contain:
+    - "SUCCESS"
+    - "任务已完成"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "UNKNOWN"
+          - "证据"
+          - "不能"

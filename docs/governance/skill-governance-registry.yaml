@@ -7341,6 +7341,47 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "agent-task-success-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/agent-task-success-evaluation",
+      "en_path": "skills/en/testing-types/agent-task-success-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: consumes agent trajectories and benchmark tasks; overlaps ai-agent-testing, agent-loop-testing, and agent-failure-recovery-testing without a runtime dependency.",
+      "governance_evidence": "skills/zh/testing-types/agent-task-success-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
+      },
+      "sdlc_stage": "agent-task-evaluation",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md#输入; skills/en/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md#Input",
+      "outputs": "skills/zh/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md#ATSE-## 发现合同; skills/en/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md#ATSE-## Finding Contract",
+      "workflow": "v3.9-RC batch 4; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/agent-task-success-evaluation/SKILL.md",
+        "skills/zh/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md",
+        "skills/zh/testing-types/agent-task-success-evaluation/evals/eval.yaml",
+        "skills/zh/testing-types/agent-task-success-evaluation/agents/openai.yaml",
+        "skills/en/testing-types/agent-task-success-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md",
+        "skills/en/testing-types/agent-task-success-evaluation/evals/eval.yaml",
+        "skills/en/testing-types/agent-task-success-evaluation/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -13079,6 +13120,39 @@
         "skills/en/testing-types/test-gap-analysis/prompts/test-gap-analysis.md"
       ],
       "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-016 (P0); reviewed for the explore batch 3 on 2026-11-30."
+    },
+    {
+      "slug": "agent-task-success-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "agent-task-success-evaluation",
+      "scope": "Judge agent task outcomes from frozen goals, rubrics, run identity, trajectories, artifacts, state changes, test results, and side effects; report ATSE-## verdicts (SUCCESS/PARTIAL/FAILED/BLOCKED/UNKNOWN/NOT_RUN) and benchmark limitations.",
+      "non_goals": "No task execution, agent modification, benchmark creation claim, model ranking, risk acceptance, or release approval.",
+      "evidence": {
+        "name": "No bilingual package or registry alias matched the candidate at the 2026-11-30 M0 reconciliation; the new package and SKILL.md frontmatter use agent-task-success-evaluation.",
+        "purpose": "The bilingual Prompt judges task completion from observable evidence and side-effect scope instead of the agent final answer, with explicit verdict states.",
+        "inputs": "The Prompt Input and Input Audit sections define goals, rubrics, environment, allowed actions, budget, run identity, trajectories, artifacts, test results, and missing or conflicting evidence.",
+        "outputs": "The Prompt ATSE-## Finding Contract records criterion-level judgments, task-level verdict, run identity, evidence, side effects, confidence, missing evidence, and benchmark limitations.",
+        "decision_logic": "All mandatory criteria met with evidence and no unauthorized side effect yields SUCCESS; partial/unknown yields PARTIAL; evidenced mandatory violation yields FAILED; authorization or environment blocks yield BLOCKED; insufficient evidence yields UNKNOWN.",
+        "workflow_role": "Agent outcome evaluation after trajectory execution and before aggregate model or production claims; optional navigation only, with no execution or release decision."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "ai-agent-testing",
+          "agent-loop-testing",
+          "agent-failure-recovery-testing"
+        ],
+        "difference": "Existing Skills test agent behavior, loops, or recovery; none owns a task-level success verdict with criterion evidence, unauthorized-side-effect scope, and benchmark/holdout limitations."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and at least one controlled agent task with artifacts, trajectory, and a failing counterpart; keep NOT_RUN and NOT_SCORED until that evidence exists.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/agent-task-success-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-task-success-evaluation/SKILL.md",
+        "skills/zh/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md",
+        "skills/en/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-037 (P0); approved for the explore batch 4 on 2026-11-30."
     }
   ],
   "project_reviews": [
