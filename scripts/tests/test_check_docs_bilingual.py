@@ -41,6 +41,10 @@ class DocsBilingualCheckTest(unittest.TestCase):
                 "docs/reviews/2026-10-07-all-skills-repair-review_EN.md",
             ),
             (
+                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md",
+                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md",
+            ),
+            (
                 "docs/reviews/2026-10-07-review-runtime-followup.md",
                 "docs/reviews/2026-10-07-review-runtime-followup_EN.md",
             ),
