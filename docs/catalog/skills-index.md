@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 15 个工作流、162 个测试类型和 6 个 Skill Engineering，共 183 个；中英文合计 366 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 15 个工作流、166 个测试类型和 6 个 Skill Engineering，共 187 个；中英文合计 374 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -94,6 +94,10 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `test-execution-evidence-collection` | [中文](../../skills/zh/testing-types/test-execution-evidence-collection/) | [English](../../skills/en/testing-types/test-execution-evidence-collection/) |
 | `test-result-provenance-review` | [中文](../../skills/zh/testing-types/test-result-provenance-review/) | [English](../../skills/en/testing-types/test-result-provenance-review/) |
 | `test-evidence-integrity-review` | [中文](../../skills/zh/testing-types/test-evidence-integrity-review/) | [English](../../skills/en/testing-types/test-evidence-integrity-review/) |
+| `ai-test-failure-triage` | [中文](../../skills/zh/testing-types/ai-test-failure-triage/) | [English](../../skills/en/testing-types/ai-test-failure-triage/) |
+| `ai-test-repair` | [中文](../../skills/zh/testing-types/ai-test-repair/) | [English](../../skills/en/testing-types/ai-test-repair/) |
+| `test-repair-validation` | [中文](../../skills/zh/testing-types/test-repair-validation/) | [English](../../skills/en/testing-types/test-repair-validation/) |
+| `self-healing-test-review` | [中文](../../skills/zh/testing-types/self-healing-test-review/) | [English](../../skills/en/testing-types/self-healing-test-review/) |
 
 #### 发布、缺陷与报告
 

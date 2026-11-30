@@ -23,12 +23,12 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **183 Skills**, for **366 Skill directories** across Chinese and English:
+Each language has **187 Skills**, for **374 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 162 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 166 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **183** Skills: 15 workflows, 162 testing types, and 6 Skill Engineering packages; **366** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **187** Skills: 15 workflows, 166 testing types, and 6 Skill Engineering packages; **374** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -208,6 +208,10 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Test Execution Evidence Collection <!-- data-skill:test-execution-evidence-collection --> | [`test-execution-evidence-collection`](skills/en/testing-types/test-execution-evidence-collection/) | Define the collection manifest for commands, exit codes, artifact hashes, and run identity. |
 | Test Result Provenance Review <!-- data-skill:test-result-provenance-review --> | [`test-result-provenance-review`](skills/en/testing-types/test-result-provenance-review/) | Check whether artifacts belong to the claimed commit, run, environment, and time. |
 | Test Evidence Integrity Review <!-- data-skill:test-evidence-integrity-review --> | [`test-evidence-integrity-review`](skills/en/testing-types/test-evidence-integrity-review/) | Check whether a claim is backed by a complete, consistent, untampered evidence chain. |
+| AI Test Failure Triage <!-- data-skill:ai-test-failure-triage --> | [`ai-test-failure-triage`](skills/en/testing-types/ai-test-failure-triage/) | Classify a failure before repair; never weaken a test to get green. |
+| AI Test Repair <!-- data-skill:ai-test-repair --> | [`ai-test-repair`](skills/en/testing-types/ai-test-repair/) | Propose a minimal test-side repair that preserves the original oracle. |
+| Test Repair Validation <!-- data-skill:test-repair-validation --> | [`test-repair-validation`](skills/en/testing-types/test-repair-validation/) | Independently validate root cause, oracle preservation, and regression. |
+| Self-Healing Test Review <!-- data-skill:self-healing-test-review --> | [`self-healing-test-review`](skills/en/testing-types/self-healing-test-review/) | Review automated healing for masked defects and scope drift. |
 
 ##### Release, Defects, and Reporting
 

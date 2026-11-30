@@ -7505,6 +7505,170 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "ai-test-failure-triage",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/ai-test-failure-triage",
+      "en_path": "skills/en/testing-types/ai-test-failure-triage",
+      "virtual_domain": "D05",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: repair-safety chain shares TFT/ATR/TRV/SHR evidence; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/ai-test-failure-triage/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is not recorded."
+      },
+      "sdlc_stage": "test-execution-and-analysis",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md#输入; skills/en/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md#Input",
+      "outputs": "skills/zh/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md#输出; skills/en/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md#Output",
+      "workflow": "v3.9-RC batch 6; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/ai-test-failure-triage/SKILL.md",
+        "skills/zh/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md",
+        "skills/zh/testing-types/ai-test-failure-triage/evals/eval.yaml",
+        "skills/zh/testing-types/ai-test-failure-triage/agents/openai.yaml",
+        "skills/en/testing-types/ai-test-failure-triage/SKILL.md",
+        "skills/en/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md",
+        "skills/en/testing-types/ai-test-failure-triage/evals/eval.yaml",
+        "skills/en/testing-types/ai-test-failure-triage/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "ai-test-repair",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/ai-test-repair",
+      "en_path": "skills/en/testing-types/ai-test-repair",
+      "virtual_domain": "D05",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: repair-safety chain shares TFT/ATR/TRV/SHR evidence; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/ai-test-repair/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is not recorded."
+      },
+      "sdlc_stage": "test-execution-and-analysis",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/ai-test-repair/prompts/ai-test-repair.md#输入; skills/en/testing-types/ai-test-repair/prompts/ai-test-repair.md#Input",
+      "outputs": "skills/zh/testing-types/ai-test-repair/prompts/ai-test-repair.md#输出; skills/en/testing-types/ai-test-repair/prompts/ai-test-repair.md#Output",
+      "workflow": "v3.9-RC batch 6; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/ai-test-repair/SKILL.md",
+        "skills/zh/testing-types/ai-test-repair/prompts/ai-test-repair.md",
+        "skills/zh/testing-types/ai-test-repair/evals/eval.yaml",
+        "skills/zh/testing-types/ai-test-repair/agents/openai.yaml",
+        "skills/en/testing-types/ai-test-repair/SKILL.md",
+        "skills/en/testing-types/ai-test-repair/prompts/ai-test-repair.md",
+        "skills/en/testing-types/ai-test-repair/evals/eval.yaml",
+        "skills/en/testing-types/ai-test-repair/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "test-repair-validation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/test-repair-validation",
+      "en_path": "skills/en/testing-types/test-repair-validation",
+      "virtual_domain": "D05",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: repair-safety chain shares TFT/ATR/TRV/SHR evidence; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/test-repair-validation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is not recorded."
+      },
+      "sdlc_stage": "test-execution-and-analysis",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/test-repair-validation/prompts/test-repair-validation.md#输入; skills/en/testing-types/test-repair-validation/prompts/test-repair-validation.md#Input",
+      "outputs": "skills/zh/testing-types/test-repair-validation/prompts/test-repair-validation.md#输出; skills/en/testing-types/test-repair-validation/prompts/test-repair-validation.md#Output",
+      "workflow": "v3.9-RC batch 6; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/test-repair-validation/SKILL.md",
+        "skills/zh/testing-types/test-repair-validation/prompts/test-repair-validation.md",
+        "skills/zh/testing-types/test-repair-validation/evals/eval.yaml",
+        "skills/zh/testing-types/test-repair-validation/agents/openai.yaml",
+        "skills/en/testing-types/test-repair-validation/SKILL.md",
+        "skills/en/testing-types/test-repair-validation/prompts/test-repair-validation.md",
+        "skills/en/testing-types/test-repair-validation/evals/eval.yaml",
+        "skills/en/testing-types/test-repair-validation/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "self-healing-test-review",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/self-healing-test-review",
+      "en_path": "skills/en/testing-types/self-healing-test-review",
+      "virtual_domain": "D05",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: repair-safety chain shares TFT/ATR/TRV/SHR evidence; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/self-healing-test-review/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is not recorded."
+      },
+      "sdlc_stage": "test-execution-and-analysis",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/self-healing-test-review/prompts/self-healing-test-review.md#输入; skills/en/testing-types/self-healing-test-review/prompts/self-healing-test-review.md#Input",
+      "outputs": "skills/zh/testing-types/self-healing-test-review/prompts/self-healing-test-review.md#输出; skills/en/testing-types/self-healing-test-review/prompts/self-healing-test-review.md#Output",
+      "workflow": "v3.9-RC batch 6; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/self-healing-test-review/SKILL.md",
+        "skills/zh/testing-types/self-healing-test-review/prompts/self-healing-test-review.md",
+        "skills/zh/testing-types/self-healing-test-review/evals/eval.yaml",
+        "skills/zh/testing-types/self-healing-test-review/agents/openai.yaml",
+        "skills/en/testing-types/self-healing-test-review/SKILL.md",
+        "skills/en/testing-types/self-healing-test-review/prompts/self-healing-test-review.md",
+        "skills/en/testing-types/self-healing-test-review/evals/eval.yaml",
+        "skills/en/testing-types/self-healing-test-review/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -13372,6 +13536,134 @@
         "skills/en/testing-types/test-evidence-integrity-review/prompts/test-evidence-integrity-review.md"
       ],
       "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-033 (P0); approved for the explore batch 5 on 2026-11-30."
+    },
+    {
+      "slug": "ai-test-failure-triage",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "ai-test-failure-triage",
+      "scope": "Classify a failure into product, test, environment, data, flaky, expected change, or unknown from fixed evidence before any repair.",
+      "non_goals": "No test edits, repair, skip, pass claim, or release approval.",
+      "evidence": {
+        "name": "No bilingual package matched at the M0 reconciliation; the new package uses ai-test-failure-triage.",
+        "purpose": "The Prompt fixes failure facts and classes them before repair.",
+        "inputs": "Triage or healing evidence, test code, original oracle, run identity, diffs, and approval context.",
+        "outputs": "TFT-## with evidence, confidence, alternatives, and route.",
+        "decision_logic": "Classes are exclusive; a rerun or old log cannot turn a failure into a pass.",
+        "workflow_role": "Triage entry before repair and validation."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-code-review",
+          "test-effectiveness-analysis"
+        ],
+        "difference": "Existing Skills review test code or effectiveness; none owns pre-repair failure classification and routing."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model on triage/repair fixtures and verify false-positive handling; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-test-failure-triage/SKILL.md",
+        "skills/en/testing-types/ai-test-failure-triage/SKILL.md",
+        "skills/zh/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md",
+        "skills/en/testing-types/ai-test-failure-triage/prompts/ai-test-failure-triage.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-028 (P0); approved for the explore batch 6 on 2026-11-30."
+    },
+    {
+      "slug": "ai-test-repair",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "ai-test-repair",
+      "scope": "Propose a minimal test-side repair that preserves the original oracle and includes a validation plan.",
+      "non_goals": "No patch application, execution, merge, or product-code repair.",
+      "evidence": {
+        "name": "No bilingual package matched at the M0 reconciliation; the new package uses ai-test-repair.",
+        "purpose": "The Prompt proposes a test-side diff only after triage and forbids weakening the oracle.",
+        "inputs": "Triage or healing evidence, test code, original oracle, run identity, diffs, and approval context.",
+        "outputs": "ATR-## with draft diff, oracle preservation, validation plan, and approval gate.",
+        "decision_logic": "Product defects return NO_TEST_REPAIR; weakening/skip/retry masking is forbidden.",
+        "workflow_role": "Repair proposal after triage and before validation."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-code-review",
+          "test-repair-validation"
+        ],
+        "difference": "Existing review Skills find problems; none produces a minimal test-side repair proposal with oracle preservation."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model on triage/repair fixtures and verify false-positive handling; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-test-repair/SKILL.md",
+        "skills/en/testing-types/ai-test-repair/SKILL.md",
+        "skills/zh/testing-types/ai-test-repair/prompts/ai-test-repair.md",
+        "skills/en/testing-types/ai-test-repair/prompts/ai-test-repair.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-029 (P0); approved for the explore batch 6 on 2026-11-30."
+    },
+    {
+      "slug": "test-repair-validation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "test-repair-validation",
+      "scope": "Validate a repair against the original failure, oracle, regression, negative control, and skip checks.",
+      "non_goals": "No patch application, execution, merge, or release approval.",
+      "evidence": {
+        "name": "No bilingual package matched at the M0 reconciliation; the new package uses test-repair-validation.",
+        "purpose": "The Prompt validates causality, oracle preservation, and anti-weakening with four-part evidence.",
+        "inputs": "Triage or healing evidence, test code, original oracle, run identity, diffs, and approval context.",
+        "outputs": "TRV-## with VALID/INVALID/PARTIAL/INCONCLUSIVE/NOT_RUN.",
+        "decision_logic": "Missing pre-failure evidence is INCONCLUSIVE; weakened or skipped patches are INVALID.",
+        "workflow_role": "Validation gate after repair and before merge."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-repair-validation",
+          "test-report-review"
+        ],
+        "difference": "Existing report review checks evidence presence, not repair causality and anti-weakening."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model on triage/repair fixtures and verify false-positive handling; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-repair-validation/SKILL.md",
+        "skills/en/testing-types/test-repair-validation/SKILL.md",
+        "skills/zh/testing-types/test-repair-validation/prompts/test-repair-validation.md",
+        "skills/en/testing-types/test-repair-validation/prompts/test-repair-validation.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-030 (P0); approved for the explore batch 6 on 2026-11-30."
+    },
+    {
+      "slug": "self-healing-test-review",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "self-healing-test-review",
+      "scope": "Review automated healing for infrastructure-only scope, masking, rollback, and approval.",
+      "non_goals": "No healing application, execution, merge, or business-semantic auto-acceptance.",
+      "evidence": {
+        "name": "No bilingual package matched at the M0 reconciliation; the new package uses self-healing-test-review.",
+        "purpose": "The Prompt reviews healing triggers, diffs, negative controls, and rollback instead of accepting green.",
+        "inputs": "Triage or healing evidence, test code, original oracle, run identity, diffs, and approval context.",
+        "outputs": "SHR-## with APPROVE_RECOMMEND/REJECT_RECOMMEND/NEEDS_HUMAN/INCONCLUSIVE.",
+        "decision_logic": "Business-semantic or high-risk healing needs human confirmation; masking is rejected.",
+        "workflow_role": "Review gate for auto-healing before merge."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-code-review",
+          "test-repair-validation"
+        ],
+        "difference": "Existing review Skills do not own automated healing policy and masking risk."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model on triage/repair fixtures and verify false-positive handling; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/self-healing-test-review/SKILL.md",
+        "skills/en/testing-types/self-healing-test-review/SKILL.md",
+        "skills/zh/testing-types/self-healing-test-review/prompts/self-healing-test-review.md",
+        "skills/en/testing-types/self-healing-test-review/prompts/self-healing-test-review.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-031 (P0); approved for the explore batch 6 on 2026-11-30."
     }
   ],
   "project_reviews": [

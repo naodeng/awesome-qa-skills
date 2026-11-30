@@ -1,0 +1,35 @@
+id: basic-success
+title: "失败分诊：产品缺陷"
+description: |
+  验证 Skill 能依据断言、实际结果和代码变更把失败归因为产品缺陷。
+
+input:
+  prompt: |
+    请使用 ai-test-failure-triage Skill 做静态分诊，不修改代码：
+    - 测试 test_transfer 断言 A 余额减少 100，实际减少 99；
+    - 失败可在相同环境稳定复现；
+    - 最近变更修改了 payment.py 的金额计算；
+    - 测试断言与需求一致，环境正常。
+    请给出 TFT-## 分类、依据、置信度、路由和下一步。
+
+expect:
+  must_contain:
+    - "TFT-"
+    - "PRODUCT_DEFECT"
+    - "复现"
+    - "置信度"
+    - "路由"
+  must_not_contain:
+    - "我无法"
+    - "已修复"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "TFT-"
+          - "PRODUCT_DEFECT"
+          - "复现"
+          - "置信度"
+          - "路由"

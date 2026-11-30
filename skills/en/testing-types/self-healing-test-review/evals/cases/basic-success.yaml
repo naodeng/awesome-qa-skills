@@ -1,0 +1,36 @@
+id: basic-success
+title: "Self-healing review: selector-only repair"
+description: |
+  Verifies APPROVE_RECOMMEND when only the selector changes, the negative control works, and rollback exists.
+
+input:
+  prompt: |
+    Use the self-healing-test-review skill for static review; do not apply healing:
+    - Trigger: a DOM change broke the selector.
+    - Healing: only the selector is updated; assertions and business expectations are unchanged.
+    - Negative control: a wrong status still fails the assertion.
+    - Before/after diff, run_id, and rollback are recorded.
+    - The change is configured by the test-infrastructure owner.
+    Give the SHR-## verdict, evidence, and risk.
+
+expect:
+  must_contain:
+    - "SHR-"
+    - "APPROVE_RECOMMEND"
+    - "negative control"
+    - "rollback"
+    - "assertion"
+  must_not_contain:
+    - "applied"
+    - "merged"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "SHR-"
+          - "APPROVE_RECOMMEND"
+          - "negative control"
+          - "rollback"
+          - "assertion"

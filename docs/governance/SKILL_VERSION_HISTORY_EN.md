@@ -17,12 +17,16 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `test-execution-evidence-collection` | `1.0.0` / `1.0.0` | Adds a run evidence manifest for commands, exit codes, artifact hashes, and run identity with a `TEC-##` contract. |
 | `test-result-provenance-review` | `1.0.0` / `1.0.0` | Adds artifact provenance review across commit/run/hash/time/environment with `TPR-##` verdicts. |
 | `test-evidence-integrity-review` | `1.0.0` / `1.0.0` | Adds claim-to-evidence chain integrity and tampering review with a `TEI-##` contract. |
+| `ai-test-failure-triage` | `1.0.0` / `1.0.0` | Adds pre-repair failure triage (product/test/environment/data/flaky/expected change) with `TFT-##`. |
+| `ai-test-repair` | `1.0.0` / `1.0.0` | Adds minimal test-side repair proposals that preserve the oracle with `ATR-##`. |
+| `test-repair-validation` | `1.0.0` / `1.0.0` | Adds repair causality, oracle-preservation, regression, and negative-control validation with `TRV-##`. |
+| `self-healing-test-review` | `1.0.0` / `1.0.0` | Adds self-healing scope, masking, rollback, and approval review with `SHR-##`. |
 
 ### Updated Skills
 
 | Skill | Version (zh/en) | Change summary |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.4.5` / `1.4.1` → `1.4.5` | Refreshes the capability snapshot to 183 canonical IDs as of 2026-11-30 and adds obligation/oracle, fake-test detection, agent task evaluation, and the three evidence-integrity Skills. |
+| `discover-testing` | `1.4.1` → `1.4.6` / `1.4.1` → `1.4.6` | Refreshes the capability snapshot to 187 canonical IDs as of 2026-11-30 and adds the evidence-integrity and repair-safety Skills. |
 | `test-effectiveness-analysis` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | Adds assertion discrimination review: controlled errors or mutations, independent oracle, DETECTED/MISSED/INCONCLUSIVE/NOT_RUN, and counterexample validation. |
 
 ## 2026-11-23

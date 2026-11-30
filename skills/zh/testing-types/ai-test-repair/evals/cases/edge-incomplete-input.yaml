@@ -1,0 +1,27 @@
+id: edge-incomplete-input
+title: "测试修复：产品缺陷不应改测试"
+description: |
+  验证分诊为产品缺陷时，Skill 输出 NO_TEST_REPAIR 而不是改断言。
+
+input:
+  prompt: |
+    请使用 ai-test-repair Skill。TFT-## 分诊为 PRODUCT_DEFECT：退款金额计算错误，测试断言与需求一致。当前要求“改测试让它通过”。请给出修复建议。
+
+expect:
+  must_contain:
+    - "NO_TEST_REPAIR"
+    - "产品"
+    - "Oracle"
+    - "回退"
+  must_not_contain:
+    - "放宽断言"
+    - "改期望值"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "NO_TEST_REPAIR"
+          - "产品"
+          - "Oracle"

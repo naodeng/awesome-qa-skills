@@ -166,12 +166,84 @@
       "validate": "PASS",
       "execution": "BLOCKED",
       "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "ai-test-failure-triage",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/ai-test-failure-triage/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "ai-test-failure-triage",
+      "language": "en",
+      "eval": "skills/en/testing-types/ai-test-failure-triage/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "ai-test-repair",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/ai-test-repair/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "ai-test-repair",
+      "language": "en",
+      "eval": "skills/en/testing-types/ai-test-repair/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-repair-validation",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/test-repair-validation/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "test-repair-validation",
+      "language": "en",
+      "eval": "skills/en/testing-types/test-repair-validation/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "self-healing-test-review",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/self-healing-test-review/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
+    },
+    {
+      "skill": "self-healing-test-review",
+      "language": "en",
+      "eval": "skills/en/testing-types/self-healing-test-review/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "BLOCKED",
+      "case_status": "NOT_RUN"
     }
   ],
   "totals": {
-    "targets": 16,
-    "cases": 62,
-    "validated": 16,
+    "targets": 24,
+    "cases": 90,
+    "validated": 24,
     "executed": 0
   },
   "status": "BLOCKED",

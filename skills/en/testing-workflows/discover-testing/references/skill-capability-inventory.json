@@ -102,6 +102,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-test-failure-triage",
+      "category": "testing-types",
+      "capability": "AI Test Failure Triage",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-repair",
+      "category": "testing-types",
+      "capability": "AI Test Repair",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "api-contract-testing",
       "category": "testing-types",
       "capability": "API Contract Testing",
@@ -786,6 +798,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "self-healing-test-review",
+      "category": "testing-types",
+      "capability": "Self-Healing Test Review",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "session-security-testing",
       "category": "testing-types",
       "capability": "Session-Security Testing",
@@ -951,6 +969,12 @@
       "name": "test-oracle-design",
       "category": "testing-types",
       "capability": "Test Oracle Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-repair-validation",
+      "category": "testing-types",
+      "capability": "Test Repair Validation",
       "availability": "UNKNOWN"
     },
     {

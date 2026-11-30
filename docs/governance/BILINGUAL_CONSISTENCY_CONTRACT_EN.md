@@ -17,7 +17,7 @@ This contract defines structural consistency for current project documents and S
 
 ## Current coverage
 
-- Each language has 183 Skill packages, for 366 physical directories in total.
+- Each language has 187 Skill packages, for 374 physical directories in total.
 - All 15 current `testing-workflows` packages appear individually in the bilingual installation/Eval checklist.
 - Generated governance views are determined by the Registry, Virtual Domain manifest, and generators; every source change requires regeneration and `--check`.
 

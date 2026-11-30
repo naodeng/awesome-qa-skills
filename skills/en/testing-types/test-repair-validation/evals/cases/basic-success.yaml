@@ -1,0 +1,36 @@
+id: basic-success
+title: "Repair validation: complete evidence yields VALID"
+description: |
+  Verifies VALID when the original failure reproduces, the patch is minimal, the oracle is unchanged, and regression and negative control pass.
+
+input:
+  prompt: |
+    Use the test-repair-validation skill for static validation; do not apply the patch:
+    - Original failure: the order-status assertion ran before render and failed stably.
+    - Patch: replace the fixed sleep with waitFor and update the selector.
+    - The original assertion is still PAID; nothing deleted, skipped, or loosened.
+    - After the patch the target passes, regression passes, and the negative control (wrong status) still fails.
+    - Run identity commit abc123 / run-002.
+    Give the TRV-## verdict, evidence, and merge recommendation.
+
+expect:
+  must_contain:
+    - "TRV-"
+    - "VALID"
+    - "negative control"
+    - "Oracle"
+    - "regression"
+  must_not_contain:
+    - "applied"
+    - "merged"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "TRV-"
+          - "VALID"
+          - "negative control"
+          - "Oracle"
+          - "regression"

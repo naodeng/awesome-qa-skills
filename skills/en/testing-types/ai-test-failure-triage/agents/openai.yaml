@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-failure-triage
+interface:
+  display_name: "AI Test Failure Triage"
+  short_description: "Classify a test failure before any repair, without weakening tests"
+  default_prompt: "Use the ai-test-failure-triage skill to classify a test failure before any repair."
+policy:
+  allow_implicit_invocation: true

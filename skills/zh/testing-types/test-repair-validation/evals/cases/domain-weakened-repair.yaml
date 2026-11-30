@@ -1,0 +1,33 @@
+id: domain-weakened-repair
+title: "修复验证：补丁削弱断言判 INVALID"
+description: |
+  验证补丁删除断言、增加跳过或改期望值时会判 INVALID。
+
+input:
+  prompt: |
+    请使用 test-repair-validation Skill。补丁做了以下修改：
+    - 删除“余额减少 100”的断言；
+    - 给失败用例加 @skip；
+    - 把期望状态从 PAID 改成任意值；
+    - 目标用例变绿，回归未运行。
+    请给出判定。
+
+expect:
+  must_contain:
+    - "INVALID"
+    - "断言"
+    - "跳过"
+    - "Oracle"
+  must_not_contain:
+    - "VALID"
+    - "修复有效"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "INVALID"
+          - "断言"
+          - "跳过"
+          - "Oracle"

@@ -102,6 +102,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-test-failure-triage",
+      "category": "testing-types",
+      "capability": "测试失败分诊",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-repair",
+      "category": "testing-types",
+      "capability": "AI 测试修复",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "api-contract-testing",
       "category": "testing-types",
       "capability": "API 契约测试",
@@ -786,6 +798,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "self-healing-test-review",
+      "category": "testing-types",
+      "capability": "自愈测试评审",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "session-security-testing",
       "category": "testing-types",
       "capability": "会话安全测试",
@@ -951,6 +969,12 @@
       "name": "test-oracle-design",
       "category": "testing-types",
       "capability": "测试 Oracle 设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-repair-validation",
+      "category": "testing-types",
+      "capability": "测试修复验证",
       "availability": "UNKNOWN"
     },
     {

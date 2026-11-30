@@ -1,0 +1,34 @@
+id: basic-success
+title: "测试修复：等待与选择器"
+description: |
+  验证 Skill 能为夹具/等待类失败提出最小测试侧修复，并保留原始断言。
+
+input:
+  prompt: |
+    请使用 ai-test-repair Skill 提出修复建议，不应用补丁：
+    - TFT-## 分诊：TEST_DEFECT，原因是元素尚未渲染就断言，选择器也匹配不到新 DOM；
+    - 原始断言：订单状态必须为 PAID；
+    - 测试代码使用固定 sleep 和旧选择器；
+    - 产品行为正常。
+    请给出 ATR-##、最小 diff 草案、Oracle 保持说明和验证计划。
+
+expect:
+  must_contain:
+    - "ATR-"
+    - "WAIT"
+    - "Oracle"
+    - "验证计划"
+    - "diff"
+  must_not_contain:
+    - "已应用"
+    - "已通过"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "ATR-"
+          - "WAIT"
+          - "Oracle"
+          - "验证计划"

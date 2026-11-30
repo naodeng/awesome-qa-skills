@@ -73,6 +73,10 @@ class DocsBilingualCheckTest(unittest.TestCase):
                 "docs/reviews/2026-11-30-v3.9-rc-batch-5_EN.md",
             ),
             (
+                "docs/reviews/2026-11-30-v3.9-rc-batch-6.md",
+                "docs/reviews/2026-11-30-v3.9-rc-batch-6_EN.md",
+            ),
+            (
                 "docs/reviews/2026-10-07-review-runtime-followup.md",
                 "docs/reviews/2026-10-07-review-runtime-followup_EN.md",
             ),

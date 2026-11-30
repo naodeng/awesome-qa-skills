@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **183** Skills: 15 workflows + 162 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **187** Skills: 15 workflows + 166 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -94,6 +94,10 @@ Each language provides **183** Skills: 15 workflows + 162 testing types + 6 Skil
 | Test Execution Evidence Collection | [`test-execution-evidence-collection`](testing-types/test-execution-evidence-collection/) |
 | Test Result Provenance Review | [`test-result-provenance-review`](testing-types/test-result-provenance-review/) |
 | Test Evidence Integrity Review | [`test-evidence-integrity-review`](testing-types/test-evidence-integrity-review/) |
+| AI Test Failure Triage | [`ai-test-failure-triage`](testing-types/ai-test-failure-triage/) |
+| AI Test Repair | [`ai-test-repair`](testing-types/ai-test-repair/) |
+| Test Repair Validation | [`test-repair-validation`](testing-types/test-repair-validation/) |
+| Self-Healing Test Review | [`self-healing-test-review`](testing-types/self-healing-test-review/) |
 
 #### Release, Defects, and Reporting
 

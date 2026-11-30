@@ -17,12 +17,16 @@
 | `test-execution-evidence-collection` | `1.0.0` / `1.0.0` | 新增测试执行证据采集清单（命令、退出码、产物哈希、运行身份），输出 `TEC-##` 合同。 |
 | `test-result-provenance-review` | `1.0.0` / `1.0.0` | 新增测试产物来源核验（commit/run/哈希/时间/环境），输出 `TPR-##` 判定。 |
 | `test-evidence-integrity-review` | `1.0.0` / `1.0.0` | 新增主张到证据链的完整性评审与篡改迹象判定，输出 `TEI-##` 合同。 |
+| `ai-test-failure-triage` | `1.0.0` / `1.0.0` | 新增失败分诊（产品/测试/环境/数据/偶发/预期变更），输出 `TFT-##` 合同。 |
+| `ai-test-repair` | `1.0.0` / `1.0.0` | 新增保持 Oracle 的测试侧最小修复建议，输出 `ATR-##` 合同。 |
+| `test-repair-validation` | `1.0.0` / `1.0.0` | 新增修复因果、Oracle 保持、回归与负控制验证，输出 `TRV-##` 判定。 |
+| `self-healing-test-review` | `1.0.0` / `1.0.0` | 新增自愈变更的范围、掩盖、回滚与审批评审，输出 `SHR-##` 判定。 |
 
 ### 更新既有 Skill
 
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.4.5` / `1.4.1` → `1.4.5` | 能力快照更新到 2026-11-30 的 183 个 canonical ID，加入测试义务、Oracle、无效测试检测、Agent 任务评估与证据完整性三项。 |
+| `discover-testing` | `1.4.1` → `1.4.6` / `1.4.1` → `1.4.6` | 能力快照更新到 2026-11-30 的 187 个 canonical ID，加入证据完整性与修复安全四项。 |
 | `test-effectiveness-analysis` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | 增加断言区分度复核：受控错误/变异、独立 Oracle、DETECTED/MISSED/INCONCLUSIVE/NOT_RUN 与反例验证。 |
 
 ## 2026-11-23
