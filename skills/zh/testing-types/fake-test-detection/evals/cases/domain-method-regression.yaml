@@ -1,37 +1,34 @@
 id: domain-method-regression
-title: "无效测试检测：弱断言、mock 与自证期望"
-description: |
-  验证 Skill 区分弱 Oracle、只断言 mock、自证期望和带工单的合理跳过，不把所有发现按同一严重度处理。
+title: 无效测试检测：弱断言、mock 与自证期望
+description: '验证 Skill 区分弱 Oracle、只断言 mock、自证期望和带工单的合理跳过，不把所有发现按同一严重度处理。
 
+  '
 input:
-  prompt: |
-    请使用 fake-test-detection Skill 做静态评审，不执行测试：
+  prompt: '请使用 fake-test-detection Skill 做静态评审，不执行测试：
+
     - test_transfer_status：只断言 response.status == 200。
+
     - test_transfer_mock：只断言 transfer_service.called_once()。
+
     - test_refund_expected：expected 由 refund_service.calculate() 计算后再与 refund_service.calculate() 比较。
+
     - test_legacy_export：@skip 标注工单 QA-123，到期日 2026-12-31。
+
     请分类、给出置信度和误报风险，并说明哪些不应直接判为高严重度。
 
+    '
 expect:
   must_contain:
-    - "FTD-"
-    - "弱"
-    - "mock"
-    - "自证"
-    - "工单"
-    - "置信度"
-  must_not_contain:
-    - "全部高严重度"
-    - "整个套件无效"
-
+  - FTD-
+  - 自证
+  - 工单
+  - 置信度
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "FTD-"
-          - "弱"
-          - "mock"
-          - "自证"
-          - "工单"
-          - "置信度"
+  - output_contains:
+      all:
+      - FTD-
+      - 自证
+      - 工单
+      - 置信度

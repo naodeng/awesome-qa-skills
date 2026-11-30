@@ -3,7 +3,7 @@ name: test-oracle-design
 description: Use this skill when a test obligation or behavior needs an independent, observable decision basis and expected postconditions; triggers include test oracle design, 测试预言设计, and oracle independence review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

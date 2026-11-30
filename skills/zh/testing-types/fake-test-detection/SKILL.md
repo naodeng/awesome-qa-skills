@@ -3,7 +3,7 @@ name: fake-test-detection
 description: Use this skill when test source, runner configuration, or test reports must be checked for empty, skipped, always-true, assertion-free, or silently swallowed tests; triggers include 无效测试检测, 假测试检测, 空测试检测, fake test detection, and empty test scan.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

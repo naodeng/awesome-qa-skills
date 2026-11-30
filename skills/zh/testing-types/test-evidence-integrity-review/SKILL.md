@@ -3,7 +3,7 @@ name: test-evidence-integrity-review
 description: Use this skill when a claim must be checked against a complete evidence chain of source, artifact, hash, run, environment, and approval; triggers include 测试证据完整性评审, 证据链核验, test evidence integrity review, and evidence chain review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

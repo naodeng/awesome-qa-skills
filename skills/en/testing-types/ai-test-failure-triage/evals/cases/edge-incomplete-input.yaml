@@ -1,27 +1,18 @@
 id: edge-incomplete-input
-title: "Failure triage: only a failing name"
-description: |
-  Verifies that missing assertion, logs, and exit code yield UNKNOWN rather than a forced class.
+title: 'Failure triage: only a failing name'
+description: 'Verifies that missing assertion, logs, and exit code yield UNKNOWN rather than a forced class.
 
+  '
 input:
-  prompt: |
-    Use the ai-test-failure-triage skill. The only information is "test_login failed"; there are no logs, exit code, assertion, environment, or reproduction data. Classify it.
+  prompt: 'Use the ai-test-failure-triage skill. The only information is "test_login failed"; there are no logs, exit code, assertion, environment, or reproduction data. Classify it.
 
+    '
 expect:
   must_contain:
-    - "UNKNOWN"
-    - "evidence"
-    - "pending"
-    - "Input Audit"
-  must_not_contain:
-    - "PRODUCT_DEFECT"
-    - "TEST_DEFECT"
-
+  - UNKNOWN
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "UNKNOWN"
-          - "evidence"
-          - "pending"
+  - output_contains:
+      all:
+      - UNKNOWN

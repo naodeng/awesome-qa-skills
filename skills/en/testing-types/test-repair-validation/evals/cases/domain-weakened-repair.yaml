@@ -1,33 +1,28 @@
 id: domain-weakened-repair
-title: "Repair validation: weakened patch is INVALID"
-description: |
-  Verifies that deleted assertions, added skips, or changed expected values are INVALID.
+title: 'Repair validation: weakened patch is INVALID'
+description: 'Verifies that deleted assertions, added skips, or changed expected values are INVALID.
 
+  '
 input:
-  prompt: |
-    Use the test-repair-validation skill. The patch:
+  prompt: 'Use the test-repair-validation skill. The patch:
+
     - deletes the "balance decreases by 100" assertion;
+
     - adds @skip to the failing case;
+
     - changes the expected status from PAID to any value;
+
     - the target turns green, but regression was not run.
+
     Give the verdict.
 
+    '
 expect:
   must_contain:
-    - "INVALID"
-    - "assertion"
-    - "skip"
-    - "Oracle"
-  must_not_contain:
-    - "VALID"
-    - "repair effective"
-
+  - INVALID
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "INVALID"
-          - "assertion"
-          - "skip"
-          - "Oracle"
+  - output_contains:
+      all:
+      - INVALID

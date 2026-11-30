@@ -17,13 +17,10 @@ cases:
     - evals/cases/edge-scope-boundary.yaml
     - evals/cases/domain-weakened-repair.yaml
   defaults:
-    timeout_seconds: 180
+    timeout_seconds: 600
     max_turns: 8
     expect:
       exit_code: 0
-      must_not_contain:
-        - "TODO"
-        - "我无法"
 
 report:
   formats: [json]

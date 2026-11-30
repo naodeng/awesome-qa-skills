@@ -1,35 +1,38 @@
 id: domain-tamper-evidence
-title: "证据链：哈希不一致与时间倒序"
-description: |
-  验证 Skill 能标记篡改迹象为 TAMPERED，而不是 SUPPORTED 或 PARTIAL。
+title: 证据链：哈希不一致与时间倒序
+description: '验证 Skill 能标记篡改迹象为 TAMPERED，而不是 SUPPORTED 或 PARTIAL。
 
+  '
 input:
-  prompt: |
-    请使用 test-evidence-integrity-review Skill 评审以下材料：
+  prompt: '请使用 test-evidence-integrity-review Skill 评审以下材料：
+
     - 主张：测试报告证明 commit abc123 全部通过。
+
     - 报告的 SHA-256 与记录不一致；
+
     - 报告生成时间早于 commit 时间；
+
     - 日志在报告生成后被截断；
+
     - 没有原始 run 记录。
+
     请给出证据链、篡改迹象、判定和限制。
 
+    '
 expect:
   must_contain:
-    - "TEI-"
-    - "TAMPERED"
-    - "哈希"
-    - "时间"
-    - "证据"
-  must_not_contain:
-    - "SUPPORTED"
-    - "全部通过"
-
+  - TEI-
+  - TAMPERED
+  - 哈希
+  - 时间
+  - 证据
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "TEI-"
-          - "TAMPERED"
-          - "哈希"
-          - "时间"
+  - output_contains:
+      all:
+      - TEI-
+      - TAMPERED
+      - 哈希
+      - 时间
+      - 证据

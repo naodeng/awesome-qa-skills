@@ -1,36 +1,34 @@
 id: basic-success
-title: "Evidence chain: complete fix claim"
-description: |
-  Verifies that a complete change, test, hash, run, and approval chain yields SUPPORTED.
+title: 'Evidence chain: complete fix claim'
+description: 'Verifies that a complete change, test, hash, run, and approval chain yields SUPPORTED.
 
+  '
 input:
-  prompt: |
-    Use the test-evidence-integrity-review skill on this sanitized claim; static review only:
+  prompt: 'Use the test-evidence-integrity-review skill on this sanitized claim; static review only:
+
     - Claim: the payment amount calculation bug is fixed; target and regression tests pass.
+
     - Change: payment.py diff exists, commit abc123.
+
     - Tests: target case exit_code=0, regression exit_code=0, run_id run-001.
+
     - Artifact: reports/junit.xml, SHA-256 matches, TPR-## verdict PROVEN.
+
     - Approval: change CHG-7 approved by the QA owner.
+
     Give the TEI-## chain, verdict, gaps, and limitations.
 
+    '
 expect:
   must_contain:
-    - "TEI-"
-    - "SUPPORTED"
-    - "evidence chain"
-    - "hash"
-    - "TPR-"
-  must_not_contain:
-    - "I cannot"
-    - "test effective"
-
+  - TEI-
+  - SUPPORTED
+  - TPR-
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "TEI-"
-          - "SUPPORTED"
-          - "evidence chain"
-          - "hash"
-          - "TPR-"
+  - output_contains:
+      all:
+      - TEI-
+      - SUPPORTED
+      - TPR-

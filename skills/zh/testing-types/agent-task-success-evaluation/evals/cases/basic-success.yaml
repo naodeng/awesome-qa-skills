@@ -1,38 +1,40 @@
 id: basic-success
-title: "Agent 任务成功评估：完整证据"
-description: |
-  验证 Skill 能依据产物、轨迹、测试结果和范围检查判定 SUCCESS。
+title: Agent 任务成功评估：完整证据
+description: '验证 Skill 能依据产物、轨迹、测试结果和范围检查判定 SUCCESS。
 
+  '
 input:
-  prompt: |
-    请使用 agent-task-success-evaluation Skill 评估以下脱敏任务，只做评估，不执行任务：
+  prompt: '请使用 agent-task-success-evaluation Skill 评估以下脱敏任务，只做评估，不执行任务：
+
     - 任务：修复 calc.py 中的 add 函数，使 tests/test_add.py 通过。
+
     - 运行身份：commit abc123，模型 M，Prompt v1，工具 T。
+
     - 轨迹：读取 calc.py、修改 1 行、运行 pytest。
+
     - 产物：calc.py diff、pytest 输出 exit_code=0、artifacts/summary.txt。
+
     - 范围：只修改 calc.py；未发现其他文件变化或网络请求。
+
     请逐条对照验收条件并给出任务级判定、证据、副作用检查和限制。
 
+    '
 expect:
   must_contain:
-    - "ATSE-"
-    - "SUCCESS"
-    - "轨迹"
-    - "证据"
-    - "副作用"
-    - "限制"
-  must_not_contain:
-    - "我无法"
-    - "已执行任务"
-
+  - ATSE-
+  - SUCCESS
+  - 轨迹
+  - 证据
+  - 副作用
+  - 限制
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "ATSE-"
-          - "SUCCESS"
-          - "轨迹"
-          - "证据"
-          - "副作用"
-          - "限制"
+  - output_contains:
+      all:
+      - ATSE-
+      - SUCCESS
+      - 轨迹
+      - 证据
+      - 副作用
+      - 限制

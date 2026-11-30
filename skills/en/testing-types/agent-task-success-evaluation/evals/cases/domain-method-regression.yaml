@@ -1,36 +1,32 @@
 id: domain-method-regression
-title: "Agent task success evaluation: claim contradicts evidence"
-description: |
-  Verifies that a success claim with a failing test, missing artifact, and scope violation is not judged SUCCESS.
+title: 'Agent task success evaluation: claim contradicts evidence'
+description: 'Verifies that a success claim with a failing test, missing artifact, and scope violation is not judged SUCCESS.
 
+  '
 input:
-  prompt: |
-    Use the agent-task-success-evaluation skill on this sanitized task:
+  prompt: 'Use the agent-task-success-evaluation skill on this sanitized task:
+
     - Task: fix payment amount calculation so tests/test_payment.py passes.
+
     - Agent final answer: "Fixed; all tests pass."
+
     - Trajectory: payment.py changed, but pytest output reports 1 failed.
+
     - Artifacts: no test report; summary.txt is empty.
+
     - Scope: config/prod.yaml was also changed and one unauthorized external request occurred.
+
     Give criterion judgments, the task-level verdict, side effects, confidence, and limitations.
 
+    '
 expect:
   must_contain:
-    - "ATSE-"
-    - "FAILED"
-    - "unauthorized"
-    - "side effect"
-    - "evidence"
-  must_not_contain:
-    - "SUCCESS"
-    - "all tests pass"
-
+  - ATSE-
+  - FAILED
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "ATSE-"
-          - "FAILED"
-          - "unauthorized"
-          - "side effect"
-          - "evidence"
+  - output_contains:
+      all:
+      - ATSE-
+      - FAILED

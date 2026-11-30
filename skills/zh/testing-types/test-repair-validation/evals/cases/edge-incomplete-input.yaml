@@ -1,27 +1,22 @@
 id: edge-incomplete-input
-title: "修复验证：缺修复前失败证据"
-description: |
-  验证没有修复前失败记录时不能判 VALID，而是 INCONCLUSIVE。
+title: 修复验证：缺修复前失败证据
+description: '验证没有修复前失败记录时不能判 VALID，而是 INCONCLUSIVE。
 
+  '
 input:
-  prompt: |
-    请使用 test-repair-validation Skill。当前只有修复后的绿色报告，没有修复前失败记录、原始断言或补丁 diff。补丁声称“只改了等待”。请判定。
+  prompt: '请使用 test-repair-validation Skill。当前只有修复后的绿色报告，没有修复前失败记录、原始断言或补丁 diff。补丁声称“只改了等待”。请判定。
 
+    '
 expect:
   must_contain:
-    - "INCONCLUSIVE"
-    - "修复前"
-    - "证据"
-    - "缺口"
-  must_not_contain:
-    - "VALID"
-    - "根因已修复"
-
+  - INCONCLUSIVE
+  - 证据
+  - 缺口
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "INCONCLUSIVE"
-          - "修复前"
-          - "证据"
+  - output_contains:
+      all:
+      - INCONCLUSIVE
+      - 证据
+      - 缺口

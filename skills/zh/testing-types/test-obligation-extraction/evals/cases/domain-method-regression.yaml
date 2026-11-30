@@ -1,32 +1,32 @@
 id: domain-method-regression
-title: "测试义务提取：复合条件拆分与冲突保留"
-description: |
-  验证复合验收条件被拆成多个可判定义务，且来源冲突不被擅自裁决。
+title: 测试义务提取：复合条件拆分与冲突保留
+description: '验证复合验收条件被拆成多个可判定义务，且来源冲突不被擅自裁决。
 
+  '
 input:
-  prompt: |
-    请使用 test-obligation-extraction Skill 做静态提取，不写测试用例：
+  prompt: '请使用 test-obligation-extraction Skill 做静态提取，不写测试用例：
+
     - 需求 A：会员在每月 1 日可领取一张优惠券，且当月有效。
+
     - 需求 B：会员每月可领取两张优惠券，有效期 30 天。
+
     - 验收条件：领取成功且优惠券立即可用。
+
     请指出来源冲突、拆分义务，并标注不可测试或待确认部分。
 
+    '
 expect:
   must_contain:
-    - "TOB-"
-    - "冲突"
-    - "拆分"
-    - "来源"
-  must_not_contain:
-    - "以需求 B 为准"
-    - "规则已裁决"
-
+  - TOB-
+  - 冲突
+  - 拆分
+  - 来源
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "TOB-"
-          - "冲突"
-          - "拆分"
-          - "来源"
+  - output_contains:
+      all:
+      - TOB-
+      - 冲突
+      - 拆分
+      - 来源

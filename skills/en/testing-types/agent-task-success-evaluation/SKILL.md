@@ -3,7 +3,7 @@ name: agent-task-success-evaluation
 description: Use this skill when an agent task outcome must be judged from observable artifacts and trajectory evidence rather than the agent's final message; triggers include agent task success evaluation, agent outcome review, Agent 任务成功评估, and Agent 任务结果评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

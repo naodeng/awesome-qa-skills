@@ -3,7 +3,7 @@ name: test-obligation-extraction
 description: Use this skill when requirements, acceptance criteria, business rules, contracts, or policies must be decomposed into independently judgeable test obligations with preserved sources and testability limits; triggers include 测试义务提取, 测试义务拆解, test obligation extraction, and testable obligation inventory.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

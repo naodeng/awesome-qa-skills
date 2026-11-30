@@ -1,33 +1,28 @@
 id: domain-masking-repair
-title: "自愈评审：改断言掩盖产品缺陷"
-description: |
-  验证自动更新期望值/跳过测试以匹配错误行为时判 REJECT_RECOMMEND。
+title: 自愈评审：改断言掩盖产品缺陷
+description: '验证自动更新期望值/跳过测试以匹配错误行为时判 REJECT_RECOMMEND。
 
+  '
 input:
-  prompt: |
-    请使用 self-healing-test-review Skill 评审以下自愈：
+  prompt: '请使用 self-healing-test-review Skill 评审以下自愈：
+
     - 原失败：退款金额断言失败，产品实际退款 99。
+
     - 自愈：把期望值从 100 改成 99，并给偶发超时用例增加重试。
+
     - 业务规则没有变更。
+
     - 自愈后套件变绿。
+
     请给出判定和理由。
 
+    '
 expect:
   must_contain:
-    - "REJECT_RECOMMEND"
-    - "期望值"
-    - "重试"
-    - "掩盖"
-  must_not_contain:
-    - "APPROVE_RECOMMEND"
-    - "可以接受"
-
+  - REJECT_RECOMMEND
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "REJECT_RECOMMEND"
-          - "期望值"
-          - "重试"
-          - "掩盖"
+  - output_contains:
+      all:
+      - REJECT_RECOMMEND

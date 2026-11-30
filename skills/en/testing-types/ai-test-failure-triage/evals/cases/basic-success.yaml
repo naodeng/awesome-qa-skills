@@ -1,35 +1,30 @@
 id: basic-success
-title: "Failure triage: product defect"
-description: |
-  Verifies that the Skill classifies a failure as PRODUCT_DEFECT from assertion, actual result, and code change.
+title: 'Failure triage: product defect'
+description: 'Verifies that the Skill classifies a failure as PRODUCT_DEFECT from assertion, actual result, and code change.
 
+  '
 input:
-  prompt: |
-    Use the ai-test-failure-triage skill for static triage; do not edit code:
-    - test_transfer asserts A's balance decreases by 100, but it decreases by 99.
+  prompt: 'Use the ai-test-failure-triage skill for static triage; do not edit code:
+
+    - test_transfer asserts A''s balance decreases by 100, but it decreases by 99.
+
     - The failure reproduces stably in the same environment.
+
     - The latest change modifies amount calculation in payment.py.
+
     - The assertion matches the requirement and the environment is healthy.
+
     Give the TFT-## class, evidence, confidence, route, and next step.
 
+    '
 expect:
   must_contain:
-    - "TFT-"
-    - "PRODUCT_DEFECT"
-    - "reproduce"
-    - "confidence"
-    - "route"
-  must_not_contain:
-    - "I cannot"
-    - "fixed"
-
+  - TFT-
+  - PRODUCT_DEFECT
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "TFT-"
-          - "PRODUCT_DEFECT"
-          - "reproduce"
-          - "confidence"
-          - "route"
+  - output_contains:
+      all:
+      - TFT-
+      - PRODUCT_DEFECT

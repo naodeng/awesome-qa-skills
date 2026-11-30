@@ -3,7 +3,7 @@ name: test-execution-evidence-collection
 description: Use this skill when a test run must produce traceable evidence such as commands, exit codes, logs, artifacts, hashes, environment, and run identity; triggers include 测试执行证据采集, 执行证据清单, test execution evidence collection, and evidence manifest.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

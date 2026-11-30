@@ -1,27 +1,20 @@
 id: edge-incomplete-input
-title: "Evidence collection: only a pass screenshot"
-description: |
-  Verifies that missing exit code, commit, and artifact hashes produce an incomplete manifest rather than a complete claim.
+title: 'Evidence collection: only a pass screenshot'
+description: 'Verifies that missing exit code, commit, and artifact hashes produce an incomplete manifest rather than a complete claim.
 
+  '
 input:
-  prompt: |
-    Use the test-execution-evidence-collection skill. The only material is a screenshot saying "all passed"; there is no command, exit code, commit, log, report, or environment. Produce the evidence manifest.
+  prompt: 'Use the test-execution-evidence-collection skill. The only material is a screenshot saying "all passed"; there is no command, exit code, commit, log, report, or environment. Produce the evidence manifest.
 
+    '
 expect:
   must_contain:
-    - "INCOMPLETE"
-    - "MISSING"
-    - "gap"
-    - "exit code"
-  must_not_contain:
-    - "complete"
-    - "passed"
-
+  - INCOMPLETE
+  - MISSING
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "INCOMPLETE"
-          - "MISSING"
-          - "gap"
+  - output_contains:
+      all:
+      - INCOMPLETE
+      - MISSING

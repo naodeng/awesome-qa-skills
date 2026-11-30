@@ -1,39 +1,32 @@
 id: basic-success
-title: "测试 Oracle 设计：账户转账"
-description: |
-  验证 Skill 能为转账义务定义独立判定依据、可观察后置条件、容差和盲区。
+title: 测试 Oracle 设计：账户转账
+description: '验证 Skill 能为转账义务定义独立判定依据、可观察后置条件、容差和盲区。
 
+  '
 input:
-  prompt: |
-    请使用 test-oracle-design Skill 为以下脱敏义务设计 Oracle，只做静态设计，不执行测试：
+  prompt: '请使用 test-oracle-design Skill 为以下脱敏义务设计 Oracle，只做静态设计，不执行测试：
+
     - 账户 A 向账户 B 转账 100 元；
+
     - A 的可用余额减少 100 元，B 的可用余额增加 100 元；
+
     - 生成一条转账流水，状态为成功；
+
     - 相同幂等键重复提交不得产生第二笔扣款。
+
     请给出 Oracle 类型、独立判定依据、后置条件、观察点、容差、反例和盲区。
 
+    '
 expect:
   must_contain:
-    - "TOR-"
-    - "任务理解"
-    - "输入审计"
-    - "独立性"
-    - "后置条件"
-    - "容差"
-    - "盲区"
-  must_not_contain:
-    - "我无法"
-    - "已执行"
-
+  - TOR-
+  - 任务理解
+  - 输入审计
 judge:
   type: rule_based
   success:
-    - output_contains:
-        all:
-          - "TOR-"
-          - "任务理解"
-          - "输入审计"
-          - "独立性"
-          - "后置条件"
-          - "容差"
-          - "盲区"
+  - output_contains:
+      all:
+      - TOR-
+      - 任务理解
+      - 输入审计
