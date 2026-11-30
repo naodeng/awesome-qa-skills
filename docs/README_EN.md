@@ -43,6 +43,7 @@ Browse project documentation by task and topic. New users can start with the roo
 - [Project reviews](./reviews/): dated audits and research reports.
 - [v3.9-RC candidate reconciliation (2026-11-30)](./reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md): six-dimension evidence reconciliation of 341 review candidates against the current 176 logical Skills; approves no candidate.
 - [v3.9-RC first batch semantic review and implementation (2026-11-30)](./reviews/2026-11-30-v3.9-rc-first-batch_EN.md): six-dimension review and bilingual delivery for QA-003/004, plus review decisions for four more candidates.
+- [v3.9-RC batch 2: fake test detection (2026-11-30)](./reviews/2026-11-30-v3.9-rc-batch-2_EN.md): bilingual QA-013 implementation, `FTD-##` contract, and false-positive boundaries.
 - [GitHub landscape and QA Skills iteration research (2026-10-25)](./reviews/2026-10-25-github-qa-skills-iteration-research_EN.md): adjacent-project comparison, README/Topics review, and prioritized roadmap.
 - [AI Native QA opportunities (2026-10-16)](./reviews/2026-10-16-ai-native-qa-development-landscape_EN.md): a historical snapshot of workflow-loop design and project extension directions.
 - [Generated documents](./generated/): created from source-of-truth files by scripts; do not edit generated files directly.

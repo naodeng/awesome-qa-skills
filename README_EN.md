@@ -23,12 +23,12 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **178 Skills**, for **356 Skill directories** across Chinese and English:
+Each language has **179 Skills**, for **358 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 157 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 158 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **178** Skills: 15 workflows, 157 testing types, and 6 Skill Engineering packages; **356** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **179** Skills: 15 workflows, 158 testing types, and 6 Skill Engineering packages; **358** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -193,6 +193,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Metamorphic Testing <!-- data-skill:metamorphic-testing --> | [`metamorphic-testing`](skills/en/testing-types/metamorphic-testing/) | Use input transformations and relation assertions when a reliable oracle is missing. |
 | Test Obligation Extraction <!-- data-skill:test-obligation-extraction --> | [`test-obligation-extraction`](skills/en/testing-types/test-obligation-extraction/) | Decompose requirements, acceptance criteria, and business rules into traceable, independently judgeable obligations. |
 | Test Oracle Design <!-- data-skill:test-oracle-design --> | [`test-oracle-design`](skills/en/testing-types/test-oracle-design/) | Define independent decision bases, observable postconditions, counterexamples, and blind spots for obligations. |
+| Fake Test Detection <!-- data-skill:fake-test-detection --> | [`fake-test-detection`](skills/en/testing-types/fake-test-detection/) | Statically detect empty, skipped, always-true, swallowed, and mock-only tests with locatable evidence. |
 
 ##### Test Execution and Analysis
 

@@ -7300,6 +7300,47 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "fake-test-detection",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/fake-test-detection",
+      "en_path": "skills/en/testing-types/fake-test-detection",
+      "virtual_domain": "D04",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: static fake-test findings feed test-code-review, ai-generated-test-review, and test-effectiveness-analysis; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/fake-test-detection/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
+      },
+      "sdlc_stage": "test-design-and-preparation",
+      "roles": [
+        "QA",
+        "Engineering"
+      ],
+      "inputs": "skills/zh/testing-types/fake-test-detection/prompts/fake-test-detection.md#输入; skills/en/testing-types/fake-test-detection/prompts/fake-test-detection.md#Input",
+      "outputs": "skills/zh/testing-types/fake-test-detection/prompts/fake-test-detection.md#FTD-## 发现合同; skills/en/testing-types/fake-test-detection/prompts/fake-test-detection.md#FTD-## Finding Contract",
+      "workflow": "v3.9-RC batch 2; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/fake-test-detection/SKILL.md",
+        "skills/zh/testing-types/fake-test-detection/prompts/fake-test-detection.md",
+        "skills/zh/testing-types/fake-test-detection/evals/eval.yaml",
+        "skills/zh/testing-types/fake-test-detection/agents/openai.yaml",
+        "skills/en/testing-types/fake-test-detection/SKILL.md",
+        "skills/en/testing-types/fake-test-detection/prompts/fake-test-detection.md",
+        "skills/en/testing-types/fake-test-detection/evals/eval.yaml",
+        "skills/en/testing-types/fake-test-detection/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -12943,6 +12984,39 @@
         "skills/en/testing-types/test-oracle-design/prompts/test-oracle-design.md"
       ],
       "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-004 (P0); approved for the explore first batch on 2026-11-30."
+    },
+    {
+      "slug": "fake-test-detection",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "fake-test-detection",
+      "scope": "Detect empty, skipped, always-true, assertion-free, swallowed, mock-only, self-referential, and retry-masked tests from test source, runner configuration, and reports; report FTD-## findings with location, confidence, false-positive risk, and post-fix validation.",
+      "non_goals": "No test execution, source edits, CI changes, deletion or re-enabling of tests, whole-suite quality claims, risk acceptance, or release approval.",
+      "evidence": {
+        "name": "No bilingual package or registry alias matched the candidate at the 2026-11-30 M0 reconciliation; the new package and SKILL.md frontmatter use fake-test-detection.",
+        "purpose": "The bilingual Prompt detects false-green test patterns with locatable evidence instead of a generic test-code review checklist.",
+        "inputs": "The Prompt Input and Input Audit sections define test source, framework configuration, run reports, coverage, and known exceptions, with unreadable and missing material recorded as UNKNOWN.",
+        "outputs": "The Prompt FTD-## Finding Contract records location, test ID, pattern class, evidence excerpt, detection mode, false-green likelihood, confidence, false-positive risk, severity, remediation, and post-fix validation.",
+        "decision_logic": "Rank findings by false-green likelihood times missed risk; separate static, configuration, and run evidence; review legitimate skips, property tests, snapshots, platform conditions, and generated code before assigning severity.",
+        "workflow_role": "Static evidence-integrity review before test-code review or effectiveness analysis; optional navigation only, with no execution or release decision."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-code-review",
+          "ai-generated-test-review",
+          "test-effectiveness-analysis"
+        ],
+        "difference": "Existing Skills review general test quality, AI-generated tests, or measured effectiveness; none provides a source-locatable pattern detector for empty, skipped, always-true, swallowed, mock-only, self-referential, or retry-masked tests."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model on multi-language fixtures and measure precision and false-positive handling; keep NOT_RUN and NOT_SCORED until that evidence exists.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/fake-test-detection/SKILL.md",
+        "skills/en/testing-types/fake-test-detection/SKILL.md",
+        "skills/zh/testing-types/fake-test-detection/prompts/fake-test-detection.md",
+        "skills/en/testing-types/fake-test-detection/prompts/fake-test-detection.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-013 (P0); approved for the explore batch 2 on 2026-11-30."
     }
   ],
   "project_reviews": [

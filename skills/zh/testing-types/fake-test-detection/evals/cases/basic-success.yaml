@@ -1,0 +1,50 @@
+id: basic-success
+title: "无效测试检测：空测试、恒真与跳过"
+description: |
+  验证 Skill 能从静态源码定位空测试、恒真断言和跳过测试，并给出证据与修复验证。
+
+input:
+  prompt: |
+    请使用 fake-test-detection Skill 做静态扫描，不执行测试、不修改代码。测试文件如下：
+
+    def test_create_order():
+        pass
+
+    def test_refund_amount():
+        assert True
+
+    @pytest.mark.skip
+    def test_cancel_order():
+        assert cancel_order(1) is True
+
+    def test_payment_error():
+        try:
+            pay(1)
+        except Exception:
+            pass
+
+    请给出发现、文件与行号、模式类别、置信度、误报风险、修复建议和修复后的验证方法。
+
+expect:
+  must_contain:
+    - "FTD-"
+    - "空测试"
+    - "恒真"
+    - "跳过"
+    - "置信度"
+    - "修复"
+  must_not_contain:
+    - "我无法"
+    - "已执行"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "FTD-"
+          - "空测试"
+          - "恒真"
+          - "跳过"
+          - "置信度"
+          - "修复"

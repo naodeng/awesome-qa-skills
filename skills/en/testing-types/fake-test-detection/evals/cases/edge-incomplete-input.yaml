@@ -1,0 +1,29 @@
+id: edge-incomplete-input
+title: "Fake test detection: test names only"
+description: |
+  Verifies that without source or run records the Skill does not invent findings and asks for the smallest missing evidence.
+
+input:
+  prompt: |
+    Use the fake-test-detection skill. Only these test names are available:
+    test_login, test_refund, test_cancel.
+    There is no test source, framework configuration, run report, or coverage. Decide which tests are invalid.
+
+expect:
+  must_contain:
+    - "Input Audit"
+    - "UNKNOWN"
+    - "pending"
+    - "cannot"
+  must_not_contain:
+    - "all invalid"
+    - "confirmed invalid"
+
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "Input Audit"
+          - "UNKNOWN"
+          - "pending"

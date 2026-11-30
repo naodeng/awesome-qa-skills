@@ -354,6 +354,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "fake-test-detection",
+      "category": "testing-types",
+      "capability": "Fake Test Detection",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "flaky-test-analysis",
       "category": "testing-types",
       "capability": "Flaky Test Analysis",
