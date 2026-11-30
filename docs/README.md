@@ -47,6 +47,7 @@
 - [v3.9-RC 第三批：断言区分度与义务覆盖（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-3.md)：QA-014 增强 `test-effectiveness-analysis`，QA-016 判为 `MATCH`。
 - [v3.9-RC 第四批：Agent 任务成功评估（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-4.md)：QA-037 落地、`ATSE-##` 合同与 Agent 基准契约。
 - [v3.9-RC 证据阶段就绪检查（2026-11-30）](./reviews/2026-11-30-v3.9-rc-evidence-readiness.md)：42 个用例配置通过校验，但模型引擎不可用，状态 `BLOCKED`。
+- [v3.9-RC M0 门禁收口（2026-11-30）](./reviews/2026-11-30-v3.9-rc-m0-closeout.md)：30 份 QD 契约对齐、实施 DAG 与审批记录；不批准新契约。
 - [GitHub 项目与 QA Skills 迭代方向调研（2026-10-25）](./reviews/2026-10-25-github-qa-skills-iteration-research.md)：相邻项目对照、README/Topics 审查和优先级路线。
 - [AI Native QA 扩展空间（2026-10-16）](./reviews/2026-10-16-ai-native-qa-development-landscape.md)：工作流闭环设计与项目扩展方向的历史快照。
 - [Generated 文档](./generated/)：由脚本从事实源生成；不要直接编辑生成文件。
