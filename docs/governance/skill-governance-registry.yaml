@@ -63,8 +63,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -103,8 +103,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -143,8 +143,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -183,8 +183,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -223,8 +223,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -263,8 +263,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -303,8 +303,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -343,8 +343,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -383,8 +383,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -423,8 +423,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -463,8 +463,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -503,8 +503,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -543,8 +543,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -583,8 +583,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -623,8 +623,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -663,8 +663,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -703,8 +703,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -743,8 +743,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -783,8 +783,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -823,8 +823,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -863,8 +863,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -903,8 +903,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -943,8 +943,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -983,8 +983,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1023,8 +1023,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1063,8 +1063,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1103,8 +1103,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "production-operations",
       "roles": [
@@ -1143,8 +1143,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "development-and-ci",
       "roles": [
@@ -1183,8 +1183,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1223,8 +1223,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "production-operations",
       "roles": [
@@ -1263,8 +1263,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -1303,8 +1303,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1343,8 +1343,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -1383,8 +1383,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -1423,8 +1423,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -1463,8 +1463,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1503,8 +1503,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "production-operations",
       "roles": [
@@ -1543,8 +1543,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1583,8 +1583,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -1623,8 +1623,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -1663,8 +1663,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -1703,8 +1703,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1743,8 +1743,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1783,8 +1783,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1823,8 +1823,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -1863,8 +1863,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -1903,8 +1903,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "development-and-ci",
       "roles": [
@@ -1943,8 +1943,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "production-operations",
       "roles": [
@@ -1983,8 +1983,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "production-operations",
       "roles": [
@@ -2023,8 +2023,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -2063,8 +2063,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -2103,8 +2103,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -2143,8 +2143,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -2183,8 +2183,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -2223,8 +2223,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -2263,8 +2263,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2303,8 +2303,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2343,8 +2343,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -2383,8 +2383,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2423,8 +2423,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2463,8 +2463,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2503,8 +2503,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2635,8 +2635,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -2675,8 +2675,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2715,8 +2715,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2755,8 +2755,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Bilingual rule-based Eval cases are configured; no real model or controlled target has been run."
       },
       "sdlc_stage": "UNASSESSED: no single workflow stage is assigned by reviewed source material",
       "roles": [
@@ -2801,8 +2801,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2841,8 +2841,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2881,8 +2881,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -2921,8 +2921,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -2961,8 +2961,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3001,8 +3001,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3041,8 +3041,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3081,8 +3081,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3121,8 +3121,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3161,8 +3161,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3201,8 +3201,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3241,8 +3241,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3281,8 +3281,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3321,8 +3321,8 @@
         "reason": "No reviewable nine-dimension Quality Score evidence is recorded; Phase 0 does not run a quality evaluation."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval structure is recorded by evidence paths; no model, external target, or Eval execution result was run in Phase 0."
       },
       "sdlc_stage": "UNASSESSED: no single SDLC stage is assigned by reviewed source material",
       "roles": [
@@ -3361,8 +3361,8 @@
         "reason": "The v1.5.1 package has structural and Eval-contract evidence; no Quality Score or semantic effectiveness score has been run."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "skill-up validation is structural; real model replay and semantic judge calibration remain NOT_RUN."
       },
       "sdlc_stage": "UNASSESSED: horizontal Skill Engineering governance does not map to one product SDLC stage",
       "roles": [
@@ -3410,8 +3410,8 @@
         "reason": "The v1.5.1 package has structural and Eval-contract evidence; no Quality Score or semantic effectiveness score has been run."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "skill-up validation is structural; real model replay and runtime package effectiveness remain NOT_RUN."
       },
       "sdlc_stage": "UNASSESSED: horizontal Skill Engineering governance does not map to one product SDLC stage",
       "roles": [
@@ -3459,8 +3459,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; Phase 1 static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -3502,8 +3502,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; Phase 1 static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -3544,8 +3544,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; Phase 1 static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -3586,8 +3586,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; Phase 1 static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -3629,8 +3629,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -3672,8 +3672,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "design",
       "roles": [
@@ -3714,8 +3714,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "design",
       "roles": [
@@ -3756,8 +3756,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "design",
       "roles": [
@@ -3798,8 +3798,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "design",
       "roles": [
@@ -3840,8 +3840,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "design",
       "roles": [
@@ -3882,8 +3882,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "test-planning",
       "roles": [
@@ -3924,8 +3924,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; Phase 1 static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no Claude login."
       },
       "sdlc_stage": "requirements",
       "roles": [
@@ -3966,8 +3966,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no usable Claude login."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4008,8 +4008,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no usable Claude login."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4050,8 +4050,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no usable Claude login."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4091,8 +4091,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no usable Claude login."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4132,8 +4132,8 @@
         "reason": "No model or quality-scoring evidence has been run for the v1.1 implementation; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval YAML validation and dry-run are structural checks; real model execution is not run because the current environment has no usable Claude login."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4174,8 +4174,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4215,8 +4215,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4256,8 +4256,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4297,8 +4297,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4338,8 +4338,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4379,8 +4379,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4420,8 +4420,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4461,8 +4461,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4502,8 +4502,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4543,8 +4543,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4584,8 +4584,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4625,8 +4625,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4666,8 +4666,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4707,8 +4707,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4748,8 +4748,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4789,8 +4789,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4830,8 +4830,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4871,8 +4871,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4912,8 +4912,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4953,8 +4953,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -4994,8 +4994,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5035,8 +5035,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5076,8 +5076,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5117,8 +5117,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5158,8 +5158,8 @@
         "reason": "No model-backed quality score has been run; static package checks do not produce a score."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval configuration and local structure checks do not run a real model or external target."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5199,8 +5199,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5240,8 +5240,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5281,8 +5281,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5322,8 +5322,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5363,8 +5363,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5404,8 +5404,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5445,8 +5445,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5486,8 +5486,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5527,8 +5527,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5568,8 +5568,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5609,8 +5609,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5650,8 +5650,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5691,8 +5691,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5732,8 +5732,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5773,8 +5773,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5814,8 +5814,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5855,8 +5855,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5896,8 +5896,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5937,8 +5937,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -5978,8 +5978,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6019,8 +6019,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6060,8 +6060,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6102,7 +6102,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: zh 5/5; en 4/5 in the full run and the remaining case passed on a focused rerun after token stabilization; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6142,8 +6142,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6183,8 +6183,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6268,8 +6268,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6309,8 +6309,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6350,8 +6350,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6391,8 +6391,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6432,8 +6432,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6473,8 +6473,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6514,8 +6514,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6555,8 +6555,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6596,8 +6596,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6637,8 +6637,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6678,8 +6678,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6719,8 +6719,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6760,8 +6760,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6801,8 +6801,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6842,8 +6842,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -6883,8 +6883,8 @@
         "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval files and local checks exist, but no real model or external target execution was run."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7072,8 +7072,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
       },
       "sdlc_stage": "release-and-production",
       "roles": [
@@ -7113,8 +7113,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
       },
       "sdlc_stage": "development-and-continuous-integration",
       "roles": [
@@ -7154,8 +7154,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
       },
       "sdlc_stage": "protocol-and-agent-testing",
       "roles": [
@@ -7195,8 +7195,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
       },
       "sdlc_stage": "skill-supply-chain-review",
       "roles": [
@@ -7237,8 +7237,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model and external-target evaluation has not been run."
       },
       "sdlc_stage": "structured-output-and-schema-testing",
       "roles": [
@@ -7279,7 +7279,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 8/8 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7320,7 +7320,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 8/8 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7361,7 +7361,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 8/8 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7402,7 +7402,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 8/8 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7443,7 +7443,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 6/6 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7484,7 +7484,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 6/6 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7525,7 +7525,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 8/8 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7566,7 +7566,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 6/6 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7607,7 +7607,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 6/6 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7648,7 +7648,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 8/8 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7689,7 +7689,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-11-30: 8/8 cases PASS via Claude Code 2.1.326 + DeepSeek deepseek-flash[1m]; single run, revised eval cases, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7730,7 +7730,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3; en 2/3 in the full run and the remaining case passed on a focused rerun after enriching the fixture; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7771,7 +7771,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 4/4 and en 4/4 after token/case stabilization; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7812,7 +7812,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7853,7 +7853,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7894,7 +7894,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7935,7 +7935,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7976,7 +7976,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -8017,7 +8017,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8058,7 +8058,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8099,7 +8099,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8140,7 +8140,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8181,7 +8181,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8222,7 +8222,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8263,7 +8263,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8304,7 +8304,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8345,7 +8345,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8386,7 +8386,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8427,7 +8427,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8468,7 +8468,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8509,7 +8509,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8550,7 +8550,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8591,7 +8591,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -8632,7 +8632,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -8673,7 +8673,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8714,7 +8714,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8755,7 +8755,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8796,7 +8796,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8837,7 +8837,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8878,7 +8878,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -8919,7 +8919,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -8960,7 +8960,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9001,7 +9001,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9042,7 +9042,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9083,7 +9083,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9124,7 +9124,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9165,7 +9165,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9206,7 +9206,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9247,7 +9247,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9288,7 +9288,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9329,7 +9329,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9370,7 +9370,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -9411,7 +9411,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -9452,7 +9452,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9493,7 +9493,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -9534,7 +9534,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9575,7 +9575,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -9616,7 +9616,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -9657,7 +9657,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -9698,7 +9698,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9739,7 +9739,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9780,7 +9780,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9821,7 +9821,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9862,7 +9862,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9903,7 +9903,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9944,7 +9944,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -9985,7 +9985,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10026,7 +10026,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10067,7 +10067,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10108,7 +10108,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10149,7 +10149,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10190,7 +10190,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10231,7 +10231,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10272,7 +10272,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10313,7 +10313,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10354,7 +10354,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -10395,7 +10395,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "evaluation-engineering",
       "roles": [
@@ -10436,7 +10436,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10477,7 +10477,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10518,7 +10518,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10559,7 +10559,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10600,7 +10600,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (some cases passed on focused reruns after token/fixture stabilization); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10641,7 +10641,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10680,7 +10680,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10719,7 +10719,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10758,7 +10758,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10797,7 +10797,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10836,7 +10836,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10875,7 +10875,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10914,7 +10914,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10953,7 +10953,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10992,7 +10992,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11031,7 +11031,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11070,7 +11070,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11109,7 +11109,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11148,7 +11148,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11187,7 +11187,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11226,7 +11226,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
+        "reason": "skill-up run 2026-12-01; per-language target and case counts are recorded in docs/governance/data/v39-eval-readiness.json. Single run, rule-based judge; quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
