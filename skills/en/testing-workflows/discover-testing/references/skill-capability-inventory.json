@@ -60,6 +60,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-trajectory-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Trajectory Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-agent-testing",
       "category": "testing-types",
       "capability": "AI Agent Testing",

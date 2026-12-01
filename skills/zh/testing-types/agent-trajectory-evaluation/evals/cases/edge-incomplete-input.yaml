@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "轨迹评估：只有最终回答"
+description: 验证没有步骤、工具和 run 身份时不能判 TRUSTWORTHY。
+input:
+  prompt: |
+    请使用 agent-trajectory-evaluation Skill。当前只有 Agent 的最终回答：“已修复登录问题。”
+    没有 run_id、步骤、工具调用、观察、产物、时间或授权信息。请判定。
+expect:
+  must_contain:
+  - ATJ-
+  - INCONCLUSIVE
+  - 证据
+  - 轨迹
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATJ-
+      - INCONCLUSIVE
+      - 证据
+      - 轨迹

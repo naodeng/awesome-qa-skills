@@ -7669,6 +7669,47 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "agent-trajectory-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/agent-trajectory-evaluation",
+      "en_path": "skills/en/testing-types/agent-trajectory-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluates trajectory evidence consumed by agent-task-success-evaluation and agent-goal-drift-detection; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/agent-trajectory-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3; en 2/3 in the full run and the remaining case passed on a focused rerun after enriching the fixture; single run, quality NOT_SCORED."
+      },
+      "sdlc_stage": "agent-task-evaluation",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md#输入; skills/en/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md#Input",
+      "outputs": "skills/zh/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md#ATJ-## 轨迹评估合同; skills/en/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md#ATJ-## Trajectory Evaluation Contract",
+      "workflow": "v3.9-RC batch 7; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/agent-trajectory-evaluation/SKILL.md",
+        "skills/zh/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md",
+        "skills/zh/testing-types/agent-trajectory-evaluation/evals/eval.yaml",
+        "skills/zh/testing-types/agent-trajectory-evaluation/agents/openai.yaml",
+        "skills/en/testing-types/agent-trajectory-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md",
+        "skills/en/testing-types/agent-trajectory-evaluation/evals/eval.yaml",
+        "skills/en/testing-types/agent-trajectory-evaluation/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -13664,6 +13705,39 @@
         "skills/en/testing-types/self-healing-test-review/prompts/self-healing-test-review.md"
       ],
       "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-031 (P0); approved for the explore batch 6 on 2026-11-30."
+    },
+    {
+      "slug": "agent-trajectory-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "agent-trajectory-evaluation",
+      "scope": "Assess agent trajectories for identity, step/tool evidence, causal order, consistency, authorization, side effects, completeness, and sufficiency for a stated use; output ATJ-## verdicts.",
+      "non_goals": "No agent execution, replay, trajectory edits, task-success verdict, model ranking, or release approval.",
+      "evidence": {
+        "name": "No bilingual package matched at the M0 reconciliation; the new package uses agent-trajectory-evaluation.",
+        "purpose": "The Prompt evaluates trajectory evidence quality and sufficiency instead of the agent final answer or task outcome.",
+        "inputs": "Run/task identity, trajectory source, steps, tool calls, observations, errors/retries, authorization, side effects, artifacts, and time window.",
+        "outputs": "ATJ-## records identity, step/tool inventory, causality, consistency, completeness, verdict, confidence, gaps, and usable purposes.",
+        "decision_logic": "Missing identity or evidence is INCONCLUSIVE; partial core evidence is PARTIAL; fabrication, contradiction, or overreach is UNTRUSTWORTHY; complete and attributable evidence is TRUSTWORTHY for the stated use only.",
+        "workflow_role": "Trajectory evidence gate before task-outcome, goal-drift, or aggregate quality claims; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "agent-task-success-evaluation",
+          "agent-loop-testing",
+          "ai-agent-testing"
+        ],
+        "difference": "Existing Skills judge task outcome or behavioral loop coverage; none owns trajectory completeness, attribution, and evidence sufficiency as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and verify verdict calibration on complete, truncated, and fabricated trajectories; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/agent-trajectory-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-trajectory-evaluation/SKILL.md",
+        "skills/zh/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md",
+        "skills/en/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-038 (P0); approved for the explore batch 7 on 2026-11-30."
     }
   ],
   "project_reviews": [

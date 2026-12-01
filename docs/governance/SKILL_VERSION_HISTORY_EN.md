@@ -21,12 +21,13 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `ai-test-repair` | `1.0.0` / `1.0.0` | Adds minimal test-side repair proposals that preserve the oracle with `ATR-##`. |
 | `test-repair-validation` | `1.0.0` / `1.0.0` | Adds repair causality, oracle-preservation, regression, and negative-control validation with `TRV-##`. |
 | `self-healing-test-review` | `1.0.0` / `1.0.0` | Adds self-healing scope, masking, rollback, and approval review with `SHR-##`. |
+| `agent-trajectory-evaluation` | `1.0.0` / `1.0.0` | Adds trajectory completeness, causal order, tool evidence, attribution, and sufficiency evaluation with `ATJ-##`. |
 
 ### Updated Skills
 
 | Skill | Version (zh/en) | Change summary |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.4.6` / `1.4.1` → `1.4.6` | Refreshes the capability snapshot to 187 canonical IDs as of 2026-11-30 and adds the evidence-integrity and repair-safety Skills. |
+| `discover-testing` | `1.4.1` → `1.4.7` / `1.4.1` → `1.4.7` | Refreshes the capability snapshot to 188 canonical IDs as of 2026-11-30 and adds agent trajectory evaluation. |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |

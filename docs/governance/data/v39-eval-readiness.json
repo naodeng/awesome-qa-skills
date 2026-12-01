@@ -329,14 +329,42 @@
       "total": 4,
       "run": ".skill-up-workspaces/self-healing-test-review/runs/20261130T092140Z-92021-1444",
       "run_end": "2026-11-30T17:24:02.741854+08:00"
+    },
+    {
+      "skill": "agent-trajectory-evaluation",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/agent-trajectory-evaluation/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-trajectory-evaluation/runs/20261201T013018Z-84006-6179",
+      "run_end": "2026-12-01T01:33:00+08:00",
+      "note": ""
+    },
+    {
+      "skill": "agent-trajectory-evaluation",
+      "language": "en",
+      "eval": "skills/en/testing-types/agent-trajectory-evaluation/evals/eval.yaml",
+      "cases": 3,
+      "validate": "PASS",
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-trajectory-evaluation/runs/20261201T013018Z-84007-23017",
+      "run_end": "2026-12-01T01:33:00+08:00",
+      "note": "Full run 2/3; basic-success passed on a focused rerun after enriching the case."
     }
   ],
   "totals": {
-    "targets": 24,
-    "cases": 90,
-    "validated": 24,
-    "executed": 90,
-    "passed": 90,
+    "targets": 26,
+    "cases": 96,
+    "validated": 26,
+    "executed": 96,
+    "passed": 96,
     "failed": 0,
     "errors": 0
   },
@@ -354,6 +382,7 @@
     "keep quality_score NOT_SCORED until a separate nine-dimension review exists"
   ],
   "limitations": [
+    "agent-trajectory-evaluation English: full run 2/3, basic-success passed on a focused rerun after the case supplied a complete trajectory fixture.",
     "One target (test-effectiveness-analysis English) needed a focused rerun for one case after model output variation; all 90 case runs have a PASS result, but not all in one single full-target run.",
     "Single run per case; no repeat/stability sampling.",
     "Eval expectations were revised for known false positives (substring judge on negated verdicts, case sensitivity, missing context) before this pass; results are valid for the revised cases, not the pre-revision strict versions.",
