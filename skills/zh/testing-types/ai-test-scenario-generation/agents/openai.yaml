@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-scenario-generation
+interface:
+  display_name: "AI 测试场景生成"
+  short_description: "按风险生成带 actor、触发条件、可观察结果与 oracle hook 的可复核测试场景"
+  default_prompt: "Use the ai-test-scenario-generation skill to turn business journeys and risks into reviewable test scenarios with actors, triggers, observable outcomes, oracle hooks, gaps, and human review points."
+policy:
+  allow_implicit_invocation: true

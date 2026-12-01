@@ -104,7 +104,23 @@
 | `test-generation-context-engineering` | `1.0.0` / `1.0.0` | 新增 测试生成上下文工程，输出专属评测/测试合同。 |
 | `test-oracle-validation` | `1.0.0` / `1.0.0` | 新增 测试 Oracle 验证，输出专属评测/测试合同。 |
 | `test-implementation-coupling-review` | `1.0.0` / `1.0.0` | 新增 测试实现耦合评审，输出专属评测/测试合同。 |
-| `discover-testing` | `1.4.1` → `1.9.0` / `1.4.1` → `1.9.0` | 能力快照更新到 2026-12-01 的 258 个 canonical ID，完成剩余 48 个 P0 技能。 |
+| `ai-test-scenario-generation` | `1.0.0` / `1.0.0` | 新增 AI 测试场景生成，输出专属合同。 |
+| `ai-unit-test-generation` | `1.0.0` / `1.0.0` | 新增 AI 单元测试生成，输出专属合同。 |
+| `ai-integration-test-generation` | `1.0.0` / `1.0.0` | 新增 AI 集成测试生成，输出专属合同。 |
+| `ai-api-test-generation` | `1.0.0` / `1.0.0` | 新增 AI API 测试生成，输出专属合同。 |
+| `ai-e2e-test-generation` | `1.0.0` / `1.0.0` | 新增 AI 端到端测试生成，输出专属合同。 |
+| `ai-test-data-synthesis` | `1.0.0` / `1.0.0` | 新增 AI 测试数据合成，输出专属合同。 |
+| `test-mock-effectiveness-analysis` | `1.0.0` / `1.0.0` | 新增 测试 Mock 有效性分析，输出专属合同。 |
+| `test-data-representativeness-review` | `1.0.0` / `1.0.0` | 新增 测试数据代表性评审，输出专属合同。 |
+| `test-case-semantic-deduplication` | `1.0.0` / `1.0.0` | 新增 测试用例语义去重，输出专属合同。 |
+| `test-boundary-coverage-review` | `1.0.0` / `1.0.0` | 新增 测试边界覆盖评审，输出专属合同。 |
+| `test-negative-path-effectiveness` | `1.0.0` / `1.0.0` | 新增 测试负向路径有效性，输出专属合同。 |
+| `test-coverage-illusion-analysis` | `1.0.0` / `1.0.0` | 新增 测试覆盖幻觉分析，输出专属合同。 |
+| `agent-tool-selection-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 工具选择评估，输出专属合同。 |
+| `agent-tool-argument-validation` | `1.0.0` / `1.0.0` | 新增 Agent 工具参数验证，输出专属合同。 |
+| `agent-termination-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 终止评估，输出专属合同。 |
+| `agent-cost-efficiency-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 成本效率评估，输出专属合同。 |
+| `discover-testing` | `1.4.1` → `2.0.0` / `1.4.1` → `2.0.0` | 能力快照更新到 2026-12-01 的 274 个 canonical ID，加入 P1 第一波 16 项。 |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |

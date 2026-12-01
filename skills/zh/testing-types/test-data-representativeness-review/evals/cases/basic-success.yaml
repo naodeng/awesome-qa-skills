@@ -1,0 +1,24 @@
+id: basic-success
+title: "数据代表性：总体匹配、分层覆盖与分布对比"
+description: 验证总体口径一致、关键分层与边界覆盖且有分布对比证据时判 REPRESENTATIVE。
+input:
+  prompt: |
+    请使用 test-data-representativeness-review Skill 做只读评审，不取数、不改数据：
+    - 总体：近 90 天全部下单用户与订单，含新老用户、付费等级、地区、渠道和设备；
+    - 样本：从同一口径按分层随机抽样 2 万用户、8 万订单，覆盖全部关键层；
+    - 分层覆盖：每层样本量与总体占比偏差在合理范围，异常账户与退款订单单独抽样；
+    - 边界与稀有场景：零单、超长值、跨零点、退款与拒付、限流场景均有样本；
+    - 分布对比：关键字段量级、长尾、稀有类与缺失率均给出总体与样本同口径统计；
+    - 证据：抽样脚本与参数、总体统计、样本统计、数据版本与时间窗齐全。
+    请给出 TDR-## 判定、分层覆盖、边界覆盖、分布对比、偏差和缺口。
+expect:
+  must_contain:
+  - TDR-
+  - REPRESENTATIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TDR-
+      - REPRESENTATIVE

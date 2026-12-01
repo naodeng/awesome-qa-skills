@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-tool-selection-evaluation"
+interface:
+  display_name: "Agent Tool Selection Evaluation"
+  short_description: "Assess capability fit, least privilege, alternatives, call necessity, and cost or risk in agent tool choices"
+  default_prompt: "Use the agent-tool-selection-evaluation skill to judge whether an agent chose the right tools for the task."
+policy:
+  allow_implicit_invocation: true

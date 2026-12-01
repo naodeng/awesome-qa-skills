@@ -104,7 +104,23 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `test-generation-context-engineering` | `1.0.0` / `1.0.0` | Adds Test Generation Context Engineering with a dedicated evidence contract. |
 | `test-oracle-validation` | `1.0.0` / `1.0.0` | Adds Test Oracle Validation with a dedicated evidence contract. |
 | `test-implementation-coupling-review` | `1.0.0` / `1.0.0` | Adds Test Implementation Coupling Review with a dedicated evidence contract. |
-| `discover-testing` | `1.4.1` → `1.9.0` / `1.4.1` → `1.9.0` | Refreshes the capability snapshot to 258 canonical IDs as of 2026-12-01 and completes the remaining 48 P0 Skills. |
+| `ai-test-scenario-generation` | `1.0.0` / `1.0.0` | Adds AI Test Scenario Generation with a dedicated contract. |
+| `ai-unit-test-generation` | `1.0.0` / `1.0.0` | Adds AI Unit Test Generation with a dedicated contract. |
+| `ai-integration-test-generation` | `1.0.0` / `1.0.0` | Adds AI Integration Test Generation with a dedicated contract. |
+| `ai-api-test-generation` | `1.0.0` / `1.0.0` | Adds AI API Test Generation with a dedicated contract. |
+| `ai-e2e-test-generation` | `1.0.0` / `1.0.0` | Adds AI E2E Test Generation with a dedicated contract. |
+| `ai-test-data-synthesis` | `1.0.0` / `1.0.0` | Adds AI Test Data Synthesis with a dedicated contract. |
+| `test-mock-effectiveness-analysis` | `1.0.0` / `1.0.0` | Adds Test Mock Effectiveness Analysis with a dedicated contract. |
+| `test-data-representativeness-review` | `1.0.0` / `1.0.0` | Adds Test Data Representativeness Review with a dedicated contract. |
+| `test-case-semantic-deduplication` | `1.0.0` / `1.0.0` | Adds Test Case Semantic Deduplication with a dedicated contract. |
+| `test-boundary-coverage-review` | `1.0.0` / `1.0.0` | Adds Test Boundary Coverage Review with a dedicated contract. |
+| `test-negative-path-effectiveness` | `1.0.0` / `1.0.0` | Adds Test Negative Path Effectiveness with a dedicated contract. |
+| `test-coverage-illusion-analysis` | `1.0.0` / `1.0.0` | Adds Test Coverage Illusion Analysis with a dedicated contract. |
+| `agent-tool-selection-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Tool Selection Evaluation with a dedicated contract. |
+| `agent-tool-argument-validation` | `1.0.0` / `1.0.0` | Adds Agent Tool Argument Validation with a dedicated contract. |
+| `agent-termination-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Termination Evaluation with a dedicated contract. |
+| `agent-cost-efficiency-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Cost Efficiency Evaluation with a dedicated contract. |
+| `discover-testing` | `1.4.1` → `2.0.0` / `1.4.1` → `2.0.0` | Refreshes the capability snapshot to 274 canonical IDs as of 2026-12-01 and adds 16 P1 Skills. |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |

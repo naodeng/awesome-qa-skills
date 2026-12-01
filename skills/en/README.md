@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **259** Skills: 15 workflows + 238 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **259** Skills: 15 workflows + 253 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -83,6 +83,12 @@ Each language provides **259** Skills: 15 workflows + 238 testing types + 6 Skil
 
 | Test Oracle Validation | [`test-oracle-validation`](testing-types/test-oracle-validation/) |
 | Test Implementation Coupling Review | [`test-implementation-coupling-review`](testing-types/test-implementation-coupling-review/) |
+| Test Mock Effectiveness Analysis | [`test-mock-effectiveness-analysis`](testing-types/test-mock-effectiveness-analysis/) |
+| Test Data Representativeness Review | [`test-data-representativeness-review`](testing-types/test-data-representativeness-review/) |
+| Test Case Semantic Deduplication | [`test-case-semantic-deduplication`](testing-types/test-case-semantic-deduplication/) |
+| Test Boundary Coverage Review | [`test-boundary-coverage-review`](testing-types/test-boundary-coverage-review/) |
+| Test Negative Path Effectiveness | [`test-negative-path-effectiveness`](testing-types/test-negative-path-effectiveness/) |
+| Test Coverage Illusion Analysis | [`test-coverage-illusion-analysis`](testing-types/test-coverage-illusion-analysis/) |
 #### Test Execution and Analysis
 
 | Skill | Directory |
@@ -316,6 +322,12 @@ Each language provides **259** Skills: 15 workflows + 238 testing types + 6 Skil
 | AI Implementation Plan Review | [`ai-implementation-plan-review`](testing-types/ai-implementation-plan-review/) |
 | AI Test Generation Strategy | [`ai-test-generation-strategy`](testing-types/ai-test-generation-strategy/) |
 | Test Generation Context Engineering | [`test-generation-context-engineering`](testing-types/test-generation-context-engineering/) |
+| AI Test Scenario Generation | [`ai-test-scenario-generation`](testing-types/ai-test-scenario-generation/) |
+| AI Unit Test Generation | [`ai-unit-test-generation`](testing-types/ai-unit-test-generation/) |
+| AI Integration Test Generation | [`ai-integration-test-generation`](testing-types/ai-integration-test-generation/) |
+| AI API Test Generation | [`ai-api-test-generation`](testing-types/ai-api-test-generation/) |
+| AI E2E Test Generation | [`ai-e2e-test-generation`](testing-types/ai-e2e-test-generation/) |
+| AI Test Data Synthesis | [`ai-test-data-synthesis`](testing-types/ai-test-data-synthesis/) |
 #### LLM and Prompt Evaluation Design
 
 | Skill | Directory |
@@ -377,6 +389,10 @@ Each language provides **259** Skills: 15 workflows + 238 testing types + 6 Skil
 | AI Quality Drift Detection | [`ai-quality-drift-detection`](testing-types/ai-quality-drift-detection/) |
 | AI Production Trace Analysis | [`ai-production-trace-analysis`](testing-types/ai-production-trace-analysis/) |
 | AI Feedback Loop Design | [`ai-feedback-loop-design`](testing-types/ai-feedback-loop-design/) |
+| Agent Tool Selection Evaluation | [`agent-tool-selection-evaluation`](testing-types/agent-tool-selection-evaluation/) |
+| Agent Tool Argument Validation | [`agent-tool-argument-validation`](testing-types/agent-tool-argument-validation/) |
+| Agent Termination Evaluation | [`agent-termination-evaluation`](testing-types/agent-termination-evaluation/) |
+| Agent Cost Efficiency Evaluation | [`agent-cost-efficiency-evaluation`](testing-types/agent-cost-efficiency-evaluation/) |
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | Directory |

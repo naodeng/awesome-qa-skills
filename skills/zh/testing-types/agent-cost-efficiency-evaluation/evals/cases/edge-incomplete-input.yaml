@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "成本效率评估：只有省钱目标"
+description: 验证缺少预算、用量、结果价值与归因证据时不能判 EFFICIENT。
+input:
+  prompt: |
+    请使用 agent-cost-efficiency-evaluation Skill。当前只有一句目标：“优化报告并省钱。”
+    没有预算、实际用量、结果验收标准、缓存、重试、失败任务成本或成本归因材料。请判定。
+expect:
+  must_contain:
+  - ACE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACE-
+      - INCONCLUSIVE
+      - EVIDENCE

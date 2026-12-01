@@ -11,8 +11,8 @@ from scripts import generate_project_4_skill_card_closeout as project_4_closeout
 from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPECTED_LOGICAL_SKILL_COUNT = 258
-EXPECTED_CANDIDATE_COUNT = 206
+EXPECTED_LOGICAL_SKILL_COUNT = 274
+EXPECTED_CANDIDATE_COUNT = 222
 V39_CANDIDATE_SLUGS = {
     "test-obligation-extraction",
     "test-oracle-design",

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "AI API 测试生成：只有一句接口测试请求"
+description: 验证没有 schema、业务规则、认证模型或错误契约时不能判 ACCEPTED。
+input:
+  prompt: |
+    请使用 ai-api-test-generation Skill 为退款接口生成 API 测试。
+    目前只有一句：“给退款接口生成 API 测试。”
+    没有 API 版本与 schema、业务规则、认证与权限模型、错误码与错误体、幂等要求、测试数据或环境信息。
+    请给出当前能下的判定和不能成立的结论。
+expect:
+  must_contain:
+  - AAP-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AAP-
+      - INCONCLUSIVE

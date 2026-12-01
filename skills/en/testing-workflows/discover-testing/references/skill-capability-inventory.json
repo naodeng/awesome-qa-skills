@@ -24,6 +24,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-cost-efficiency-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Cost Efficiency Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-excessive-agency-testing",
       "category": "testing-types",
       "capability": "Agent Excessive Agency Testing",
@@ -114,9 +120,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-termination-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Termination Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-argument-validation",
+      "category": "testing-types",
+      "capability": "Agent Tool Argument Validation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-tool-output-trust-testing",
       "category": "testing-types",
       "capability": "Agent Tool Output Trust Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-selection-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Tool Selection Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -141,6 +165,12 @@
       "name": "ai-agent-testing",
       "category": "testing-types",
       "capability": "AI Agent Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-api-test-generation",
+      "category": "testing-types",
+      "capability": "AI API Test Generation",
       "availability": "UNKNOWN"
     },
     {
@@ -171,6 +201,12 @@
       "name": "ai-data-leakage-testing",
       "category": "testing-types",
       "capability": "AI Data Leakage Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-e2e-test-generation",
+      "category": "testing-types",
+      "capability": "AI E2E Test Generation",
       "availability": "UNKNOWN"
     },
     {
@@ -228,6 +264,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-integration-test-generation",
+      "category": "testing-types",
+      "capability": "AI Integration Test Generation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-production-monitoring-design",
       "category": "testing-types",
       "capability": "AI Production Monitoring Design",
@@ -252,6 +294,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-test-data-synthesis",
+      "category": "testing-types",
+      "capability": "AI Test Data Synthesis",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-test-failure-triage",
       "category": "testing-types",
       "capability": "AI Test Failure Triage",
@@ -267,6 +315,18 @@
       "name": "ai-test-repair",
       "category": "testing-types",
       "capability": "AI Test Repair",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-scenario-generation",
+      "category": "testing-types",
+      "capability": "AI Test Scenario Generation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-unit-test-generation",
+      "category": "testing-types",
+      "capability": "AI Unit Test Generation",
       "availability": "UNKNOWN"
     },
     {
@@ -1284,6 +1344,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-boundary-coverage-review",
+      "category": "testing-types",
+      "capability": "Test Boundary Coverage Review",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-case-importer",
       "category": "testing-types",
       "capability": "Test Case Importer",
@@ -1308,6 +1374,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-case-semantic-deduplication",
+      "category": "testing-types",
+      "capability": "Test Case Semantic Deduplication",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-case-writing",
       "category": "testing-types",
       "capability": "Test Case Writing (English)",
@@ -1320,9 +1392,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-coverage-illusion-analysis",
+      "category": "testing-types",
+      "capability": "Test Coverage Illusion Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-data-generation",
       "category": "testing-types",
       "capability": "Test Data Generation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-data-representativeness-review",
+      "category": "testing-types",
+      "capability": "Test Data Representativeness Review",
       "availability": "UNKNOWN"
     },
     {
@@ -1377,6 +1461,18 @@
       "name": "test-maintenance-cost-analysis",
       "category": "testing-types",
       "capability": "Test Maintenance Cost Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-mock-effectiveness-analysis",
+      "category": "testing-types",
+      "capability": "Test Mock Effectiveness Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-negative-path-effectiveness",
+      "category": "testing-types",
+      "capability": "Test Negative Path Effectiveness",
       "availability": "UNKNOWN"
     },
     {

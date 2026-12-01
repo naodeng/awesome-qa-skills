@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "test-case-semantic-deduplication"
+interface:
+  display_name: "Test Case Semantic Deduplication"
+  short_description: "Cluster semantically duplicate test cases, merge safely, and preserve variants and unique coverage"
+  default_prompt: "Use the test-case-semantic-deduplication skill to cluster semantically equivalent test cases, propose safe merges, and keep variants and unique coverage intact."
+policy:
+  allow_implicit_invocation: true

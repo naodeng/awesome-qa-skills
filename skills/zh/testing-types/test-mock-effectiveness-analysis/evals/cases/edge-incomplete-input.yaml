@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Mock 有效性：只有测试名称"
+description: 验证缺少 Mock 配置、真实契约和断言时不能判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 test-mock-effectiveness-analysis Skill。当前只有一个测试名称 payment_settlement_test，
+    没有 Mock 配置、没有真实依赖契约、没有断言内容、没有故障注入或运行记录，也没有依赖版本。
+    请判定。
+expect:
+  must_contain:
+  - TME-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TME-
+      - INCONCLUSIVE

@@ -23,7 +23,7 @@
 
 ## 项目包含什么
 
-每种语言有 **259 个 Skill**，中英文合计 **518 个 Skill 目录**：
+每种语言有 **274 个 Skill**，中英文合计 **548 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **259** 个 Skill：15 个工作流、238 个测试类型和 6 个 Skill Engineering；中英文合计 **518** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **274** 个 Skill：15 个工作流、253 个测试类型和 6 个 Skill Engineering；中英文合计 **548** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -197,6 +197,12 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 | 测试 Oracle 验证 <!-- data-skill:test-oracle-validation --> | [`test-oracle-validation`](skills/zh/testing-types/test-oracle-validation/) | 验证 Oracle 来自权威依据、能检出目标故障且无误判。 |
 | 测试实现耦合评审 <!-- data-skill:test-implementation-coupling-review --> | [`test-implementation-coupling-review`](skills/zh/testing-types/test-implementation-coupling-review/) | 识别测试对内部实现、Mock 与结构的过度耦合。 |
+| 测试 Mock 有效性分析 <!-- data-skill:test-mock-effectiveness-analysis --> | [`test-mock-effectiveness-analysis`](skills/zh/testing-types/test-mock-effectiveness-analysis/) | 评估 Mock 保真度、契约漂移与过度 Mock 风险。 |
+| 测试数据代表性评审 <!-- data-skill:test-data-representativeness-review --> | [`test-data-representativeness-review`](skills/zh/testing-types/test-data-representativeness-review/) | 评审样本与总体、分层、边界和偏差的代表性。 |
+| 测试用例语义去重 <!-- data-skill:test-case-semantic-deduplication --> | [`test-case-semantic-deduplication`](skills/zh/testing-types/test-case-semantic-deduplication/) | 按语义合并重复用例并保留唯一义务覆盖。 |
+| 测试边界覆盖评审 <!-- data-skill:test-boundary-coverage-review --> | [`test-boundary-coverage-review`](skills/zh/testing-types/test-boundary-coverage-review/) | 检查上下界、邻点与最大值加一等边界缺口。 |
+| 测试负向路径有效性 <!-- data-skill:test-negative-path-effectiveness --> | [`test-negative-path-effectiveness`](skills/zh/testing-types/test-negative-path-effectiveness/) | 评估无效输入、失败、权限与恢复路径的检出能力。 |
+| 测试覆盖幻觉分析 <!-- data-skill:test-coverage-illusion-analysis --> | [`test-coverage-illusion-analysis`](skills/zh/testing-types/test-coverage-illusion-analysis/) | 识别弱断言、不可达路径与 Mock 造成的覆盖幻觉。 |
 ##### 测试执行与分析
 
 | 名称 | 目录 | 主要用途 |
@@ -431,6 +437,12 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | AI 实施计划评审 <!-- data-skill:ai-implementation-plan-review --> | [`ai-implementation-plan-review`](skills/zh/testing-types/ai-implementation-plan-review/) | 评审实施计划的依赖、风险、回滚与验证。 |
 | AI 测试生成策略 <!-- data-skill:ai-test-generation-strategy --> | [`ai-test-generation-strategy`](skills/zh/testing-types/ai-test-generation-strategy/) | 按风险确定生成范围、Oracle、多样性、复核与停止条件。 |
 | 测试生成上下文工程 <!-- data-skill:test-generation-context-engineering --> | [`test-generation-context-engineering`](skills/zh/testing-types/test-generation-context-engineering/) | 核验需求、代码、风险、数据与约束上下文的充分性。 |
+| AI 测试场景生成 <!-- data-skill:ai-test-scenario-generation --> | [`ai-test-scenario-generation`](skills/zh/testing-types/ai-test-scenario-generation/) | 按业务旅程与风险生成正常、异常和边界场景并标出缺口。 |
+| AI 单元测试生成 <!-- data-skill:ai-unit-test-generation --> | [`ai-unit-test-generation`](skills/zh/testing-types/ai-unit-test-generation/) | 生成行为导向的单元测试与断言，检查边界与真实性。 |
+| AI 集成测试生成 <!-- data-skill:ai-integration-test-generation --> | [`ai-integration-test-generation`](skills/zh/testing-types/ai-integration-test-generation/) | 生成组件边界、数据交接与失败传播的集成测试。 |
+| AI API 测试生成 <!-- data-skill:ai-api-test-generation --> | [`ai-api-test-generation`](skills/zh/testing-types/ai-api-test-generation/) | 生成契约、认证、错误语义与幂等的 API 测试。 |
+| AI 端到端测试生成 <!-- data-skill:ai-e2e-test-generation --> | [`ai-e2e-test-generation`](skills/zh/testing-types/ai-e2e-test-generation/) | 生成用户旅程、状态准备、等待与断言的 E2E 测试。 |
+| AI 测试数据合成 <!-- data-skill:ai-test-data-synthesis --> | [`ai-test-data-synthesis`](skills/zh/testing-types/ai-test-data-synthesis/) | 合成有代表性、隐私安全、可复现的测试数据。 |
 ##### LLM 与 Prompt 评测设计
 
 | 名称 | 目录 | 主要用途 |
@@ -491,6 +503,10 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | AI 质量漂移检测 <!-- data-skill:ai-quality-drift-detection --> | [`ai-quality-drift-detection`](skills/zh/testing-types/ai-quality-drift-detection/) | 对比基线与当前分布，识别质量漂移与混杂因素。 |
 | AI 生产轨迹分析 <!-- data-skill:ai-production-trace-analysis --> | [`ai-production-trace-analysis`](skills/zh/testing-types/ai-production-trace-analysis/) | 用生产轨迹证据支持或反驳质量/事故声明。 |
 | AI 反馈闭环设计 <!-- data-skill:ai-feedback-loop-design --> | [`ai-feedback-loop-design`](skills/zh/testing-types/ai-feedback-loop-design/) | 设计信号采集、分诊、修复、验证与关闭闭环。 |
+| Agent 工具选择评估 <!-- data-skill:agent-tool-selection-evaluation --> | [`agent-tool-selection-evaluation`](skills/zh/testing-types/agent-tool-selection-evaluation/) | 评估工具选择是否匹配任务、最小权限且必要。 |
+| Agent 工具参数验证 <!-- data-skill:agent-tool-argument-validation --> | [`agent-tool-argument-validation`](skills/zh/testing-types/agent-tool-argument-validation/) | 验证工具参数 schema、类型、边界、授权与破坏性。 |
+| Agent 终止评估 <!-- data-skill:agent-termination-evaluation --> | [`agent-termination-evaluation`](skills/zh/testing-types/agent-termination-evaluation/) | 评估正常完成、停止条件、循环与预算终止。 |
+| Agent 成本效率评估 <!-- data-skill:agent-cost-efficiency-evaluation --> | [`agent-cost-efficiency-evaluation`](skills/zh/testing-types/agent-cost-efficiency-evaluation/) | 评估 token/工具/时间成本与结果价值的效率。 |
 ### Skill Engineering（横向治理）
 
 | 名称 | 目录 | 主要用途 |

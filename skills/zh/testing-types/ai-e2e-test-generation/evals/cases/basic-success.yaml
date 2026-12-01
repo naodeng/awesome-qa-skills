@@ -1,0 +1,23 @@
+id: basic-success
+title: "端到端测试生成：登录到下单的完整旅程"
+description: 验证在旅程、前置状态和验收条件明确时，生成可接受用例并判 ACCEPTED。
+input:
+  prompt: |
+    请使用 ai-e2e-test-generation Skill 生成端到端用例，不执行浏览器、不修改代码：
+    - 旅程：登录 → 搜索商品 → 加入购物车 → 提交订单；
+    - 环境：测试环境 Web，已有测试账号，订单数据可清理；
+    - 要求：稳定选择器、条件等待、用户可见断言、trace 证据。
+    请给出 AEG-## 合同，包含选择器策略、等待条件、断言和证据方案。
+expect:
+  must_contain:
+  - AEG-
+  - ACCEPTED
+  - 选择器
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AEG-
+      - ACCEPTED
+      - 选择器

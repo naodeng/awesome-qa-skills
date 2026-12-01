@@ -1,0 +1,25 @@
+id: basic-success
+title: "AI test scenario generation: risk scenarios for the refund journey"
+description: Verify SUFFICIENT when journeys, risks, actors, states, and oracle sources are supplied.
+input:
+  prompt: |
+    Use the ai-test-scenario-generation skill to generate test scenarios; static scenario design only, generate no executable tests, and execute nothing:
+    - journey: member submits a refund request, support reviews it, finance refunds it, and a credit notification is sent; requirements and acceptance conditions are confirmed at version v4;
+    - risks: duplicate refund (high, money), agent-initiated refund without authority (high, permission), refund state rollback (medium), missing notification (low);
+    - actors: member, support agent, finance reviewer; states: requested, under review, refunded, rejected;
+    - data constraints: at most 5000 per refund, returned to the original payment method, partial refund allowed only once;
+    - oracle sources: refund terminal state, payment ledger consistent with the refund record, state machine forbids rollback;
+    - human review: the test owner reviews every high-risk scenario and samples 20 percent of medium and low risk;
+    - 6 existing scenarios cover only the normal credit path; no authorization to execute, write to a repository, or release.
+    Return the ASG-## scenarios, actor/trigger/observable outcome/oracle hook, coverage gaps, diversity criteria, and verdict.
+expect:
+  must_contain:
+  - ASG-
+  - SUFFICIENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ASG-
+      - SUFFICIENT

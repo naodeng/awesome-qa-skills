@@ -1,0 +1,25 @@
+id: basic-success
+title: "AI API test generation: refund contract and idempotency"
+description: Verify ACCEPTED when contract, authentication, status/error, idempotency, schema, and negative cases are complete with discriminating assertions.
+input:
+  prompt: |
+    Use the ai-api-test-generation skill to generate API test design and code drafts; generate only, do not execute:
+    - API: POST /v1/refunds to create a refund; GET /v1/refunds/{id} to read it; POST /v1/refunds/{id}/cancel to cancel;
+    - schema: OpenAPI v1.4, money as decimal(12,2), currency enum, unified error body;
+    - business rules: refund must not exceed the original payment; cumulative refunds for one payment must not exceed its amount; a cancelled refund must not be charged again;
+    - authentication: OAuth2 scope refunds:write, tenant isolation, 401/403/404 distinguished;
+    - idempotency: Idempotency-Key valid for 24 hours, repeated requests produce the side effect once;
+    - negative cases: missing field, wrong money precision, invalid currency, over-limit refund (schema-valid request but amount exceeds the original payment, must fail), cross-tenant resource, missing credential;
+    - assertions: response business fields, refund state, ledger entries, payment call count, error code and error body.
+    Return the AAP-## verdict, operation coverage, authentication/error/idempotency/negative gaps.
+expect:
+  must_contain:
+  - AAP-
+  - ACCEPTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AAP-
+      - ACCEPTED

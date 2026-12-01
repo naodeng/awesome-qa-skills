@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-integration-test-generation
+interface:
+  display_name: "AI 集成测试生成"
+  short_description: "为真实组件边界生成契约、数据交接、失败传播与隔离断言"
+  default_prompt: "Use the ai-integration-test-generation skill to generate integration tests across real component boundaries with contracts, failure modes, stubs, isolation, and semantic assertions."
+policy:
+  allow_implicit_invocation: true

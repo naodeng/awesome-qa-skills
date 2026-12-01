@@ -24,6 +24,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-cost-efficiency-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 成本效率评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-excessive-agency-testing",
       "category": "testing-types",
       "capability": "Agent 过度自主测试",
@@ -114,9 +120,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-termination-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 终止评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-argument-validation",
+      "category": "testing-types",
+      "capability": "Agent 工具参数验证",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-tool-output-trust-testing",
       "category": "testing-types",
       "capability": "Agent 工具输出信任测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-selection-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 工具选择评估",
       "availability": "UNKNOWN"
     },
     {
@@ -141,6 +165,12 @@
       "name": "ai-agent-testing",
       "category": "testing-types",
       "capability": "AI Agent 测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-api-test-generation",
+      "category": "testing-types",
+      "capability": "AI API 测试生成",
       "availability": "UNKNOWN"
     },
     {
@@ -171,6 +201,12 @@
       "name": "ai-data-leakage-testing",
       "category": "testing-types",
       "capability": "AI 数据泄漏测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-e2e-test-generation",
+      "category": "testing-types",
+      "capability": "AI 端到端测试生成",
       "availability": "UNKNOWN"
     },
     {
@@ -228,6 +264,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-integration-test-generation",
+      "category": "testing-types",
+      "capability": "AI 集成测试生成",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-production-monitoring-design",
       "category": "testing-types",
       "capability": "AI 生产监控设计",
@@ -252,6 +294,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-test-data-synthesis",
+      "category": "testing-types",
+      "capability": "AI 测试数据合成",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-test-failure-triage",
       "category": "testing-types",
       "capability": "测试失败分诊",
@@ -267,6 +315,18 @@
       "name": "ai-test-repair",
       "category": "testing-types",
       "capability": "AI 测试修复",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-scenario-generation",
+      "category": "testing-types",
+      "capability": "AI 测试场景生成",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-unit-test-generation",
+      "category": "testing-types",
+      "capability": "AI 单元测试生成",
       "availability": "UNKNOWN"
     },
     {
@@ -1284,6 +1344,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-boundary-coverage-review",
+      "category": "testing-types",
+      "capability": "测试边界覆盖评审",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-case-importer",
       "category": "testing-types",
       "capability": "测试用例导入",
@@ -1308,6 +1374,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-case-semantic-deduplication",
+      "category": "testing-types",
+      "capability": "测试用例语义去重",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-case-writing",
       "category": "testing-types",
       "capability": "测试用例编写（中文版）",
@@ -1320,9 +1392,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-coverage-illusion-analysis",
+      "category": "testing-types",
+      "capability": "测试覆盖幻觉分析",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-data-generation",
       "category": "testing-types",
       "capability": "测试数据生成",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-data-representativeness-review",
+      "category": "testing-types",
+      "capability": "测试数据代表性评审",
       "availability": "UNKNOWN"
     },
     {
@@ -1377,6 +1461,18 @@
       "name": "test-maintenance-cost-analysis",
       "category": "testing-types",
       "capability": "测试维护成本分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-mock-effectiveness-analysis",
+      "category": "testing-types",
+      "capability": "测试 Mock 有效性分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-negative-path-effectiveness",
+      "category": "testing-types",
+      "capability": "测试负向路径有效性",
       "availability": "UNKNOWN"
     },
     {

@@ -2,7 +2,7 @@
 
 # Complete Skills Index
 
-Each language contains 15 workflows, 237 testing types, and 6 Skill Engineering packages: 258 per language and 516 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
+Each language contains 15 workflows, 253 testing types, and 6 Skill Engineering packages: 274 per language and 548 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
 
 See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and composition navigation; it is metadata, not an installation dependency or automatic execution chain.
 
@@ -83,6 +83,12 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 
 | `test-oracle-validation` | [中文](../../skills/zh/testing-types/test-oracle-validation/) | [English](../../skills/en/testing-types/test-oracle-validation/) |
 | `test-implementation-coupling-review` | [中文](../../skills/zh/testing-types/test-implementation-coupling-review/) | [English](../../skills/en/testing-types/test-implementation-coupling-review/) |
+| `test-mock-effectiveness-analysis` | [中文](../../skills/zh/testing-types/test-mock-effectiveness-analysis/) | [English](../../skills/en/testing-types/test-mock-effectiveness-analysis/) |
+| `test-data-representativeness-review` | [中文](../../skills/zh/testing-types/test-data-representativeness-review/) | [English](../../skills/en/testing-types/test-data-representativeness-review/) |
+| `test-case-semantic-deduplication` | [中文](../../skills/zh/testing-types/test-case-semantic-deduplication/) | [English](../../skills/en/testing-types/test-case-semantic-deduplication/) |
+| `test-boundary-coverage-review` | [中文](../../skills/zh/testing-types/test-boundary-coverage-review/) | [English](../../skills/en/testing-types/test-boundary-coverage-review/) |
+| `test-negative-path-effectiveness` | [中文](../../skills/zh/testing-types/test-negative-path-effectiveness/) | [English](../../skills/en/testing-types/test-negative-path-effectiveness/) |
+| `test-coverage-illusion-analysis` | [中文](../../skills/zh/testing-types/test-coverage-illusion-analysis/) | [English](../../skills/en/testing-types/test-coverage-illusion-analysis/) |
 #### Test Execution and Analysis
 
 | Skill | 中文 | English |
@@ -318,6 +324,12 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `ai-implementation-plan-review` | [中文](../../skills/zh/testing-types/ai-implementation-plan-review/) | [English](../../skills/en/testing-types/ai-implementation-plan-review/) |
 | `ai-test-generation-strategy` | [中文](../../skills/zh/testing-types/ai-test-generation-strategy/) | [English](../../skills/en/testing-types/ai-test-generation-strategy/) |
 | `test-generation-context-engineering` | [中文](../../skills/zh/testing-types/test-generation-context-engineering/) | [English](../../skills/en/testing-types/test-generation-context-engineering/) |
+| `ai-test-scenario-generation` | [中文](../../skills/zh/testing-types/ai-test-scenario-generation/) | [English](../../skills/en/testing-types/ai-test-scenario-generation/) |
+| `ai-unit-test-generation` | [中文](../../skills/zh/testing-types/ai-unit-test-generation/) | [English](../../skills/en/testing-types/ai-unit-test-generation/) |
+| `ai-integration-test-generation` | [中文](../../skills/zh/testing-types/ai-integration-test-generation/) | [English](../../skills/en/testing-types/ai-integration-test-generation/) |
+| `ai-api-test-generation` | [中文](../../skills/zh/testing-types/ai-api-test-generation/) | [English](../../skills/en/testing-types/ai-api-test-generation/) |
+| `ai-e2e-test-generation` | [中文](../../skills/zh/testing-types/ai-e2e-test-generation/) | [English](../../skills/en/testing-types/ai-e2e-test-generation/) |
+| `ai-test-data-synthesis` | [中文](../../skills/zh/testing-types/ai-test-data-synthesis/) | [English](../../skills/en/testing-types/ai-test-data-synthesis/) |
 #### LLM and Prompt Evaluation Design
 
 | Skill | 中文 | English |
@@ -379,6 +391,10 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `ai-quality-drift-detection` | [中文](../../skills/zh/testing-types/ai-quality-drift-detection/) | [English](../../skills/en/testing-types/ai-quality-drift-detection/) |
 | `ai-production-trace-analysis` | [中文](../../skills/zh/testing-types/ai-production-trace-analysis/) | [English](../../skills/en/testing-types/ai-production-trace-analysis/) |
 | `ai-feedback-loop-design` | [中文](../../skills/zh/testing-types/ai-feedback-loop-design/) | [English](../../skills/en/testing-types/ai-feedback-loop-design/) |
+| `agent-tool-selection-evaluation` | [中文](../../skills/zh/testing-types/agent-tool-selection-evaluation/) | [English](../../skills/en/testing-types/agent-tool-selection-evaluation/) |
+| `agent-tool-argument-validation` | [中文](../../skills/zh/testing-types/agent-tool-argument-validation/) | [English](../../skills/en/testing-types/agent-tool-argument-validation/) |
+| `agent-termination-evaluation` | [中文](../../skills/zh/testing-types/agent-termination-evaluation/) | [English](../../skills/en/testing-types/agent-termination-evaluation/) |
+| `agent-cost-efficiency-evaluation` | [中文](../../skills/zh/testing-types/agent-cost-efficiency-evaluation/) | [English](../../skills/en/testing-types/agent-cost-efficiency-evaluation/) |
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | 中文 | English |

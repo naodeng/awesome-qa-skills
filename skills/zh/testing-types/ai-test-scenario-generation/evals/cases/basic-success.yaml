@@ -1,0 +1,27 @@
+id: basic-success
+title: "AI 测试场景生成：退款旅程的风险场景"
+description: 验证旅程、风险、角色、状态与 oracle 来源齐全时场景集判 SUFFICIENT。
+input:
+  prompt: |
+    请使用 ai-test-scenario-generation Skill 生成测试场景，只做静态场景设计，不生成可执行测试、不执行：
+    - 旅程：会员提交退款申请→客服审核→财务退款→到账通知；需求与验收条件版本 v4 已确认；
+    - 风险：重复退款（高，涉资金）、越权代退款（高，涉权限）、退款状态回退（中）、通知缺失（低）；
+    - 角色：会员、客服、财务审核员；状态：申请中、审核中、已退款、已拒绝；
+    - 数据约束：单笔不超过 5000 元，原路退回，部分退款只允许一次；
+    - oracle 来源：退款单终态、支付流水与退款单一致性、状态机不允许回退；
+    - 人工复核：高风险场景由测试负责人逐条复核，中低风险抽样 20%；
+    - 已有场景 6 条，均只覆盖正常到账；无执行、仓库写入或发布授权。
+    请输出 ASG-## 场景、actor/触发条件/可观察结果/oracle hook、覆盖缺口、多样性口径与判定。
+expect:
+  must_contain:
+  - ASG-
+  - SUFFICIENT
+  - 场景
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ASG-
+      - SUFFICIENT
+      - 场景

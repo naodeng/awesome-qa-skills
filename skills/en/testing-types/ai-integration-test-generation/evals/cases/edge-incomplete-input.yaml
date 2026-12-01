@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "AI integration test generation: one-line integration request"
+description: Verify that no boundaries, contracts, dependency failure behavior, stub rules, or assertions cannot be ACCEPTED.
+input:
+  prompt: |
+    Use the ai-integration-test-generation skill to generate integration tests for the order service.
+    The only supplied statement is: "Orders and inventory need integration testing."
+    There is no boundary inventory, component contract, dependency failure behavior, data model, stub rule, isolation condition, assertion requirement, or environment.
+    Give the verdict currently supported and the conclusions that cannot hold.
+expect:
+  must_contain:
+  - AIG-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIG-
+      - INCONCLUSIVE

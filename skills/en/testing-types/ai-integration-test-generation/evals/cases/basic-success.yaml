@@ -1,0 +1,25 @@
+id: basic-success
+title: "AI integration test generation: order to inventory and payment boundaries"
+description: Verify ACCEPTED when contracts, data handoff, failure propagation, stub fidelity, isolation, and semantic assertions are supplied.
+input:
+  prompt: |
+    Use the ai-integration-test-generation skill to generate integration test design and code drafts; generate only, do not execute:
+    - boundaries: order service to inventory service (HTTP stock decrement), order service to payment service (HTTP charge), order service to the orders table and the order.created message;
+    - contracts: OpenAPI v2 confirmed; inventory and payment error codes, timeouts, and retry semantics supplied;
+    - data handoff: order_id, sku, quantity, money precision, order state transitions, and message field mapping;
+    - failure modes: insufficient stock, payment timeout, payment success but message publish failure, duplicate message, out-of-order callback;
+    - stubs: only the payment service uses a contract-consistent stub with timeout and error injection; inventory and database use real test instances;
+    - isolation: dedicated test database, random port, per-test cleanup, fixed time source;
+    - assertions: observable results on both sides, order state, stock decrement, payment call count, error propagation, and compensation.
+    Return the AIG-## verdict, boundary coverage, failure modes, isolation, and assertion gaps.
+expect:
+  must_contain:
+  - AIG-
+  - ACCEPTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIG-
+      - ACCEPTED

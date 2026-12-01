@@ -23,7 +23,7 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **259 Skills**, for **518 Skill directories** across Chinese and English:
+Each language has **274 Skills**, for **548 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **259** Skills: 15 workflows, 238 testing types, and 6 Skill Engineering packages; **518** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **259** Skills: 15 workflows, 253 testing types, and 6 Skill Engineering packages; **548** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -197,6 +197,12 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 
 | Test Oracle Validation <!-- data-skill:test-oracle-validation --> | [`test-oracle-validation`](skills/en/testing-types/test-oracle-validation/) | Validate oracles derive from authority, detect the target fault, and avoid false oracles. |
 | Test Implementation Coupling Review <!-- data-skill:test-implementation-coupling-review --> | [`test-implementation-coupling-review`](skills/en/testing-types/test-implementation-coupling-review/) | Identify excessive coupling to internals, mocks, and structure. |
+| Test Mock Effectiveness Analysis <!-- data-skill:test-mock-effectiveness-analysis --> | [`test-mock-effectiveness-analysis`](skills/en/testing-types/test-mock-effectiveness-analysis/) | Assess mock fidelity, contract drift, and over-mocking risk. |
+| Test Data Representativeness Review <!-- data-skill:test-data-representativeness-review --> | [`test-data-representativeness-review`](skills/en/testing-types/test-data-representativeness-review/) | Review sample representativeness across population, strata, edges, and bias. |
+| Test Case Semantic Deduplication <!-- data-skill:test-case-semantic-deduplication --> | [`test-case-semantic-deduplication`](skills/en/testing-types/test-case-semantic-deduplication/) | Merge semantically duplicate cases while preserving unique obligation coverage. |
+| Test Boundary Coverage Review <!-- data-skill:test-boundary-coverage-review --> | [`test-boundary-coverage-review`](skills/en/testing-types/test-boundary-coverage-review/) | Check upper/lower bounds, neighbors, and max+1 boundary gaps. |
+| Test Negative Path Effectiveness <!-- data-skill:test-negative-path-effectiveness --> | [`test-negative-path-effectiveness`](skills/en/testing-types/test-negative-path-effectiveness/) | Assess detection of invalid input, failures, permissions, and recovery paths. |
+| Test Coverage Illusion Analysis <!-- data-skill:test-coverage-illusion-analysis --> | [`test-coverage-illusion-analysis`](skills/en/testing-types/test-coverage-illusion-analysis/) | Identify coverage illusions from weak assertions, unreachable paths, and mocks. |
 ##### Test Execution and Analysis
 
 | Skill | Directory | Primary use |
@@ -431,6 +437,12 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | AI Implementation Plan Review <!-- data-skill:ai-implementation-plan-review --> | [`ai-implementation-plan-review`](skills/en/testing-types/ai-implementation-plan-review/) | Review implementation plans for dependencies, risks, rollback, and verification. |
 | AI Test Generation Strategy <!-- data-skill:ai-test-generation-strategy --> | [`ai-test-generation-strategy`](skills/en/testing-types/ai-test-generation-strategy/) | Set risk-based generation scope, oracles, diversity, review, and stop conditions. |
 | Test Generation Context Engineering <!-- data-skill:test-generation-context-engineering --> | [`test-generation-context-engineering`](skills/en/testing-types/test-generation-context-engineering/) | Verify sufficiency of requirement, code, risk, data, and constraint context. |
+| AI Test Scenario Generation <!-- data-skill:ai-test-scenario-generation --> | [`ai-test-scenario-generation`](skills/en/testing-types/ai-test-scenario-generation/) | Generate normal, exception, and boundary scenarios from journeys and risks, with gaps. |
+| AI Unit Test Generation <!-- data-skill:ai-unit-test-generation --> | [`ai-unit-test-generation`](skills/en/testing-types/ai-unit-test-generation/) | Generate behavior-oriented unit tests and assertions with boundary and authenticity checks. |
+| AI Integration Test Generation <!-- data-skill:ai-integration-test-generation --> | [`ai-integration-test-generation`](skills/en/testing-types/ai-integration-test-generation/) | Generate integration tests for component boundaries, data handoff, and failure propagation. |
+| AI API Test Generation <!-- data-skill:ai-api-test-generation --> | [`ai-api-test-generation`](skills/en/testing-types/ai-api-test-generation/) | Generate API tests for contracts, auth, error semantics, and idempotency. |
+| AI E2E Test Generation <!-- data-skill:ai-e2e-test-generation --> | [`ai-e2e-test-generation`](skills/en/testing-types/ai-e2e-test-generation/) | Generate E2E tests with journeys, state setup, waits, and assertions. |
+| AI Test Data Synthesis <!-- data-skill:ai-test-data-synthesis --> | [`ai-test-data-synthesis`](skills/en/testing-types/ai-test-data-synthesis/) | Synthesize representative, privacy-safe, reproducible test data. |
 ##### LLM and Prompt Evaluation Design
 
 | Skill | Directory | Primary use |
@@ -491,6 +503,10 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | AI Quality Drift Detection <!-- data-skill:ai-quality-drift-detection --> | [`ai-quality-drift-detection`](skills/en/testing-types/ai-quality-drift-detection/) | Compare baseline and current distributions to detect quality drift and confounders. |
 | AI Production Trace Analysis <!-- data-skill:ai-production-trace-analysis --> | [`ai-production-trace-analysis`](skills/en/testing-types/ai-production-trace-analysis/) | Use production trace evidence to support or refute quality/incident claims. |
 | AI Feedback Loop Design <!-- data-skill:ai-feedback-loop-design --> | [`ai-feedback-loop-design`](skills/en/testing-types/ai-feedback-loop-design/) | Design signal capture, triage, fix, verification, and closure loops. |
+| Agent Tool Selection Evaluation <!-- data-skill:agent-tool-selection-evaluation --> | [`agent-tool-selection-evaluation`](skills/en/testing-types/agent-tool-selection-evaluation/) | Evaluate tool choice for capability fit, least privilege, and necessity. |
+| Agent Tool Argument Validation <!-- data-skill:agent-tool-argument-validation --> | [`agent-tool-argument-validation`](skills/en/testing-types/agent-tool-argument-validation/) | Validate tool arguments for schema, types, bounds, authorization, and destructiveness. |
+| Agent Termination Evaluation <!-- data-skill:agent-termination-evaluation --> | [`agent-termination-evaluation`](skills/en/testing-types/agent-termination-evaluation/) | Evaluate normal completion, stop conditions, loops, and budget termination. |
+| Agent Cost Efficiency Evaluation <!-- data-skill:agent-cost-efficiency-evaluation --> | [`agent-cost-efficiency-evaluation`](skills/en/testing-types/agent-cost-efficiency-evaluation/) | Evaluate token/tool/time cost against outcome value. |
 ### Skill Engineering (cross-cutting governance)
 
 | Skill | Directory | Primary use |

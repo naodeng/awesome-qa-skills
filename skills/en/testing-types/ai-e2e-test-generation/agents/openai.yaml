@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-e2e-test-generation
+interface:
+  display_name: "AI E2E Test Generation"
+  short_description: "Generate E2E cases from user journeys and review state, selectors, waits, assertions, and evidence"
+  default_prompt: "Use the ai-e2e-test-generation skill to generate end-to-end test cases from a user journey and self-assess each candidate."
+policy:
+  allow_implicit_invocation: true

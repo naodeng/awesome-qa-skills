@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-mock-effectiveness-analysis
+interface:
+  display_name: "Test Mock Effectiveness Analysis"
+  short_description: "Assess mock fidelity, contract drift, over-mocking, and failure detection in test doubles"
+  default_prompt: "Use the test-mock-effectiveness-analysis skill to assess whether test doubles hide real failures and to judge mock fidelity and failure detection."
+policy:
+  allow_implicit_invocation: true

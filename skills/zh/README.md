@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **259** 个 Skill：15 workflows + 238 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **274** 个 Skill：15 workflows + 253 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -83,6 +83,12 @@
 
 | 测试 Oracle 验证 | [`test-oracle-validation`](testing-types/test-oracle-validation/) |
 | 测试实现耦合评审 | [`test-implementation-coupling-review`](testing-types/test-implementation-coupling-review/) |
+| 测试 Mock 有效性分析 | [`test-mock-effectiveness-analysis`](testing-types/test-mock-effectiveness-analysis/) |
+| 测试数据代表性评审 | [`test-data-representativeness-review`](testing-types/test-data-representativeness-review/) |
+| 测试用例语义去重 | [`test-case-semantic-deduplication`](testing-types/test-case-semantic-deduplication/) |
+| 测试边界覆盖评审 | [`test-boundary-coverage-review`](testing-types/test-boundary-coverage-review/) |
+| 测试负向路径有效性 | [`test-negative-path-effectiveness`](testing-types/test-negative-path-effectiveness/) |
+| 测试覆盖幻觉分析 | [`test-coverage-illusion-analysis`](testing-types/test-coverage-illusion-analysis/) |
 #### 测试执行与分析
 
 | Skill | 目录 |
@@ -316,6 +322,12 @@
 | AI 实施计划评审 | [`ai-implementation-plan-review`](testing-types/ai-implementation-plan-review/) |
 | AI 测试生成策略 | [`ai-test-generation-strategy`](testing-types/ai-test-generation-strategy/) |
 | 测试生成上下文工程 | [`test-generation-context-engineering`](testing-types/test-generation-context-engineering/) |
+| AI 测试场景生成 | [`ai-test-scenario-generation`](testing-types/ai-test-scenario-generation/) |
+| AI 单元测试生成 | [`ai-unit-test-generation`](testing-types/ai-unit-test-generation/) |
+| AI 集成测试生成 | [`ai-integration-test-generation`](testing-types/ai-integration-test-generation/) |
+| AI API 测试生成 | [`ai-api-test-generation`](testing-types/ai-api-test-generation/) |
+| AI 端到端测试生成 | [`ai-e2e-test-generation`](testing-types/ai-e2e-test-generation/) |
+| AI 测试数据合成 | [`ai-test-data-synthesis`](testing-types/ai-test-data-synthesis/) |
 #### LLM 与 Prompt 评测设计
 
 | Skill | 目录 |
@@ -377,6 +389,10 @@
 | AI 质量漂移检测 | [`ai-quality-drift-detection`](testing-types/ai-quality-drift-detection/) |
 | AI 生产轨迹分析 | [`ai-production-trace-analysis`](testing-types/ai-production-trace-analysis/) |
 | AI 反馈闭环设计 | [`ai-feedback-loop-design`](testing-types/ai-feedback-loop-design/) |
+| Agent 工具选择评估 | [`agent-tool-selection-evaluation`](testing-types/agent-tool-selection-evaluation/) |
+| Agent 工具参数验证 | [`agent-tool-argument-validation`](testing-types/agent-tool-argument-validation/) |
+| Agent 终止评估 | [`agent-termination-evaluation`](testing-types/agent-termination-evaluation/) |
+| Agent 成本效率评估 | [`agent-cost-efficiency-evaluation`](testing-types/agent-cost-efficiency-evaluation/) |
 ## Skill Engineering（横向治理）
 
 | Skill | 目录 |

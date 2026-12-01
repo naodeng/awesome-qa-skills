@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "test-boundary-coverage-review"
+interface:
+  display_name: "测试边界覆盖评审"
+  short_description: "核验数值、状态、日期与权限边界的 on/off 点、邻近值与缺失边界风险"
+  default_prompt: "Use the test-boundary-coverage-review skill to check numeric, state, date, and permission boundary coverage, missing edges, and risk."
+policy:
+  allow_implicit_invocation: true

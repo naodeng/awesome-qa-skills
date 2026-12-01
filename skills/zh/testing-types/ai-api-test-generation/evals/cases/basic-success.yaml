@@ -1,0 +1,25 @@
+id: basic-success
+title: "AI API 测试生成：退款接口契约与幂等"
+description: 验证契约、认证、状态/错误、幂等、schema 与负例齐全且断言可区分时判 ACCEPTED。
+input:
+  prompt: |
+    请使用 ai-api-test-generation Skill 生成 API 测试设计与代码草案，只生成不执行：
+    - API：POST /v1/refunds 创建退款；GET /v1/refunds/{id} 查询；POST /v1/refunds/{id}/cancel 取消；
+    - schema：OpenAPI v1.4，金额 decimal(12,2)，currency 枚举，统一错误体；
+    - 业务规则：退款金额不得超过原支付金额；同一支付多次退款累计不得超限；取消后不得再扣款；
+    - 认证：OAuth2 scope refunds:write，租户隔离，区分 401/403/404；
+    - 幂等：Idempotency-Key 有效期 24 小时，重复请求副作用只发生一次；
+    - 负例：缺字段、金额精度错误、非法 currency、超限退款（schema 合法但金额超过原支付，必须失败）、跨租户资源、缺失凭据；
+    - 断言：响应体业务字段、退款状态、账务流水、支付调用次数、错误码与错误体。
+    请给出 AAP-## 判定、接口覆盖、认证/错误/幂等/负例缺口。
+expect:
+  must_contain:
+  - AAP-
+  - ACCEPTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AAP-
+      - ACCEPTED
