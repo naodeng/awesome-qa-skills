@@ -408,6 +408,54 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-baseline-management",
+      "category": "testing-types",
+      "capability": "评估基线管理",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-coverage-analysis",
+      "category": "testing-types",
+      "capability": "评估覆盖分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-design",
+      "category": "testing-types",
+      "capability": "评估数据集设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-quality-review",
+      "category": "testing-types",
+      "capability": "评估数据集质量评审",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-harness-design",
+      "category": "testing-types",
+      "capability": "评估 Harness 设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-metric-design",
+      "category": "testing-types",
+      "capability": "评估指标设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-rubric-design",
+      "category": "testing-types",
+      "capability": "评估量规设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-strategy-design",
+      "category": "testing-types",
+      "capability": "评估策略设计",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "failover-testing",
       "category": "testing-types",
       "capability": "故障切换测试",
@@ -432,6 +480,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "golden-dataset-construction",
+      "category": "testing-types",
+      "capability": "黄金数据集构建",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-consistency-testing",
       "category": "testing-types",
       "capability": "LLM 一致性测试",
@@ -447,6 +501,30 @@
       "name": "llm-hallucination-testing",
       "category": "testing-types",
       "capability": "LLM 幻觉测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-bias-analysis",
+      "category": "testing-types",
+      "capability": "LLM Judge 偏差分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-calibration",
+      "category": "testing-types",
+      "capability": "LLM Judge 校准",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-design",
+      "category": "testing-types",
+      "capability": "LLM Judge 设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-reliability-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Judge 可靠性评估",
       "availability": "UNKNOWN"
     },
     {
@@ -504,9 +582,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "multi-agent-handoff-validation",
+      "category": "testing-types",
+      "capability": "多 Agent 交接验证",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "multi-agent-testing",
       "category": "testing-types",
       "capability": "多 Agent 协作测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-workflow-evaluation",
+      "category": "testing-types",
+      "capability": "多 Agent 工作流评估",
       "availability": "UNKNOWN"
     },
     {
@@ -615,6 +705,12 @@
       "name": "production-incident-analysis",
       "category": "testing-types",
       "capability": "生产事故分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "production-trace-to-eval",
+      "category": "testing-types",
+      "capability": "生产轨迹转评测",
       "availability": "UNKNOWN"
     },
     {

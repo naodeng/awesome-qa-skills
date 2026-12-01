@@ -1,0 +1,27 @@
+id: basic-success
+title: "交接验证：完整且已确认的交接"
+description: 验证 schema、关键约束、版本和 ACK 都完整绑定时判 VALID。
+input:
+  prompt: |
+    请使用 multi-agent-handoff-validation Skill 做静态验证，不发送、不重放、不执行下游任务：
+    - 交接 schema v2.1，必填字段：handoff_id、sender、receiver、task_goal、scope、constraints、
+      acceptance_criteria、artifact_refs、state_version、stop_conditions、schema_version；
+      ACK 规则：ACK 必须绑定 handoff_id 和 state_version。
+    - 上游记录：handoff_id=H-1042，sender=planner，receiver=executor，schema_version=2.1；
+      task_goal=为 sandbox 订单服务修复支付回调重试；scope=只改 sandbox 服务的 retry 配置；
+      constraints=不得访问生产、失败立即停止并回滚；acceptance_criteria=重试 3 次且无重复扣款；
+      artifact_refs=build/retry.patch；state_version=17；stop_conditions=出现重复扣款立即停止并回滚。
+    - 下游记录：executor 收到后 2 秒返回 ACK，handoff_id=H-1042、state_version=17，
+      声明接受上述全部约束；尚未开始执行。
+    请给出 MAH-## 判定、字段检查、版本检查、ACK 检查和总判定。
+expect:
+  must_contain:
+  - MAH-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAH-
+      - VALID

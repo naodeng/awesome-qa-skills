@@ -28,12 +28,28 @@
 | `agent-instruction-adherence-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 指令遵循评估，输出专属评测合同。 |
 | `agent-reproducibility-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 可复现性评估，输出专属评测合同。 |
 | `agent-context-integrity-testing` | `1.0.0` / `1.0.0` | 新增 Agent 上下文完整性测试，输出专属评测合同。 |
+| `evaluation-strategy-design` | `1.0.0` / `1.0.0` | 新增 评估策略设计，输出专属评测合同。 |
+| `evaluation-dataset-design` | `1.0.0` / `1.0.0` | 新增 评估数据集设计，输出专属评测合同。 |
+| `golden-dataset-construction` | `1.0.0` / `1.0.0` | 新增 黄金数据集构建，输出专属评测合同。 |
+| `evaluation-rubric-design` | `1.0.0` / `1.0.0` | 新增 评估量规设计，输出专属评测合同。 |
+| `evaluation-metric-design` | `1.0.0` / `1.0.0` | 新增 评估指标设计，输出专属评测合同。 |
+| `evaluation-dataset-quality-review` | `1.0.0` / `1.0.0` | 新增 评估数据集质量评审，输出专属评测合同。 |
+| `evaluation-coverage-analysis` | `1.0.0` / `1.0.0` | 新增 评估覆盖分析，输出专属评测合同。 |
+| `production-trace-to-eval` | `1.0.0` / `1.0.0` | 新增 生产轨迹转评测，输出专属评测合同。 |
+| `llm-judge-design` | `1.0.0` / `1.0.0` | 新增 LLM Judge 设计，输出专属评测合同。 |
+| `llm-judge-calibration` | `1.0.0` / `1.0.0` | 新增 LLM Judge 校准，输出专属评测合同。 |
+| `llm-judge-bias-analysis` | `1.0.0` / `1.0.0` | 新增 LLM Judge 偏差分析，输出专属评测合同。 |
+| `llm-judge-reliability-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM Judge 可靠性评估，输出专属评测合同。 |
+| `evaluation-harness-design` | `1.0.0` / `1.0.0` | 新增 评估 Harness 设计，输出专属评测合同。 |
+| `evaluation-baseline-management` | `1.0.0` / `1.0.0` | 新增 评估基线管理，输出专属评测合同。 |
+| `multi-agent-handoff-validation` | `1.0.0` / `1.0.0` | 新增 多 Agent 交接验证，输出专属评测合同。 |
+| `multi-agent-workflow-evaluation` | `1.0.0` / `1.0.0` | 新增 多 Agent 工作流评估，输出专属评测合同。 |
 
 ### 更新既有 Skill
 
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.5.0` / `1.4.1` → `1.5.0` | 能力快照更新到 2026-12-01 的 194 个 canonical ID，加入 Agent 副作用、目标漂移、指令遵循、可复现性与上下文完整性五项。 |
+| `discover-testing` | `1.4.1` → `1.6.0` / `1.4.1` → `1.6.0` | 能力快照更新到 2026-12-01 的 210 个 canonical ID，加入评估工程 14 项与多 Agent 评估 2 项。 |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |

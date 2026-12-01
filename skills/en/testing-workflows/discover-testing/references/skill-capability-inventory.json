@@ -408,6 +408,54 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-baseline-management",
+      "category": "testing-types",
+      "capability": "Evaluation Baseline Management",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-coverage-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Coverage Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-design",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-quality-review",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Quality Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-harness-design",
+      "category": "testing-types",
+      "capability": "Evaluation Harness Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-metric-design",
+      "category": "testing-types",
+      "capability": "Evaluation Metric Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-rubric-design",
+      "category": "testing-types",
+      "capability": "Evaluation Rubric Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-strategy-design",
+      "category": "testing-types",
+      "capability": "Evaluation Strategy Design",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "failover-testing",
       "category": "testing-types",
       "capability": "Failover Testing",
@@ -432,6 +480,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "golden-dataset-construction",
+      "category": "testing-types",
+      "capability": "Golden Dataset Construction",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-consistency-testing",
       "category": "testing-types",
       "capability": "LLM Consistency Testing",
@@ -447,6 +501,30 @@
       "name": "llm-hallucination-testing",
       "category": "testing-types",
       "capability": "LLM Hallucination Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-bias-analysis",
+      "category": "testing-types",
+      "capability": "LLM Judge Bias Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-calibration",
+      "category": "testing-types",
+      "capability": "LLM Judge Calibration",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-design",
+      "category": "testing-types",
+      "capability": "LLM Judge Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-reliability-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Judge Reliability Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -504,9 +582,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "multi-agent-handoff-validation",
+      "category": "testing-types",
+      "capability": "Multi-Agent Handoff Validation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "multi-agent-testing",
       "category": "testing-types",
       "capability": "Multi-Agent Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-workflow-evaluation",
+      "category": "testing-types",
+      "capability": "Multi-Agent Workflow Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -615,6 +705,12 @@
       "name": "production-incident-analysis",
       "category": "testing-types",
       "capability": "Production Incident Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "production-trace-to-eval",
+      "category": "testing-types",
+      "capability": "Production Trace to Evaluation",
       "availability": "UNKNOWN"
     },
     {

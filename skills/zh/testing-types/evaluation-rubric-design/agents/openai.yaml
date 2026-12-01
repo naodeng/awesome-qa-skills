@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-rubric-design
+interface:
+  display_name: "评估量规设计"
+  short_description: "设计互斥等级、可观察锚点、硬失败与弃权的可校准评估量规"
+  default_prompt: "Use the evaluation-rubric-design skill to design a calibrated rubric with exclusive levels, observable anchors, hard fails, and abstention."
+policy:
+  allow_implicit_invocation: true

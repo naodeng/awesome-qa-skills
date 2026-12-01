@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-workflow-evaluation
+interface:
+  display_name: "Multi-Agent Workflow Evaluation"
+  short_description: "Judge a multi-agent workflow by its overall goal, final state, and handoff gates instead of passing on subtask success"
+  default_prompt: "Use the multi-agent-workflow-evaluation skill to judge a multi-agent workflow against its overall goal, final state, and handoff gates."
+policy:
+  allow_implicit_invocation: true

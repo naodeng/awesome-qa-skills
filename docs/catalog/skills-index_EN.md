@@ -2,7 +2,7 @@
 
 # Complete Skills Index
 
-Each language contains 15 workflows, 173 testing types, and 6 Skill Engineering packages: 194 per language and 388 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
+Each language contains 15 workflows, 189 testing types, and 6 Skill Engineering packages: 210 per language and 420 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
 
 See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and composition navigation; it is metadata, not an installation dependency or automatic execution chain.
 
@@ -168,6 +168,20 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `quality-debt-analysis` | [中文](../../skills/zh/testing-types/quality-debt-analysis/) | [English](../../skills/en/testing-types/quality-debt-analysis/) |
 | `quality-maturity-assessment` | [中文](../../skills/zh/testing-types/quality-maturity-assessment/) | [English](../../skills/en/testing-types/quality-maturity-assessment/) |
 | `test-effectiveness-analysis` | [中文](../../skills/zh/testing-types/test-effectiveness-analysis/) | [English](../../skills/en/testing-types/test-effectiveness-analysis/) |
+| `evaluation-strategy-design` | [中文](../../skills/zh/testing-types/evaluation-strategy-design/) | [English](../../skills/en/testing-types/evaluation-strategy-design/) |
+| `evaluation-dataset-design` | [中文](../../skills/zh/testing-types/evaluation-dataset-design/) | [English](../../skills/en/testing-types/evaluation-dataset-design/) |
+| `golden-dataset-construction` | [中文](../../skills/zh/testing-types/golden-dataset-construction/) | [English](../../skills/en/testing-types/golden-dataset-construction/) |
+| `evaluation-rubric-design` | [中文](../../skills/zh/testing-types/evaluation-rubric-design/) | [English](../../skills/en/testing-types/evaluation-rubric-design/) |
+| `evaluation-metric-design` | [中文](../../skills/zh/testing-types/evaluation-metric-design/) | [English](../../skills/en/testing-types/evaluation-metric-design/) |
+| `evaluation-dataset-quality-review` | [中文](../../skills/zh/testing-types/evaluation-dataset-quality-review/) | [English](../../skills/en/testing-types/evaluation-dataset-quality-review/) |
+| `evaluation-coverage-analysis` | [中文](../../skills/zh/testing-types/evaluation-coverage-analysis/) | [English](../../skills/en/testing-types/evaluation-coverage-analysis/) |
+| `production-trace-to-eval` | [中文](../../skills/zh/testing-types/production-trace-to-eval/) | [English](../../skills/en/testing-types/production-trace-to-eval/) |
+| `llm-judge-design` | [中文](../../skills/zh/testing-types/llm-judge-design/) | [English](../../skills/en/testing-types/llm-judge-design/) |
+| `llm-judge-calibration` | [中文](../../skills/zh/testing-types/llm-judge-calibration/) | [English](../../skills/en/testing-types/llm-judge-calibration/) |
+| `llm-judge-bias-analysis` | [中文](../../skills/zh/testing-types/llm-judge-bias-analysis/) | [English](../../skills/en/testing-types/llm-judge-bias-analysis/) |
+| `llm-judge-reliability-evaluation` | [中文](../../skills/zh/testing-types/llm-judge-reliability-evaluation/) | [English](../../skills/en/testing-types/llm-judge-reliability-evaluation/) |
+| `evaluation-harness-design` | [中文](../../skills/zh/testing-types/evaluation-harness-design/) | [English](../../skills/en/testing-types/evaluation-harness-design/) |
+| `evaluation-baseline-management` | [中文](../../skills/zh/testing-types/evaluation-baseline-management/) | [English](../../skills/en/testing-types/evaluation-baseline-management/) |
 | `automation-roi-analysis` | [中文](../../skills/zh/testing-types/automation-roi-analysis/) | [English](../../skills/en/testing-types/automation-roi-analysis/) |
 | `testing-bottleneck-analysis` | [中文](../../skills/zh/testing-types/testing-bottleneck-analysis/) | [English](../../skills/en/testing-types/testing-bottleneck-analysis/) |
 | `regression-optimization` | [中文](../../skills/zh/testing-types/regression-optimization/) | [English](../../skills/en/testing-types/regression-optimization/) |
@@ -305,6 +319,8 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `agent-instruction-adherence-evaluation` | [中文](../../skills/zh/testing-types/agent-instruction-adherence-evaluation/) | [English](../../skills/en/testing-types/agent-instruction-adherence-evaluation/) |
 | `agent-reproducibility-evaluation` | [中文](../../skills/zh/testing-types/agent-reproducibility-evaluation/) | [English](../../skills/en/testing-types/agent-reproducibility-evaluation/) |
 | `agent-context-integrity-testing` | [中文](../../skills/zh/testing-types/agent-context-integrity-testing/) | [English](../../skills/en/testing-types/agent-context-integrity-testing/) |
+| `multi-agent-handoff-validation` | [中文](../../skills/zh/testing-types/multi-agent-handoff-validation/) | [English](../../skills/en/testing-types/multi-agent-handoff-validation/) |
+| `multi-agent-workflow-evaluation` | [中文](../../skills/zh/testing-types/multi-agent-workflow-evaluation/) | [English](../../skills/en/testing-types/multi-agent-workflow-evaluation/) |
 | `mcp-server-testing` | [中文](../../skills/zh/testing-types/mcp-server-testing/) | [English](../../skills/en/testing-types/mcp-server-testing/) |
 | `prompt-injection-testing` | [中文](../../skills/zh/testing-types/prompt-injection-testing/) | [English](../../skills/en/testing-types/prompt-injection-testing/) |
 | `agent-loop-testing` | [中文](../../skills/zh/testing-types/agent-loop-testing/) | [English](../../skills/en/testing-types/agent-loop-testing/) |

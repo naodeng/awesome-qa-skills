@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **194** Skills: 15 workflows + 173 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **210** Skills: 15 workflows + 189 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -166,6 +166,20 @@ Each language provides **194** Skills: 15 workflows + 173 testing types + 6 Skil
 | Quality Debt Analysis | [`quality-debt-analysis`](testing-types/quality-debt-analysis/) |
 | Quality Maturity Assessment | [`quality-maturity-assessment`](testing-types/quality-maturity-assessment/) |
 | Test Effectiveness Analysis | [`test-effectiveness-analysis`](testing-types/test-effectiveness-analysis/) |
+| Evaluation Strategy Design | [`evaluation-strategy-design`](testing-types/evaluation-strategy-design/) |
+| Evaluation Dataset Design | [`evaluation-dataset-design`](testing-types/evaluation-dataset-design/) |
+| Golden Dataset Construction | [`golden-dataset-construction`](testing-types/golden-dataset-construction/) |
+| Evaluation Rubric Design | [`evaluation-rubric-design`](testing-types/evaluation-rubric-design/) |
+| Evaluation Metric Design | [`evaluation-metric-design`](testing-types/evaluation-metric-design/) |
+| Evaluation Dataset Quality Review | [`evaluation-dataset-quality-review`](testing-types/evaluation-dataset-quality-review/) |
+| Evaluation Coverage Analysis | [`evaluation-coverage-analysis`](testing-types/evaluation-coverage-analysis/) |
+| Production Trace to Evaluation | [`production-trace-to-eval`](testing-types/production-trace-to-eval/) |
+| LLM Judge Design | [`llm-judge-design`](testing-types/llm-judge-design/) |
+| LLM Judge Calibration | [`llm-judge-calibration`](testing-types/llm-judge-calibration/) |
+| LLM Judge Bias Analysis | [`llm-judge-bias-analysis`](testing-types/llm-judge-bias-analysis/) |
+| LLM Judge Reliability Evaluation | [`llm-judge-reliability-evaluation`](testing-types/llm-judge-reliability-evaluation/) |
+| Evaluation Harness Design | [`evaluation-harness-design`](testing-types/evaluation-harness-design/) |
+| Evaluation Baseline Management | [`evaluation-baseline-management`](testing-types/evaluation-baseline-management/) |
 | Automation ROI Analysis | [`automation-roi-analysis`](testing-types/automation-roi-analysis/) |
 | Testing Bottleneck Analysis | [`testing-bottleneck-analysis`](testing-types/testing-bottleneck-analysis/) |
 | Regression Optimization | [`regression-optimization`](testing-types/regression-optimization/) |
@@ -303,6 +317,8 @@ Each language provides **194** Skills: 15 workflows + 173 testing types + 6 Skil
 | Agent Instruction Adherence Evaluation | [`agent-instruction-adherence-evaluation`](testing-types/agent-instruction-adherence-evaluation/) |
 | Agent Reproducibility Evaluation | [`agent-reproducibility-evaluation`](testing-types/agent-reproducibility-evaluation/) |
 | Agent Context Integrity Testing | [`agent-context-integrity-testing`](testing-types/agent-context-integrity-testing/) |
+| Multi-Agent Handoff Validation | [`multi-agent-handoff-validation`](testing-types/multi-agent-handoff-validation/) |
+| Multi-Agent Workflow Evaluation | [`multi-agent-workflow-evaluation`](testing-types/multi-agent-workflow-evaluation/) |
 | MCP Server Testing | [`mcp-server-testing`](testing-types/mcp-server-testing/) |
 | Prompt Injection Testing | [`prompt-injection-testing`](testing-types/prompt-injection-testing/) |
 | Agent Loop Testing | [`agent-loop-testing`](testing-types/agent-loop-testing/) |

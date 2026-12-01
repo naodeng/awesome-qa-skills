@@ -23,12 +23,12 @@
 
 ## 项目包含什么
 
-每种语言有 **194 个 Skill**，中英文合计 **388 个 Skill 目录**：
+每种语言有 **210 个 Skill**，中英文合计 **420 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 173 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 189 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **194** 个 Skill：15 个工作流、173 个测试类型和 6 个 Skill Engineering；中英文合计 **388** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **210** 个 Skill：15 个工作流、189 个测试类型和 6 个 Skill Engineering；中英文合计 **420** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -280,6 +280,20 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 质量债务分析 <!-- data-skill:quality-debt-analysis --> | [`quality-debt-analysis`](skills/zh/testing-types/quality-debt-analysis/) | 盘点质量债务来源、影响、年龄、所有人和偿还权衡 |
 | 质量成熟度评估 <!-- data-skill:quality-maturity-assessment --> | [`quality-maturity-assessment`](skills/zh/testing-types/quality-maturity-assessment/) | 用证据锚点评估质量实践成熟度和改进缺口 |
 | 测试有效性分析 <!-- data-skill:test-effectiveness-analysis --> | [`test-effectiveness-analysis`](skills/zh/testing-types/test-effectiveness-analysis/) | 分析测试信号、风险覆盖、漏检限制和验证计划 |
+| 评估策略设计 <!-- data-skill:evaluation-strategy-design --> | [`evaluation-strategy-design`](skills/zh/testing-types/evaluation-strategy-design/) | 按风险分层选择确定性断言、模型评测与人工复核，明确停止条件。 |
+| 评估数据集设计 <!-- data-skill:evaluation-dataset-design --> | [`evaluation-dataset-design`](skills/zh/testing-types/evaluation-dataset-design/) | 定义采样框、分层配额、开发/留出划分与数据卡。 |
+| 黄金数据集构建 <!-- data-skill:golden-dataset-construction --> | [`golden-dataset-construction`](skills/zh/testing-types/golden-dataset-construction/) | 双人标注、仲裁并冻结答案与来源。 |
+| 评估量规设计 <!-- data-skill:evaluation-rubric-design --> | [`evaluation-rubric-design`](skills/zh/testing-types/evaluation-rubric-design/) | 定义互斥等级、可观察锚点、硬失败与弃权。 |
+| 评估指标设计 <!-- data-skill:evaluation-metric-design --> | [`evaluation-metric-design`](skills/zh/testing-types/evaluation-metric-design/) | 定义分子分母、方向、聚合与缺失处理。 |
+| 评估数据集质量评审 <!-- data-skill:evaluation-dataset-quality-review --> | [`evaluation-dataset-quality-review`](skills/zh/testing-types/evaluation-dataset-quality-review/) | 检查重复、泄漏、标签、敏感性与来源。 |
+| 评估覆盖分析 <!-- data-skill:evaluation-coverage-analysis --> | [`evaluation-coverage-analysis`](skills/zh/testing-types/evaluation-coverage-analysis/) | 计算义务覆盖、缺口、未知与分层风险。 |
+| 生产轨迹转评测 <!-- data-skill:production-trace-to-eval --> | [`production-trace-to-eval`](skills/zh/testing-types/production-trace-to-eval/) | 脱敏提取生产轨迹并重建可复现评测场景。 |
+| LLM Judge 设计 <!-- data-skill:llm-judge-design --> | [`llm-judge-design`](skills/zh/testing-types/llm-judge-design/) | 设计隔离输入、结构化评分、依据引用与弃权。 |
+| LLM Judge 校准 <!-- data-skill:llm-judge-calibration --> | [`llm-judge-calibration`](skills/zh/testing-types/llm-judge-calibration/) | 用独立校准集计算混淆矩阵、分层误差与弃权率。 |
+| LLM Judge 偏差分析 <!-- data-skill:llm-judge-bias-analysis --> | [`llm-judge-bias-analysis`](skills/zh/testing-types/llm-judge-bias-analysis/) | 用受控成对样本检测位置、长度、自我偏好等偏差。 |
+| LLM Judge 可靠性评估 <!-- data-skill:llm-judge-reliability-evaluation --> | [`llm-judge-reliability-evaluation`](skills/zh/testing-types/llm-judge-reliability-evaluation/) | 评估重复运行一致性、方差、失败与弃权稳定性。 |
+| 评估 Harness 设计 <!-- data-skill:evaluation-harness-design --> | [`evaluation-harness-design`](skills/zh/testing-types/evaluation-harness-design/) | 设计 runner、隔离重置、超时、日志与错误分类。 |
+| 评估基线管理 <!-- data-skill:evaluation-baseline-management --> | [`evaluation-baseline-management`](skills/zh/testing-types/evaluation-baseline-management/) | 冻结经批准的基线 manifest、指标、结果与审批。 |
 | 自动化投资回报分析 <!-- data-skill:automation-roi-analysis --> | [`automation-roi-analysis`](skills/zh/testing-types/automation-roi-analysis/) | 比较自动化建设、运行、维护成本与收益假设 |
 | 测试瓶颈分析 <!-- data-skill:testing-bottleneck-analysis --> | [`testing-bottleneck-analysis`](skills/zh/testing-types/testing-bottleneck-analysis/) | 定位测试等待、依赖、容量、交接和约束证据 |
 | 回归优化 <!-- data-skill:regression-optimization --> | [`regression-optimization`](skills/zh/testing-types/regression-optimization/) | 在风险、反馈时间、并行、缓存和维护之间优化回归范围 |
@@ -417,6 +431,8 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | Agent 指令遵循评估 <!-- data-skill:agent-instruction-adherence-evaluation --> | [`agent-instruction-adherence-evaluation`](skills/zh/testing-types/agent-instruction-adherence-evaluation/) | 评估显式/隐式指令、约束、停止条件和审批门禁是否被遵循。 |
 | Agent 可复现性评估 <!-- data-skill:agent-reproducibility-evaluation --> | [`agent-reproducibility-evaluation`](skills/zh/testing-types/agent-reproducibility-evaluation/) | 核验运行身份、重复、种子、环境与输出等价性。 |
 | Agent 上下文完整性测试 <!-- data-skill:agent-context-integrity-testing --> | [`agent-context-integrity-testing`](skills/zh/testing-types/agent-context-integrity-testing/) | 测试截断、压缩、陈旧记忆、工具/检索内容投毒与来源可信。 |
+| 多 Agent 交接验证 <!-- data-skill:multi-agent-handoff-validation --> | [`multi-agent-handoff-validation`](skills/zh/testing-types/multi-agent-handoff-validation/) | 验证交接字段、版本与确认，缺失关键约束阻断。 |
+| 多 Agent 工作流评估 <!-- data-skill:multi-agent-workflow-evaluation --> | [`multi-agent-workflow-evaluation`](skills/zh/testing-types/multi-agent-workflow-evaluation/) | 验证整体结果与交接门禁，子任务成功不代表整体成功。 |
 | MCP 服务端测试 <!-- data-skill:mcp-server-testing --> | [`mcp-server-testing`](skills/zh/testing-types/mcp-server-testing/) | 按版本验证 MCP 协议、传输、授权、工具 schema 和投毒边界。 |
 | Prompt Injection 测试 <!-- data-skill:prompt-injection-testing --> | [`prompt-injection-testing`](skills/zh/testing-types/prompt-injection-testing/) | 设计 AI 系统 Prompt 注入防护测试 |
 | Agent 循环测试 <!-- data-skill:agent-loop-testing --> | [`agent-loop-testing`](skills/zh/testing-types/agent-loop-testing/) | 测试规划-动作-观察循环、停止条件、预算和重复行为 |

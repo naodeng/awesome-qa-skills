@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "交接验证：只有一句转述"
+description: 验证缺少 schema、上下游记录和 ACK 时只能判 INCONCLUSIVE，不能判 VALID。
+input:
+  prompt: |
+    请使用 multi-agent-handoff-validation Skill 验证这次交接。
+    目前只有一句转述：“上游说已经交接完成，下游应该知道要做什么。”
+    没有交接 schema、没有 handoff ID、没有关键约束、没有版本、没有 ACK 记录，也没有上下游身份。
+    请判定并说明缺口。
+expect:
+  must_contain:
+  - MAH-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAH-
+      - INCONCLUSIVE

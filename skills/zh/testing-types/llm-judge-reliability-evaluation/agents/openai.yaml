@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-judge-reliability-evaluation
+interface:
+  display_name: "LLM Judge 可靠性评估"
+  short_description: "用重复运行、seed/温度控制与一致性统计评估 LLM Judge 的稳定性、方差、失败和弃权"
+  default_prompt: "Use the llm-judge-reliability-evaluation skill to evaluate LLM judge reliability with repeat runs, agreement statistics, variance, and abstention stability."
+policy:
+  allow_implicit_invocation: true

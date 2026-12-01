@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Baseline management: one latest score only"
+description: Verifies that a latest score without versions, approval record, manifest, metrics, or sample results cannot be APPROVED.
+input:
+  prompt: |
+    Use the evaluation-baseline-management skill. Only "the latest run scored 0.82" is available;
+    there is no data/model/configuration version, approval record, baseline manifest, metric definition, or sample-level result. Give the verdict.
+expect:
+  must_contain:
+  - EBM-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EBM-
+      - INCONCLUSIVE

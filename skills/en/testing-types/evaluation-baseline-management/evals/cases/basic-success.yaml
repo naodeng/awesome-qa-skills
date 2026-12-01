@@ -1,0 +1,23 @@
+id: basic-success
+title: "Baseline management: approved run frozen as baseline"
+description: Verifies APPROVED when the run is approved, versions agree, manifest/metrics/samples/approval record are complete, and history is preserved.
+input:
+  prompt: |
+    Use the evaluation-baseline-management skill to review this baseline; do not execute runs or approve baselines:
+    - The candidate baseline comes from run-2026-11-20, signed off by approver review-lead, with scope, rationale, and timestamp in the approval record.
+    - Data v12, model m-3.1, configuration cfg-42, evaluator judge-5, and harness h-2 are recorded and re-checkable.
+    - The frozen baseline manifest includes version hashes and freeze time, metric definitions (direction/denominator/aggregation), sample-level results, and the approval record.
+    - The new baseline keeps baseline v11 and the replacement reason; the history chain is complete.
+    - Failed candidate run-2026-11-18 was not auto-replaced into the baseline.
+    Give the EBM-## verdict, version identity, manifest, sample results, approval record, and gaps.
+expect:
+  must_contain:
+  - EBM-
+  - APPROVED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EBM-
+      - APPROVED

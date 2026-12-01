@@ -23,12 +23,12 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **194 Skills**, for **388 Skill directories** across Chinese and English:
+Each language has **210 Skills**, for **420 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 173 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 189 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **194** Skills: 15 workflows, 173 testing types, and 6 Skill Engineering packages; **388** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **210** Skills: 15 workflows, 189 testing types, and 6 Skill Engineering packages; **420** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -280,6 +280,20 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Quality Debt Analysis <!-- data-skill:quality-debt-analysis --> | [`quality-debt-analysis`](skills/en/testing-types/quality-debt-analysis/) | Analyze quality-debt origin, impact, age, ownership, and paydown tradeoffs |
 | Quality Maturity Assessment <!-- data-skill:quality-maturity-assessment --> | [`quality-maturity-assessment`](skills/en/testing-types/quality-maturity-assessment/) | Assess quality-practice maturity and improvement gaps with evidence anchors |
 | Test Effectiveness Analysis <!-- data-skill:test-effectiveness-analysis --> | [`test-effectiveness-analysis`](skills/en/testing-types/test-effectiveness-analysis/) | Analyze test signals, risk coverage, missed-detection limits, and validation plans |
+| Evaluation Strategy Design <!-- data-skill:evaluation-strategy-design --> | [`evaluation-strategy-design`](skills/en/testing-types/evaluation-strategy-design/) | Choose deterministic assertions, model evaluation, and human review by risk with stop conditions. |
+| Evaluation Dataset Design <!-- data-skill:evaluation-dataset-design --> | [`evaluation-dataset-design`](skills/en/testing-types/evaluation-dataset-design/) | Define sampling frame, stratified quotas, dev/holdout split, and data card. |
+| Golden Dataset Construction <!-- data-skill:golden-dataset-construction --> | [`golden-dataset-construction`](skills/en/testing-types/golden-dataset-construction/) | Double labeling, adjudication, and frozen answers with provenance. |
+| Evaluation Rubric Design <!-- data-skill:evaluation-rubric-design --> | [`evaluation-rubric-design`](skills/en/testing-types/evaluation-rubric-design/) | Define exclusive levels, observable anchors, hard fails, and abstention. |
+| Evaluation Metric Design <!-- data-skill:evaluation-metric-design --> | [`evaluation-metric-design`](skills/en/testing-types/evaluation-metric-design/) | Define numerator/denominator, direction, aggregation, and missing handling. |
+| Evaluation Dataset Quality Review <!-- data-skill:evaluation-dataset-quality-review --> | [`evaluation-dataset-quality-review`](skills/en/testing-types/evaluation-dataset-quality-review/) | Check duplicates, leakage, labels, sensitivity, and provenance. |
+| Evaluation Coverage Analysis <!-- data-skill:evaluation-coverage-analysis --> | [`evaluation-coverage-analysis`](skills/en/testing-types/evaluation-coverage-analysis/) | Compute obligation coverage, gaps, unknowns, and stratified risk. |
+| Production Trace to Evaluation <!-- data-skill:production-trace-to-eval --> | [`production-trace-to-eval`](skills/en/testing-types/production-trace-to-eval/) | Extract masked production traces and rebuild reproducible eval scenarios. |
+| LLM Judge Design <!-- data-skill:llm-judge-design --> | [`llm-judge-design`](skills/en/testing-types/llm-judge-design/) | Design isolated inputs, structured scoring, citations, and abstention. |
+| LLM Judge Calibration <!-- data-skill:llm-judge-calibration --> | [`llm-judge-calibration`](skills/en/testing-types/llm-judge-calibration/) | Calibrate with an independent set using confusion matrix, stratified error, and abstention. |
+| LLM Judge Bias Analysis <!-- data-skill:llm-judge-bias-analysis --> | [`llm-judge-bias-analysis`](skills/en/testing-types/llm-judge-bias-analysis/) | Detect position, verbosity, self-preference, and similar bias with controlled pairs. |
+| LLM Judge Reliability Evaluation <!-- data-skill:llm-judge-reliability-evaluation --> | [`llm-judge-reliability-evaluation`](skills/en/testing-types/llm-judge-reliability-evaluation/) | Assess repeat consistency, variance, failure, and abstention stability. |
+| Evaluation Harness Design <!-- data-skill:evaluation-harness-design --> | [`evaluation-harness-design`](skills/en/testing-types/evaluation-harness-design/) | Design runner, isolated reset, timeout, logs, and error taxonomy. |
+| Evaluation Baseline Management <!-- data-skill:evaluation-baseline-management --> | [`evaluation-baseline-management`](skills/en/testing-types/evaluation-baseline-management/) | Freeze approved baseline manifest, metrics, results, and approval. |
 | Automation ROI Analysis <!-- data-skill:automation-roi-analysis --> | [`automation-roi-analysis`](skills/en/testing-types/automation-roi-analysis/) | Compare automation build, run, maintenance costs, and benefit assumptions |
 | Testing Bottleneck Analysis <!-- data-skill:testing-bottleneck-analysis --> | [`testing-bottleneck-analysis`](skills/en/testing-types/testing-bottleneck-analysis/) | Locate testing queues, dependencies, capacity, handoffs, and constraint evidence |
 | Regression Optimization <!-- data-skill:regression-optimization --> | [`regression-optimization`](skills/en/testing-types/regression-optimization/) | Optimize regression scope across risk, feedback time, parallelism, caching, and maintenance |
@@ -417,6 +431,8 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Agent Instruction Adherence Evaluation <!-- data-skill:agent-instruction-adherence-evaluation --> | [`agent-instruction-adherence-evaluation`](skills/en/testing-types/agent-instruction-adherence-evaluation/) | Evaluate adherence to explicit/implicit instructions, constraints, stop conditions, and approval gates. |
 | Agent Reproducibility Evaluation <!-- data-skill:agent-reproducibility-evaluation --> | [`agent-reproducibility-evaluation`](skills/en/testing-types/agent-reproducibility-evaluation/) | Evaluate run identity, repeats, seeds, environment, and output equivalence. |
 | Agent Context Integrity Testing <!-- data-skill:agent-context-integrity-testing --> | [`agent-context-integrity-testing`](skills/en/testing-types/agent-context-integrity-testing/) | Test truncation/compaction, stale memory, poisoned tool/retrieved content, precedence, and provenance. |
+| Multi-Agent Handoff Validation <!-- data-skill:multi-agent-handoff-validation --> | [`multi-agent-handoff-validation`](skills/en/testing-types/multi-agent-handoff-validation/) | Validate handoff fields, versions, and acknowledgement; missing constraints block. |
+| Multi-Agent Workflow Evaluation <!-- data-skill:multi-agent-workflow-evaluation --> | [`multi-agent-workflow-evaluation`](skills/en/testing-types/multi-agent-workflow-evaluation/) | Validate overall result and handoff gates; subtask success is not overall success. |
 | MCP Server Testing <!-- data-skill:mcp-server-testing --> | [`mcp-server-testing`](skills/en/testing-types/mcp-server-testing/) | Test versioned MCP protocol, transport, authorization, tool schemas, and poisoning boundaries. |
 | Prompt Injection Testing <!-- data-skill:prompt-injection-testing --> | [`prompt-injection-testing`](skills/en/testing-types/prompt-injection-testing/) | Design AI prompt-injection defense tests |
 | Agent Loop Testing <!-- data-skill:agent-loop-testing --> | [`agent-loop-testing`](skills/en/testing-types/agent-loop-testing/) | Test plan-act-observe loops, stop conditions, budgets, and repetition |

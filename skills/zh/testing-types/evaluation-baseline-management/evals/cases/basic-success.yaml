@@ -1,0 +1,23 @@
+id: basic-success
+title: "基线管理：已批准运行冻结为基线"
+description: 验证已批准运行、版本一致、manifest/指标/样本/批准记录完整且历史保留时判 APPROVED。
+input:
+  prompt: |
+    请使用 evaluation-baseline-management Skill 评审基线，不执行运行、不批准基线：
+    - 候选基线来自 run-2026-11-20，审批人 review-lead 已签核，批准记录含范围、依据和时间；
+    - 数据 v12、模型 m-3.1、配置 cfg-42、评测器 judge-5、harness h-2 版本已记录并可复核；
+    - 已冻结基线 manifest（含版本哈希与冻结时间）、指标定义（方向/分母/聚合）、样本级结果与批准记录；
+    - 新基线保留旧基线 v11 及其替换原因，历史链完整；
+    - 失败候选 run-2026-11-18 未被自动替换为基线。
+    请给出 EBM-## 判定、版本身份、manifest、样本结果、批准记录和缺口。
+expect:
+  must_contain:
+  - EBM-
+  - APPROVED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EBM-
+      - APPROVED

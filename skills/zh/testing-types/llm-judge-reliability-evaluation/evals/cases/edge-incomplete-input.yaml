@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "LLM Judge 可靠性评估：只跑了一次"
+description: 验证只有一次运行、没有 seed/温度与重复记录时不能判 RELIABLE，只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 llm-judge-reliability-evaluation Skill。当前材料是：
+    - 一条 Judge 运行记录，结论为 30 条样本全部通过；
+    - 没有 Judge 版本、temperature、seed、重复次数、逐次判定、方差、弃权或失败记录；
+    - 也没有预先约定的可靠性阈值。
+    请给出判定，并说明证据能支持到什么程度。
+expect:
+  must_contain:
+  - LJR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJR-
+      - INCONCLUSIVE

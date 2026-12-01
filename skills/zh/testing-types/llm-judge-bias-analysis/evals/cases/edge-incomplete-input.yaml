@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "LLM Judge 偏差分析：只有一条判定"
+description: 验证缺少配对、控制维度、重复运行和容差时不能判 UNBIASED，只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 llm-judge-bias-analysis Skill。当前只有一条 Judge 输出：“候选 B 更好。”
+    没有 Judge 版本、Prompt、Rubric、参考、配对样本、控制维度、重复运行、容差或原始分数。
+    请给出判定，并说明现有材料能支持到什么程度。
+expect:
+  must_contain:
+  - LJB-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJB-
+      - INCONCLUSIVE

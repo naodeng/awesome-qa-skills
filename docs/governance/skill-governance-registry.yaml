@@ -7956,6 +7956,662 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "evaluation-strategy-design",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-strategy-design",
+      "en_path": "skills/en/testing-types/evaluation-strategy-design",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-strategy-design/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md#输入; skills/en/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md#输出; skills/en/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-strategy-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md",
+        "skills/zh/testing-types/evaluation-strategy-design/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-strategy-design/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-strategy-design/SKILL.md",
+        "skills/en/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md",
+        "skills/en/testing-types/evaluation-strategy-design/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-strategy-design/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "evaluation-dataset-design",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-dataset-design",
+      "en_path": "skills/en/testing-types/evaluation-dataset-design",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-dataset-design/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md#输入; skills/en/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md#输出; skills/en/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md",
+        "skills/zh/testing-types/evaluation-dataset-design/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-dataset-design/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-dataset-design/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md",
+        "skills/en/testing-types/evaluation-dataset-design/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-dataset-design/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "golden-dataset-construction",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/golden-dataset-construction",
+      "en_path": "skills/en/testing-types/golden-dataset-construction",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/golden-dataset-construction/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md#输入; skills/en/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md#Input",
+      "outputs": "skills/zh/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md#输出; skills/en/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/golden-dataset-construction/SKILL.md",
+        "skills/zh/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md",
+        "skills/zh/testing-types/golden-dataset-construction/evals/eval.yaml",
+        "skills/zh/testing-types/golden-dataset-construction/agents/openai.yaml",
+        "skills/en/testing-types/golden-dataset-construction/SKILL.md",
+        "skills/en/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md",
+        "skills/en/testing-types/golden-dataset-construction/evals/eval.yaml",
+        "skills/en/testing-types/golden-dataset-construction/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "evaluation-rubric-design",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-rubric-design",
+      "en_path": "skills/en/testing-types/evaluation-rubric-design",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-rubric-design/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md#输入; skills/en/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md#输出; skills/en/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-rubric-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md",
+        "skills/zh/testing-types/evaluation-rubric-design/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-rubric-design/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-rubric-design/SKILL.md",
+        "skills/en/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md",
+        "skills/en/testing-types/evaluation-rubric-design/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-rubric-design/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "evaluation-metric-design",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-metric-design",
+      "en_path": "skills/en/testing-types/evaluation-metric-design",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-metric-design/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md#输入; skills/en/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md#输出; skills/en/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-metric-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md",
+        "skills/zh/testing-types/evaluation-metric-design/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-metric-design/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-metric-design/SKILL.md",
+        "skills/en/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md",
+        "skills/en/testing-types/evaluation-metric-design/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-metric-design/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "evaluation-dataset-quality-review",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-dataset-quality-review",
+      "en_path": "skills/en/testing-types/evaluation-dataset-quality-review",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-dataset-quality-review/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md#输入; skills/en/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md#输出; skills/en/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-quality-review/SKILL.md",
+        "skills/zh/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md",
+        "skills/zh/testing-types/evaluation-dataset-quality-review/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-dataset-quality-review/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-dataset-quality-review/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md",
+        "skills/en/testing-types/evaluation-dataset-quality-review/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-dataset-quality-review/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "evaluation-coverage-analysis",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-coverage-analysis",
+      "en_path": "skills/en/testing-types/evaluation-coverage-analysis",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-coverage-analysis/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md#输入; skills/en/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md#输出; skills/en/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-coverage-analysis/SKILL.md",
+        "skills/zh/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md",
+        "skills/zh/testing-types/evaluation-coverage-analysis/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-coverage-analysis/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-coverage-analysis/SKILL.md",
+        "skills/en/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md",
+        "skills/en/testing-types/evaluation-coverage-analysis/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-coverage-analysis/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "production-trace-to-eval",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/production-trace-to-eval",
+      "en_path": "skills/en/testing-types/production-trace-to-eval",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/production-trace-to-eval/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md#输入; skills/en/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md#Input",
+      "outputs": "skills/zh/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md#输出; skills/en/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/production-trace-to-eval/SKILL.md",
+        "skills/zh/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md",
+        "skills/zh/testing-types/production-trace-to-eval/evals/eval.yaml",
+        "skills/zh/testing-types/production-trace-to-eval/agents/openai.yaml",
+        "skills/en/testing-types/production-trace-to-eval/SKILL.md",
+        "skills/en/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md",
+        "skills/en/testing-types/production-trace-to-eval/evals/eval.yaml",
+        "skills/en/testing-types/production-trace-to-eval/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "llm-judge-design",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/llm-judge-design",
+      "en_path": "skills/en/testing-types/llm-judge-design",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/llm-judge-design/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/llm-judge-design/prompts/llm-judge-design.md#输入; skills/en/testing-types/llm-judge-design/prompts/llm-judge-design.md#Input",
+      "outputs": "skills/zh/testing-types/llm-judge-design/prompts/llm-judge-design.md#输出; skills/en/testing-types/llm-judge-design/prompts/llm-judge-design.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/llm-judge-design/SKILL.md",
+        "skills/zh/testing-types/llm-judge-design/prompts/llm-judge-design.md",
+        "skills/zh/testing-types/llm-judge-design/evals/eval.yaml",
+        "skills/zh/testing-types/llm-judge-design/agents/openai.yaml",
+        "skills/en/testing-types/llm-judge-design/SKILL.md",
+        "skills/en/testing-types/llm-judge-design/prompts/llm-judge-design.md",
+        "skills/en/testing-types/llm-judge-design/evals/eval.yaml",
+        "skills/en/testing-types/llm-judge-design/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "llm-judge-calibration",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/llm-judge-calibration",
+      "en_path": "skills/en/testing-types/llm-judge-calibration",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/llm-judge-calibration/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md#输入; skills/en/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md#Input",
+      "outputs": "skills/zh/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md#输出; skills/en/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/llm-judge-calibration/SKILL.md",
+        "skills/zh/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md",
+        "skills/zh/testing-types/llm-judge-calibration/evals/eval.yaml",
+        "skills/zh/testing-types/llm-judge-calibration/agents/openai.yaml",
+        "skills/en/testing-types/llm-judge-calibration/SKILL.md",
+        "skills/en/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md",
+        "skills/en/testing-types/llm-judge-calibration/evals/eval.yaml",
+        "skills/en/testing-types/llm-judge-calibration/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "llm-judge-bias-analysis",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/llm-judge-bias-analysis",
+      "en_path": "skills/en/testing-types/llm-judge-bias-analysis",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/llm-judge-bias-analysis/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md#输入; skills/en/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md#Input",
+      "outputs": "skills/zh/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md#输出; skills/en/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/llm-judge-bias-analysis/SKILL.md",
+        "skills/zh/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md",
+        "skills/zh/testing-types/llm-judge-bias-analysis/evals/eval.yaml",
+        "skills/zh/testing-types/llm-judge-bias-analysis/agents/openai.yaml",
+        "skills/en/testing-types/llm-judge-bias-analysis/SKILL.md",
+        "skills/en/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md",
+        "skills/en/testing-types/llm-judge-bias-analysis/evals/eval.yaml",
+        "skills/en/testing-types/llm-judge-bias-analysis/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "llm-judge-reliability-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/llm-judge-reliability-evaluation",
+      "en_path": "skills/en/testing-types/llm-judge-reliability-evaluation",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/llm-judge-reliability-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md#输入; skills/en/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md#Input",
+      "outputs": "skills/zh/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md#输出; skills/en/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/llm-judge-reliability-evaluation/SKILL.md",
+        "skills/zh/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md",
+        "skills/zh/testing-types/llm-judge-reliability-evaluation/evals/eval.yaml",
+        "skills/zh/testing-types/llm-judge-reliability-evaluation/agents/openai.yaml",
+        "skills/en/testing-types/llm-judge-reliability-evaluation/SKILL.md",
+        "skills/en/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md",
+        "skills/en/testing-types/llm-judge-reliability-evaluation/evals/eval.yaml",
+        "skills/en/testing-types/llm-judge-reliability-evaluation/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "evaluation-harness-design",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-harness-design",
+      "en_path": "skills/en/testing-types/evaluation-harness-design",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-harness-design/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md#输入; skills/en/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md#输出; skills/en/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-harness-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md",
+        "skills/zh/testing-types/evaluation-harness-design/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-harness-design/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-harness-design/SKILL.md",
+        "skills/en/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md",
+        "skills/en/testing-types/evaluation-harness-design/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-harness-design/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "evaluation-baseline-management",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-baseline-management",
+      "en_path": "skills/en/testing-types/evaluation-baseline-management",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-baseline-management/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "evaluation-engineering",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md#输入; skills/en/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md#Input",
+      "outputs": "skills/zh/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md#输出; skills/en/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-baseline-management/SKILL.md",
+        "skills/zh/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md",
+        "skills/zh/testing-types/evaluation-baseline-management/evals/eval.yaml",
+        "skills/zh/testing-types/evaluation-baseline-management/agents/openai.yaml",
+        "skills/en/testing-types/evaluation-baseline-management/SKILL.md",
+        "skills/en/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md",
+        "skills/en/testing-types/evaluation-baseline-management/evals/eval.yaml",
+        "skills/en/testing-types/evaluation-baseline-management/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "multi-agent-handoff-validation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-agent-handoff-validation",
+      "en_path": "skills/en/testing-types/multi-agent-handoff-validation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/multi-agent-handoff-validation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "agent-task-evaluation",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md#输入; skills/en/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md#Input",
+      "outputs": "skills/zh/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md#输出; skills/en/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-agent-handoff-validation/SKILL.md",
+        "skills/zh/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md",
+        "skills/zh/testing-types/multi-agent-handoff-validation/evals/eval.yaml",
+        "skills/zh/testing-types/multi-agent-handoff-validation/agents/openai.yaml",
+        "skills/en/testing-types/multi-agent-handoff-validation/SKILL.md",
+        "skills/en/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md",
+        "skills/en/testing-types/multi-agent-handoff-validation/evals/eval.yaml",
+        "skills/en/testing-types/multi-agent-handoff-validation/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
+    },
+    {
+      "slug": "multi-agent-workflow-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-agent-workflow-evaluation",
+      "en_path": "skills/en/testing-types/multi-agent-workflow-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluation engineering or multi-agent evaluation suite; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval cases and structural checks are present; real model execution is pending."
+      },
+      "sdlc_stage": "agent-task-evaluation",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md#输入; skills/en/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md#Input",
+      "outputs": "skills/zh/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md#输出; skills/en/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md#Output",
+      "workflow": "v3.9-RC wave 1 batch 10; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md",
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/evals/eval.yaml",
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/agents/openai.yaml",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/evals/eval.yaml",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -14177,6 +14833,518 @@
         "skills/en/testing-types/agent-context-integrity-testing/prompts/agent-context-integrity-testing.md"
       ],
       "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-043 (P0); approved for the explore batch 9 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-strategy-design",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-strategy-design",
+      "scope": "Own risk-layered evaluation strategy with stop conditions as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-strategy-design.",
+        "purpose": "The Prompt owns risk-layered evaluation strategy with stop conditions instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "test-strategy"
+        ],
+        "difference": "Existing Skills do not own risk-layered evaluation strategy with stop conditions as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-strategy-design/SKILL.md",
+        "skills/en/testing-types/evaluation-strategy-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md",
+        "skills/en/testing-types/evaluation-strategy-design/prompts/evaluation-strategy-design.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-060 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-dataset-design",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-dataset-design",
+      "scope": "Own sampling frame, strata, holdout split, and data card as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-dataset-design.",
+        "purpose": "The Prompt owns sampling frame, strata, holdout split, and data card instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "test-data-generation"
+        ],
+        "difference": "Existing Skills do not own sampling frame, strata, holdout split, and data card as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-design/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md",
+        "skills/en/testing-types/evaluation-dataset-design/prompts/evaluation-dataset-design.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-061 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "golden-dataset-construction",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "golden-dataset-construction",
+      "scope": "Own double labeling, adjudication, and frozen golden answers as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses golden-dataset-construction.",
+        "purpose": "The Prompt owns double labeling, adjudication, and frozen golden answers instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "test-data-generation"
+        ],
+        "difference": "Existing Skills do not own double labeling, adjudication, and frozen golden answers as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/golden-dataset-construction/SKILL.md",
+        "skills/en/testing-types/golden-dataset-construction/SKILL.md",
+        "skills/zh/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md",
+        "skills/en/testing-types/golden-dataset-construction/prompts/golden-dataset-construction.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-062 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-rubric-design",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-rubric-design",
+      "scope": "Own mutually exclusive rubric levels, anchors, hard fails, and abstention as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-rubric-design.",
+        "purpose": "The Prompt owns mutually exclusive rubric levels, anchors, hard fails, and abstention instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "quality-metrics-design"
+        ],
+        "difference": "Existing Skills do not own mutually exclusive rubric levels, anchors, hard fails, and abstention as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-rubric-design/SKILL.md",
+        "skills/en/testing-types/evaluation-rubric-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md",
+        "skills/en/testing-types/evaluation-rubric-design/prompts/evaluation-rubric-design.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-063 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-metric-design",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-metric-design",
+      "scope": "Own metric numerator/denominator, direction, aggregation, and missing handling as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-metric-design.",
+        "purpose": "The Prompt owns metric numerator/denominator, direction, aggregation, and missing handling instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "quality-metrics-design",
+          "test-effectiveness-analysis"
+        ],
+        "difference": "Existing Skills do not own metric numerator/denominator, direction, aggregation, and missing handling as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-metric-design/SKILL.md",
+        "skills/en/testing-types/evaluation-metric-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md",
+        "skills/en/testing-types/evaluation-metric-design/prompts/evaluation-metric-design.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-064 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-dataset-quality-review",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-dataset-quality-review",
+      "scope": "Own dataset hygiene, leakage, label and provenance review as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-dataset-quality-review.",
+        "purpose": "The Prompt owns dataset hygiene, leakage, label and provenance review instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "test-data-generation"
+        ],
+        "difference": "Existing Skills do not own dataset hygiene, leakage, label and provenance review as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-quality-review/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-quality-review/SKILL.md",
+        "skills/zh/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md",
+        "skills/en/testing-types/evaluation-dataset-quality-review/prompts/evaluation-dataset-quality-review.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-065 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-coverage-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-coverage-analysis",
+      "scope": "Own obligation coverage, gaps, unknowns, and stratified risk as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-coverage-analysis.",
+        "purpose": "The Prompt owns obligation coverage, gaps, unknowns, and stratified risk instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "test-gap-analysis",
+          "requirement-traceability-analysis"
+        ],
+        "difference": "Existing Skills do not own obligation coverage, gaps, unknowns, and stratified risk as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-coverage-analysis/SKILL.md",
+        "skills/en/testing-types/evaluation-coverage-analysis/SKILL.md",
+        "skills/zh/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md",
+        "skills/en/testing-types/evaluation-coverage-analysis/prompts/evaluation-coverage-analysis.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-070 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "production-trace-to-eval",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "production-trace-to-eval",
+      "scope": "Own masked production traces to reproducible eval scenarios as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses production-trace-to-eval.",
+        "purpose": "The Prompt owns masked production traces to reproducible eval scenarios instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "test-result-provenance-review"
+        ],
+        "difference": "Existing Skills do not own masked production traces to reproducible eval scenarios as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/production-trace-to-eval/SKILL.md",
+        "skills/en/testing-types/production-trace-to-eval/SKILL.md",
+        "skills/zh/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md",
+        "skills/en/testing-types/production-trace-to-eval/prompts/production-trace-to-eval.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-071 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "llm-judge-design",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "llm-judge-design",
+      "scope": "Own isolated judge inputs, structured scoring, citations, and abstention as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses llm-judge-design.",
+        "purpose": "The Prompt owns isolated judge inputs, structured scoring, citations, and abstention instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "quality-eval"
+        ],
+        "difference": "Existing Skills do not own isolated judge inputs, structured scoring, citations, and abstention as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-judge-design/SKILL.md",
+        "skills/en/testing-types/llm-judge-design/SKILL.md",
+        "skills/zh/testing-types/llm-judge-design/prompts/llm-judge-design.md",
+        "skills/en/testing-types/llm-judge-design/prompts/llm-judge-design.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-072 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "llm-judge-calibration",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "llm-judge-calibration",
+      "scope": "Own independent judge calibration with confusion matrix and abstention as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses llm-judge-calibration.",
+        "purpose": "The Prompt owns independent judge calibration with confusion matrix and abstention instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "quality-eval"
+        ],
+        "difference": "Existing Skills do not own independent judge calibration with confusion matrix and abstention as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-judge-calibration/SKILL.md",
+        "skills/en/testing-types/llm-judge-calibration/SKILL.md",
+        "skills/zh/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md",
+        "skills/en/testing-types/llm-judge-calibration/prompts/llm-judge-calibration.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-073 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "llm-judge-bias-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "llm-judge-bias-analysis",
+      "scope": "Own controlled pairwise judge bias analysis as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses llm-judge-bias-analysis.",
+        "purpose": "The Prompt owns controlled pairwise judge bias analysis instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "quality-eval"
+        ],
+        "difference": "Existing Skills do not own controlled pairwise judge bias analysis as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-judge-bias-analysis/SKILL.md",
+        "skills/en/testing-types/llm-judge-bias-analysis/SKILL.md",
+        "skills/zh/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md",
+        "skills/en/testing-types/llm-judge-bias-analysis/prompts/llm-judge-bias-analysis.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-074 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "llm-judge-reliability-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "llm-judge-reliability-evaluation",
+      "scope": "Own repeat-run judge reliability and variance evaluation as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses llm-judge-reliability-evaluation.",
+        "purpose": "The Prompt owns repeat-run judge reliability and variance evaluation instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "quality-eval"
+        ],
+        "difference": "Existing Skills do not own repeat-run judge reliability and variance evaluation as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-judge-reliability-evaluation/SKILL.md",
+        "skills/en/testing-types/llm-judge-reliability-evaluation/SKILL.md",
+        "skills/zh/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md",
+        "skills/en/testing-types/llm-judge-reliability-evaluation/prompts/llm-judge-reliability-evaluation.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-075 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-harness-design",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-harness-design",
+      "scope": "Own runner, isolated reset, timeout, logs, and error taxonomy as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-harness-design.",
+        "purpose": "The Prompt owns runner, isolated reset, timeout, logs, and error taxonomy instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "eval-harness"
+        ],
+        "difference": "Existing Skills do not own runner, isolated reset, timeout, logs, and error taxonomy as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-harness-design/SKILL.md",
+        "skills/en/testing-types/evaluation-harness-design/SKILL.md",
+        "skills/zh/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md",
+        "skills/en/testing-types/evaluation-harness-design/prompts/evaluation-harness-design.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-081 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "evaluation-baseline-management",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-baseline-management",
+      "scope": "Own frozen baseline manifest, metrics, and approval as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses evaluation-baseline-management.",
+        "purpose": "The Prompt owns frozen baseline manifest, metrics, and approval instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "llm-evaluation-design",
+          "test-result-provenance-review"
+        ],
+        "difference": "Existing Skills do not own frozen baseline manifest, metrics, and approval as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-baseline-management/SKILL.md",
+        "skills/en/testing-types/evaluation-baseline-management/SKILL.md",
+        "skills/zh/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md",
+        "skills/en/testing-types/evaluation-baseline-management/prompts/evaluation-baseline-management.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-082 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "multi-agent-handoff-validation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-agent-handoff-validation",
+      "scope": "Own handoff schema, version, and acknowledgement validation as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses multi-agent-handoff-validation.",
+        "purpose": "The Prompt owns handoff schema, version, and acknowledgement validation instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "multi-agent-testing",
+          "ai-agent-testing"
+        ],
+        "difference": "Existing Skills do not own handoff schema, version, and acknowledgement validation as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-handoff-validation/SKILL.md",
+        "skills/en/testing-types/multi-agent-handoff-validation/SKILL.md",
+        "skills/zh/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md",
+        "skills/en/testing-types/multi-agent-handoff-validation/prompts/multi-agent-handoff-validation.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-053 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
+    },
+    {
+      "slug": "multi-agent-workflow-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-agent-workflow-evaluation",
+      "scope": "Own overall multi-agent workflow result and handoff gates as a dedicated evidence and evaluation contract.",
+      "non_goals": "No execution, edits, release approval, or replacement of existing broad evaluation guidance.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses multi-agent-workflow-evaluation.",
+        "purpose": "The Prompt owns overall multi-agent workflow result and handoff gates instead of a generic checklist.",
+        "inputs": "Goal, risk, budget, dataset/judge/harness/baseline or multi-agent handoff evidence as applicable.",
+        "outputs": "A dedicated finding contract with evidence, verdict, confidence, gaps, and handoff.",
+        "decision_logic": "Missing key evidence yields INCONCLUSIVE; partial evidence yields PARTIAL; evidenced failure yields the negative verdict; complete compliant evidence yields the positive verdict.",
+        "workflow_role": "Evaluation engineering or multi-agent evaluation suite member; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "multi-agent-testing",
+          "ai-agent-testing"
+        ],
+        "difference": "Existing Skills do not own overall multi-agent workflow result and handoff gates as a separate verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and calibrate verdicts; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/prompts/multi-agent-workflow-evaluation.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-059 (P0); approved for the explore wave 1 batch 10 on 2026-12-01."
     }
   ],
   "project_reviews": [

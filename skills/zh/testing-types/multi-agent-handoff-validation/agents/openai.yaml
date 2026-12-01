@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-handoff-validation
+interface:
+  display_name: "多 Agent 交接验证"
+  short_description: "验证多 Agent 交接的字段、关键约束、版本与确认，缺失关键约束即阻断"
+  default_prompt: "Use the multi-agent-handoff-validation skill to validate a multi-agent handoff schema, versions, critical constraints, and acknowledgement before downstream work proceeds."
+policy:
+  allow_implicit_invocation: true

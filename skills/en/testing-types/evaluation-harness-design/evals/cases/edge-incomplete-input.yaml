@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Harness design: a one-line request"
+description: Verifies that a request without task interface, environment, budget, evaluator contract, isolation, or logs cannot be SOUND.
+input:
+  prompt: |
+    Use the evaluation-harness-design skill. The requirement is only: "Build a harness for Agent evaluation; it just needs to run tasks."
+
+    There is no task interface, environment, budget, evaluator contract, isolated reset, timeout, logging, or error taxonomy. Give the verdict.
+expect:
+  must_contain:
+  - EHD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EHD-
+      - INCONCLUSIVE

@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **194** 个 Skill：15 workflows + 173 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **210** 个 Skill：15 workflows + 189 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -166,6 +166,20 @@
 | 质量债务分析 | [`quality-debt-analysis`](testing-types/quality-debt-analysis/) |
 | 质量成熟度评估 | [`quality-maturity-assessment`](testing-types/quality-maturity-assessment/) |
 | 测试有效性分析 | [`test-effectiveness-analysis`](testing-types/test-effectiveness-analysis/) |
+| 评估策略设计 | [`evaluation-strategy-design`](testing-types/evaluation-strategy-design/) |
+| 评估数据集设计 | [`evaluation-dataset-design`](testing-types/evaluation-dataset-design/) |
+| 黄金数据集构建 | [`golden-dataset-construction`](testing-types/golden-dataset-construction/) |
+| 评估量规设计 | [`evaluation-rubric-design`](testing-types/evaluation-rubric-design/) |
+| 评估指标设计 | [`evaluation-metric-design`](testing-types/evaluation-metric-design/) |
+| 评估数据集质量评审 | [`evaluation-dataset-quality-review`](testing-types/evaluation-dataset-quality-review/) |
+| 评估覆盖分析 | [`evaluation-coverage-analysis`](testing-types/evaluation-coverage-analysis/) |
+| 生产轨迹转评测 | [`production-trace-to-eval`](testing-types/production-trace-to-eval/) |
+| LLM Judge 设计 | [`llm-judge-design`](testing-types/llm-judge-design/) |
+| LLM Judge 校准 | [`llm-judge-calibration`](testing-types/llm-judge-calibration/) |
+| LLM Judge 偏差分析 | [`llm-judge-bias-analysis`](testing-types/llm-judge-bias-analysis/) |
+| LLM Judge 可靠性评估 | [`llm-judge-reliability-evaluation`](testing-types/llm-judge-reliability-evaluation/) |
+| 评估 Harness 设计 | [`evaluation-harness-design`](testing-types/evaluation-harness-design/) |
+| 评估基线管理 | [`evaluation-baseline-management`](testing-types/evaluation-baseline-management/) |
 | 自动化投资回报分析 | [`automation-roi-analysis`](testing-types/automation-roi-analysis/) |
 | 测试瓶颈分析 | [`testing-bottleneck-analysis`](testing-types/testing-bottleneck-analysis/) |
 | 回归优化 | [`regression-optimization`](testing-types/regression-optimization/) |
@@ -303,6 +317,8 @@
 | Agent 指令遵循评估 | [`agent-instruction-adherence-evaluation`](testing-types/agent-instruction-adherence-evaluation/) |
 | Agent 可复现性评估 | [`agent-reproducibility-evaluation`](testing-types/agent-reproducibility-evaluation/) |
 | Agent 上下文完整性测试 | [`agent-context-integrity-testing`](testing-types/agent-context-integrity-testing/) |
+| 多 Agent 交接验证 | [`multi-agent-handoff-validation`](testing-types/multi-agent-handoff-validation/) |
+| 多 Agent 工作流评估 | [`multi-agent-workflow-evaluation`](testing-types/multi-agent-workflow-evaluation/) |
 | MCP 服务端测试 | [`mcp-server-testing`](testing-types/mcp-server-testing/) |
 | Prompt Injection 测试 | [`prompt-injection-testing`](testing-types/prompt-injection-testing/) |
 | Agent 循环测试 | [`agent-loop-testing`](testing-types/agent-loop-testing/) |

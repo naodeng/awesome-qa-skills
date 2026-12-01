@@ -1,0 +1,22 @@
+id: basic-success
+title: "覆盖分析：每个义务都有映射"
+description: 验证所有义务都有有效映射证据、重复样本不抬高覆盖时判 COVERED。
+input:
+  prompt: |
+    请使用 evaluation-coverage-analysis Skill 只做覆盖分析，不执行测试：
+    - 义务清单 v1：O1（高，删除操作必须鉴权）、O2（中，分页上限）、O3（低，空状态文案）。
+    - 风险权重：高=5，中=3，低=1。
+    - 样本清单 v3：S1 映射 O1，有 oracle 与证据；S2 映射 O2，有 oracle；S3 是 S2 的重复场景，也映射 O2；S4 映射 O3，有 oracle。
+    - 将 S3 按 S2 去重；每个义务至少有一条有效映射样本。
+    请给出 ECA-## 判定、逐义务覆盖、分层覆盖和缺口。
+expect:
+  must_contain:
+  - ECA-
+  - COVERED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ECA-
+      - COVERED

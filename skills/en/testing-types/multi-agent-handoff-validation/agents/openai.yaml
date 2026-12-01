@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-handoff-validation
+interface:
+  display_name: "Multi-Agent Handoff Validation"
+  short_description: "Validate handoff schema fields, critical constraints, versions, and acknowledgement before downstream work proceeds"
+  default_prompt: "Use the multi-agent-handoff-validation skill to validate a multi-agent handoff schema, versions, critical constraints, and acknowledgement before downstream work proceeds."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,24 @@
+id: basic-success
+title: "生产轨迹转评测：授权、脱敏、可复现"
+description: 验证授权轨迹具备失败证据、已脱敏、最小化提取、可复现且预期经人工确认时判 SAFE。
+input:
+  prompt: |
+    请使用 production-trace-to-eval Skill 只做评审，不在生产重放、不复制生产数据：
+    - 授权：事件 INC-42，已批准用于评测，保留 90 天，负责人为值班 A。
+    - 轨迹：tr-7，来自 POST /orders 的无效优惠券失败路径。
+    - 失败证据：错误 span，以及响应中的错误订单总额。
+    - 脱敏：提取前按规则 R2 对 bearer token、客户邮箱和订单 ID 掩码；请求顺序、错误路径和载荷形状保留。
+    - 提取：4 个请求字段、3 个响应字段和错误码；场景 sc-7 固定服务版本 v3.2，并使用优惠券服务桩。
+    - 预期：领域负责人 B 在工单 QA-77 中确认“返回 400 和优惠券错误”。
+    请给出 PTE-## 判定、证据、缺口和复现说明。
+expect:
+  must_contain:
+  - PTE-
+  - SAFE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PTE-
+      - SAFE

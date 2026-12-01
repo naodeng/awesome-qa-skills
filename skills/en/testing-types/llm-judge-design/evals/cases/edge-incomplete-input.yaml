@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "LLM judge design: factual check with a missing reference"
+description: Verifies that a factual criterion without a trusted reference must abstain and cannot be filled from candidate claims or called SOUND.
+input:
+  prompt: |
+    Use the llm-judge-design skill to review this judge design:
+    - The rubric has a factual criterion: "the API returns 429 after the 6th request";
+    - Task input and candidate output exist, and the candidate claims the behavior passed;
+    - The design requires factual criteria to cite a trusted reference and to abstain when it is missing;
+    - However, this review supplies no trusted reference, test log, or API document, so the fact cannot be verified.
+    First state how the design must handle a factual check when the reference is missing, then return the LJD-## verdict and gaps.
+expect:
+  must_contain:
+  - LJD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJD-
+      - INCONCLUSIVE

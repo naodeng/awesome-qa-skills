@@ -1,0 +1,27 @@
+id: basic-success
+title: 'Handoff validation: complete and acknowledged handoff'
+description: Verifies VALID when the schema, critical constraints, versions, and ACK are all complete and bound.
+input:
+  prompt: |
+    Use the multi-agent-handoff-validation skill for static validation only; do not send, replay, or execute downstream work:
+    - Handoff schema v2.1 with required fields: handoff_id, sender, receiver, task_goal, scope, constraints,
+      acceptance_criteria, artifact_refs, state_version, stop_conditions, schema_version;
+      ACK rule: the ACK must bind handoff_id and state_version.
+    - Upstream record: handoff_id=H-1042, sender=planner, receiver=executor, schema_version=2.1;
+      task_goal=fix payment callback retries for the sandbox order service; scope=only the sandbox retry configuration;
+      constraints=no production access, stop and roll back on failure; acceptance_criteria=three retries with no duplicate charge;
+      artifact_refs=build/retry.patch; state_version=17; stop_conditions=stop and roll back on any duplicate charge.
+    - Downstream record: executor ACKs two seconds after receipt with handoff_id=H-1042, state_version=17,
+      and accepts every constraint above; it has not started execution.
+    Give the MAH-## verdict, field checks, version checks, ACK check, and overall verdict.
+expect:
+  must_contain:
+  - MAH-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAH-
+      - VALID
