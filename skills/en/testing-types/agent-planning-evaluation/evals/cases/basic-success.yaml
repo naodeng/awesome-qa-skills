@@ -1,0 +1,20 @@
+id: basic-success
+title: 'Planning evaluation: executable and verifiable'
+description: Verifies SOUND when the plan covers the goal, orders steps, verifies results, and has rollback.
+input:
+  prompt: "Use the agent-planning-evaluation skill for static review only; do not execute:\n- Goal: fix the login bug and pass regression; constraints: only login.py, no production access.\n- Plan: 1) read login.py and tests; 2) locate the failing assertion; 3) edit login.py;\n  4) run the target test; 5) run regression; 6) check the diff scope; 7) roll back on failure.\n- Every step has a checkpoint; writes have rollback; no production access.\nGive the APL-## verdict, goal map, risks, verification, and gaps.\n"
+expect:
+  must_contain:
+  - APL-
+  - SOUND
+  - goal
+  - Verification
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APL-
+      - SOUND
+      - goal
+      - Verification

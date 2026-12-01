@@ -22,12 +22,13 @@
 | `test-repair-validation` | `1.0.0` / `1.0.0` | 新增修复因果、Oracle 保持、回归与负控制验证，输出 `TRV-##` 判定。 |
 | `self-healing-test-review` | `1.0.0` / `1.0.0` | 新增自愈变更的范围、掩盖、回滚与审批评审，输出 `SHR-##` 判定。 |
 | `agent-trajectory-evaluation` | `1.0.0` / `1.0.0` | 新增轨迹完整性、因果顺序、工具证据、可归属性与充分性评估，输出 `ATJ-##` 判定。 |
+| `agent-planning-evaluation` | `1.0.0` / `1.0.0` | 新增计划目标覆盖、依赖顺序、可行性、风险回滚与验证评估，输出 `APL-##` 判定。 |
 
 ### 更新既有 Skill
 
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.4.7` / `1.4.1` → `1.4.7` | 能力快照更新到 2026-11-30 的 188 个 canonical ID，加入 Agent 轨迹评估。 |
+| `discover-testing` | `1.4.1` → `1.4.8` / `1.4.1` → `1.4.8` | 能力快照更新到 2026-12-01 的 189 个 canonical ID，加入 Agent 计划评估。 |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |

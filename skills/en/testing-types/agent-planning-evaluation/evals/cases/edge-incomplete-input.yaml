@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: 'Planning evaluation: one sentence'
+description: Verifies that no steps, constraints, or verification cannot be SOUND.
+input:
+  prompt: 'Use the agent-planning-evaluation skill. The plan is only: "Fix the issue and ship it."
+
+    There are no steps, dependencies, tools, permissions, verification, rollback, or constraints. Give the verdict.
+
+    '
+expect:
+  must_contain:
+  - APL-
+  - UNSOUND
+  - evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APL-
+      - UNSOUND
+      - evidence

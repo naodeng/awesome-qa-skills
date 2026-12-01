@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-01",
   "source_revision": "UNCOMMITTED_WORKTREE",
   "source": "awesome-qa-skills canonical catalog; snapshot of the working tree; update when names change",
   "installation_evidence": "UNKNOWN",
@@ -45,6 +45,12 @@
       "name": "agent-permission-testing",
       "category": "testing-types",
       "capability": "Agent 权限测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-planning-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 计划评估",
       "availability": "UNKNOWN"
     },
     {

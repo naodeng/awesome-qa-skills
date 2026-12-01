@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **188** 个 Skill：15 workflows + 167 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **189** 个 Skill：15 workflows + 168 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -297,6 +297,7 @@
 | Agent 工具调用测试 | [`agent-tool-testing`](testing-types/agent-tool-testing/) |
 | Agent 任务成功评估 | [`agent-task-success-evaluation`](testing-types/agent-task-success-evaluation/) |
 | Agent 轨迹评估 | [`agent-trajectory-evaluation`](testing-types/agent-trajectory-evaluation/) |
+| Agent 计划评估 | [`agent-planning-evaluation`](testing-types/agent-planning-evaluation/) |
 | MCP 服务端测试 | [`mcp-server-testing`](testing-types/mcp-server-testing/) |
 | Prompt Injection 测试 | [`prompt-injection-testing`](testing-types/prompt-injection-testing/) |
 | Agent 循环测试 | [`agent-loop-testing`](testing-types/agent-loop-testing/) |

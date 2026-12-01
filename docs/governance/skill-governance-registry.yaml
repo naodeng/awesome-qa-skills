@@ -7710,6 +7710,47 @@
         "state": "UNASSESSED",
         "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
       }
+    },
+    {
+      "slug": "agent-planning-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/agent-planning-evaluation",
+      "en_path": "skills/en/testing-types/agent-planning-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P0",
+      "related": "UNASSESSED: evaluates plans before agent execution and complements agent-trajectory-evaluation and agent-task-success-evaluation; no runtime dependency is asserted.",
+      "governance_evidence": "skills/zh/testing-types/agent-planning-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
+      },
+      "eval_execution": {
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 4/4 and en 4/4 after token/case stabilization; single run, quality NOT_SCORED."
+      },
+      "sdlc_stage": "agent-task-evaluation",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md#输入; skills/en/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md#Input",
+      "outputs": "skills/zh/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md#APL-## 计划评估合同; skills/en/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md#APL-## Planning Evaluation Contract",
+      "workflow": "v3.9-RC batch 8; navigation metadata only, not an installation or runtime dependency.",
+      "evidence_paths": [
+        "skills/zh/testing-types/agent-planning-evaluation/SKILL.md",
+        "skills/zh/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md",
+        "skills/zh/testing-types/agent-planning-evaluation/evals/eval.yaml",
+        "skills/zh/testing-types/agent-planning-evaluation/agents/openai.yaml",
+        "skills/en/testing-types/agent-planning-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md",
+        "skills/en/testing-types/agent-planning-evaluation/evals/eval.yaml",
+        "skills/en/testing-types/agent-planning-evaluation/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Package structure exists; runtime use and behavior effectiveness are not established."
+      }
     }
   ],
   "match_reviews": [
@@ -13738,6 +13779,39 @@
         "skills/en/testing-types/agent-trajectory-evaluation/prompts/agent-trajectory-evaluation.md"
       ],
       "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-038 (P0); approved for the explore batch 7 on 2026-11-30."
+    },
+    {
+      "slug": "agent-planning-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "agent-planning-evaluation",
+      "scope": "Assess agent plans for goal coverage, decomposition, dependencies/order, feasibility, authorization, risk controls, verification, and rollback; output APL-## verdicts.",
+      "non_goals": "No plan execution, plan edits, task-success verdict, risk acceptance, or release approval.",
+      "evidence": {
+        "name": "No bilingual package matched the M0 reconciliation; the new package uses agent-planning-evaluation.",
+        "purpose": "The Prompt evaluates plan soundness before execution instead of judging the final task outcome.",
+        "inputs": "Goal, constraints, environment, allowed actions, budget, plan steps, dependencies, tools/permissions, risks, verification, and rollback.",
+        "outputs": "APL-## records the goal-to-step map, order, feasibility, risk controls, verification, verdict, confidence, gaps, and corrections.",
+        "decision_logic": "Missing goal coverage or verification is PARTIAL; missing steps, wrong order, overreach, or irreversible actions without rollback are UNSOUND; insufficient information is INCONCLUSIVE.",
+        "workflow_role": "Pre-execution plan gate before trajectory and task-outcome evaluation; navigation only."
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [
+          "agent-task-success-evaluation",
+          "agent-trajectory-evaluation",
+          "ai-agent-testing"
+        ],
+        "difference": "Existing Skills judge outcomes or trajectory evidence; none owns pre-execution plan soundness, ordering, feasibility, and rollback as a verdict contract."
+      },
+      "next_action": "Run the bilingual Skill-local Eval with a real model and verify verdict calibration on sound, incomplete, and unsafe plans; keep NOT_RUN and NOT_SCORED until then.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/agent-planning-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-planning-evaluation/SKILL.md",
+        "skills/zh/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md",
+        "skills/en/testing-types/agent-planning-evaluation/prompts/agent-planning-evaluation.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC: baseline-review/CANDIDATE_LEDGER.md QA-039 (P0); approved for the explore batch 8 on 2026-12-01."
     }
   ],
   "project_reviews": [

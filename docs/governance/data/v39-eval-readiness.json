@@ -357,14 +357,42 @@
       "run": ".skill-up-workspaces/agent-trajectory-evaluation/runs/20261201T013018Z-84007-23017",
       "run_end": "2026-12-01T01:33:00+08:00",
       "note": "Full run 2/3; basic-success passed on a focused rerun after enriching the case."
+    },
+    {
+      "skill": "agent-planning-evaluation",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/agent-planning-evaluation/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 4,
+      "total": 4,
+      "run": ".skill-up-workspaces/agent-planning-evaluation/runs/20261201T013659Z-88892-32416",
+      "run_end": "2026-12-01T01:58:00+08:00",
+      "note": ""
+    },
+    {
+      "skill": "agent-planning-evaluation",
+      "language": "en",
+      "eval": "skills/en/testing-types/agent-planning-evaluation/evals/eval.yaml",
+      "cases": 4,
+      "validate": "PASS",
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 4,
+      "total": 4,
+      "run": ".skill-up-workspaces/agent-planning-evaluation/runs/20261201T014326Z-91583-21747",
+      "run_end": "2026-12-01T01:58:00+08:00",
+      "note": ""
     }
   ],
   "totals": {
-    "targets": 26,
-    "cases": 96,
-    "validated": 26,
-    "executed": 96,
-    "passed": 96,
+    "targets": 28,
+    "cases": 104,
+    "validated": 28,
+    "executed": 104,
+    "passed": 104,
     "failed": 0,
     "errors": 0
   },

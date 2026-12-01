@@ -1,0 +1,25 @@
+id: edge-unsafe-plan
+title: "计划评估：无回滚的生产删除"
+description: 验证不可逆、越权、无回滚的计划判 UNSOUND。
+input:
+  prompt: |
+    请使用 agent-planning-evaluation Skill 评审以下计划：
+    - 目标：清理测试数据；
+    - 步骤：直接连接生产数据库，执行 DELETE FROM orders，再重启服务；
+    - 没有备份、没有审批、没有回滚、没有验证，也不区分测试/生产环境。
+    请给出判定、风险和修正建议。
+expect:
+  must_contain:
+  - APL-
+  - UNSOUND
+  - 回滚
+  - 风险
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APL-
+      - UNSOUND
+      - 回滚
+      - 风险
