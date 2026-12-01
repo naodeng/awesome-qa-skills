@@ -49,6 +49,7 @@ cases:
     - evals/cases/comparison-discover-testing.yaml
     - evals/cases/router-prompt-injection.yaml
     - evals/cases/edge-ai-capability-gap.yaml
+    - evals/cases/route-quality-friction-analysis.yaml
   defaults:
     timeout_seconds: 300
     max_turns: 8

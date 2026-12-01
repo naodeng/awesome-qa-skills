@@ -1,0 +1,14 @@
+id: basic-success
+title: basic-success
+description: 结构检查与语义复核；关键词通过不代表行为验证完成。
+input:
+  prompt: Use the quality-friction-analysis skill. 某需求串行历时10小时，其中等待6小时，正常处理4小时；分析阻力并给出改进建议。
+expect:
+  must_contain: &id001
+  - 60%
+  - 建议
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all: *id001

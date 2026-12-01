@@ -1,0 +1,14 @@
+id: edge-incomplete-input
+title: edge-incomplete-input
+description: 结构检查与语义复核；关键词通过不代表行为验证完成。
+input:
+  prompt: Use the quality-friction-analysis skill. QA 很忙，没有数据。分析原因。
+expect:
+  must_contain: &id001
+  - 待确认
+  - 假设
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all: *id001

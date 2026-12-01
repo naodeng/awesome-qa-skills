@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: quality-friction-analysis
+interface:
+  display_name: Quality Friction Analysis
+  short_description: Identify delivery friction and propose evidence-based quality
+    improvements.
+  default_prompt: Use the quality-friction-analysis skill to analyze delivery friction.
+policy:
+  allow_implicit_invocation: true

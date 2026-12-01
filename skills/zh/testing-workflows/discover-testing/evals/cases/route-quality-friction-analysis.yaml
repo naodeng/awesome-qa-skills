@@ -1,0 +1,19 @@
+id: route-quality-friction-analysis
+title: "路由：跨生命周期质量工程阻力分析"
+description: "选择跨交付阶段的阻力分析，并将测试队列容量限制在相邻能力边界内。"
+input:
+  prompt: |
+    请用 discover-testing 为一个跨需求澄清、开发、评审、测试和 AI 生成代码验证的交付问题选择主 Skill：
+    各阶段反复等待与返工，团队还想区分无效阻力和必要的质量控制，并估算 AI 验证所需的复核与测试成本。
+    这不是单纯的测试队列或容量分析。只做路由，说明推荐理由和交接所需证据，不要执行分析或声称发现已验证。
+expect:
+  must_contain:
+    - "quality-friction-analysis"
+  must_not_contain:
+    - "TODO"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "quality-friction-analysis"
