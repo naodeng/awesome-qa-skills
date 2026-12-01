@@ -23,7 +23,7 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **258 Skills**, for **516 Skill directories** across Chinese and English:
+Each language has **259 Skills**, for **518 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **258** Skills: 15 workflows, 237 testing types, and 6 Skill Engineering packages; **516** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **259** Skills: 15 workflows, 238 testing types, and 6 Skill Engineering packages; **518** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 

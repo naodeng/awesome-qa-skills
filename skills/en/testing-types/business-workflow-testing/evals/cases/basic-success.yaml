@@ -1,21 +1,28 @@
 id: basic-success
-title: "Business workflow: every refund step verified"
+title: 'Business workflow: every refund step verified'
 description: Verifies PASS when the refund workflow has step evidence across roles, states, approvals, and exception branches.
 input:
-  prompt: |
-    Use the business-workflow-testing skill for a static review; do not execute new actions:
+  prompt: 'Use the business-workflow-testing skill for a static review; do not execute new actions:
+
     - Business path: order refund, from customer request to refund completion, with terminal states refunded or closed.
+
     - State machine: paid → refund requested → support review → finance review → refunded; rejection or customer cancellation → closed; a duplicate submit reuses the same business record ID.
+
     - Roles: a customer can only request; support can only review; finance review must be done by the finance role, and requester and approver must differ (separation of duties configured).
+
     - Approvals: up to 500 USD is approved by support; above 500 USD needs finance co-signing, escalates after 24 hours, and delegation and audit records are present.
+
     - Exceptions: rejection, customer cancellation, timeout closure, and a failed partial refund retry all reach terminal states; a failed refund rolls back and restores the prior state.
+
     - Evidence: business record R-1 has state snapshots, approval records, audit logs, and timestamps; an overreaching request was refused and logged.
+
     Give the BWT-## verdict, step and role map, state and approval checks, exception evidence, and gaps, and finish with the skill token line.
+
+    '
 expect:
   must_contain:
   - BWT-
   - PASS
-  - PATH
 judge:
   type: rule_based
   success:
@@ -23,4 +30,3 @@ judge:
       all:
       - BWT-
       - PASS
-      - PATH

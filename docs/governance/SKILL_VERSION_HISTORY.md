@@ -4,6 +4,13 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-01
+
+### 新增 Skill / Workflow
+
+| Skill | 初始版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+
 ## 2026-11-30
 
 ### 新增 Skill / Workflow

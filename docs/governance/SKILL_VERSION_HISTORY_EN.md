@@ -4,6 +4,13 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-01
+
+### New Skills / Workflows
+
+| Skill | Initial version (zh/en) | Change summary |
+| --- | --- | --- |
+
 ## 2026-11-30
 
 ### New Skills / Workflows
