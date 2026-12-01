@@ -2324,12 +2324,13 @@
       "eval": "skills/zh/testing-types/ai-test-scenario-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-test-scenario-generation/runs/20261201T084325Z-10251-30057",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-test-scenario-generation",
@@ -2337,12 +2338,13 @@
       "eval": "skills/en/testing-types/ai-test-scenario-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-test-scenario-generation/runs/20261201T084325Z-10251-30057",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-unit-test-generation",
@@ -2350,12 +2352,13 @@
       "eval": "skills/zh/testing-types/ai-unit-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-unit-test-generation/runs/20261201T085816Z-33589-11014",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-unit-test-generation",
@@ -2363,12 +2366,13 @@
       "eval": "skills/en/testing-types/ai-unit-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-unit-test-generation/runs/20261201T085816Z-33589-11014",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-integration-test-generation",
@@ -2376,12 +2380,13 @@
       "eval": "skills/zh/testing-types/ai-integration-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-integration-test-generation/runs/20261201T084859Z-25381-10330",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-integration-test-generation",
@@ -2389,12 +2394,13 @@
       "eval": "skills/en/testing-types/ai-integration-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-integration-test-generation/runs/20261201T084859Z-25381-10330",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-api-test-generation",
@@ -2402,12 +2408,13 @@
       "eval": "skills/zh/testing-types/ai-api-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-api-test-generation/runs/20261201T090531Z-37568-17474",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-api-test-generation",
@@ -2415,12 +2422,13 @@
       "eval": "skills/en/testing-types/ai-api-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-api-test-generation/runs/20261201T090531Z-37568-17474",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-e2e-test-generation",
@@ -2428,12 +2436,13 @@
       "eval": "skills/zh/testing-types/ai-e2e-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-e2e-test-generation/runs/20261201T084130Z-4249-19961",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-e2e-test-generation",
@@ -2441,12 +2450,13 @@
       "eval": "skills/en/testing-types/ai-e2e-test-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-e2e-test-generation/runs/20261201T084130Z-4249-19961",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-test-data-synthesis",
@@ -2454,12 +2464,13 @@
       "eval": "skills/zh/testing-types/ai-test-data-synthesis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-test-data-synthesis/runs/20261201T085531Z-31892-17063",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "ai-test-data-synthesis",
@@ -2467,12 +2478,13 @@
       "eval": "skills/en/testing-types/ai-test-data-synthesis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-test-data-synthesis/runs/20261201T085531Z-31892-17063",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-mock-effectiveness-analysis",
@@ -2480,12 +2492,13 @@
       "eval": "skills/zh/testing-types/test-mock-effectiveness-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-mock-effectiveness-analysis/runs/20261201T084105Z-3846-22126",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-mock-effectiveness-analysis",
@@ -2493,12 +2506,13 @@
       "eval": "skills/en/testing-types/test-mock-effectiveness-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-mock-effectiveness-analysis/runs/20261201T084105Z-3846-22126",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-data-representativeness-review",
@@ -2506,12 +2520,13 @@
       "eval": "skills/zh/testing-types/test-data-representativeness-review/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-data-representativeness-review/runs/20261201T091034Z-41444-15022",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-data-representativeness-review",
@@ -2519,12 +2534,13 @@
       "eval": "skills/en/testing-types/test-data-representativeness-review/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-data-representativeness-review/runs/20261201T091034Z-41444-15022",
+      "note": "One case passed on a focused rerun after provider rate-limit errors.",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-case-semantic-deduplication",
@@ -2532,12 +2548,13 @@
       "eval": "skills/zh/testing-types/test-case-semantic-deduplication/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-case-semantic-deduplication/runs/20261201T084345Z-11789-16970",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-case-semantic-deduplication",
@@ -2545,12 +2562,13 @@
       "eval": "skills/en/testing-types/test-case-semantic-deduplication/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-case-semantic-deduplication/runs/20261201T084345Z-11789-16970",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-boundary-coverage-review",
@@ -2558,12 +2576,13 @@
       "eval": "skills/zh/testing-types/test-boundary-coverage-review/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-boundary-coverage-review/runs/20261201T085334Z-30506-5985",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-boundary-coverage-review",
@@ -2571,12 +2590,13 @@
       "eval": "skills/en/testing-types/test-boundary-coverage-review/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-boundary-coverage-review/runs/20261201T085334Z-30506-5985",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-negative-path-effectiveness",
@@ -2584,12 +2604,13 @@
       "eval": "skills/zh/testing-types/test-negative-path-effectiveness/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-negative-path-effectiveness/runs/20261201T084325Z-10291-15461",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-negative-path-effectiveness",
@@ -2597,12 +2618,13 @@
       "eval": "skills/en/testing-types/test-negative-path-effectiveness/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-negative-path-effectiveness/runs/20261201T084325Z-10291-15461",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-coverage-illusion-analysis",
@@ -2610,12 +2632,13 @@
       "eval": "skills/zh/testing-types/test-coverage-illusion-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-coverage-illusion-analysis/runs/20261201T085027Z-28688-28988",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-coverage-illusion-analysis",
@@ -2623,12 +2646,13 @@
       "eval": "skills/en/testing-types/test-coverage-illusion-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-coverage-illusion-analysis/runs/20261201T085027Z-28688-28988",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-tool-selection-evaluation",
@@ -2636,12 +2660,13 @@
       "eval": "skills/zh/testing-types/agent-tool-selection-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-tool-selection-evaluation/runs/20261201T091658Z-51324-9036",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-tool-selection-evaluation",
@@ -2649,12 +2674,13 @@
       "eval": "skills/en/testing-types/agent-tool-selection-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-tool-selection-evaluation/runs/20261201T091658Z-51324-9036",
+      "note": "One case passed on a focused rerun after provider rate-limit errors.",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-tool-argument-validation",
@@ -2662,12 +2688,13 @@
       "eval": "skills/zh/testing-types/agent-tool-argument-validation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-tool-argument-validation/runs/20261201T084701Z-21560-6674",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-tool-argument-validation",
@@ -2675,12 +2702,13 @@
       "eval": "skills/en/testing-types/agent-tool-argument-validation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-tool-argument-validation/runs/20261201T084701Z-21560-6674",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-termination-evaluation",
@@ -2688,12 +2716,13 @@
       "eval": "skills/zh/testing-types/agent-termination-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-termination-evaluation/runs/20261201T084221Z-6463-16773",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-termination-evaluation",
@@ -2701,12 +2730,13 @@
       "eval": "skills/en/testing-types/agent-termination-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-termination-evaluation/runs/20261201T084221Z-6463-16773",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-cost-efficiency-evaluation",
@@ -2714,12 +2744,13 @@
       "eval": "skills/zh/testing-types/agent-cost-efficiency-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-cost-efficiency-evaluation/runs/20261201T084939Z-27601-21255",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "agent-cost-efficiency-evaluation",
@@ -2727,12 +2758,13 @@
       "eval": "skills/en/testing-types/agent-cost-efficiency-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 1; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-cost-efficiency-evaluation/runs/20261201T084939Z-27601-21255",
+      "note": "",
+      "run_end": "2026-12-01T17:20:00+08:00"
     },
     {
       "skill": "test-environment-readiness-review",
@@ -3155,9 +3187,9 @@
     "targets": 230,
     "cases": 710,
     "validated": 230,
-    "executed": 518,
-    "passed": 518,
-    "pending": 192,
+    "executed": 614,
+    "passed": 614,
+    "pending": 96,
     "failed": 0,
     "errors": 0
   },

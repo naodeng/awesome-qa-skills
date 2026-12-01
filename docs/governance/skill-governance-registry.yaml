@@ -10596,8 +10596,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10635,8 +10635,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10674,8 +10674,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10713,8 +10713,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10752,8 +10752,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10791,8 +10791,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10830,8 +10830,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10869,8 +10869,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10908,8 +10908,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10947,8 +10947,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -10986,8 +10986,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11025,8 +11025,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11064,8 +11064,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11103,8 +11103,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11142,8 +11142,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11181,8 +11181,8 @@
         "reason": "No nine-dimension Quality Score evidence yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases present; model execution pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3 (two cases passed on focused reruns after rate limits); single run, quality NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
