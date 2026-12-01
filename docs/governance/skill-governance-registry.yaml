@@ -7767,8 +7767,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; real model execution is pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7808,8 +7808,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; real model execution is pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7849,8 +7849,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; real model execution is pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7890,8 +7890,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; real model execution is pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7931,8 +7931,8 @@
         "reason": "No nine-dimension Quality Score evidence has been run for this newly added package."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval cases and structural checks are present; real model execution is pending."
+        "state": "PASS",
+        "reason": "skill-up run 2026-12-01: zh 3/3 and en 3/3; single run, quality NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [

@@ -392,12 +392,13 @@
       "eval": "skills/zh/testing-types/agent-side-effect-verification/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-side-effect-verification/runs/20261201T031702Z-25126-21103",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-side-effect-verification",
@@ -405,12 +406,13 @@
       "eval": "skills/en/testing-types/agent-side-effect-verification/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-side-effect-verification/runs/20261201T032146Z-26944-25783",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-goal-drift-detection",
@@ -418,12 +420,13 @@
       "eval": "skills/zh/testing-types/agent-goal-drift-detection/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-goal-drift-detection/runs/20261201T031702Z-25131-6990",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-goal-drift-detection",
@@ -431,12 +434,13 @@
       "eval": "skills/en/testing-types/agent-goal-drift-detection/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-goal-drift-detection/runs/20261201T032033Z-26469-6199",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-instruction-adherence-evaluation",
@@ -444,12 +448,13 @@
       "eval": "skills/zh/testing-types/agent-instruction-adherence-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-instruction-adherence-evaluation/runs/20261201T031702Z-25138-26554",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-instruction-adherence-evaluation",
@@ -457,12 +462,13 @@
       "eval": "skills/en/testing-types/agent-instruction-adherence-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-instruction-adherence-evaluation/runs/20261201T032140Z-26866-20389",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-reproducibility-evaluation",
@@ -470,12 +476,13 @@
       "eval": "skills/zh/testing-types/agent-reproducibility-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-reproducibility-evaluation/runs/20261201T031702Z-25139-10625",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-reproducibility-evaluation",
@@ -483,12 +490,13 @@
       "eval": "skills/en/testing-types/agent-reproducibility-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-reproducibility-evaluation/runs/20261201T032030Z-26412-11708",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-context-integrity-testing",
@@ -496,12 +504,13 @@
       "eval": "skills/zh/testing-types/agent-context-integrity-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-context-integrity-testing/runs/20261201T031702Z-25143-12442",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     },
     {
       "skill": "agent-context-integrity-testing",
@@ -509,25 +518,26 @@
       "eval": "skills/en/testing-types/agent-context-integrity-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "Added in batch 9; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-context-integrity-testing/runs/20261201T032131Z-26759-16387",
+      "note": "",
+      "run_end": "2026-12-01T11:40:00+08:00"
     }
   ],
   "totals": {
     "targets": 38,
     "cases": 134,
     "validated": 38,
-    "executed": 104,
-    "passed": 104,
-    "pending": 30,
+    "executed": 134,
+    "passed": 134,
+    "pending": 0,
     "failed": 0,
     "errors": 0
   },
-  "status": "PASS_WITH_PENDING",
+  "status": "PASS",
   "blockers": [],
   "next_commands": [
     "SKILL_UP_ENGINE=claude_code bash scripts/run_skill_eval.sh skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml",
