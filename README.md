@@ -9,9 +9,9 @@
 ![Awesome QA Skills 社交媒体预览图](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-352%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
+[![Skills](https://img.shields.io/badge/skills-354%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
 [![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/zh/testing-workflows/)
-[![Testing types](https://img.shields.io/badge/testing%20types-155-informational)](./skills/zh/testing-types/)
+[![Testing types](https://img.shields.io/badge/testing%20types-156-informational)](./skills/zh/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/zh/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
 
@@ -45,12 +45,12 @@ Spend less time filling out forms and more time preparing for your next opportun
 
 ## 项目包含什么
 
-每种语言有 **176 个 Skill**，中英文合计 **352 个 Skill 目录**：
+每种语言有 **177 个 Skill**，中英文合计 **354 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 155 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 156 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -136,7 +136,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **176** 个 Skill：15 个工作流、155 个测试类型和 6 个 Skill Engineering；中英文合计 **352** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **177** 个 Skill：15 个工作流、156 个测试类型和 6 个 Skill Engineering；中英文合计 **354** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -294,6 +294,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 测试有效性分析 <!-- data-skill:test-effectiveness-analysis --> | [`test-effectiveness-analysis`](skills/zh/testing-types/test-effectiveness-analysis/) | 分析测试信号、风险覆盖、漏检限制和验证计划 |
 | 自动化投资回报分析 <!-- data-skill:automation-roi-analysis --> | [`automation-roi-analysis`](skills/zh/testing-types/automation-roi-analysis/) | 比较自动化建设、运行、维护成本与收益假设 |
 | 测试瓶颈分析 <!-- data-skill:testing-bottleneck-analysis --> | [`testing-bottleneck-analysis`](skills/zh/testing-types/testing-bottleneck-analysis/) | 定位测试等待、依赖、容量、交接和约束证据 |
+| 质量工程阻力分析 <!-- data-skill:quality-friction-analysis --> | [`quality-friction-analysis`](skills/zh/testing-types/quality-friction-analysis/) | 分析交付各环节阻力、有效质量控制、AI 验证成本与改进成效 |
 | 回归优化 <!-- data-skill:regression-optimization --> | [`regression-optimization`](skills/zh/testing-types/regression-optimization/) | 在风险、反馈时间、并行、缓存和维护之间优化回归范围 |
 | CI 测试优化 <!-- data-skill:ci-test-optimization --> | [`ci-test-optimization`](skills/zh/testing-types/ci-test-optimization/) | 优化 CI 阶段、反馈、波动、资源、缓存和分片 |
 | 测试运行时间优化 <!-- data-skill:test-runtime-optimization --> | [`test-runtime-optimization`](skills/zh/testing-types/test-runtime-optimization/) | 基于剖析和基线优化慢测试、初始化、清理、并行和隔离 |
@@ -578,3 +579,4 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 ## 许可证
 
 本仓库采用 [PolyForm Noncommercial License 1.0.0](./LICENSE)。您可以自由使用、修改和分发本软件，但仅限非商业目的（如个人学习、研究、实验、慈善机构、教育机构、公共研究组织、政府机构等用途）。
+

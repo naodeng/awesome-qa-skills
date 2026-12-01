@@ -4,6 +4,23 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-01
+
+### 新增 Skill / Workflow
+
+| Skill | Initial version (zh/en) | Update summary |
+| --- | --- | --- |
+| `quality-friction-analysis` | `1.0.0` / `1.0.0` | 新增跨交付生命周期的阻力分析，覆盖八维阻力、有效控制、AI 验证成本与改进验证。 |
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| `discover-testing` | `1.4.1` → `1.5.0` / `1.4.1` → `1.5.0` | 增加质量工程阻力分析路由与回归用例，能力快照更新到 2026-12-01 的 177 个 canonical ID。 |
+| `quality-friction-analysis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 将基础用例调整为接受与改进建议语义等价的表达。 |
+| `quality-friction-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 根据 Codex 实际回答修正基础、信息不足和安全边界用例中的词面断言。 |
+| `quality-friction-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | 将英文基础与安全边界检查调整为更稳定的耗时和控制冲突表达。 |
+
 ## 2026-11-23
 
 ### 新增 Skill / Workflow

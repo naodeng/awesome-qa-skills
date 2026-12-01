@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: quality-friction-analysis
+interface:
+  display_name: 质量工程阻力分析
+  short_description: 识别交付阻力并提出可验证的质量改进建议
+  default_prompt: Use the quality-friction-analysis skill to analyze delivery friction.
+policy:
+  allow_implicit_invocation: true

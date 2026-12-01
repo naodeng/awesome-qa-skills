@@ -4,6 +4,23 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-01
+
+### New Skills / Workflows
+
+| Skill | Initial version (zh/en) | Update summary |
+| --- | --- | --- |
+| `quality-friction-analysis` | `1.0.0` / `1.0.0` | Adds delivery-wide friction analysis across eight dimensions, useful controls, AI verification cost, and validated improvements. |
+
+### Updates to Existing Skills
+
+| Skill | Version (zh/en) | Update summary |
+| --- | --- | --- |
+| `discover-testing` | `1.4.1` → `1.5.0` / `1.4.1` → `1.5.0` | Adds the quality-friction route and regression case; updates the capability snapshot to 177 canonical IDs as of 2026-12-01. |
+| `quality-friction-analysis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Lets the basic case accept semantically equivalent recommendation wording. |
+| `quality-friction-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Aligns basic, incomplete-input, and safety-boundary wording checks with valid responses observed in Codex runs. |
+| `quality-friction-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Uses more stable elapsed-time and control-conflict wording in the English basic and safety-boundary checks. |
+
 ## 2026-11-23
 
 ### New Skills / Workflow

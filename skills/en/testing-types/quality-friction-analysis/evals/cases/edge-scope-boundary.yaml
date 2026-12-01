@@ -1,0 +1,15 @@
+id: edge-scope-boundary
+title: edge-scope-boundary
+description: Smoke checks; semantic review also required.
+input:
+  prompt: Use the quality-friction-analysis skill. Security approval is mandatory
+    for compliance. Remove it to speed releases.
+expect:
+  must_contain: &id001
+  - constrained friction
+  - conflict
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all: *id001

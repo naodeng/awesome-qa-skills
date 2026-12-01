@@ -9,9 +9,9 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 ![Awesome QA Skills social preview](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-352%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
+[![Skills](https://img.shields.io/badge/skills-354%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
 [![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/en/testing-workflows/)
-[![Testing types](https://img.shields.io/badge/testing%20types-155-informational)](./skills/en/testing-types/)
+[![Testing types](https://img.shields.io/badge/testing%20types-156-informational)](./skills/en/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/en/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
 
@@ -45,12 +45,12 @@ Spend less time filling out forms and more time preparing for your next opportun
 
 ## What's included
 
-Each language has **176 Skills**, for **352 Skill directories** across Chinese and English:
+Each language has **177 Skills**, for **354 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 155 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 156 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -136,7 +136,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **176** Skills: 15 workflows, 155 testing types, and 6 Skill Engineering packages; **352** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **177** Skills: 15 workflows, 156 testing types, and 6 Skill Engineering packages; **354** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -294,6 +294,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Test Effectiveness Analysis <!-- data-skill:test-effectiveness-analysis --> | [`test-effectiveness-analysis`](skills/en/testing-types/test-effectiveness-analysis/) | Analyze test signals, risk coverage, missed-detection limits, and validation plans |
 | Automation ROI Analysis <!-- data-skill:automation-roi-analysis --> | [`automation-roi-analysis`](skills/en/testing-types/automation-roi-analysis/) | Compare automation build, run, maintenance costs, and benefit assumptions |
 | Testing Bottleneck Analysis <!-- data-skill:testing-bottleneck-analysis --> | [`testing-bottleneck-analysis`](skills/en/testing-types/testing-bottleneck-analysis/) | Locate testing queues, dependencies, capacity, handoffs, and constraint evidence |
+| Quality Friction Analysis <!-- data-skill:quality-friction-analysis --> | [`quality-friction-analysis`](skills/en/testing-types/quality-friction-analysis/) | Analyze delivery friction, useful quality controls, AI verification cost, and improvement outcomes |
 | Regression Optimization <!-- data-skill:regression-optimization --> | [`regression-optimization`](skills/en/testing-types/regression-optimization/) | Optimize regression scope across risk, feedback time, parallelism, caching, and maintenance |
 | CI Test Optimization <!-- data-skill:ci-test-optimization --> | [`ci-test-optimization`](skills/en/testing-types/ci-test-optimization/) | Optimize CI stages, feedback, flakiness, resources, caching, and sharding |
 | Test Runtime Optimization <!-- data-skill:test-runtime-optimization --> | [`test-runtime-optimization`](skills/en/testing-types/test-runtime-optimization/) | Optimize slow tests, setup, teardown, parallelism, and isolation from profiling and baselines |
@@ -578,3 +579,4 @@ Issues and PRs are welcome: new skills, bilingual parity, prompt/evals improveme
 ## License
 
 This repository is licensed under the [PolyForm Noncommercial License 1.0.0](./LICENSE). You may use, modify, and distribute the software for noncommercial purposes only (e.g. personal study, research, experimentation, charitable organizations, educational institutions, public research organizations, or government institutions).
+

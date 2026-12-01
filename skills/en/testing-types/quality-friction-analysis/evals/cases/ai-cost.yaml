@@ -1,0 +1,17 @@
+id: ai-cost
+title: ai-cost
+description: Smoke checks; semantic review also required.
+input:
+  prompt: Use the quality-friction-analysis skill. Manual 120 minutes; AI context
+    15, generation 5, verification 35, rework 20, other 0, serial. Quality equivalence
+    unverified.
+expect:
+  must_contain: &id001
+  - '75'
+  - 37.5%
+  - unverified
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all: *id001

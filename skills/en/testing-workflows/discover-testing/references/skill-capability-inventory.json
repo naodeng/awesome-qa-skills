@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-23",
+  "snapshot_date": "2026-12-01",
   "source_revision": "UNCOMMITTED_WORKTREE",
   "source": "awesome-qa-skills canonical catalog; snapshot of the working tree; update when names change",
   "installation_evidence": "UNKNOWN",
@@ -597,6 +597,12 @@
       "name": "quality-debt-analysis",
       "category": "testing-types",
       "capability": "Quality Debt Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "quality-friction-analysis",
+      "category": "testing-types",
+      "capability": "Quality Friction Analysis",
       "availability": "UNKNOWN"
     },
     {
