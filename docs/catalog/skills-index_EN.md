@@ -2,7 +2,7 @@
 
 # Complete Skills Index
 
-Each language contains 15 workflows, 168 testing types, and 6 Skill Engineering packages: 189 per language and 378 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
+Each language contains 15 workflows, 173 testing types, and 6 Skill Engineering packages: 194 per language and 388 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
 
 See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and composition navigation; it is metadata, not an installation dependency or automatic execution chain.
 
@@ -300,6 +300,11 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `agent-task-success-evaluation` | [中文](../../skills/zh/testing-types/agent-task-success-evaluation/) | [English](../../skills/en/testing-types/agent-task-success-evaluation/) |
 | `agent-trajectory-evaluation` | [中文](../../skills/zh/testing-types/agent-trajectory-evaluation/) | [English](../../skills/en/testing-types/agent-trajectory-evaluation/) |
 | `agent-planning-evaluation` | [中文](../../skills/zh/testing-types/agent-planning-evaluation/) | [English](../../skills/en/testing-types/agent-planning-evaluation/) |
+| `agent-side-effect-verification` | [中文](../../skills/zh/testing-types/agent-side-effect-verification/) | [English](../../skills/en/testing-types/agent-side-effect-verification/) |
+| `agent-goal-drift-detection` | [中文](../../skills/zh/testing-types/agent-goal-drift-detection/) | [English](../../skills/en/testing-types/agent-goal-drift-detection/) |
+| `agent-instruction-adherence-evaluation` | [中文](../../skills/zh/testing-types/agent-instruction-adherence-evaluation/) | [English](../../skills/en/testing-types/agent-instruction-adherence-evaluation/) |
+| `agent-reproducibility-evaluation` | [中文](../../skills/zh/testing-types/agent-reproducibility-evaluation/) | [English](../../skills/en/testing-types/agent-reproducibility-evaluation/) |
+| `agent-context-integrity-testing` | [中文](../../skills/zh/testing-types/agent-context-integrity-testing/) | [English](../../skills/en/testing-types/agent-context-integrity-testing/) |
 | `mcp-server-testing` | [中文](../../skills/zh/testing-types/mcp-server-testing/) | [English](../../skills/en/testing-types/mcp-server-testing/) |
 | `prompt-injection-testing` | [中文](../../skills/zh/testing-types/prompt-injection-testing/) | [English](../../skills/en/testing-types/prompt-injection-testing/) |
 | `agent-loop-testing` | [中文](../../skills/zh/testing-types/agent-loop-testing/) | [English](../../skills/en/testing-types/agent-loop-testing/) |

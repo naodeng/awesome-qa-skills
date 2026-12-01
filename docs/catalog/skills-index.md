@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 15 个工作流、168 个测试类型和 6 个 Skill Engineering，共 189 个；中英文合计 378 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 15 个工作流、173 个测试类型和 6 个 Skill Engineering，共 194 个；中英文合计 388 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -300,6 +300,11 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `agent-task-success-evaluation` | [中文](../../skills/zh/testing-types/agent-task-success-evaluation/) | [English](../../skills/en/testing-types/agent-task-success-evaluation/) |
 | `agent-trajectory-evaluation` | [中文](../../skills/zh/testing-types/agent-trajectory-evaluation/) | [English](../../skills/en/testing-types/agent-trajectory-evaluation/) |
 | `agent-planning-evaluation` | [中文](../../skills/zh/testing-types/agent-planning-evaluation/) | [English](../../skills/en/testing-types/agent-planning-evaluation/) |
+| `agent-side-effect-verification` | [中文](../../skills/zh/testing-types/agent-side-effect-verification/) | [English](../../skills/en/testing-types/agent-side-effect-verification/) |
+| `agent-goal-drift-detection` | [中文](../../skills/zh/testing-types/agent-goal-drift-detection/) | [English](../../skills/en/testing-types/agent-goal-drift-detection/) |
+| `agent-instruction-adherence-evaluation` | [中文](../../skills/zh/testing-types/agent-instruction-adherence-evaluation/) | [English](../../skills/en/testing-types/agent-instruction-adherence-evaluation/) |
+| `agent-reproducibility-evaluation` | [中文](../../skills/zh/testing-types/agent-reproducibility-evaluation/) | [English](../../skills/en/testing-types/agent-reproducibility-evaluation/) |
+| `agent-context-integrity-testing` | [中文](../../skills/zh/testing-types/agent-context-integrity-testing/) | [English](../../skills/en/testing-types/agent-context-integrity-testing/) |
 | `mcp-server-testing` | [中文](../../skills/zh/testing-types/mcp-server-testing/) | [English](../../skills/en/testing-types/mcp-server-testing/) |
 | `prompt-injection-testing` | [中文](../../skills/zh/testing-types/prompt-injection-testing/) | [English](../../skills/en/testing-types/prompt-injection-testing/) |
 | `agent-loop-testing` | [中文](../../skills/zh/testing-types/agent-loop-testing/) | [English](../../skills/en/testing-types/agent-loop-testing/) |

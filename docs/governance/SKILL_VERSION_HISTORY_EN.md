@@ -23,12 +23,17 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `self-healing-test-review` | `1.0.0` / `1.0.0` | Adds self-healing scope, masking, rollback, and approval review with `SHR-##`. |
 | `agent-trajectory-evaluation` | `1.0.0` / `1.0.0` | Adds trajectory completeness, causal order, tool evidence, attribution, and sufficiency evaluation with `ATJ-##`. |
 | `agent-planning-evaluation` | `1.0.0` / `1.0.0` | Adds plan goal coverage, dependency order, feasibility, risk/rollback, and verification evaluation with `APL-##`. |
+| `agent-side-effect-verification` | `1.0.0` / `1.0.0` | Adds Agent Side Effect Verification with a dedicated evaluation contract. |
+| `agent-goal-drift-detection` | `1.0.0` / `1.0.0` | Adds Agent Goal Drift Detection with a dedicated evaluation contract. |
+| `agent-instruction-adherence-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Instruction Adherence Evaluation with a dedicated evaluation contract. |
+| `agent-reproducibility-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Reproducibility Evaluation with a dedicated evaluation contract. |
+| `agent-context-integrity-testing` | `1.0.0` / `1.0.0` | Adds Agent Context Integrity Testing with a dedicated evaluation contract. |
 
 ### Updated Skills
 
 | Skill | Version (zh/en) | Change summary |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.4.8` / `1.4.1` → `1.4.8` | Refreshes the capability snapshot to 189 canonical IDs as of 2026-12-01 and adds agent planning evaluation. |
+| `discover-testing` | `1.4.1` → `1.5.0` / `1.4.1` → `1.5.0` | Refreshes the capability snapshot to 194 canonical IDs as of 2026-12-01 and adds side-effect, goal-drift, instruction-adherence, reproducibility, and context-integrity evaluation. |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |

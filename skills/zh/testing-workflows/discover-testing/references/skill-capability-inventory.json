@@ -18,9 +18,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-context-integrity-testing",
+      "category": "testing-types",
+      "capability": "Agent 上下文完整性测试",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-failure-recovery-testing",
       "category": "testing-types",
       "capability": "Agent 故障恢复测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-goal-drift-detection",
+      "category": "testing-types",
+      "capability": "Agent 目标漂移检测",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-instruction-adherence-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 指令遵循评估",
       "availability": "UNKNOWN"
     },
     {
@@ -51,6 +69,18 @@
       "name": "agent-planning-evaluation",
       "category": "testing-types",
       "capability": "Agent 计划评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-reproducibility-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 可复现性评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-side-effect-verification",
+      "category": "testing-types",
+      "capability": "Agent 副作用验证",
       "availability": "UNKNOWN"
     },
     {

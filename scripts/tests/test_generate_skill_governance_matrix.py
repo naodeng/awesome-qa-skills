@@ -11,8 +11,8 @@ from scripts import generate_project_4_skill_card_closeout as project_4_closeout
 from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPECTED_LOGICAL_SKILL_COUNT = 189
-EXPECTED_CANDIDATE_COUNT = 137
+EXPECTED_LOGICAL_SKILL_COUNT = 194
+EXPECTED_CANDIDATE_COUNT = 142
 V39_CANDIDATE_SLUGS = {
     "test-obligation-extraction",
     "test-oracle-design",
@@ -29,6 +29,11 @@ V39_CANDIDATE_SLUGS = {
     "self-healing-test-review",
     "agent-trajectory-evaluation",
     "agent-planning-evaluation",
+    "agent-side-effect-verification",
+    "agent-goal-drift-detection",
+    "agent-instruction-adherence-evaluation",
+    "agent-reproducibility-evaluation",
+    "agent-context-integrity-testing",
 }
 PROJECT_4_CANDIDATE_SLUGS = {
     "ai-agent-testing",

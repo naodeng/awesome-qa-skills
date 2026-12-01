@@ -18,9 +18,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-context-integrity-testing",
+      "category": "testing-types",
+      "capability": "Agent Context Integrity Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-failure-recovery-testing",
       "category": "testing-types",
       "capability": "Agent Failure Recovery Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-goal-drift-detection",
+      "category": "testing-types",
+      "capability": "Agent Goal Drift Detection",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-instruction-adherence-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Instruction Adherence Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -51,6 +69,18 @@
       "name": "agent-planning-evaluation",
       "category": "testing-types",
       "capability": "Agent Planning Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-reproducibility-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Reproducibility Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-side-effect-verification",
+      "category": "testing-types",
+      "capability": "Agent Side Effect Verification",
       "availability": "UNKNOWN"
     },
     {

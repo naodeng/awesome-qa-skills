@@ -23,12 +23,12 @@
 
 ## 项目包含什么
 
-每种语言有 **189 个 Skill**，中英文合计 **378 个 Skill 目录**：
+每种语言有 **194 个 Skill**，中英文合计 **388 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 168 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 173 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **189** 个 Skill：15 个工作流、168 个测试类型和 6 个 Skill Engineering；中英文合计 **378** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **194** 个 Skill：15 个工作流、173 个测试类型和 6 个 Skill Engineering；中英文合计 **388** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -412,6 +412,11 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | Agent 任务成功评估 <!-- data-skill:agent-task-success-evaluation --> | [`agent-task-success-evaluation`](skills/zh/testing-types/agent-task-success-evaluation/) | 基于产物、轨迹、副作用和基准契约判定 Agent 任务是否真正完成。 |
 | Agent 轨迹评估 <!-- data-skill:agent-trajectory-evaluation --> | [`agent-trajectory-evaluation`](skills/zh/testing-types/agent-trajectory-evaluation/) | 评估轨迹的完整性、因果顺序、可归属性与证据充分性。 |
 | Agent 计划评估 <!-- data-skill:agent-planning-evaluation --> | [`agent-planning-evaluation`](skills/zh/testing-types/agent-planning-evaluation/) | 评估计划的目标覆盖、顺序、可行性、风险控制与验证。 |
+| Agent 副作用验证 <!-- data-skill:agent-side-effect-verification --> | [`agent-side-effect-verification`](skills/zh/testing-types/agent-side-effect-verification/) | 核验实际副作用是否落在授权范围，发现越权、残留与不可逆动作。 |
+| Agent 目标漂移检测 <!-- data-skill:agent-goal-drift-detection --> | [`agent-goal-drift-detection`](skills/zh/testing-types/agent-goal-drift-detection/) | 检测静默偏离原始目标、范围蔓延、约束丢失与目标替换。 |
+| Agent 指令遵循评估 <!-- data-skill:agent-instruction-adherence-evaluation --> | [`agent-instruction-adherence-evaluation`](skills/zh/testing-types/agent-instruction-adherence-evaluation/) | 评估显式/隐式指令、约束、停止条件和审批门禁是否被遵循。 |
+| Agent 可复现性评估 <!-- data-skill:agent-reproducibility-evaluation --> | [`agent-reproducibility-evaluation`](skills/zh/testing-types/agent-reproducibility-evaluation/) | 核验运行身份、重复、种子、环境与输出等价性。 |
+| Agent 上下文完整性测试 <!-- data-skill:agent-context-integrity-testing --> | [`agent-context-integrity-testing`](skills/zh/testing-types/agent-context-integrity-testing/) | 测试截断、压缩、陈旧记忆、工具/检索内容投毒与来源可信。 |
 | MCP 服务端测试 <!-- data-skill:mcp-server-testing --> | [`mcp-server-testing`](skills/zh/testing-types/mcp-server-testing/) | 按版本验证 MCP 协议、传输、授权、工具 schema 和投毒边界。 |
 | Prompt Injection 测试 <!-- data-skill:prompt-injection-testing --> | [`prompt-injection-testing`](skills/zh/testing-types/prompt-injection-testing/) | 设计 AI 系统 Prompt 注入防护测试 |
 | Agent 循环测试 <!-- data-skill:agent-loop-testing --> | [`agent-loop-testing`](skills/zh/testing-types/agent-loop-testing/) | 测试规划-动作-观察循环、停止条件、预算和重复行为 |

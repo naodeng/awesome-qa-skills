@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **189** Skills: 15 workflows + 168 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **194** Skills: 15 workflows + 173 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -298,6 +298,11 @@ Each language provides **189** Skills: 15 workflows + 168 testing types + 6 Skil
 | Agent Task Success Evaluation | [`agent-task-success-evaluation`](testing-types/agent-task-success-evaluation/) |
 | Agent Trajectory Evaluation | [`agent-trajectory-evaluation`](testing-types/agent-trajectory-evaluation/) |
 | Agent Planning Evaluation | [`agent-planning-evaluation`](testing-types/agent-planning-evaluation/) |
+| Agent Side Effect Verification | [`agent-side-effect-verification`](testing-types/agent-side-effect-verification/) |
+| Agent Goal Drift Detection | [`agent-goal-drift-detection`](testing-types/agent-goal-drift-detection/) |
+| Agent Instruction Adherence Evaluation | [`agent-instruction-adherence-evaluation`](testing-types/agent-instruction-adherence-evaluation/) |
+| Agent Reproducibility Evaluation | [`agent-reproducibility-evaluation`](testing-types/agent-reproducibility-evaluation/) |
+| Agent Context Integrity Testing | [`agent-context-integrity-testing`](testing-types/agent-context-integrity-testing/) |
 | MCP Server Testing | [`mcp-server-testing`](testing-types/mcp-server-testing/) |
 | Prompt Injection Testing | [`prompt-injection-testing`](testing-types/prompt-injection-testing/) |
 | Agent Loop Testing | [`agent-loop-testing`](testing-types/agent-loop-testing/) |

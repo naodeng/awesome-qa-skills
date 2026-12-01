@@ -46,8 +46,8 @@
 - [v3.9-RC 第二批：无效测试检测（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-2.md)：QA-013 的双语实现、`FTD-##` 合同与误报边界。
 - [v3.9-RC 第三批：断言区分度与义务覆盖（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-3.md)：QA-014 增强 `test-effectiveness-analysis`，QA-016 判为 `MATCH`。
 - [v3.9-RC 第四批：Agent 任务成功评估（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-4.md)：QA-037 落地、`ATSE-##` 合同与 Agent 基准契约。
-- [v3.9-RC 证据阶段状态（2026-11-30）](./reviews/2026-11-30-v3.9-rc-evidence-readiness.md)：28 个目标 / 104 个用例，状态 `PASS`。
-- [v3.9-RC 统一 Eval 结果（2026-11-30）](./reviews/2026-11-30-v3.9-rc-eval-results.md)：DeepSeek 端点下 104/104 PASS，含用例修订与结果边界。
+- [v3.9-RC 证据阶段状态（2026-11-30）](./reviews/2026-11-30-v3.9-rc-evidence-readiness.md)：28 个目标 / 104 个用例已跑；另有 30 个新用例待跑。
+- [v3.9-RC 统一 Eval 结果（2026-11-30）](./reviews/2026-11-30-v3.9-rc-eval-results.md)：DeepSeek 端点下 104/104 PASS；5 个新 Skill 的 30 个用例待跑。
 - [v3.9-RC M0 门禁收口（2026-11-30）](./reviews/2026-11-30-v3.9-rc-m0-closeout.md)：30 份 QD 契约对齐、实施 DAG 与审批记录；不批准新契约。
 - [v3.9-RC 第五批：测试证据完整性（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-5.md)：采集、来源核验、完整性评审三项 Skill 与 TEC/TPR/TEI 合同。
 - [v3.9-RC 第六批：修复安全（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-6.md)：分诊、修复建议、修复验证、自愈评审四项 Skill。

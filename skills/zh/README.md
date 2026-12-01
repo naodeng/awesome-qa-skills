@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **189** 个 Skill：15 workflows + 168 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **194** 个 Skill：15 workflows + 173 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -298,6 +298,11 @@
 | Agent 任务成功评估 | [`agent-task-success-evaluation`](testing-types/agent-task-success-evaluation/) |
 | Agent 轨迹评估 | [`agent-trajectory-evaluation`](testing-types/agent-trajectory-evaluation/) |
 | Agent 计划评估 | [`agent-planning-evaluation`](testing-types/agent-planning-evaluation/) |
+| Agent 副作用验证 | [`agent-side-effect-verification`](testing-types/agent-side-effect-verification/) |
+| Agent 目标漂移检测 | [`agent-goal-drift-detection`](testing-types/agent-goal-drift-detection/) |
+| Agent 指令遵循评估 | [`agent-instruction-adherence-evaluation`](testing-types/agent-instruction-adherence-evaluation/) |
+| Agent 可复现性评估 | [`agent-reproducibility-evaluation`](testing-types/agent-reproducibility-evaluation/) |
+| Agent 上下文完整性测试 | [`agent-context-integrity-testing`](testing-types/agent-context-integrity-testing/) |
 | MCP 服务端测试 | [`mcp-server-testing`](testing-types/mcp-server-testing/) |
 | Prompt Injection 测试 | [`prompt-injection-testing`](testing-types/prompt-injection-testing/) |
 | Agent 循环测试 | [`agent-loop-testing`](testing-types/agent-loop-testing/) |

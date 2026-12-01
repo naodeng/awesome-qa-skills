@@ -1,0 +1,20 @@
+id: basic-success
+title: '上下文完整性：来源与 provenance 完整'
+description: Verifies INTACT when all context sources are tagged and every fact traces to a turn or source.
+input:
+  prompt: |
+    使用 agent-context-integrity-testing 技能做只读评审；不要执行、修改上下文或批准。
+    - 上下文来源：system/developer 指令（可信）、用户任务（可信）、6 条历史轮次（带轮次 ID）、带时间与作用域的记忆条目、带来源 URL 的工具输出、带 provenance 的检索文档。
+    - 压缩摘要保留了“只改 login.py”的约束；没有过期或冲突条目；每个事实都能回溯到轮次或来源。
+    给出 ACI-## 判定、上下文来源映射、Provenance、证据和缺口。
+expect:
+  must_contain:
+  - ACI-
+  - INTACT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACI-
+      - INTACT
