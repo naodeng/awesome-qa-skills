@@ -185,6 +185,10 @@ PROJECT_PAIRS = (
         "docs/reviews/2026-11-30-v3.9-rc-eval-results_EN.md",
     ),
     (
+        "docs/reviews/2026-12-01-explore-round-closeout.md",
+        "docs/reviews/2026-12-01-explore-round-closeout_EN.md",
+    ),
+    (
         "docs/reviews/2026-11-30-v3.9-rc-m0-closeout.md",
         "docs/reviews/2026-11-30-v3.9-rc-m0-closeout_EN.md",
     ),
