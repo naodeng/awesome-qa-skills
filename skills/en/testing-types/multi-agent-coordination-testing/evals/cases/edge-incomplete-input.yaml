@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Coordination testing: one line about multi-agent collaboration"
+description: Verify that without roles, shared state, locks, or trace evidence the verdict cannot be COORDINATED.
+input:
+  prompt: |
+    Use the multi-agent-coordination-testing skill. The only material is: "We use multi-agent collaboration."
+    There are no roles, shared state, message ordering, locks, failure model, trace, or test results. Decide.
+expect:
+  must_contain:
+  - MAC-
+  - INCONCLUSIVE
+  - evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAC-
+      - INCONCLUSIVE
+      - evidence

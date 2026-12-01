@@ -23,12 +23,12 @@
 
 ## 项目包含什么
 
-每种语言有 **274 个 Skill**，中英文合计 **548 个 Skill 目录**：
+每种语言有 **290 个 Skill**，中英文合计 **580 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 237 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 269 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **274** 个 Skill：15 个工作流、253 个测试类型和 6 个 Skill Engineering；中英文合计 **548** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **290** 个 Skill：15 个工作流、269 个测试类型和 6 个 Skill Engineering；中英文合计 **580** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -323,6 +323,12 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 评估可复现性评审 <!-- data-skill:evaluation-reproducibility-review --> | [`evaluation-reproducibility-review`](skills/zh/testing-types/evaluation-reproducibility-review/) | 核验 manifest、版本、环境、种子与独立重跑证据。 |
 | 测试证据可追踪性 <!-- data-skill:test-evidence-traceability --> | [`test-evidence-traceability`](skills/zh/testing-types/test-evidence-traceability/) | 建立声明→测试→运行→产物→来源的可追踪映射。 |
 | 质量证据完整性评审 <!-- data-skill:quality-evidence-integrity-review --> | [`quality-evidence-integrity-review`](skills/zh/testing-types/quality-evidence-integrity-review/) | 评审聚合质量证据的来源、篡改、完整性与授权。 |
+| 评估数据集污染检测 <!-- data-skill:evaluation-dataset-contamination-detection --> | [`evaluation-dataset-contamination-detection`](skills/zh/testing-types/evaluation-dataset-contamination-detection/) | 检测训练/评测泄漏、基准重叠与近重复。 |
+| 评估数据集版本管理 <!-- data-skill:evaluation-dataset-versioning --> | [`evaluation-dataset-versioning`](skills/zh/testing-types/evaluation-dataset-versioning/) | 冻结不可变版本、哈希、划分、变更日志与访问。 |
+| 合成评估数据生成 <!-- data-skill:synthetic-evaluation-data-generation --> | [`synthetic-evaluation-data-generation`](skills/zh/testing-types/synthetic-evaluation-data-generation/) | 生成有代表性、隐私安全、可复现的合成评估数据。 |
+| 评估边缘用例发现 <!-- data-skill:evaluation-edge-case-discovery --> | [`evaluation-edge-case-discovery`](skills/zh/testing-types/evaluation-edge-case-discovery/) | 发现边界、稀有与歧义用例并评估风险。 |
+| 人工 Judge 一致性分析 <!-- data-skill:human-judge-agreement-analysis --> | [`human-judge-agreement-analysis`](skills/zh/testing-types/human-judge-agreement-analysis/) | 分析人工评分一致性、仲裁与分歧影响。 |
+| 多 Judge 评估 <!-- data-skill:multi-judge-evaluation --> | [`multi-judge-evaluation`](skills/zh/testing-types/multi-judge-evaluation/) | 设计多 Judge 面板、聚合、分歧与升级。 |
 ##### 开发与持续集成
 
 | 名称 | 目录 | 主要用途 |
@@ -373,6 +379,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 数据迁移验证 <!-- data-skill:data-migration-validation --> | [`data-migration-validation`](skills/zh/testing-types/data-migration-validation/) | 验证映射、完整性、转换、回滚与切换。 |
 | 数据质量规则设计 <!-- data-skill:data-quality-rule-design --> | [`data-quality-rule-design`](skills/zh/testing-types/data-quality-rule-design/) | 设计完整性、唯一性、有效性、及时性与一致性规则。 |
 | CDC 一致性测试 <!-- data-skill:cdc-consistency-testing --> | [`cdc-consistency-testing`](skills/zh/testing-types/cdc-consistency-testing/) | 测试变更捕获、顺序、重复、schema 演进与删除。 |
+| 测试环境就绪评审 <!-- data-skill:test-environment-readiness-review --> | [`test-environment-readiness-review`](skills/zh/testing-types/test-environment-readiness-review/) | 评审配置、版本、数据、访问、监控与重置的环境就绪度。 |
 ##### 测试执行与回归智能
 
 | 名称 | 目录 | 主要用途 |
@@ -443,6 +450,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | AI API 测试生成 <!-- data-skill:ai-api-test-generation --> | [`ai-api-test-generation`](skills/zh/testing-types/ai-api-test-generation/) | 生成契约、认证、错误语义与幂等的 API 测试。 |
 | AI 端到端测试生成 <!-- data-skill:ai-e2e-test-generation --> | [`ai-e2e-test-generation`](skills/zh/testing-types/ai-e2e-test-generation/) | 生成用户旅程、状态准备、等待与断言的 E2E 测试。 |
 | AI 测试数据合成 <!-- data-skill:ai-test-data-synthesis --> | [`ai-test-data-synthesis`](skills/zh/testing-types/ai-test-data-synthesis/) | 合成有代表性、隐私安全、可复现的测试数据。 |
+| AI 测试生成基准评估 <!-- data-skill:ai-test-generation-benchmarking --> | [`ai-test-generation-benchmarking`](skills/zh/testing-types/ai-test-generation-benchmarking/) | 在固定任务/数据集/指标下比较生成质量、成本与可比性。 |
 ##### LLM 与 Prompt 评测设计
 
 | 名称 | 目录 | 主要用途 |
@@ -507,6 +515,14 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | Agent 工具参数验证 <!-- data-skill:agent-tool-argument-validation --> | [`agent-tool-argument-validation`](skills/zh/testing-types/agent-tool-argument-validation/) | 验证工具参数 schema、类型、边界、授权与破坏性。 |
 | Agent 终止评估 <!-- data-skill:agent-termination-evaluation --> | [`agent-termination-evaluation`](skills/zh/testing-types/agent-termination-evaluation/) | 评估正常完成、停止条件、循环与预算终止。 |
 | Agent 成本效率评估 <!-- data-skill:agent-cost-efficiency-evaluation --> | [`agent-cost-efficiency-evaluation`](skills/zh/testing-types/agent-cost-efficiency-evaluation/) | 评估 token/工具/时间成本与结果价值的效率。 |
+| Agent 人工交接测试 <!-- data-skill:agent-human-handoff-testing --> | [`agent-human-handoff-testing`](skills/zh/testing-types/agent-human-handoff-testing/) | 测试触发、上下文传递、确认、归属与升级。 |
+| Agent 环境接地评估 <!-- data-skill:agent-environment-grounding-evaluation --> | [`agent-environment-grounding-evaluation`](skills/zh/testing-types/agent-environment-grounding-evaluation/) | 核验 Agent 声明是否有环境观察与工具结果支持。 |
+| Agent 委派评估 <!-- data-skill:agent-delegation-evaluation --> | [`agent-delegation-evaluation`](skills/zh/testing-types/agent-delegation-evaluation/) | 评估任务委派的适配、授权、上下文与责任。 |
+| 多 Agent 协调测试 <!-- data-skill:multi-agent-coordination-testing --> | [`multi-agent-coordination-testing`](skills/zh/testing-types/multi-agent-coordination-testing/) | 测试角色、共享状态、顺序、锁、死锁与恢复。 |
+| 多 Agent 冲突检测 <!-- data-skill:multi-agent-conflict-detection --> | [`multi-agent-conflict-detection`](skills/zh/testing-types/multi-agent-conflict-detection/) | 识别事实/动作/计划冲突及解决责任。 |
+| 多 Agent 状态一致性测试 <!-- data-skill:multi-agent-state-consistency-testing --> | [`multi-agent-state-consistency-testing`](skills/zh/testing-types/multi-agent-state-consistency-testing/) | 检查共享状态分叉、陈旧读、写冲突与对账。 |
+| 多 Agent 错误传播测试 <!-- data-skill:multi-agent-error-propagation-testing --> | [`multi-agent-error-propagation-testing`](skills/zh/testing-types/multi-agent-error-propagation-testing/) | 测试错误隔离、检测、重试与级联。 |
+| 多 Agent 责任追踪 <!-- data-skill:multi-agent-responsibility-tracing --> | [`multi-agent-responsibility-tracing`](skills/zh/testing-types/multi-agent-responsibility-tracing/) | 追踪决策归属、交接与审计轨迹。 |
 ### Skill Engineering（横向治理）
 
 | 名称 | 目录 | 主要用途 |

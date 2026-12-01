@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-environment-readiness-review
+interface:
+  display_name: "Test Environment Readiness Review"
+  short_description: "Assess configuration, version, data, access, monitoring, and reset readiness with evidence"
+  default_prompt: "Use the test-environment-readiness-review skill to assess whether the test environment is ready, with evidence and blockers."
+policy:
+  allow_implicit_invocation: true

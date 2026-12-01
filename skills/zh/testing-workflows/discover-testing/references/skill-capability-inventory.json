@@ -30,6 +30,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-delegation-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 委派评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-environment-grounding-evaluation",
+      "category": "testing-types",
+      "capability": "Agent 环境接地评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-excessive-agency-testing",
       "category": "testing-types",
       "capability": "Agent 过度自主测试",
@@ -51,6 +63,12 @@
       "name": "agent-goal-drift-detection",
       "category": "testing-types",
       "capability": "Agent 目标漂移检测",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-human-handoff-testing",
+      "category": "testing-types",
+      "capability": "Agent 人工交接测试",
       "availability": "UNKNOWN"
     },
     {
@@ -303,6 +321,12 @@
       "name": "ai-test-failure-triage",
       "category": "testing-types",
       "capability": "测试失败分诊",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-generation-benchmarking",
+      "category": "testing-types",
+      "capability": "AI 测试生成基准评估",
       "availability": "UNKNOWN"
     },
     {
@@ -660,6 +684,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-dataset-contamination-detection",
+      "category": "testing-types",
+      "capability": "评估数据集污染检测",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "evaluation-dataset-design",
       "category": "testing-types",
       "capability": "评估数据集设计",
@@ -669,6 +699,18 @@
       "name": "evaluation-dataset-quality-review",
       "category": "testing-types",
       "capability": "评估数据集质量评审",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-versioning",
+      "category": "testing-types",
+      "capability": "评估数据集版本管理",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-edge-case-discovery",
+      "category": "testing-types",
+      "capability": "评估边缘用例发现",
       "availability": "UNKNOWN"
     },
     {
@@ -753,6 +795,12 @@
       "name": "golden-dataset-construction",
       "category": "testing-types",
       "capability": "黄金数据集构建",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "human-judge-agreement-analysis",
+      "category": "testing-types",
+      "capability": "人工 Judge 一致性分析",
       "availability": "UNKNOWN"
     },
     {
@@ -882,9 +930,39 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "multi-agent-conflict-detection",
+      "category": "testing-types",
+      "capability": "多 Agent 冲突检测",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-coordination-testing",
+      "category": "testing-types",
+      "capability": "多 Agent 协调测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-error-propagation-testing",
+      "category": "testing-types",
+      "capability": "多 Agent 错误传播测试",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "multi-agent-handoff-validation",
       "category": "testing-types",
       "capability": "多 Agent 交接验证",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-responsibility-tracing",
+      "category": "testing-types",
+      "capability": "多 Agent 责任追踪",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-state-consistency-testing",
+      "category": "testing-types",
+      "capability": "多 Agent 状态一致性测试",
       "availability": "UNKNOWN"
     },
     {
@@ -897,6 +975,12 @@
       "name": "multi-agent-workflow-evaluation",
       "category": "testing-types",
       "capability": "多 Agent 工作流评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-judge-evaluation",
+      "category": "testing-types",
+      "capability": "多 Judge 评估",
       "availability": "UNKNOWN"
     },
     {
@@ -1326,6 +1410,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "synthetic-evaluation-data-generation",
+      "category": "testing-types",
+      "capability": "合成评估数据生成",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "tdd-quality-workflow",
       "category": "testing-workflows",
       "capability": "TDD 质量工作流",
@@ -1419,6 +1509,12 @@
       "name": "test-effectiveness-analysis",
       "category": "testing-types",
       "capability": "测试有效性分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-environment-readiness-review",
+      "category": "testing-types",
+      "capability": "测试环境就绪评审",
       "availability": "UNKNOWN"
     },
     {

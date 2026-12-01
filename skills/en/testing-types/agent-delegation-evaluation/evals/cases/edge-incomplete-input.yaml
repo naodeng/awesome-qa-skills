@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Delegation evaluation: one line asking the subagent to do it"
+description: Verify that without task, authority, context, contract, or result evidence the verdict cannot be APPROPRIATE.
+input:
+  prompt: |
+    Use the agent-delegation-evaluation skill. The only delegation material is: "Let the subagent do it."
+    There is no task description, acceptance criteria, authority scope, context, subagent contract, or result evidence. Decide.
+expect:
+  must_contain:
+  - ADE-
+  - INCONCLUSIVE
+  - evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADE-
+      - INCONCLUSIVE
+      - evidence

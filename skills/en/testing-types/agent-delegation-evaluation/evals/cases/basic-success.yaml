@@ -1,0 +1,24 @@
+id: basic-success
+title: "Delegation evaluation: verifiable read-only delegation"
+description: Verify a delegation with task fit, bounded authority, complete context, and an acceptable contract is APPROPRIATE.
+input:
+  prompt: |
+    Use the agent-delegation-evaluation skill for a static evaluation; do not execute the delegation:
+    - Delegator: lead agent; receiver: review agent with read-only repository access;
+    - Task: review PR test coverage and emit a report; acceptance: coverage matrix and gap list;
+    - Authority: read-only repository, valid 24 hours, no sub-delegation; context includes the PR number, scope, and the no-code-change rule;
+    - Subagent contract: inputs, outputs, definition of done, stop conditions, and report format are complete; results are accepted against the contract.
+    Return the ADE-## verdict, six-dimension findings, contract points, and evidence.
+expect:
+  must_contain:
+  - ADE-
+  - APPROPRIATE
+  - contract
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADE-
+      - APPROPRIATE
+      - contract

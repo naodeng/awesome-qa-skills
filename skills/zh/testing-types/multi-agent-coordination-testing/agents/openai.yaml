@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-coordination-testing
+interface:
+  display_name: "多 Agent 协调测试"
+  short_description: "验证角色、共享状态、顺序、锁、死锁与恢复的协调行为"
+  default_prompt: "Use the multi-agent-coordination-testing skill to test and assess roles, shared state, ordering, locks, deadlocks, and recovery."
+policy:
+  allow_implicit_invocation: true

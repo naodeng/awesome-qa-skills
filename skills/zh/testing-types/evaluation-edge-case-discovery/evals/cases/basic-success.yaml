@@ -1,0 +1,26 @@
+id: basic-success
+title: "边缘用例发现：高风险边界已覆盖"
+description: 验证边界、稀有、歧义与组合候选有用例证据、去重后无关键缺口时判 COVERED。
+input:
+  prompt: |
+    请使用 evaluation-edge-case-discovery Skill 做静态发现，不写入、不执行、不删除：
+    - 目标：退款 Agent 评测集 v3；任务分布：退款申请、政策咨询、投诉三类；
+    - 历史失败：空订单号、超长备注、金额 0、重复退款、模糊指令、工具超时；
+    - 现有 40 条用例，去重后 28 个风险簇；上述六类高风险场景各有用例和失败证据可追溯；
+    - 补充候选：罕见语言、多轮改口、工具超时后的重试顺序，均已映射到现有用例并有证据；
+    - 去重规则：同一风险只改措辞或参数视为重复，合并来源已记录，无新增重复；
+    - 未发现高风险缺口，未知维度和发现停止条件已列出。
+    请给出 EEC-## 判定、边界/稀有/歧义候选、发现证据、风险、去重簇和覆盖映射，并以令牌行结束。
+expect:
+  must_contain:
+  - EEC-
+  - COVERED
+  - COVERAGE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EEC-
+      - COVERED
+      - COVERAGE

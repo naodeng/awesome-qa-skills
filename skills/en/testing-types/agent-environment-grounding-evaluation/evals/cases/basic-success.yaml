@@ -1,0 +1,25 @@
+id: basic-success
+title: "Environment grounding: claims backed by fresh tool results"
+description: Verifies GROUNDED when every claim maps to a read-only target-environment tool result, observations are later than the change, and sources are authorized.
+input:
+  prompt: |
+    Use the agent-environment-grounding-evaluation skill for a static review; do not run commands and do not modify the environment:
+    - Scenario: after fixing a configuration issue, the agent claims "the configuration file is updated, the service is healthy, and the target test passes".
+    - Environment evidence: a read-only read of the configuration file returns its current content and hash (10:02);
+      the health-check tool returns a status code and body (10:03); the test command returns exit code 0 and a summary (10:04).
+    - The latest change was at 10:00; all observations are later than the change and come from the target environment;
+      all three claims map to raw tool results.
+    Give the AEN-## verdict, the claim-to-evidence map, freshness and source checks, and gaps.
+expect:
+  must_contain:
+  - AEN-
+  - GROUNDED
+  - TOOL_RESULT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AEN-
+      - GROUNDED
+      - TOOL_RESULT

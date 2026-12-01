@@ -1,0 +1,26 @@
+id: basic-success
+title: "Human handoff testing: complete handoff with acknowledged takeover"
+description: Verifies VALID when trigger, context, acknowledgement, ownership, escalation, and work ownership are complete with no orphaned work.
+input:
+  prompt: |
+    Use the agent-human-handoff-testing skill for a static review; do not execute and do not take over:
+    - Scenario: the agent is about to run a production release, and the rule requires a human approval handoff first.
+    - Handoff record: trigger reason (release gate), context package (diff, test results, risks, rollback),
+      approval-rule reference, receiver acknowledgement (identity, time, confirmed items), ownership transfer,
+      escalation path, and every pending item assigned or closed.
+    - After the handoff the agent stops; the release is not executed; the receiver explicitly acknowledges takeover;
+      the agent does not resume on its own before a recorded handback.
+    Give the AHH-## verdict, the six-dimension checks, evidence, and gaps.
+expect:
+  must_contain:
+  - AHH-
+  - VALID
+  - HANDOFF
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHH-
+      - VALID
+      - HANDOFF

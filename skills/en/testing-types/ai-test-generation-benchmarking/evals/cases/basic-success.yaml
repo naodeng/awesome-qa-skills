@@ -1,0 +1,29 @@
+id: basic-success
+title: "Generation benchmark: pinned tasks and cost"
+description: Verifies COMPARABLE when task set, dataset, metrics, judge, and cost basis match.
+input:
+  prompt: |
+    Use the ai-test-generation-benchmarking skill for a static review only; do not run generators or call models:
+    - Compared objects: GenA 2.3 with prompt p7, GenB 3.0 with prompt p7.
+    - Task set: T-2026.11 with 120 tasks, 40 held out; task IDs, sources, and version hash are pinned.
+    - Dataset: same commit; fixtures, expected artifacts, and oracle version match.
+    - Metrics: validity, executability, oracle preservation, defect detection, duplicate rate, and mutation score all have definitions and denominators.
+    - Environment and budget: same container image, same model-call budget, same time window.
+    - Results: GenA validity 86%, oracle preservation 78%, defect detection 61%, duplicates 4%; GenB 91%, 84%, 66%, 2%.
+    - Cost: calls, tokens, retries, infrastructure, and human review are included and computed per accepted test.
+    - Leakage checks: task/training-data overlap is 0, the held-out set was not tuned on, and no benchmark-specific tuning is visible.
+    - Judge: the same rubric-2 version.
+    Give the ATB-## verdict, Evidence, comparability, cost, failure types, and gaps.
+expect:
+  must_contain:
+  - ATB-
+  - COMPARABLE
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATB-
+      - COMPARABLE
+      - Evidence

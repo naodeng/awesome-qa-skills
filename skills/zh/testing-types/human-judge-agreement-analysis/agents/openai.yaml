@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: human-judge-agreement-analysis
+interface:
+  display_name: "人工 Judge 一致性分析"
+  short_description: "核验人工标注者间一致性、分层结果、分歧裁决、证据与分歧影响"
+  default_prompt: "Use the human-judge-agreement-analysis skill to judge whether human judge labels are consistent, adjudicated, and reliable as ground truth."
+policy:
+  allow_implicit_invocation: true

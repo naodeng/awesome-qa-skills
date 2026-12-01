@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-human-handoff-testing
+interface:
+  display_name: "Agent 人工交接测试"
+  short_description: "测试 Agent 到人工的触发、上下文、确认、所有权、升级与孤儿工作"
+  default_prompt: "Use the agent-human-handoff-testing skill to test whether an agent-to-human handoff transfers context, acknowledgement, ownership, and escalation without orphaned work."
+policy:
+  allow_implicit_invocation: true

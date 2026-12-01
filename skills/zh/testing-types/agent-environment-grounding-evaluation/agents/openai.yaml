@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-environment-grounding-evaluation
+interface:
+  display_name: "Agent 环境接地评估"
+  short_description: "评估 Agent 声明是否有新鲜、权威的环境观察与工具结果支撑"
+  default_prompt: "Use the agent-environment-grounding-evaluation skill to judge whether agent claims about files, services, versions, configuration, or runtime state are grounded in fresh, authoritative environment evidence."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-edge-case-discovery
+interface:
+  display_name: "评估边缘用例发现"
+  short_description: "发现评测集缺失的边界、稀有、歧义与组合用例，并给出去重与覆盖判定"
+  default_prompt: "Use the evaluation-edge-case-discovery skill to find missing boundary, rare, and ambiguous evaluation cases and return a coverage verdict."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,24 @@
+id: basic-success
+title: "Coordination testing: atomic claim and crash recovery"
+description: Verify coordination with atomic claim, fencing, version checks, and recovery evidence is COORDINATED.
+input:
+  prompt: |
+    Use the multi-agent-coordination-testing skill to assess this coordination evidence; do not start an environment:
+    - Roles: planner, worker-A, worker-B; tasks are atomically claimed with a single owner;
+    - Shared state is versioned and checked before commit; messages carry correlation IDs and idempotency keys;
+    - Record: worker-A retried after its lease expired and the fencing token rejected the stale commit; worker-B crashed and its task was reclaimed and completed;
+    - No duplicate side effects, no circular wait, and the terminal state is consistent after recovery.
+    Return the MAC-## verdict, roles, locks, recovery, and evidence.
+expect:
+  must_contain:
+  - MAC-
+  - COORDINATED
+  - lock
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAC-
+      - COORDINATED
+      - lock

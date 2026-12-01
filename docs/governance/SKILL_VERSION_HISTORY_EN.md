@@ -120,7 +120,23 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `agent-tool-argument-validation` | `1.0.0` / `1.0.0` | Adds Agent Tool Argument Validation with a dedicated contract. |
 | `agent-termination-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Termination Evaluation with a dedicated contract. |
 | `agent-cost-efficiency-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Cost Efficiency Evaluation with a dedicated contract. |
-| `discover-testing` | `1.4.1` → `2.0.0` / `1.4.1` → `2.0.0` | Refreshes the capability snapshot to 274 canonical IDs as of 2026-12-01 and adds 16 P1 Skills. |
+| `test-environment-readiness-review` | `1.0.0` / `1.0.0` | Adds Test Environment Readiness Review with a dedicated contract. |
+| `ai-test-generation-benchmarking` | `1.0.0` / `1.0.0` | Adds AI Test Generation Benchmarking with a dedicated contract. |
+| `agent-human-handoff-testing` | `1.0.0` / `1.0.0` | Adds Agent Human Handoff Testing with a dedicated contract. |
+| `agent-environment-grounding-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Environment Grounding Evaluation with a dedicated contract. |
+| `agent-delegation-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Delegation Evaluation with a dedicated contract. |
+| `multi-agent-coordination-testing` | `1.0.0` / `1.0.0` | Adds Multi-Agent Coordination Testing with a dedicated contract. |
+| `multi-agent-conflict-detection` | `1.0.0` / `1.0.0` | Adds Multi-Agent Conflict Detection with a dedicated contract. |
+| `multi-agent-state-consistency-testing` | `1.0.0` / `1.0.0` | Adds Multi-Agent State Consistency Testing with a dedicated contract. |
+| `multi-agent-error-propagation-testing` | `1.0.0` / `1.0.0` | Adds Multi-Agent Error Propagation Testing with a dedicated contract. |
+| `multi-agent-responsibility-tracing` | `1.0.0` / `1.0.0` | Adds Multi-Agent Responsibility Tracing with a dedicated contract. |
+| `evaluation-dataset-contamination-detection` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Contamination Detection with a dedicated contract. |
+| `evaluation-dataset-versioning` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Versioning with a dedicated contract. |
+| `synthetic-evaluation-data-generation` | `1.0.0` / `1.0.0` | Adds Synthetic Evaluation Data Generation with a dedicated contract. |
+| `evaluation-edge-case-discovery` | `1.0.0` / `1.0.0` | Adds Evaluation Edge Case Discovery with a dedicated contract. |
+| `human-judge-agreement-analysis` | `1.0.0` / `1.0.0` | Adds Human Judge Agreement Analysis with a dedicated contract. |
+| `multi-judge-evaluation` | `1.0.0` / `1.0.0` | Adds Multi-Judge Evaluation with a dedicated contract. |
+| `discover-testing` | `1.4.1` → `2.1.0` / `1.4.1` → `2.1.0` | Refreshes the capability snapshot to 290 canonical IDs as of 2026-12-01 and adds 16 P1 Skills. |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |

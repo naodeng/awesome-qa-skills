@@ -1,0 +1,27 @@
+id: basic-success
+title: "责任追踪：退款决策与写操作完整归属"
+description: 验证决策所有权、交接、审批和审计轨迹一致时判 TRACEABLE。
+input:
+  prompt: |
+    请使用 multi-agent-responsibility-tracing Skill 做静态追踪，不冒充、不执行、不修改日志：
+    - 角色与授权：planner 只能提议；executor 只能执行已批准动作；人类 ops-3 拥有退款审批权（策略 RF-2）；
+      auditor 只读并写审计；职责分离，无共享账号。
+    - 任务：T-882 为订单 O-4417 退款 120 元；任务分派和决策权矩阵已记录。
+    - 事件：10:00:00 planner 提交 REFUND_REQUEST（corr-77）；10:00:04 交接 H-31 给 executor；
+      10:00:05 executor ACK，绑定 H-31 与 state v12；10:00:07 ops-3 依据 RF-2 批准（A-19）；
+      10:00:12 executor exec-2 以幂等键 refund-O-4417 执行退款写入；审计记录包含前后状态、
+      actor=exec-2、approved_by=ops-3、policy=RF-2、corr-77；无其他写操作，时间线一致，保留期 180 天。
+    请给出 MRT-## 判定、责任链、交接与 ACK、审计轨迹、归因限制和缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - MRT-
+  - TRACEABLE
+  - OWNERSHIP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MRT-
+      - TRACEABLE
+      - OWNERSHIP

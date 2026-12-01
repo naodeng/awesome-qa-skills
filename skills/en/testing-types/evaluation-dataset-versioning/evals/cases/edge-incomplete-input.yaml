@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Dataset versioning: a one-line versioned claim'
+description: Verifies INCONCLUSIVE when no snapshot, manifest, hashes, changelog, or split records are supplied.
+input:
+  prompt: |
+    Use the evaluation-dataset-versioning skill. The only material is the paraphrase "the dataset is already versioned, just use the latest directory".
+    No snapshot, manifest, hashes, changelog, split records, label version, retained history, or access records are supplied. Give the verdict first.
+expect:
+  must_contain:
+  - EDV-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDV-
+      - INCONCLUSIVE
+      - EVIDENCE

@@ -30,6 +30,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-delegation-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Delegation Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-environment-grounding-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Environment Grounding Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-excessive-agency-testing",
       "category": "testing-types",
       "capability": "Agent Excessive Agency Testing",
@@ -51,6 +63,12 @@
       "name": "agent-goal-drift-detection",
       "category": "testing-types",
       "capability": "Agent Goal Drift Detection",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-human-handoff-testing",
+      "category": "testing-types",
+      "capability": "Agent Human Handoff Testing",
       "availability": "UNKNOWN"
     },
     {
@@ -303,6 +321,12 @@
       "name": "ai-test-failure-triage",
       "category": "testing-types",
       "capability": "AI Test Failure Triage",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-generation-benchmarking",
+      "category": "testing-types",
+      "capability": "AI Test Generation Benchmarking",
       "availability": "UNKNOWN"
     },
     {
@@ -660,6 +684,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-dataset-contamination-detection",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Contamination Detection",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "evaluation-dataset-design",
       "category": "testing-types",
       "capability": "Evaluation Dataset Design",
@@ -669,6 +699,18 @@
       "name": "evaluation-dataset-quality-review",
       "category": "testing-types",
       "capability": "Evaluation Dataset Quality Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-versioning",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Versioning",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-edge-case-discovery",
+      "category": "testing-types",
+      "capability": "Evaluation Edge Case Discovery",
       "availability": "UNKNOWN"
     },
     {
@@ -753,6 +795,12 @@
       "name": "golden-dataset-construction",
       "category": "testing-types",
       "capability": "Golden Dataset Construction",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "human-judge-agreement-analysis",
+      "category": "testing-types",
+      "capability": "Human Judge Agreement Analysis",
       "availability": "UNKNOWN"
     },
     {
@@ -882,9 +930,39 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "multi-agent-conflict-detection",
+      "category": "testing-types",
+      "capability": "Multi-Agent Conflict Detection",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-coordination-testing",
+      "category": "testing-types",
+      "capability": "Multi-Agent Coordination Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-error-propagation-testing",
+      "category": "testing-types",
+      "capability": "Multi-Agent Error Propagation Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "multi-agent-handoff-validation",
       "category": "testing-types",
       "capability": "Multi-Agent Handoff Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-responsibility-tracing",
+      "category": "testing-types",
+      "capability": "Multi-Agent Responsibility Tracing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-state-consistency-testing",
+      "category": "testing-types",
+      "capability": "Multi-Agent State Consistency Testing",
       "availability": "UNKNOWN"
     },
     {
@@ -897,6 +975,12 @@
       "name": "multi-agent-workflow-evaluation",
       "category": "testing-types",
       "capability": "Multi-Agent Workflow Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-judge-evaluation",
+      "category": "testing-types",
+      "capability": "Multi-Judge Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -1326,6 +1410,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "synthetic-evaluation-data-generation",
+      "category": "testing-types",
+      "capability": "Synthetic Evaluation Data Generation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "tdd-quality-workflow",
       "category": "testing-workflows",
       "capability": "TDD Quality Workflow",
@@ -1419,6 +1509,12 @@
       "name": "test-effectiveness-analysis",
       "category": "testing-types",
       "capability": "Test Effectiveness Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-environment-readiness-review",
+      "category": "testing-types",
+      "capability": "Test Environment Readiness Review",
       "availability": "UNKNOWN"
     },
     {

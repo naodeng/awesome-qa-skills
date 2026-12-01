@@ -11204,6 +11204,566 @@
         "state": "UNASSESSED",
         "reason": "Structure exists; runtime effectiveness not established."
       }
+    },
+    {
+      "slug": "test-environment-readiness-review",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/test-environment-readiness-review",
+      "en_path": "skills/en/testing-types/test-environment-readiness-review",
+      "virtual_domain": "D08",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/test-environment-readiness-review/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/test-environment-readiness-review/prompts/test-environment-readiness-review.md#输入",
+      "outputs": "skills/zh/testing-types/test-environment-readiness-review/prompts/test-environment-readiness-review.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/test-environment-readiness-review/SKILL.md",
+        "skills/en/testing-types/test-environment-readiness-review/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "ai-test-generation-benchmarking",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/ai-test-generation-benchmarking",
+      "en_path": "skills/en/testing-types/ai-test-generation-benchmarking",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/ai-test-generation-benchmarking/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/ai-test-generation-benchmarking/prompts/ai-test-generation-benchmarking.md#输入",
+      "outputs": "skills/zh/testing-types/ai-test-generation-benchmarking/prompts/ai-test-generation-benchmarking.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/ai-test-generation-benchmarking/SKILL.md",
+        "skills/en/testing-types/ai-test-generation-benchmarking/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "agent-human-handoff-testing",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/agent-human-handoff-testing",
+      "en_path": "skills/en/testing-types/agent-human-handoff-testing",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/agent-human-handoff-testing/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/agent-human-handoff-testing/prompts/agent-human-handoff-testing.md#输入",
+      "outputs": "skills/zh/testing-types/agent-human-handoff-testing/prompts/agent-human-handoff-testing.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/agent-human-handoff-testing/SKILL.md",
+        "skills/en/testing-types/agent-human-handoff-testing/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "agent-environment-grounding-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/agent-environment-grounding-evaluation",
+      "en_path": "skills/en/testing-types/agent-environment-grounding-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/agent-environment-grounding-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/agent-environment-grounding-evaluation/prompts/agent-environment-grounding-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/agent-environment-grounding-evaluation/prompts/agent-environment-grounding-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/agent-environment-grounding-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-environment-grounding-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "agent-delegation-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/agent-delegation-evaluation",
+      "en_path": "skills/en/testing-types/agent-delegation-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/agent-delegation-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/agent-delegation-evaluation/prompts/agent-delegation-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/agent-delegation-evaluation/prompts/agent-delegation-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/agent-delegation-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-delegation-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "multi-agent-coordination-testing",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-agent-coordination-testing",
+      "en_path": "skills/en/testing-types/multi-agent-coordination-testing",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/multi-agent-coordination-testing/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-agent-coordination-testing/prompts/multi-agent-coordination-testing.md#输入",
+      "outputs": "skills/zh/testing-types/multi-agent-coordination-testing/prompts/multi-agent-coordination-testing.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-agent-coordination-testing/SKILL.md",
+        "skills/en/testing-types/multi-agent-coordination-testing/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "multi-agent-conflict-detection",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-agent-conflict-detection",
+      "en_path": "skills/en/testing-types/multi-agent-conflict-detection",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/multi-agent-conflict-detection/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-agent-conflict-detection/prompts/multi-agent-conflict-detection.md#输入",
+      "outputs": "skills/zh/testing-types/multi-agent-conflict-detection/prompts/multi-agent-conflict-detection.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-agent-conflict-detection/SKILL.md",
+        "skills/en/testing-types/multi-agent-conflict-detection/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "multi-agent-state-consistency-testing",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-agent-state-consistency-testing",
+      "en_path": "skills/en/testing-types/multi-agent-state-consistency-testing",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/multi-agent-state-consistency-testing/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-agent-state-consistency-testing/prompts/multi-agent-state-consistency-testing.md#输入",
+      "outputs": "skills/zh/testing-types/multi-agent-state-consistency-testing/prompts/multi-agent-state-consistency-testing.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-agent-state-consistency-testing/SKILL.md",
+        "skills/en/testing-types/multi-agent-state-consistency-testing/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "multi-agent-error-propagation-testing",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-agent-error-propagation-testing",
+      "en_path": "skills/en/testing-types/multi-agent-error-propagation-testing",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/multi-agent-error-propagation-testing/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-agent-error-propagation-testing/prompts/multi-agent-error-propagation-testing.md#输入",
+      "outputs": "skills/zh/testing-types/multi-agent-error-propagation-testing/prompts/multi-agent-error-propagation-testing.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-agent-error-propagation-testing/SKILL.md",
+        "skills/en/testing-types/multi-agent-error-propagation-testing/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "multi-agent-responsibility-tracing",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-agent-responsibility-tracing",
+      "en_path": "skills/en/testing-types/multi-agent-responsibility-tracing",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/multi-agent-responsibility-tracing/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-agent-responsibility-tracing/prompts/multi-agent-responsibility-tracing.md#输入",
+      "outputs": "skills/zh/testing-types/multi-agent-responsibility-tracing/prompts/multi-agent-responsibility-tracing.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-agent-responsibility-tracing/SKILL.md",
+        "skills/en/testing-types/multi-agent-responsibility-tracing/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "evaluation-dataset-contamination-detection",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-dataset-contamination-detection",
+      "en_path": "skills/en/testing-types/evaluation-dataset-contamination-detection",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-dataset-contamination-detection/prompts/evaluation-dataset-contamination-detection.md#输入",
+      "outputs": "skills/zh/testing-types/evaluation-dataset-contamination-detection/prompts/evaluation-dataset-contamination-detection.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-contamination-detection/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "evaluation-dataset-versioning",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-dataset-versioning",
+      "en_path": "skills/en/testing-types/evaluation-dataset-versioning",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-dataset-versioning/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-dataset-versioning/prompts/evaluation-dataset-versioning.md#输入",
+      "outputs": "skills/zh/testing-types/evaluation-dataset-versioning/prompts/evaluation-dataset-versioning.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-versioning/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-versioning/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "synthetic-evaluation-data-generation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/synthetic-evaluation-data-generation",
+      "en_path": "skills/en/testing-types/synthetic-evaluation-data-generation",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/synthetic-evaluation-data-generation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/synthetic-evaluation-data-generation/prompts/synthetic-evaluation-data-generation.md#输入",
+      "outputs": "skills/zh/testing-types/synthetic-evaluation-data-generation/prompts/synthetic-evaluation-data-generation.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/synthetic-evaluation-data-generation/SKILL.md",
+        "skills/en/testing-types/synthetic-evaluation-data-generation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "evaluation-edge-case-discovery",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-edge-case-discovery",
+      "en_path": "skills/en/testing-types/evaluation-edge-case-discovery",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-edge-case-discovery/prompts/evaluation-edge-case-discovery.md#输入",
+      "outputs": "skills/zh/testing-types/evaluation-edge-case-discovery/prompts/evaluation-edge-case-discovery.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
+        "skills/en/testing-types/evaluation-edge-case-discovery/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "human-judge-agreement-analysis",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/human-judge-agreement-analysis",
+      "en_path": "skills/en/testing-types/human-judge-agreement-analysis",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/human-judge-agreement-analysis/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/human-judge-agreement-analysis/prompts/human-judge-agreement-analysis.md#输入",
+      "outputs": "skills/zh/testing-types/human-judge-agreement-analysis/prompts/human-judge-agreement-analysis.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/human-judge-agreement-analysis/SKILL.md",
+        "skills/en/testing-types/human-judge-agreement-analysis/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "multi-judge-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multi-judge-evaluation",
+      "en_path": "skills/en/testing-types/multi-judge-evaluation",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 2.",
+      "governance_evidence": "skills/zh/testing-types/multi-judge-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multi-judge-evaluation/prompts/multi-judge-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/multi-judge-evaluation/prompts/multi-judge-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 2.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multi-judge-evaluation/SKILL.md",
+        "skills/en/testing-types/multi-judge-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
     }
   ],
   "match_reviews": [
@@ -19761,6 +20321,438 @@
         "skills/en/testing-types/agent-cost-efficiency-evaluation/SKILL.md"
       ],
       "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-049 (P1); explore P1 wave 1 on 2026-12-01."
+    },
+    {
+      "slug": "test-environment-readiness-review",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "test-environment-readiness-review",
+      "scope": "Own Test Environment Readiness Review: 评审配置、版本、数据、访问、监控与重置的环境就绪度。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package test-environment-readiness-review candidate_source target:",
+        "purpose": "评审配置、版本、数据、访问、监控与重置的环境就绪度。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Test Environment Readiness Review."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-environment-readiness-review/SKILL.md",
+        "skills/en/testing-types/test-environment-readiness-review/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-034 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "ai-test-generation-benchmarking",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "ai-test-generation-benchmarking",
+      "scope": "Own AI Test Generation Benchmarking: 在固定任务/数据集/指标下比较生成质量、成本与可比性。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package ai-test-generation-benchmarking candidate_source target:",
+        "purpose": "在固定任务/数据集/指标下比较生成质量、成本与可比性。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns AI Test Generation Benchmarking."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-test-generation-benchmarking/SKILL.md",
+        "skills/en/testing-types/ai-test-generation-benchmarking/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-035 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "agent-human-handoff-testing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "agent-human-handoff-testing",
+      "scope": "Own Agent Human Handoff Testing: 测试触发、上下文传递、确认、归属与升级。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package agent-human-handoff-testing candidate_source target:",
+        "purpose": "测试触发、上下文传递、确认、归属与升级。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Agent Human Handoff Testing."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/agent-human-handoff-testing/SKILL.md",
+        "skills/en/testing-types/agent-human-handoff-testing/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-047 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "agent-environment-grounding-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "agent-environment-grounding-evaluation",
+      "scope": "Own Agent Environment Grounding Evaluation: 核验 Agent 声明是否有环境观察与工具结果支持。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package agent-environment-grounding-evaluation candidate_source target:",
+        "purpose": "核验 Agent 声明是否有环境观察与工具结果支持。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Agent Environment Grounding Evaluation."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/agent-environment-grounding-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-environment-grounding-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-050 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "agent-delegation-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "agent-delegation-evaluation",
+      "scope": "Own Agent Delegation Evaluation: 评估任务委派的适配、授权、上下文与责任。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package agent-delegation-evaluation candidate_source target:",
+        "purpose": "评估任务委派的适配、授权、上下文与责任。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Agent Delegation Evaluation."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/agent-delegation-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-delegation-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-051 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "multi-agent-coordination-testing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-agent-coordination-testing",
+      "scope": "Own Multi-Agent Coordination Testing: 测试角色、共享状态、顺序、锁、死锁与恢复。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package multi-agent-coordination-testing candidate_source target:",
+        "purpose": "测试角色、共享状态、顺序、锁、死锁与恢复。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Multi-Agent Coordination Testing."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-coordination-testing/SKILL.md",
+        "skills/en/testing-types/multi-agent-coordination-testing/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-052 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "multi-agent-conflict-detection",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-agent-conflict-detection",
+      "scope": "Own Multi-Agent Conflict Detection: 识别事实/动作/计划冲突及解决责任。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package multi-agent-conflict-detection candidate_source target:",
+        "purpose": "识别事实/动作/计划冲突及解决责任。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Multi-Agent Conflict Detection."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-conflict-detection/SKILL.md",
+        "skills/en/testing-types/multi-agent-conflict-detection/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-054 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "multi-agent-state-consistency-testing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-agent-state-consistency-testing",
+      "scope": "Own Multi-Agent State Consistency Testing: 检查共享状态分叉、陈旧读、写冲突与对账。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package multi-agent-state-consistency-testing candidate_source target:",
+        "purpose": "检查共享状态分叉、陈旧读、写冲突与对账。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Multi-Agent State Consistency Testing."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-state-consistency-testing/SKILL.md",
+        "skills/en/testing-types/multi-agent-state-consistency-testing/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-056 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "multi-agent-error-propagation-testing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-agent-error-propagation-testing",
+      "scope": "Own Multi-Agent Error Propagation Testing: 测试错误隔离、检测、重试与级联。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package multi-agent-error-propagation-testing candidate_source target:",
+        "purpose": "测试错误隔离、检测、重试与级联。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Multi-Agent Error Propagation Testing."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-error-propagation-testing/SKILL.md",
+        "skills/en/testing-types/multi-agent-error-propagation-testing/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-057 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "multi-agent-responsibility-tracing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-agent-responsibility-tracing",
+      "scope": "Own Multi-Agent Responsibility Tracing: 追踪决策归属、交接与审计轨迹。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package multi-agent-responsibility-tracing candidate_source target:",
+        "purpose": "追踪决策归属、交接与审计轨迹。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Multi-Agent Responsibility Tracing."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-responsibility-tracing/SKILL.md",
+        "skills/en/testing-types/multi-agent-responsibility-tracing/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-058 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "evaluation-dataset-contamination-detection",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-dataset-contamination-detection",
+      "scope": "Own Evaluation Dataset Contamination Detection: 检测训练/评测泄漏、基准重叠与近重复。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package evaluation-dataset-contamination-detection candidate_source target:",
+        "purpose": "检测训练/评测泄漏、基准重叠与近重复。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Evaluation Dataset Contamination Detection."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-contamination-detection/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-066 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "evaluation-dataset-versioning",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-dataset-versioning",
+      "scope": "Own Evaluation Dataset Versioning: 冻结不可变版本、哈希、划分、变更日志与访问。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package evaluation-dataset-versioning candidate_source target:",
+        "purpose": "冻结不可变版本、哈希、划分、变更日志与访问。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Evaluation Dataset Versioning."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-dataset-versioning/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-versioning/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-067 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "synthetic-evaluation-data-generation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "synthetic-evaluation-data-generation",
+      "scope": "Own Synthetic Evaluation Data Generation: 生成有代表性、隐私安全、可复现的合成评估数据。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package synthetic-evaluation-data-generation candidate_source target:",
+        "purpose": "生成有代表性、隐私安全、可复现的合成评估数据。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Synthetic Evaluation Data Generation."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/synthetic-evaluation-data-generation/SKILL.md",
+        "skills/en/testing-types/synthetic-evaluation-data-generation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-068 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "evaluation-edge-case-discovery",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-edge-case-discovery",
+      "scope": "Own Evaluation Edge Case Discovery: 发现边界、稀有与歧义用例并评估风险。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package evaluation-edge-case-discovery candidate_source target:",
+        "purpose": "发现边界、稀有与歧义用例并评估风险。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Evaluation Edge Case Discovery."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
+        "skills/en/testing-types/evaluation-edge-case-discovery/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-069 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "human-judge-agreement-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "human-judge-agreement-analysis",
+      "scope": "Own Human Judge Agreement Analysis: 分析人工评分一致性、仲裁与分歧影响。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package human-judge-agreement-analysis candidate_source target:",
+        "purpose": "分析人工评分一致性、仲裁与分歧影响。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Human Judge Agreement Analysis."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/human-judge-agreement-analysis/SKILL.md",
+        "skills/en/testing-types/human-judge-agreement-analysis/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-076 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "multi-judge-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multi-judge-evaluation",
+      "scope": "Own Multi-Judge Evaluation: 设计多 Judge 面板、聚合、分歧与升级。",
+      "non_goals": "No execution, edits, release approval.",
+      "evidence": {
+        "name": "New P1 package multi-judge-evaluation candidate_source target:",
+        "purpose": "设计多 Judge 面板、聚合、分歧与升级。 target: candidate_source",
+        "inputs": "Evidence as applicable candidate_source target:",
+        "outputs": "Dedicated contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 2 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing skill owns Multi-Judge Evaluation."
+      },
+      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-judge-evaluation/SKILL.md",
+        "skills/en/testing-types/multi-judge-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-077 (P1); explore P1 wave 2."
     }
   ],
   "project_reviews": [

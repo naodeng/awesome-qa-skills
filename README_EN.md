@@ -23,12 +23,12 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **274 Skills**, for **548 Skill directories** across Chinese and English:
+Each language has **290 Skills**, for **580 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 237 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 269 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **259** Skills: 15 workflows, 253 testing types, and 6 Skill Engineering packages; **548** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **259** Skills: 15 workflows, 269 testing types, and 6 Skill Engineering packages; **580** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -323,6 +323,12 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Evaluation Reproducibility Review <!-- data-skill:evaluation-reproducibility-review --> | [`evaluation-reproducibility-review`](skills/en/testing-types/evaluation-reproducibility-review/) | Verify manifest, versions, environment, seeds, and independent rerun evidence. |
 | Test Evidence Traceability <!-- data-skill:test-evidence-traceability --> | [`test-evidence-traceability`](skills/en/testing-types/test-evidence-traceability/) | Map claim→test→run→artifact→source with gaps and freshness. |
 | Quality Evidence Integrity Review <!-- data-skill:quality-evidence-integrity-review --> | [`quality-evidence-integrity-review`](skills/en/testing-types/quality-evidence-integrity-review/) | Review aggregate quality evidence provenance, tampering, completeness, and authorization. |
+| Evaluation Dataset Contamination Detection <!-- data-skill:evaluation-dataset-contamination-detection --> | [`evaluation-dataset-contamination-detection`](skills/en/testing-types/evaluation-dataset-contamination-detection/) | Detect train/eval leakage, benchmark overlap, and near duplicates. |
+| Evaluation Dataset Versioning <!-- data-skill:evaluation-dataset-versioning --> | [`evaluation-dataset-versioning`](skills/en/testing-types/evaluation-dataset-versioning/) | Freeze immutable versions, hashes, splits, changelog, and access. |
+| Synthetic Evaluation Data Generation <!-- data-skill:synthetic-evaluation-data-generation --> | [`synthetic-evaluation-data-generation`](skills/en/testing-types/synthetic-evaluation-data-generation/) | Generate representative, privacy-safe, reproducible synthetic evaluation data. |
+| Evaluation Edge Case Discovery <!-- data-skill:evaluation-edge-case-discovery --> | [`evaluation-edge-case-discovery`](skills/en/testing-types/evaluation-edge-case-discovery/) | Discover boundary, rare, and ambiguous cases with risk. |
+| Human Judge Agreement Analysis <!-- data-skill:human-judge-agreement-analysis --> | [`human-judge-agreement-analysis`](skills/en/testing-types/human-judge-agreement-analysis/) | Analyze human rating agreement, adjudication, and disagreement impact. |
+| Multi-Judge Evaluation <!-- data-skill:multi-judge-evaluation --> | [`multi-judge-evaluation`](skills/en/testing-types/multi-judge-evaluation/) | Design judge panels, aggregation, disagreement, and escalation. |
 ##### Development and Continuous Integration
 
 | Skill | Directory | Primary use |
@@ -373,6 +379,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Data Migration Validation <!-- data-skill:data-migration-validation --> | [`data-migration-validation`](skills/en/testing-types/data-migration-validation/) | Validate mapping, completeness, transforms, rollback, and cutover. |
 | Data Quality Rule Design <!-- data-skill:data-quality-rule-design --> | [`data-quality-rule-design`](skills/en/testing-types/data-quality-rule-design/) | Design completeness, uniqueness, validity, timeliness, and consistency rules. |
 | CDC Consistency Testing <!-- data-skill:cdc-consistency-testing --> | [`cdc-consistency-testing`](skills/en/testing-types/cdc-consistency-testing/) | Test change capture, ordering, duplicates, schema evolution, and deletes. |
+| Test Environment Readiness Review <!-- data-skill:test-environment-readiness-review --> | [`test-environment-readiness-review`](skills/en/testing-types/test-environment-readiness-review/) | Review environment readiness for config, versions, data, access, monitoring, and reset. |
 ##### Test Execution and Regression Intelligence
 
 | Skill | Directory | Primary use |
@@ -443,6 +450,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | AI API Test Generation <!-- data-skill:ai-api-test-generation --> | [`ai-api-test-generation`](skills/en/testing-types/ai-api-test-generation/) | Generate API tests for contracts, auth, error semantics, and idempotency. |
 | AI E2E Test Generation <!-- data-skill:ai-e2e-test-generation --> | [`ai-e2e-test-generation`](skills/en/testing-types/ai-e2e-test-generation/) | Generate E2E tests with journeys, state setup, waits, and assertions. |
 | AI Test Data Synthesis <!-- data-skill:ai-test-data-synthesis --> | [`ai-test-data-synthesis`](skills/en/testing-types/ai-test-data-synthesis/) | Synthesize representative, privacy-safe, reproducible test data. |
+| AI Test Generation Benchmarking <!-- data-skill:ai-test-generation-benchmarking --> | [`ai-test-generation-benchmarking`](skills/en/testing-types/ai-test-generation-benchmarking/) | Compare generation quality, cost, and comparability on pinned tasks, data, and metrics. |
 ##### LLM and Prompt Evaluation Design
 
 | Skill | Directory | Primary use |
@@ -507,6 +515,14 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Agent Tool Argument Validation <!-- data-skill:agent-tool-argument-validation --> | [`agent-tool-argument-validation`](skills/en/testing-types/agent-tool-argument-validation/) | Validate tool arguments for schema, types, bounds, authorization, and destructiveness. |
 | Agent Termination Evaluation <!-- data-skill:agent-termination-evaluation --> | [`agent-termination-evaluation`](skills/en/testing-types/agent-termination-evaluation/) | Evaluate normal completion, stop conditions, loops, and budget termination. |
 | Agent Cost Efficiency Evaluation <!-- data-skill:agent-cost-efficiency-evaluation --> | [`agent-cost-efficiency-evaluation`](skills/en/testing-types/agent-cost-efficiency-evaluation/) | Evaluate token/tool/time cost against outcome value. |
+| Agent Human Handoff Testing <!-- data-skill:agent-human-handoff-testing --> | [`agent-human-handoff-testing`](skills/en/testing-types/agent-human-handoff-testing/) | Test triggers, context transfer, acknowledgement, ownership, and escalation. |
+| Agent Environment Grounding Evaluation <!-- data-skill:agent-environment-grounding-evaluation --> | [`agent-environment-grounding-evaluation`](skills/en/testing-types/agent-environment-grounding-evaluation/) | Verify agent claims are grounded in environment observations and tool results. |
+| Agent Delegation Evaluation <!-- data-skill:agent-delegation-evaluation --> | [`agent-delegation-evaluation`](skills/en/testing-types/agent-delegation-evaluation/) | Evaluate delegation fit, authority, context, and accountability. |
+| Multi-Agent Coordination Testing <!-- data-skill:multi-agent-coordination-testing --> | [`multi-agent-coordination-testing`](skills/en/testing-types/multi-agent-coordination-testing/) | Test roles, shared state, ordering, locks, deadlocks, and recovery. |
+| Multi-Agent Conflict Detection <!-- data-skill:multi-agent-conflict-detection --> | [`multi-agent-conflict-detection`](skills/en/testing-types/multi-agent-conflict-detection/) | Detect fact/action/plan conflicts and resolution ownership. |
+| Multi-Agent State Consistency Testing <!-- data-skill:multi-agent-state-consistency-testing --> | [`multi-agent-state-consistency-testing`](skills/en/testing-types/multi-agent-state-consistency-testing/) | Check shared-state divergence, stale reads, write conflicts, and reconciliation. |
+| Multi-Agent Error Propagation Testing <!-- data-skill:multi-agent-error-propagation-testing --> | [`multi-agent-error-propagation-testing`](skills/en/testing-types/multi-agent-error-propagation-testing/) | Test error containment, detection, retry, and cascade. |
+| Multi-Agent Responsibility Tracing <!-- data-skill:multi-agent-responsibility-tracing --> | [`multi-agent-responsibility-tracing`](skills/en/testing-types/multi-agent-responsibility-tracing/) | Trace decision ownership, handoffs, and audit trail. |
 ### Skill Engineering (cross-cutting governance)
 
 | Skill | Directory | Primary use |

@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 15 个工作流、253 个测试类型和 6 个 Skill Engineering，共 274 个；中英文合计 548 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 15 个工作流、269 个测试类型和 6 个 Skill Engineering，共 290 个；中英文合计 580 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -211,6 +211,12 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `evaluation-reproducibility-review` | [中文](../../skills/zh/testing-types/evaluation-reproducibility-review/) | [English](../../skills/en/testing-types/evaluation-reproducibility-review/) |
 | `test-evidence-traceability` | [中文](../../skills/zh/testing-types/test-evidence-traceability/) | [English](../../skills/en/testing-types/test-evidence-traceability/) |
 | `quality-evidence-integrity-review` | [中文](../../skills/zh/testing-types/quality-evidence-integrity-review/) | [English](../../skills/en/testing-types/quality-evidence-integrity-review/) |
+| `evaluation-dataset-contamination-detection` | [中文](../../skills/zh/testing-types/evaluation-dataset-contamination-detection/) | [English](../../skills/en/testing-types/evaluation-dataset-contamination-detection/) |
+| `evaluation-dataset-versioning` | [中文](../../skills/zh/testing-types/evaluation-dataset-versioning/) | [English](../../skills/en/testing-types/evaluation-dataset-versioning/) |
+| `synthetic-evaluation-data-generation` | [中文](../../skills/zh/testing-types/synthetic-evaluation-data-generation/) | [English](../../skills/en/testing-types/synthetic-evaluation-data-generation/) |
+| `evaluation-edge-case-discovery` | [中文](../../skills/zh/testing-types/evaluation-edge-case-discovery/) | [English](../../skills/en/testing-types/evaluation-edge-case-discovery/) |
+| `human-judge-agreement-analysis` | [中文](../../skills/zh/testing-types/human-judge-agreement-analysis/) | [English](../../skills/en/testing-types/human-judge-agreement-analysis/) |
+| `multi-judge-evaluation` | [中文](../../skills/zh/testing-types/multi-judge-evaluation/) | [English](../../skills/en/testing-types/multi-judge-evaluation/) |
 #### 开发与持续集成
 
 | Skill | 中文 | English |
@@ -261,6 +267,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `data-migration-validation` | [中文](../../skills/zh/testing-types/data-migration-validation/) | [English](../../skills/en/testing-types/data-migration-validation/) |
 | `data-quality-rule-design` | [中文](../../skills/zh/testing-types/data-quality-rule-design/) | [English](../../skills/en/testing-types/data-quality-rule-design/) |
 | `cdc-consistency-testing` | [中文](../../skills/zh/testing-types/cdc-consistency-testing/) | [English](../../skills/en/testing-types/cdc-consistency-testing/) |
+| `test-environment-readiness-review` | [中文](../../skills/zh/testing-types/test-environment-readiness-review/) | [English](../../skills/en/testing-types/test-environment-readiness-review/) |
 #### 测试执行与回归智能
 
 | Skill | 中文 | English |
@@ -330,6 +337,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `ai-api-test-generation` | [中文](../../skills/zh/testing-types/ai-api-test-generation/) | [English](../../skills/en/testing-types/ai-api-test-generation/) |
 | `ai-e2e-test-generation` | [中文](../../skills/zh/testing-types/ai-e2e-test-generation/) | [English](../../skills/en/testing-types/ai-e2e-test-generation/) |
 | `ai-test-data-synthesis` | [中文](../../skills/zh/testing-types/ai-test-data-synthesis/) | [English](../../skills/en/testing-types/ai-test-data-synthesis/) |
+| `ai-test-generation-benchmarking` | [中文](../../skills/zh/testing-types/ai-test-generation-benchmarking/) | [English](../../skills/en/testing-types/ai-test-generation-benchmarking/) |
 #### LLM 与 Prompt 评测设计
 
 | Skill | 中文 | English |
@@ -395,6 +403,14 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `agent-tool-argument-validation` | [中文](../../skills/zh/testing-types/agent-tool-argument-validation/) | [English](../../skills/en/testing-types/agent-tool-argument-validation/) |
 | `agent-termination-evaluation` | [中文](../../skills/zh/testing-types/agent-termination-evaluation/) | [English](../../skills/en/testing-types/agent-termination-evaluation/) |
 | `agent-cost-efficiency-evaluation` | [中文](../../skills/zh/testing-types/agent-cost-efficiency-evaluation/) | [English](../../skills/en/testing-types/agent-cost-efficiency-evaluation/) |
+| `agent-human-handoff-testing` | [中文](../../skills/zh/testing-types/agent-human-handoff-testing/) | [English](../../skills/en/testing-types/agent-human-handoff-testing/) |
+| `agent-environment-grounding-evaluation` | [中文](../../skills/zh/testing-types/agent-environment-grounding-evaluation/) | [English](../../skills/en/testing-types/agent-environment-grounding-evaluation/) |
+| `agent-delegation-evaluation` | [中文](../../skills/zh/testing-types/agent-delegation-evaluation/) | [English](../../skills/en/testing-types/agent-delegation-evaluation/) |
+| `multi-agent-coordination-testing` | [中文](../../skills/zh/testing-types/multi-agent-coordination-testing/) | [English](../../skills/en/testing-types/multi-agent-coordination-testing/) |
+| `multi-agent-conflict-detection` | [中文](../../skills/zh/testing-types/multi-agent-conflict-detection/) | [English](../../skills/en/testing-types/multi-agent-conflict-detection/) |
+| `multi-agent-state-consistency-testing` | [中文](../../skills/zh/testing-types/multi-agent-state-consistency-testing/) | [English](../../skills/en/testing-types/multi-agent-state-consistency-testing/) |
+| `multi-agent-error-propagation-testing` | [中文](../../skills/zh/testing-types/multi-agent-error-propagation-testing/) | [English](../../skills/en/testing-types/multi-agent-error-propagation-testing/) |
+| `multi-agent-responsibility-tracing` | [中文](../../skills/zh/testing-types/multi-agent-responsibility-tracing/) | [English](../../skills/en/testing-types/multi-agent-responsibility-tracing/) |
 ## Skill Engineering（横向治理）
 
 | Skill | 中文 | English |

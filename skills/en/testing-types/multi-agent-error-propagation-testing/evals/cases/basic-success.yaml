@@ -1,0 +1,26 @@
+id: basic-success
+title: 'Error propagation: timeout isolated at the sandbox retry boundary'
+description: Verifies CONTAINED when an injected timeout is detected and isolated within the intended boundary with bounded, idempotent retries.
+input:
+  prompt: |
+    Use the multi-agent-error-propagation-testing skill for static review only; do not inject, replay, or access production:
+    - Call graph: planner → executor → sandbox payment retry tool; the intended isolation boundary is the sandbox retry tool.
+      A failure may only return FAILED_TRANSIENT to the planner; the order must not be marked paid and the downstream ledger must not be written.
+    - Injection: a 5-second timeout at the sandbox tool call, starting 2026-11-30T10:02:03Z, for one call, reproduced 3 out of 3 times.
+    - Observations: the executor retries twice with an idempotency key and stops at the cap of 3; the alert fires at 10:02:11Z;
+      the planner receives FAILED_TRANSIENT and stops, the order stays unpaid, the downstream ledger has no write,
+      sibling branches receive no error, and hop logs carry a consistent correlation ID and timeline.
+    Give the MEP-## verdict, injection and call-graph checks, per-hop propagation, detection, retry/degradation, isolation boundary, gaps, and the skill's token line.
+expect:
+  must_contain:
+  - MEP-
+  - CONTAINED
+  - CONTAINMENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MEP-
+      - CONTAINED
+      - CONTAINMENT

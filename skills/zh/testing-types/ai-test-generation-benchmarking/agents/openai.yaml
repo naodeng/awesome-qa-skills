@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-generation-benchmarking
+interface:
+  display_name: "AI 测试生成基准评估"
+  short_description: "比较 AI 测试生成的钉住任务、质量、成本、可比性与泄漏风险"
+  default_prompt: "Use the ai-test-generation-benchmarking skill to assess whether AI test generation results are comparable and trustworthy."
+policy:
+  allow_implicit_invocation: true

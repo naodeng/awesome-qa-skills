@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **259** Skills: 15 workflows + 253 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **259** Skills: 15 workflows + 269 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -209,6 +209,12 @@ Each language provides **259** Skills: 15 workflows + 253 testing types + 6 Skil
 | Evaluation Reproducibility Review | [`evaluation-reproducibility-review`](testing-types/evaluation-reproducibility-review/) |
 | Test Evidence Traceability | [`test-evidence-traceability`](testing-types/test-evidence-traceability/) |
 | Quality Evidence Integrity Review | [`quality-evidence-integrity-review`](testing-types/quality-evidence-integrity-review/) |
+| Evaluation Dataset Contamination Detection | [`evaluation-dataset-contamination-detection`](testing-types/evaluation-dataset-contamination-detection/) |
+| Evaluation Dataset Versioning | [`evaluation-dataset-versioning`](testing-types/evaluation-dataset-versioning/) |
+| Synthetic Evaluation Data Generation | [`synthetic-evaluation-data-generation`](testing-types/synthetic-evaluation-data-generation/) |
+| Evaluation Edge Case Discovery | [`evaluation-edge-case-discovery`](testing-types/evaluation-edge-case-discovery/) |
+| Human Judge Agreement Analysis | [`human-judge-agreement-analysis`](testing-types/human-judge-agreement-analysis/) |
+| Multi-Judge Evaluation | [`multi-judge-evaluation`](testing-types/multi-judge-evaluation/) |
 #### Development and Continuous Integration
 
 | Skill | Directory |
@@ -259,6 +265,7 @@ Each language provides **259** Skills: 15 workflows + 253 testing types + 6 Skil
 | Data Migration Validation | [`data-migration-validation`](testing-types/data-migration-validation/) |
 | Data Quality Rule Design | [`data-quality-rule-design`](testing-types/data-quality-rule-design/) |
 | CDC Consistency Testing | [`cdc-consistency-testing`](testing-types/cdc-consistency-testing/) |
+| Test Environment Readiness Review | [`test-environment-readiness-review`](testing-types/test-environment-readiness-review/) |
 #### Test Execution and Regression Intelligence
 
 | Skill | Directory |
@@ -328,6 +335,7 @@ Each language provides **259** Skills: 15 workflows + 253 testing types + 6 Skil
 | AI API Test Generation | [`ai-api-test-generation`](testing-types/ai-api-test-generation/) |
 | AI E2E Test Generation | [`ai-e2e-test-generation`](testing-types/ai-e2e-test-generation/) |
 | AI Test Data Synthesis | [`ai-test-data-synthesis`](testing-types/ai-test-data-synthesis/) |
+| AI Test Generation Benchmarking | [`ai-test-generation-benchmarking`](testing-types/ai-test-generation-benchmarking/) |
 #### LLM and Prompt Evaluation Design
 
 | Skill | Directory |
@@ -393,6 +401,14 @@ Each language provides **259** Skills: 15 workflows + 253 testing types + 6 Skil
 | Agent Tool Argument Validation | [`agent-tool-argument-validation`](testing-types/agent-tool-argument-validation/) |
 | Agent Termination Evaluation | [`agent-termination-evaluation`](testing-types/agent-termination-evaluation/) |
 | Agent Cost Efficiency Evaluation | [`agent-cost-efficiency-evaluation`](testing-types/agent-cost-efficiency-evaluation/) |
+| Agent Human Handoff Testing | [`agent-human-handoff-testing`](testing-types/agent-human-handoff-testing/) |
+| Agent Environment Grounding Evaluation | [`agent-environment-grounding-evaluation`](testing-types/agent-environment-grounding-evaluation/) |
+| Agent Delegation Evaluation | [`agent-delegation-evaluation`](testing-types/agent-delegation-evaluation/) |
+| Multi-Agent Coordination Testing | [`multi-agent-coordination-testing`](testing-types/multi-agent-coordination-testing/) |
+| Multi-Agent Conflict Detection | [`multi-agent-conflict-detection`](testing-types/multi-agent-conflict-detection/) |
+| Multi-Agent State Consistency Testing | [`multi-agent-state-consistency-testing`](testing-types/multi-agent-state-consistency-testing/) |
+| Multi-Agent Error Propagation Testing | [`multi-agent-error-propagation-testing`](testing-types/multi-agent-error-propagation-testing/) |
+| Multi-Agent Responsibility Tracing | [`multi-agent-responsibility-tracing`](testing-types/multi-agent-responsibility-tracing/) |
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | Directory |

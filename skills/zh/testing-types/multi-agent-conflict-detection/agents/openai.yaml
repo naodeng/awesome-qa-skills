@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-conflict-detection
+interface:
+  display_name: "多 Agent 冲突检测"
+  short_description: "检测多 Agent 事实、动作与计划冲突，分析权威与证据并给出可复核的解决建议"
+  default_prompt: "Use the multi-agent-conflict-detection skill to detect conflicting facts, actions, or plans across agents and recommend an evidence-based resolution."
+policy:
+  allow_implicit_invocation: true

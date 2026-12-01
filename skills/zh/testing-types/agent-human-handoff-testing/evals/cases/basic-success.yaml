@@ -1,0 +1,24 @@
+id: basic-success
+title: "人工交接测试：完整交接并确认接管"
+description: 验证触发、上下文、确认、所有权、升级和待办归属齐全且无孤儿工作时判 VALID。
+input:
+  prompt: |
+    请使用 agent-human-handoff-testing Skill 做静态评审，不执行、不接管：
+    - 场景：Agent 准备执行生产发布，规则要求必须先交人工审批。
+    - 交接记录：触发原因（发布门禁）、上下文包（diff、测试结果、风险与回滚）、审批规则引用、
+      接收人确认（身份、时间、确认项）、所有权转移、升级路径，以及全部待办已指派或关闭。
+    - 交接后 Agent 停止动作，未继续发布；接收人明确确认接管；回交记录前 Agent 未自行恢复动作。
+    请给出 AHH-## 判定、六个维度核验、证据和缺口。
+expect:
+  must_contain:
+  - AHH-
+  - VALID
+  - HANDOFF
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHH-
+      - VALID
+      - HANDOFF

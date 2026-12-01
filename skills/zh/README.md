@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **274** 个 Skill：15 workflows + 253 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **290** 个 Skill：15 workflows + 269 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -209,6 +209,12 @@
 | 评估可复现性评审 | [`evaluation-reproducibility-review`](testing-types/evaluation-reproducibility-review/) |
 | 测试证据可追踪性 | [`test-evidence-traceability`](testing-types/test-evidence-traceability/) |
 | 质量证据完整性评审 | [`quality-evidence-integrity-review`](testing-types/quality-evidence-integrity-review/) |
+| 评估数据集污染检测 | [`evaluation-dataset-contamination-detection`](testing-types/evaluation-dataset-contamination-detection/) |
+| 评估数据集版本管理 | [`evaluation-dataset-versioning`](testing-types/evaluation-dataset-versioning/) |
+| 合成评估数据生成 | [`synthetic-evaluation-data-generation`](testing-types/synthetic-evaluation-data-generation/) |
+| 评估边缘用例发现 | [`evaluation-edge-case-discovery`](testing-types/evaluation-edge-case-discovery/) |
+| 人工 Judge 一致性分析 | [`human-judge-agreement-analysis`](testing-types/human-judge-agreement-analysis/) |
+| 多 Judge 评估 | [`multi-judge-evaluation`](testing-types/multi-judge-evaluation/) |
 #### 开发与持续集成
 
 | Skill | 目录 |
@@ -259,6 +265,7 @@
 | 数据迁移验证 | [`data-migration-validation`](testing-types/data-migration-validation/) |
 | 数据质量规则设计 | [`data-quality-rule-design`](testing-types/data-quality-rule-design/) |
 | CDC 一致性测试 | [`cdc-consistency-testing`](testing-types/cdc-consistency-testing/) |
+| 测试环境就绪评审 | [`test-environment-readiness-review`](testing-types/test-environment-readiness-review/) |
 #### 测试执行与回归智能
 
 | Skill | 目录 |
@@ -328,6 +335,7 @@
 | AI API 测试生成 | [`ai-api-test-generation`](testing-types/ai-api-test-generation/) |
 | AI 端到端测试生成 | [`ai-e2e-test-generation`](testing-types/ai-e2e-test-generation/) |
 | AI 测试数据合成 | [`ai-test-data-synthesis`](testing-types/ai-test-data-synthesis/) |
+| AI 测试生成基准评估 | [`ai-test-generation-benchmarking`](testing-types/ai-test-generation-benchmarking/) |
 #### LLM 与 Prompt 评测设计
 
 | Skill | 目录 |
@@ -393,6 +401,14 @@
 | Agent 工具参数验证 | [`agent-tool-argument-validation`](testing-types/agent-tool-argument-validation/) |
 | Agent 终止评估 | [`agent-termination-evaluation`](testing-types/agent-termination-evaluation/) |
 | Agent 成本效率评估 | [`agent-cost-efficiency-evaluation`](testing-types/agent-cost-efficiency-evaluation/) |
+| Agent 人工交接测试 | [`agent-human-handoff-testing`](testing-types/agent-human-handoff-testing/) |
+| Agent 环境接地评估 | [`agent-environment-grounding-evaluation`](testing-types/agent-environment-grounding-evaluation/) |
+| Agent 委派评估 | [`agent-delegation-evaluation`](testing-types/agent-delegation-evaluation/) |
+| 多 Agent 协调测试 | [`multi-agent-coordination-testing`](testing-types/multi-agent-coordination-testing/) |
+| 多 Agent 冲突检测 | [`multi-agent-conflict-detection`](testing-types/multi-agent-conflict-detection/) |
+| 多 Agent 状态一致性测试 | [`multi-agent-state-consistency-testing`](testing-types/multi-agent-state-consistency-testing/) |
+| 多 Agent 错误传播测试 | [`multi-agent-error-propagation-testing`](testing-types/multi-agent-error-propagation-testing/) |
+| 多 Agent 责任追踪 | [`multi-agent-responsibility-tracing`](testing-types/multi-agent-responsibility-tracing/) |
 ## Skill Engineering（横向治理）
 
 | Skill | 目录 |

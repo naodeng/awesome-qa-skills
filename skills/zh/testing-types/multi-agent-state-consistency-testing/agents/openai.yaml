@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-state-consistency-testing
+interface:
+  display_name: "多 Agent 状态一致性测试"
+  short_description: "验证多 Agent 共享状态的陈旧读、写冲突与对账收敛，输出可复核的一致性判定"
+  default_prompt: "Use the multi-agent-state-consistency-testing skill to test shared state across agents for stale reads, write conflicts, and reconciliation convergence."
+policy:
+  allow_implicit_invocation: true

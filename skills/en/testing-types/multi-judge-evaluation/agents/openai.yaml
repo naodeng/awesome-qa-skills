@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-judge-evaluation
+interface:
+  display_name: "Multi-Judge Evaluation"
+  short_description: "Assess judge panel aggregation, consistency, disagreement, bias, cost, and escalation"
+  default_prompt: "Use the multi-judge-evaluation skill to judge whether a judge panel's aggregation, consistency, bias, cost, and escalation support its conclusion."
+policy:
+  allow_implicit_invocation: true

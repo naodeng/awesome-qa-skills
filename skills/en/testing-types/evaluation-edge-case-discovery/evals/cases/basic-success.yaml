@@ -1,0 +1,26 @@
+id: basic-success
+title: "Edge case discovery: high-risk boundaries covered"
+description: Verifies COVERED when boundary, rare, ambiguous, and combination candidates have case evidence and no critical gap remains after dedup.
+input:
+  prompt: |
+    Use the evaluation-edge-case-discovery skill for static discovery; do not write, execute, or delete:
+    - Goal: refund-agent evaluation suite v3; task distribution: refund requests, policy questions, and complaints.
+    - Historical failures: empty order number, overlong note, zero amount, duplicate refund, vague instruction, tool timeout.
+    - The current 40 cases collapse to 28 risk clusters after dedup; each of the six high-risk scenarios has a traceable case and failure evidence.
+    - Additional candidates (rare language, multi-turn correction, retry order after a tool timeout) are each mapped to existing cases with evidence.
+    - Dedup rule: same risk with only changed wording or parameters is a duplicate; merged sources are recorded and no new duplicate remains.
+    - No high-risk gap was found; unknown dimensions and the discovery stop condition are listed.
+    Give the EEC-## verdict, boundary/rare/ambiguous candidates, discovery evidence, risk, dedup clusters, and coverage mapping, and finish with the token line.
+expect:
+  must_contain:
+  - EEC-
+  - COVERED
+  - COVERAGE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EEC-
+      - COVERED
+      - COVERAGE

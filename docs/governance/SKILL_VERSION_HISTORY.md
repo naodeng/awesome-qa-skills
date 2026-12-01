@@ -120,7 +120,23 @@
 | `agent-tool-argument-validation` | `1.0.0` / `1.0.0` | 新增 Agent 工具参数验证，输出专属合同。 |
 | `agent-termination-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 终止评估，输出专属合同。 |
 | `agent-cost-efficiency-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 成本效率评估，输出专属合同。 |
-| `discover-testing` | `1.4.1` → `2.0.0` / `1.4.1` → `2.0.0` | 能力快照更新到 2026-12-01 的 274 个 canonical ID，加入 P1 第一波 16 项。 |
+| `test-environment-readiness-review` | `1.0.0` / `1.0.0` | 新增 测试环境就绪评审，输出专属合同。 |
+| `ai-test-generation-benchmarking` | `1.0.0` / `1.0.0` | 新增 AI 测试生成基准评估，输出专属合同。 |
+| `agent-human-handoff-testing` | `1.0.0` / `1.0.0` | 新增 Agent 人工交接测试，输出专属合同。 |
+| `agent-environment-grounding-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 环境接地评估，输出专属合同。 |
+| `agent-delegation-evaluation` | `1.0.0` / `1.0.0` | 新增 Agent 委派评估，输出专属合同。 |
+| `multi-agent-coordination-testing` | `1.0.0` / `1.0.0` | 新增 多 Agent 协调测试，输出专属合同。 |
+| `multi-agent-conflict-detection` | `1.0.0` / `1.0.0` | 新增 多 Agent 冲突检测，输出专属合同。 |
+| `multi-agent-state-consistency-testing` | `1.0.0` / `1.0.0` | 新增 多 Agent 状态一致性测试，输出专属合同。 |
+| `multi-agent-error-propagation-testing` | `1.0.0` / `1.0.0` | 新增 多 Agent 错误传播测试，输出专属合同。 |
+| `multi-agent-responsibility-tracing` | `1.0.0` / `1.0.0` | 新增 多 Agent 责任追踪，输出专属合同。 |
+| `evaluation-dataset-contamination-detection` | `1.0.0` / `1.0.0` | 新增 评估数据集污染检测，输出专属合同。 |
+| `evaluation-dataset-versioning` | `1.0.0` / `1.0.0` | 新增 评估数据集版本管理，输出专属合同。 |
+| `synthetic-evaluation-data-generation` | `1.0.0` / `1.0.0` | 新增 合成评估数据生成，输出专属合同。 |
+| `evaluation-edge-case-discovery` | `1.0.0` / `1.0.0` | 新增 评估边缘用例发现，输出专属合同。 |
+| `human-judge-agreement-analysis` | `1.0.0` / `1.0.0` | 新增 人工 Judge 一致性分析，输出专属合同。 |
+| `multi-judge-evaluation` | `1.0.0` / `1.0.0` | 新增 多 Judge 评估，输出专属合同。 |
+| `discover-testing` | `1.4.1` → `2.1.0` / `1.4.1` → `2.1.0` | 能力快照更新到 2026-12-01 的 290 个 canonical ID，加入 P1 第二波 16 项。 |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |

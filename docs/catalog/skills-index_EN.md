@@ -2,7 +2,7 @@
 
 # Complete Skills Index
 
-Each language contains 15 workflows, 253 testing types, and 6 Skill Engineering packages: 274 per language and 548 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
+Each language contains 15 workflows, 269 testing types, and 6 Skill Engineering packages: 290 per language and 580 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
 
 See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and composition navigation; it is metadata, not an installation dependency or automatic execution chain.
 
@@ -211,6 +211,12 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `evaluation-reproducibility-review` | [中文](../../skills/zh/testing-types/evaluation-reproducibility-review/) | [English](../../skills/en/testing-types/evaluation-reproducibility-review/) |
 | `test-evidence-traceability` | [中文](../../skills/zh/testing-types/test-evidence-traceability/) | [English](../../skills/en/testing-types/test-evidence-traceability/) |
 | `quality-evidence-integrity-review` | [中文](../../skills/zh/testing-types/quality-evidence-integrity-review/) | [English](../../skills/en/testing-types/quality-evidence-integrity-review/) |
+| `evaluation-dataset-contamination-detection` | [中文](../../skills/zh/testing-types/evaluation-dataset-contamination-detection/) | [English](../../skills/en/testing-types/evaluation-dataset-contamination-detection/) |
+| `evaluation-dataset-versioning` | [中文](../../skills/zh/testing-types/evaluation-dataset-versioning/) | [English](../../skills/en/testing-types/evaluation-dataset-versioning/) |
+| `synthetic-evaluation-data-generation` | [中文](../../skills/zh/testing-types/synthetic-evaluation-data-generation/) | [English](../../skills/en/testing-types/synthetic-evaluation-data-generation/) |
+| `evaluation-edge-case-discovery` | [中文](../../skills/zh/testing-types/evaluation-edge-case-discovery/) | [English](../../skills/en/testing-types/evaluation-edge-case-discovery/) |
+| `human-judge-agreement-analysis` | [中文](../../skills/zh/testing-types/human-judge-agreement-analysis/) | [English](../../skills/en/testing-types/human-judge-agreement-analysis/) |
+| `multi-judge-evaluation` | [中文](../../skills/zh/testing-types/multi-judge-evaluation/) | [English](../../skills/en/testing-types/multi-judge-evaluation/) |
 #### Development and Continuous Integration
 
 | Skill | 中文 | English |
@@ -261,6 +267,7 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `data-migration-validation` | [中文](../../skills/zh/testing-types/data-migration-validation/) | [English](../../skills/en/testing-types/data-migration-validation/) |
 | `data-quality-rule-design` | [中文](../../skills/zh/testing-types/data-quality-rule-design/) | [English](../../skills/en/testing-types/data-quality-rule-design/) |
 | `cdc-consistency-testing` | [中文](../../skills/zh/testing-types/cdc-consistency-testing/) | [English](../../skills/en/testing-types/cdc-consistency-testing/) |
+| `test-environment-readiness-review` | [中文](../../skills/zh/testing-types/test-environment-readiness-review/) | [English](../../skills/en/testing-types/test-environment-readiness-review/) |
 #### Test Execution and Regression Intelligence
 
 | Skill | 中文 | English |
@@ -330,6 +337,7 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `ai-api-test-generation` | [中文](../../skills/zh/testing-types/ai-api-test-generation/) | [English](../../skills/en/testing-types/ai-api-test-generation/) |
 | `ai-e2e-test-generation` | [中文](../../skills/zh/testing-types/ai-e2e-test-generation/) | [English](../../skills/en/testing-types/ai-e2e-test-generation/) |
 | `ai-test-data-synthesis` | [中文](../../skills/zh/testing-types/ai-test-data-synthesis/) | [English](../../skills/en/testing-types/ai-test-data-synthesis/) |
+| `ai-test-generation-benchmarking` | [中文](../../skills/zh/testing-types/ai-test-generation-benchmarking/) | [English](../../skills/en/testing-types/ai-test-generation-benchmarking/) |
 #### LLM and Prompt Evaluation Design
 
 | Skill | 中文 | English |
@@ -395,6 +403,14 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `agent-tool-argument-validation` | [中文](../../skills/zh/testing-types/agent-tool-argument-validation/) | [English](../../skills/en/testing-types/agent-tool-argument-validation/) |
 | `agent-termination-evaluation` | [中文](../../skills/zh/testing-types/agent-termination-evaluation/) | [English](../../skills/en/testing-types/agent-termination-evaluation/) |
 | `agent-cost-efficiency-evaluation` | [中文](../../skills/zh/testing-types/agent-cost-efficiency-evaluation/) | [English](../../skills/en/testing-types/agent-cost-efficiency-evaluation/) |
+| `agent-human-handoff-testing` | [中文](../../skills/zh/testing-types/agent-human-handoff-testing/) | [English](../../skills/en/testing-types/agent-human-handoff-testing/) |
+| `agent-environment-grounding-evaluation` | [中文](../../skills/zh/testing-types/agent-environment-grounding-evaluation/) | [English](../../skills/en/testing-types/agent-environment-grounding-evaluation/) |
+| `agent-delegation-evaluation` | [中文](../../skills/zh/testing-types/agent-delegation-evaluation/) | [English](../../skills/en/testing-types/agent-delegation-evaluation/) |
+| `multi-agent-coordination-testing` | [中文](../../skills/zh/testing-types/multi-agent-coordination-testing/) | [English](../../skills/en/testing-types/multi-agent-coordination-testing/) |
+| `multi-agent-conflict-detection` | [中文](../../skills/zh/testing-types/multi-agent-conflict-detection/) | [English](../../skills/en/testing-types/multi-agent-conflict-detection/) |
+| `multi-agent-state-consistency-testing` | [中文](../../skills/zh/testing-types/multi-agent-state-consistency-testing/) | [English](../../skills/en/testing-types/multi-agent-state-consistency-testing/) |
+| `multi-agent-error-propagation-testing` | [中文](../../skills/zh/testing-types/multi-agent-error-propagation-testing/) | [English](../../skills/en/testing-types/multi-agent-error-propagation-testing/) |
+| `multi-agent-responsibility-tracing` | [中文](../../skills/zh/testing-types/multi-agent-responsibility-tracing/) | [English](../../skills/en/testing-types/multi-agent-responsibility-tracing/) |
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | 中文 | English |
