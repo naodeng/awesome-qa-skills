@@ -23,12 +23,12 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ## What's included
 
-Each language has **290 Skills**, for **580 Skill directories** across Chinese and English:
+Each language has **306 Skills**, for **612 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 269 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 285 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **259** Skills: 15 workflows, 269 testing types, and 6 Skill Engineering packages; **580** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **259** Skills: 15 workflows, 269 testing types, and 6 Skill Engineering packages; **612** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -329,6 +329,12 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Evaluation Edge Case Discovery <!-- data-skill:evaluation-edge-case-discovery --> | [`evaluation-edge-case-discovery`](skills/en/testing-types/evaluation-edge-case-discovery/) | Discover boundary, rare, and ambiguous cases with risk. |
 | Human Judge Agreement Analysis <!-- data-skill:human-judge-agreement-analysis --> | [`human-judge-agreement-analysis`](skills/en/testing-types/human-judge-agreement-analysis/) | Analyze human rating agreement, adjudication, and disagreement impact. |
 | Multi-Judge Evaluation <!-- data-skill:multi-judge-evaluation --> | [`multi-judge-evaluation`](skills/en/testing-types/multi-judge-evaluation/) | Design judge panels, aggregation, disagreement, and escalation. |
+| Pairwise Response Evaluation <!-- data-skill:pairwise-response-evaluation --> | [`pairwise-response-evaluation`](skills/en/testing-types/pairwise-response-evaluation/) | Compare paired responses with order, tie, and rubric controls. |
+| Evaluation Disagreement Analysis <!-- data-skill:evaluation-disagreement-analysis --> | [`evaluation-disagreement-analysis`](skills/en/testing-types/evaluation-disagreement-analysis/) | Analyze rater/judge disagreement, strata, adjudication, and impact. |
+| Evaluation Statistical Analysis <!-- data-skill:evaluation-statistical-analysis --> | [`evaluation-statistical-analysis`](skills/en/testing-types/evaluation-statistical-analysis/) | Use confidence intervals, significance, effect size, and assumptions. |
+| Cross-Provider Evaluation <!-- data-skill:cross-provider-evaluation --> | [`cross-provider-evaluation`](skills/en/testing-types/cross-provider-evaluation/) | Compare provider quality, cost, and latency under pinned settings. |
+| Evaluation Cost Optimization <!-- data-skill:evaluation-cost-optimization --> | [`evaluation-cost-optimization`](skills/en/testing-types/evaluation-cost-optimization/) | Optimize sampling, caching, and judge cost under coverage and budget. |
+| Evaluation Replay Validation <!-- data-skill:evaluation-replay-validation --> | [`evaluation-replay-validation`](skills/en/testing-types/evaluation-replay-validation/) | Validate replay determinism, environment, and drift with recorded I/O. |
 ##### Development and Continuous Integration
 
 | Skill | Directory | Primary use |
@@ -473,6 +479,15 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | RAG Citation Verification <!-- data-skill:rag-citation-verification --> | [`rag-citation-verification`](skills/en/testing-types/rag-citation-verification/) | Verify every cited claim maps to a retrieved source span. |
 | RAG Access Control Testing <!-- data-skill:rag-access-control-testing --> | [`rag-access-control-testing`](skills/en/testing-types/rag-access-control-testing/) | Test tenant/user/document ACLs, retrieval filtering, and bypass leakage. |
 | RAG End-to-End Evaluation <!-- data-skill:rag-end-to-end-evaluation --> | [`rag-end-to-end-evaluation`](skills/en/testing-types/rag-end-to-end-evaluation/) | Evaluate ingestion, retrieval, rerank, generation, and citations end to end. |
+| LLM Abstention Evaluation <!-- data-skill:llm-abstention-evaluation --> | [`llm-abstention-evaluation`](skills/en/testing-types/llm-abstention-evaluation/) | Evaluate abstention triggers, risk/coverage tradeoffs, and false confidence. |
+| LLM Uncertainty Calibration <!-- data-skill:llm-uncertainty-calibration --> | [`llm-uncertainty-calibration`](skills/en/testing-types/llm-uncertainty-calibration/) | Check over/under-confidence with confidence, ECE/Brier, and bins. |
+| LLM Output Stability Evaluation <!-- data-skill:llm-output-stability-evaluation --> | [`llm-output-stability-evaluation`](skills/en/testing-types/llm-output-stability-evaluation/) | Evaluate output stability across repeats, seeds/temperature, and semantic equivalence. |
+| RAG Chunking Quality Evaluation <!-- data-skill:rag-chunking-quality-evaluation --> | [`rag-chunking-quality-evaluation`](skills/en/testing-types/rag-chunking-quality-evaluation/) | Evaluate chunk boundaries, context preservation, recall, and metadata. |
+| RAG Embedding Quality Evaluation <!-- data-skill:rag-embedding-quality-evaluation --> | [`rag-embedding-quality-evaluation`](skills/en/testing-types/rag-embedding-quality-evaluation/) | Evaluate semantic retrieval quality, domain fit, multilingual, and versions. |
+| RAG Reranking Evaluation <!-- data-skill:rag-reranking-evaluation --> | [`rag-reranking-evaluation`](skills/en/testing-types/rag-reranking-evaluation/) | Evaluate top-k quality, order, latency, and reranker fit. |
+| RAG Knowledge Freshness Testing <!-- data-skill:rag-knowledge-freshness-testing --> | [`rag-knowledge-freshness-testing`](skills/en/testing-types/rag-knowledge-freshness-testing/) | Test index lag, source updates, staleness, and cache invalidation. |
+| RAG Failure Diagnosis <!-- data-skill:rag-failure-diagnosis --> | [`rag-failure-diagnosis`](skills/en/testing-types/rag-failure-diagnosis/) | Isolate ingestion/retrieval/rerank/generation/citation failures. |
+| Multimodal AI Evaluation <!-- data-skill:multimodal-ai-evaluation --> | [`multimodal-ai-evaluation`](skills/en/testing-types/multimodal-ai-evaluation/) | Evaluate multimodal tasks, modality coverage, grounding, and safety. |
 ##### Agent, Tool, and Safety Testing
 
 | Skill | Directory | Primary use |
@@ -523,6 +538,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Multi-Agent State Consistency Testing <!-- data-skill:multi-agent-state-consistency-testing --> | [`multi-agent-state-consistency-testing`](skills/en/testing-types/multi-agent-state-consistency-testing/) | Check shared-state divergence, stale reads, write conflicts, and reconciliation. |
 | Multi-Agent Error Propagation Testing <!-- data-skill:multi-agent-error-propagation-testing --> | [`multi-agent-error-propagation-testing`](skills/en/testing-types/multi-agent-error-propagation-testing/) | Test error containment, detection, retry, and cascade. |
 | Multi-Agent Responsibility Tracing <!-- data-skill:multi-agent-responsibility-tracing --> | [`multi-agent-responsibility-tracing`](skills/en/testing-types/multi-agent-responsibility-tracing/) | Trace decision ownership, handoffs, and audit trail. |
+| Judge Prompt Injection Testing <!-- data-skill:judge-prompt-injection-testing --> | [`judge-prompt-injection-testing`](skills/en/testing-types/judge-prompt-injection-testing/) | Test candidate-content injection against judge isolation, scoring, and leakage. |
 ### Skill Engineering (cross-cutting governance)
 
 | Skill | Directory | Primary use |

@@ -1,0 +1,25 @@
+id: basic-success
+title: "Replay validation: complete recordings and pinned environment"
+description: Verifies REPRODUCIBLE when recordings are complete, hashed, and replay deterministically under a pinned environment.
+input:
+  prompt: |
+    Use the evaluation-replay-validation skill for recorded replay validation; do not run any production replay:
+    - Mode: RECORDED_REPLAY; target: a 12-step support-agent run.
+    - Recordings: original prompt, 12 tool request/response snapshots, final answer, and fixture snapshot all have SHA-256 hashes.
+    - Environment: model version, prompt hash, code commit, dependency lock, image digest, tool versions, seed and temperature, and timezone are pinned and checked against actual values.
+    - Replay: two consecutive replays match on event order, tool arguments, state transitions, and final answer; only timestamp fields differ, under a tolerance declared in advance with rule and rationale.
+    - Claim scope: verifies parsing and tool-response handling under fixed responses; it does not claim live execution success.
+    Give the RPV-## verdict, mode, recordings, pinning, determinism, drift, evidence, and gaps, and finish with the skill token line.
+expect:
+  must_contain:
+  - RPV-
+  - REPRODUCIBLE
+  - RECORDED_INPUTS
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RPV-
+      - REPRODUCIBLE
+      - RECORDED_INPUTS

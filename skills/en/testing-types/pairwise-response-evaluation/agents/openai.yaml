@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: pairwise-response-evaluation
+interface:
+  display_name: "Pairwise Response Evaluation"
+  short_description: "Blindly compare two responses to one task via per-criterion evidence, ties, and position bias"
+  default_prompt: "Use the pairwise-response-evaluation skill to compare two responses to the same task under blinded A/B ordering, rubric evidence, tie handling, and position-bias checks."
+policy:
+  allow_implicit_invocation: true

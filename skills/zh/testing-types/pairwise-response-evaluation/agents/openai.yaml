@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: pairwise-response-evaluation
+interface:
+  display_name: "成对响应评估"
+  short_description: "盲化比较同一任务的两个响应，逐条核验偏好、平局、顺序偏差与证据"
+  default_prompt: "Use the pairwise-response-evaluation skill to compare two responses to the same task under blinded A/B ordering, rubric evidence, tie handling, and position-bias checks."
+policy:
+  allow_implicit_invocation: true

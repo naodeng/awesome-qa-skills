@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-cost-optimization
+interface:
+  display_name: "评估成本优化"
+  short_description: "评估评测降本方案的基线、预算、抽样缓存、Judge 成本与覆盖权衡"
+  default_prompt: "Use the evaluation-cost-optimization skill to assess whether an evaluation cost plan is within budget without damaging coverage."
+policy:
+  allow_implicit_invocation: true

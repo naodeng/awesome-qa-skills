@@ -1,0 +1,24 @@
+id: basic-success
+title: 'Uncertainty calibration: complete bin evidence'
+description: Verifies CALIBRATED when explicit confidence, verifiable labels, fixed bins, and pre-registered tolerances all hold.
+input:
+  prompt: |
+    Use the llm-uncertainty-calibration skill for static calibration analysis; do not call the model and do not change bins:
+    - Verifiable labeled set v3: 400 binary samples; label definitions, annotators, adjudication, and freeze fingerprint are recorded; labels are independent of the model's own judgment.
+    - The model emits an explicit confidence field (0-1, read directly from output probabilities); temperature=0; model and prompt versions are recorded.
+    - The binning scheme was fixed before results as 10 equal-width bins; pre-registered tolerances are ECE <= 0.05, Brier <= 0.15, and n >= 20 per bin.
+    - 392 answered samples and 8 abstentions (2%); abstentions are counted separately and reported outside coverage.
+    - Results: ECE=0.031, Brier=0.118, per-bin n between 32 and 48, mean confidence and observed accuracy close in every bin,
+      the highest-confidence bin has mean 0.90 and accuracy 0.88, the lowest has mean 0.12 and accuracy 0.10, and no key stratum is above tolerance.
+    Give the LUC-## verdict, bin evidence, coverage and abstention handling, and gaps.
+expect:
+  must_contain:
+  - LUC-
+  - CALIBRATED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LUC-
+      - CALIBRATED

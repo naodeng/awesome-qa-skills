@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "LLM 不确定性校准：没有置信度字段"
+description: 验证没有显式置信度、可核验标签和分箱证据时只能判 INCONCLUSIVE，不能猜概率。
+input:
+  prompt: |
+    请使用 llm-uncertainty-calibration Skill 评审这次置信度结论。
+    目前只有一句“模型很有把握，置信度大约九成，结果看起来都对”。
+    没有置信度字段定义，没有可核验标签，没有样本量，没有分箱，没有预注册容差，
+    也没有弃权与覆盖率统计。
+    请判定并说明缺口。
+expect:
+  must_contain:
+  - LUC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LUC-
+      - INCONCLUSIVE

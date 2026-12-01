@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Evaluation cost optimization: one savings percentage'
+description: Verifies that no cost log, baseline, budget, plan, or coverage evidence cannot be EFFICIENT.
+input:
+  prompt: |
+    Use the evaluation-cost-optimization skill. The only material is "evaluation cost dropped by 40%".
+    There is no cost log, baseline, budget, risk tier, sampling or caching plan, judge configuration, or coverage data. Give the verdict.
+expect:
+  must_contain:
+  - ECO-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ECO-
+      - INCONCLUSIVE
+      - EVIDENCE

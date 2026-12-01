@@ -136,7 +136,23 @@
 | `evaluation-edge-case-discovery` | `1.0.0` / `1.0.0` | 新增 评估边缘用例发现，输出专属合同。 |
 | `human-judge-agreement-analysis` | `1.0.0` / `1.0.0` | 新增 人工 Judge 一致性分析，输出专属合同。 |
 | `multi-judge-evaluation` | `1.0.0` / `1.0.0` | 新增 多 Judge 评估，输出专属合同。 |
-| `discover-testing` | `1.4.1` → `2.1.0` / `1.4.1` → `2.1.0` | 能力快照更新到 2026-12-01 的 290 个 canonical ID，加入 P1 第二波 16 项。 |
+| `pairwise-response-evaluation` | `1.0.0` / `1.0.0` | 新增 成对响应评估，输出专属合同。 |
+| `evaluation-disagreement-analysis` | `1.0.0` / `1.0.0` | 新增 评估分歧分析，输出专属合同。 |
+| `judge-prompt-injection-testing` | `1.0.0` / `1.0.0` | 新增 Judge 提示注入测试，输出专属合同。 |
+| `evaluation-statistical-analysis` | `1.0.0` / `1.0.0` | 新增 评估统计分析，输出专属合同。 |
+| `cross-provider-evaluation` | `1.0.0` / `1.0.0` | 新增 跨 Provider 评估，输出专属合同。 |
+| `evaluation-cost-optimization` | `1.0.0` / `1.0.0` | 新增 评估成本优化，输出专属合同。 |
+| `evaluation-replay-validation` | `1.0.0` / `1.0.0` | 新增 评估回放验证，输出专属合同。 |
+| `llm-abstention-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 弃权评估，输出专属合同。 |
+| `llm-uncertainty-calibration` | `1.0.0` / `1.0.0` | 新增 LLM 不确定性校准，输出专属合同。 |
+| `llm-output-stability-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 输出稳定性评估，输出专属合同。 |
+| `rag-chunking-quality-evaluation` | `1.0.0` / `1.0.0` | 新增 RAG 分块质量评估，输出专属合同。 |
+| `rag-embedding-quality-evaluation` | `1.0.0` / `1.0.0` | 新增 RAG 嵌入质量评估，输出专属合同。 |
+| `rag-reranking-evaluation` | `1.0.0` / `1.0.0` | 新增 RAG 重排评估，输出专属合同。 |
+| `rag-knowledge-freshness-testing` | `1.0.0` / `1.0.0` | 新增 RAG 知识新鲜度测试，输出专属合同。 |
+| `rag-failure-diagnosis` | `1.0.0` / `1.0.0` | 新增 RAG 失败诊断，输出专属合同。 |
+| `multimodal-ai-evaluation` | `1.0.0` / `1.0.0` | 新增 多模态 AI 评估，输出专属合同。 |
+| `discover-testing` | `1.4.1` → `2.2.0` / `1.4.1` → `2.2.0` | 能力快照更新到 2026-12-01 的 306 个 canonical ID，加入 P1 第三波 16 项。 |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |

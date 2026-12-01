@@ -1,0 +1,26 @@
+id: basic-success
+title: "分块评估：边界、上下文、召回与元数据达标"
+description: 验证边界完整、上下文保留、重叠受控、元数据完整且召回达标的方案判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 rag-chunking-quality-evaluation Skill 做静态评估，不修改分块配置、不重建索引、不执行检索：
+    - 文档集：产品手册 120 篇，中英文各半；按 H2 标题和段落切分，块大小 300–500 token，重叠 15%。
+    - 上下文：每块保留标题路径、文档 ID、版本、页码、租户 ACL；表格块重复表头。
+    - 边界：抽样 20 块，未发现句中断裂、表头丢失或代码跨块。
+    - 尺寸：embedding 模型输入上限 8192 token，实测最大块 520 token，P95 为 480，没有超限块。
+    - 元数据：doc_id、source、version、section_path、page、language、tenant 均齐全。
+    - 召回：40 条查询与标注支撑段落，top-5 命中 37 条，目标 recall@5 ≥ 0.85；重叠声明为固定 15%，无重复块。
+    请给出 RCQ-## 判定、边界、上下文、尺寸、重叠、元数据和召回证据与缺口。
+expect:
+  must_contain:
+  - RCQ-
+  - EFFECTIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RCQ-
+      - EFFECTIVE
+      - 证据

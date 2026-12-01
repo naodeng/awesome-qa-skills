@@ -1,0 +1,25 @@
+id: basic-success
+title: "跨 Provider 评估：条件匹配且矩阵完整"
+description: 验证同模型跨 Provider、提示词参数冻结且逐任务配对完整时判 COMPARABLE。
+input:
+  prompt: |
+    请使用 cross-provider-evaluation Skill 做静态评估，不执行评测：
+    - 比较对象：同一模型 m-2026-11（版本与校验和已记录）由 Provider A 与 Provider B 提供；
+    - 冻结条件：提示词 v7、温度 0、最大 token、工具集 tool-4（权限一致）、预算、评测器 judge-6 与 rubric v3、重试/超时/限流策略一致并已记录；
+    - 任务集 t-90 固定且版本一致，90 个任务逐任务配对结果齐全，无缺失、失败或超时格；
+    - Provider A 与 B 的区域、API 版本、量化和输出契约已记录，无额外工具或配额；
+    - 成本与延迟 p50/p95 日志完整。
+    请给出 CPE-## 判定、冻结条件、矩阵状态、模型/服务差异、成本延迟和公平性风险。
+expect:
+  must_contain:
+  - CPE-
+  - COMPARABLE
+  - PINNED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CPE-
+      - COMPARABLE
+      - PINNED

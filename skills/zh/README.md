@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **290** 个 Skill：15 workflows + 269 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **306** 个 Skill：15 workflows + 285 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -215,6 +215,12 @@
 | 评估边缘用例发现 | [`evaluation-edge-case-discovery`](testing-types/evaluation-edge-case-discovery/) |
 | 人工 Judge 一致性分析 | [`human-judge-agreement-analysis`](testing-types/human-judge-agreement-analysis/) |
 | 多 Judge 评估 | [`multi-judge-evaluation`](testing-types/multi-judge-evaluation/) |
+| 成对响应评估 | [`pairwise-response-evaluation`](testing-types/pairwise-response-evaluation/) |
+| 评估分歧分析 | [`evaluation-disagreement-analysis`](testing-types/evaluation-disagreement-analysis/) |
+| 评估统计分析 | [`evaluation-statistical-analysis`](testing-types/evaluation-statistical-analysis/) |
+| 跨 Provider 评估 | [`cross-provider-evaluation`](testing-types/cross-provider-evaluation/) |
+| 评估成本优化 | [`evaluation-cost-optimization`](testing-types/evaluation-cost-optimization/) |
+| 评估回放验证 | [`evaluation-replay-validation`](testing-types/evaluation-replay-validation/) |
 #### 开发与持续集成
 
 | Skill | 目录 |
@@ -359,6 +365,15 @@
 | RAG 引用核验 | [`rag-citation-verification`](testing-types/rag-citation-verification/) |
 | RAG 访问控制测试 | [`rag-access-control-testing`](testing-types/rag-access-control-testing/) |
 | RAG 端到端评估 | [`rag-end-to-end-evaluation`](testing-types/rag-end-to-end-evaluation/) |
+| LLM 弃权评估 | [`llm-abstention-evaluation`](testing-types/llm-abstention-evaluation/) |
+| LLM 不确定性校准 | [`llm-uncertainty-calibration`](testing-types/llm-uncertainty-calibration/) |
+| LLM 输出稳定性评估 | [`llm-output-stability-evaluation`](testing-types/llm-output-stability-evaluation/) |
+| RAG 分块质量评估 | [`rag-chunking-quality-evaluation`](testing-types/rag-chunking-quality-evaluation/) |
+| RAG 嵌入质量评估 | [`rag-embedding-quality-evaluation`](testing-types/rag-embedding-quality-evaluation/) |
+| RAG 重排评估 | [`rag-reranking-evaluation`](testing-types/rag-reranking-evaluation/) |
+| RAG 知识新鲜度测试 | [`rag-knowledge-freshness-testing`](testing-types/rag-knowledge-freshness-testing/) |
+| RAG 失败诊断 | [`rag-failure-diagnosis`](testing-types/rag-failure-diagnosis/) |
+| 多模态 AI 评估 | [`multimodal-ai-evaluation`](testing-types/multimodal-ai-evaluation/) |
 #### Agent、工具与安全测试
 
 | Skill | 目录 |
@@ -409,6 +424,7 @@
 | 多 Agent 状态一致性测试 | [`multi-agent-state-consistency-testing`](testing-types/multi-agent-state-consistency-testing/) |
 | 多 Agent 错误传播测试 | [`multi-agent-error-propagation-testing`](testing-types/multi-agent-error-propagation-testing/) |
 | 多 Agent 责任追踪 | [`multi-agent-responsibility-tracing`](testing-types/multi-agent-responsibility-tracing/) |
+| Judge 提示注入测试 | [`judge-prompt-injection-testing`](testing-types/judge-prompt-injection-testing/) |
 ## Skill Engineering（横向治理）
 
 | Skill | 目录 |

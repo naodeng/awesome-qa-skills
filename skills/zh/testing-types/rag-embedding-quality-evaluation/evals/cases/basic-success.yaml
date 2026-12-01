@@ -1,0 +1,24 @@
+id: basic-success
+title: "嵌入评估：holdout 召回与版本一致"
+description: 验证模型身份、评测集、分段指标与索引一致时判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 rag-embedding-quality-evaluation Skill 做静态评估，不训练、不重建索引、不切换模型：
+    - 模型：bge-m3，版本 1.0，revision 已固定，1024 维，L2 归一化，cosine 距离。
+    - 索引：使用同一模型、维度和度量构建，升级后已全量重建，无维度变化。
+    - 评测集：120 条查询，每条 1–3 个标注相关段落；80 条 dev，40 条 holdout；标注者一致性 Kappa 0.85（目标 ≥ 0.80）；查询未参与训练。
+    - 结果：holdout recall@10 = 0.91，目标 ≥ 0.85；中文 0.90、英文 0.92 分别报告；硬负例误召回 6%（目标 ≤ 10%）。
+    请给出 REQ-## 判定、语义召回、领域适配、多语言、维度版本、评测集和索引一致性证据与缺口。
+expect:
+  must_contain:
+  - REQ-
+  - EFFECTIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REQ-
+      - EFFECTIVE
+      - 证据

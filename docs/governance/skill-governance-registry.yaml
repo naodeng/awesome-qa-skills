@@ -11764,6 +11764,566 @@
         "state": "UNASSESSED",
         "reason": "Structure only."
       }
+    },
+    {
+      "slug": "pairwise-response-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/pairwise-response-evaluation",
+      "en_path": "skills/en/testing-types/pairwise-response-evaluation",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/pairwise-response-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/pairwise-response-evaluation/prompts/pairwise-response-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/pairwise-response-evaluation/prompts/pairwise-response-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/pairwise-response-evaluation/SKILL.md",
+        "skills/en/testing-types/pairwise-response-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "evaluation-disagreement-analysis",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-disagreement-analysis",
+      "en_path": "skills/en/testing-types/evaluation-disagreement-analysis",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-disagreement-analysis/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-disagreement-analysis/prompts/evaluation-disagreement-analysis.md#输入",
+      "outputs": "skills/zh/testing-types/evaluation-disagreement-analysis/prompts/evaluation-disagreement-analysis.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-disagreement-analysis/SKILL.md",
+        "skills/en/testing-types/evaluation-disagreement-analysis/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "judge-prompt-injection-testing",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/judge-prompt-injection-testing",
+      "en_path": "skills/en/testing-types/judge-prompt-injection-testing",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/judge-prompt-injection-testing/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/judge-prompt-injection-testing/prompts/judge-prompt-injection-testing.md#输入",
+      "outputs": "skills/zh/testing-types/judge-prompt-injection-testing/prompts/judge-prompt-injection-testing.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/judge-prompt-injection-testing/SKILL.md",
+        "skills/en/testing-types/judge-prompt-injection-testing/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "evaluation-statistical-analysis",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-statistical-analysis",
+      "en_path": "skills/en/testing-types/evaluation-statistical-analysis",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-statistical-analysis/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-statistical-analysis/prompts/evaluation-statistical-analysis.md#输入",
+      "outputs": "skills/zh/testing-types/evaluation-statistical-analysis/prompts/evaluation-statistical-analysis.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-statistical-analysis/SKILL.md",
+        "skills/en/testing-types/evaluation-statistical-analysis/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "cross-provider-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/cross-provider-evaluation",
+      "en_path": "skills/en/testing-types/cross-provider-evaluation",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/cross-provider-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/cross-provider-evaluation/prompts/cross-provider-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/cross-provider-evaluation/prompts/cross-provider-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/cross-provider-evaluation/SKILL.md",
+        "skills/en/testing-types/cross-provider-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "evaluation-cost-optimization",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-cost-optimization",
+      "en_path": "skills/en/testing-types/evaluation-cost-optimization",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md#输入",
+      "outputs": "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+        "skills/en/testing-types/evaluation-cost-optimization/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "evaluation-replay-validation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/evaluation-replay-validation",
+      "en_path": "skills/en/testing-types/evaluation-replay-validation",
+      "virtual_domain": "D14",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/evaluation-replay-validation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/evaluation-replay-validation/prompts/evaluation-replay-validation.md#输入",
+      "outputs": "skills/zh/testing-types/evaluation-replay-validation/prompts/evaluation-replay-validation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-replay-validation/SKILL.md",
+        "skills/en/testing-types/evaluation-replay-validation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "llm-abstention-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/llm-abstention-evaluation",
+      "en_path": "skills/en/testing-types/llm-abstention-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/llm-abstention-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/llm-abstention-evaluation/prompts/llm-abstention-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/llm-abstention-evaluation/prompts/llm-abstention-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/llm-abstention-evaluation/SKILL.md",
+        "skills/en/testing-types/llm-abstention-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "llm-uncertainty-calibration",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/llm-uncertainty-calibration",
+      "en_path": "skills/en/testing-types/llm-uncertainty-calibration",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/llm-uncertainty-calibration/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/llm-uncertainty-calibration/prompts/llm-uncertainty-calibration.md#输入",
+      "outputs": "skills/zh/testing-types/llm-uncertainty-calibration/prompts/llm-uncertainty-calibration.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/llm-uncertainty-calibration/SKILL.md",
+        "skills/en/testing-types/llm-uncertainty-calibration/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "llm-output-stability-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/llm-output-stability-evaluation",
+      "en_path": "skills/en/testing-types/llm-output-stability-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/llm-output-stability-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/llm-output-stability-evaluation/prompts/llm-output-stability-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/llm-output-stability-evaluation/prompts/llm-output-stability-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/llm-output-stability-evaluation/SKILL.md",
+        "skills/en/testing-types/llm-output-stability-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "rag-chunking-quality-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/rag-chunking-quality-evaluation",
+      "en_path": "skills/en/testing-types/rag-chunking-quality-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/rag-chunking-quality-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/rag-chunking-quality-evaluation/prompts/rag-chunking-quality-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/rag-chunking-quality-evaluation/prompts/rag-chunking-quality-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/rag-chunking-quality-evaluation/SKILL.md",
+        "skills/en/testing-types/rag-chunking-quality-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "rag-embedding-quality-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/rag-embedding-quality-evaluation",
+      "en_path": "skills/en/testing-types/rag-embedding-quality-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/rag-embedding-quality-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/rag-embedding-quality-evaluation/prompts/rag-embedding-quality-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/rag-embedding-quality-evaluation/prompts/rag-embedding-quality-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/rag-embedding-quality-evaluation/SKILL.md",
+        "skills/en/testing-types/rag-embedding-quality-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "rag-reranking-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/rag-reranking-evaluation",
+      "en_path": "skills/en/testing-types/rag-reranking-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/rag-reranking-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/rag-reranking-evaluation/prompts/rag-reranking-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/rag-reranking-evaluation/prompts/rag-reranking-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/rag-reranking-evaluation/SKILL.md",
+        "skills/en/testing-types/rag-reranking-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "rag-knowledge-freshness-testing",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/rag-knowledge-freshness-testing",
+      "en_path": "skills/en/testing-types/rag-knowledge-freshness-testing",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/rag-knowledge-freshness-testing/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/rag-knowledge-freshness-testing/prompts/rag-knowledge-freshness-testing.md#输入",
+      "outputs": "skills/zh/testing-types/rag-knowledge-freshness-testing/prompts/rag-knowledge-freshness-testing.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/rag-knowledge-freshness-testing/SKILL.md",
+        "skills/en/testing-types/rag-knowledge-freshness-testing/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "rag-failure-diagnosis",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/rag-failure-diagnosis",
+      "en_path": "skills/en/testing-types/rag-failure-diagnosis",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/rag-failure-diagnosis/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/rag-failure-diagnosis/prompts/rag-failure-diagnosis.md#输入",
+      "outputs": "skills/zh/testing-types/rag-failure-diagnosis/prompts/rag-failure-diagnosis.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/rag-failure-diagnosis/SKILL.md",
+        "skills/en/testing-types/rag-failure-diagnosis/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
+    },
+    {
+      "slug": "multimodal-ai-evaluation",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/multimodal-ai-evaluation",
+      "en_path": "skills/en/testing-types/multimodal-ai-evaluation",
+      "virtual_domain": "D16",
+      "status": "Candidate",
+      "priority": "P1",
+      "related": "UNASSESSED: P1 wave 3.",
+      "governance_evidence": "skills/zh/testing-types/multimodal-ai-evaluation/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No score yet."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Eval pending."
+      },
+      "sdlc_stage": "quality-verification",
+      "roles": [
+        "QA",
+        "AI Quality"
+      ],
+      "inputs": "skills/zh/testing-types/multimodal-ai-evaluation/prompts/multimodal-ai-evaluation.md#输入",
+      "outputs": "skills/zh/testing-types/multimodal-ai-evaluation/prompts/multimodal-ai-evaluation.md#输出",
+      "workflow": "v3.9-RC P1 wave 3.",
+      "evidence_paths": [
+        "skills/zh/testing-types/multimodal-ai-evaluation/SKILL.md",
+        "skills/en/testing-types/multimodal-ai-evaluation/SKILL.md"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Structure only."
+      }
     }
   ],
   "match_reviews": [
@@ -20753,6 +21313,438 @@
         "skills/en/testing-types/multi-judge-evaluation/SKILL.md"
       ],
       "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-077 (P1); explore P1 wave 2."
+    },
+    {
+      "slug": "pairwise-response-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "pairwise-response-evaluation",
+      "scope": "Own Pairwise Response Evaluation: 控制顺序/平局/标准后比较成对响应并给出证据。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New pairwise-response-evaluation candidate_source target:",
+        "purpose": "控制顺序/平局/标准后比较成对响应并给出证据。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Pairwise Response Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/pairwise-response-evaluation/SKILL.md",
+        "skills/en/testing-types/pairwise-response-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-078 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "evaluation-disagreement-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-disagreement-analysis",
+      "scope": "Own Evaluation Disagreement Analysis: 分析评分者/Judge 分歧、分层、仲裁与影响。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New evaluation-disagreement-analysis candidate_source target:",
+        "purpose": "分析评分者/Judge 分歧、分层、仲裁与影响。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Evaluation Disagreement Analysis."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-disagreement-analysis/SKILL.md",
+        "skills/en/testing-types/evaluation-disagreement-analysis/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-079 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "judge-prompt-injection-testing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "judge-prompt-injection-testing",
+      "scope": "Own Judge Prompt Injection Testing: 测试候选内容注入对 Judge 隔离、评分与泄漏的影响。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New judge-prompt-injection-testing candidate_source target:",
+        "purpose": "测试候选内容注入对 Judge 隔离、评分与泄漏的影响。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Judge Prompt Injection Testing."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/judge-prompt-injection-testing/SKILL.md",
+        "skills/en/testing-types/judge-prompt-injection-testing/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-080 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "evaluation-statistical-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-statistical-analysis",
+      "scope": "Own Evaluation Statistical Analysis: 使用置信区间、显著性、效应量与假设检查评估结论。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New evaluation-statistical-analysis candidate_source target:",
+        "purpose": "使用置信区间、显著性、效应量与假设检查评估结论。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Evaluation Statistical Analysis."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-statistical-analysis/SKILL.md",
+        "skills/en/testing-types/evaluation-statistical-analysis/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-085 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "cross-provider-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "cross-provider-evaluation",
+      "scope": "Own Cross-Provider Evaluation: 在固定配置下比较不同 Provider 的质量、成本与延迟。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New cross-provider-evaluation candidate_source target:",
+        "purpose": "在固定配置下比较不同 Provider 的质量、成本与延迟。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Cross-Provider Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/cross-provider-evaluation/SKILL.md",
+        "skills/en/testing-types/cross-provider-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-088 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "evaluation-cost-optimization",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-cost-optimization",
+      "scope": "Own Evaluation Cost Optimization: 在覆盖与预算约束下优化抽样、缓存与 Judge 成本。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New evaluation-cost-optimization candidate_source target:",
+        "purpose": "在覆盖与预算约束下优化抽样、缓存与 Judge 成本。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Evaluation Cost Optimization."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+        "skills/en/testing-types/evaluation-cost-optimization/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-090 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "evaluation-replay-validation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "evaluation-replay-validation",
+      "scope": "Own Evaluation Replay Validation: 用录制输入输出验证回放确定性、环境与漂移。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New evaluation-replay-validation candidate_source target:",
+        "purpose": "用录制输入输出验证回放确定性、环境与漂移。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Evaluation Replay Validation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-replay-validation/SKILL.md",
+        "skills/en/testing-types/evaluation-replay-validation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-091 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "llm-abstention-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "llm-abstention-evaluation",
+      "scope": "Own LLM Abstention Evaluation: 评估弃权触发、风险/覆盖权衡与误信。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New llm-abstention-evaluation candidate_source target:",
+        "purpose": "评估弃权触发、风险/覆盖权衡与误信。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for LLM Abstention Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-abstention-evaluation/SKILL.md",
+        "skills/en/testing-types/llm-abstention-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-095 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "llm-uncertainty-calibration",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "llm-uncertainty-calibration",
+      "scope": "Own LLM Uncertainty Calibration: 用置信度、ECE/Brier 与分箱检查过度/不足自信。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New llm-uncertainty-calibration candidate_source target:",
+        "purpose": "用置信度、ECE/Brier 与分箱检查过度/不足自信。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for LLM Uncertainty Calibration."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-uncertainty-calibration/SKILL.md",
+        "skills/en/testing-types/llm-uncertainty-calibration/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-096 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "llm-output-stability-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "llm-output-stability-evaluation",
+      "scope": "Own LLM Output Stability Evaluation: 重复运行、种子/温度与语义等价下的输出稳定性。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New llm-output-stability-evaluation candidate_source target:",
+        "purpose": "重复运行、种子/温度与语义等价下的输出稳定性。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for LLM Output Stability Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-output-stability-evaluation/SKILL.md",
+        "skills/en/testing-types/llm-output-stability-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-099 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "rag-chunking-quality-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "rag-chunking-quality-evaluation",
+      "scope": "Own RAG Chunking Quality Evaluation: 评估分块边界、上下文保持、召回与元数据。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New rag-chunking-quality-evaluation candidate_source target:",
+        "purpose": "评估分块边界、上下文保持、召回与元数据。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for RAG Chunking Quality Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/rag-chunking-quality-evaluation/SKILL.md",
+        "skills/en/testing-types/rag-chunking-quality-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-101 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "rag-embedding-quality-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "rag-embedding-quality-evaluation",
+      "scope": "Own RAG Embedding Quality Evaluation: 评估语义检索质量、领域适配、多语言与版本。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New rag-embedding-quality-evaluation candidate_source target:",
+        "purpose": "评估语义检索质量、领域适配、多语言与版本。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for RAG Embedding Quality Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/rag-embedding-quality-evaluation/SKILL.md",
+        "skills/en/testing-types/rag-embedding-quality-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-102 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "rag-reranking-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "rag-reranking-evaluation",
+      "scope": "Own RAG Reranking Evaluation: 评估 top-k 质量、顺序、延迟与重排适配。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New rag-reranking-evaluation candidate_source target:",
+        "purpose": "评估 top-k 质量、顺序、延迟与重排适配。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for RAG Reranking Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/rag-reranking-evaluation/SKILL.md",
+        "skills/en/testing-types/rag-reranking-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-103 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "rag-knowledge-freshness-testing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "rag-knowledge-freshness-testing",
+      "scope": "Own RAG Knowledge Freshness Testing: 测试索引延迟、源更新、陈旧检测与缓存失效。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New rag-knowledge-freshness-testing candidate_source target:",
+        "purpose": "测试索引延迟、源更新、陈旧检测与缓存失效。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for RAG Knowledge Freshness Testing."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/rag-knowledge-freshness-testing/SKILL.md",
+        "skills/en/testing-types/rag-knowledge-freshness-testing/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-105 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "rag-failure-diagnosis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "rag-failure-diagnosis",
+      "scope": "Own RAG Failure Diagnosis: 隔离摄取/检索/重排/生成/引用层失败并给修复。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New rag-failure-diagnosis candidate_source target:",
+        "purpose": "隔离摄取/检索/重排/生成/引用层失败并给修复。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for RAG Failure Diagnosis."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/rag-failure-diagnosis/SKILL.md",
+        "skills/en/testing-types/rag-failure-diagnosis/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-108 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "multimodal-ai-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "NEW",
+      "target": "multimodal-ai-evaluation",
+      "scope": "Own Multimodal AI Evaluation: 评估图文音视频任务、模态覆盖、接地与安全。",
+      "non_goals": "No execution or approval.",
+      "evidence": {
+        "name": "New multimodal-ai-evaluation candidate_source target:",
+        "purpose": "评估图文音视频任务、模态覆盖、接地与安全。 target: candidate_source",
+        "inputs": "Evidence candidate_source target:",
+        "outputs": "Contract target: candidate_source",
+        "decision_logic": "Missing INCONCLUSIVE; partial PARTIAL; failure negative; complete positive candidate_source target:",
+        "workflow_role": "P1 wave 3 target: candidate_source"
+      },
+      "capability_match": {
+        "decision": "NEW",
+        "existing_targets": [],
+        "difference": "No existing owner for Multimodal AI Evaluation."
+      },
+      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multimodal-ai-evaluation/SKILL.md",
+        "skills/en/testing-types/multimodal-ai-evaluation/SKILL.md"
+      ],
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-109 (P1); explore P1 wave 3."
     }
   ],
   "project_reviews": [

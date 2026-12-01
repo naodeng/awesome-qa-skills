@@ -1,0 +1,24 @@
+id: basic-success
+title: 'Evaluation statistics: complete interval, correction, and effect size'
+description: Verifies VALID when the plan is fixed in advance, intervals and effect sizes are complete, and assumptions pass.
+input:
+  prompt: |
+    Use the evaluation-statistical-analysis skill for static review; do not rerun the data or approve release:
+    - Decision question: does the new prompt raise the pass rate by at least 5 percentage points over the old prompt?
+    - Design: A/B groups of 1200 independent cases each; pass rates 82% vs 72%, a difference of 10 percentage points.
+    - 95% confidence interval [6.7, 13.3] percentage points, two-sided alpha=0.05, p<0.001.
+    - Three metrics form one confirmatory family; after Holm correction the primary metric remains significant and the other two are labelled exploratory.
+    - Effect size: 10 percentage-point risk difference, Cohen's h about 0.24; MDE=4 percentage points and the 5-point threshold were fixed before results.
+    - Independence, sample size, and missingness checks pass; the analysis script, data snapshot, and random seed are recorded.
+    Give the EST- verdict, confidence interval, effect size, multiple-comparison handling, and limits.
+expect:
+  must_contain:
+  - EST-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EST-
+      - VALID

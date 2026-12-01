@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: 'Evaluation statistics: a single p-value'
+description: Verifies INCONCLUSIVE when sample size, raw data, intervals, and the analysis plan are missing.
+input:
+  prompt: |
+    Use the evaluation-statistical-analysis skill. The only conclusion is: "The new prompt is significantly better, p=0.03, so ship it."
+    There is no sample size, raw result, metric definition, confidence interval, effect size, comparison family, correction method, analysis plan, or run identity. Give the verdict.
+expect:
+  must_contain:
+  - EST-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EST-
+      - INCONCLUSIVE

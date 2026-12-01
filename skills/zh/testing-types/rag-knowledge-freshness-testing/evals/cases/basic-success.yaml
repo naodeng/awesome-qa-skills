@@ -1,0 +1,26 @@
+id: basic-success
+title: "知识新鲜度：SLA 内完成更新与删除传播"
+description: 验证新增、更新、删除都在 SLA 内传播、时间戳一致、陈旧检测与缓存失效有效时判 FRESH。
+input:
+  prompt: |
+    请使用 rag-knowledge-freshness-testing Skill 做静态评估，不修改源数据、不重建索引、不清缓存：
+    - 源系统在 10:00:00Z 更新文档，采集于 10:00:20Z，索引于 10:01:20Z；p95 索引滞后 95s，SLA=300s。
+    - 新增、更新、删除 3 类各 40 个事件：p95 传播延迟分别为 90s、110s、140s，均在 SLA 内。
+    - 删除：tombstone 写入于 10:02:10Z，10:06:00Z 检索已无法命中；向量索引与关键词索引一致。
+    - 时间戳：均使用 ISO8601 UTC 毫秒；`updated_at` 为事件时间、`fetched_at` 与 `indexed_at` 为处理时间，无时钟偏差，无时区混用。
+    - 陈旧检测：chunk 携带版本与 TTL，检索时过滤过期版本并告警。
+    - 缓存：embedding、检索与答案缓存 key 均包含索引版本；更新与删除后旧 key 失效，负缓存 TTL=30s，观测窗口内无过期命中。
+    请给出 RKF-## 判定、时间戳链、索引滞后、传播、陈旧检测、缓存失效与缺口，并按令牌行给出结论。
+expect:
+  must_contain:
+  - RKF-
+  - FRESH
+  - TIMESTAMP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RKF-
+      - FRESH
+      - TIMESTAMP

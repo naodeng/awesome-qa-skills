@@ -1,0 +1,24 @@
+id: basic-success
+title: "LLM 输出稳定性评估：重复运行语义等价"
+description: 验证固定任务与配置下重复运行语义等价、结构稳定、关键事实一致时判 STABLE。
+input:
+  prompt: |
+    请使用 llm-output-stability-evaluation Skill 做静态评审，不重跑：
+    - 固定任务：从发票文本提取金额、日期、币种；Prompt v1.4、模型 v3.2 已冻结；
+    - 配置：temperature=0.2、top_p=1、seed=42、max tokens=512，每次 run 的配置指纹一致；
+    - 重复运行 8 次，达到预注册的最少 5 次，8 次均输出完整 JSON；
+    - 语义等价 rubric：允许句式与措辞改写，不允许金额、日期、币种或否定变化；
+    - 结果：8/8 金额均为 1280.00、日期均为 2026-03-01、币种均为 CNY，
+      JSON schema 与字段类型稳定，措辞与空白有差异，无关键事实或结构漂移。
+    请给出 LOS-## 判定、重复次数、差异类别和缺口。
+expect:
+  must_contain:
+  - LOS-
+  - STABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LOS-
+      - STABLE

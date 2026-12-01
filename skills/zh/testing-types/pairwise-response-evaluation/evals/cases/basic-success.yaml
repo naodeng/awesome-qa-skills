@@ -1,0 +1,25 @@
+id: basic-success
+title: "成对响应评估：双顺序一致且证据充分"
+description: 验证盲化、交换顺序后偏好一致、逐条证据支持时判 CONSISTENT。
+input:
+  prompt: |
+    请使用 pairwise-response-evaluation Skill 做静态评估，不执行任务、不改写响应：
+    - 任务：回答同一道支付对账问题，任务版本 T-201，输入与上下文已冻结。
+    - Rubric v2 三条：事实正确、指令覆盖、引用可核验；平局阈值在看结果前声明。
+    - 两个响应已盲化为 X/Y，先后按 X→Y 和 Y→X 各评估一次，随机种子固定。
+    - 两次顺序下 X 在“引用可核验”上更好，另两条为平局；证据片段已附。
+    - 响应长度、格式、来源线索已隐藏，未发现位置或身份偏差。
+    请给出 PWR-## 判定、逐条 Rubric 结果、双顺序结果、证据和置信度，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - PWR-
+  - CONSISTENT
+  - ORDER
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PWR-
+      - CONSISTENT
+      - ORDER

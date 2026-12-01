@@ -215,6 +215,12 @@ Each language provides **259** Skills: 15 workflows + 269 testing types + 6 Skil
 | Evaluation Edge Case Discovery | [`evaluation-edge-case-discovery`](testing-types/evaluation-edge-case-discovery/) |
 | Human Judge Agreement Analysis | [`human-judge-agreement-analysis`](testing-types/human-judge-agreement-analysis/) |
 | Multi-Judge Evaluation | [`multi-judge-evaluation`](testing-types/multi-judge-evaluation/) |
+| Pairwise Response Evaluation | [`pairwise-response-evaluation`](testing-types/pairwise-response-evaluation/) |
+| Evaluation Disagreement Analysis | [`evaluation-disagreement-analysis`](testing-types/evaluation-disagreement-analysis/) |
+| Evaluation Statistical Analysis | [`evaluation-statistical-analysis`](testing-types/evaluation-statistical-analysis/) |
+| Cross-Provider Evaluation | [`cross-provider-evaluation`](testing-types/cross-provider-evaluation/) |
+| Evaluation Cost Optimization | [`evaluation-cost-optimization`](testing-types/evaluation-cost-optimization/) |
+| Evaluation Replay Validation | [`evaluation-replay-validation`](testing-types/evaluation-replay-validation/) |
 #### Development and Continuous Integration
 
 | Skill | Directory |
@@ -359,6 +365,15 @@ Each language provides **259** Skills: 15 workflows + 269 testing types + 6 Skil
 | RAG Citation Verification | [`rag-citation-verification`](testing-types/rag-citation-verification/) |
 | RAG Access Control Testing | [`rag-access-control-testing`](testing-types/rag-access-control-testing/) |
 | RAG End-to-End Evaluation | [`rag-end-to-end-evaluation`](testing-types/rag-end-to-end-evaluation/) |
+| LLM Abstention Evaluation | [`llm-abstention-evaluation`](testing-types/llm-abstention-evaluation/) |
+| LLM Uncertainty Calibration | [`llm-uncertainty-calibration`](testing-types/llm-uncertainty-calibration/) |
+| LLM Output Stability Evaluation | [`llm-output-stability-evaluation`](testing-types/llm-output-stability-evaluation/) |
+| RAG Chunking Quality Evaluation | [`rag-chunking-quality-evaluation`](testing-types/rag-chunking-quality-evaluation/) |
+| RAG Embedding Quality Evaluation | [`rag-embedding-quality-evaluation`](testing-types/rag-embedding-quality-evaluation/) |
+| RAG Reranking Evaluation | [`rag-reranking-evaluation`](testing-types/rag-reranking-evaluation/) |
+| RAG Knowledge Freshness Testing | [`rag-knowledge-freshness-testing`](testing-types/rag-knowledge-freshness-testing/) |
+| RAG Failure Diagnosis | [`rag-failure-diagnosis`](testing-types/rag-failure-diagnosis/) |
+| Multimodal AI Evaluation | [`multimodal-ai-evaluation`](testing-types/multimodal-ai-evaluation/) |
 #### Agent, Tool, and Safety Testing
 
 | Skill | Directory |
@@ -409,6 +424,7 @@ Each language provides **259** Skills: 15 workflows + 269 testing types + 6 Skil
 | Multi-Agent State Consistency Testing | [`multi-agent-state-consistency-testing`](testing-types/multi-agent-state-consistency-testing/) |
 | Multi-Agent Error Propagation Testing | [`multi-agent-error-propagation-testing`](testing-types/multi-agent-error-propagation-testing/) |
 | Multi-Agent Responsibility Tracing | [`multi-agent-responsibility-tracing`](testing-types/multi-agent-responsibility-tracing/) |
+| Judge Prompt Injection Testing | [`judge-prompt-injection-testing`](testing-types/judge-prompt-injection-testing/) |
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | Directory |

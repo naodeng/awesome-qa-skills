@@ -1,0 +1,26 @@
+id: basic-success
+title: "Reranking evaluation: significant top-k gain on a fixed candidate set"
+description: Verifies EFFECTIVE when the primary metric improves significantly, slices do not regress, latency is within budget, and order/determinism are controlled.
+input:
+  prompt: |
+    Use the rag-reranking-evaluation skill for a static assessment; do not execute reranking:
+    - Candidate pool: 100 documents per query, final k=10; relevance labels label-v3, index snapshot idx-2026-11-28.
+    - Baseline: no rerank (bi-encoder retrieval) nDCG@10=0.512; new cross-encoder reranker rre-v2 nDCG@10=0.601.
+    - Paired bootstrap delta +0.089 (95% CI 0.061 to 0.117); pre-registered minimum gain +0.03.
+    - Slices: Chinese, English, long-document, and short-document slices show no significant regression; three candidate-order swaps keep top-10 order stable, with ties ordered by doc_id.
+    - Latency: p50=38ms, p95=71ms, p99=120ms, end-to-end budget 300ms; timeout falls back to baseline ordering.
+    - Cross-encoder input is 512 tokens, chunk 512/64, consistent with training distribution; nDCG@10 recomputes consistently with graded relevance.
+    Give the RRE-## verdict, top-k comparison, order effects, latency, fit, metric gaps, and finish with the token line.
+expect:
+  must_contain:
+  - RRE-
+  - EFFECTIVE
+  - TOPK
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RRE-
+      - EFFECTIVE
+      - TOPK

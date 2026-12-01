@@ -1,0 +1,26 @@
+id: basic-success
+title: "评估统计：完整区间、校正与效应量"
+description: 验证分析计划预先固定、区间与效应量完整且假设检查通过时判 VALID。
+input:
+  prompt: |
+    请使用 evaluation-statistical-analysis Skill 做静态审查，不重新跑数据、不批准发布：
+    - 决策问题：新提示词的通过率是否比旧版高至少 5 个百分点；
+    - 设计：A/B 两组各 1200 个独立 case，通过率 82% 对 72%，差值 10 个百分点；
+    - 95% 置信区间 [6.7, 13.3] 个百分点，双侧 alpha=0.05，p<0.001；
+    - 三个指标组成一个确认性比较族，使用 Holm 校正后主指标仍显著，其余两个标注为探索性；
+    - 效应量：风险差 10 个百分点，Cohen's h≈0.24；MDE=4 个百分点，阈值 5 个百分点在看结果前固定；
+    - 独立性、样本量和缺失检查通过；分析脚本、数据快照和随机种子已记录。
+    请给出 EST-## 判定、置信区间、效应量、多重比较处理和限制。
+expect:
+  must_contain:
+  - EST-
+  - VALID
+  - 置信区间
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EST-
+      - VALID
+      - 置信区间

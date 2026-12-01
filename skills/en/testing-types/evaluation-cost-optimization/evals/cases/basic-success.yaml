@@ -1,0 +1,26 @@
+id: basic-success
+title: 'Evaluation cost optimization: stratified sampling and versioned caching'
+description: Verifies EFFICIENT when the baseline is reproducible, high-risk tiers stay full-coverage, cache keys are versioned, and coverage holds.
+input:
+  prompt: |
+    Use the evaluation-cost-optimization skill for static assessment only; do not run the evaluation:
+    - Baseline: 1,200 tasks; model and judge versions, token/call/money units, and time window are recorded; baseline cost is B.
+    - Budget: cap, spend, and remaining are recorded.
+    - Risk tiers: high, medium, and low; the 180 high-risk tasks require full coverage.
+    - Plan: cache keys include model, judge, prompt, rubric, parameters, and data version; holdout and evaluation sets are isolated;
+      the low-risk tier uses a fixed-seed 30% stratified sample; the cascaded judge is used only for low-risk non-ambiguous items while critical verdicts keep the strong judge; the high-risk tier stays full-coverage.
+    - Result: 38% savings versus baseline, coverage matrix and high-risk tier coverage unchanged, miss upper bound 1.2%, hit rate and invalidation records complete.
+    Give the ECO-## verdict, savings/coverage/risk comparison, and gaps.
+expect:
+  must_contain:
+  - ECO-
+  - EFFICIENT
+  - COVERAGE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ECO-
+      - EFFICIENT
+      - COVERAGE

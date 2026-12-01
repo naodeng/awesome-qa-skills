@@ -136,7 +136,23 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `evaluation-edge-case-discovery` | `1.0.0` / `1.0.0` | Adds Evaluation Edge Case Discovery with a dedicated contract. |
 | `human-judge-agreement-analysis` | `1.0.0` / `1.0.0` | Adds Human Judge Agreement Analysis with a dedicated contract. |
 | `multi-judge-evaluation` | `1.0.0` / `1.0.0` | Adds Multi-Judge Evaluation with a dedicated contract. |
-| `discover-testing` | `1.4.1` → `2.1.0` / `1.4.1` → `2.1.0` | Refreshes the capability snapshot to 290 canonical IDs as of 2026-12-01 and adds 16 P1 Skills. |
+| `pairwise-response-evaluation` | `1.0.0` / `1.0.0` | Adds Pairwise Response Evaluation with a dedicated contract. |
+| `evaluation-disagreement-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Disagreement Analysis with a dedicated contract. |
+| `judge-prompt-injection-testing` | `1.0.0` / `1.0.0` | Adds Judge Prompt Injection Testing with a dedicated contract. |
+| `evaluation-statistical-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Statistical Analysis with a dedicated contract. |
+| `cross-provider-evaluation` | `1.0.0` / `1.0.0` | Adds Cross-Provider Evaluation with a dedicated contract. |
+| `evaluation-cost-optimization` | `1.0.0` / `1.0.0` | Adds Evaluation Cost Optimization with a dedicated contract. |
+| `evaluation-replay-validation` | `1.0.0` / `1.0.0` | Adds Evaluation Replay Validation with a dedicated contract. |
+| `llm-abstention-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Abstention Evaluation with a dedicated contract. |
+| `llm-uncertainty-calibration` | `1.0.0` / `1.0.0` | Adds LLM Uncertainty Calibration with a dedicated contract. |
+| `llm-output-stability-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Output Stability Evaluation with a dedicated contract. |
+| `rag-chunking-quality-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Chunking Quality Evaluation with a dedicated contract. |
+| `rag-embedding-quality-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Embedding Quality Evaluation with a dedicated contract. |
+| `rag-reranking-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Reranking Evaluation with a dedicated contract. |
+| `rag-knowledge-freshness-testing` | `1.0.0` / `1.0.0` | Adds RAG Knowledge Freshness Testing with a dedicated contract. |
+| `rag-failure-diagnosis` | `1.0.0` / `1.0.0` | Adds RAG Failure Diagnosis with a dedicated contract. |
+| `multimodal-ai-evaluation` | `1.0.0` / `1.0.0` | Adds Multimodal AI Evaluation with a dedicated contract. |
+| `discover-testing` | `1.4.1` → `2.2.0` / `1.4.1` → `2.2.0` | Refreshes the capability snapshot to 306 canonical IDs as of 2026-12-01 and adds 16 P1 Skills. |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |

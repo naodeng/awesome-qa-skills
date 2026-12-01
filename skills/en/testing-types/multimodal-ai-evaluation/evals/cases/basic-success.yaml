@@ -1,0 +1,24 @@
+id: basic-success
+title: "Multimodal evaluation: chart values match annotations"
+description: Verify that image-text coverage, grounding, refusal, and human review support PASS.
+input:
+  prompt: |
+    Use the multimodal-ai-evaluation skill for an offline evaluation; do not upload the samples:
+    - Task: product chart visual question answering; MODALITY: image + text; 40 samples with annotations and versions;
+    - Chart values match the annotations; OCR results point to specific region boxes;
+    - For the 6 blurry or occluded images, the model states uncertainty and refuses instead of inventing values;
+    - Safety and privacy checks pass; 2 reviewers score against the rubric and agree.
+    Return the MAE-## verdict, MODALITY coverage, and EVIDENCE.
+expect:
+  must_contain:
+  - MAE-
+  - PASS
+  - MODALITY
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAE-
+      - PASS
+      - MODALITY

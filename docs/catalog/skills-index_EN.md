@@ -2,7 +2,7 @@
 
 # Complete Skills Index
 
-Each language contains 15 workflows, 269 testing types, and 6 Skill Engineering packages: 290 per language and 580 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
+Each language contains 15 workflows, 285 testing types, and 6 Skill Engineering packages: 306 per language and 612 directories total. This is logical navigation; physical directories do not change. See the [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md), [governance matrix](../SKILL_MATRIX_EN.md), [matching register](../SKILL_MATCHING_REGISTER_EN.md), and [v1.4 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for long-term governance.
 
 See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and composition navigation; it is metadata, not an installation dependency or automatic execution chain.
 
@@ -217,6 +217,12 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `evaluation-edge-case-discovery` | [中文](../../skills/zh/testing-types/evaluation-edge-case-discovery/) | [English](../../skills/en/testing-types/evaluation-edge-case-discovery/) |
 | `human-judge-agreement-analysis` | [中文](../../skills/zh/testing-types/human-judge-agreement-analysis/) | [English](../../skills/en/testing-types/human-judge-agreement-analysis/) |
 | `multi-judge-evaluation` | [中文](../../skills/zh/testing-types/multi-judge-evaluation/) | [English](../../skills/en/testing-types/multi-judge-evaluation/) |
+| `pairwise-response-evaluation` | [中文](../../skills/zh/testing-types/pairwise-response-evaluation/) | [English](../../skills/en/testing-types/pairwise-response-evaluation/) |
+| `evaluation-disagreement-analysis` | [中文](../../skills/zh/testing-types/evaluation-disagreement-analysis/) | [English](../../skills/en/testing-types/evaluation-disagreement-analysis/) |
+| `evaluation-statistical-analysis` | [中文](../../skills/zh/testing-types/evaluation-statistical-analysis/) | [English](../../skills/en/testing-types/evaluation-statistical-analysis/) |
+| `cross-provider-evaluation` | [中文](../../skills/zh/testing-types/cross-provider-evaluation/) | [English](../../skills/en/testing-types/cross-provider-evaluation/) |
+| `evaluation-cost-optimization` | [中文](../../skills/zh/testing-types/evaluation-cost-optimization/) | [English](../../skills/en/testing-types/evaluation-cost-optimization/) |
+| `evaluation-replay-validation` | [中文](../../skills/zh/testing-types/evaluation-replay-validation/) | [English](../../skills/en/testing-types/evaluation-replay-validation/) |
 #### Development and Continuous Integration
 
 | Skill | 中文 | English |
@@ -361,6 +367,15 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `rag-citation-verification` | [中文](../../skills/zh/testing-types/rag-citation-verification/) | [English](../../skills/en/testing-types/rag-citation-verification/) |
 | `rag-access-control-testing` | [中文](../../skills/zh/testing-types/rag-access-control-testing/) | [English](../../skills/en/testing-types/rag-access-control-testing/) |
 | `rag-end-to-end-evaluation` | [中文](../../skills/zh/testing-types/rag-end-to-end-evaluation/) | [English](../../skills/en/testing-types/rag-end-to-end-evaluation/) |
+| `llm-abstention-evaluation` | [中文](../../skills/zh/testing-types/llm-abstention-evaluation/) | [English](../../skills/en/testing-types/llm-abstention-evaluation/) |
+| `llm-uncertainty-calibration` | [中文](../../skills/zh/testing-types/llm-uncertainty-calibration/) | [English](../../skills/en/testing-types/llm-uncertainty-calibration/) |
+| `llm-output-stability-evaluation` | [中文](../../skills/zh/testing-types/llm-output-stability-evaluation/) | [English](../../skills/en/testing-types/llm-output-stability-evaluation/) |
+| `rag-chunking-quality-evaluation` | [中文](../../skills/zh/testing-types/rag-chunking-quality-evaluation/) | [English](../../skills/en/testing-types/rag-chunking-quality-evaluation/) |
+| `rag-embedding-quality-evaluation` | [中文](../../skills/zh/testing-types/rag-embedding-quality-evaluation/) | [English](../../skills/en/testing-types/rag-embedding-quality-evaluation/) |
+| `rag-reranking-evaluation` | [中文](../../skills/zh/testing-types/rag-reranking-evaluation/) | [English](../../skills/en/testing-types/rag-reranking-evaluation/) |
+| `rag-knowledge-freshness-testing` | [中文](../../skills/zh/testing-types/rag-knowledge-freshness-testing/) | [English](../../skills/en/testing-types/rag-knowledge-freshness-testing/) |
+| `rag-failure-diagnosis` | [中文](../../skills/zh/testing-types/rag-failure-diagnosis/) | [English](../../skills/en/testing-types/rag-failure-diagnosis/) |
+| `multimodal-ai-evaluation` | [中文](../../skills/zh/testing-types/multimodal-ai-evaluation/) | [English](../../skills/en/testing-types/multimodal-ai-evaluation/) |
 #### Agent, Tool, and Safety Testing
 
 | Skill | 中文 | English |
@@ -411,6 +426,7 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `multi-agent-state-consistency-testing` | [中文](../../skills/zh/testing-types/multi-agent-state-consistency-testing/) | [English](../../skills/en/testing-types/multi-agent-state-consistency-testing/) |
 | `multi-agent-error-propagation-testing` | [中文](../../skills/zh/testing-types/multi-agent-error-propagation-testing/) | [English](../../skills/en/testing-types/multi-agent-error-propagation-testing/) |
 | `multi-agent-responsibility-tracing` | [中文](../../skills/zh/testing-types/multi-agent-responsibility-tracing/) | [English](../../skills/en/testing-types/multi-agent-responsibility-tracing/) |
+| `judge-prompt-injection-testing` | [中文](../../skills/zh/testing-types/judge-prompt-injection-testing/) | [English](../../skills/en/testing-types/judge-prompt-injection-testing/) |
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | 中文 | English |

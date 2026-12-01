@@ -1,0 +1,25 @@
+id: basic-success
+title: "回放验证：录制完整且环境固定的确定性回放"
+description: 验证录制输入/输出完整、环境固定且重复回放一致时判 REPRODUCIBLE。
+input:
+  prompt: |
+    请使用 evaluation-replay-validation Skill 做记录回放验证，不执行生产回放：
+    - 模式：RECORDED_REPLAY；对象是一次客服 Agent 运行的 12 步轨迹；
+    - 录制：原始提示词、12 组工具请求/响应快照、最终回答、fixture 快照均有 SHA-256 哈希；
+    - 环境：模型版本、提示词哈希、代码提交、依赖锁、镜像摘要、工具版本、种子与温度、时区均已固定并核对实际值；
+    - 回放：连续回放两次，事件顺序、工具参数、状态转移和最终回答一致；仅时间戳字段不同，且该容差已事先声明规则和理由；
+    - 结论范围：验证固定响应下的解析与工具响应处理逻辑，不声称线上执行成功。
+    请给出 RPV-## 判定、模式、录制材料、环境固定、确定性、漂移、证据与缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - RPV-
+  - REPRODUCIBLE
+  - RECORDED_INPUTS
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RPV-
+      - REPRODUCIBLE
+      - RECORDED_INPUTS

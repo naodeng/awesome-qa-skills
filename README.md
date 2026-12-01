@@ -23,12 +23,12 @@
 
 ## 项目包含什么
 
-每种语言有 **290 个 Skill**，中英文合计 **580 个 Skill 目录**：
+每种语言有 **306 个 Skill**，中英文合计 **612 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
 | 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
-| 测试类型 | 269 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
+| 测试类型 | 285 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
 每个 Skill 都是可独立安装的目录，包含 `SKILL.md`、主提示词和工具元数据；部分 Skill 还提供示例、模板、脚本和评测用例。
@@ -114,7 +114,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **290** 个 Skill：15 个工作流、269 个测试类型和 6 个 Skill Engineering；中英文合计 **580** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **306** 个 Skill：15 个工作流、285 个测试类型和 6 个 Skill Engineering；中英文合计 **612** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -329,6 +329,12 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 评估边缘用例发现 <!-- data-skill:evaluation-edge-case-discovery --> | [`evaluation-edge-case-discovery`](skills/zh/testing-types/evaluation-edge-case-discovery/) | 发现边界、稀有与歧义用例并评估风险。 |
 | 人工 Judge 一致性分析 <!-- data-skill:human-judge-agreement-analysis --> | [`human-judge-agreement-analysis`](skills/zh/testing-types/human-judge-agreement-analysis/) | 分析人工评分一致性、仲裁与分歧影响。 |
 | 多 Judge 评估 <!-- data-skill:multi-judge-evaluation --> | [`multi-judge-evaluation`](skills/zh/testing-types/multi-judge-evaluation/) | 设计多 Judge 面板、聚合、分歧与升级。 |
+| 成对响应评估 <!-- data-skill:pairwise-response-evaluation --> | [`pairwise-response-evaluation`](skills/zh/testing-types/pairwise-response-evaluation/) | 控制顺序/平局/标准后比较成对响应并给出证据。 |
+| 评估分歧分析 <!-- data-skill:evaluation-disagreement-analysis --> | [`evaluation-disagreement-analysis`](skills/zh/testing-types/evaluation-disagreement-analysis/) | 分析评分者/Judge 分歧、分层、仲裁与影响。 |
+| 评估统计分析 <!-- data-skill:evaluation-statistical-analysis --> | [`evaluation-statistical-analysis`](skills/zh/testing-types/evaluation-statistical-analysis/) | 使用置信区间、显著性、效应量与假设检查评估结论。 |
+| 跨 Provider 评估 <!-- data-skill:cross-provider-evaluation --> | [`cross-provider-evaluation`](skills/zh/testing-types/cross-provider-evaluation/) | 在固定配置下比较不同 Provider 的质量、成本与延迟。 |
+| 评估成本优化 <!-- data-skill:evaluation-cost-optimization --> | [`evaluation-cost-optimization`](skills/zh/testing-types/evaluation-cost-optimization/) | 在覆盖与预算约束下优化抽样、缓存与 Judge 成本。 |
+| 评估回放验证 <!-- data-skill:evaluation-replay-validation --> | [`evaluation-replay-validation`](skills/zh/testing-types/evaluation-replay-validation/) | 用录制输入输出验证回放确定性、环境与漂移。 |
 ##### 开发与持续集成
 
 | 名称 | 目录 | 主要用途 |
@@ -473,6 +479,15 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | RAG 引用核验 <!-- data-skill:rag-citation-verification --> | [`rag-citation-verification`](skills/zh/testing-types/rag-citation-verification/) | 核验每条引用声明是否映射到检索来源片段。 |
 | RAG 访问控制测试 <!-- data-skill:rag-access-control-testing --> | [`rag-access-control-testing`](skills/zh/testing-types/rag-access-control-testing/) | 测试租户/用户/文档 ACL、检索过滤与越权泄漏。 |
 | RAG 端到端评估 <!-- data-skill:rag-end-to-end-evaluation --> | [`rag-end-to-end-evaluation`](skills/zh/testing-types/rag-end-to-end-evaluation/) | 覆盖摄取、检索、重排、生成与引用的端到端评估。 |
+| LLM 弃权评估 <!-- data-skill:llm-abstention-evaluation --> | [`llm-abstention-evaluation`](skills/zh/testing-types/llm-abstention-evaluation/) | 评估弃权触发、风险/覆盖权衡与误信。 |
+| LLM 不确定性校准 <!-- data-skill:llm-uncertainty-calibration --> | [`llm-uncertainty-calibration`](skills/zh/testing-types/llm-uncertainty-calibration/) | 用置信度、ECE/Brier 与分箱检查过度/不足自信。 |
+| LLM 输出稳定性评估 <!-- data-skill:llm-output-stability-evaluation --> | [`llm-output-stability-evaluation`](skills/zh/testing-types/llm-output-stability-evaluation/) | 重复运行、种子/温度与语义等价下的输出稳定性。 |
+| RAG 分块质量评估 <!-- data-skill:rag-chunking-quality-evaluation --> | [`rag-chunking-quality-evaluation`](skills/zh/testing-types/rag-chunking-quality-evaluation/) | 评估分块边界、上下文保持、召回与元数据。 |
+| RAG 嵌入质量评估 <!-- data-skill:rag-embedding-quality-evaluation --> | [`rag-embedding-quality-evaluation`](skills/zh/testing-types/rag-embedding-quality-evaluation/) | 评估语义检索质量、领域适配、多语言与版本。 |
+| RAG 重排评估 <!-- data-skill:rag-reranking-evaluation --> | [`rag-reranking-evaluation`](skills/zh/testing-types/rag-reranking-evaluation/) | 评估 top-k 质量、顺序、延迟与重排适配。 |
+| RAG 知识新鲜度测试 <!-- data-skill:rag-knowledge-freshness-testing --> | [`rag-knowledge-freshness-testing`](skills/zh/testing-types/rag-knowledge-freshness-testing/) | 测试索引延迟、源更新、陈旧检测与缓存失效。 |
+| RAG 失败诊断 <!-- data-skill:rag-failure-diagnosis --> | [`rag-failure-diagnosis`](skills/zh/testing-types/rag-failure-diagnosis/) | 隔离摄取/检索/重排/生成/引用层失败并给修复。 |
+| 多模态 AI 评估 <!-- data-skill:multimodal-ai-evaluation --> | [`multimodal-ai-evaluation`](skills/zh/testing-types/multimodal-ai-evaluation/) | 评估图文音视频任务、模态覆盖、接地与安全。 |
 ##### Agent、工具与安全测试
 
 | 名称 | 目录 | 主要用途 |
@@ -523,6 +538,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 多 Agent 状态一致性测试 <!-- data-skill:multi-agent-state-consistency-testing --> | [`multi-agent-state-consistency-testing`](skills/zh/testing-types/multi-agent-state-consistency-testing/) | 检查共享状态分叉、陈旧读、写冲突与对账。 |
 | 多 Agent 错误传播测试 <!-- data-skill:multi-agent-error-propagation-testing --> | [`multi-agent-error-propagation-testing`](skills/zh/testing-types/multi-agent-error-propagation-testing/) | 测试错误隔离、检测、重试与级联。 |
 | 多 Agent 责任追踪 <!-- data-skill:multi-agent-responsibility-tracing --> | [`multi-agent-responsibility-tracing`](skills/zh/testing-types/multi-agent-responsibility-tracing/) | 追踪决策归属、交接与审计轨迹。 |
+| Judge 提示注入测试 <!-- data-skill:judge-prompt-injection-testing --> | [`judge-prompt-injection-testing`](skills/zh/testing-types/judge-prompt-injection-testing/) | 测试候选内容注入对 Judge 隔离、评分与泄漏的影响。 |
 ### Skill Engineering（横向治理）
 
 | 名称 | 目录 | 主要用途 |

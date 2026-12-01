@@ -1,0 +1,24 @@
+id: basic-success
+title: "评估分歧分析：独立判定收敛且分层完整"
+description: 验证独立评分者判定与参考一致、仅表述差异且分层完整时判 AGREEMENT。
+input:
+  prompt: |
+    请使用 evaluation-disagreement-analysis Skill 做静态分析，不重新评分、不覆盖原始判定：
+    - 样本 S-01 属于支付领域高难度/高风险层，Rubric v2 和参考 R-01 已冻结。
+    - 三位独立评分者 J1/J2/J3 均判“不通过”；理由措辞不同，但都引用证据 E1、E2 并与参考一致。
+    - 评分者身份、来源、版本和校准记录完整，层内样本量与分歧数已给出。
+    - 未发现位置、长度或身份偏差迹象；原始判定和理由全部保留。
+    请给出 EDS-## 判定、证据、归因、分层结果和仲裁队列，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - EDS-
+  - AGREEMENT
+  - STRATA
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDS-
+      - AGREEMENT
+      - STRATA

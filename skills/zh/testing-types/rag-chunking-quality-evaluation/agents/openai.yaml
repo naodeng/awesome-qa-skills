@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-chunking-quality-evaluation
+interface:
+  display_name: "RAG 分块质量评估"
+  short_description: "评估分块边界、上下文保留、召回、重叠与元数据是否支撑 RAG 检索"
+  default_prompt: "Use the rag-chunking-quality-evaluation skill to assess RAG chunk boundaries, context preservation, overlap, metadata, and retrieval recall before indexing."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: 'Uncertainty calibration: no confidence field'
+description: Verifies INCONCLUSIVE when there is no explicit confidence, no verifiable labels, and no bin evidence.
+input:
+  prompt: |
+    Use the llm-uncertainty-calibration skill to review this confidence claim.
+    It is only: "The model is quite sure, confidence is around ninety percent, and the outputs look right."
+    There is no confidence field definition, no verifiable label set, no sample size, no bins,
+    no pre-registered tolerance, and no abstention or coverage statistics.
+    Give the verdict and state the gaps.
+expect:
+  must_contain:
+  - LUC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LUC-
+      - INCONCLUSIVE

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-replay-validation
+interface:
+  display_name: "评估回放验证"
+  short_description: "验证录制轨迹回放的确定性、环境固定、漂移与证据边界"
+  default_prompt: "Use the evaluation-replay-validation skill to verify whether a recorded run replays reproducibly and what the replay actually proves."
+policy:
+  allow_implicit_invocation: true

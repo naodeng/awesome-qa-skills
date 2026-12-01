@@ -1,0 +1,26 @@
+id: basic-success
+title: "重排评估：固定候选集上 top-k 显著提升"
+description: 验证主指标显著提升、切片无回退、延迟在预算内且顺序与确定性受控时判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 rag-reranking-evaluation Skill 做静态评估，不执行重排：
+    - 候选池：每查询召回 100 篇，最终 k=10；相关标注 label-v3，索引快照 idx-2026-11-28。
+    - 基线：无重排的双塔检索 nDCG@10=0.512；新 cross-encoder 重排器 rre-v2 nDCG@10=0.601。
+    - 配对 bootstrap 差值 +0.089（95% CI 0.061~0.117），预注册最小提升阈值 +0.03。
+    - 切片：中文、英文、长文档、短文档均无显著回退；交换候选输入顺序 3 次，top-10 顺序一致，同分按 doc_id 稳定排序。
+    - 延迟：p50=38ms、p95=71ms、p99=120ms，端到端预算 300ms；超时回退到基线排序。
+    - 交叉编码器输入 512 token，chunk 512/64，与训练分布一致；nDCG@10 按分级相关性复算一致。
+    请给出 RRE-## 判定、top-k 对照、顺序效应、延迟、适配与指标缺口，并按令牌行给出结论。
+expect:
+  must_contain:
+  - RRE-
+  - EFFECTIVE
+  - TOPK
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RRE-
+      - EFFECTIVE
+      - TOPK

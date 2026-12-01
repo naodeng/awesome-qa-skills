@@ -576,6 +576,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "cross-provider-evaluation",
+      "category": "testing-types",
+      "capability": "Cross-Provider Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "cross-system-e2e-testing",
       "category": "testing-types",
       "capability": "Cross-System E2E Testing",
@@ -678,6 +684,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-cost-optimization",
+      "category": "testing-types",
+      "capability": "Evaluation Cost Optimization",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "evaluation-coverage-analysis",
       "category": "testing-types",
       "capability": "Evaluation Coverage Analysis",
@@ -705,6 +717,12 @@
       "name": "evaluation-dataset-versioning",
       "category": "testing-types",
       "capability": "Evaluation Dataset Versioning",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-disagreement-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Disagreement Analysis",
       "availability": "UNKNOWN"
     },
     {
@@ -744,6 +762,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-replay-validation",
+      "category": "testing-types",
+      "capability": "Evaluation Replay Validation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "evaluation-reproducibility-review",
       "category": "testing-types",
       "capability": "Evaluation Reproducibility Review",
@@ -759,6 +783,12 @@
       "name": "evaluation-rubric-design",
       "category": "testing-types",
       "capability": "Evaluation Rubric Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-statistical-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Statistical Analysis",
       "availability": "UNKNOWN"
     },
     {
@@ -801,6 +831,18 @@
       "name": "human-judge-agreement-analysis",
       "category": "testing-types",
       "capability": "Human Judge Agreement Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "judge-prompt-injection-testing",
+      "category": "testing-types",
+      "capability": "Judge Prompt Injection Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-abstention-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Abstention Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -876,9 +918,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "llm-output-stability-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Output Stability Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-testing",
       "category": "testing-types",
       "capability": "LLM Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-uncertainty-calibration",
+      "category": "testing-types",
+      "capability": "LLM Uncertainty Calibration",
       "availability": "UNKNOWN"
     },
     {
@@ -990,6 +1044,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "multimodal-ai-evaluation",
+      "category": "testing-types",
+      "capability": "Multimodal AI Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "mutation-testing-analysis",
       "category": "testing-types",
       "capability": "Mutation Testing Analysis",
@@ -1011,6 +1071,12 @@
       "name": "one-page-test-strategy",
       "category": "testing-types",
       "capability": "One-Page Test Strategy",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "pairwise-response-evaluation",
+      "category": "testing-types",
+      "capability": "Pairwise Response Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -1188,9 +1254,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "rag-chunking-quality-evaluation",
+      "category": "testing-types",
+      "capability": "RAG Chunking Quality Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "rag-citation-verification",
       "category": "testing-types",
       "capability": "RAG Citation Verification",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-embedding-quality-evaluation",
+      "category": "testing-types",
+      "capability": "RAG Embedding Quality Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -1200,9 +1278,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "rag-failure-diagnosis",
+      "category": "testing-types",
+      "capability": "RAG Failure Diagnosis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-knowledge-freshness-testing",
+      "category": "testing-types",
+      "capability": "RAG Knowledge Freshness Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "rag-quality-testing",
       "category": "testing-types",
       "capability": "RAG Quality Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-reranking-evaluation",
+      "category": "testing-types",
+      "capability": "RAG Reranking Evaluation",
       "availability": "UNKNOWN"
     },
     {

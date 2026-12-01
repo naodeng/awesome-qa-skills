@@ -576,6 +576,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "cross-provider-evaluation",
+      "category": "testing-types",
+      "capability": "跨 Provider 评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "cross-system-e2e-testing",
       "category": "testing-types",
       "capability": "跨系统端到端测试",
@@ -678,6 +684,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-cost-optimization",
+      "category": "testing-types",
+      "capability": "评估成本优化",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "evaluation-coverage-analysis",
       "category": "testing-types",
       "capability": "评估覆盖分析",
@@ -705,6 +717,12 @@
       "name": "evaluation-dataset-versioning",
       "category": "testing-types",
       "capability": "评估数据集版本管理",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-disagreement-analysis",
+      "category": "testing-types",
+      "capability": "评估分歧分析",
       "availability": "UNKNOWN"
     },
     {
@@ -744,6 +762,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-replay-validation",
+      "category": "testing-types",
+      "capability": "评估回放验证",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "evaluation-reproducibility-review",
       "category": "testing-types",
       "capability": "评估可复现性评审",
@@ -759,6 +783,12 @@
       "name": "evaluation-rubric-design",
       "category": "testing-types",
       "capability": "评估量规设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-statistical-analysis",
+      "category": "testing-types",
+      "capability": "评估统计分析",
       "availability": "UNKNOWN"
     },
     {
@@ -801,6 +831,18 @@
       "name": "human-judge-agreement-analysis",
       "category": "testing-types",
       "capability": "人工 Judge 一致性分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "judge-prompt-injection-testing",
+      "category": "testing-types",
+      "capability": "Judge 提示注入测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-abstention-evaluation",
+      "category": "testing-types",
+      "capability": "LLM 弃权评估",
       "availability": "UNKNOWN"
     },
     {
@@ -876,9 +918,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "llm-output-stability-evaluation",
+      "category": "testing-types",
+      "capability": "LLM 输出稳定性评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-testing",
       "category": "testing-types",
       "capability": "LLM 测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-uncertainty-calibration",
+      "category": "testing-types",
+      "capability": "LLM 不确定性校准",
       "availability": "UNKNOWN"
     },
     {
@@ -990,6 +1044,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "multimodal-ai-evaluation",
+      "category": "testing-types",
+      "capability": "多模态 AI 评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "mutation-testing-analysis",
       "category": "testing-types",
       "capability": "变异测试分析",
@@ -1011,6 +1071,12 @@
       "name": "one-page-test-strategy",
       "category": "testing-types",
       "capability": "一页纸测试策略",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "pairwise-response-evaluation",
+      "category": "testing-types",
+      "capability": "成对响应评估",
       "availability": "UNKNOWN"
     },
     {
@@ -1188,9 +1254,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "rag-chunking-quality-evaluation",
+      "category": "testing-types",
+      "capability": "RAG 分块质量评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "rag-citation-verification",
       "category": "testing-types",
       "capability": "RAG 引用核验",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-embedding-quality-evaluation",
+      "category": "testing-types",
+      "capability": "RAG 嵌入质量评估",
       "availability": "UNKNOWN"
     },
     {
@@ -1200,9 +1278,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "rag-failure-diagnosis",
+      "category": "testing-types",
+      "capability": "RAG 失败诊断",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-knowledge-freshness-testing",
+      "category": "testing-types",
+      "capability": "RAG 知识新鲜度测试",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "rag-quality-testing",
       "category": "testing-types",
       "capability": "RAG 质量测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-reranking-evaluation",
+      "category": "testing-types",
+      "capability": "RAG 重排评估",
       "availability": "UNKNOWN"
     },
     {

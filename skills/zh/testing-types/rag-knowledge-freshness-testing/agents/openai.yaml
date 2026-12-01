@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-knowledge-freshness-testing
+interface:
+  display_name: "RAG 知识新鲜度测试"
+  short_description: "验证时间戳、索引滞后、源更新传播、陈旧检测与缓存失效是否满足新鲜度 SLA"
+  default_prompt: "Use the rag-knowledge-freshness-testing skill to judge whether RAG knowledge stays fresh across timestamps, index lag, source updates, and cache invalidation."
+policy:
+  allow_implicit_invocation: true

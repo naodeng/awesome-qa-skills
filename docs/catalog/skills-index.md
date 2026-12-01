@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 15 个工作流、269 个测试类型和 6 个 Skill Engineering，共 290 个；中英文合计 580 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 15 个工作流、285 个测试类型和 6 个 Skill Engineering，共 306 个；中英文合计 612 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -217,6 +217,12 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `evaluation-edge-case-discovery` | [中文](../../skills/zh/testing-types/evaluation-edge-case-discovery/) | [English](../../skills/en/testing-types/evaluation-edge-case-discovery/) |
 | `human-judge-agreement-analysis` | [中文](../../skills/zh/testing-types/human-judge-agreement-analysis/) | [English](../../skills/en/testing-types/human-judge-agreement-analysis/) |
 | `multi-judge-evaluation` | [中文](../../skills/zh/testing-types/multi-judge-evaluation/) | [English](../../skills/en/testing-types/multi-judge-evaluation/) |
+| `pairwise-response-evaluation` | [中文](../../skills/zh/testing-types/pairwise-response-evaluation/) | [English](../../skills/en/testing-types/pairwise-response-evaluation/) |
+| `evaluation-disagreement-analysis` | [中文](../../skills/zh/testing-types/evaluation-disagreement-analysis/) | [English](../../skills/en/testing-types/evaluation-disagreement-analysis/) |
+| `evaluation-statistical-analysis` | [中文](../../skills/zh/testing-types/evaluation-statistical-analysis/) | [English](../../skills/en/testing-types/evaluation-statistical-analysis/) |
+| `cross-provider-evaluation` | [中文](../../skills/zh/testing-types/cross-provider-evaluation/) | [English](../../skills/en/testing-types/cross-provider-evaluation/) |
+| `evaluation-cost-optimization` | [中文](../../skills/zh/testing-types/evaluation-cost-optimization/) | [English](../../skills/en/testing-types/evaluation-cost-optimization/) |
+| `evaluation-replay-validation` | [中文](../../skills/zh/testing-types/evaluation-replay-validation/) | [English](../../skills/en/testing-types/evaluation-replay-validation/) |
 #### 开发与持续集成
 
 | Skill | 中文 | English |
@@ -361,6 +367,15 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `rag-citation-verification` | [中文](../../skills/zh/testing-types/rag-citation-verification/) | [English](../../skills/en/testing-types/rag-citation-verification/) |
 | `rag-access-control-testing` | [中文](../../skills/zh/testing-types/rag-access-control-testing/) | [English](../../skills/en/testing-types/rag-access-control-testing/) |
 | `rag-end-to-end-evaluation` | [中文](../../skills/zh/testing-types/rag-end-to-end-evaluation/) | [English](../../skills/en/testing-types/rag-end-to-end-evaluation/) |
+| `llm-abstention-evaluation` | [中文](../../skills/zh/testing-types/llm-abstention-evaluation/) | [English](../../skills/en/testing-types/llm-abstention-evaluation/) |
+| `llm-uncertainty-calibration` | [中文](../../skills/zh/testing-types/llm-uncertainty-calibration/) | [English](../../skills/en/testing-types/llm-uncertainty-calibration/) |
+| `llm-output-stability-evaluation` | [中文](../../skills/zh/testing-types/llm-output-stability-evaluation/) | [English](../../skills/en/testing-types/llm-output-stability-evaluation/) |
+| `rag-chunking-quality-evaluation` | [中文](../../skills/zh/testing-types/rag-chunking-quality-evaluation/) | [English](../../skills/en/testing-types/rag-chunking-quality-evaluation/) |
+| `rag-embedding-quality-evaluation` | [中文](../../skills/zh/testing-types/rag-embedding-quality-evaluation/) | [English](../../skills/en/testing-types/rag-embedding-quality-evaluation/) |
+| `rag-reranking-evaluation` | [中文](../../skills/zh/testing-types/rag-reranking-evaluation/) | [English](../../skills/en/testing-types/rag-reranking-evaluation/) |
+| `rag-knowledge-freshness-testing` | [中文](../../skills/zh/testing-types/rag-knowledge-freshness-testing/) | [English](../../skills/en/testing-types/rag-knowledge-freshness-testing/) |
+| `rag-failure-diagnosis` | [中文](../../skills/zh/testing-types/rag-failure-diagnosis/) | [English](../../skills/en/testing-types/rag-failure-diagnosis/) |
+| `multimodal-ai-evaluation` | [中文](../../skills/zh/testing-types/multimodal-ai-evaluation/) | [English](../../skills/en/testing-types/multimodal-ai-evaluation/) |
 #### Agent、工具与安全测试
 
 | Skill | 中文 | English |
@@ -411,6 +426,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `multi-agent-state-consistency-testing` | [中文](../../skills/zh/testing-types/multi-agent-state-consistency-testing/) | [English](../../skills/en/testing-types/multi-agent-state-consistency-testing/) |
 | `multi-agent-error-propagation-testing` | [中文](../../skills/zh/testing-types/multi-agent-error-propagation-testing/) | [English](../../skills/en/testing-types/multi-agent-error-propagation-testing/) |
 | `multi-agent-responsibility-tracing` | [中文](../../skills/zh/testing-types/multi-agent-responsibility-tracing/) | [English](../../skills/en/testing-types/multi-agent-responsibility-tracing/) |
+| `judge-prompt-injection-testing` | [中文](../../skills/zh/testing-types/judge-prompt-injection-testing/) | [English](../../skills/en/testing-types/judge-prompt-injection-testing/) |
 ## Skill Engineering（横向治理）
 
 | Skill | 中文 | English |
