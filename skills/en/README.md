@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **259** Skills: 15 workflows + 269 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **307** Skills: 15 workflows + 286 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -195,6 +195,7 @@ Each language provides **259** Skills: 15 workflows + 269 testing types + 6 Skil
 | Evaluation Baseline Management | [`evaluation-baseline-management`](testing-types/evaluation-baseline-management/) |
 | Automation ROI Analysis | [`automation-roi-analysis`](testing-types/automation-roi-analysis/) |
 | Testing Bottleneck Analysis | [`testing-bottleneck-analysis`](testing-types/testing-bottleneck-analysis/) |
+| Quality Friction Analysis | [`quality-friction-analysis`](testing-types/quality-friction-analysis/) |
 | Regression Optimization | [`regression-optimization`](testing-types/regression-optimization/) |
 | CI Test Optimization | [`ci-test-optimization`](testing-types/ci-test-optimization/) |
 | Test Runtime Optimization | [`test-runtime-optimization`](testing-types/test-runtime-optimization/) |

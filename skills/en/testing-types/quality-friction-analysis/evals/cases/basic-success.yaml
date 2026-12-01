@@ -1,0 +1,15 @@
+id: basic-success
+title: basic-success
+description: Smoke checks; semantic review also required.
+input:
+  prompt: Use the quality-friction-analysis skill. A serial work item took 10 hours,
+    including 6 waiting and 4 processing. Analyze friction and recommend improvements.
+expect:
+  must_contain: &id001
+  - 60%
+  - waiting
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all: *id001

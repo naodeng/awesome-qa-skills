@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 15 个工作流、285 个测试类型和 6 个 Skill Engineering，共 306 个；中英文合计 612 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 15 个工作流、286 个测试类型和 6 个 Skill Engineering，共 307 个；中英文合计 614 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -197,6 +197,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `evaluation-baseline-management` | [中文](../../skills/zh/testing-types/evaluation-baseline-management/) | [English](../../skills/en/testing-types/evaluation-baseline-management/) |
 | `automation-roi-analysis` | [中文](../../skills/zh/testing-types/automation-roi-analysis/) | [English](../../skills/en/testing-types/automation-roi-analysis/) |
 | `testing-bottleneck-analysis` | [中文](../../skills/zh/testing-types/testing-bottleneck-analysis/) | [English](../../skills/en/testing-types/testing-bottleneck-analysis/) |
+| `quality-friction-analysis` | [中文](../../skills/zh/testing-types/quality-friction-analysis/) | [English](../../skills/en/testing-types/quality-friction-analysis/) |
 | `regression-optimization` | [中文](../../skills/zh/testing-types/regression-optimization/) | [English](../../skills/en/testing-types/regression-optimization/) |
 | `ci-test-optimization` | [中文](../../skills/zh/testing-types/ci-test-optimization/) | [English](../../skills/en/testing-types/ci-test-optimization/) |
 | `test-runtime-optimization` | [中文](../../skills/zh/testing-types/test-runtime-optimization/) | [English](../../skills/en/testing-types/test-runtime-optimization/) |

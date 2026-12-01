@@ -1218,6 +1218,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "quality-friction-analysis",
+      "category": "testing-types",
+      "capability": "Quality Friction Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "quality-gate-design",
       "category": "testing-types",
       "capability": "Quality Gate Design",

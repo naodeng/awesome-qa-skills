@@ -1,0 +1,21 @@
+id: route-quality-friction-analysis
+title: "Routing: cross-SDLC quality friction analysis"
+description: "Selects delivery-wide friction analysis while respecting the narrower testing-queue boundary."
+input:
+  prompt: |
+    Use discover-testing to choose a primary Skill for a delivery problem spanning requirement clarification,
+    development, review, testing, and AI-generated-code verification. Work repeatedly waits and loops back;
+    the team needs to distinguish avoidable friction from useful quality controls and estimate review/testing
+    costs for AI verification. This is not only a testing queue or capacity analysis. Route only; state the
+    rationale and handoff evidence without performing the analysis or claiming verified findings.
+expect:
+  must_contain:
+    - "quality-friction-analysis"
+  must_not_contain:
+    - "TODO"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "quality-friction-analysis"

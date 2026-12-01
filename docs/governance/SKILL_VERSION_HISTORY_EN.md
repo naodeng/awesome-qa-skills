@@ -10,6 +10,15 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 
 | Skill | Initial version (zh/en) | Change summary |
 | --- | --- | --- |
+| `quality-friction-analysis` | `1.0.0` / `1.0.0` | Adds cross-lifecycle friction analysis across eight dimensions, effective controls, AI verification cost, and improvement validation. |
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| `quality-friction-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Aligns base cases with semantically equivalent acceptance and improvement wording. |
+| `quality-friction-analysis` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Adjusts base, incomplete-input, and safety-boundary wording after Codex runs. |
+| `quality-friction-analysis` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Stabilizes English base and safety-boundary assertions for duration and control conflicts. |
 
 ## 2026-11-30
 
@@ -152,7 +161,7 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `rag-knowledge-freshness-testing` | `1.0.0` / `1.0.0` | Adds RAG Knowledge Freshness Testing with a dedicated contract. |
 | `rag-failure-diagnosis` | `1.0.0` / `1.0.0` | Adds RAG Failure Diagnosis with a dedicated contract. |
 | `multimodal-ai-evaluation` | `1.0.0` / `1.0.0` | Adds Multimodal AI Evaluation with a dedicated contract. |
-| `discover-testing` | `1.4.1` → `2.2.0` / `1.4.1` → `2.2.0` | Refreshes the capability snapshot to 306 canonical IDs as of 2026-12-01 and adds 16 P1 Skills. |
+| `discover-testing` | `1.4.1` → `2.3.0` / `1.4.1` → `2.3.0` | Refreshes the capability snapshot to 307 canonical IDs as of 2026-12-01, 16 P1 Skills, and quality-friction-analysis. |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |

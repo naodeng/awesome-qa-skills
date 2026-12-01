@@ -9,9 +9,9 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 ![Awesome QA Skills social preview](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-352%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
+[![Skills](https://img.shields.io/badge/skills-354%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
 [![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/en/testing-workflows/)
-[![Testing types](https://img.shields.io/badge/testing%20types-155-informational)](./skills/en/testing-types/)
+[![Testing types](https://img.shields.io/badge/testing%20types-156-informational)](./skills/en/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/en/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
 
@@ -21,14 +21,36 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 ---
 
+## **Website & Autofill Extension (Sponsored)**
+
+[![Apply to jobs in seconds with Zapply.](apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-naodeng)
+
+Looking for your next opportunity in QA, software testing, or development?
+
+Zapply helps you simplify the job application process:
+
+- **Autofill applications** in seconds using our Chrome extension.
+- **Discover job openings** across technical and other roles.
+- **Manage multiple resume profiles** and track your applications in one place.
+
+Spend less time filling out forms and more time preparing for your next opportunity! 🚀
+
+<p align="center">
+  <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-naodeng">
+    <img src="get-started-button.png" alt="Visit Zapply" width="700">
+  </a>
+</p>
+
+<p align="right"><sub>Sponsored by Zapply</sub></p>
+
 ## What's included
 
-Each language has **306 Skills**, for **612 Skill directories** across Chinese and English:
+Each language has **307 Skills**, for **614 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
 | Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
-| Testing types | 285 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
+| Testing types | 286 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
 Each Skill is an independently installable directory with a `SKILL.md`, primary prompt, and tool metadata; some also include examples, templates, scripts, and evaluation cases.
@@ -114,7 +136,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **259** Skills: 15 workflows, 269 testing types, and 6 Skill Engineering packages; **612** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **307** Skills: 15 workflows, 286 testing types, and 6 Skill Engineering packages; **614** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -309,6 +331,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Evaluation Baseline Management <!-- data-skill:evaluation-baseline-management --> | [`evaluation-baseline-management`](skills/en/testing-types/evaluation-baseline-management/) | Freeze approved baseline manifest, metrics, results, and approval. |
 | Automation ROI Analysis <!-- data-skill:automation-roi-analysis --> | [`automation-roi-analysis`](skills/en/testing-types/automation-roi-analysis/) | Compare automation build, run, maintenance costs, and benefit assumptions |
 | Testing Bottleneck Analysis <!-- data-skill:testing-bottleneck-analysis --> | [`testing-bottleneck-analysis`](skills/en/testing-types/testing-bottleneck-analysis/) | Locate testing queues, dependencies, capacity, handoffs, and constraint evidence |
+| Quality Friction Analysis <!-- data-skill:quality-friction-analysis --> | [`quality-friction-analysis`](skills/en/testing-types/quality-friction-analysis/) | Analyze delivery friction, useful quality controls, AI verification cost, and improvement outcomes |
 | Regression Optimization <!-- data-skill:regression-optimization --> | [`regression-optimization`](skills/en/testing-types/regression-optimization/) | Optimize regression scope across risk, feedback time, parallelism, caching, and maintenance |
 | CI Test Optimization <!-- data-skill:ci-test-optimization --> | [`ci-test-optimization`](skills/en/testing-types/ci-test-optimization/) | Optimize CI stages, feedback, flakiness, resources, caching, and sharding |
 | Test Runtime Optimization <!-- data-skill:test-runtime-optimization --> | [`test-runtime-optimization`](skills/en/testing-types/test-runtime-optimization/) | Optimize slow tests, setup, teardown, parallelism, and isolation from profiling and baselines |
@@ -673,6 +696,7 @@ This section lists community-submitted Skills hosted and maintained by external 
 | [agent-qa-debug-fix](https://github.com/vostride/agent-qa/blob/main/skills/agent-qa-debug-fix/SKILL.md) | Agent Skill / diagnose failures, patch the cause and verify the fix | [vostride](https://github.com/vostride) | [upstream directory](https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-debug-fix) · [MCP documentation](https://vostride.com/docs/agent-qa/mcp) | FSL-1.1-ALv2 (competing commercial offerings restricted) · CLI v0.3.1 · requires Node.js ≥24, agent-qa CLI/MCP and model configuration; provider costs may apply (source/package metadata checked 2026-11-07; no runtime evaluation) |
 | [agent-qa-result-triage](https://github.com/vostride/agent-qa/blob/main/skills/agent-qa-result-triage/SKILL.md) | Agent Skill / classify failures using recorded run evidence | [vostride](https://github.com/vostride) | [upstream directory](https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-result-triage) · [MCP documentation](https://vostride.com/docs/agent-qa/mcp) | FSL-1.1-ALv2 (competing commercial offerings restricted) · CLI v0.3.1 · requires Node.js ≥24, agent-qa CLI/MCP and model configuration; provider costs may apply (source/package metadata checked 2026-11-07; no runtime evaluation) |
 | [agent-qa-knowledge](https://github.com/vostride/agent-qa/blob/main/skills/agent-qa-knowledge/SKILL.md) | Agent Skill / inspect runs and persistent memidex knowledge with provenance | [vostride](https://github.com/vostride) | [upstream directory](https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-knowledge) · [MCP documentation](https://vostride.com/docs/agent-qa/mcp) | FSL-1.1-ALv2 (competing commercial offerings restricted) · CLI v0.3.1 · requires Node.js ≥24, agent-qa CLI/MCP and model configuration; provider costs may apply (source/package metadata checked 2026-11-07; no runtime evaluation) |
+| [firecrawl-qa](https://github.com/firecrawl/skills/blob/main/skills/workflows/firecrawl-qa/SKILL.md) | Agent Skill / test a live website and report broken links, forms, mobile layout, performance and console errors | [Firecrawl](https://github.com/firecrawl) | [upstream directory](https://github.com/firecrawl/skills/tree/main/skills/workflows/firecrawl-qa) · [source repository](https://github.com/firecrawl/firecrawl-workflows/tree/main/skills/firecrawl-qa) | ISC · v0.1.0 · requires a [Firecrawl](https://www.firecrawl.dev/?utm_source=awesome-qa-skills&utm_medium=integration) API key (`FIRECRAWL_API_KEY`); Firecrawl usage is billed in credits · installs with skills CLI 1.7.0 (source metadata and install checked 2026-11-28; no runtime evaluation) |
 
 ## Contributing
 
@@ -685,3 +709,4 @@ Issues and PRs are welcome: new skills, bilingual parity, prompt/evals improveme
 ## License
 
 This repository is licensed under the [PolyForm Noncommercial License 1.0.0](./LICENSE). You may use, modify, and distribute the software for noncommercial purposes only (e.g. personal study, research, experimentation, charitable organizations, educational institutions, public research organizations, or government institutions).
+

@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **306** 个 Skill：15 workflows + 285 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **307** 个 Skill：15 workflows + 286 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -195,6 +195,7 @@
 | 评估基线管理 | [`evaluation-baseline-management`](testing-types/evaluation-baseline-management/) |
 | 自动化投资回报分析 | [`automation-roi-analysis`](testing-types/automation-roi-analysis/) |
 | 测试瓶颈分析 | [`testing-bottleneck-analysis`](testing-types/testing-bottleneck-analysis/) |
+| 质量工程阻力分析 | [`quality-friction-analysis`](testing-types/quality-friction-analysis/) |
 | 回归优化 | [`regression-optimization`](testing-types/regression-optimization/) |
 | CI 测试优化 | [`ci-test-optimization`](testing-types/ci-test-optimization/) |
 | 测试运行时间优化 | [`test-runtime-optimization`](testing-types/test-runtime-optimization/) |

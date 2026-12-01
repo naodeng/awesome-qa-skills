@@ -6210,6 +6210,50 @@
       }
     },
     {
+      "slug": "quality-friction-analysis",
+      "section": "testing-types",
+      "zh_path": "skills/zh/testing-types/quality-friction-analysis",
+      "en_path": "skills/en/testing-types/quality-friction-analysis",
+      "virtual_domain": "D14",
+      "status": "Experimental",
+      "priority": "UNASSESSED: no roadmap priority is assigned",
+      "related": "Distinct from testing-bottleneck-analysis: covers cross-SDLC friction, useful quality controls, AI verification cost, and improvement validation; bottleneck analysis focuses testing queues, dependencies, and capacity.",
+      "governance_evidence": "skills/zh/testing-types/quality-friction-analysis/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "No nine-dimension Quality Score evidence was run for this static package delivery."
+      },
+      "eval_execution": {
+        "state": "INSUFFICIENT_EVIDENCE",
+        "reason": "Codex produced zh-CN v1.0.2 results of 4/4 PASS. The English v1.0.2 run passed 1/4 cases; the other three were Eval wording mismatches and their assertions were revised. English v1.0.3 then passed basic-success, but the Codex account usage limit blocked the remaining cases. Final English rerun, router evaluation, and archived semantic review are missing."
+      },
+      "sdlc_stage": "cross-sdlc",
+      "roles": [
+        "QA",
+        "QE",
+        "Engineering Manager"
+      ],
+      "inputs": "A delivery scope and time window; available evidence about requirements, process, people, resources, technology, tooling, environment, AI verification, and quality controls.",
+      "outputs": "Evidence-bounded friction classifications and causal hypotheses; control-effectiveness observations; prioritized improvement experiments with owner roles and validation criteria.",
+      "workflow": "Cross-SDLC diagnostic analysis; produces improvement options and does not authorize release or removal of mandatory controls.",
+      "evidence_paths": [
+        "skills/zh/testing-types/quality-friction-analysis/SKILL.md",
+        "skills/en/testing-types/quality-friction-analysis/SKILL.md",
+        "skills/zh/testing-types/quality-friction-analysis/prompts/quality-friction-analysis.md",
+        "skills/en/testing-types/quality-friction-analysis/prompts/quality-friction-analysis.md",
+        "skills/zh/testing-types/quality-friction-analysis/output-formats.md",
+        "skills/en/testing-types/quality-friction-analysis/output-formats.md",
+        "skills/zh/testing-types/quality-friction-analysis/evals/eval.yaml",
+        "skills/en/testing-types/quality-friction-analysis/evals/eval.yaml",
+        "skills/zh/testing-types/quality-friction-analysis/agents/openai.yaml",
+        "skills/en/testing-types/quality-friction-analysis/agents/openai.yaml"
+      ],
+      "lifecycle": {
+        "state": "UNASSESSED",
+        "reason": "Static package and repository checks do not establish real-use effectiveness."
+      }
+    },
+    {
       "slug": "regression-optimization",
       "section": "testing-types",
       "zh_path": "skills/zh/testing-types/regression-optimization",

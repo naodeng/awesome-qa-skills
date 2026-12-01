@@ -1,0 +1,15 @@
+id: edge-incomplete-input
+title: edge-incomplete-input
+description: Smoke checks; semantic review also required.
+input:
+  prompt: Use the quality-friction-analysis skill. QA is busy; no metrics are available.
+    Analyze causes.
+expect:
+  must_contain: &id001
+  - unverified
+  - hypotheses
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all: *id001
