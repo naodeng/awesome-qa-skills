@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-generated-code-verification
+interface:
+  display_name: "AI 生成代码验证"
+  short_description: "核验 AI 生成代码的来源、许可、安全、测试、正确性、范围与人工复核"
+  default_prompt: "Use the ai-generated-code-verification skill to verify AI-generated code provenance, licensing, security, tests, correctness, scope, and human review before adoption."
+policy:
+  allow_implicit_invocation: true

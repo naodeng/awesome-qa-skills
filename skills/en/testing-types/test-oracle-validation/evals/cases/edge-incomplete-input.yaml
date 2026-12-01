@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Oracle validation: one correctness sentence only"
+description: Verifies that a missing authoritative clause, expected value, fault model, and discrimination evidence cannot be VALID.
+input:
+  prompt: |
+    Use the test-oracle-validation skill. Only this sentence is available: "the balance should be correct after a refund."
+    There is no requirement clause or invariant, no expected value, no fault model, no mutation or negative evidence, and no run record. Give the verdict.
+expect:
+  must_contain:
+  - TOV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TOV-
+      - INCONCLUSIVE

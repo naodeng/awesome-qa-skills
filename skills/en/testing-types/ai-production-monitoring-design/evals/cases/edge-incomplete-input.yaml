@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Production monitoring design: only the sentence add monitoring"
+description: Verifies that no signals, thresholds, sampling, ownership, or data sources cannot be SOUND.
+input:
+  prompt: |
+    Use the ai-production-monitoring-design skill. The only requirement supplied is "add some monitoring to the AI support assistant".
+    There is no signal list, threshold, sampling, data source, traffic profile, baseline, owner, escalation path, or rollback trigger. Give the verdict.
+expect:
+  must_contain:
+  - APM-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APM-
+      - INCONCLUSIVE

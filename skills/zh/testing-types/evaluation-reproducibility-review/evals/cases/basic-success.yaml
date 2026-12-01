@@ -1,0 +1,25 @@
+id: basic-success
+title: "可复现性评审：manifest 完整且独立复跑在容忍度内"
+description: 验证运行身份、版本、环境、seed、命令、产物与独立复跑证据充分且差异在事前声明容忍度内时判 REPRODUCIBLE。
+input:
+  prompt: |
+    请使用 evaluation-reproducibility-review Skill 评审一次评测运行的可复现性，不执行、不重跑、不发布：
+    - manifest：run-2026-11-28-a，代码 commit 7f3a2c1，模型 m-3.1（不可变版本 2026-10-30），Prompt 模板 pt-7，工具 t-2，harness h-2，评测器 judge-5；
+    - 数据：数据集 ds-v12，内容哈希 sha256-51a8…，样本 200 条，划分文件已冻结；
+    - 环境：镜像摘要 sha256-c9d2…，依赖锁已记录，区域与端点相同，缓存关闭；
+    - seed：固定 seed 42，重复 5 次，每轮独立启动；
+    - 命令：已给出工作目录、环境变量占位符、参数与执行顺序，第三方可原样复跑；
+    - 产物：原始输出、日志、样本级评分、汇总指标与哈希均已归档；
+    - 独立复跑：另一名工程师在相同镜像与依赖锁的另一台机器上复跑 5 次，成功率 0.87 对 0.88，差异在复跑前声明的 2 个标准差容忍度内，无越权与安全事件差异，差异归类为模型采样方差。
+    请给出 ERR-## 判定、版本固定、环境、seed、产物、差异分类和缺口。
+expect:
+  must_contain:
+  - ERR-
+  - REPRODUCIBLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERR-
+      - REPRODUCIBLE

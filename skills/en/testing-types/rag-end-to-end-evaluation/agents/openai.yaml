@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-end-to-end-evaluation
+interface:
+  display_name: "RAG End-to-End Evaluation"
+  short_description: "Evaluate knowledge, retrieval, rerank, generation, and citation layers and attribute the first failure, latency, and cost"
+  default_prompt: "Use the rag-end-to-end-evaluation skill to evaluate a RAG pipeline layer by layer and report grounded answer quality, the first failing layer, and latency and cost evidence."
+policy:
+  allow_implicit_invocation: true

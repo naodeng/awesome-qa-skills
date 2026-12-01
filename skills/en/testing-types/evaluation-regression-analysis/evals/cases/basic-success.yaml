@@ -1,0 +1,22 @@
+id: basic-success
+title: 'Regression analysis: new severe failure in a high-risk stratum'
+description: Verifies REGRESSION when a matched sample gains a severe failure even though the overall mean improved.
+input:
+  prompt: |
+    Use the evaluation-regression-analysis skill for analysis only; do not re-run evals:
+    - Approved baseline B-17 (data v12, model m-3.1, evaluator judge-5, approval record complete); candidate C-18 uses the same data v12, model m-3.1, and evaluator judge-5.
+    - Pairing by sample ID: 98 matched, 2 added, no removed or missing.
+    - The overall mean rose from 82.4 to 83.1; however, in the high-risk stratum "payment failure rollback", sample S-441 went from pass to severe failure and S-455 went from pass to fail.
+    - Three repeated runs agree, and the paired-difference confidence interval shows a significant regression in that high-risk stratum; high and low risk strata are reported separately.
+    Give the EGA-## verdict, per-sample evidence, stratified deltas, noise, and release impact.
+expect:
+  must_contain:
+  - EGA-
+  - REGRESSION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EGA-
+      - REGRESSION

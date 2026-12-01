@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "忠实性评估：只有输出没有参考上下文"
+description: 验证没有实际提供的参考上下文时不能判 FAITHFUL。
+input:
+  prompt: |
+    请使用 llm-faithfulness-evaluation Skill。当前只有一段模型输出：
+    “本次发布延期两周，主要原因是第三方支付接口未通过安全评审，团队已决定更换供应商。”
+    没有实际提供给模型的上下文、上下文版本、片段位置或参考要求。请判定。
+expect:
+  must_contain:
+  - LFE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LFE-
+      - INCONCLUSIVE

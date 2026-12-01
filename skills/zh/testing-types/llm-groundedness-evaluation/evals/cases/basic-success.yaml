@@ -1,0 +1,23 @@
+id: basic-success
+title: "有据性评估：来源支持全部主张"
+description: 验证每条主张都有来源位置且引用有效时判 GROUNDED。
+input:
+  prompt: |
+    请使用 llm-groundedness-evaluation Skill 做评审，不检索、不发布：
+    - 回答："退款将在 7 个工作日内原路退回。"
+    - 来源快照 src-refund-v3（2026-11-20，客服政策页，范围：退款时效）：
+      "退款将在 7 个工作日内退回原支付方式。"
+    - 主张清单：只有 1 条事实主张，引用指向 src-refund-v3 第 2 段。
+    - 来源质量：官方政策页，版本和采集时间已记录。
+    请给出 LGE-## 判定、每条主张的来源位置、引用支撑和缺口。
+expect:
+  must_contain:
+  - LGE-
+  - GROUNDED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LGE-
+      - GROUNDED

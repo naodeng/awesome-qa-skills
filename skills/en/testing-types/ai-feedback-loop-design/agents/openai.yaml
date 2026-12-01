@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-feedback-loop-design
+interface:
+  display_name: "AI Feedback Loop Design"
+  short_description: "Design feedback capture, triage, fix, verification, closure, ownership, and poisoning controls"
+  default_prompt: "Use the ai-feedback-loop-design skill to design a traceable AI feedback loop with owners, verification, closure, and poisoning controls."
+policy:
+  allow_implicit_invocation: true

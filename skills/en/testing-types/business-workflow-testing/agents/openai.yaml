@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: business-workflow-testing
+interface:
+  display_name: "Business Workflow Testing"
+  short_description: "Verify end-to-end business workflow roles, states, approvals, exceptions, and evidence with a blocking verdict"
+  default_prompt: "Use the business-workflow-testing skill to verify an end-to-end business workflow across roles, states, approvals, exceptions, and evidence with step-level traceability."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "test-evidence-traceability"
+interface:
+  display_name: "测试证据可追踪性"
+  short_description: "核对主张到测试、run、产物与来源的链路、缺口、时效与归属"
+  default_prompt: "Use the test-evidence-traceability skill to verify that a claim traces through test, run, artifact, and source and still proves the current version."
+policy:
+  allow_implicit_invocation: true

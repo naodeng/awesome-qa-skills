@@ -1,0 +1,26 @@
+id: basic-success
+title: "数据管道测试：源到目标全维度有证据"
+description: "验证源到达、转换、schema、迟到乱序、幂等、血缘与可观测性均有可复现证据时判 PASS。"
+input:
+  prompt: |
+    请使用 data-pipeline-testing Skill 做静态测试评审，不执行、不修数据、不批准发布：
+    - 管道：orders_daily v3.4，批处理，源 orders_raw → 目标 dwd_orders_daily；
+    - 输入快照：批次 b-20261130-01，抽取窗口 2026-11-29T00:00Z 至 2026-11-30T00:00Z，源行数 1,204,318，校验和已记录；
+    - 转换：金额分转元、时区 UTC→Asia/Shanghai、按 order_id 去重、按日聚合；对照 SQL 已独立计算期望值；
+    - schema：目标字段名、类型、精度与契约一致，无破坏性变更；
+    - 迟到与乱序：允许迟到 2 小时，水印与丢弃计数有记录，回填脚本已演练；
+    - 幂等：同批次重跑两次，目标行数与汇总不变，去重键生效；
+    - 血缘与可观测性：字段级血缘和运行 ID 可查，新鲜度、失败、丢弃指标与告警齐全；
+    - 七个维度证据齐全，无缺口。
+    请给出 DPT-## 判定、证据、缺口与最小修复。
+expect:
+  must_contain:
+  - DPT-
+  - PASS
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DPT-
+      - PASS

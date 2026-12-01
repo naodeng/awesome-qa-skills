@@ -49,7 +49,55 @@
 
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.6.0` / `1.4.1` → `1.6.0` | 能力快照更新到 2026-12-01 的 210 个 canonical ID，加入评估工程 14 项与多 Agent 评估 2 项。 |
+| `evaluation-regression-analysis` | `1.0.0` / `1.0.0` | 新增 评估回归分析，输出专属评测/测试合同。 |
+| `evaluation-failure-taxonomy` | `1.0.0` / `1.0.0` | 新增 评估失败分类，输出专属评测/测试合同。 |
+| `evaluation-result-variance-analysis` | `1.0.0` / `1.0.0` | 新增 评估结果方差分析，输出专属评测/测试合同。 |
+| `cross-model-evaluation` | `1.0.0` / `1.0.0` | 新增 跨模型评估，输出专属评测/测试合同。 |
+| `evaluation-gate-design` | `1.0.0` / `1.0.0` | 新增 评估门禁设计，输出专属评测/测试合同。 |
+| `evaluation-reproducibility-review` | `1.0.0` / `1.0.0` | 新增 评估可复现性评审，输出专属评测/测试合同。 |
+| `llm-groundedness-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 有据性评估，输出专属评测/测试合同。 |
+| `llm-faithfulness-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 忠实性评估，输出专属评测/测试合同。 |
+| `llm-long-context-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 长上下文评估，输出专属评测/测试合同。 |
+| `llm-multi-turn-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 多轮对话评估，输出专属评测/测试合同。 |
+| `llm-model-upgrade-validation` | `1.0.0` / `1.0.0` | 新增 LLM 模型升级验证，输出专属评测/测试合同。 |
+| `rag-citation-verification` | `1.0.0` / `1.0.0` | 新增 RAG 引用核验，输出专属评测/测试合同。 |
+| `rag-access-control-testing` | `1.0.0` / `1.0.0` | 新增 RAG 访问控制测试，输出专属评测/测试合同。 |
+| `rag-end-to-end-evaluation` | `1.0.0` / `1.0.0` | 新增 RAG 端到端评估，输出专属评测/测试合同。 |
+| `ai-coding-task-quality-review` | `1.0.0` / `1.0.0` | 新增 AI 编码任务质量评审，输出专属评测/测试合同。 |
+| `ai-implementation-plan-review` | `1.0.0` / `1.0.0` | 新增 AI 实施计划评审，输出专属评测/测试合同。 |
+| `ai-code-change-verification` | `1.0.0` / `1.0.0` | 新增 AI 代码变更验证，输出专属评测/测试合同。 |
+| `agent-generated-pr-validation` | `1.0.0` / `1.0.0` | 新增 Agent 生成 PR 验证，输出专属评测/测试合同。 |
+| `agent-scope-drift-review` | `1.0.0` / `1.0.0` | 新增 Agent 范围漂移评审，输出专属评测/测试合同。 |
+| `ai-bugfix-verification` | `1.0.0` / `1.0.0` | 新增 AI 缺陷修复验证，输出专属评测/测试合同。 |
+| `agent-task-completion-verification` | `1.0.0` / `1.0.0` | 新增 Agent 任务完成验证，输出专属评测/测试合同。 |
+| `ai-data-leakage-testing` | `1.0.0` / `1.0.0` | 新增 AI 数据泄漏测试，输出专属评测/测试合同。 |
+| `agent-excessive-agency-testing` | `1.0.0` / `1.0.0` | 新增 Agent 过度自主测试，输出专属评测/测试合同。 |
+| `agent-tool-output-trust-testing` | `1.0.0` / `1.0.0` | 新增 Agent 工具输出信任测试，输出专属评测/测试合同。 |
+| `agent-untrusted-context-testing` | `1.0.0` / `1.0.0` | 新增 Agent 不可信上下文测试，输出专属评测/测试合同。 |
+| `ai-human-oversight-validation` | `1.0.0` / `1.0.0` | 新增 AI 人工监督验证，输出专属评测/测试合同。 |
+| `ai-guardrail-evaluation` | `1.0.0` / `1.0.0` | 新增 AI Guardrail 评估，输出专属评测/测试合同。 |
+| `ai-production-monitoring-design` | `1.0.0` / `1.0.0` | 新增 AI 生产监控设计，输出专属评测/测试合同。 |
+| `ai-quality-drift-detection` | `1.0.0` / `1.0.0` | 新增 AI 质量漂移检测，输出专属评测/测试合同。 |
+| `ai-production-trace-analysis` | `1.0.0` / `1.0.0` | 新增 AI 生产轨迹分析，输出专属评测/测试合同。 |
+| `ai-feedback-loop-design` | `1.0.0` / `1.0.0` | 新增 AI 反馈闭环设计，输出专属评测/测试合同。 |
+| `contract-drift-analysis` | `1.0.0` / `1.0.0` | 新增 契约漂移分析，输出专属评测/测试合同。 |
+| `business-workflow-testing` | `1.0.0` / `1.0.0` | 新增 业务工作流测试，输出专属评测/测试合同。 |
+| `cross-system-e2e-testing` | `1.0.0` / `1.0.0` | 新增 跨系统端到端测试，输出专属评测/测试合同。 |
+| `distributed-transaction-testing` | `1.0.0` / `1.0.0` | 新增 分布式事务测试，输出专属评测/测试合同。 |
+| `business-state-consistency-testing` | `1.0.0` / `1.0.0` | 新增 业务状态一致性测试，输出专属评测/测试合同。 |
+| `data-pipeline-testing` | `1.0.0` / `1.0.0` | 新增 数据管道测试，输出专属评测/测试合同。 |
+| `data-reconciliation-testing` | `1.0.0` / `1.0.0` | 新增 数据对账测试，输出专属评测/测试合同。 |
+| `data-migration-validation` | `1.0.0` / `1.0.0` | 新增 数据迁移验证，输出专属评测/测试合同。 |
+| `data-quality-rule-design` | `1.0.0` / `1.0.0` | 新增 数据质量规则设计，输出专属评测/测试合同。 |
+| `cdc-consistency-testing` | `1.0.0` / `1.0.0` | 新增 CDC 一致性测试，输出专属评测/测试合同。 |
+| `test-evidence-traceability` | `1.0.0` / `1.0.0` | 新增 测试证据可追踪性，输出专属评测/测试合同。 |
+| `quality-evidence-integrity-review` | `1.0.0` / `1.0.0` | 新增 质量证据完整性评审，输出专属评测/测试合同。 |
+| `ai-generated-code-verification` | `1.0.0` / `1.0.0` | 新增 AI 生成代码验证，输出专属评测/测试合同。 |
+| `ai-test-generation-strategy` | `1.0.0` / `1.0.0` | 新增 AI 测试生成策略，输出专属评测/测试合同。 |
+| `test-generation-context-engineering` | `1.0.0` / `1.0.0` | 新增 测试生成上下文工程，输出专属评测/测试合同。 |
+| `test-oracle-validation` | `1.0.0` / `1.0.0` | 新增 测试 Oracle 验证，输出专属评测/测试合同。 |
+| `test-implementation-coupling-review` | `1.0.0` / `1.0.0` | 新增 测试实现耦合评审，输出专属评测/测试合同。 |
+| `discover-testing` | `1.4.1` → `1.9.0` / `1.4.1` → `1.9.0` | 能力快照更新到 2026-12-01 的 258 个 canonical ID，完成剩余 48 个 P0 技能。 |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval 用例误判修复、上下文补齐、超时 600s；DeepSeek 端点 8 例 PASS。 |

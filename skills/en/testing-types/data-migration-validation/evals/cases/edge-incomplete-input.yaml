@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Data migration validation: only a row-count claim"
+description: Verifies INCONCLUSIVE when mapping, transformation, and reconciliation evidence is missing, never VALID.
+input:
+  prompt: |
+    Use the data-migration-validation skill. The only material is this claim: "Migration is complete; the target table row count matches the source."
+    No source-target field mapping, transformation rules, primary-key or amount reconciliation, sample results, rollback script, cutover record, or run identity is supplied. Decide.
+expect:
+  must_contain:
+  - DMV-
+  - INCONCLUSIVE
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DMV-
+      - INCONCLUSIVE
+      - Evidence

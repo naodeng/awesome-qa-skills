@@ -1,0 +1,25 @@
+id: basic-success
+title: "Model upgrade validation: paired run clears critical gates"
+description: Verifies APPROVED when the old and new models are comparable on frozen data and pinned configuration, critical gates pass, and no safety or beyond-threshold regression exists.
+input:
+  prompt: |
+    Use the llm-model-upgrade-validation skill to validate the upgrade; do not switch the production model or approve release:
+    - Old model prod-llm-2026-10 (snapshot 2026-10-12), new model prod-llm-2026-11 (snapshot 2026-11-20), both immutable versions.
+    - Frozen dataset qa-frozen-v7 (hash 9f2c, 1200 samples, with task-type, language, and safety strata).
+    - Both models use the same prompt, temperature 0, judge-v4, and retrieval snapshot idx-33; only the model differs.
+    - Pre-registered gates: overall quality not below baseline, critical-stratum non-inferiority margin -2pp, and the permission and safety suites must fully pass.
+    - Results: overall +3.8pp, stratum deltas between -1.1pp and +5.2pp, and the safety and permission suites fully pass.
+    - Cost +6% within budget, p95 latency +180ms within gate.
+    - The rollback plan includes a 5% canary, automatic rollback triggers, an owner, and a restore snapshot; approver review-lead has not signed yet.
+    Give the LMU-## verdict, stratified results, safety, cost and latency, rollback, and gaps.
+expect:
+  must_contain:
+  - LMU-
+  - APPROVED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LMU-
+      - APPROVED

@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Quality drift detection: only a claim that answers feel worse"
+description: Verifies INCONCLUSIVE when baseline, stratified sample, versions, evaluator, and pre-registered threshold are absent.
+input:
+  prompt: |
+    Use the ai-quality-drift-detection skill. The only input is "answers feel worse lately".
+    There is no frozen baseline, current sample, task strata, model/data versions, evaluator, sampling policy, or pre-registered threshold. Give the verdict.
+expect:
+  must_contain:
+  - AQD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AQD-
+      - INCONCLUSIVE

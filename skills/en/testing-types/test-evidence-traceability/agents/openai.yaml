@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "test-evidence-traceability"
+interface:
+  display_name: "Test Evidence Traceability"
+  short_description: "Check the claim-to-test-run-artifact-source chain, gaps, freshness, and ownership"
+  default_prompt: "Use the test-evidence-traceability skill to verify that a claim traces through test, run, artifact, and source and still proves the current version."
+policy:
+  allow_implicit_invocation: true

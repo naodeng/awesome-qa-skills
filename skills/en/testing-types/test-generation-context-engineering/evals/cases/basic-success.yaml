@@ -1,0 +1,24 @@
+id: basic-success
+title: "Test generation context engineering: complete and traceable context"
+description: Verify SUFFICIENT when requirements, code, risks, data, and constraints all carry provenance and freshness.
+input:
+  prompt: |
+    Use the test-generation-context-engineering skill to judge whether this context can support AI generation of refund tests; static audit only:
+    - requirements: refund rules v3 (req-refund-v3) with acceptance conditions, confirmed 2026-11-20;
+    - code: refund_service.py at ac12f9 and payment_api contract v2, with the call chain;
+    - risks: past incident INC-204 duplicate refund, high severity;
+    - data: masked sample order_snapshot_20261118 with fields and masking rules;
+    - constraints: technology stack, test environments, compliance requirements, and budget are listed;
+    - truncation: the prompt template keeps the first 40 samples, dropped content recorded; no source conflicts at present.
+    Return the TGC-## verdict, source ledger, freshness, truncation notes, and gaps.
+expect:
+  must_contain:
+  - TGC-
+  - SUFFICIENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TGC-
+      - SUFFICIENT

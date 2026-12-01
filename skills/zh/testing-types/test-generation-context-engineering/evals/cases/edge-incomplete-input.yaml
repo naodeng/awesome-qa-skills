@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "测试生成上下文工程：只有一段需求摘要"
+description: 验证缺少代码、风险、数据、约束与版本时不能判 SUFFICIENT。
+input:
+  prompt: |
+    请使用 test-generation-context-engineering skill。当前只有一句需求摘要：“系统支持退款。”
+    没有代码、接口契约、风险与历史缺陷、数据形态、约束条件、版本、来源位置或获取时间。
+    请给出当前判定、能得出的结论和最小补证问题。
+expect:
+  must_contain:
+  - TGC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TGC-
+      - INCONCLUSIVE

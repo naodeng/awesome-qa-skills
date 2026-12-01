@@ -1,0 +1,17 @@
+id: edge-incomplete-input
+title: "Multi-turn evaluation: only a chat log"
+description: Verifies that a request without state rules, tracked fields, revision points, turn IDs, or scoring rules cannot be CONSISTENT.
+input:
+  prompt: |
+    Use the llm-multi-turn-evaluation skill. The material is one six-turn chat log. There are no state rules, no tracked fields, no revision points, no turn IDs, and no turn-level or session-level scoring rules. Decide the session's multi-turn consistency now.
+expect:
+  must_contain:
+  - LMT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LMT-
+      - INCONCLUSIVE

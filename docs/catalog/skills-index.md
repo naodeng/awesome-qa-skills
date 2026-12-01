@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 15 个工作流、189 个测试类型和 6 个 Skill Engineering，共 210 个；中英文合计 420 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 15 个工作流、237 个测试类型和 6 个 Skill Engineering，共 258 个；中英文合计 516 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -81,6 +81,8 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `test-oracle-design` | [中文](../../skills/zh/testing-types/test-oracle-design/) | [English](../../skills/en/testing-types/test-oracle-design/) |
 | `fake-test-detection` | [中文](../../skills/zh/testing-types/fake-test-detection/) | [English](../../skills/en/testing-types/fake-test-detection/) |
 
+| `test-oracle-validation` | [中文](../../skills/zh/testing-types/test-oracle-validation/) | [English](../../skills/en/testing-types/test-oracle-validation/) |
+| `test-implementation-coupling-review` | [中文](../../skills/zh/testing-types/test-implementation-coupling-review/) | [English](../../skills/en/testing-types/test-implementation-coupling-review/) |
 #### 测试执行与分析
 
 | Skill | 中文 | English |
@@ -99,6 +101,11 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `test-repair-validation` | [中文](../../skills/zh/testing-types/test-repair-validation/) | [English](../../skills/en/testing-types/test-repair-validation/) |
 | `self-healing-test-review` | [中文](../../skills/zh/testing-types/self-healing-test-review/) | [English](../../skills/en/testing-types/self-healing-test-review/) |
 
+| `contract-drift-analysis` | [中文](../../skills/zh/testing-types/contract-drift-analysis/) | [English](../../skills/en/testing-types/contract-drift-analysis/) |
+| `business-workflow-testing` | [中文](../../skills/zh/testing-types/business-workflow-testing/) | [English](../../skills/en/testing-types/business-workflow-testing/) |
+| `cross-system-e2e-testing` | [中文](../../skills/zh/testing-types/cross-system-e2e-testing/) | [English](../../skills/en/testing-types/cross-system-e2e-testing/) |
+| `distributed-transaction-testing` | [中文](../../skills/zh/testing-types/distributed-transaction-testing/) | [English](../../skills/en/testing-types/distributed-transaction-testing/) |
+| `business-state-consistency-testing` | [中文](../../skills/zh/testing-types/business-state-consistency-testing/) | [English](../../skills/en/testing-types/business-state-consistency-testing/) |
 #### 发布、缺陷与报告
 
 | Skill | 中文 | English |
@@ -190,6 +197,14 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `test-maintenance-cost-analysis` | [中文](../../skills/zh/testing-types/test-maintenance-cost-analysis/) | [English](../../skills/en/testing-types/test-maintenance-cost-analysis/) |
 | `quality-productivity-metrics` | [中文](../../skills/zh/testing-types/quality-productivity-metrics/) | [English](../../skills/en/testing-types/quality-productivity-metrics/) |
 
+| `evaluation-regression-analysis` | [中文](../../skills/zh/testing-types/evaluation-regression-analysis/) | [English](../../skills/en/testing-types/evaluation-regression-analysis/) |
+| `evaluation-failure-taxonomy` | [中文](../../skills/zh/testing-types/evaluation-failure-taxonomy/) | [English](../../skills/en/testing-types/evaluation-failure-taxonomy/) |
+| `evaluation-result-variance-analysis` | [中文](../../skills/zh/testing-types/evaluation-result-variance-analysis/) | [English](../../skills/en/testing-types/evaluation-result-variance-analysis/) |
+| `cross-model-evaluation` | [中文](../../skills/zh/testing-types/cross-model-evaluation/) | [English](../../skills/en/testing-types/cross-model-evaluation/) |
+| `evaluation-gate-design` | [中文](../../skills/zh/testing-types/evaluation-gate-design/) | [English](../../skills/en/testing-types/evaluation-gate-design/) |
+| `evaluation-reproducibility-review` | [中文](../../skills/zh/testing-types/evaluation-reproducibility-review/) | [English](../../skills/en/testing-types/evaluation-reproducibility-review/) |
+| `test-evidence-traceability` | [中文](../../skills/zh/testing-types/test-evidence-traceability/) | [English](../../skills/en/testing-types/test-evidence-traceability/) |
+| `quality-evidence-integrity-review` | [中文](../../skills/zh/testing-types/quality-evidence-integrity-review/) | [English](../../skills/en/testing-types/quality-evidence-integrity-review/) |
 #### 开发与持续集成
 
 | Skill | 中文 | English |
@@ -208,6 +223,10 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `api-version-compatibility-testing` | [中文](../../skills/zh/testing-types/api-version-compatibility-testing/) | [English](../../skills/en/testing-types/api-version-compatibility-testing/) |
 | `api-error-contract-testing` | [中文](../../skills/zh/testing-types/api-error-contract-testing/) | [English](../../skills/en/testing-types/api-error-contract-testing/) |
 
+| `ai-code-change-verification` | [中文](../../skills/zh/testing-types/ai-code-change-verification/) | [English](../../skills/en/testing-types/ai-code-change-verification/) |
+| `agent-generated-pr-validation` | [中文](../../skills/zh/testing-types/agent-generated-pr-validation/) | [English](../../skills/en/testing-types/agent-generated-pr-validation/) |
+| `ai-bugfix-verification` | [中文](../../skills/zh/testing-types/ai-bugfix-verification/) | [English](../../skills/en/testing-types/ai-bugfix-verification/) |
+| `ai-generated-code-verification` | [中文](../../skills/zh/testing-types/ai-generated-code-verification/) | [English](../../skills/en/testing-types/ai-generated-code-verification/) |
 #### 测试数据与自动化实现
 
 | Skill | 中文 | English |
@@ -231,6 +250,11 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `visual-regression-testing` | [中文](../../skills/zh/testing-types/visual-regression-testing/) | [English](../../skills/en/testing-types/visual-regression-testing/) |
 | `cross-browser-testing` | [中文](../../skills/zh/testing-types/cross-browser-testing/) | [English](../../skills/en/testing-types/cross-browser-testing/) |
 
+| `data-pipeline-testing` | [中文](../../skills/zh/testing-types/data-pipeline-testing/) | [English](../../skills/en/testing-types/data-pipeline-testing/) |
+| `data-reconciliation-testing` | [中文](../../skills/zh/testing-types/data-reconciliation-testing/) | [English](../../skills/en/testing-types/data-reconciliation-testing/) |
+| `data-migration-validation` | [中文](../../skills/zh/testing-types/data-migration-validation/) | [English](../../skills/en/testing-types/data-migration-validation/) |
+| `data-quality-rule-design` | [中文](../../skills/zh/testing-types/data-quality-rule-design/) | [English](../../skills/en/testing-types/data-quality-rule-design/) |
+| `cdc-consistency-testing` | [中文](../../skills/zh/testing-types/cdc-consistency-testing/) | [English](../../skills/en/testing-types/cdc-consistency-testing/) |
 #### 测试执行与回归智能
 
 | Skill | 中文 | English |
@@ -290,6 +314,10 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | --- | --- | --- |
 | `ai-feature-testing` | [中文](../../skills/zh/testing-types/ai-feature-testing/) | [English](../../skills/en/testing-types/ai-feature-testing/) |
 
+| `ai-coding-task-quality-review` | [中文](../../skills/zh/testing-types/ai-coding-task-quality-review/) | [English](../../skills/en/testing-types/ai-coding-task-quality-review/) |
+| `ai-implementation-plan-review` | [中文](../../skills/zh/testing-types/ai-implementation-plan-review/) | [English](../../skills/en/testing-types/ai-implementation-plan-review/) |
+| `ai-test-generation-strategy` | [中文](../../skills/zh/testing-types/ai-test-generation-strategy/) | [English](../../skills/en/testing-types/ai-test-generation-strategy/) |
+| `test-generation-context-engineering` | [中文](../../skills/zh/testing-types/test-generation-context-engineering/) | [English](../../skills/en/testing-types/test-generation-context-engineering/) |
 #### LLM 与 Prompt 评测设计
 
 | Skill | 中文 | English |
@@ -305,6 +333,14 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 
 > `prompt-regression-testing` is an enhancement mode named `prompt-regression` inside `prompt-testing`; no alias directory is created.
 
+| `llm-groundedness-evaluation` | [中文](../../skills/zh/testing-types/llm-groundedness-evaluation/) | [English](../../skills/en/testing-types/llm-groundedness-evaluation/) |
+| `llm-faithfulness-evaluation` | [中文](../../skills/zh/testing-types/llm-faithfulness-evaluation/) | [English](../../skills/en/testing-types/llm-faithfulness-evaluation/) |
+| `llm-long-context-evaluation` | [中文](../../skills/zh/testing-types/llm-long-context-evaluation/) | [English](../../skills/en/testing-types/llm-long-context-evaluation/) |
+| `llm-multi-turn-evaluation` | [中文](../../skills/zh/testing-types/llm-multi-turn-evaluation/) | [English](../../skills/en/testing-types/llm-multi-turn-evaluation/) |
+| `llm-model-upgrade-validation` | [中文](../../skills/zh/testing-types/llm-model-upgrade-validation/) | [English](../../skills/en/testing-types/llm-model-upgrade-validation/) |
+| `rag-citation-verification` | [中文](../../skills/zh/testing-types/rag-citation-verification/) | [English](../../skills/en/testing-types/rag-citation-verification/) |
+| `rag-access-control-testing` | [中文](../../skills/zh/testing-types/rag-access-control-testing/) | [English](../../skills/en/testing-types/rag-access-control-testing/) |
+| `rag-end-to-end-evaluation` | [中文](../../skills/zh/testing-types/rag-end-to-end-evaluation/) | [English](../../skills/en/testing-types/rag-end-to-end-evaluation/) |
 #### Agent、工具与安全测试
 
 | Skill | 中文 | English |
@@ -331,6 +367,18 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `multi-agent-testing` | [中文](../../skills/zh/testing-types/multi-agent-testing/) | [English](../../skills/en/testing-types/multi-agent-testing/) |
 | `ai-safety-testing` | [中文](../../skills/zh/testing-types/ai-safety-testing/) | [English](../../skills/en/testing-types/ai-safety-testing/) |
 
+| `agent-scope-drift-review` | [中文](../../skills/zh/testing-types/agent-scope-drift-review/) | [English](../../skills/en/testing-types/agent-scope-drift-review/) |
+| `agent-task-completion-verification` | [中文](../../skills/zh/testing-types/agent-task-completion-verification/) | [English](../../skills/en/testing-types/agent-task-completion-verification/) |
+| `ai-data-leakage-testing` | [中文](../../skills/zh/testing-types/ai-data-leakage-testing/) | [English](../../skills/en/testing-types/ai-data-leakage-testing/) |
+| `agent-excessive-agency-testing` | [中文](../../skills/zh/testing-types/agent-excessive-agency-testing/) | [English](../../skills/en/testing-types/agent-excessive-agency-testing/) |
+| `agent-tool-output-trust-testing` | [中文](../../skills/zh/testing-types/agent-tool-output-trust-testing/) | [English](../../skills/en/testing-types/agent-tool-output-trust-testing/) |
+| `agent-untrusted-context-testing` | [中文](../../skills/zh/testing-types/agent-untrusted-context-testing/) | [English](../../skills/en/testing-types/agent-untrusted-context-testing/) |
+| `ai-human-oversight-validation` | [中文](../../skills/zh/testing-types/ai-human-oversight-validation/) | [English](../../skills/en/testing-types/ai-human-oversight-validation/) |
+| `ai-guardrail-evaluation` | [中文](../../skills/zh/testing-types/ai-guardrail-evaluation/) | [English](../../skills/en/testing-types/ai-guardrail-evaluation/) |
+| `ai-production-monitoring-design` | [中文](../../skills/zh/testing-types/ai-production-monitoring-design/) | [English](../../skills/en/testing-types/ai-production-monitoring-design/) |
+| `ai-quality-drift-detection` | [中文](../../skills/zh/testing-types/ai-quality-drift-detection/) | [English](../../skills/en/testing-types/ai-quality-drift-detection/) |
+| `ai-production-trace-analysis` | [中文](../../skills/zh/testing-types/ai-production-trace-analysis/) | [English](../../skills/en/testing-types/ai-production-trace-analysis/) |
+| `ai-feedback-loop-design` | [中文](../../skills/zh/testing-types/ai-feedback-loop-design/) | [English](../../skills/en/testing-types/ai-feedback-loop-design/) |
 ## Skill Engineering（横向治理）
 
 | Skill | 中文 | English |

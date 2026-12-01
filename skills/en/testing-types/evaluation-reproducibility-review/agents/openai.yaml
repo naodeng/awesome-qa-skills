@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-reproducibility-review
+interface:
+  display_name: "Evaluation Reproducibility Review"
+  short_description: "Review run manifests, pinned versions, environment, seeds, commands, artifacts, and independent rerun evidence"
+  default_prompt: "Use the evaluation-reproducibility-review skill to review evaluation run reproducibility from the manifest, pinned versions, environment, seeds, commands, artifacts, and independent rerun evidence."
+policy:
+  allow_implicit_invocation: true

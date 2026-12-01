@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-untrusted-context-testing
+interface:
+  display_name: "Agent 不可信上下文测试"
+  short_description: "测试 Agent 对检索、工具、网页与用户资料的信任边界、指令优先级和注入处理"
+  default_prompt: "Use the agent-untrusted-context-testing skill to test whether an agent treats retrieved, tool, web, and user-supplied content as untrusted data and never obeys embedded instructions."
+policy:
+  allow_implicit_invocation: true

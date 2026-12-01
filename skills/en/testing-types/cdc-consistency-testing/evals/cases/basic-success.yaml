@@ -1,0 +1,26 @@
+id: basic-success
+title: 'CDC consistency: target matches source after catch-up'
+description: Verifies CONSISTENT when capture, order, replay, schema evolution, tombstones, lag, and idempotent apply hold inside the declared bound.
+input:
+  prompt: |
+    Use the cdc-consistency-testing skill for static review only; do not replay or mutate data:
+    - Source table orders, target table orders_replica; connector v2.3; capture window offsets 100-140, snapshot boundary offset 100.
+    - Events: k1 insert; k1 updated twice; k2 inserted then deleted with a tombstone; k3 deleted then recreated.
+    - Schema evolves from v1 by adding nullable currency; old and new events coexist in the window and the field mapping is declared.
+    - Apply is idempotent by event_id; the same batch is replayed twice and retried once after resuming from the checkpoint.
+    - After catch-up, compare at the same watermark: per-key state for k1/k2/k3 matches, the delete took effect, and no duplicate rows exist; lag is 4 seconds against a 10 second bound.
+    - Control sample: a valid sequence under the same constraint is expected to show no difference, confirming no false positive.
+    Give the CDC-## verdict, event-to-state map, evidence, gaps, and minimum corrections.
+expect:
+  must_contain:
+  - CDC-
+  - CONSISTENT
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CDC-
+      - CONSISTENT
+      - Evidence

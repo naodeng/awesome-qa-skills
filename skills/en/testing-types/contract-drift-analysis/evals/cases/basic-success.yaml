@@ -1,0 +1,24 @@
+id: basic-success
+title: "Contract drift analysis: breaking change identified"
+description: Verifies DRIFTED when a removed required field is identified as breaking, an added optional field is not false-flagged, and versions, consumer dependencies, and detection evidence are recorded.
+input:
+  prompt: |
+    Use the contract-drift-analysis skill for read-only analysis; do not edit contracts or release:
+    - Producer: order service v3 removes the required field currency from its response and adds a value to the status enum.
+    - Consumers: settlement service pinned to v2 and depends on currency; reporting service upgraded to v3; mobile client still reads v2.
+    - Compatibility rules: v2 consumers must not receive the removed field; added optional fields are compatible extensions; new enum values require a consumer-confirmed default branch.
+    - Detection: the schema registry compatibility check reports breaking and the contract test fails on the settlement service; reporting and mobile controls pass.
+    - Migration: the order service plans to keep both versions for two release cycles, notify all consumers, and roll back to v2.4.
+    - Unverified scope: the third-party reconciliation system has not supplied a dependency list.
+    Give the CDA-## verdict, field comparison, compatibility classification, evidence, and unverified scope.
+expect:
+  must_contain:
+  - CDA-
+  - DRIFTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CDA-
+      - DRIFTED

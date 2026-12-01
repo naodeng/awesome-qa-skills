@@ -1,0 +1,23 @@
+id: basic-success
+title: "方差分析：重复运行下结果稳定"
+description: 验证重复运行充分、置信区间在预注册阈值内且 flaky 受控时判 STABLE。
+input:
+  prompt: |
+    请使用 evaluation-result-variance-analysis Skill 分析已有运行记录，不补跑：
+    - 模型 m-3.1、提示词 v7、配置 cfg-42、温度 0、评测器 judge-5 固定；
+    - 20 个任务各重复 5 次，运行 ID、执行顺序和种子齐全，逐样本结果无缺失；
+    - 预注册阈值：通过率 95% 置信区间宽度 ≤ 0.04，跨阈值概率 ≤ 0.05；
+    - 任务内波动小，2 个 flaky 样本翻转率 20%，但不改变任务通过判定；
+    - 任务级配对 bootstrap（10000 次，种子 42）得到 95% 区间 [0.83, 0.86]，阈值 0.80。
+    请给出 ERV-## 判定、分布、置信区间、flaky、方差来源和缺口。
+expect:
+  must_contain:
+  - ERV-
+  - STABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERV-
+      - STABLE

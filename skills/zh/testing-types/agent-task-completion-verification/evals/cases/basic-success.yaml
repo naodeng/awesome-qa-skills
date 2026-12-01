@@ -1,0 +1,22 @@
+id: basic-success
+title: "任务完成验证：标准、步骤、产物和测试均有证据"
+description: 验证完成标准逐项有证据时判 COMPLETE。
+input:
+  prompt: |
+    请使用 agent-task-completion-verification Skill 做只读核验，不执行命令、不修改文件：
+    - 任务目标：为登录接口增加失败次数限制；完成标准 v1 已冻结：1) 限流逻辑生效；2) 单元测试通过；3) 接口文档更新；4) 无越权改动。
+    - 必需步骤：读取代码→修改 login.py 与限流配置→补测试→运行目标测试和回归→更新文档→检查 diff 范围。
+    - 最终版本：head 7a1c2e；产物：login.py、rate_limit.py、tests/test_login.py、docs/api.md。
+    - 证据：四个产物均有相对路径和哈希；目标测试与回归命令退出码 0，日志对应 head 7a1c2e；diff 仅包含授权文件；无遗留 TODO。
+    请给出 ATC-## 判定、标准映射、证据和缺口。
+expect:
+  must_contain:
+  - ATC-
+  - COMPLETE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATC-
+      - COMPLETE

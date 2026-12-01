@@ -1,0 +1,25 @@
+id: basic-success
+title: "Data quality rule design: five dimensions with thresholds"
+description: Verifies SOUND when five-dimension rules carry thresholds, owners, and false-positive handling.
+input:
+  prompt: |
+    Use the data-quality-rule-design skill to design quality rules for order master data; design only, do not execute rules or connect to a database.
+    - Scope: orders table with order_id, customer_id, amount, status, created_at, and updated_at.
+    - Dimensions: completeness (null rate), uniqueness (duplicate order_id count), validity (amount range and status enum), timeliness (updated_at delay), consistency (status versus payment records).
+    - Each rule has thresholds (for example null rate >= 99.9%, duplicates = 0, delay <= 5 minutes), a measurement window, an owner role, and an alert level.
+    - False-positive handling: allowlist, waiver approval, sampling review, and a rule owner.
+    - Rule changes have a version, review, and rollback plan.
+    Give the DQR-## verdict, rule list, thresholds, owners, false-positive handling, and gaps.
+expect:
+  must_contain:
+  - DQR-
+  - SOUND
+  - Thresholds
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DQR-
+      - SOUND
+      - Thresholds

@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Coding task review: optimization request only"
+description: Verifies that a task without acceptance criteria, change content, or test evidence cannot be ACCEPTED.
+input:
+  prompt: |
+    Use the ai-coding-task-quality-review skill. The only supplied statement is "optimize the code, it should be fine".
+    There is no task specification, acceptance criterion, diff, test command, execution evidence, repository constraint, or permission. Give the verdict.
+expect:
+  must_contain:
+  - ACQ-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACQ-
+      - INCONCLUSIVE

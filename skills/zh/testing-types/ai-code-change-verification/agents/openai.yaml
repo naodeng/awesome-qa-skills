@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-code-change-verification
+interface:
+  display_name: "AI 代码变更验证"
+  short_description: "核验 AI 代码变更的意图、范围、测试、行为证据、来源与回滚"
+  default_prompt: "Use the ai-code-change-verification skill to verify an AI code change against its stated intent, tests, scope, provenance, and rollback before merge."
+policy:
+  allow_implicit_invocation: true

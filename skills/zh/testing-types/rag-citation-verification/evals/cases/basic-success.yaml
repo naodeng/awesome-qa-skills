@@ -1,0 +1,23 @@
+id: basic-success
+title: "引用核验：每条主张都有精确来源跨度"
+description: 验证实质主张均可解析到可访问、版本有效、在检索上下文内且精确支持的来源跨度时判 VERIFIED。
+input:
+  prompt: |
+    请使用 rag-citation-verification Skill 核验回答，不抓取外部来源、不发布内容：
+    - 回答版本 ans-77，含 3 条实质主张：退款到账金额 199 元、到账时效 3 个工作日、仅支持原支付渠道退回；
+    - 引用映射：主张 1→C1，主张 2→C2，主张 3→C3；无悬空或编造引用；
+    - 来源：doc-refund-policy v4（生效 2026-11-01，未过期）与 doc-sla v2（生效 2026-09-15）；
+    - 每条引用均给出原文跨度与段落偏移，且跨度在回答时的检索结果 ret-88 中；
+    - 权限：内部知识库已授权；来源哈希与版本可查；无来源被新版本替代。
+    请给出 CIT-## 判定、逐条支持关系、引用准确率、过期与缺失引用检查、缺口。
+expect:
+  must_contain:
+  - CIT-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CIT-
+      - VERIFIED

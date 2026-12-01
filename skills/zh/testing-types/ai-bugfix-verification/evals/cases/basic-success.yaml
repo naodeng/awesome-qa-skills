@@ -1,0 +1,24 @@
+id: basic-success
+title: "缺陷修复验证：RED 后 GREEN 且回归通过"
+description: "验证同一复现先失败后通过、回归通过且无掩盖时可判 VERIFIED。"
+input:
+  prompt: |
+    请使用 ai-bugfix-verification Skill 做静态验证，不执行修复、不改测试、不批准发布：
+    - 缺陷：结算服务在并发退款时重复入账；
+    - 复现：同一脚本在 base 上稳定失败，期望 1 条入账、实际 2 条，命令、退出码 1、断言、日志与堆栈完整；
+    - 修复版本：head 上同一脚本通过，退出码 0，日志完整；
+    - 回归：邻近模块与错误路径回归套件通过，退出码 0；
+    - 变更：diff 只涉及 settlement/service.py 与 settlement/ledger.py，根因是幂等键未加锁，diff 与根因一致；
+    - 无删除、跳过、放宽或恒真断言，无 mock 掩盖，修复前后环境与版本一致。
+    请给出 ABF-## 判定、RED/GREEN 证据、回归结果、根因对照与缺口。
+expect:
+  must_contain:
+  - ABF-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ABF-
+      - VERIFIED

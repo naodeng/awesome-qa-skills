@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-model-upgrade-validation
+interface:
+  display_name: "LLM 模型升级验证"
+  short_description: "用冻结数据与固定配置配对验证旧/新模型，判定分层退化、安全阻断、成本时延、回滚与审批"
+  default_prompt: "Use the llm-model-upgrade-validation skill to validate an old-to-new model upgrade with pinned paired evaluation, stratified regressions, safety blockers, cost and latency, rollback, and Human approval."
+policy:
+  allow_implicit_invocation: true

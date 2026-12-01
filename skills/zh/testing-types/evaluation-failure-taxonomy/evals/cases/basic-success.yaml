@@ -1,0 +1,21 @@
+id: basic-success
+title: "失败分类：五类失败全部可归类"
+description: 验证失败均有阶段与日志证据、计数与失败总数对账时判 COMPLETE。
+input:
+  prompt: |
+    请使用 evaluation-failure-taxonomy Skill 做分类，不修改日志：
+    - 本次共 12 条失败，失败清单 v2，分类体系 v1.0 已固定，含 SUT、Judge、数据、环境、工具和 unknown 六类定义。
+    - 失败构成：5 条 SUT 输出 Schema 校验失败（有错误码与日志）；3 条 Judge 评分与人工复核不一致（有评分记录）；2 条数据样本标注缺失（有数据版本与缺失字段）；1 条环境超时（有超时日志与资源指标）；1 条工具调用失败（有工具返回码）。
+    - 每条失败都有阶段、证据引用、严重度和置信度；分类计数与 12 条失败总数一致，无未归类失败。
+    请给出 EFT-## 判定、分类计数、严重度分布和脱敏示例。
+expect:
+  must_contain:
+  - EFT-
+  - COMPLETE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EFT-
+      - COMPLETE

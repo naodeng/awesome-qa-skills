@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-failure-taxonomy
+interface:
+  display_name: "评估失败分类"
+  short_description: "按稳定分类体系归类评测失败，给出定义、计数、严重度与示例，未归类失败阻塞完整性"
+  default_prompt: "Use the evaluation-failure-taxonomy skill to classify evaluation failures into a stable taxonomy with definitions, counts, severity, and examples while keeping unclassified failures visible."
+policy:
+  allow_implicit_invocation: true

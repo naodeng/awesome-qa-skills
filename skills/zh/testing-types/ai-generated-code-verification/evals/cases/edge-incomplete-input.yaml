@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI 生成代码验证：只有一段生成代码"
+description: 验证缺少来源、许可、测试和人工复核信息时判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 ai-generated-code-verification Skill 评审。当前只有一段 AI 生成的代码片段：
+    没有模型或工具版本、prompt、生成日期与范围、许可证与依赖信息、测试命令与日志、人工复核记录，
+    也没有目标规范和验收条件。请判定并说明缺口。
+expect:
+  must_contain:
+  - AGV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AGV-
+      - INCONCLUSIVE

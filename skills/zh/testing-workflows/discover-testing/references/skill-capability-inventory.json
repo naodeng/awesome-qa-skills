@@ -24,9 +24,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-excessive-agency-testing",
+      "category": "testing-types",
+      "capability": "Agent 过度自主测试",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-failure-recovery-testing",
       "category": "testing-types",
       "capability": "Agent 故障恢复测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-generated-pr-validation",
+      "category": "testing-types",
+      "capability": "Agent 生成 PR 验证",
       "availability": "UNKNOWN"
     },
     {
@@ -78,15 +90,33 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-scope-drift-review",
+      "category": "testing-types",
+      "capability": "Agent 范围漂移评审",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-side-effect-verification",
       "category": "testing-types",
       "capability": "Agent 副作用验证",
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-task-completion-verification",
+      "category": "testing-types",
+      "capability": "Agent 任务完成验证",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-task-success-evaluation",
       "category": "testing-types",
       "capability": "Agent 任务成功评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-output-trust-testing",
+      "category": "testing-types",
+      "capability": "Agent 工具输出信任测试",
       "availability": "UNKNOWN"
     },
     {
@@ -102,6 +132,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-untrusted-context-testing",
+      "category": "testing-types",
+      "capability": "Agent 不可信上下文测试",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-agent-testing",
       "category": "testing-types",
       "capability": "AI Agent 测试",
@@ -111,6 +147,30 @@
       "name": "ai-assisted-testing",
       "category": "testing-types",
       "capability": "AI 辅助测试（中文版）",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-bugfix-verification",
+      "category": "testing-types",
+      "capability": "AI 缺陷修复验证",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-code-change-verification",
+      "category": "testing-types",
+      "capability": "AI 代码变更验证",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-coding-task-quality-review",
+      "category": "testing-types",
+      "capability": "AI 编码任务质量评审",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-data-leakage-testing",
+      "category": "testing-types",
+      "capability": "AI 数据泄漏测试",
       "availability": "UNKNOWN"
     },
     {
@@ -126,15 +186,63 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-feedback-loop-design",
+      "category": "testing-types",
+      "capability": "AI 反馈闭环设计",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-generated-code-review",
       "category": "testing-types",
       "capability": "AI-Generated Code Review",
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-generated-code-verification",
+      "category": "testing-types",
+      "capability": "AI 生成代码验证",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-generated-test-review",
       "category": "testing-types",
       "capability": "AI 生成测试评审（中文版）",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-guardrail-evaluation",
+      "category": "testing-types",
+      "capability": "AI Guardrail 评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-human-oversight-validation",
+      "category": "testing-types",
+      "capability": "AI 人工监督验证",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-implementation-plan-review",
+      "category": "testing-types",
+      "capability": "AI 实施计划评审",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-production-monitoring-design",
+      "category": "testing-types",
+      "capability": "AI 生产监控设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-production-trace-analysis",
+      "category": "testing-types",
+      "capability": "AI 生产轨迹分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-quality-drift-detection",
+      "category": "testing-types",
+      "capability": "AI 质量漂移检测",
       "availability": "UNKNOWN"
     },
     {
@@ -147,6 +255,12 @@
       "name": "ai-test-failure-triage",
       "category": "testing-types",
       "capability": "测试失败分诊",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-generation-strategy",
+      "category": "testing-types",
+      "capability": "AI 测试生成策略",
       "availability": "UNKNOWN"
     },
     {
@@ -294,9 +408,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "business-state-consistency-testing",
+      "category": "testing-types",
+      "capability": "业务状态一致性测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "business-workflow-testing",
+      "category": "testing-types",
+      "capability": "业务工作流测试",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "capacity-planning-analysis",
       "category": "testing-types",
       "capability": "容量规划分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "cdc-consistency-testing",
+      "category": "testing-types",
+      "capability": "CDC 一致性测试",
       "availability": "UNKNOWN"
     },
     {
@@ -342,15 +474,57 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "contract-drift-analysis",
+      "category": "testing-types",
+      "capability": "契约漂移分析",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "cross-browser-testing",
       "category": "testing-types",
       "capability": "跨浏览器测试",
       "availability": "UNKNOWN"
     },
     {
+      "name": "cross-model-evaluation",
+      "category": "testing-types",
+      "capability": "跨模型评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "cross-system-e2e-testing",
+      "category": "testing-types",
+      "capability": "跨系统端到端测试",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "daily-testing-workflow",
       "category": "testing-workflows",
       "capability": "日常测试工作流程（中文版）",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-migration-validation",
+      "category": "testing-types",
+      "capability": "数据迁移验证",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-pipeline-testing",
+      "category": "testing-types",
+      "capability": "数据管道测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-quality-rule-design",
+      "category": "testing-types",
+      "capability": "数据质量规则设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-reconciliation-testing",
+      "category": "testing-types",
+      "capability": "数据对账测试",
       "availability": "UNKNOWN"
     },
     {
@@ -387,6 +561,12 @@
       "name": "distributed-trace-analysis",
       "category": "testing-types",
       "capability": "分布式 Trace 分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "distributed-transaction-testing",
+      "category": "testing-types",
+      "capability": "分布式事务测试",
       "availability": "UNKNOWN"
     },
     {
@@ -432,6 +612,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-failure-taxonomy",
+      "category": "testing-types",
+      "capability": "评估失败分类",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-gate-design",
+      "category": "testing-types",
+      "capability": "评估门禁设计",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "evaluation-harness-design",
       "category": "testing-types",
       "capability": "评估 Harness 设计",
@@ -441,6 +633,24 @@
       "name": "evaluation-metric-design",
       "category": "testing-types",
       "capability": "评估指标设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-regression-analysis",
+      "category": "testing-types",
+      "capability": "评估回归分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-reproducibility-review",
+      "category": "testing-types",
+      "capability": "评估可复现性评审",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-result-variance-analysis",
+      "category": "testing-types",
+      "capability": "评估结果方差分析",
       "availability": "UNKNOWN"
     },
     {
@@ -498,6 +708,18 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "llm-faithfulness-evaluation",
+      "category": "testing-types",
+      "capability": "LLM 忠实性评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-groundedness-evaluation",
+      "category": "testing-types",
+      "capability": "LLM 有据性评估",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-hallucination-testing",
       "category": "testing-types",
       "capability": "LLM 幻觉测试",
@@ -525,6 +747,24 @@
       "name": "llm-judge-reliability-evaluation",
       "category": "testing-types",
       "capability": "LLM Judge 可靠性评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-long-context-evaluation",
+      "category": "testing-types",
+      "capability": "LLM 长上下文评估",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-model-upgrade-validation",
+      "category": "testing-types",
+      "capability": "LLM 模型升级验证",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-multi-turn-evaluation",
+      "category": "testing-types",
+      "capability": "LLM 多轮对话评估",
       "availability": "UNKNOWN"
     },
     {
@@ -762,6 +1002,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "quality-evidence-integrity-review",
+      "category": "testing-types",
+      "capability": "质量证据完整性评审",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "quality-gate-design",
       "category": "testing-types",
       "capability": "质量门禁设计",
@@ -789,6 +1035,24 @@
       "name": "quality-risk-analysis",
       "category": "testing-types",
       "capability": "质量风险分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-access-control-testing",
+      "category": "testing-types",
+      "capability": "RAG 访问控制测试",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-citation-verification",
+      "category": "testing-types",
+      "capability": "RAG 引用核验",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-end-to-end-evaluation",
+      "category": "testing-types",
+      "capability": "RAG 端到端评估",
       "availability": "UNKNOWN"
     },
     {
@@ -1080,6 +1344,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-evidence-traceability",
+      "category": "testing-types",
+      "capability": "测试证据可追踪性",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-execution-evidence-collection",
       "category": "testing-types",
       "capability": "测试执行证据采集",
@@ -1089,6 +1359,18 @@
       "name": "test-gap-analysis",
       "category": "testing-types",
       "capability": "测试缺口分析",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-generation-context-engineering",
+      "category": "testing-types",
+      "capability": "测试生成上下文工程",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-implementation-coupling-review",
+      "category": "testing-types",
+      "capability": "测试实现耦合评审",
       "availability": "UNKNOWN"
     },
     {
@@ -1107,6 +1389,12 @@
       "name": "test-oracle-design",
       "category": "testing-types",
       "capability": "测试 Oracle 设计",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-oracle-validation",
+      "category": "testing-types",
+      "capability": "测试 Oracle 验证",
       "availability": "UNKNOWN"
     },
     {

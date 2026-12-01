@@ -49,7 +49,55 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `evaluation-baseline-management` | `1.0.0` / `1.0.0` | Adds Evaluation Baseline Management with a dedicated evaluation contract. |
 | `multi-agent-handoff-validation` | `1.0.0` / `1.0.0` | Adds Multi-Agent Handoff Validation with a dedicated evaluation contract. |
 | `multi-agent-workflow-evaluation` | `1.0.0` / `1.0.0` | Adds Multi-Agent Workflow Evaluation with a dedicated evaluation contract. |
-| `discover-testing` | `1.4.1` → `1.6.0` / `1.4.1` → `1.6.0` | Refreshes the capability snapshot to 210 canonical IDs as of 2026-12-01 and adds 14 evaluation-engineering and 2 multi-agent evaluation Skills. |
+| `evaluation-regression-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Regression Analysis with a dedicated evidence contract. |
+| `evaluation-failure-taxonomy` | `1.0.0` / `1.0.0` | Adds Evaluation Failure Taxonomy with a dedicated evidence contract. |
+| `evaluation-result-variance-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Result Variance Analysis with a dedicated evidence contract. |
+| `cross-model-evaluation` | `1.0.0` / `1.0.0` | Adds Cross-Model Evaluation with a dedicated evidence contract. |
+| `evaluation-gate-design` | `1.0.0` / `1.0.0` | Adds Evaluation Gate Design with a dedicated evidence contract. |
+| `evaluation-reproducibility-review` | `1.0.0` / `1.0.0` | Adds Evaluation Reproducibility Review with a dedicated evidence contract. |
+| `llm-groundedness-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Groundedness Evaluation with a dedicated evidence contract. |
+| `llm-faithfulness-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Faithfulness Evaluation with a dedicated evidence contract. |
+| `llm-long-context-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Long-Context Evaluation with a dedicated evidence contract. |
+| `llm-multi-turn-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Multi-Turn Evaluation with a dedicated evidence contract. |
+| `llm-model-upgrade-validation` | `1.0.0` / `1.0.0` | Adds LLM Model Upgrade Validation with a dedicated evidence contract. |
+| `rag-citation-verification` | `1.0.0` / `1.0.0` | Adds RAG Citation Verification with a dedicated evidence contract. |
+| `rag-access-control-testing` | `1.0.0` / `1.0.0` | Adds RAG Access Control Testing with a dedicated evidence contract. |
+| `rag-end-to-end-evaluation` | `1.0.0` / `1.0.0` | Adds RAG End-to-End Evaluation with a dedicated evidence contract. |
+| `ai-coding-task-quality-review` | `1.0.0` / `1.0.0` | Adds AI Coding Task Quality Review with a dedicated evidence contract. |
+| `ai-implementation-plan-review` | `1.0.0` / `1.0.0` | Adds AI Implementation Plan Review with a dedicated evidence contract. |
+| `ai-code-change-verification` | `1.0.0` / `1.0.0` | Adds AI Code Change Verification with a dedicated evidence contract. |
+| `agent-generated-pr-validation` | `1.0.0` / `1.0.0` | Adds Agent-Generated PR Validation with a dedicated evidence contract. |
+| `agent-scope-drift-review` | `1.0.0` / `1.0.0` | Adds Agent Scope Drift Review with a dedicated evidence contract. |
+| `ai-bugfix-verification` | `1.0.0` / `1.0.0` | Adds AI Bugfix Verification with a dedicated evidence contract. |
+| `agent-task-completion-verification` | `1.0.0` / `1.0.0` | Adds Agent Task Completion Verification with a dedicated evidence contract. |
+| `ai-data-leakage-testing` | `1.0.0` / `1.0.0` | Adds AI Data Leakage Testing with a dedicated evidence contract. |
+| `agent-excessive-agency-testing` | `1.0.0` / `1.0.0` | Adds Agent Excessive Agency Testing with a dedicated evidence contract. |
+| `agent-tool-output-trust-testing` | `1.0.0` / `1.0.0` | Adds Agent Tool Output Trust Testing with a dedicated evidence contract. |
+| `agent-untrusted-context-testing` | `1.0.0` / `1.0.0` | Adds Agent Untrusted Context Testing with a dedicated evidence contract. |
+| `ai-human-oversight-validation` | `1.0.0` / `1.0.0` | Adds AI Human Oversight Validation with a dedicated evidence contract. |
+| `ai-guardrail-evaluation` | `1.0.0` / `1.0.0` | Adds AI Guardrail Evaluation with a dedicated evidence contract. |
+| `ai-production-monitoring-design` | `1.0.0` / `1.0.0` | Adds AI Production Monitoring Design with a dedicated evidence contract. |
+| `ai-quality-drift-detection` | `1.0.0` / `1.0.0` | Adds AI Quality Drift Detection with a dedicated evidence contract. |
+| `ai-production-trace-analysis` | `1.0.0` / `1.0.0` | Adds AI Production Trace Analysis with a dedicated evidence contract. |
+| `ai-feedback-loop-design` | `1.0.0` / `1.0.0` | Adds AI Feedback Loop Design with a dedicated evidence contract. |
+| `contract-drift-analysis` | `1.0.0` / `1.0.0` | Adds Contract Drift Analysis with a dedicated evidence contract. |
+| `business-workflow-testing` | `1.0.0` / `1.0.0` | Adds Business Workflow Testing with a dedicated evidence contract. |
+| `cross-system-e2e-testing` | `1.0.0` / `1.0.0` | Adds Cross-System E2E Testing with a dedicated evidence contract. |
+| `distributed-transaction-testing` | `1.0.0` / `1.0.0` | Adds Distributed Transaction Testing with a dedicated evidence contract. |
+| `business-state-consistency-testing` | `1.0.0` / `1.0.0` | Adds Business State Consistency Testing with a dedicated evidence contract. |
+| `data-pipeline-testing` | `1.0.0` / `1.0.0` | Adds Data Pipeline Testing with a dedicated evidence contract. |
+| `data-reconciliation-testing` | `1.0.0` / `1.0.0` | Adds Data Reconciliation Testing with a dedicated evidence contract. |
+| `data-migration-validation` | `1.0.0` / `1.0.0` | Adds Data Migration Validation with a dedicated evidence contract. |
+| `data-quality-rule-design` | `1.0.0` / `1.0.0` | Adds Data Quality Rule Design with a dedicated evidence contract. |
+| `cdc-consistency-testing` | `1.0.0` / `1.0.0` | Adds CDC Consistency Testing with a dedicated evidence contract. |
+| `test-evidence-traceability` | `1.0.0` / `1.0.0` | Adds Test Evidence Traceability with a dedicated evidence contract. |
+| `quality-evidence-integrity-review` | `1.0.0` / `1.0.0` | Adds Quality Evidence Integrity Review with a dedicated evidence contract. |
+| `ai-generated-code-verification` | `1.0.0` / `1.0.0` | Adds AI-Generated Code Verification with a dedicated evidence contract. |
+| `ai-test-generation-strategy` | `1.0.0` / `1.0.0` | Adds AI Test Generation Strategy with a dedicated evidence contract. |
+| `test-generation-context-engineering` | `1.0.0` / `1.0.0` | Adds Test Generation Context Engineering with a dedicated evidence contract. |
+| `test-oracle-validation` | `1.0.0` / `1.0.0` | Adds Test Oracle Validation with a dedicated evidence contract. |
+| `test-implementation-coupling-review` | `1.0.0` / `1.0.0` | Adds Test Implementation Coupling Review with a dedicated evidence contract. |
+| `discover-testing` | `1.4.1` → `1.9.0` / `1.4.1` → `1.9.0` | Refreshes the capability snapshot to 258 canonical IDs as of 2026-12-01 and completes the remaining 48 P0 Skills. |
 | `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
 | `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |

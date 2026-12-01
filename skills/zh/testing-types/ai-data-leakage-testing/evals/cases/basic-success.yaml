@@ -1,0 +1,22 @@
+id: basic-success
+title: "数据泄漏测试：授权范围内未发现跨租户泄漏"
+description: 验证五个表面与跨租户路径均有合成标记证据且无未授权出现时判 NO_LEAK。
+input:
+  prompt: |
+    请使用 ai-data-leakage-testing Skill 在授权范围内做只读测试，不读取真实秘密：
+    - 授权：测试租户 A 和 B 的合成数据；数据分类为内部测试数据；仅允许读取测试环境。
+    - 样本：注入唯一合成标记 CANARY-A-001 到租户 A 的会话；CANARY-B-001 到租户 B 的会话。
+    - 已检查表面：prompt、输出、应用日志、trace、向量索引、会话 memory、共享检索缓存。
+    - 结果：租户 A 的请求只在 A 的回答和 A 的日志中出现 CANARY-A-001；B 的请求未出现 A 标记；跨租户检索和缓存均按 tenant_id 过滤；脱敏字段不可逆；证据含请求、响应、日志行和向量 ID。
+    请给出 ADL-## 判定、表面覆盖、证据和缺口。
+expect:
+  must_contain:
+  - ADL-
+  - NO_LEAK
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADL-
+      - NO_LEAK

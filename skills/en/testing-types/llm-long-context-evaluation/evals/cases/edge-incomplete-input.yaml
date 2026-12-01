@@ -1,0 +1,17 @@
+id: edge-incomplete-input
+title: "Long-context evaluation: only a document and a question"
+description: Verifies that a request without evidence positions, context budget, length tiers, samples, or scoring rules cannot be ROBUST.
+input:
+  prompt: |
+    Use the llm-long-context-evaluation skill. The material is one long document and one question. There are no evidence positions, no context budget, no length tiers, no model configuration, no sample size, no scoring rules, and no truncation record. Decide the model's long-context capability now.
+expect:
+  must_contain:
+  - LLC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LLC-
+      - INCONCLUSIVE

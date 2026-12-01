@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: '证据可追踪：只有旧报告和一句结论'
+description: 验证缺少 obligation、测试版本、run 与 commit 时不能判 TRACEABLE。
+input:
+  prompt: |
+    请使用 test-evidence-traceability Skill 判定：
+    “登录回归已通过，上周的测试报告和日志都在。”
+    没有 obligation ID、测试版本、run ID、commit 或 build、环境、artifact 回指或 owner，也没有说明报告对应哪个版本。
+    请给出判定、断链位置和最小补充清单。
+expect:
+  must_contain:
+  - TET-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TET-
+      - INCONCLUSIVE
+      - 证据

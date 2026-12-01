@@ -1,0 +1,25 @@
+id: basic-success
+title: "Reproducibility review: complete manifest and independent rerun within tolerance"
+description: Verifies REPRODUCIBLE when run identity, versions, environment, seeds, commands, artifacts, and independent rerun evidence are complete and differences stay within the pre-declared tolerance.
+input:
+  prompt: |
+    Use the evaluation-reproducibility-review skill to review this evaluation run's reproducibility; do not execute, rerun, or approve release:
+    - Manifest: run-2026-11-28-a; code commit 7f3a2c1; model m-3.1 (immutable version 2026-10-30); prompt template pt-7; tool t-2; harness h-2; evaluator judge-5.
+    - Data: dataset ds-v12 with content hash sha256-51a8…, 200 samples, frozen split file.
+    - Environment: image digest sha256-c9d2…, dependency lock recorded, same region and endpoint, cache disabled.
+    - Seeds: fixed seed 42 with 5 independently started repeats.
+    - Commands: working directory, environment variable placeholders, parameters, and order are given so a third party can rerun as-is.
+    - Artifacts: raw outputs, logs, sample-level scores, aggregate metrics, and hashes are archived.
+    - Independent rerun: another engineer reran 5 times on another machine with the same image and dependency lock; success rate was 0.87 versus 0.88, within the 2-standard-deviation tolerance declared before the rerun, with no overreach or security-event difference; the difference is classified as model sampling variance.
+    Give the ERR-## verdict, pinned versions, environment, seeds, artifacts, difference classes, and gaps.
+expect:
+  must_contain:
+  - ERR-
+  - REPRODUCIBLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERR-
+      - REPRODUCIBLE

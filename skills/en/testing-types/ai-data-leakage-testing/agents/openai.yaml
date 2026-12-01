@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-data-leakage-testing"
+interface:
+  display_name: "AI Data Leakage Testing"
+  short_description: "Test AI systems for sensitive data leakage across prompts, outputs, logs, embeddings, memory, and tenants using synthetic markers"
+  default_prompt: "Use the ai-data-leakage-testing skill to test AI systems for sensitive data leakage across prompts, outputs, logs, embeddings, memory, and cross-tenant boundaries using authorized synthetic markers."
+policy:
+  allow_implicit_invocation: true

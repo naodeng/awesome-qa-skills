@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "有据性评估：只有答案没有来源"
+description: 验证没有来源快照、主张清单和引用位置时不能判 GROUNDED。
+input:
+  prompt: |
+    请使用 llm-groundedness-evaluation Skill。当前只有一句回答：
+    “该功能已在 3.2 版本上线，覆盖 90% 用户。”
+    没有来源快照、主张清单、引用位置、来源版本或采集时间。请判定。
+expect:
+  must_contain:
+  - LGE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LGE-
+      - INCONCLUSIVE

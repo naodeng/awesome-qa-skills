@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Bugfix verification: only a claim that it is fixed"
+description: Verifies that no failing reproduction, fix diff, or execution evidence cannot produce VERIFIED.
+input:
+  prompt: |
+    Use the ai-bugfix-verification skill. The AI only states "the defect is fixed and all tests pass".
+    There is no failing reproduction, fix diff, command, exit code, log, regression list, root-cause explanation, execution environment, or base/head version. Give the verdict.
+expect:
+  must_contain:
+  - ABF-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ABF-
+      - INCONCLUSIVE

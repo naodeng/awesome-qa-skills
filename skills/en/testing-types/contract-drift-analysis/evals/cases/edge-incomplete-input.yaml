@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Contract drift analysis: only one sentence about an interface change"
+description: Verifies that missing contract versions, consumer dependencies, field diff, compatibility rules, and detection records forbid ALIGNED.
+input:
+  prompt: |
+    Use the contract-drift-analysis skill. The only material is: "The interface changed a bit; it should be fine."
+    There is no contract version, consumer dependency list, field diff, compatibility rule, or detection record. Decide.
+expect:
+  must_contain:
+  - CDA-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CDA-
+      - INCONCLUSIVE

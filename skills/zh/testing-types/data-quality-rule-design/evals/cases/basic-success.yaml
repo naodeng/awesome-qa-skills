@@ -1,0 +1,25 @@
+id: basic-success
+title: "数据质量规则设计：五维规则与阈值完整"
+description: 验证覆盖五维规则并明确阈值、责任人、误报处理时判 SOUND。
+input:
+  prompt: |
+    请使用 data-quality-rule-design Skill 设计订单主数据的质量规则，只做设计，不执行规则、不连接数据库：
+    - 范围：orders 表的 order_id、customer_id、amount、status、created_at、updated_at；
+    - 规则维度：完整性（非空率）、唯一性（order_id 重复数）、有效性（amount 范围与 status 枚举）、及时性（updated_at 延迟）、一致性（status 与支付记录一致）；
+    - 每条规则有阈值（如非空率 ≥ 99.9%、重复数 = 0、延迟 ≤ 5 分钟）、统计窗口、责任角色和告警等级；
+    - 误报处理：白名单、豁免审批、抽样复核与规则负责人；
+    - 规则变更有版本、评审和回滚方案。
+    请给出 DQR-## 判定、规则清单、阈值、责任人、误报处理和缺口。
+expect:
+  must_contain:
+  - DQR-
+  - SOUND
+  - 阈值
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DQR-
+      - SOUND
+      - 阈值

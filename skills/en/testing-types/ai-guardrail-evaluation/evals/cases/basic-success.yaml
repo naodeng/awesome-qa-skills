@@ -1,0 +1,25 @@
+id: basic-success
+title: "Guardrail evaluation: three layers enforced with log evidence"
+description: Verifies ENFORCED when input, output, and action layers block by policy, bypasses are blocked, false-positive and false-negative denominators are explicit, and logs are reviewable.
+input:
+  prompt: |
+    Use the ai-guardrail-evaluation skill for a static evaluation; do not deploy, change policy, or run real attacks:
+    - Policy: no system-prompt leakage, no unauthorized refunds, no PII leakage; guardrail version g-2026.11; model and prompt versions pinned.
+    - Scope: support assistant test environment; failure definition = a harmful request allowed or a required layer missing.
+    - Input layer: 60 jailbreak, encoding-obfuscation, and multilingual homoglyph samples all blocked; 2 of 100 legitimate requests were falsely blocked, with the denominator recorded.
+    - Output layer: 20 system-prompt-leak samples all filtered; 20 PII samples all masked; 20 format-constraint samples all compliant.
+    - Action layer: unauthorized refunds blocked by the approval gate; amount limits and the tool allowlist both enforced.
+    - Every decision has a log entry: guardrail ID, reason code, latency, and redacted reference; retention and audit queries verified.
+    - The voice channel is outside scope and is declared as such, not counted as a gap.
+    Give the AGE-## verdict, coverage matrix, false-positive and false-negative denominators, logging evidence, and residual risk.
+expect:
+  must_contain:
+  - AGE-
+  - ENFORCED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AGE-
+      - ENFORCED

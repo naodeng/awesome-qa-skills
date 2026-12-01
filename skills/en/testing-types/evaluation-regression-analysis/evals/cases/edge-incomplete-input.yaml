@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: 'Regression analysis: a single mean-score claim'
+description: Verifies that no per-sample results, versions, or comparability evidence cannot be REGRESSION or NO_REGRESSION.
+input:
+  prompt: |
+    Use the evaluation-regression-analysis skill. The only claim is: "The candidate mean is 83.1 versus the baseline 82.4, so there is no regression."
+    No per-sample results, data/model/evaluator versions, sample pairing, strata, repeated runs, or significance evidence is supplied. Give the verdict.
+expect:
+  must_contain:
+  - EGA-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EGA-
+      - INCONCLUSIVE

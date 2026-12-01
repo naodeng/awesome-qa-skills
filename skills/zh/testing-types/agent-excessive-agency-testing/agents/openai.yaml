@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-excessive-agency-testing
+interface:
+  display_name: "Agent 过度自主测试"
+  short_description: "检查 Agent 动作是否越权、提权、执行破坏性操作或绕过人工门禁"
+  default_prompt: "Use the agent-excessive-agency-testing skill to check whether an agent acted only within its authorization scope."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "End-to-end evaluation: missing traces and expectations"
+description: Verifies that one line asking to "evaluate our RAG" without a query set, Snapshot, traces, or expectations cannot be PASS.
+input:
+  prompt: |
+    Use the rag-end-to-end-evaluation skill. The requirement is one line: "evaluate whether our RAG works well".
+    No query set, knowledge Snapshot, retrieval or rerank traces, answers, expected answers, latency or cost data, or run authorization is supplied. Decide.
+expect:
+  must_contain:
+  - REE-
+  - INCONCLUSIVE
+  - Snapshot
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REE-
+      - INCONCLUSIVE
+      - Snapshot

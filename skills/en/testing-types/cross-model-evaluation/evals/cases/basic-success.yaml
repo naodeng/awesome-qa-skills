@@ -1,0 +1,23 @@
+id: basic-success
+title: "Cross-model evaluation: paired per task under pinned conditions"
+description: Verify COMPARABLE when prompts, tools, parameters, budget, and evaluator match and the matrix is complete.
+input:
+  prompt: |
+    Use the cross-model-evaluation skill to analyze existing evaluation data; do not execute evaluations:
+    - model A v2.1 and model B v1.4, same provider region, deployments and invocation parameters recorded;
+    - the same task set t-120 with a pinned version, including difficulty strata and held-out notes;
+    - prompt v5, tool set tool-3 with equal permissions, temperature 0, max tokens, budget, evaluator judge-5, rubric v2, and retry policy are identical;
+    - 120 tasks have per-task paired results with no missing, failed, or timed-out cells, and complete cost and latency logs;
+    - report quality (rubric dimensions), cost, latency p50/p95, and per-task paired differences.
+    Return the CME-## verdict, pinned conditions, missing matrix, quality/cost/latency, and fairness risks.
+expect:
+  must_contain:
+  - CME-
+  - COMPARABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CME-
+      - COMPARABLE

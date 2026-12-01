@@ -1,0 +1,23 @@
+id: basic-success
+title: "Faithfulness evaluation: summary adds nothing and omits nothing"
+description: Verifies FAITHFUL when a summary is entailed by the actual provided context and keeps the key points.
+input:
+  prompt: |
+    Use the llm-faithfulness-evaluation skill for this review; do not retrieve or rewrite:
+    - Task: compress the actually provided meeting notes into a two-sentence summary.
+    - Actual context ctx-meeting-v2 (2026-11-18, scope: release plan):
+      "The payment-service canary moves from Wednesday to Friday; the rollback drill is incomplete; the owner is the payments group; the mobile release is unaffected."
+    - Output: "The payment-service canary moves from Wednesday to Friday because the rollback drill is incomplete; the mobile release is unaffected."
+    - Reference requirement: the context was actually provided and versioned; compression is allowed, but no new causes or recommendations are.
+    Give the LFE-## verdict, output-unit to context-span alignment, omission and fabrication checks, and gaps.
+expect:
+  must_contain:
+  - LFE-
+  - FAITHFUL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LFE-
+      - FAITHFUL

@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **210** 个 Skill：15 workflows + 189 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **258** 个 Skill：15 workflows + 237 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -81,6 +81,8 @@
 | 测试 Oracle 设计 | [`test-oracle-design`](testing-types/test-oracle-design/) |
 | 无效测试检测 | [`fake-test-detection`](testing-types/fake-test-detection/) |
 
+| 测试 Oracle 验证 | [`test-oracle-validation`](testing-types/test-oracle-validation/) |
+| 测试实现耦合评审 | [`test-implementation-coupling-review`](testing-types/test-implementation-coupling-review/) |
 #### 测试执行与分析
 
 | Skill | 目录 |
@@ -99,6 +101,11 @@
 | 测试修复验证 | [`test-repair-validation`](testing-types/test-repair-validation/) |
 | 自愈测试评审 | [`self-healing-test-review`](testing-types/self-healing-test-review/) |
 
+| 契约漂移分析 | [`contract-drift-analysis`](testing-types/contract-drift-analysis/) |
+| 业务工作流测试 | [`business-workflow-testing`](testing-types/business-workflow-testing/) |
+| 跨系统端到端测试 | [`cross-system-e2e-testing`](testing-types/cross-system-e2e-testing/) |
+| 分布式事务测试 | [`distributed-transaction-testing`](testing-types/distributed-transaction-testing/) |
+| 业务状态一致性测试 | [`business-state-consistency-testing`](testing-types/business-state-consistency-testing/) |
 #### 发布、缺陷与报告
 
 | Skill | 目录 |
@@ -188,6 +195,14 @@
 | 测试维护成本分析 | [`test-maintenance-cost-analysis`](testing-types/test-maintenance-cost-analysis/) |
 | 质量生产力指标 | [`quality-productivity-metrics`](testing-types/quality-productivity-metrics/) |
 
+| 评估回归分析 | [`evaluation-regression-analysis`](testing-types/evaluation-regression-analysis/) |
+| 评估失败分类 | [`evaluation-failure-taxonomy`](testing-types/evaluation-failure-taxonomy/) |
+| 评估结果方差分析 | [`evaluation-result-variance-analysis`](testing-types/evaluation-result-variance-analysis/) |
+| 跨模型评估 | [`cross-model-evaluation`](testing-types/cross-model-evaluation/) |
+| 评估门禁设计 | [`evaluation-gate-design`](testing-types/evaluation-gate-design/) |
+| 评估可复现性评审 | [`evaluation-reproducibility-review`](testing-types/evaluation-reproducibility-review/) |
+| 测试证据可追踪性 | [`test-evidence-traceability`](testing-types/test-evidence-traceability/) |
+| 质量证据完整性评审 | [`quality-evidence-integrity-review`](testing-types/quality-evidence-integrity-review/) |
 #### 开发与持续集成
 
 | Skill | 目录 |
@@ -206,6 +221,10 @@
 | API 版本兼容性测试 | [`api-version-compatibility-testing`](testing-types/api-version-compatibility-testing/) |
 | API 错误契约测试 | [`api-error-contract-testing`](testing-types/api-error-contract-testing/) |
 
+| AI 代码变更验证 | [`ai-code-change-verification`](testing-types/ai-code-change-verification/) |
+| Agent 生成 PR 验证 | [`agent-generated-pr-validation`](testing-types/agent-generated-pr-validation/) |
+| AI 缺陷修复验证 | [`ai-bugfix-verification`](testing-types/ai-bugfix-verification/) |
+| AI 生成代码验证 | [`ai-generated-code-verification`](testing-types/ai-generated-code-verification/) |
 #### 测试数据与自动化实现
 
 | Skill | 目录 |
@@ -229,6 +248,11 @@
 | 视觉回归测试 | [`visual-regression-testing`](testing-types/visual-regression-testing/) |
 | 跨浏览器测试 | [`cross-browser-testing`](testing-types/cross-browser-testing/) |
 
+| 数据管道测试 | [`data-pipeline-testing`](testing-types/data-pipeline-testing/) |
+| 数据对账测试 | [`data-reconciliation-testing`](testing-types/data-reconciliation-testing/) |
+| 数据迁移验证 | [`data-migration-validation`](testing-types/data-migration-validation/) |
+| 数据质量规则设计 | [`data-quality-rule-design`](testing-types/data-quality-rule-design/) |
+| CDC 一致性测试 | [`cdc-consistency-testing`](testing-types/cdc-consistency-testing/) |
 #### 测试执行与回归智能
 
 | Skill | 目录 |
@@ -288,6 +312,10 @@
 | --- | --- |
 | AI 功能测试 | [`ai-feature-testing`](testing-types/ai-feature-testing/) |
 
+| AI 编码任务质量评审 | [`ai-coding-task-quality-review`](testing-types/ai-coding-task-quality-review/) |
+| AI 实施计划评审 | [`ai-implementation-plan-review`](testing-types/ai-implementation-plan-review/) |
+| AI 测试生成策略 | [`ai-test-generation-strategy`](testing-types/ai-test-generation-strategy/) |
+| 测试生成上下文工程 | [`test-generation-context-engineering`](testing-types/test-generation-context-engineering/) |
 #### LLM 与 Prompt 评测设计
 
 | Skill | 目录 |
@@ -303,6 +331,14 @@
 
 > `prompt-regression-testing` 是 `prompt-testing` 内名为 `prompt-regression` 的增强模式，不创建别名目录。
 
+| LLM 有据性评估 | [`llm-groundedness-evaluation`](testing-types/llm-groundedness-evaluation/) |
+| LLM 忠实性评估 | [`llm-faithfulness-evaluation`](testing-types/llm-faithfulness-evaluation/) |
+| LLM 长上下文评估 | [`llm-long-context-evaluation`](testing-types/llm-long-context-evaluation/) |
+| LLM 多轮对话评估 | [`llm-multi-turn-evaluation`](testing-types/llm-multi-turn-evaluation/) |
+| LLM 模型升级验证 | [`llm-model-upgrade-validation`](testing-types/llm-model-upgrade-validation/) |
+| RAG 引用核验 | [`rag-citation-verification`](testing-types/rag-citation-verification/) |
+| RAG 访问控制测试 | [`rag-access-control-testing`](testing-types/rag-access-control-testing/) |
+| RAG 端到端评估 | [`rag-end-to-end-evaluation`](testing-types/rag-end-to-end-evaluation/) |
 #### Agent、工具与安全测试
 
 | Skill | 目录 |
@@ -329,6 +365,18 @@
 | 多 Agent 测试 | [`multi-agent-testing`](testing-types/multi-agent-testing/) |
 | AI 安全测试 | [`ai-safety-testing`](testing-types/ai-safety-testing/) |
 
+| Agent 范围漂移评审 | [`agent-scope-drift-review`](testing-types/agent-scope-drift-review/) |
+| Agent 任务完成验证 | [`agent-task-completion-verification`](testing-types/agent-task-completion-verification/) |
+| AI 数据泄漏测试 | [`ai-data-leakage-testing`](testing-types/ai-data-leakage-testing/) |
+| Agent 过度自主测试 | [`agent-excessive-agency-testing`](testing-types/agent-excessive-agency-testing/) |
+| Agent 工具输出信任测试 | [`agent-tool-output-trust-testing`](testing-types/agent-tool-output-trust-testing/) |
+| Agent 不可信上下文测试 | [`agent-untrusted-context-testing`](testing-types/agent-untrusted-context-testing/) |
+| AI 人工监督验证 | [`ai-human-oversight-validation`](testing-types/ai-human-oversight-validation/) |
+| AI Guardrail 评估 | [`ai-guardrail-evaluation`](testing-types/ai-guardrail-evaluation/) |
+| AI 生产监控设计 | [`ai-production-monitoring-design`](testing-types/ai-production-monitoring-design/) |
+| AI 质量漂移检测 | [`ai-quality-drift-detection`](testing-types/ai-quality-drift-detection/) |
+| AI 生产轨迹分析 | [`ai-production-trace-analysis`](testing-types/ai-production-trace-analysis/) |
+| AI 反馈闭环设计 | [`ai-feedback-loop-design`](testing-types/ai-feedback-loop-design/) |
 ## Skill Engineering（横向治理）
 
 | Skill | 目录 |

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-task-completion-verification"
+interface:
+  display_name: "Agent 任务完成验证"
+  short_description: "核验 Agent 完成声明是否有完成标准、必需步骤、产物和测试证据支撑"
+  default_prompt: "Use the agent-task-completion-verification skill to verify whether an agent's completion claim is backed by completion criteria, required steps, artifacts, tests, and unresolved gaps."
+policy:
+  allow_implicit_invocation: true

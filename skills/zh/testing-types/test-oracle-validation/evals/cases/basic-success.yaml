@@ -1,0 +1,24 @@
+id: basic-success
+title: "Oracle 验证：权威来源与判别证据"
+description: 验证由权威不变量推导、期望值独立、且有变异与负例证据的 Oracle 判 VALID。
+input:
+  prompt: |
+    请使用 test-oracle-validation Skill 做只读验证，不执行测试、不改代码：
+    - Oracle：退款成功后账户余额应等于退款前余额加上退款金额；
+    - 权威来源：需求 v4.2 第 3.1 条与账户不变量（余额 = 期初 + 入账 - 出账），2026-11-20 冻结；
+    - 独立性：期望值由测试用手工账本另算，未调用被测退款函数或其内部辅助函数；
+    - 判别证据：退款金额取负、漏记入账两个变异版本均使 Oracle 失败；正确实现下通过；
+    - 覆盖：成功退款、重复退款拒绝且余额不变、金额边界 0.01 与上限，全部通过；
+    - 范围：本次只验证单币种退款 Oracle，跨币种退款不在本次范围。
+    请给出 TOV-## 判定、来源映射、独立性、判别证据、假通过风险、覆盖和缺口。
+expect:
+  must_contain:
+  - TOV-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TOV-
+      - VALID

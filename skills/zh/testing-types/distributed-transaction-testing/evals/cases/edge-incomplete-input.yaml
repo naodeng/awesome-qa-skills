@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "分布式事务测试：只有一句订单没成"
+description: 验证没有事务边界、补偿规则、参与方状态和证据时不能判 PASS。
+input:
+  prompt: |
+    请使用 distributed-transaction-testing Skill。当前只有一句：“用户下单没成功，查一下是不是分布式事务的问题。”
+    没有事务边界、参与方清单、提交点、补偿规则、重试与幂等策略、环境、事务 ID、消息或 outbox 记录、补偿日志或对照样本。请判定。
+expect:
+  must_contain:
+  - DTX-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DTX-
+      - INCONCLUSIVE

@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Implementation plan review: a single-sentence plan"
+description: Verifies that a plan without steps, dependencies, rollback, or verification cannot be SOUND.
+input:
+  prompt: |
+    Use the ai-implementation-plan-review skill. The only supplied plan is "refactor the payment module".
+    There are no steps, dependencies, architecture constraints, test constraints, permissions, rollback, verification, or acceptance criteria. Give the verdict.
+expect:
+  must_contain:
+  - AIP-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIP-
+      - INCONCLUSIVE

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-gate-design
+interface:
+  display_name: "评估门禁设计"
+  short_description: "设计风险分层、阈值来源、硬阻断与软阈值、豁免、证据要求、失败处理与人工审批"
+  default_prompt: "Use the evaluation-gate-design skill to design risk-tiered evaluation gates with traceable thresholds, blocking rules, waivers, evidence requirements, and human approval."
+policy:
+  allow_implicit_invocation: true
