@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-edge-case-discovery
+interface:
+  display_name: "Evaluation Edge Case Discovery"
+  short_description: "Discover missing boundary, rare, ambiguous, and combination evaluation cases"
+  default_prompt: "Use the evaluation-edge-case-discovery skill to find missing boundary, rare, and ambiguous evaluation cases and return a coverage verdict."
+policy:
+  allow_implicit_invocation: true

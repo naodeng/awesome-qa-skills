@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-mock-effectiveness-analysis
+interface:
+  display_name: "测试 Mock 有效性分析"
+  short_description: "分析 Mock 保真度、契约漂移、过度 Mock 与失败可检测性"
+  default_prompt: "Use the test-mock-effectiveness-analysis skill to assess whether test doubles hide real failures and to judge mock fidelity and failure detection."
+policy:
+  allow_implicit_invocation: true

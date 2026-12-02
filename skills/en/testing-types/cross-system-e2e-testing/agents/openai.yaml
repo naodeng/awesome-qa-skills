@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: cross-system-e2e-testing
+interface:
+  display_name: "Cross-System E2E Testing"
+  short_description: "Verify multi-system hops across contracts, identity, data handoff, timing, compensation, and observability"
+  default_prompt: "Use the cross-system-e2e-testing skill to verify a multi-system end-to-end flow hop by hop across contracts, identity, data handoff, timing, compensation, and observability."
+policy:
+  allow_implicit_invocation: true

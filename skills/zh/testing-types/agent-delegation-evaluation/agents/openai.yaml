@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-delegation-evaluation
+interface:
+  display_name: "Agent 委派评估"
+  short_description: "评估委派的任务适配、授权、上下文、责任、子任务契约与结果验收"
+  default_prompt: "Use the agent-delegation-evaluation skill to assess whether a delegation is appropriate, scoped, and verifiable."
+policy:
+  allow_implicit_invocation: true

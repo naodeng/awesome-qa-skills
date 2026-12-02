@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-production-monitoring-design
+interface:
+  display_name: "AI Production Monitoring Design"
+  short_description: "Design quality, safety, drift, cost, and latency signals with thresholds, sampling, ownership, and rollback"
+  default_prompt: "Use the ai-production-monitoring-design skill to design production monitoring for an AI feature, including signals, thresholds, sampling, ownership, and rollback paths."
+policy:
+  allow_implicit_invocation: true

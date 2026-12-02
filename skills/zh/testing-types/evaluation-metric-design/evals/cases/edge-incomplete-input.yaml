@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "评估指标设计：只有一句需求"
+description: 验证缺少目标、标签类型、错误代价和样本定义时不能判 VALID，而是 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 evaluation-metric-design Skill。当前只有一句需求：“给 Agent 定一个成功率。”
+    没有目标、标签类型、错误代价、样本定义、执行状态或数据口径。请先给判定。
+expect:
+  must_contain:
+  - EVM-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVM-
+      - INCONCLUSIVE

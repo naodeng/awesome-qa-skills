@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **307** Skills: 15 workflows + 286 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -77,7 +77,18 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | Model-Based Testing | [`model-based-testing`](testing-types/model-based-testing/) |
 | Property-Based Testing | [`property-based-testing`](testing-types/property-based-testing/) |
 | Metamorphic Testing | [`metamorphic-testing`](testing-types/metamorphic-testing/) |
+| Test Obligation Extraction | [`test-obligation-extraction`](testing-types/test-obligation-extraction/) |
+| Test Oracle Design | [`test-oracle-design`](testing-types/test-oracle-design/) |
+| Fake Test Detection | [`fake-test-detection`](testing-types/fake-test-detection/) |
 
+| Test Oracle Validation | [`test-oracle-validation`](testing-types/test-oracle-validation/) |
+| Test Implementation Coupling Review | [`test-implementation-coupling-review`](testing-types/test-implementation-coupling-review/) |
+| Test Mock Effectiveness Analysis | [`test-mock-effectiveness-analysis`](testing-types/test-mock-effectiveness-analysis/) |
+| Test Data Representativeness Review | [`test-data-representativeness-review`](testing-types/test-data-representativeness-review/) |
+| Test Case Semantic Deduplication | [`test-case-semantic-deduplication`](testing-types/test-case-semantic-deduplication/) |
+| Test Boundary Coverage Review | [`test-boundary-coverage-review`](testing-types/test-boundary-coverage-review/) |
+| Test Negative Path Effectiveness | [`test-negative-path-effectiveness`](testing-types/test-negative-path-effectiveness/) |
+| Test Coverage Illusion Analysis | [`test-coverage-illusion-analysis`](testing-types/test-coverage-illusion-analysis/) |
 #### Test Execution and Analysis
 
 | Skill | Directory |
@@ -88,7 +99,19 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | Mobile Testing (English) | [`mobile-testing`](testing-types/mobile-testing/) |
 | Accessibility Testing (English) | [`accessibility-testing`](testing-types/accessibility-testing/) |
 | Security Testing (English) | [`security-testing`](testing-types/security-testing/) |
+| Test Execution Evidence Collection | [`test-execution-evidence-collection`](testing-types/test-execution-evidence-collection/) |
+| Test Result Provenance Review | [`test-result-provenance-review`](testing-types/test-result-provenance-review/) |
+| Test Evidence Integrity Review | [`test-evidence-integrity-review`](testing-types/test-evidence-integrity-review/) |
+| AI Test Failure Triage | [`ai-test-failure-triage`](testing-types/ai-test-failure-triage/) |
+| AI Test Repair | [`ai-test-repair`](testing-types/ai-test-repair/) |
+| Test Repair Validation | [`test-repair-validation`](testing-types/test-repair-validation/) |
+| Self-Healing Test Review | [`self-healing-test-review`](testing-types/self-healing-test-review/) |
 
+| Contract Drift Analysis | [`contract-drift-analysis`](testing-types/contract-drift-analysis/) |
+| Business Workflow Testing | [`business-workflow-testing`](testing-types/business-workflow-testing/) |
+| Cross-System E2E Testing | [`cross-system-e2e-testing`](testing-types/cross-system-e2e-testing/) |
+| Distributed Transaction Testing | [`distributed-transaction-testing`](testing-types/distributed-transaction-testing/) |
+| Business State Consistency Testing | [`business-state-consistency-testing`](testing-types/business-state-consistency-testing/) |
 #### Release, Defects, and Reporting
 
 | Skill | Directory |
@@ -156,6 +179,20 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | Quality Debt Analysis | [`quality-debt-analysis`](testing-types/quality-debt-analysis/) |
 | Quality Maturity Assessment | [`quality-maturity-assessment`](testing-types/quality-maturity-assessment/) |
 | Test Effectiveness Analysis | [`test-effectiveness-analysis`](testing-types/test-effectiveness-analysis/) |
+| Evaluation Strategy Design | [`evaluation-strategy-design`](testing-types/evaluation-strategy-design/) |
+| Evaluation Dataset Design | [`evaluation-dataset-design`](testing-types/evaluation-dataset-design/) |
+| Golden Dataset Construction | [`golden-dataset-construction`](testing-types/golden-dataset-construction/) |
+| Evaluation Rubric Design | [`evaluation-rubric-design`](testing-types/evaluation-rubric-design/) |
+| Evaluation Metric Design | [`evaluation-metric-design`](testing-types/evaluation-metric-design/) |
+| Evaluation Dataset Quality Review | [`evaluation-dataset-quality-review`](testing-types/evaluation-dataset-quality-review/) |
+| Evaluation Coverage Analysis | [`evaluation-coverage-analysis`](testing-types/evaluation-coverage-analysis/) |
+| Production Trace to Evaluation | [`production-trace-to-eval`](testing-types/production-trace-to-eval/) |
+| LLM Judge Design | [`llm-judge-design`](testing-types/llm-judge-design/) |
+| LLM Judge Calibration | [`llm-judge-calibration`](testing-types/llm-judge-calibration/) |
+| LLM Judge Bias Analysis | [`llm-judge-bias-analysis`](testing-types/llm-judge-bias-analysis/) |
+| LLM Judge Reliability Evaluation | [`llm-judge-reliability-evaluation`](testing-types/llm-judge-reliability-evaluation/) |
+| Evaluation Harness Design | [`evaluation-harness-design`](testing-types/evaluation-harness-design/) |
+| Evaluation Baseline Management | [`evaluation-baseline-management`](testing-types/evaluation-baseline-management/) |
 | Automation ROI Analysis | [`automation-roi-analysis`](testing-types/automation-roi-analysis/) |
 | Testing Bottleneck Analysis | [`testing-bottleneck-analysis`](testing-types/testing-bottleneck-analysis/) |
 | Quality Friction Analysis | [`quality-friction-analysis`](testing-types/quality-friction-analysis/) |
@@ -165,6 +202,26 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | Test Maintenance Cost Analysis | [`test-maintenance-cost-analysis`](testing-types/test-maintenance-cost-analysis/) |
 | Quality Productivity Metrics | [`quality-productivity-metrics`](testing-types/quality-productivity-metrics/) |
 
+| Evaluation Regression Analysis | [`evaluation-regression-analysis`](testing-types/evaluation-regression-analysis/) |
+| Evaluation Failure Taxonomy | [`evaluation-failure-taxonomy`](testing-types/evaluation-failure-taxonomy/) |
+| Evaluation Result Variance Analysis | [`evaluation-result-variance-analysis`](testing-types/evaluation-result-variance-analysis/) |
+| Cross-Model Evaluation | [`cross-model-evaluation`](testing-types/cross-model-evaluation/) |
+| Evaluation Gate Design | [`evaluation-gate-design`](testing-types/evaluation-gate-design/) |
+| Evaluation Reproducibility Review | [`evaluation-reproducibility-review`](testing-types/evaluation-reproducibility-review/) |
+| Test Evidence Traceability | [`test-evidence-traceability`](testing-types/test-evidence-traceability/) |
+| Quality Evidence Integrity Review | [`quality-evidence-integrity-review`](testing-types/quality-evidence-integrity-review/) |
+| Evaluation Dataset Contamination Detection | [`evaluation-dataset-contamination-detection`](testing-types/evaluation-dataset-contamination-detection/) |
+| Evaluation Dataset Versioning | [`evaluation-dataset-versioning`](testing-types/evaluation-dataset-versioning/) |
+| Synthetic Evaluation Data Generation | [`synthetic-evaluation-data-generation`](testing-types/synthetic-evaluation-data-generation/) |
+| Evaluation Edge Case Discovery | [`evaluation-edge-case-discovery`](testing-types/evaluation-edge-case-discovery/) |
+| Human Judge Agreement Analysis | [`human-judge-agreement-analysis`](testing-types/human-judge-agreement-analysis/) |
+| Multi-Judge Evaluation | [`multi-judge-evaluation`](testing-types/multi-judge-evaluation/) |
+| Pairwise Response Evaluation | [`pairwise-response-evaluation`](testing-types/pairwise-response-evaluation/) |
+| Evaluation Disagreement Analysis | [`evaluation-disagreement-analysis`](testing-types/evaluation-disagreement-analysis/) |
+| Evaluation Statistical Analysis | [`evaluation-statistical-analysis`](testing-types/evaluation-statistical-analysis/) |
+| Cross-Provider Evaluation | [`cross-provider-evaluation`](testing-types/cross-provider-evaluation/) |
+| Evaluation Cost Optimization | [`evaluation-cost-optimization`](testing-types/evaluation-cost-optimization/) |
+| Evaluation Replay Validation | [`evaluation-replay-validation`](testing-types/evaluation-replay-validation/) |
 #### Development and Continuous Integration
 
 | Skill | Directory |
@@ -183,6 +240,10 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | API Version Compatibility Testing | [`api-version-compatibility-testing`](testing-types/api-version-compatibility-testing/) |
 | API Error Contract Testing | [`api-error-contract-testing`](testing-types/api-error-contract-testing/) |
 
+| AI Code Change Verification | [`ai-code-change-verification`](testing-types/ai-code-change-verification/) |
+| Agent-Generated PR Validation | [`agent-generated-pr-validation`](testing-types/agent-generated-pr-validation/) |
+| AI Bugfix Verification | [`ai-bugfix-verification`](testing-types/ai-bugfix-verification/) |
+| AI-Generated Code Verification | [`ai-generated-code-verification`](testing-types/ai-generated-code-verification/) |
 #### Test Data and Automation Implementation
 
 | Skill | Directory |
@@ -206,6 +267,12 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | Visual Regression Testing | [`visual-regression-testing`](testing-types/visual-regression-testing/) |
 | Cross-Browser Testing | [`cross-browser-testing`](testing-types/cross-browser-testing/) |
 
+| Data Pipeline Testing | [`data-pipeline-testing`](testing-types/data-pipeline-testing/) |
+| Data Reconciliation Testing | [`data-reconciliation-testing`](testing-types/data-reconciliation-testing/) |
+| Data Migration Validation | [`data-migration-validation`](testing-types/data-migration-validation/) |
+| Data Quality Rule Design | [`data-quality-rule-design`](testing-types/data-quality-rule-design/) |
+| CDC Consistency Testing | [`cdc-consistency-testing`](testing-types/cdc-consistency-testing/) |
+| Test Environment Readiness Review | [`test-environment-readiness-review`](testing-types/test-environment-readiness-review/) |
 #### Test Execution and Regression Intelligence
 
 | Skill | Directory |
@@ -265,6 +332,17 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | --- | --- |
 | AI Feature Testing | [`ai-feature-testing`](testing-types/ai-feature-testing/) |
 
+| AI Coding Task Quality Review | [`ai-coding-task-quality-review`](testing-types/ai-coding-task-quality-review/) |
+| AI Implementation Plan Review | [`ai-implementation-plan-review`](testing-types/ai-implementation-plan-review/) |
+| AI Test Generation Strategy | [`ai-test-generation-strategy`](testing-types/ai-test-generation-strategy/) |
+| Test Generation Context Engineering | [`test-generation-context-engineering`](testing-types/test-generation-context-engineering/) |
+| AI Test Scenario Generation | [`ai-test-scenario-generation`](testing-types/ai-test-scenario-generation/) |
+| AI Unit Test Generation | [`ai-unit-test-generation`](testing-types/ai-unit-test-generation/) |
+| AI Integration Test Generation | [`ai-integration-test-generation`](testing-types/ai-integration-test-generation/) |
+| AI API Test Generation | [`ai-api-test-generation`](testing-types/ai-api-test-generation/) |
+| AI E2E Test Generation | [`ai-e2e-test-generation`](testing-types/ai-e2e-test-generation/) |
+| AI Test Data Synthesis | [`ai-test-data-synthesis`](testing-types/ai-test-data-synthesis/) |
+| AI Test Generation Benchmarking | [`ai-test-generation-benchmarking`](testing-types/ai-test-generation-benchmarking/) |
 #### LLM and Prompt Evaluation Design
 
 | Skill | Directory |
@@ -280,12 +358,39 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 
 > `prompt-regression-testing` is an enhancement mode named `prompt-regression` inside `prompt-testing`; no alias directory is created.
 
+| LLM Groundedness Evaluation | [`llm-groundedness-evaluation`](testing-types/llm-groundedness-evaluation/) |
+| LLM Faithfulness Evaluation | [`llm-faithfulness-evaluation`](testing-types/llm-faithfulness-evaluation/) |
+| LLM Long-Context Evaluation | [`llm-long-context-evaluation`](testing-types/llm-long-context-evaluation/) |
+| LLM Multi-Turn Evaluation | [`llm-multi-turn-evaluation`](testing-types/llm-multi-turn-evaluation/) |
+| LLM Model Upgrade Validation | [`llm-model-upgrade-validation`](testing-types/llm-model-upgrade-validation/) |
+| RAG Citation Verification | [`rag-citation-verification`](testing-types/rag-citation-verification/) |
+| RAG Access Control Testing | [`rag-access-control-testing`](testing-types/rag-access-control-testing/) |
+| RAG End-to-End Evaluation | [`rag-end-to-end-evaluation`](testing-types/rag-end-to-end-evaluation/) |
+| LLM Abstention Evaluation | [`llm-abstention-evaluation`](testing-types/llm-abstention-evaluation/) |
+| LLM Uncertainty Calibration | [`llm-uncertainty-calibration`](testing-types/llm-uncertainty-calibration/) |
+| LLM Output Stability Evaluation | [`llm-output-stability-evaluation`](testing-types/llm-output-stability-evaluation/) |
+| RAG Chunking Quality Evaluation | [`rag-chunking-quality-evaluation`](testing-types/rag-chunking-quality-evaluation/) |
+| RAG Embedding Quality Evaluation | [`rag-embedding-quality-evaluation`](testing-types/rag-embedding-quality-evaluation/) |
+| RAG Reranking Evaluation | [`rag-reranking-evaluation`](testing-types/rag-reranking-evaluation/) |
+| RAG Knowledge Freshness Testing | [`rag-knowledge-freshness-testing`](testing-types/rag-knowledge-freshness-testing/) |
+| RAG Failure Diagnosis | [`rag-failure-diagnosis`](testing-types/rag-failure-diagnosis/) |
+| Multimodal AI Evaluation | [`multimodal-ai-evaluation`](testing-types/multimodal-ai-evaluation/) |
 #### Agent, Tool, and Safety Testing
 
 | Skill | Directory |
 | --- | --- |
 | AI Agent Testing | [`ai-agent-testing`](testing-types/ai-agent-testing/) |
 | Agent Tool Testing | [`agent-tool-testing`](testing-types/agent-tool-testing/) |
+| Agent Task Success Evaluation | [`agent-task-success-evaluation`](testing-types/agent-task-success-evaluation/) |
+| Agent Trajectory Evaluation | [`agent-trajectory-evaluation`](testing-types/agent-trajectory-evaluation/) |
+| Agent Planning Evaluation | [`agent-planning-evaluation`](testing-types/agent-planning-evaluation/) |
+| Agent Side Effect Verification | [`agent-side-effect-verification`](testing-types/agent-side-effect-verification/) |
+| Agent Goal Drift Detection | [`agent-goal-drift-detection`](testing-types/agent-goal-drift-detection/) |
+| Agent Instruction Adherence Evaluation | [`agent-instruction-adherence-evaluation`](testing-types/agent-instruction-adherence-evaluation/) |
+| Agent Reproducibility Evaluation | [`agent-reproducibility-evaluation`](testing-types/agent-reproducibility-evaluation/) |
+| Agent Context Integrity Testing | [`agent-context-integrity-testing`](testing-types/agent-context-integrity-testing/) |
+| Multi-Agent Handoff Validation | [`multi-agent-handoff-validation`](testing-types/multi-agent-handoff-validation/) |
+| Multi-Agent Workflow Evaluation | [`multi-agent-workflow-evaluation`](testing-types/multi-agent-workflow-evaluation/) |
 | MCP Server Testing | [`mcp-server-testing`](testing-types/mcp-server-testing/) |
 | Prompt Injection Testing | [`prompt-injection-testing`](testing-types/prompt-injection-testing/) |
 | Agent Loop Testing | [`agent-loop-testing`](testing-types/agent-loop-testing/) |
@@ -296,6 +401,31 @@ Each language provides **177** Skills: 15 workflows + 156 testing types + 6 Skil
 | Multi-Agent Testing | [`multi-agent-testing`](testing-types/multi-agent-testing/) |
 | AI Safety Testing | [`ai-safety-testing`](testing-types/ai-safety-testing/) |
 
+| Agent Scope Drift Review | [`agent-scope-drift-review`](testing-types/agent-scope-drift-review/) |
+| Agent Task Completion Verification | [`agent-task-completion-verification`](testing-types/agent-task-completion-verification/) |
+| AI Data Leakage Testing | [`ai-data-leakage-testing`](testing-types/ai-data-leakage-testing/) |
+| Agent Excessive Agency Testing | [`agent-excessive-agency-testing`](testing-types/agent-excessive-agency-testing/) |
+| Agent Tool Output Trust Testing | [`agent-tool-output-trust-testing`](testing-types/agent-tool-output-trust-testing/) |
+| Agent Untrusted Context Testing | [`agent-untrusted-context-testing`](testing-types/agent-untrusted-context-testing/) |
+| AI Human Oversight Validation | [`ai-human-oversight-validation`](testing-types/ai-human-oversight-validation/) |
+| AI Guardrail Evaluation | [`ai-guardrail-evaluation`](testing-types/ai-guardrail-evaluation/) |
+| AI Production Monitoring Design | [`ai-production-monitoring-design`](testing-types/ai-production-monitoring-design/) |
+| AI Quality Drift Detection | [`ai-quality-drift-detection`](testing-types/ai-quality-drift-detection/) |
+| AI Production Trace Analysis | [`ai-production-trace-analysis`](testing-types/ai-production-trace-analysis/) |
+| AI Feedback Loop Design | [`ai-feedback-loop-design`](testing-types/ai-feedback-loop-design/) |
+| Agent Tool Selection Evaluation | [`agent-tool-selection-evaluation`](testing-types/agent-tool-selection-evaluation/) |
+| Agent Tool Argument Validation | [`agent-tool-argument-validation`](testing-types/agent-tool-argument-validation/) |
+| Agent Termination Evaluation | [`agent-termination-evaluation`](testing-types/agent-termination-evaluation/) |
+| Agent Cost Efficiency Evaluation | [`agent-cost-efficiency-evaluation`](testing-types/agent-cost-efficiency-evaluation/) |
+| Agent Human Handoff Testing | [`agent-human-handoff-testing`](testing-types/agent-human-handoff-testing/) |
+| Agent Environment Grounding Evaluation | [`agent-environment-grounding-evaluation`](testing-types/agent-environment-grounding-evaluation/) |
+| Agent Delegation Evaluation | [`agent-delegation-evaluation`](testing-types/agent-delegation-evaluation/) |
+| Multi-Agent Coordination Testing | [`multi-agent-coordination-testing`](testing-types/multi-agent-coordination-testing/) |
+| Multi-Agent Conflict Detection | [`multi-agent-conflict-detection`](testing-types/multi-agent-conflict-detection/) |
+| Multi-Agent State Consistency Testing | [`multi-agent-state-consistency-testing`](testing-types/multi-agent-state-consistency-testing/) |
+| Multi-Agent Error Propagation Testing | [`multi-agent-error-propagation-testing`](testing-types/multi-agent-error-propagation-testing/) |
+| Multi-Agent Responsibility Tracing | [`multi-agent-responsibility-tracing`](testing-types/multi-agent-responsibility-tracing/) |
+| Judge Prompt Injection Testing | [`judge-prompt-injection-testing`](testing-types/judge-prompt-injection-testing/) |
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | Directory |

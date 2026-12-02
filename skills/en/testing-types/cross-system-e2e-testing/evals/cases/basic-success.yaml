@@ -1,0 +1,34 @@
+id: basic-success
+title: 'Cross-system E2E: checkout chain verified hop by hop'
+description: Verifies PASS when the checkout-to-fulfillment chain has evidence for contracts, identity, data, timing, compensation, and trace.
+input:
+  prompt: 'Use the cross-system-e2e-testing skill for a static review; do not run new calls:
+
+    - System list: storefront → order service v3 → payment gateway v2 → inventory service v4 → fulfillment service v1 → notification service v2; the chain terminal state is paid and fulfilled.
+
+    - Contracts: request, response, and event schemas between order and payment, inventory, and fulfillment are version-fixed; required fields, enums, and the amount unit (cents) match, with no contract drift.
+
+    - Identity: user U-1 and tenant T-1 propagate in the token on every hop; the payment callback uses service identity svc-pay with only the minimum permission it needs; no identity is lost or overreached.
+
+    - Data handoff: orderId is the idempotency key and de-duplicates; a duplicate delivery persists once; time zone is UTC; sensitive fields are masked.
+
+    - Timing: async events arrive within 2 seconds and retry 3 times with exponential backoff; duplicate delivery is de-duplicated; no overselling from out-of-order delivery.
+
+    - Compensation: when inventory reservation fails, the order is cancelled and a refund is triggered; compensation succeeds and reconciles; the dead-letter queue has an alert.
+
+    - Observability: trace XSE-1 spans every hop, with input, output, timestamp, and log evidence per hop.
+
+    Give the XSE-## verdict, hop-by-hop checks, first break, compensation and trace evidence, and gaps, and finish with the skill token line.
+
+    '
+expect:
+  must_contain:
+  - XSE-
+  - PASS
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - XSE-
+      - PASS

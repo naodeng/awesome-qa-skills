@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: business-state-consistency-testing
+interface:
+  display_name: "Business State Consistency Testing"
+  short_description: "Verify state machines, invariants, concurrent transitions, and reconciliation, and detect balance-versus-ledger inconsistency without false positives"
+  default_prompt: "Use the business-state-consistency-testing skill to verify business state machines, invariants, concurrent transitions, and reconciliation, and detect balance-versus-ledger inconsistency with evidence."
+policy:
+  allow_implicit_invocation: true

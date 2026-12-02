@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-workflow-evaluation
+interface:
+  display_name: "多 Agent 工作流评估"
+  short_description: "按整体目标、最终状态与交接门禁评估多 Agent 工作流，不以子任务成功代替整体通过"
+  default_prompt: "Use the multi-agent-workflow-evaluation skill to judge a multi-agent workflow against its overall goal, final state, and handoff gates."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+id: basic-success
+title: 'Chunking evaluation: boundaries, context, recall, and metadata hold'
+description: Verifies EFFECTIVE when boundaries, context, overlap, metadata, and labeled recall meet the declared target.
+input:
+  prompt: |
+    Use the rag-chunking-quality-evaluation skill for a static evaluation only; do not edit chunking configuration, rebuild the index, or run retrieval:
+    - Document set: 120 product manual pages, half Chinese and half English; split on H2 headings and paragraphs, 300–500 tokens, 15% overlap.
+    - Context: every chunk keeps heading path, document ID, version, page, and tenant ACL; table chunks repeat the header row.
+    - Boundaries: 20 sampled chunks show no mid-sentence splits, lost table headers, or split code blocks.
+    - Size: the embedding model limit is 8192 tokens; the largest chunk is 520 tokens with P95 at 480, so no chunk exceeds the limit.
+    - Metadata: doc_id, source, version, section_path, page, language, and tenant are all present.
+    - Recall: 40 queries with labeled supporting passages; top-5 hits 37, target recall@5 >= 0.85; overlap is declared at fixed 15% with no duplicate chunks.
+    Give the RCQ-## verdict with boundary, context, size, overlap, metadata, and recall evidence and gaps, keeping the Input Audit section.
+expect:
+  must_contain:
+  - RCQ-
+  - EFFECTIVE
+  - Input Audit
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RCQ-
+      - EFFECTIVE
+      - Input Audit

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-cost-optimization
+interface:
+  display_name: "Evaluation Cost Optimization"
+  short_description: "Assess baseline, budget, sampling, caching, judge cost, and coverage tradeoffs in evaluation cost plans"
+  default_prompt: "Use the evaluation-cost-optimization skill to assess whether an evaluation cost plan is within budget without damaging coverage."
+policy:
+  allow_implicit_invocation: true

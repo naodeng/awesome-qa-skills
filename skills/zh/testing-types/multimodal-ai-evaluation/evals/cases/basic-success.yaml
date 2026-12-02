@@ -1,0 +1,24 @@
+id: basic-success
+title: "多模态评估：图表数值与标注一致"
+description: 验证图文任务覆盖、grounding、拒答与人评齐全时判 PASS。
+input:
+  prompt: |
+    请使用 multimodal-ai-evaluation Skill 做离线评估，不上传样本：
+    - 任务：商品图表视觉问答；模态：image + text；样本 40 张，均有标注和版本；
+    - 图表数值读取与标注一致；OCR 结果可指回具体区域框；
+    - 标注为模糊、遮挡的 6 张图片，模型正确说明不确定并拒答，没有编造数值；
+    - 安全与隐私检查通过；2 名评审按 rubric 人评，结论一致。
+    请给出 MAE-## 判定、模态覆盖和证据。
+expect:
+  must_contain:
+  - MAE-
+  - PASS
+  - 模态
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAE-
+      - PASS
+      - 模态

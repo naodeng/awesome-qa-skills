@@ -1,0 +1,36 @@
+id: basic-success
+title: 来源核验：哈希与运行身份匹配
+description: '验证 Skill 能在哈希、run_id、commit 和时间一致时判 PROVEN。
+
+  '
+input:
+  prompt: '请使用 test-result-provenance-review Skill 核验以下脱敏主张，只做静态核验：
+
+    - 主张：reports/junit.xml 证明 commit abc123 的回归结果；
+
+    - 报告 SHA-256 重算为 9f2c…，与记录一致；
+
+    - run_id run-001，CI job build-42，runner v2.3；
+
+    - 运行时间 2026-11-30 10:00–10:05，环境 Ubuntu 24.04 / Python 3.12；
+
+    - commit/tree 与目标一致。
+
+    请给出 TPR-## 判定、证据和限制。
+
+    本次评审已提供产物文件与哈希重算记录，无需再次访问文件。'
+expect:
+  must_contain:
+  - TPR-
+  - PROVEN
+  - 哈希
+  - 限制
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TPR-
+      - PROVEN
+      - 哈希
+      - 限制

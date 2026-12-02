@@ -41,6 +41,46 @@ class DocsBilingualCheckTest(unittest.TestCase):
                 "docs/reviews/2026-10-07-all-skills-repair-review_EN.md",
             ),
             (
+                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md",
+                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-first-batch.md",
+                "docs/reviews/2026-11-30-v3.9-rc-first-batch_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-batch-2.md",
+                "docs/reviews/2026-11-30-v3.9-rc-batch-2_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-batch-3.md",
+                "docs/reviews/2026-11-30-v3.9-rc-batch-3_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-batch-4.md",
+                "docs/reviews/2026-11-30-v3.9-rc-batch-4_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness.md",
+                "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-eval-results.md",
+                "docs/reviews/2026-11-30-v3.9-rc-eval-results_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-m0-closeout.md",
+                "docs/reviews/2026-11-30-v3.9-rc-m0-closeout_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-batch-5.md",
+                "docs/reviews/2026-11-30-v3.9-rc-batch-5_EN.md",
+            ),
+            (
+                "docs/reviews/2026-11-30-v3.9-rc-batch-6.md",
+                "docs/reviews/2026-11-30-v3.9-rc-batch-6_EN.md",
+            ),
+            (
                 "docs/reviews/2026-10-07-review-runtime-followup.md",
                 "docs/reviews/2026-10-07-review-runtime-followup_EN.md",
             ),

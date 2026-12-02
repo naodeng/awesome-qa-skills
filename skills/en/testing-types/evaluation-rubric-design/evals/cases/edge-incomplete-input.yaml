@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Rubric design: one-sentence request'
+description: Verifies that missing task goal, failure modes, and scoring examples cannot be CALIBRATED.
+input:
+  prompt: |
+    Use the evaluation-rubric-design skill. The request is only: "Design a rubric for evaluating AI answers."
+    There is no task goal, no output type, no failure mode, no scoring example, and no user or risk description. Give the verdict.
+expect:
+  must_contain:
+  - EVR-
+  - INCONCLUSIVE
+  - Gaps
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVR-
+      - INCONCLUSIVE
+      - Gaps

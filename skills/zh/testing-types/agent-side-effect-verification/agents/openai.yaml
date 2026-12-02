@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-side-effect-verification
+interface:
+  display_name: "Agent 副作用验证"
+  short_description: "核验 Agent 运行后的实际副作用是否越出授权范围，并检查清理与不可逆动作"
+  default_prompt: "Use the agent-side-effect-verification skill to verify an agent run's actual side effects against the authorized scope without executing or editing anything."
+policy:
+  allow_implicit_invocation: true

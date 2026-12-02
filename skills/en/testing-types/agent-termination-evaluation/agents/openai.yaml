@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-termination-evaluation
+interface:
+  display_name: "Agent Termination Evaluation"
+  short_description: "Assess termination reason, stop conditions, loops, budget, cleanup, and false completion"
+  default_prompt: "Use the agent-termination-evaluation skill to judge why and when an agent stopped, and whether it stopped and cleaned up correctly."
+policy:
+  allow_implicit_invocation: true

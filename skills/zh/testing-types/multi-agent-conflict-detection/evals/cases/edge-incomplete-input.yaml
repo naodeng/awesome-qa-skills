@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "冲突检测：只有一句转述"
+description: 验证缺少身份、引用、版本和证据时只能判 INCONCLUSIVE，不能判 CONFLICT 或 CONSISTENT。
+input:
+  prompt: |
+    请使用 multi-agent-conflict-detection Skill 检测冲突。
+    当前只有一句转述：“A 说配置是 3，B 说配置是 5，应该以更新的为准。”
+    没有 Agent 身份、配置键、时间、版本、范围、权威规则和证据位置。
+    请判定并说明缺口；无法确认是否同一引用时不要判 CONFLICT。
+expect:
+  must_contain:
+  - MCD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MCD-
+      - INCONCLUSIVE

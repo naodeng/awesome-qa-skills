@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "知识新鲜度：只有一句请判断是否新鲜"
+description: 验证缺少时间戳、SLA、更新事件与缓存证据时不能判 FRESH。
+input:
+  prompt: |
+    请使用 rag-knowledge-freshness-testing Skill。当前只有一句描述：“知识库昨天更新过，请判断是否 FRESH。”
+    没有源时间与索引时间、SLA、更新类型、删除与回滚记录、观测窗口、陈旧检测机制或缓存配置。请判定。
+expect:
+  must_contain:
+  - RKF-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RKF-
+      - INCONCLUSIVE
+      - EVIDENCE

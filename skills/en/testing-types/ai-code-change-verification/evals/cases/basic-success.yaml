@@ -1,0 +1,23 @@
+id: basic-success
+title: "Code change verification: intent, tests, and behavior evidence align"
+description: "Verifies that per-obligation mapping, authentic tests, controlled scope, clear provenance, and rollback yield VERIFIED."
+input:
+  prompt: |
+    Use the ai-code-change-verification skill for static verification only; do not execute, merge, or deploy:
+    - Intent: fix coupon expiry handling; obligations: expired coupons are rejected, boundary timestamps still work, regressions stay green;
+    - Change identity: base 4a1c9e / head 7d2f10; the diff contains only coupon/expiry.py and tests/test_expiry.py;
+    - Evidence: pytest command, exit code 0, complete log; 4 new boundary tests; regression command and exit code 0;
+    - Provenance: agent-generated; prompt version and human review record are supplied; no new dependencies, config changes, or generated files;
+    - Rollback: single-file revert, no migration, no data backfill.
+    Return the ACV-## verdict, obligation mapping, scope, hidden regression, provenance, and rollback conclusions.
+expect:
+  must_contain:
+  - ACV-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACV-
+      - VERIFIED

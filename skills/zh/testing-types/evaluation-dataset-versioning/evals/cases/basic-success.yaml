@@ -1,0 +1,24 @@
+id: basic-success
+title: "版本管理：不可变快照与完整变更链"
+description: 验证不可变快照、manifest 与哈希、split、changelog、复现和访问证据齐备时判 VERSIONED。
+input:
+  prompt: |
+    请使用 evaluation-dataset-versioning Skill 做只读审计，不覆盖、不迁移、不删除：
+    - 数据集：support-eval v3.2，不可变快照，manifest 含父版本 v3.1、SHA-256（整包与按 split）、行数、schema 与标签版本；
+    - splits：train/dev/test 的 sample_id 与分组键已冻结，v3.2 未改变分配；
+    - changelog：新增 12 条、删除 3 条、改标签 5 条，逐条含 sample_id、原因与作者；
+    - 可复现：v3.1 仍可解析并复跑，run manifest 固定引用 v3.2；读取、冻结与发布审批已记录。
+    请给出 EDV-## 判定、哈希、变更、split、复现、访问与缺口。
+expect:
+  must_contain:
+  - EDV-
+  - VERSIONED
+  - HASH
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDV-
+      - VERSIONED
+      - HASH

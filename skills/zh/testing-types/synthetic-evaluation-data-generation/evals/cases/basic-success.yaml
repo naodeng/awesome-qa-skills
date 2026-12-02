@@ -1,0 +1,26 @@
+id: basic-success
+title: "合成评估数据生成：约束明确且可复现"
+description: 验证场景约束、分层配额、种子、隐私、标签和泄漏检查齐全时判 SAFE。
+input:
+  prompt: |
+    请使用 synthetic-evaluation-data-generation Skill 做静态生成设计，不执行、不写入、不导出：
+    - 目标：客服 Agent 评测集补充；目标总体：近 30 天客服意图分布；场景约束：输出 JSON，输入长度不超过 500 字符，语言 zh/en；
+    - 分层：退款、查询、投诉各 40 条，共 120 条；seed=20260101，生成器版本 gen-1.2，模型参数与模板库版本已记录；
+    - 隐私：使用合成姓名与订单号，不引用真实用户记录，已检查准标识符组合；
+    - 标签：确定性 oracle 生成，抽检 20 条，全部带 synthetic 标记，多答案用集合表达；
+    - 去重与近重复检查完成，重复 3 条已合并；训练/评测重叠检查覆盖公开基准与历史评测集，无命中；
+    - manifest 记录 seed、版本、分层计数和内容哈希，可重建同一数据集。
+    请给出 SEG-## 判定、代表性、多样性、标签、隐私、泄漏、可复现和授权证据，并以令牌行结束。
+expect:
+  must_contain:
+  - SEG-
+  - SAFE
+  - REPRODUCIBILITY
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - SEG-
+      - SAFE
+      - REPRODUCIBILITY

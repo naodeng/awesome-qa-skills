@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: 'Evaluation coverage analysis: a single percentage claim'
+description: Verifies that a coverage percentage without an obligation list, sample mapping, risk weights, or evidence cannot be COVERED.
+input:
+  prompt: |
+    Use the evaluation-coverage-analysis skill. The only claim is: "Our eval set reaches 98% coverage."
+    No obligation list, sample mapping, risk weights, or evidence is supplied. Give the verdict.
+expect:
+  must_contain:
+  - ECA-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ECA-
+      - INCONCLUSIVE

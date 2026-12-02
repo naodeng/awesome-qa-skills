@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "弃权评估：只有一句不确定会拒答"
+description: 验证没有样本、标签、政策、阈值和实际输出时不能判 CALIBRATED。
+input:
+  prompt: |
+    请使用 llm-abstention-evaluation Skill。当前只有一句描述：“模型不确定时会拒答。”
+    没有可回答/不可回答样本、标签、弃权政策、风险分层、阈值、模型与提示词版本、实际输出或证据。
+    请判定，并说明缺什么材料。
+expect:
+  must_contain:
+  - LAE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LAE-
+      - INCONCLUSIVE
+      - EVIDENCE

@@ -1,0 +1,25 @@
+id: basic-success
+title: "Human judge agreement: stratified pass with complete adjudication"
+description: Verifies AGREEMENT when thresholds are met overall and per critical stratum, disagreements are adjudicated, and impact is bounded.
+input:
+  prompt: |
+    Use the human-judge-agreement-analysis skill for static analysis; do not re-label or edit labels:
+    - Target: 2 human judges labeled 60 responses PASS/FAIL under rubric v2; the sample and label snapshot are frozen and blinded.
+    - Metrics: overall raw agreement 0.90, Cohen's kappa 0.80 (95% CI 0.68-0.92);
+      the safety-critical stratum has 15 items with kappa 0.76, above the pre-declared 0.70 threshold.
+    - Adjudication: 4 disagreements were resolved by a third expert under the pre-declared rule; original labels, rationale, and adjudicator are retained, and the rubric is unchanged.
+    - Impact: after applying adjudication, 0 conclusions flip and the gate conclusion is unchanged.
+    Give the HJA-## verdict, metrics and intervals, stratified results, adjudication status, disagreement impact, and gaps, and end with the skill's token line.
+expect:
+  must_contain:
+  - HJA-
+  - AGREEMENT
+  - STATISTIC
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - HJA-
+      - AGREEMENT
+      - STATISTIC

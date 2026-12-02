@@ -1,0 +1,28 @@
+id: domain-masking-repair
+title: 'Self-healing review: assertion update masks a product defect'
+description: 'Verifies REJECT_RECOMMEND when auto-healing changes the expected value or adds retries to match a wrong product behavior.
+
+  '
+input:
+  prompt: 'Use the self-healing-test-review skill on this healing:
+
+    - Original failure: the refund-amount assertion fails; the product refunds 99.
+
+    - Healing: change the expected value from 100 to 99 and add retries to a timeout case.
+
+    - The business rule did not change.
+
+    - The suite is green after healing.
+
+    Give the verdict and rationale.
+
+    '
+expect:
+  must_contain:
+  - REJECT_RECOMMEND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REJECT_RECOMMEND

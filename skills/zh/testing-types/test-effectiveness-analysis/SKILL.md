@@ -3,7 +3,7 @@ name: test-effectiveness-analysis
 description: Use this skill when you need evidence-bounded the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans; triggers include 测试有效性 and test effectiveness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -18,6 +18,7 @@ metadata:
 
 - 需要围绕测试信号与缺陷或风险的关系、漏检限制、误信号与验证计划开展有证据的分析、设计或验证准备。
 - 需要评审现有方案、结果或指标，并形成可执行的改进项。
+- 需要验证某条断言能否发现受控错误，而不只是看测试是否通过。
 - 输入不完整，但仍需交付带假设、信息缺口和人工决策边界的受限初版。
 
 ## 输出格式选项
@@ -48,6 +49,7 @@ metadata:
 2. 历史逃逸记录观察窗口、暴露量、检出/漏检与关联来源；可控故障注入另列独立分母、控制组、环境和变异身份，不能混为生产缺陷率。
 3. 检查失败是否来自目标业务断言，环境错误/超时不自动算有效检出；提供未检出原因候选和最小独立验证，不由相关性宣布因果。
 4. 汇总每类故障的检出/漏检/未执行及剩余未知，建议优先补关键oracle；无故障或逃逸资料只交付评估设计，不宣布测试有效。
+5. 断言区分度：对高风险断言选择受控错误或变异，确认正确实现通过、受控错误必须失败；记录变异身份、独立 Oracle、环境和结果，区分 DETECTED/MISSED/INCONCLUSIVE/NOT_RUN，不用通过率推断断言有效。
 
 ## 核心约束
 
@@ -60,6 +62,7 @@ metadata:
 ## 交付前自检
 
 - [ ] 已覆盖测试信号、风险覆盖、漏检限制、误信号、验证计划，并为每项记录来源、证据状态和验证方法。
+- [ ] 高风险断言的受控错误、预期失败、独立 Oracle 和区分度状态已记录。
 - [ ] 已分开事实、推断、候选建议、信息缺口和 Human 决策。
 - [ ] 高风险项有 P0/P1/P2/P3 或等价优先级、责任角色和关闭条件。
 - [ ] 未把计划、静态检查或 dry-run 写成测试执行、全部通过或发布批准。

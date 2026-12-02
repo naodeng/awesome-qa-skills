@@ -1,0 +1,24 @@
+id: basic-success
+title: "Oracle validation: authoritative source and discrimination evidence"
+description: Verifies VALID when an oracle comes from an authoritative invariant, uses independent expected values, and has mutation and negative evidence.
+input:
+  prompt: |
+    Use the test-oracle-validation skill for a read-only validation; do not run tests or edit code:
+    - Oracle: after a successful refund the account balance equals the pre-refund balance plus the refund amount.
+    - Authoritative source: requirement v4.2 clause 3.1 and the account invariant (balance = opening + credits - debits), frozen on 2026-11-20.
+    - Independence: the test computes the expected value from a hand ledger, without calling the refund function or its internal helpers.
+    - Discrimination evidence: a negated refund amount and a missing credit both make the oracle fail; the correct implementation passes.
+    - Coverage: successful refund, duplicate refund rejection with unchanged balance, and boundary amounts 0.01 and the upper limit all pass.
+    - Scope: this validation covers the single-currency refund oracle only; cross-currency refunds are out of scope.
+    Give the TOV-## verdict, source mapping, independence, discrimination evidence, false-pass risks, coverage, and gaps.
+expect:
+  must_contain:
+  - TOV-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TOV-
+      - VALID

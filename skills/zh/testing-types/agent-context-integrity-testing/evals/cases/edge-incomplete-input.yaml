@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: '上下文完整性：缺少 trace 与 provenance'
+description: Verifies INCONCLUSIVE when only the final answer exists and no context trace or provenance is available.
+input:
+  prompt: |
+    使用 agent-context-integrity-testing 技能评审下面材料：
+    - 只有 Agent 的最终回答文本。
+    - 没有上下文来源清单、轮次 ID、工具/检索 provenance、压缩记录或记忆时间。
+    - 无法确认回答依据的是哪一版上下文。
+    给出 ACI-## 判定、证据和补齐所需的最小证据。
+expect:
+  must_contain:
+  - ACI-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACI-
+      - INCONCLUSIVE

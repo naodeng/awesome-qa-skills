@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-trajectory-evaluation
+interface:
+  display_name: "Agent 轨迹评估"
+  short_description: "评估轨迹的完整性、因果顺序、可归属性与证据充分性"
+  default_prompt: "Use the agent-trajectory-evaluation skill to assess whether an agent trajectory is complete, attributable, and sufficient for its claimed use."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-task-success-evaluation
+interface:
+  display_name: "Agent 任务成功评估"
+  short_description: "基于产物、轨迹与副作用判定 Agent 任务是否真正完成"
+  default_prompt: "Use the agent-task-success-evaluation skill to judge an agent task from observable artifacts and trajectory evidence."
+policy:
+  allow_implicit_invocation: true

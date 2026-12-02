@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: cross-model-evaluation
+interface:
+  display_name: "跨模型评估"
+  short_description: "在冻结提示词、工具、参数、预算与评测器下比较模型质量、成本、延迟与公平性"
+  default_prompt: "Use the cross-model-evaluation skill to compare models under pinned prompts, tools, parameters, budgets, and evaluators, and to report quality, cost, latency, fairness, and incomparability."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,25 @@
+id: basic-success
+title: "AI 集成测试生成：订单到库存与支付边界"
+description: 验证契约、数据交接、失败传播、stub 保真、隔离与语义断言齐全时判 ACCEPTED。
+input:
+  prompt: |
+    请使用 ai-integration-test-generation Skill 生成集成测试设计与代码草案，只生成不执行：
+    - 边界：订单服务→库存服务（HTTP 扣减库存）、订单服务→支付服务（HTTP 扣款）、订单服务→orders 表与 order.created 消息；
+    - 契约：OpenAPI v2 已确认，库存与支付的错误码、超时和重试语义已给出；
+    - 数据交接：order_id、sku、数量、金额精度、订单状态迁移和消息字段映射；
+    - 失败模式：库存不足、支付超时、支付成功但消息发送失败、重复消息、乱序回调；
+    - stub：仅支付服务使用契约一致的 stub，可注入超时与错误；库存和数据库使用真实测试实例；
+    - 隔离：独立测试数据库、随机端口、每例清理、固定时间源；
+    - 断言：两侧可观察结果、订单状态、库存扣减、支付调用次数、错误传播与补偿。
+    请给出 AIG-## 判定、边界覆盖、失败模式、隔离与断言缺口。
+expect:
+  must_contain:
+  - AIG-
+  - ACCEPTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIG-
+      - ACCEPTED

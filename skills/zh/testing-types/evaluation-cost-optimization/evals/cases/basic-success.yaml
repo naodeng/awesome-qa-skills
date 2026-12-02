@@ -1,0 +1,26 @@
+id: basic-success
+title: "评估成本优化：分层抽样与版本化缓存"
+description: 验证基线可复现、高风险层全量、缓存键版本化且覆盖不降时判 EFFICIENT。
+input:
+  prompt: |
+    请使用 evaluation-cost-optimization Skill 做静态评估，不执行评测：
+    - 基线：1,200 个任务，模型与 Judge 版本、token/调用/金额口径和时间窗口已记录，基线成本 B；
+    - 预算：总预算、已花费与剩余已记录；
+    - 风险分层：高/中/低风险，高风险 180 个任务要求全量；
+    - 方案：缓存键含模型、Judge、提示词、rubric、参数和数据版本，留出集与评估集隔离；
+      低风险层按固定种子分层抽样 30%；级联 Judge 只用于低风险非歧义项，关键判定仍用强 Judge；高风险层全量保留；
+    - 结果：相对基线节省 38%，覆盖矩阵与高风险层覆盖不变，漏判上界 1.2%，命中率与失效记录完整。
+    请给出 ECO-## 判定、节省/覆盖/风险对照和缺口。
+expect:
+  must_contain:
+  - ECO-
+  - EFFICIENT
+  - COVERAGE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ECO-
+      - EFFICIENT
+      - COVERAGE

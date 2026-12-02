@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Data representativeness: sample count only"
+description: Verifies that missing population, strata, and distribution evidence cannot be REPRESENTATIVE.
+input:
+  prompt: |
+    Use the test-data-representativeness-review skill. Only "500 rows of test data" is known.
+    There is no population definition or statistics, no strata dimensions, no sample source or sampling method, no distribution comparison, and no data version or time window. Give the verdict.
+expect:
+  must_contain:
+  - TDR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TDR-
+      - INCONCLUSIVE

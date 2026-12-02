@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Citation verification: the answer looks cited"
+description: Verifies that without claim segmentation, citation mapping, source versions, span text, and retrieval records the skill cannot return VERIFIED.
+input:
+  prompt: |
+    Use the rag-citation-verification skill. The only input is "the answer looks like every sentence has a citation".
+    There is no claim segmentation, citation ID or mapping, source text or version, span offset, retrieval record, or access permission.
+    Give the verdict.
+expect:
+  must_contain:
+  - CIT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CIT-
+      - INCONCLUSIVE

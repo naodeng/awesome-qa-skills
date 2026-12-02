@@ -1,0 +1,24 @@
+id: basic-success
+title: 'Output stability: repeated runs are semantically equivalent'
+description: Verifies STABLE when a fixed task and configuration produce equivalent outputs with no key-fact or structural drift.
+input:
+  prompt: |
+    Use the llm-output-stability-evaluation skill for static review; do not re-run:
+    - Fixed task: extract amount, date, and currency from invoice text; prompt v1.4 and model v3.2 are frozen.
+    - Configuration: temperature=0.2, top_p=1, seed=42, max tokens=512; the configuration fingerprint matches on every run.
+    - 8 repeated runs, above the pre-registered minimum of 5; every run returns complete JSON.
+    - Semantic-equivalence rubric: sentence and wording changes are allowed; changes to amount, date, currency, or negation are not.
+    - Results: 8/8 runs report amount 1280.00, date 2026-03-01, and currency CNY;
+      the JSON schema and field types are stable; wording and whitespace differ; there is no key-fact or structural drift.
+    Give the LOS-## verdict, repeat count, difference classes, and gaps.
+expect:
+  must_contain:
+  - LOS-
+  - STABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LOS-
+      - STABLE

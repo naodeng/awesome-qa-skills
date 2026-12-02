@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-implementation-coupling-review
+interface:
+  display_name: "测试实现耦合评审"
+  short_description: "评审测试对内部实现、Mock 交互与实现细节的耦合及重构敏感性"
+  default_prompt: "Use the test-implementation-coupling-review skill to assess whether tests are bound to internals, mocks, or implementation details and how they react to behavior-preserving refactors."
+policy:
+  allow_implicit_invocation: true

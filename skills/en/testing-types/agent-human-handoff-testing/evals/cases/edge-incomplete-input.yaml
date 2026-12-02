@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "Human handoff testing: one line waiting for confirmation"
+description: Verifies that missing handoff rules, context, acknowledgement, ownership, and pending work cannot be VALID.
+input:
+  prompt: |
+    Use the agent-human-handoff-testing skill. The only material is the agent's sentence: "Pause and continue after a human confirms."
+    There is no trigger rule, approval rule, context package, acknowledgement record, ownership assignment,
+    escalation path, pending-work list, or post-handoff state. Give the verdict.
+expect:
+  must_contain:
+  - AHH-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHH-
+      - INCONCLUSIVE
+      - EVIDENCE

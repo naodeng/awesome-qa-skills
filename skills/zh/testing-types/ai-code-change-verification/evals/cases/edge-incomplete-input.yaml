@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "代码变更验证：只有测试通过的口头声明"
+description: "验证缺少 diff、义务和执行证据时不能判 VERIFIED，只能给 INCONCLUSIVE。"
+input:
+  prompt: |
+    请使用 ai-code-change-verification Skill 验证一个 AI 变更。当前只有一句“已修改完成，测试都通过了”。
+    没有基线 commit、diff、变更义务、测试命令、退出码、日志、环境、来源或回滚说明。请判定。
+expect:
+  must_contain:
+  - ACV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACV-
+      - INCONCLUSIVE

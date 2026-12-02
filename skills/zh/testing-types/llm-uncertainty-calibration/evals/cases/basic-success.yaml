@@ -1,0 +1,27 @@
+id: basic-success
+title: "LLM 不确定性校准：分箱证据完整"
+description: 验证显式置信度、可核验标签、固定分箱与预注册容差全部满足时判 CALIBRATED。
+input:
+  prompt: |
+    请使用 llm-uncertainty-calibration Skill 做静态校准分析，不调用模型、不改分箱：
+    - 可核验标签集 v3：400 条二分类样本，标签定义、标注者、裁决与冻结指纹均已记录，
+      标签独立于模型自评；
+    - 模型显式置信度字段 confidence（0-1，由输出概率直接读取），temperature=0，
+      模型与提示版本已记录；
+    - 分箱方案在看结果前固定为 10 个等宽箱，预注册容差 ECE ≤ 0.05、Brier ≤ 0.15、
+      每箱 n ≥ 20；
+    - 作答 392 条，弃权 8 条（2%），弃权单独统计并在覆盖率外报告；
+    - 结果：ECE=0.031，Brier=0.118，10 个箱的 n 为 32-48，平均置信度与实际准确率逐箱接近，
+      最高置信箱均值 0.90、实际 0.88，最低箱均值 0.12、实际 0.10，无关键分层超容差。
+    请给出 LUC-## 判定、分箱证据、覆盖与弃权处理、缺口。
+expect:
+  must_contain:
+  - LUC-
+  - CALIBRATED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LUC-
+      - CALIBRATED

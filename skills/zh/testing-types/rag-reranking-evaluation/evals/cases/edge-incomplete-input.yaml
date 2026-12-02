@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "重排评估：只有一句效果更好"
+description: 验证缺少候选池、k、标注、基线、指标与延迟数据时不能判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 rag-reranking-evaluation Skill。当前只有一句描述：“重排器升级后效果更好，请判断是否 EFFECTIVE。”
+    没有候选池与 k、相关标注版本、无重排基线、指标数值与口径、顺序测试、延迟数据或交叉编码器适配材料。请判定。
+expect:
+  must_contain:
+  - RRE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RRE-
+      - INCONCLUSIVE
+      - EVIDENCE

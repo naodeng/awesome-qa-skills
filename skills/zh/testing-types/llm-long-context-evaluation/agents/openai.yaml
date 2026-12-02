@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-long-context-evaluation
+interface:
+  display_name: "LLM 长上下文评估"
+  short_description: "按长度档位与证据位置评估长上下文召回、位置效应和截断"
+  default_prompt: "Use the llm-long-context-evaluation skill to assess long-context evidence recall and answer quality across length tiers and evidence positions."
+policy:
+  allow_implicit_invocation: true

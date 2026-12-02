@@ -1,0 +1,25 @@
+id: basic-success
+title: "Pairwise response evaluation: stable under both orders"
+description: Verifies CONSISTENT when blinded A/B comparison agrees under order swap and rubric evidence supports the preference.
+input:
+  prompt: |
+    Use the pairwise-response-evaluation skill for static evaluation only; do not execute the task or rewrite responses:
+    - Task: answer the same payment-reconciliation question, task version T-201, input and context frozen.
+    - Rubric v2 has three criteria: factual correctness, instruction coverage, citation verifiability; the tie threshold was declared before results.
+    - Both responses are blinded as X/Y and evaluated once as X→Y and once as Y→X with a fixed random seed.
+    - Under both orders X is better on "citation verifiability" and the other two criteria tie; evidence spans are attached.
+    - Length, format, and source cues are hidden; no position or identity bias was observed.
+    Give the PWR-## verdict, per-criterion rubric results, both-order results, evidence, and confidence, and end with the skill's token line.
+expect:
+  must_contain:
+  - PWR-
+  - CONSISTENT
+  - ORDER
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PWR-
+      - CONSISTENT
+      - ORDER

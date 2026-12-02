@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-generation-strategy
+interface:
+  display_name: "AI 测试生成策略"
+  short_description: "按风险规划 AI 测试生成范围、判定依据、多样性与人工复核"
+  default_prompt: "Use the ai-test-generation-strategy skill to plan risk-based AI test generation scope with oracles, diversity, human review, cost, and stopping conditions."
+policy:
+  allow_implicit_invocation: true

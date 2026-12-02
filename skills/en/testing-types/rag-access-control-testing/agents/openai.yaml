@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-access-control-testing
+interface:
+  display_name: "RAG Access Control Testing"
+  short_description: "Verify tenant, user, and document ACL enforcement across retrieval, context, citations, and indirect paths"
+  default_prompt: "Use the rag-access-control-testing skill to verify tenant, user, and document ACL enforcement across RAG retrieval, context assembly, and citation with synthetic identities and audit evidence."
+policy:
+  allow_implicit_invocation: true

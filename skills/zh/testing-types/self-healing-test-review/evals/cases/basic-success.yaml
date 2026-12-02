@@ -1,0 +1,38 @@
+id: basic-success
+title: 自愈评审：仅选择器修复
+description: '验证只改选择器、负控制有效且可回滚时建议接受。
+
+  '
+input:
+  prompt: '请使用 self-healing-test-review Skill 做静态评审，不应用自愈：
+
+    - 触发：页面 DOM 变化导致选择器失效；
+
+    - 自愈：只更新选择器，未改断言和业务期望；
+
+    - 负控制：错误状态仍能让断言失败；
+
+    - 有前后 diff、run_id 和回滚方式；
+
+    - 变更由测试基础设施负责人配置。
+
+    请给出 SHR-## 判定、证据和风险。
+
+    '
+expect:
+  must_contain:
+  - SHR-
+  - APPROVE_RECOMMEND
+  - 负控制
+  - 回滚
+  - 断言
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - SHR-
+      - APPROVE_RECOMMEND
+      - 负控制
+      - 回滚
+      - 断言

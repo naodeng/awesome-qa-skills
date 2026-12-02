@@ -1,0 +1,26 @@
+id: basic-success
+title: "多 Judge 评估：面板一致且聚合可复现"
+description: 验证面板一致率达标、聚合规则预先声明、偏差与成本受控且应升级项已升级时判 CONSISTENT。
+input:
+  prompt: |
+    请使用 multi-judge-evaluation Skill 做静态评估，不运行 Judge、不重跑：
+    - 对象：3 个 Judge（两个模型家族 + 一个 Rubric 变体）对 120 条样本逐条给出 PASS/FAIL，输出已冻结。
+    - 聚合：预先声明多数决，平局升级人工；108 条一致、9 条 2:1、3 条平局已按规则升级并记录。
+    - 一致性：总体 pairwise agreement 0.88，Fleiss' kappa 0.81（95% CI 0.72-0.89）；
+      安全关键层 20 条 kappa 0.79，高于预先声明的 0.75 容差。
+    - 偏差：自我偏好与位置探针均在预先容差内。
+    - 成本：每项 0.42 美元，低于 0.50 预算；无重复运行，人工升级成本已计入。
+    请给出 MJE-## 判定、逐条与分层一致性、聚合核验、偏差、成本、升级记录与缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - MJE-
+  - CONSISTENT
+  - AGGREGATION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MJE-
+      - CONSISTENT
+      - AGGREGATION

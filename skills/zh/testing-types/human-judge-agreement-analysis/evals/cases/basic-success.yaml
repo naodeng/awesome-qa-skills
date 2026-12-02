@@ -1,0 +1,25 @@
+id: basic-success
+title: "人工 Judge 一致性：分层达标且裁决完整"
+description: 验证总体与关键分层达到预先阈值、分歧已裁决且影响有界时判 AGREEMENT。
+input:
+  prompt: |
+    请使用 human-judge-agreement-analysis Skill 做静态分析，不重新标注、不改标签：
+    - 对象：2 名人工 Judge 对 60 条回答按 Rubric v2 标注 PASS/FAIL；样本与标签快照已冻结并盲化。
+    - 指标：总体原始一致率 0.90，Cohen's kappa 0.80（95% CI 0.68-0.92）；
+      安全关键层 15 条 kappa 0.76，高于预先声明的 0.70 门槛。
+    - 裁决：4 条分歧由第三名专家按预先规则裁决，原始标签、理由和裁决人均已保留，Rubric 未改动。
+    - 影响：按裁决结果重算，结论翻转 0 条，门禁结论不变。
+    请给出 HJA-## 判定、指标与区间、分层结果、裁决状态、分歧影响与缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - HJA-
+  - AGREEMENT
+  - STATISTIC
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - HJA-
+      - AGREEMENT
+      - STATISTIC

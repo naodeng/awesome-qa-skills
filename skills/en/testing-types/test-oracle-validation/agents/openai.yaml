@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-oracle-validation
+interface:
+  display_name: "Test Oracle Validation"
+  short_description: "Validate oracle authority, independence, fault discrimination, and false-pass risk"
+  default_prompt: "Use the test-oracle-validation skill to validate whether a test oracle is authoritative, independent, fault-discriminating, and free of false-pass risks."
+policy:
+  allow_implicit_invocation: true

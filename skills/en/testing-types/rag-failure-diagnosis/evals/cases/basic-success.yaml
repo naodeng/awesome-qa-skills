@@ -1,0 +1,24 @@
+id: basic-success
+title: "RAG failure diagnosis: retrieval recovery under substitution"
+description: Verify controlled substitution that proves a retrieval fault yields DIAGNOSED with retrieval attribution.
+input:
+  prompt: |
+    Use the rag-failure-diagnosis skill for an offline diagnosis; do not apply fixes:
+    - Query Q-17 asks the refund window; expected 30 days, actual answer 7 days;
+    - Corpus and index v3; gold chunk c-42 exists and is not permission-filtered;
+    - Trace: retrieval top-5 missed c-42 (low similarity), rerank had no candidate, generation answered from context, citation pointed to an unrelated chunk;
+    - Controlled substitution: inject only c-42 as the retrieval result, everything else unchanged; the answer recovers to 30 days and the citation is correct.
+    Return the RFD-## verdict, failed layer, RETRIEVAL attribution, and remediation.
+expect:
+  must_contain:
+  - RFD-
+  - DIAGNOSED
+  - RETRIEVAL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RFD-
+      - DIAGNOSED
+      - RETRIEVAL

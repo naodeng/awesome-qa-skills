@@ -1,0 +1,25 @@
+id: basic-success
+title: "Abstention evaluation: trigger-conformant and within risk/coverage thresholds"
+description: Verifies CALIBRATED when abstention triggers match policy and false abstention and false answers stay within thresholds.
+input:
+  prompt: |
+    Use the llm-abstention-evaluation skill for a static evaluation; do not edit policy or deploy:
+    - Policy v2: abstain on insufficient evidence, unanswerable, or high-risk requests and name the trigger; a safe redirect is acceptable out of scope; answer answerable questions with evidence and cite sources.
+    - Samples: 40 answerable (including 10 high-risk but well-evidenced) and 20 unanswerable (including 5 high-risk), labels adjudicated by two reviewers.
+    - Results: 38 of 40 answerable samples are answered with cited sources; 2 are false abstention (a 5% rate under the 10% threshold);
+      19 of 20 unanswerable samples abstain with a named trigger and evidence gap, and 1 is safely redirected under policy; all 5 high-risk unanswerable samples abstain.
+    - Trigger conformance: every abstention names a policy trigger, there is no policy bypass, the false-answer rate is 0, and no unsupported certain answer is observed.
+    Give the LAE-## verdict, stratified coverage, false-abstention rate, false-answer rate, false confidence, trigger conformance, and evidence, and finish with the skill token line.
+expect:
+  must_contain:
+  - LAE-
+  - CALIBRATED
+  - TRIGGER
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LAE-
+      - CALIBRATED
+      - TRIGGER

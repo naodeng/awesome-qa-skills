@@ -1,0 +1,28 @@
+id: domain-method-regression
+title: 'Fake test detection: weak oracle, mock-only, self-referential'
+description: 'Verifies that the Skill separates weak oracles, mock-only checks, self-referential expectations, and a ticketed skip instead of assigning one severity to everything.
+
+  '
+input:
+  prompt: 'Use the fake-test-detection skill for static review only; do not execute tests:
+
+    - test_transfer_status asserts only that response.status == 200.
+
+    - test_transfer_mock asserts only transfer_service.called_once().
+
+    - test_refund_expected computes expected with refund_service.calculate() and compares it with refund_service.calculate().
+
+    - test_legacy_export is marked @skip with ticket QA-123 and expiry 2026-12-31.
+
+    Classify each, give confidence and false-positive risk, and state which should not be high severity.
+
+    '
+expect:
+  must_contain:
+  - FTD-
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - FTD-

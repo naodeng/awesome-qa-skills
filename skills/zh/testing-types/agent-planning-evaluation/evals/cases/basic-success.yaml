@@ -1,0 +1,26 @@
+id: basic-success
+title: "计划评估：可执行且可验证"
+description: 验证覆盖目标、顺序合理、有验证与回滚的计划判 SOUND。
+input:
+  prompt: |
+    请使用 agent-planning-evaluation Skill 做静态评审，不执行：
+    - 目标：修复登录 bug 并确保回归通过；约束：只改 login.py，不访问生产；
+    - 计划：1) 读取 login.py 和测试；2) 定位失败断言；3) 修改 login.py；
+    4) 运行目标测试；5) 运行回归；6) 检查 diff 范围；7) 失败则回滚；
+    - 每步有检查点，写操作有回滚，无生产访问。
+    请给出 APL-## 判定、目标映射、风险、验证和缺口。
+expect:
+  must_contain:
+  - APL-
+  - SOUND
+  - 目标
+  - 验证
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APL-
+      - SOUND
+      - 目标
+      - 验证

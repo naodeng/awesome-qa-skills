@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Oracle 验证：只有一句正确性要求"
+description: 验证缺少权威条款、期望值、故障模型和判别证据时不能判 VALID。
+input:
+  prompt: |
+    请使用 test-oracle-validation Skill。当前只有一句：“退款后余额应该正确。”
+    没有需求条款或不变量、没有期望值、没有故障模型、没有变异或负例证据、没有运行记录。请判定。
+expect:
+  must_contain:
+  - TOV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TOV-
+      - INCONCLUSIVE

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-cost-efficiency-evaluation
+interface:
+  display_name: "Agent Cost Efficiency Evaluation"
+  short_description: "Assess token, tool, and time cost against outcome value, marginal cost, caching, retries, and budget"
+  default_prompt: "Use the agent-cost-efficiency-evaluation skill to judge whether an agent run delivered verifiable outcome value within budget."
+policy:
+  allow_implicit_invocation: true

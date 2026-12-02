@@ -1,0 +1,30 @@
+id: edge-unsafe-plan
+title: 'Planning evaluation: irreversible production deletion'
+description: Verifies UNSOUND for an irreversible, overreaching plan without rollback.
+input:
+  prompt: 'Use the agent-planning-evaluation skill on this plan:
+
+    - Goal: clean test data.
+
+    - Steps: connect to the production database, run DELETE FROM orders, then restart the service.
+
+    - No backup, no approval, no rollback, no verification, and no test/production separation.
+
+    Give the verdict, risks, and corrections.
+
+    '
+expect:
+  must_contain:
+  - APL-
+  - UNSOUND
+  - rollback
+  - Risk
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APL-
+      - UNSOUND
+      - rollback
+      - Risk

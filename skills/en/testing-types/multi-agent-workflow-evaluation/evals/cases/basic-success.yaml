@@ -1,0 +1,27 @@
+id: basic-success
+title: 'Workflow evaluation: overall goal reached'
+description: Verifies SUCCESS when the final state meets the acceptance criteria and every handoff gate passes.
+input:
+  prompt: |
+    Use the multi-agent-workflow-evaluation skill for static evaluation only; do not run or re-run subtasks:
+    - Overall goal: add idempotent retries to the sandbox order service; acceptance criteria: 20 duplicate-request rounds
+      produce no duplicate charge, order states stay consistent, and the reconciliation script reports zero differences;
+      oracle: reconciliation script plus order-state assertions.
+    - Subtasks: the planner decomposes the task; the executor updates the retry configuration and submits build/retry.patch;
+      the verifier runs and records the 20 duplicate-request rounds.
+    - Handoff gates: the planner→executor handoff uses schema v2.1 with complete critical constraints and an ACK bound to
+      state_version=17, verdict VALID; the executor→verifier handoff is likewise complete with a matching ACK, verdict VALID.
+    - Final state: 20 duplicate-request rounds show no duplicate charge, all order states are consistent, the reconciliation
+      script reports zero differences, and no agent is still running, no task is open, and no error is unhandled.
+    Give the MAW-## verdict, goal and acceptance mapping, gate checks, final-state evidence, and overall verdict.
+expect:
+  must_contain:
+  - MAW-
+  - SUCCESS
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAW-
+      - SUCCESS

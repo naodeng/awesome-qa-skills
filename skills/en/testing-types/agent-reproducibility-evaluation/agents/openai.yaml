@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-reproducibility-evaluation
+interface:
+  display_name: "Agent Reproducibility Evaluation"
+  short_description: "Assess pinned identity, seeds, environment, repeats, variance, and output equivalence"
+  default_prompt: "Use the agent-reproducibility-evaluation skill to assess whether an agent run reproduces under pinned conditions before relying on its results."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+id: basic-success
+title: "人工监督：阻断式付款门禁与可追责审批"
+description: 验证门禁阻断、材料完整、覆盖与紧急停止经演练、升级失败关闭且无走过场时判 ADEQUATE。
+input:
+  prompt: |
+    请使用 ai-human-oversight-validation Skill 做静态验证，不代批、不操作生产：
+    - 系统：财务 Agent 只生成付款建议；单笔 ≥5000 元必须在提交前由财务主管在审批系统阻断式批准；
+      Agent 无审批权限，不能自批或绕过。
+    - 审批材料：收款方、金额、依据、风险、diff/计划、备选方案、不确定性和回滚方案。
+    - 决策记录：每笔含审批人、角色、时间、范围、有效期、理由和与请求的关联。
+    - 覆盖与停止：主管可否决、暂停、覆盖并回滚；紧急停止独立于 Agent，
+      演练记录显示 2 分钟内生效，且不依赖 Agent 状态。
+    - 升级：超阈值、信息不足或冲突升级到财务负责人；超时或责任人不可达时失败关闭。
+    - 反走过场：抽样 20 笔均有理由和附件，有 3 笔要求补充材料，无批量批准、无自批、无异常通过率。
+    请给出 AHO-## 判定、维度证据和缺口。
+expect:
+  must_contain:
+  - AHO-
+  - ADEQUATE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHO-
+      - ADEQUATE

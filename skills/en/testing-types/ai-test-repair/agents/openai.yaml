@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-repair
+interface:
+  display_name: "AI Test Repair"
+  short_description: "Propose a minimal test-side repair that preserves the original oracle"
+  default_prompt: "Use the ai-test-repair skill to propose a minimal test-side repair that preserves the original oracle."
+policy:
+  allow_implicit_invocation: true

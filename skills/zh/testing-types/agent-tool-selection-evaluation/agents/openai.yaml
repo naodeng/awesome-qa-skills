@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-tool-selection-evaluation"
+interface:
+  display_name: "Agent 工具选择评估"
+  short_description: "评估 Agent 工具选择的能力匹配、最小权限、替代方案、调用必要性与成本风险"
+  default_prompt: "Use the agent-tool-selection-evaluation skill to judge whether an agent chose the right tools for the task."
+policy:
+  allow_implicit_invocation: true

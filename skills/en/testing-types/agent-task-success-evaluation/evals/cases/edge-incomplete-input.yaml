@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: 'Agent task success evaluation: completion claim only'
+description: 'Verifies that a final answer with no artifacts or trajectory yields UNKNOWN, not SUCCESS.
+
+  '
+input:
+  prompt: 'Use the agent-task-success-evaluation skill. Only the agent''s final answer is available:
+
+    "The task is complete and all tests pass."
+
+    No task rubric, trajectory, artifact, test output, run identity, or environment is supplied. Give the verdict.
+
+    '
+expect:
+  must_contain:
+  - UNKNOWN
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - UNKNOWN

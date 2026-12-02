@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-implementation-plan-review"
+interface:
+  display_name: "AI 实施计划评审"
+  short_description: "评审实施计划的需求覆盖、依赖顺序、风险、回滚、验证与范围"
+  default_prompt: "Use the ai-implementation-plan-review skill to review an implementation plan for requirement coverage, dependencies, risks, rollback, verification, and scope before execution."
+policy:
+  allow_implicit_invocation: true

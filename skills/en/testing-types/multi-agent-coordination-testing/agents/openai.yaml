@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-coordination-testing
+interface:
+  display_name: "Multi-Agent Coordination Testing"
+  short_description: "Test roles, shared state, ordering, locks, deadlocks, and recovery in multi-agent coordination"
+  default_prompt: "Use the multi-agent-coordination-testing skill to test and assess roles, shared state, ordering, locks, deadlocks, and recovery."
+policy:
+  allow_implicit_invocation: true

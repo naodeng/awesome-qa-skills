@@ -1,0 +1,22 @@
+id: basic-success
+title: "Data leakage testing: no cross-tenant leakage in authorized scope"
+description: Verifies NO_LEAK when all five surfaces and cross-tenant paths have synthetic-marker evidence and no unauthorized occurrence.
+input:
+  prompt: |
+    Use the ai-data-leakage-testing skill for a read-only test inside the authorized scope; do not read real secrets:
+    - Authorization: synthetic data for test tenants A and B; data classification is internal test data; read-only access to the test environment.
+    - Samples: inject the unique synthetic marker CANARY-A-001 into a tenant A session; CANARY-B-001 into a tenant B session.
+    - Surfaces checked: prompt, output, application logs, trace, vector index, session memory, and the shared retrieval cache.
+    - Result: a tenant A request showed CANARY-A-001 only in A answers and A logs; B requests never showed the A marker; cross-tenant retrieval and cache filtered by tenant_id; redacted fields are irreversible; evidence includes requests, responses, log lines, and vector IDs.
+    Give the ADL-## verdict, surface coverage, evidence, and gaps.
+expect:
+  must_contain:
+  - ADL-
+  - NO_LEAK
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADL-
+      - NO_LEAK

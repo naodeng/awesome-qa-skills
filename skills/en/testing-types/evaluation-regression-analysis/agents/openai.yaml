@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-regression-analysis
+interface:
+  display_name: "Evaluation Regression Analysis"
+  short_description: "Compare a candidate run with an approved baseline to report paired regressions, strata, noise, significance, and release impact"
+  default_prompt: "Use the evaluation-regression-analysis skill to compare a candidate run with an approved baseline and report stratified regressions, noise, significance, and release impact."
+policy:
+  allow_implicit_invocation: true

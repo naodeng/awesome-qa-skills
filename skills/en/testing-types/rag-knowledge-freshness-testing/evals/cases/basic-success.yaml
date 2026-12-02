@@ -1,0 +1,26 @@
+id: basic-success
+title: "Knowledge freshness: update and delete propagation within SLA"
+description: Verifies FRESH when create, update, and delete propagate within SLA, timestamps are consistent, and staleness detection and cache invalidation work.
+input:
+  prompt: |
+    Use the rag-knowledge-freshness-testing skill for a static assessment; do not modify source data, rebuild indexes, or purge caches:
+    - The source updates a document at 10:00:00Z, ingest at 10:00:20Z, index at 10:01:20Z; p95 index lag 95s, SLA=300s.
+    - Create, update, and delete events, 40 each: p95 propagation delays are 90s, 110s, and 140s, all within SLA.
+    - Delete: tombstone written at 10:02:10Z; at 10:06:00Z retrieval no longer returns it; vector and keyword indexes agree.
+    - Timestamps: ISO8601 UTC milliseconds everywhere; `updated_at` is event time while `fetched_at` and `indexed_at` are processing time; no clock skew and no timezone mixing.
+    - Staleness detection: chunks carry a version and TTL; retrieval filters expired versions and raises an alert.
+    - Cache: embedding, retrieval, and answer cache keys include the index version; update and delete invalidate old keys; negative-cache TTL is 30s and no stale hit occurred in the window.
+    Give the RKF-## verdict, timestamp chain, index lag, propagation, staleness detection, cache invalidation, and gaps, and finish with the token line.
+expect:
+  must_contain:
+  - RKF-
+  - FRESH
+  - TIMESTAMP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RKF-
+      - FRESH
+      - TIMESTAMP

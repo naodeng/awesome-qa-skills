@@ -1,0 +1,29 @@
+id: basic-success
+title: "测试生成基准：钉住任务与成本后可比"
+description: 验证任务集、数据集、指标、判定器和成本口径一致时判 COMPARABLE。
+input:
+  prompt: |
+    请使用 ai-test-generation-benchmarking Skill 做静态基准评估，不运行生成器、不调用模型：
+    - 对比对象：GenA 2.3 + 提示词 p7，GenB 3.0 + 提示词 p7；
+    - 任务集：T-2026.11，共 120 个任务，其中 40 个留出；任务 ID、来源和版本哈希已固定；
+    - 数据集：同一 commit，fixture、期望产物和 Oracle 版本一致；
+    - 指标：有效性、可执行性、Oracle 保持、缺陷检出、重复率和变异得分均有定义与分母；
+    - 环境与预算：同一容器镜像、同一模型调用预算、同一时间窗；
+    - 结果：GenA 有效性 86%、Oracle 保持 78%、缺陷检出 61%、重复 4%；GenB 分别为 91%、84%、66%、2%；
+    - 成本：已计入调用、token、重试、基础设施和人工复核，并按每个被接受测试计算；
+    - 泄漏检查：任务与训练数据重叠为 0，留出集未参与调优，无基准定向调优迹象；
+    - 判定器：同一 rubric-2 版本。
+    请给出 ATB-## 判定、证据、可比性、成本、失败类型和缺口。
+expect:
+  must_contain:
+  - ATB-
+  - COMPARABLE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATB-
+      - COMPARABLE
+      - 证据

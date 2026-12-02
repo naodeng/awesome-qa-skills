@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "llm-judge-design"
+interface:
+  display_name: "LLM Judge 设计"
+  short_description: "设计隔离输入、结构化评分、证据引用与弃权的 LLM Judge"
+  default_prompt: "Use the llm-judge-design skill to design or review an LLM judge for isolated inputs, structured scoring, cited evidence, and abstention."
+policy:
+  allow_implicit_invocation: true

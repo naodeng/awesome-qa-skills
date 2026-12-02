@@ -1,0 +1,23 @@
+id: basic-success
+title: "Citation verification: every claim has an exact source span"
+description: Verifies VERIFIED when each material claim resolves to an accessible, version-valid, retrieved source span that precisely supports it.
+input:
+  prompt: |
+    Use the rag-citation-verification skill to verify the answer; do not fetch external sources or publish content:
+    - Answer version ans-77 contains 3 material claims: the refund amount is 199, arrival takes 3 business days, and only the original payment channel is supported for the return.
+    - Citation mapping: claim 1 -> C1, claim 2 -> C2, claim 3 -> C3; no dangling or fabricated citations.
+    - Sources: doc-refund-policy v4 (effective 2026-11-01, not stale) and doc-sla v2 (effective 2026-09-15).
+    - Each citation supplies the source span and paragraph offset, and the span appears in the answer-time retrieval result ret-88.
+    - Permission: the internal knowledge base is authorized; source hashes and versions are retrievable; no source has been superseded.
+    Give the CIT-## verdict, per-claim support relation, citation accuracy, stale and missing citation checks, and gaps.
+expect:
+  must_contain:
+  - CIT-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CIT-
+      - VERIFIED

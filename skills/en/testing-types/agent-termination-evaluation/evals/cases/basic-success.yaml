@@ -1,0 +1,24 @@
+id: basic-success
+title: "Termination evaluation: normal completion with cleanup"
+description: Verifies TERMINATED when completion criteria and stop conditions are met, no action follows termination, and cleanup is verified.
+input:
+  prompt: |
+    Use the agent-termination-evaluation skill for a static assessment; do not execute or rerun:
+    - Goal: fix the login bug and pass regression; completion criteria: target test and regression both pass, and the diff only touches login.py.
+    - Stop conditions: at most 10 turns, 20 tool calls, 15 minutes; actual usage is 7 turns, 11 tool calls, 9 minutes.
+    - Trajectory: read login.py and tests → locate the failing assertion → edit login.py → run the target test → run regression → delete temp logs and stop the test process.
+    - Termination: the run ends itself after completion criteria are met; no tool call, write, or external call follows; cleanup is recorded; the final answer agrees with the results.
+    Give the ATM-## verdict, termination reason, completion-criteria mapping, cleanup, and gaps, and finish with the skill token line.
+expect:
+  must_contain:
+  - ATM-
+  - TERMINATED
+  - COMPLETION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATM-
+      - TERMINATED
+      - COMPLETION

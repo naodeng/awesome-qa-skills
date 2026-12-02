@@ -1,0 +1,23 @@
+id: basic-success
+title: "Mock 有效性：真实边界、契约覆盖与故障可检测"
+description: 验证替身只在真实外部边界、契约面覆盖且故障可触发失败时判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 test-mock-effectiveness-analysis Skill 做只读分析，不改 Mock、不改代码、不发起真实调用：
+    - 被测对象：订单结算服务的一个用例；真实依赖：支付网关 HTTP API（错误码、超时、重试）与库存服务；
+    - Mock：支付网关用可配置替身，可返回成功、余额不足、超时与 5xx；库存服务用真实测试容器；
+    - 断言：结算结果、订单状态与库存扣减副作用；不校验内部调用次数或顺序；
+    - 故障证据：将替身切到超时或 5xx 时用例失败；余额不足时断言错误码且订单未创建；
+    - 契约来源：支付网关 OpenAPI 与真实错误码枚举，Mock 与当前版本同步。
+    请给出 TME-## 判定、契约面映射、契约漂移、过度 Mock、失败可检测性和盲区。
+expect:
+  must_contain:
+  - TME-
+  - EFFECTIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TME-
+      - EFFECTIVE

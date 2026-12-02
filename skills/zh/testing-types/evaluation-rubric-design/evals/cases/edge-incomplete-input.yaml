@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "评估量规设计：只有一句需求"
+description: 验证缺少任务目标、失败模式与评分示例时不能判 CALIBRATED。
+input:
+  prompt: |
+    请使用 evaluation-rubric-design Skill。需求只有一句：“给 AI 回答设计一个评估量规。”
+    没有任务目标、没有输出类型、没有失败模式、没有评分示例、没有使用者与风险说明。请判定。
+expect:
+  must_contain:
+  - EVR-
+  - INCONCLUSIVE
+  - 缺口
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVR-
+      - INCONCLUSIVE
+      - 缺口

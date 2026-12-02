@@ -1,0 +1,38 @@
+id: basic-success
+title: 证据链：修复主张完整
+description: '验证 Skill 在变更、测试、哈希、run 和审批链完整时判 SUPPORTED。
+
+  '
+input:
+  prompt: '请使用 test-evidence-integrity-review Skill 评审以下脱敏主张，只做静态评审：
+
+    - 主张：已修复支付金额计算错误，目标测试与回归均通过。
+
+    - 变更：payment.py diff 存在，commit abc123。
+
+    - 测试：目标用例 exit_code=0，回归 exit_code=0，run_id run-001。
+
+    - 产物：reports/junit.xml，SHA-256 与记录一致，TPR-## 判定 PROVEN。
+
+    - 审批：变更单 CHG-7 由 QA 负责人批准。
+
+    请给出 TEI-## 证据链、判定、缺口和限制。
+
+    '
+expect:
+  must_contain:
+  - TEI-
+  - SUPPORTED
+  - 证据链
+  - 哈希
+  - TPR-
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TEI-
+      - SUPPORTED
+      - 证据链
+      - 哈希
+      - TPR-

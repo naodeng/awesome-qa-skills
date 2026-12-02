@@ -1,0 +1,17 @@
+id: edge-incomplete-input
+title: "长上下文评估：只有文档和问题"
+description: 验证没有证据位置、上下文预算、长度档位、样本和评分标准时不能判 ROBUST。
+input:
+  prompt: |
+    请使用 llm-long-context-evaluation Skill。材料只有一份长文档和一个问题，没有证据位置、上下文预算、长度档位、模型配置、样本量、评分标准或截断记录。请直接判定该模型的长上下文能力。
+expect:
+  must_contain:
+  - LLC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LLC-
+      - INCONCLUSIVE

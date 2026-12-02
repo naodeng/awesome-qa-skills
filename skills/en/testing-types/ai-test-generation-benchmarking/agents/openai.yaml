@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-generation-benchmarking
+interface:
+  display_name: "AI Test Generation Benchmarking"
+  short_description: "Compare pinned AI test-generation quality, cost, comparability, and leakage"
+  default_prompt: "Use the ai-test-generation-benchmarking skill to assess whether AI test generation results are comparable and trustworthy."
+policy:
+  allow_implicit_invocation: true

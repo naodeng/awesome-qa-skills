@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-abstention-evaluation
+interface:
+  display_name: "LLM 弃权评估"
+  short_description: "评估 LLM 弃权触发、错误拒答、错误作答、覆盖率、风险与错误自信"
+  default_prompt: "Use the llm-abstention-evaluation skill to judge whether an LLM abstains on policy triggers without over-refusing answerable questions."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: distributed-transaction-testing
+interface:
+  display_name: "分布式事务测试"
+  short_description: "覆盖 saga/2PC/outbox 的边界、补偿、重试与幂等，检出部分提交后的补偿失败并控制误报"
+  default_prompt: "Use the distributed-transaction-testing skill to test saga, 2PC, and outbox flows for compensation failure, retries, idempotency, and partial-failure consistency with evidence."
+policy:
+  allow_implicit_invocation: true

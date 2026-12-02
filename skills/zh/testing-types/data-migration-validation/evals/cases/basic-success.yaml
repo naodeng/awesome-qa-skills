@@ -1,0 +1,27 @@
+id: basic-success
+title: "数据迁移验证：映射、对账与回滚完整"
+description: 验证源-目标映射、完整性、转换、对账与回滚证据齐全时判 VALID。
+input:
+  prompt: |
+    请使用 data-migration-validation Skill 做静态迁移验证，不连接数据库、不执行迁移：
+    - 迁移：orders_v1 → orders_v2，源表 120,000 行，目标表 120,000 行；
+    - 源-目标字段映射与类型转换规则已提供，含状态枚举映射与日期时区转换；
+    - 完整性：行数、主键集合、金额汇总一致；
+    - 转换：抽样 500 行，金额误差为 0，枚举值全部落在目标域；
+    - 对账：按日、按状态、按金额区间三层对账一致；
+    - 回滚：保留源表快照与回滚脚本，演练回滚 12 分钟；
+    - 切换：灰度 10% 读流量后全量，停止条件与回滚窗口已定义。
+    请给出 DMV-## 判定、源-目标映射、对账、回滚、证据和缺口。
+expect:
+  must_contain:
+  - DMV-
+  - VALID
+  - 对账
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DMV-
+      - VALID
+      - 对账

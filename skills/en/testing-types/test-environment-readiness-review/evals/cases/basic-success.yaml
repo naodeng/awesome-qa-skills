@@ -1,0 +1,28 @@
+id: basic-success
+title: "Readiness review: all six dimensions evidenced"
+description: Verifies READY when configuration, version, data, access, monitoring, and reset all have evidence and no blocker.
+input:
+  prompt: |
+    Use the test-environment-readiness-review skill for a static review only; do not connect to or modify the environment:
+    - System under test: order service; test type: regression; target environment: staging; time window: today 20:00-23:00.
+    - Configuration: environment variables, feature flags, endpoints, and timeouts have expected and observed values; configuration hash matches.
+    - Versions: application build 4.8.0, database schema v27, and test code version match the target.
+    - Data: masked seed snapshot ID, test account roles, data volume, and cleanup script are supplied.
+    - Access: least-privilege test account, credential reference location, network routes, and callback addresses are verified.
+    - Monitoring: logs, metrics, traces, alert routing, and correlation IDs are sampled.
+    - Reset: snapshot restore script and idempotent rerun record are supplied.
+    - Critical dependency probes: database, queue, cache, and authentication all return success.
+    Give the TER-## verdict, Evidence, blockers, and gaps.
+expect:
+  must_contain:
+  - TER-
+  - READY
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TER-
+      - READY
+      - Evidence

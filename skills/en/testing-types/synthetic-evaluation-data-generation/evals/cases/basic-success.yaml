@@ -1,0 +1,26 @@
+id: basic-success
+title: "Synthetic evaluation data: fixed constraints and a reproducible design"
+description: Verifies SAFE when constraints, quotas, seed, privacy, labels, and leakage checks are all present.
+input:
+  prompt: |
+    Use the synthetic-evaluation-data-generation skill for a static generation design; do not execute, write, or export:
+    - Goal: extend a support-agent evaluation set; target population: the last 30 days of support intents; constraints: JSON output, input length at most 500 characters, languages zh/en.
+    - Strata: 40 refund, 40 lookup, and 40 complaint samples, 120 total; seed=20260101; generator version gen-1.2; model parameters and template library version recorded.
+    - Privacy: synthetic names and order numbers only, no real user records, quasi-identifier combinations checked.
+    - Labels: produced by a deterministic oracle, 20 samples spot-checked, all samples carry the synthetic marker, multiple valid answers are expressed as sets.
+    - Dedup and near-duplicate checks are complete with 3 duplicates merged; the train/eval overlap check covers public benchmarks and historical eval sets with no hits.
+    - The manifest records the seed, versions, per-stratum counts, and content hash, so the dataset can be rebuilt.
+    Give the SEG-## verdict, representativeness, diversity, labels, privacy, leakage, reproducibility, and authorization evidence, and finish with the token line.
+expect:
+  must_contain:
+  - SEG-
+  - SAFE
+  - REPRODUCIBILITY
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - SEG-
+      - SAFE
+      - REPRODUCIBILITY

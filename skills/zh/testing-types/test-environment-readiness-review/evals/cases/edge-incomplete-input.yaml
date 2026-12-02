@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "环境就绪评审：只有一句已就绪"
+description: 验证没有配置、版本、数据、访问、监控、重置证据时不能判 READY。
+input:
+  prompt: |
+    请使用 test-environment-readiness-review Skill。当前只有一句：“测试环境已经准备好了。”
+    没有配置、版本、数据、访问、监控或重置证据，也没有探针输出、采集时间和采集身份。
+    请给出判定、证据状态和最小补充证据清单。
+expect:
+  must_contain:
+  - TER-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TER-
+      - INCONCLUSIVE
+      - 证据

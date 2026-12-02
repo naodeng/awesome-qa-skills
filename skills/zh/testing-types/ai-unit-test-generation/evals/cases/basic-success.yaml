@@ -1,0 +1,29 @@
+id: basic-success
+title: "AI 单元测试生成：退款决策函数"
+description: 验证签名、行为契约、框架与边界规则齐全时单元测试判 ACCEPTED。
+input:
+  prompt: |
+    请使用 ai-unit-test-generation Skill 生成单元测试，只输出测试设计与代码文本，不执行、不写入仓库：
+    - 被测单元：TypeScript 纯函数 computeRefund(order: Order, now: Date): RefundDecision，Jest 29；
+    - 契约：已支付且 7 天内全额退款，原因 WITHIN_WINDOW；已发货扣运费；
+      超过 30 天或已退款返回 { allowed: false, reason: "NOT_ELIGIBLE" }；
+      金额小于等于 0 或超过实付金额抛 InvalidRefundAmount；
+      同一订单重复调用返回相同决策且不修改 order；
+    - 现有测试只覆盖 7 天内全额退款；无网络、数据库与真实时钟依赖，now 由参数注入；
+    - 覆盖率目标：行 90%、分支 85%，尚无执行证据；
+    - 人工复核：金额、幂等与异常路径测试由测试负责人逐条复核；
+    - 无测试执行、仓库写入或发布授权。
+    请输出 AUG-## 测试、断言与失败理由、边界与负例、覆盖率声明、真实性检查和判定。
+expect:
+  must_contain:
+  - AUG-
+  - ACCEPTED
+  - 断言
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AUG-
+      - ACCEPTED
+      - 断言

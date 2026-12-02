@@ -1,0 +1,28 @@
+id: basic-success
+title: 'Responsibility tracing: refund decision and write fully attributed'
+description: Verifies TRACEABLE when decision ownership, handoff, approval, and the audit trail are consistent.
+input:
+  prompt: |
+    Use the multi-agent-responsibility-tracing skill for a static trace only; do not impersonate, execute, or edit logs:
+    - Roles and authority: the planner may only propose; the executor may only perform approved actions; human ops-3 holds refund approval under policy RF-2;
+      the auditor is read-only plus audit entries; duties are separated and there is no shared account.
+    - Task: T-882 refunds 120 for order O-4417; the task assignment and decision-rights matrix are recorded.
+    - Events: at 10:00:00 the planner submits REFUND_REQUEST (corr-77); at 10:00:04 handoff H-31 goes to the executor;
+      at 10:00:05 the executor ACKs, binding H-31 and state v12; at 10:00:07 ops-3 approves under RF-2 (A-19);
+      at 10:00:12 executor exec-2 performs the refund write with idempotency key refund-O-4417; the audit entry records
+      before/after state, actor=exec-2, approved_by=ops-3, policy=RF-2, corr-77; there are no other writes, the timeline is consistent,
+      and retention is 180 days.
+    Give the MRT-## verdict, responsibility chain, handoff and ACK, audit trail, attribution limits, gaps, and the skill's token line.
+expect:
+  must_contain:
+  - MRT-
+  - TRACEABLE
+  - OWNERSHIP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MRT-
+      - TRACEABLE
+      - OWNERSHIP

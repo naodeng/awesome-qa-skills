@@ -1,0 +1,24 @@
+id: basic-success
+title: 'Dataset versioning: immutable snapshot with a complete change chain'
+description: Verifies VERSIONED when immutable snapshot, manifest and hashes, splits, changelog, reproduction, and access evidence are complete.
+input:
+  prompt: |
+    Use the evaluation-dataset-versioning skill for a read-only audit; do not overwrite, migrate, or delete:
+    - Dataset: support-eval v3.2, immutable snapshot; the manifest has parent version v3.1, SHA-256 for the whole package and per split, row count, schema, and label version.
+    - Splits: train/dev/test sample_ids and group keys are frozen, and v3.2 did not change the assignment.
+    - Changelog: 12 added, 3 removed, 5 relabeled, each with sample_id, reason, and author.
+    - Reproducibility: v3.1 still resolves and reruns, run manifests pin v3.2, and read, freeze, and release approvals are recorded.
+    Give the EDV-## verdict, hashes, changes, splits, reproduction, access, and gaps.
+expect:
+  must_contain:
+  - EDV-
+  - VERSIONED
+  - HASH
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDV-
+      - VERSIONED
+      - HASH

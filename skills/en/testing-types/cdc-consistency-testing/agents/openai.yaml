@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "cdc-consistency-testing"
+interface:
+  display_name: "CDC Consistency Testing"
+  short_description: "Review capture, order, duplicates, schema evolution, tombstones, lag, and idempotent apply"
+  default_prompt: "Use the cdc-consistency-testing skill to assess whether a CDC pipeline stays consistent with its source across capture, replay, schema evolution, tombstones, and lag."
+policy:
+  allow_implicit_invocation: true

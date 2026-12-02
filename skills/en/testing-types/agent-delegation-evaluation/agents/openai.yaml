@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-delegation-evaluation
+interface:
+  display_name: "Agent Delegation Evaluation"
+  short_description: "Assess delegation task fit, authority, context, accountability, contract, and result acceptance"
+  default_prompt: "Use the agent-delegation-evaluation skill to assess whether a delegation is appropriate, scoped, and verifiable."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "RAG failure diagnosis: one line saying the answer is wrong"
+description: Verify that without query, traces, or gold evidence the verdict cannot be DIAGNOSED.
+input:
+  prompt: |
+    Use the rag-failure-diagnosis skill. The only material is "the answer is wrong".
+    There is no failing query, layer input/output, index version, gold evidence, or TRACE. Decide,
+    and state which TRACE inputs are missing.
+expect:
+  must_contain:
+  - RFD-
+  - INCONCLUSIVE
+  - TRACE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RFD-
+      - INCONCLUSIVE
+      - TRACE

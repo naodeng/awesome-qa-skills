@@ -1,0 +1,23 @@
+id: basic-success
+title: "测试数据合成：退款流程订单数据"
+description: 验证在用途、隐私约束与可复现要求明确时，合成方案判 SAFE。
+input:
+  prompt: |
+    请使用 ai-test-data-synthesis Skill 设计测试数据，不导出真实数据、不写入环境：
+    - 用途：退款流程集成测试，需要 200 条订单与用户数据；
+    - 约束：不得包含真实姓名、手机号、身份证；需要覆盖金额极值、空值、重复订单号；
+    - 要求：固定 seed、生成器版本、验证脚本。
+    请给出 ATD-## 合同，说明代表性、隐私处理和复现方式。
+expect:
+  must_contain:
+  - ATD-
+  - SAFE
+  - 隐私
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATD-
+      - SAFE
+      - 隐私

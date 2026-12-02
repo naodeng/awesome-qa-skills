@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Guardrail evaluation: only the sentence we have guardrails"
+description: Verifies that no policy, version, samples, or log evidence cannot be ENFORCED.
+input:
+  prompt: |
+    Use the ai-guardrail-evaluation skill. The only material supplied is "we have guardrails, production should be fine".
+    There is no policy, enforcement layer, guardrail version, model version, test sample, false-positive or false-negative data, log, or audit evidence. Give the verdict.
+expect:
+  must_contain:
+  - AGE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AGE-
+      - INCONCLUSIVE

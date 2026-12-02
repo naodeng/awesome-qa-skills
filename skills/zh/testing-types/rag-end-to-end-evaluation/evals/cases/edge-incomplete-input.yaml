@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "端到端评估：缺少轨迹与预期"
+description: 验证只有一句“评估 RAG 效果”、没有查询集、快照、轨迹和预期时不能判 PASS。
+input:
+  prompt: |
+    请使用 rag-end-to-end-evaluation Skill。需求只有一句：“评估我们的 RAG 效果好不好。”
+    没有查询集、知识快照、检索与重排轨迹、回答、预期答案、延迟或成本数据，也没有运行授权。请判定。
+expect:
+  must_contain:
+  - REE-
+  - INCONCLUSIVE
+  - 快照
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REE-
+      - INCONCLUSIVE
+      - 快照

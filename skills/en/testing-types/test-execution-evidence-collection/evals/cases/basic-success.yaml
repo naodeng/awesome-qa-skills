@@ -1,0 +1,32 @@
+id: basic-success
+title: 'Evidence collection: complete run'
+description: 'Verifies that the Skill produces a manifest with commands, exit code, artifact hashes, environment, and run identity.
+
+  '
+input:
+  prompt: 'Use the test-execution-evidence-collection skill for this sanitized run:
+
+    - commit abc123, tree def456, run_id run-001;
+
+    - command pytest tests/, exit code 0;
+
+    - logs/pytest.log, reports/junit.xml (SHA-256 known);
+
+    - Ubuntu 24.04, Python 3.12, requirements.lock;
+
+    - run time 2026-11-30 10:00-10:05, no sensitive data.
+
+    Produce the TEC-## manifest, hashes, states, and handoff.
+
+    '
+expect:
+  must_contain:
+  - TEC-
+  - CAPTURED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TEC-
+      - CAPTURED

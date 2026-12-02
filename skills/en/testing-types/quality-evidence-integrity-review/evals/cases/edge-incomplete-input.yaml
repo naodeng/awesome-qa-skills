@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Evidence integrity review: a summary PDF only"
+description: Verifies INCONCLUSIVE when provenance, hashes, approvals, and retention information are missing.
+input:
+  prompt: |
+    Use the quality-evidence-integrity-review skill. The only material is one hand-written summary PDF:
+    there are no raw logs, commit, pipeline ID, hashes or signatures, approval records, retention policy,
+    or access-control information, and nothing else can be cross-checked. Give the verdict and gaps.
+expect:
+  must_contain:
+  - QEI-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - QEI-
+      - INCONCLUSIVE

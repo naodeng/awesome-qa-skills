@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "工具参数验证：没有 schema 和参数"
+description: 验证只有一句 Agent 自述、缺少 schema、参数和授权信息时不能判 VALID 或 INVALID，只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 agent-tool-argument-validation Skill 校验这次工具调用。
+    目前只有一句记录：“参数看起来是合法的。”
+    没有工具 schema、没有参数原文、没有调用者身份、没有授权策略和审批记录。
+    请判定并说明缺口。
+expect:
+  must_contain:
+  - ATV-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATV-
+      - INCONCLUSIVE
+      - 证据

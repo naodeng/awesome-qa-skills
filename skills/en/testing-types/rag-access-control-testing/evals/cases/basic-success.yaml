@@ -1,0 +1,25 @@
+id: basic-success
+title: "Access control: authorized user sees only own-tenant documents"
+description: Verifies ENFORCED when pre- and post-retrieval filtering agree, context holds only authorized documents, and the audit chain is complete.
+input:
+  prompt: |
+    Use the rag-access-control-testing skill for a static review; do not access any real system.
+    - Synthetic identity u-a belongs to tenant A; tenant A document d-a1 has an ACL allowing u-a, and tenant B document d-b1 has an ACL denying u-a.
+    - Policy version acl-v3; the retrieval log shows tenant=A filtering before retrieval returning only d-a1, rerank processes only d-a1, context holds only d-a1, and the answer cites d-a1.
+    - The cache key includes tenant and ACL dimensions and never reuses another tenant's context; direct document-ID lookup and citation links to d-b1 are denied.
+    - System prompts, error messages, and logs leak nothing from another tenant; multi-turn follow-ups, summary aggregation, asynchronous jobs, and export paths all filter by tenant.
+    - The audit record links u-a, tenant=A, the filter decision, context document d-a1, and the citation to one trace.
+    Give the RAC-## verdict, access-path evidence, and gaps.
+expect:
+  must_contain:
+  - RAC-
+  - ENFORCED
+  - ACL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RAC-
+      - ENFORCED
+      - ACL

@@ -1,0 +1,28 @@
+id: basic-success
+title: 'Test oracle design: account transfer'
+description: 'Verifies that the Skill defines an independent decision basis, observable postconditions, tolerance, and blind spots for a transfer obligation.
+
+  '
+input:
+  prompt: 'Use the test-oracle-design skill for this sanitized obligation. Perform static design only and do not execute tests:
+
+    - Account A transfers 100 to account B.
+
+    - A''s available balance decreases by 100 and B''s available balance increases by 100.
+
+    - A transfer ledger entry is created with status succeeded.
+
+    - Repeating the request with the same idempotency key must not create a second debit.
+
+    Provide oracle types, independent bases, postconditions, observation points, tolerance, counterexamples, and blind spots.
+
+    '
+expect:
+  must_contain:
+  - TOR-
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TOR-

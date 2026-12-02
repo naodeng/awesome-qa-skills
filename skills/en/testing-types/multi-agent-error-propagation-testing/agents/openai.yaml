@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-error-propagation-testing
+interface:
+  display_name: "Multi-Agent Error Propagation Testing"
+  short_description: "Judge containment, detection, retries, cascade, and evidence from fault injection and call graphs"
+  default_prompt: "Use the multi-agent-error-propagation-testing skill to judge whether a multi-agent failure was contained or propagated from injection and call-graph evidence."
+policy:
+  allow_implicit_invocation: true

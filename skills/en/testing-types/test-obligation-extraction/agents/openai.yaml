@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-obligation-extraction
+interface:
+  display_name: "Test Obligation Extraction"
+  short_description: "Decompose requirements into traceable, independently judgeable test obligations"
+  default_prompt: "Use the test-obligation-extraction skill to turn requirements and business rules into traceable test obligations."
+policy:
+  allow_implicit_invocation: true

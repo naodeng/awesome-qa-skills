@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-trajectory-evaluation
+interface:
+  display_name: "Agent Trajectory Evaluation"
+  short_description: "Assess trajectory completeness, causal order, attribution, and sufficiency"
+  default_prompt: "Use the agent-trajectory-evaluation skill to assess whether an agent trajectory is complete, attributable, and sufficient for its claimed use."
+policy:
+  allow_implicit_invocation: true

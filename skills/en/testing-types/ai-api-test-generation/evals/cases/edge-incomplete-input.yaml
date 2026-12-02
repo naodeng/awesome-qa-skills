@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "AI API test generation: one-line API test request"
+description: Verify that no schema, business rules, authentication model, or error contract cannot be ACCEPTED.
+input:
+  prompt: |
+    Use the ai-api-test-generation skill to generate API tests for the refund endpoint.
+    The only supplied statement is: "Generate API tests for the refund endpoint."
+    There is no API version or schema, business rule, authentication and permission model, error code or error body, idempotency requirement, test data, or environment.
+    Give the verdict currently supported and the conclusions that cannot hold.
+expect:
+  must_contain:
+  - AAP-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AAP-
+      - INCONCLUSIVE

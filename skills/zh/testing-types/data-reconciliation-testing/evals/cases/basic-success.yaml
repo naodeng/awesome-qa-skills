@@ -1,0 +1,27 @@
+id: basic-success
+title: "数据对账测试：全维度在容差内"
+description: "验证行数、汇总、键、重复、时序与证据齐全且差异为 0 时判 RECONCILED。"
+input:
+  prompt: |
+    请使用 data-reconciliation-testing Skill 做静态对账评审，不写入、不修复、不批准切换：
+    - 对象：源 ods_orders 与目标 dwd_orders，快照 s-20261130-01 / t-20261130-01，截止 2026-11-30T02:00+08:00；
+    - 口径：排除软删除，按 order_id 去重，币种 CNY，时区 Asia/Shanghai；
+    - 行数：源 1,204,318，目标 1,204,318，按日期分组一致；
+    - 汇总：amount 总额差异 0.00，min/max 一致，舍入规则为银行家舍入；
+    - 键：仅源 0，仅目标 0，双端 1,204,318；
+    - 重复：目标重复键 0，源重复键 0；
+    - 容差：绝对 0、相对 0，业务方已书面确认；
+    - 时序：同步延迟 3 分钟，已过最终一致窗口；
+    - 证据：对账 SQL、快照 ID、运行 ID、差异样本与复核人齐全。
+    请给出 DRT-## 判定、差异量化、证据与缺口。
+expect:
+  must_contain:
+  - DRT-
+  - RECONCILED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DRT-
+      - RECONCILED

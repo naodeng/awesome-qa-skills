@@ -1,0 +1,25 @@
+id: basic-success
+title: "Harness 设计：隔离重置与契约完整"
+description: 验证任务接口、环境、预算、评测器契约、隔离重置、超时、日志和错误分类齐备时判 SOUND。
+input:
+  prompt: |
+    请使用 evaluation-harness-design Skill 做设计评审，不执行评测：
+    - 任务接口：输入/输出 schema、调用方式、失败语义和验收信号已定义；
+    - 环境：镜像 img-3 与锁定依赖，资源配额和网络白名单固定；
+    - 预算：每任务 300 秒、200k token、成本上限固定，超预算停止并记录；
+    - 评测器契约：输入/输出 schema、判定顺序、弃权和错误处理已定义；
+    - runner：每任务前重建容器、清空缓存与数据库、重置工具会话；
+    - 超时、日志字段与错误分类（任务/评测器/数据/环境/工具/未知）已覆盖；
+    - 每个任务运行前创建状态基线快照，运行后比对残留，发现泄漏即阻断。
+    请给出 EHD-## 判定、契约映射、隔离证据、错误分类和缺口。
+expect:
+  must_contain:
+  - EHD-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EHD-
+      - SOUND

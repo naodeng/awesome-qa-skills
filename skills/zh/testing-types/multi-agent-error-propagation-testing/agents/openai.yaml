@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-error-propagation-testing
+interface:
+  display_name: "多 Agent 错误传播测试"
+  short_description: "依据故障注入与调用图判定错误隔离、检测、重试、级联与证据边界"
+  default_prompt: "Use the multi-agent-error-propagation-testing skill to judge whether a multi-agent failure was contained or propagated from injection and call-graph evidence."
+policy:
+  allow_implicit_invocation: true

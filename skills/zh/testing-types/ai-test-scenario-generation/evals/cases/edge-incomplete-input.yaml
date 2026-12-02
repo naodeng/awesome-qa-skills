@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI 测试场景生成：只有一句生成请求"
+description: 验证没有旅程、风险、角色、状态和 oracle 来源时不能判 SUFFICIENT。
+input:
+  prompt: |
+    请使用 ai-test-scenario-generation Skill。目前只有一句：“帮我们生成退款功能的测试场景。”
+    没有业务旅程与边界、需求与验收条件版本、风险清单、角色与权限、状态模型、数据约束、oracle 来源、复核角色或授权边界。
+    请给出当前能下的判定和不能成立的结论。
+expect:
+  must_contain:
+  - ASG-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ASG-
+      - INCONCLUSIVE

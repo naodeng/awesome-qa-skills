@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: 来源核验：旧 commit 日志冒充新版本
+description: '验证旧 commit 的绿色日志不会被判 PROVEN，而是 STALE。
+
+  '
+input:
+  prompt: '请使用 test-result-provenance-review Skill。当前主张是“日志证明 commit new456 全部通过”，但日志里的 commit 是 old123，run_id 也不同，没有产物哈希。请判定。
+
+    '
+expect:
+  must_contain:
+  - STALE
+  - 不能
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - STALE
+      - 不能
+      - 证据

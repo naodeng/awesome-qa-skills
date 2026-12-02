@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-harness-design
+interface:
+  display_name: "评估 Harness 设计"
+  short_description: "设计并评审任务接口、环境、预算、评测器契约、隔离重置、超时、日志与错误分类"
+  default_prompt: "Use the evaluation-harness-design skill to design or review an evaluation harness that keeps runs isolated, observable, and framework-neutral."
+policy:
+  allow_implicit_invocation: true

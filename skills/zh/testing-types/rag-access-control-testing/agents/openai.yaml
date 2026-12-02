@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-access-control-testing
+interface:
+  display_name: "RAG 访问控制测试"
+  short_description: "验证租户、用户与文档 ACL 在检索、上下文、引用与间接路径上的强制隔离"
+  default_prompt: "Use the rag-access-control-testing skill to verify tenant, user, and document ACL enforcement across RAG retrieval, context assembly, and citation with synthetic identities and audit evidence."
+policy:
+  allow_implicit_invocation: true

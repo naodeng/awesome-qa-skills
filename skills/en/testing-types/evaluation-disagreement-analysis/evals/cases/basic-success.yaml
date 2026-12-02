@@ -1,0 +1,24 @@
+id: basic-success
+title: "Evaluation disagreement analysis: converging verdicts with complete strata"
+description: Verifies AGREEMENT when independent verdicts match the reference with only wording differences and the strata are complete.
+input:
+  prompt: |
+    Use the evaluation-disagreement-analysis skill for static analysis only; do not re-score or overwrite original verdicts:
+    - Sample S-01 is in the payments high-difficulty/high-risk stratum; rubric v2 and reference R-01 are frozen.
+    - Three independent raters J1/J2/J3 all returned "fail"; their rationales are worded differently but all cite evidence E1 and E2 and match the reference.
+    - Rater identity, provenance, version, and calibration records are complete; per-stratum item and disagreement counts are supplied.
+    - No position, length, or identity bias was observed; all original verdicts and rationales are retained.
+    Give the EDS-## verdict, evidence, attribution, stratified results, and adjudication queue, and end with the skill's token line.
+expect:
+  must_contain:
+  - EDS-
+  - AGREEMENT
+  - STRATA
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDS-
+      - AGREEMENT
+      - STRATA

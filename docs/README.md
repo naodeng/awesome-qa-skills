@@ -41,6 +41,16 @@
 ## 评审记录与生成资料
 
 - [项目评审记录](./reviews/)：按日期归档的审查和研究结果。
+- [v3.9-RC 候选对账（2026-11-30）](./reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md)：341 个复审候选与现行 176 个逻辑 Skill 的六维证据对账，未批准任何候选。
+- [v3.9-RC 首批语义评审与实施（2026-11-30）](./reviews/2026-11-30-v3.9-rc-first-batch.md)：QA-003/004 的六维评审与双语落地，另含 4 项候选的评审结论。
+- [v3.9-RC 第二批：无效测试检测（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-2.md)：QA-013 的双语实现、`FTD-##` 合同与误报边界。
+- [v3.9-RC 第三批：断言区分度与义务覆盖（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-3.md)：QA-014 增强 `test-effectiveness-analysis`，QA-016 判为 `MATCH`。
+- [v3.9-RC 第四批：Agent 任务成功评估（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-4.md)：QA-037 落地、`ATSE-##` 合同与 Agent 基准契约。
+- [v3.9-RC 证据阶段状态（2026-11-30）](./reviews/2026-11-30-v3.9-rc-evidence-readiness.md)：198 个目标 / 614 个用例已跑；另有 96 个 P1 用例待跑。
+- [v3.9-RC 统一 Eval 结果（2026-11-30）](./reviews/2026-11-30-v3.9-rc-eval-results.md)：DeepSeek 端点下 614/614 PASS；P1 第二波 96 例待跑。
+- [v3.9-RC M0 门禁收口（2026-11-30）](./reviews/2026-11-30-v3.9-rc-m0-closeout.md)：30 份 QD 契约对齐、实施 DAG 与审批记录；不批准新契约。
+- [v3.9-RC 第五批：测试证据完整性（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-5.md)：采集、来源核验、完整性评审三项 Skill 与 TEC/TPR/TEI 合同。
+- [v3.9-RC 第六批：修复安全（2026-11-30）](./reviews/2026-11-30-v3.9-rc-batch-6.md)：分诊、修复建议、修复验证、自愈评审四项 Skill。
 - [GitHub 项目与 QA Skills 迭代方向调研（2026-10-25）](./reviews/2026-10-25-github-qa-skills-iteration-research.md)：相邻项目对照、README/Topics 审查和优先级路线。
 - [AI Native QA 扩展空间（2026-10-16）](./reviews/2026-10-16-ai-native-qa-development-landscape.md)：工作流闭环设计与项目扩展方向的历史快照。
 - [Generated 文档](./generated/)：由脚本从事实源生成；不要直接编辑生成文件。

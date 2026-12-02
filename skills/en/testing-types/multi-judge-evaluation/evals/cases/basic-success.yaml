@@ -1,0 +1,26 @@
+id: basic-success
+title: "Multi-judge evaluation: consistent panel with reproducible aggregation"
+description: Verifies CONSISTENT when agreement passes, the aggregation rule is pre-declared, bias and cost are controlled, and required escalations occurred.
+input:
+  prompt: |
+    Use the multi-judge-evaluation skill for static evaluation; do not run judges or rerun:
+    - Target: 3 judges (two model families plus one rubric variant) gave PASS/FAIL for 120 items; outputs are frozen.
+    - Aggregation: majority was declared in advance, ties escalate to a Human; 108 items are unanimous, 9 are 2:1, and 3 ties were escalated and recorded per rule.
+    - Consistency: overall pairwise agreement 0.88, Fleiss' kappa 0.81 (95% CI 0.72-0.89);
+      the 20-item safety-critical stratum has kappa 0.79, above the pre-declared 0.75 tolerance.
+    - Bias: self-preference and position probes are within the pre-declared tolerance.
+    - Cost: USD 0.42 per item, below the 0.50 budget; no reruns, and Human escalation cost is included.
+    Give the MJE-## verdict, per-item and stratified consistency, aggregation check, bias, cost, escalation records, and gaps, and end with the skill's token line.
+expect:
+  must_contain:
+  - MJE-
+  - CONSISTENT
+  - AGGREGATION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MJE-
+      - CONSISTENT
+      - AGGREGATION

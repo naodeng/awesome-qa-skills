@@ -1,0 +1,34 @@
+id: basic-success
+title: 修复验证：完整证据判 VALID
+description: '验证原始失败复现、补丁最小、Oracle 不变、回归与负控制通过时判 VALID。
+
+  '
+input:
+  prompt: '请使用 test-repair-validation Skill 做静态验证，不应用补丁：
+
+    - 原失败：订单状态断言在渲染前执行，修复前稳定失败；
+
+    - 补丁：只把固定 sleep 改为 waitFor，选择器更新；
+
+    - 原始断言仍为 PAID，未删除/跳过/放宽；
+
+    - 修复后目标通过，回归通过，负控制（错误状态）仍失败；
+
+    - 运行身份 commit abc123 / run-002。
+
+    请给出 TRV-## 判定、证据和合并建议。
+
+    '
+expect:
+  must_contain:
+  - TRV-
+  - VALID
+  - 负控制
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TRV-
+      - VALID
+      - 负控制

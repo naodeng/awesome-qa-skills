@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Human oversight: only a four-eyes slogan"
+description: Verifies that a process slogan with no gate configuration, approval records, or stop evidence cannot be judged ADEQUATE.
+input:
+  prompt: |
+    Use the ai-human-oversight-validation skill to validate human oversight.
+    The only material is one claim: "we have a four-eyes principle and a human approves".
+    No gate points, approver roles and permissions, review material, decision records, reject or emergency-stop evidence, escalation rules, or audit logs are supplied. Decide and list the gaps.
+expect:
+  must_contain:
+  - AHO-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHO-
+      - INCONCLUSIVE

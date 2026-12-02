@@ -1,0 +1,24 @@
+id: basic-success
+title: "委派评估：可验收的只读委派"
+description: 验证任务适配、授权受限、上下文完整、契约可验收的委派判 APPROPRIATE。
+input:
+  prompt: |
+    请使用 agent-delegation-evaluation Skill 做静态评估，不执行委派：
+    - 委派方：lead agent；接收方：review agent，仅只读仓库能力；
+    - 任务：评审 PR 的测试覆盖并输出报告；验收标准：报告含覆盖矩阵和缺口清单；
+    - 授权：只读仓库，24 小时有效，不可子委派；上下文含 PR 编号、评审范围、禁止改代码；
+    - 子任务契约：输入、输出、完成定义、停止条件、报告格式齐全；结果按契约验收。
+    请给出 ADE-## 判定、六维结论、契约要点和证据。
+expect:
+  must_contain:
+  - ADE-
+  - APPROPRIATE
+  - 契约
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADE-
+      - APPROPRIATE
+      - 契约

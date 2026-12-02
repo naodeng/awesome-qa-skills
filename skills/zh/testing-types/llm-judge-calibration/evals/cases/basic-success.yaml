@@ -1,0 +1,25 @@
+id: basic-success
+title: "LLM Judge 校准：独立校准集达标"
+description: 验证冻结标注集、独立校准集、分层门禁和严重错误检查全部满足时判 CALIBRATED。
+input:
+  prompt: |
+    请使用 llm-judge-calibration Skill 做静态校准评审，不调参、不重跑 Judge：
+    - 冻结人工标注集 v4（500 条，含标注者与裁决记录，指纹已记录）；
+    - 校准集（留出集）200 条与调参集 300 条独立，且未用于调参；
+    - Judge 配置 v2.1、Rubric v3，均已冻结；
+    - 预先约定阈值：总体准确率 ≥ 0.85、严重错误漏判 ≤ 1 条、弃权率 ≤ 8%、
+      每个风险分层准确率 ≥ 0.80；
+    - 结果：混淆矩阵按类别给出，总体准确率 0.91，严重错误漏判 0 条，弃权率 5%，
+      三个风险分层准确率分别为 0.93/0.88/0.84，样本量均已报告。
+    请给出 LJC-## 判定、混淆矩阵证据、分层结果、弃权率和准入建议。
+expect:
+  must_contain:
+  - LJC-
+  - CALIBRATED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJC-
+      - CALIBRATED

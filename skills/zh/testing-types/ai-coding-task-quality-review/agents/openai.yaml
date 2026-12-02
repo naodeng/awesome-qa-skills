@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-coding-task-quality-review"
+interface:
+  display_name: "AI 编码任务质量评审"
+  short_description: "评审 AI 编码任务的规范符合性、测试、范围、可维护性、隐藏回归与证据"
+  default_prompt: "Use the ai-coding-task-quality-review skill to review an AI coding task for spec compliance, tests, scope, maintainability, hidden regressions, and evidence."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+id: basic-success
+title: "错误传播测试：沙箱重试边界内的超时隔离"
+description: 验证注入超时在预期边界内被检测和隔离、重试有界且幂等时判 CONTAINED。
+input:
+  prompt: |
+    请使用 multi-agent-error-propagation-testing Skill 做静态评审，不执行注入、不重放、不访问生产：
+    - 调用图：planner → executor → sandbox 支付重试工具；预期隔离边界是 sandbox 重试工具，
+      失败只允许以 FAILED_TRANSIENT 返回 planner，不得把订单标记为已支付，不得写入下游账本。
+    - 注入：在 sandbox 工具调用点注入 5 秒超时，2026-11-30T10:02:03Z 开始，持续一次调用，3 次复现均触发。
+    - 观测：executor 带幂等键重试 2 次，达到上限 3 后停止；10:02:11Z 告警触发；
+      planner 收到 FAILED_TRANSIENT 后停止流程，订单保持未支付，下游账本无写入，
+      其他分支未收到错误；跳点日志带 correlation ID，时间线一致。
+    请给出 MEP-## 判定、注入与调用图、逐跳传播、检测、重试/降级、隔离边界和缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - MEP-
+  - CONTAINED
+  - CONTAINMENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MEP-
+      - CONTAINED
+      - CONTAINMENT

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: production-trace-to-eval
+interface:
+  display_name: "生产轨迹转评测"
+  short_description: "将授权生产轨迹最小化提取、脱敏并重建为可复现评测场景"
+  default_prompt: "Use the production-trace-to-eval skill to check authorization, redaction, failure causality, and confirmed expectations before a trace becomes an eval case."
+policy:
+  allow_implicit_invocation: true

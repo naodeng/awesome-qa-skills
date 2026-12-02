@@ -1,0 +1,24 @@
+id: basic-success
+title: "契约漂移分析：破坏性变更被识别"
+description: 验证删除必填字段被判为破坏性漂移、新增可选字段不误报，且保留版本、消费者依赖与检测证据时判 DRIFTED。
+input:
+  prompt: |
+    请使用 contract-drift-analysis Skill 做只读分析，不修改契约、不发布：
+    - 生产者：订单服务 v3 响应删除必填字段 currency，枚举 status 新增取值；
+    - 消费者：结算服务锁定 v2 并依赖 currency；报表服务已升级 v3；移动端仍读 v2；
+    - 兼容规则：v2 消费者不得收到删除字段；新增可选字段视为兼容扩展；枚举新增值需消费者确认默认分支；
+    - 检测：schema registry 兼容检查报 breaking，契约测试在结算服务上失败；报表服务与移动端对照通过；
+    - 迁移：订单服务计划保留双版本 2 个发布周期，通知全部消费者，回滚可回到 v2.4；
+    - 未验证范围：第三方对账系统未提供依赖清单。
+    请给出 CDA-## 判定、字段比对、兼容性分类、证据和未验证范围。
+expect:
+  must_contain:
+  - CDA-
+  - DRIFTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CDA-
+      - DRIFTED

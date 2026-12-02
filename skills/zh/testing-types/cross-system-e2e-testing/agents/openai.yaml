@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: cross-system-e2e-testing
+interface:
+  display_name: "跨系统端到端测试"
+  short_description: "逐跳验证多系统链路的契约、身份、数据交接、时序、补偿与可观测性"
+  default_prompt: "Use the cross-system-e2e-testing skill to verify a multi-system end-to-end flow hop by hop across contracts, identity, data handoff, timing, compensation, and observability."
+policy:
+  allow_implicit_invocation: true

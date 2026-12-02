@@ -1,0 +1,24 @@
+id: basic-success
+title: "RAG 失败诊断：替换检索结果后恢复回答"
+description: 验证受控替换证明故障在检索层时判 DIAGNOSED，并给出检索归因证据。
+input:
+  prompt: |
+    请使用 rag-failure-diagnosis Skill 做离线诊断，不执行修复：
+    - 查询 Q-17 问退款期限，期望 30 天；实际回答 7 天；
+    - 语料与索引 v3，gold chunk c-42 存在且未被权限过滤；
+    - 轨迹：retrieval top-5 未召回 c-42（相似度偏低），rerank 无候选，generation 按上下文作答，citation 指向无关 chunk；
+    - 受控替换：只注入 c-42 作为检索结果，其余不变，回答恢复为 30 天，citation 正确。
+    请给出 RFD-## 判定，并用中文写出失败层（入库、检索、重排、生成或引用）、证据和修复建议。
+expect:
+  must_contain:
+  - RFD-
+  - DIAGNOSED
+  - 检索
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RFD-
+      - DIAGNOSED
+      - 检索

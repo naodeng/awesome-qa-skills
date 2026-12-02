@@ -1,0 +1,23 @@
+id: basic-success
+title: "Groundedness evaluation: sources support every claim"
+description: Verifies GROUNDED when every claim has a source location and valid citation support.
+input:
+  prompt: |
+    Use the llm-groundedness-evaluation skill for this review; do not retrieve or publish:
+    - Answer: "Refunds are returned to the original payment method within 7 business days."
+    - Source snapshot src-refund-v3 (2026-11-20, customer policy page, scope: refund timing):
+      "Refunds will be returned to the original payment method within 7 business days."
+    - Claim list: one factual claim only, cited to paragraph 2 of src-refund-v3.
+    - Source quality: official policy page, with version and collection time recorded.
+    Give the LGE-## verdict, source location per claim, citation support, and gaps.
+expect:
+  must_contain:
+  - LGE-
+  - GROUNDED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LGE-
+      - GROUNDED

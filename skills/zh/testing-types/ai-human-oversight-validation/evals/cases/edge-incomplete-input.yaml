@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "人工监督：只有一句四眼原则"
+description: 验证只有流程口号、没有门禁配置、审批记录和停止证据时不能判 ADEQUATE。
+input:
+  prompt: |
+    请使用 ai-human-oversight-validation Skill 验证人工监督。
+    目前只有一句：“我们有四眼原则，人工会审批。”
+    没有门禁点、审批角色与权限、审批材料、决策记录、否决或紧急停止证据、升级规则或审计日志。请判定并说明缺口。
+expect:
+  must_contain:
+  - AHO-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHO-
+      - INCONCLUSIVE

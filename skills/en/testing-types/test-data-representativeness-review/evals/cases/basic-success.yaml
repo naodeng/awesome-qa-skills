@@ -1,0 +1,24 @@
+id: basic-success
+title: "Data representativeness: population match, strata coverage, distribution comparison"
+description: Verifies REPRESENTATIVE when the population definition matches, key strata and edges are covered, and distribution comparison evidence exists.
+input:
+  prompt: |
+    Use the test-data-representativeness-review skill for a read-only review; do not extract or change data:
+    - Population: all users and orders from the last 90 days, including new versus returning users, paid tier, region, channel, and device.
+    - Sample: stratified random sampling from the same definition, 20k users and 80k orders, covering every key stratum.
+    - Strata coverage: each stratum's sample share is within a reasonable range of the population share; anomalous accounts and refunded orders are sampled separately.
+    - Edges and rare scenarios: zero orders, overlong values, zero crossings, refunds and chargebacks, and rate-limiting scenarios all have samples.
+    - Distribution comparison: magnitude, long tail, rare classes, and missing rate of key fields are shown with population and sample statistics on the same definition.
+    - Evidence: the sampling script and parameters, population statistics, sample statistics, data version, and time window are all present.
+    Give the TDR-## verdict, strata coverage, edge coverage, distribution comparison, bias, and gaps.
+expect:
+  must_contain:
+  - TDR-
+  - REPRESENTATIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TDR-
+      - REPRESENTATIVE

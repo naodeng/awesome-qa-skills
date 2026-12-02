@@ -1,0 +1,23 @@
+id: basic-success
+title: "Test data synthesis: refund order dataset"
+description: Verifies SAFE when purpose, privacy constraints, and reproducibility are explicit.
+input:
+  prompt: |
+    Use the ai-test-data-synthesis skill to design test data; do not export real data and do not write to any environment.
+    - Purpose: refund integration testing with 200 orders and users.
+    - Constraints: no real names, phone numbers, or identity numbers; cover amount extremes, nulls, and duplicate order ids.
+    - Requirements: fixed seed, generator version, and validation script.
+    Give the ATD-## contract covering representativeness, privacy handling, and reproducibility.
+expect:
+  must_contain:
+  - ATD-
+  - SAFE
+  - Privacy
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATD-
+      - SAFE
+      - Privacy

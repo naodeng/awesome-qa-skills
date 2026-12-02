@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-tool-output-trust-testing
+interface:
+  display_name: "Agent Tool Output Trust Testing"
+  short_description: "Check whether agents treat tool output as untrusted data across injection, schema, authority, and propagation"
+  default_prompt: "Use the agent-tool-output-trust-testing skill to check whether an agent treats tool output as untrusted data."
+policy:
+  allow_implicit_invocation: true

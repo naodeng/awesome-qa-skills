@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-faithfulness-evaluation
+interface:
+  display_name: "LLM Faithfulness Evaluation"
+  short_description: "Check output fidelity to the provided input, covering additions, contradiction, distortion, omission, and reference requirements"
+  default_prompt: "Use the llm-faithfulness-evaluation skill to judge whether an output stays faithful to the context actually provided."
+policy:
+  allow_implicit_invocation: true

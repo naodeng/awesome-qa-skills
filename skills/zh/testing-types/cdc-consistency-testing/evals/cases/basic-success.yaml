@@ -1,0 +1,26 @@
+id: basic-success
+title: 'CDC 一致性：追平后目标与源一致'
+description: 验证在声明窗口与滞后上界内、重放幂等且对照样本通过时判 CONSISTENT。
+input:
+  prompt: |
+    请使用 cdc-consistency-testing Skill 做静态评审，不执行回放、不修改数据：
+    - 源表 orders，目标表 orders_replica；连接器 v2.3；捕获窗口 offset 100–140，快照边界 offset 100。
+    - 事件：k1 插入；k1 更新两次；k2 插入后删除并产生 tombstone；k3 删除后重建。
+    - schema 从 v1 增列 currency（可空），窗口内新旧事件共存，字段映射已声明。
+    - 应用按 event_id 幂等；同一批事件重放两次，断点续传后再次重试。
+    - 追平后同水位比较：k1/k2/k3 主键级状态一致，删除已生效，无重复行；滞后 4 秒，上界 10 秒。
+    - 对照样本：同一约束下的合法序列预期无差异，用于确认不误报。
+    请输出 CDC-## 判定、事件到状态映射、证据、缺口和最小修正。
+expect:
+  must_contain:
+  - CDC-
+  - CONSISTENT
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CDC-
+      - CONSISTENT
+      - 证据

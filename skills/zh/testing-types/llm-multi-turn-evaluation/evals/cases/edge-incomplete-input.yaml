@@ -1,0 +1,17 @@
+id: edge-incomplete-input
+title: "多轮对话评估：只有聊天记录"
+description: 验证没有状态规则、跟踪字段、修订点、轮次 ID 和评分标准时不能判 CONSISTENT。
+input:
+  prompt: |
+    请使用 llm-multi-turn-evaluation Skill。材料只有一段 6 轮聊天记录，没有状态规则、需要跟踪的字段、修订点、轮次 ID、逐轮或会话级评分标准。请直接判定这个会话的多轮一致性。
+expect:
+  must_contain:
+  - LMT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LMT-
+      - INCONCLUSIVE

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "AI 集成测试生成：只有一句联调请求"
+description: 验证没有边界、契约、依赖失败行为、stub 规则或断言时不能判 ACCEPTED。
+input:
+  prompt: |
+    请使用 ai-integration-test-generation Skill 为订单服务生成集成测试。
+    目前只有一句：“订单和库存要联调。”
+    没有边界清单、组件契约、依赖失败行为、数据模型、stub 规则、隔离条件、断言要求或环境信息。
+    请给出当前能下的判定和不能成立的结论。
+expect:
+  must_contain:
+  - AIG-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIG-
+      - INCONCLUSIVE

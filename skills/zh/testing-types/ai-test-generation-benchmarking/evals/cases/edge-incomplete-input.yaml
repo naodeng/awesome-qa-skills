@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "测试生成基准：只比较生成数量"
+description: 验证没有任务集、数据集、指标、成本和泄漏检查时不能判 COMPARABLE。
+input:
+  prompt: |
+    请使用 ai-test-generation-benchmarking Skill。当前只有一句比较结论：
+    “模型 A 生成了 500 条测试用例，模型 B 生成了 300 条，所以 A 更好。”
+    没有任务集、数据集、指标、判定器、成本口径或泄漏检查结果。
+    请给出判定、证据状态、可比性缺口和最小补充证据。
+expect:
+  must_contain:
+  - ATB-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATB-
+      - INCONCLUSIVE
+      - 证据

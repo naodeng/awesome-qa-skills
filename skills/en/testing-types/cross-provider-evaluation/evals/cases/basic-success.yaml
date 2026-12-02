@@ -1,0 +1,25 @@
+id: basic-success
+title: 'Cross-provider evaluation: matched conditions and a complete matrix'
+description: Verifies COMPARABLE when the same model runs on two providers under pinned prompts and parameters with complete per-task pairing.
+input:
+  prompt: |
+    Use the cross-provider-evaluation skill for static assessment only; do not run the evaluation:
+    - Targets: the same model m-2026-11 (version and checksum recorded) served by Provider A and Provider B.
+    - Pinned conditions: prompt v7, temperature 0, max tokens, tool set tool-4 (same permissions), budget, evaluator judge-6 and rubric v3, retry/timeout/rate-limit policy, all matched and recorded.
+    - Task set t-90 is fixed and versioned; 90 tasks have complete per-task paired results with no missing, failed, or timed-out cell.
+    - Provider A and B region, API version, quantization, and output contract are recorded; neither has extra tools or quota.
+    - Cost and latency p50/p95 logs are complete.
+    Give the CPE-## verdict, pinned conditions, matrix status, model/serving differences, cost and latency, and fairness risks.
+expect:
+  must_contain:
+  - CPE-
+  - COMPARABLE
+  - PINNED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CPE-
+      - COMPARABLE
+      - PINNED

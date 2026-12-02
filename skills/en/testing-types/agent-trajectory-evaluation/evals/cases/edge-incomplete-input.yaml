@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "Trajectory evaluation: final answer only"
+description: Verifies that no steps, tools, or run identity cannot be TRUSTWORTHY.
+input:
+  prompt: |
+    Use the agent-trajectory-evaluation skill. The only material is the final answer: "Fixed the login issue."
+    There is no run_id, step, tool call, observation, artifact, time, or authorization. Give the verdict.
+expect:
+  must_contain:
+  - ATJ-
+  - INCONCLUSIVE
+  - evidence
+  - trajectory
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATJ-
+      - INCONCLUSIVE
+      - evidence
+      - trajectory

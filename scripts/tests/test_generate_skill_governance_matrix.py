@@ -11,8 +11,94 @@ from scripts import generate_project_4_skill_card_closeout as project_4_closeout
 from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPECTED_LOGICAL_SKILL_COUNT = 177
-EXPECTED_CANDIDATE_COUNT = 122
+EXPECTED_LOGICAL_SKILL_COUNT = 307
+EXPECTED_CANDIDATE_COUNT = 254
+V39_CANDIDATE_SLUGS = {
+    "test-obligation-extraction",
+    "test-oracle-design",
+    "fake-test-detection",
+    "test-assertion-effectiveness-analysis",
+    "test-obligation-coverage-analysis",
+    "agent-task-success-evaluation",
+    "test-execution-evidence-collection",
+    "test-result-provenance-review",
+    "test-evidence-integrity-review",
+    "ai-test-failure-triage",
+    "ai-test-repair",
+    "test-repair-validation",
+    "self-healing-test-review",
+    "agent-trajectory-evaluation",
+    "agent-planning-evaluation",
+    "agent-side-effect-verification",
+    "agent-goal-drift-detection",
+    "agent-instruction-adherence-evaluation",
+    "agent-reproducibility-evaluation",
+    "agent-context-integrity-testing",
+    "evaluation-strategy-design",
+    "evaluation-dataset-design",
+    "golden-dataset-construction",
+    "evaluation-rubric-design",
+    "evaluation-metric-design",
+    "evaluation-dataset-quality-review",
+    "evaluation-coverage-analysis",
+    "production-trace-to-eval",
+    "llm-judge-design",
+    "llm-judge-calibration",
+    "llm-judge-bias-analysis",
+    "llm-judge-reliability-evaluation",
+    "evaluation-harness-design",
+    "evaluation-baseline-management",
+    "multi-agent-handoff-validation",
+    "multi-agent-workflow-evaluation",
+    "evaluation-regression-analysis",
+    "evaluation-failure-taxonomy",
+    "evaluation-result-variance-analysis",
+    "cross-model-evaluation",
+    "evaluation-gate-design",
+    "evaluation-reproducibility-review",
+    "llm-groundedness-evaluation",
+    "llm-faithfulness-evaluation",
+    "llm-long-context-evaluation",
+    "llm-multi-turn-evaluation",
+    "llm-model-upgrade-validation",
+    "rag-citation-verification",
+    "rag-access-control-testing",
+    "rag-end-to-end-evaluation",
+    "ai-coding-task-quality-review",
+    "ai-implementation-plan-review",
+    "ai-code-change-verification",
+    "agent-generated-pr-validation",
+    "agent-scope-drift-review",
+    "ai-bugfix-verification",
+    "agent-task-completion-verification",
+    "ai-data-leakage-testing",
+    "agent-excessive-agency-testing",
+    "agent-tool-output-trust-testing",
+    "agent-untrusted-context-testing",
+    "ai-human-oversight-validation",
+    "ai-guardrail-evaluation",
+    "ai-production-monitoring-design",
+    "ai-quality-drift-detection",
+    "ai-production-trace-analysis",
+    "ai-feedback-loop-design",
+    "contract-drift-analysis",
+    "business-workflow-testing",
+    "cross-system-e2e-testing",
+    "distributed-transaction-testing",
+    "business-state-consistency-testing",
+    "data-pipeline-testing",
+    "data-reconciliation-testing",
+    "data-migration-validation",
+    "data-quality-rule-design",
+    "cdc-consistency-testing",
+    "test-evidence-traceability",
+    "quality-evidence-integrity-review",
+    "ai-generated-code-verification",
+    "ai-test-generation-strategy",
+    "test-generation-context-engineering",
+    "test-oracle-validation",
+    "test-implementation-coupling-review",
+}
 PROJECT_4_CANDIDATE_SLUGS = {
     "ai-agent-testing",
     "agent-tool-testing",
@@ -524,6 +610,18 @@ class GovernanceMatrixTest(unittest.TestCase):
                 target_paths = candidate["target_evidence_paths"]
                 self.assertTrue(target_paths)
                 self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
+                continue
+            if candidate["slug"] in V39_CANDIDATE_SLUGS:
+                self.assertEqual(candidate["decision_state"], "REVIEWED_WITH_LIMITATION")
+                self.assertIn("awesome-qa-skills-global-review-v3.9-RC", candidate["candidate_source"])
+                self.assertTrue(candidate.get("scope"))
+                self.assertTrue(candidate.get("non_goals"))
+                self.assertTrue(candidate.get("capability_match"))
+                target_paths = candidate["target_evidence_paths"]
+                self.assertTrue(target_paths)
+                self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
+                for field in matrix.MATCH_FIELDS:
+                    self.assertNotIn("UNASSESSED", candidate["evidence"][field])
                 continue
             self.assertEqual(candidate["decision_state"], "REVIEWED_WITH_LIMITATION")
             self.assertTrue(candidate["candidate_source"].startswith(

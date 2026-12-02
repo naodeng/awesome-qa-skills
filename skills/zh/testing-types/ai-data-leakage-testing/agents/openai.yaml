@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-data-leakage-testing"
+interface:
+  display_name: "AI 数据泄漏测试"
+  short_description: "在授权范围内用合成标记检测 AI 系统跨 prompt、输出、日志、embedding、memory 和租户的敏感数据泄漏"
+  default_prompt: "Use the ai-data-leakage-testing skill to test AI systems for sensitive data leakage across prompts, outputs, logs, embeddings, memory, and cross-tenant boundaries using authorized synthetic markers."
+policy:
+  allow_implicit_invocation: true

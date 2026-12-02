@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: 'Failure taxonomy: a single failure-rate claim'
+description: Verifies that no failure list, stage, log, or taxonomy definition cannot be COMPLETE.
+input:
+  prompt: |
+    Use the evaluation-failure-taxonomy skill. The only claim is: "The candidate failure rate is 18%, higher than the baseline, and it is mostly a model problem."
+    No failure list, logs, stages, evidence, taxonomy definitions, or counts are supplied. Give the verdict.
+expect:
+  must_contain:
+  - EFT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EFT-
+      - INCONCLUSIVE

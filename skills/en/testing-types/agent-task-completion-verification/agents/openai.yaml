@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-task-completion-verification"
+interface:
+  display_name: "Agent Task Completion Verification"
+  short_description: "Verify agent completion claims against completion criteria, required steps, artifacts, tests, and unresolved gaps"
+  default_prompt: "Use the agent-task-completion-verification skill to verify whether an agent's completion claim is backed by completion criteria, required steps, artifacts, tests, and unresolved gaps."
+policy:
+  allow_implicit_invocation: true

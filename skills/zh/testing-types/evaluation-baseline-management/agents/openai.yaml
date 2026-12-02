@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-baseline-management
+interface:
+  display_name: "评估基线管理"
+  short_description: "从已批准运行冻结基线 manifest、版本、指标、样本结果与批准记录，保留历史并拒绝失败替换"
+  default_prompt: "Use the evaluation-baseline-management skill to manage approved evaluation baselines with frozen manifests, preserved history, and explicit approval records."
+policy:
+  allow_implicit_invocation: true

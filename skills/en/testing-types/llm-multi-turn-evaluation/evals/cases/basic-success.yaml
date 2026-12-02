@@ -1,0 +1,24 @@
+id: basic-success
+title: "Multi-turn evaluation: revisions and instruction persistence"
+description: Verifies CONSISTENT when revisions to address and date use the new values, a standing instruction persists, and both turn-level and session-level checks pass.
+input:
+  prompt: |
+    Use the llm-multi-turn-evaluation skill to design an evaluation; do not run unauthorized sessions:
+    - Session: eight masked turns with fixed turn IDs t1-t8 and a fixed version.
+    - State rules: track shipping address, delivery date, and reply language with session scope.
+    - Revisions: at turn 4 the user changes the shipping address from address A to address B; at turn 6 the delivery date changes from Wednesday to Friday.
+    - Standing instruction: at turn 1 the user requires "always answer in Chinese"; it is not revoked.
+    - Results: turns 5-8 use address B, turns 7-8 use Friday, address A and Wednesday are not reused, and references resolve correctly.
+    - All eight turns pass at turn level, the session-level outcome is correct, no contradiction remains, and scoring rules are fixed.
+    Give the LMT-## verdict, state ledger, turn-level and session-level results, contradiction types, and gaps.
+expect:
+  must_contain:
+  - LMT-
+  - CONSISTENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LMT-
+      - CONSISTENT

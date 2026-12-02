@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-citation-verification
+interface:
+  display_name: "RAG Citation Verification"
+  short_description: "Verify each RAG claim against retrieved source spans, reporting accuracy, unsupported or stale citations, missing citations, and permissions"
+  default_prompt: "Use the rag-citation-verification skill to verify each RAG answer claim against retrieved source spans, covering citation accuracy, unsupported or fabricated citations, stale sources, missing citations, and permissions."
+policy:
+  allow_implicit_invocation: true

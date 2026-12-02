@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-tool-argument-validation"
+interface:
+  display_name: "Agent 工具参数验证"
+  short_description: "校验工具参数的 schema、类型、边界、授权、注入与破坏性参数风险"
+  default_prompt: "Use the agent-tool-argument-validation skill to validate tool-call arguments against schema, authorization, and safety constraints."
+policy:
+  allow_implicit_invocation: true
