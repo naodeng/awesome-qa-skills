@@ -4,6 +4,8 @@
 
 ## 1. Current Baseline
 
+> Overall stages and decision rules: [v3.9-RC Master Plan](V39_RC_MASTER_PLAN_EN.md).
+
 | Item | Status |
 | --- | ---: |
 | Logical Skills / testing types / directories | 307 / 286 / 614 |
