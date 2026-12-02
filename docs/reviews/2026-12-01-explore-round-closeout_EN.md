@@ -52,6 +52,8 @@ Readiness is `PASS_WITH_PENDING`: 198 targets / 614 cases executed and passing, 
 
 ## 6. Suggested Next Round
 
+The full plan is in [v3.9-RC Next-Round Work Plan](../governance/V39_RC_NEXT_ROUND_PLAN_EN.md).
+
 1. After quota recovers, run P1 wave 2's 96 cases sequentially at low concurrency.
 2. Run P1 wave 3's 96 cases.
 3. Add the remaining 35 P1 Skills with item-level semantic review.
