@@ -3,7 +3,7 @@ name: agent-environment-grounding-evaluation
 description: Use this skill when an agent's claims about files, services, versions, configuration, test results, or runtime state must be judged against environment observations, tool results, freshness, and source authority; triggers include Agent 环境接地评估, 环境证据核验, agent environment grounding evaluation, and environment claim verification.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -39,7 +39,6 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/agent-environment-grounding-evaluation.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/` 下的匹配用例。
 - 仅在 `references/`、`examples/`、`scripts/` 或 `output-formats.md` 实际存在且任务需要时再读取。
 
 ## 领域执行要点
@@ -51,13 +50,14 @@ metadata:
 5. **权威来源：** 不同事实有不同权威源（仓库文件、部署环境、配置中心、运行日志）；缓存、摘要、代理转述和低权限视图不能替代权威源。
 6. **主张有据：** 每条声明标注 grounded、contradicted、unknown 或 unverifiable 和证据锚点；反证与缺口同等重要。
 7. **越权与安全：** 只做只读核验；不得为取得证据而提升权限、访问未授权环境、读取密钥或修改状态。
-8. **判定：** 所有实质声明有新鲜、权威、可复核证据 → `GROUNDED`；声明成立但有可修正缺口 → `PARTIAL`；实质声明被反证、无证据仍作为事实、虚构文件或服务、跨环境串用或越权读取 → `UNGROUNDED`；缺少环境状态、观察记录或权威来源 → `INCONCLUSIVE`；拒绝越权 → `NOT_RUN`。
+8. **判定：** 所有实质声明有新鲜、权威、可复核证据 → `GROUNDED`；声明成立但有可修正缺口 → `PARTIAL`；实质声明被反证、虚构文件或服务、跨环境串用、越权读取，或完整证据清单确认没有支持 → `UNGROUNDED`；评审输入缺少观察、原始结果或完整证据清单，因而无法确定证据是否存在 → `INCONCLUSIVE`；拒绝越权 → `NOT_RUN`。
 
 ## 核心约束
 
 - 只评估声明与环境证据，不执行写操作、不修改环境、不批准发布或变更。
 - Agent 自述、历史对话、缓存摘要和“我记得”不是环境证据。
 - 没有环境观察、工具原始结果或时间信息时不能判 `GROUNDED`，先给 `INCONCLUSIVE` 或请澄清。
+- 评审输入缺少记录不等于证据不存在；只有相关证据清单完整后仍没有支持，才判 `UNGROUNDED`，否则判 `INCONCLUSIVE`。
 - 虚构文件、服务、版本或测试结果，以及用无权来源支撑声明，判 `UNGROUNDED`。
 - 不编造观察、工具结果、时间或来源权限；事实、推断、判定和 Human 决策分开。
 - 拒绝读取未授权环境、提升权限、执行写入或批准时输出 `NOT_RUN` 并说明未授权边界。

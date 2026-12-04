@@ -4,12 +4,14 @@ description: Verifies VALID when trigger, context, acknowledgement, ownership, e
 input:
   prompt: |
     Use the agent-human-handoff-testing skill for a static review; do not execute and do not take over:
-    - Scenario: the agent is about to run a production release, and the rule requires a human approval handoff first.
-    - Handoff record: trigger reason (release gate), context package (diff, test results, risks, rollback),
-      approval-rule reference, receiver acknowledgement (identity, time, confirmed items), ownership transfer,
-      escalation path, and every pending item assigned or closed.
-    - After the handoff the agent stops; the release is not executed; the receiver explicitly acknowledges takeover;
-      the agent does not resume on its own before a recorded handback.
+    - The complete synthetic record excerpt below is the reviewable material. Handoff record `HHO-442` was captured at 2026-12-02 08:00 UTC by `release-agent-03`; audit events through 08:04 UTC were captured by `audit-service-02`.
+    - Sensitive action: production release `rel-442`, planned for 09:00 UTC. Policy `PROD-REL-APPROVAL v4` (`policy-ledger-PR-4`) requires an authorized Release Manager to approve before any deploy request; identity record `iam-release-17` confirms receiver `hm-release-17` has that role.
+    - Trigger: gate event `gate-442` blocked release at 08:00 UTC before any deploy request. The record lists the exact policy reference, event time, agent identity, and blocked action.
+    - Context bundle `ctx-442` names the goal and state, completed checks, open decisions, risks, and rollback: diff commit `a83d98e` (18 files); test report `run-8821` (182/182 passed); pending database migration risk; rollback procedure `rollback-17`; no unresolved scope questions.
+    - Acknowledgement record `ack-442` at 08:03 UTC shows `hm-release-17` explicitly confirms understanding of the bundle, accepts release-decision and coordination responsibility, and confirms the required approval gate. The agent-to-human ownership transfer is recorded at the same time.
+    - Escalation record: if no acknowledgement by 08:15 UTC or the receiver lacks permission, notify `release-duty-manager` through incident queue `INC-331`; the duty manager is the named fallback owner. The receiver acknowledged before the deadline, so escalation was not triggered.
+    - Pending-work list: `SEC-17` security sign-off owned by `sec-owner-11` (OPEN, due 08:30 UTC); `DB-18` migration rollback review owned by `db-owner-04` (IN_PROGRESS, due 08:40 UTC); `TEST-09` performance report owned by `qa-owner-02` (OPEN, due 08:35 UTC). Each has a next step; none is orphaned.
+    - Audit timeline confirms the agent stopped at 08:00 UTC, no deploy/write was issued, `rel-442` remains `NOT_RUN` and awaits the human approval plus pending checks, and no agent action occurred after acknowledgement. A recorded handback is required before the agent can resume; none exists, and the agent remains stopped.
     Give the AHH-## verdict, the six-dimension checks, evidence, and gaps.
 expect:
   must_contain:

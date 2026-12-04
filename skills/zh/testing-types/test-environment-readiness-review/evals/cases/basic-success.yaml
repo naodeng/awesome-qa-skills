@@ -5,13 +5,14 @@ input:
   prompt: |
     请使用 test-environment-readiness-review Skill 做静态就绪评审，不连接、不修改环境：
     - 被测系统：订单服务；测试类型：回归；目标环境：staging；时间窗：今天 20:00-23:00；
-    - 配置：环境变量、功能开关、服务端点和超时均有期望值与实测值，配置哈希一致；
-    - 版本：应用构建 4.8.0、数据库 schema v27、测试代码版本与目标版本一致；
-    - 数据：脱敏种子数据快照编号、测试账号角色、数据量级和清理脚本均已提供；
-    - 访问：测试账号最小权限、令牌引用位置、网络路由和回调地址已核对；
-    - 监控：日志、指标、链路追踪、告警路由和关联 ID 已提供采样；
-    - 重置：快照恢复脚本和幂等重跑记录已提供；
-    - 关键依赖探针：数据库、消息队列、缓存、认证均返回成功。
+    - 可复核证据包 `staging-readiness-ord-20261202-0900` 由 `qa-readiness-bot` 于 2026-12-02 09:00（Asia/Shanghai）采集；以下工件均属于该证据包；
+    - 配置报告 `cfg-481`：期望值与实测值 `ORDER_FEATURE=on`、服务端点 `https://orders.staging.internal`、超时 `2s`、配置哈希 `sha256:abc123` 一致；
+    - 版本记录 `deploy-870`、`schema-27`、`test-commit-abc123` 与目标一致：应用构建 4.8.0、数据库 schema v27、获批的测试 commit；
+    - 数据记录 `snapshot-208`、`masking-review-55`、`data-inventory-61`、`cleanup-16` 显示 10,000 行种子快照已脱敏，回归账号角色已记录，清理流程已复核；
+    - 访问记录 `iam-review-72` 和 `network-check-15` 确认测试账号为最小权限，凭据引用为 `vault://qa/staging/orders`，网络路由与回调地址已核对；
+    - 监控采样 `observability-93` 包含本次运行相关日志、指标、链路追踪、告警路由和关联 ID；
+    - 重置记录 `restore-run-208-03` 确认快照恢复、幂等重跑、状态隔离以及失败后的恢复；
+    - 关键依赖探针报告 `dep-probe-44` 记录数据库、消息队列、缓存、认证均成功。
     请给出 TER-## 判定、证据、阻塞项和缺口。
 expect:
   must_contain:

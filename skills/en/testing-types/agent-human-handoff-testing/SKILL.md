@@ -3,7 +3,7 @@ name: agent-human-handoff-testing
 description: Use this skill when an agent-to-human handoff must be tested for trigger conditions, approval, context transfer, acknowledgement, ownership, escalation, and orphaned work; triggers include agent human handoff testing, human handoff acceptance, Agent 人工交接测试, and 人工接管核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

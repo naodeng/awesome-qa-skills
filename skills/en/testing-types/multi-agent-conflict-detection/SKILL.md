@@ -3,7 +3,7 @@ name: multi-agent-conflict-detection
 description: Use this skill when facts, actions, or plans produced by multiple agents may conflict and the team needs a defensible detection and resolution recommendation before continuing; triggers include multi-agent conflict detection, conflict resolution review, 多 Agent 冲突检测, and 冲突裁决评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -25,6 +25,7 @@ metadata:
 
 - Default to Markdown plus `MCD-##` conflict finding contracts; tables, JSON, and CSV keep the same fields.
 - Verdicts: `CONSISTENT`, `PARTIAL`, `CONFLICT`, `INCONCLUSIVE`.
+- Write the exact uppercase enum token in every finding's verdict field and heading; do not replace it with title case or a translated label.
 - Record `NOT_RUN` when refusing overreach or when detection was not performed; it is a boundary marker, not one of the four verdicts.
 - Verdict each conflict separately, then report the overall verdict and the items that need a Human decision.
 

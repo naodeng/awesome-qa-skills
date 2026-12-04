@@ -3,7 +3,7 @@ name: evaluation-statistical-analysis
 description: Use this skill when evaluation results must be analyzed statistically before a quality claim or release decision, covering confidence intervals, significance tests, multiple comparisons, effect size, assumption checks, and pre-specified decision thresholds; triggers include evaluation statistical analysis, eval significance review, 评估统计分析, and 评测结果统计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

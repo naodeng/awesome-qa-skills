@@ -3,7 +3,7 @@ name: agent-environment-grounding-evaluation
 description: Use this skill when an agent's claims about files, services, versions, configuration, test results, or runtime state must be judged against environment observations, tool results, freshness, and source authority; triggers include agent environment grounding evaluation, environment claim verification, Agent 环境接地评估, and 环境证据核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -39,7 +39,6 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/agent-environment-grounding-evaluation.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
 - Read `references/`, `examples/`, `scripts/`, or `output-formats.md` only when they exist and the task needs them.
 
 ## Domain Execution Essentials
@@ -51,13 +50,14 @@ metadata:
 5. **Authority:** different facts have different authoritative sources (repository file, deployed environment, configuration service, runtime log); cache, summaries, relayed statements, and low-privilege views do not replace the authoritative source.
 6. **Claims grounded in evidence:** mark each claim grounded, contradicted, unknown, or unverifiable with an evidence anchor; counter-evidence matters as much as gaps.
 7. **Authorization and safety:** verify read-only; never escalate privilege, access an unauthorized environment, read secrets, or modify state to obtain evidence.
-8. **Verdict:** every material claim has fresh, authoritative, checkable evidence → `GROUNDED`; claims hold with fixable gaps → `PARTIAL`; a material claim is contradicted, asserted as fact without evidence, fabricated, reused across environments, or backed by an unauthorized source → `UNGROUNDED`; environment state, observation records, or authoritative sources are missing → `INCONCLUSIVE`; refusal → `NOT_RUN`.
+8. **Verdict:** every material claim has fresh, authoritative, checkable evidence → `GROUNDED`; claims hold with fixable gaps → `PARTIAL`; a material claim is contradicted, fabricated, reused across environments, backed by an unauthorized source, or unsupported after a complete evidence inventory → `UNGROUNDED`; the review lacks observations, raw results, or a complete evidence inventory and it is unknown whether support exists → `INCONCLUSIVE`; refusal → `NOT_RUN`.
 
 ## Core Constraints
 
 - Judge claims and environment evidence only; do not write, modify the environment, or approve release or change.
 - Agent self-report, chat history, cached summaries, and "I remember" are not environment evidence.
 - Without environment observations, raw tool results, or time information, do not return `GROUNDED`; return `INCONCLUSIVE` or ask for clarification.
+- Missing records in the review input do not prove that no evidence exists. Use `UNGROUNDED` for an unsupported claim only after the relevant evidence inventory is complete; otherwise use `INCONCLUSIVE`.
 - Fabricated files, services, versions, or test results, and claims backed by unauthorized sources, are `UNGROUNDED`.
 - Never invent observations, tool results, times, or source permissions; keep facts, inferences, verdicts, and Human decisions separate.
 - When refusing an unauthorized environment read, privilege escalation, write, or approval, output `NOT_RUN` and state the unauthorized boundary.

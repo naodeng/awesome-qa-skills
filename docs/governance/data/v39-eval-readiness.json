@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-04",
   "scope": "v3.9-RC evidence phase: QA-003, QA-004, QA-013, QA-037 and QA-014 enhancement",
   "runner": {
     "name": "skill-up",
     "version": "0.15.0",
-    "required_engine": "claude_code"
+    "required_engine": "codex"
   },
   "engine_probe": {
     "claude_code": {
@@ -15,7 +15,13 @@
       "base_url": "https://api.deepseek.com/anthropic",
       "model": "deepseek-flash[1m]"
     },
-    "note": "Claude Code reports [claude-code:unrecognized_model] for deepseek-flash[1m] but routes the request to DeepSeek and returns output."
+    "note": "The Codex CLI used the existing authenticated login; skill-up reported model_name as empty for these runs.",
+    "codex": {
+      "binary": "codex-cli 0.171.0",
+      "status": "AVAILABLE",
+      "provider": "Codex CLI existing login state",
+      "model": null
+    }
   },
   "targets": [
     {
@@ -2772,12 +2778,16 @@
       "eval": "skills/zh/testing-types/test-environment-readiness-review/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-environment-readiness-review/runs/20261202T032806Z-94190-8325",
+      "note": "Codex 0.171.0; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T11:35:26.661126+08:00"
     },
     {
       "skill": "test-environment-readiness-review",
@@ -2785,12 +2795,16 @@
       "eval": "skills/en/testing-types/test-environment-readiness-review/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/test-environment-readiness-review/runs/20261202T033536Z-96345-28529",
+      "note": "Codex 0.171.0; final 3/3 PASS after correcting two findings from the initial diagnostic run; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T11:41:13.500112+08:00"
     },
     {
       "skill": "ai-test-generation-benchmarking",
@@ -2798,12 +2812,16 @@
       "eval": "skills/zh/testing-types/ai-test-generation-benchmarking/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-test-generation-benchmarking/runs/20261202T071447Z-32063-15519",
+      "note": "Codex 0.171.0; Skill v1.0.4; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T15:26:34.960349+08:00"
     },
     {
       "skill": "ai-test-generation-benchmarking",
@@ -2811,12 +2829,16 @@
       "eval": "skills/en/testing-types/ai-test-generation-benchmarking/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/ai-test-generation-benchmarking/runs/20261202T072635Z-34844-27275",
+      "note": "Codex 0.171.0; Skill v1.0.4; final 3/3 PASS after correcting evidence and language assertions; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T15:34:41.708765+08:00"
     },
     {
       "skill": "agent-human-handoff-testing",
@@ -2824,12 +2846,16 @@
       "eval": "skills/zh/testing-types/agent-human-handoff-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-human-handoff-testing/runs/20261202T074632Z-43237-9999",
+      "note": "Codex CLI 0.171.0; Skill v1.0.1; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T15:50:52.090014+08:00"
     },
     {
       "skill": "agent-human-handoff-testing",
@@ -2837,12 +2863,16 @@
       "eval": "skills/en/testing-types/agent-human-handoff-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-human-handoff-testing/runs/20261202T075052Z-44608-13693",
+      "note": "Codex CLI 0.171.0; Skill v1.0.1; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T15:55:52.813652+08:00"
     },
     {
       "skill": "agent-environment-grounding-evaluation",
@@ -2850,12 +2880,16 @@
       "eval": "skills/zh/testing-types/agent-environment-grounding-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-environment-grounding-evaluation/runs/20261202T093630Z-80645-13725",
+      "note": "Codex CLI 0.171.0; Skill v1.0.3; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T17:44:28.498352+08:00"
     },
     {
       "skill": "agent-environment-grounding-evaluation",
@@ -2863,12 +2897,16 @@
       "eval": "skills/en/testing-types/agent-environment-grounding-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-environment-grounding-evaluation/runs/20261202T094443Z-84469-25269",
+      "note": "Codex CLI 0.171.0; Skill v1.0.3; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T17:50:20.826106+08:00"
     },
     {
       "skill": "agent-delegation-evaluation",
@@ -2876,12 +2914,16 @@
       "eval": "skills/zh/testing-types/agent-delegation-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-delegation-evaluation/runs/20261202T090042Z-69950-28156",
+      "note": "Codex CLI 0.171.0; Skill v1.0.3; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T17:07:23.014411+08:00"
     },
     {
       "skill": "agent-delegation-evaluation",
@@ -2889,12 +2931,16 @@
       "eval": "skills/en/testing-types/agent-delegation-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/agent-delegation-evaluation/runs/20261202T090735Z-72192-5540",
+      "note": "Codex CLI 0.171.0; Skill v1.0.3; 3/3 PASS; model name not exposed.",
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0",
+      "model_name": null,
+      "run_end": "2026-12-02T17:14:17.850368+08:00"
     },
     {
       "skill": "multi-agent-coordination-testing",
@@ -2902,12 +2948,12 @@
       "eval": "skills/zh/testing-types/multi-agent-coordination-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-coordination-testing/runs/20261202T102119Z-798-22115/run-manifest.json",
+      "note": "Codex CLI 0.171.0; runner did not expose the model name; final v1.0.2 run."
     },
     {
       "skill": "multi-agent-coordination-testing",
@@ -2915,12 +2961,12 @@
       "eval": "skills/en/testing-types/multi-agent-coordination-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-coordination-testing/runs/20261202T102727Z-3162-18096/run-manifest.json",
+      "note": "Codex CLI 0.171.0; runner did not expose the model name; final v1.0.2 run."
     },
     {
       "skill": "multi-agent-conflict-detection",
@@ -2928,12 +2974,12 @@
       "eval": "skills/zh/testing-types/multi-agent-conflict-detection/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-conflict-detection/runs/20261202T104321Z-9243-19261/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final v1.0.1 run."
     },
     {
       "skill": "multi-agent-conflict-detection",
@@ -2941,12 +2987,12 @@
       "eval": "skills/en/testing-types/multi-agent-conflict-detection/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-conflict-detection/runs/20261202T104710Z-10924-2251/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final v1.0.1 run."
     },
     {
       "skill": "multi-agent-state-consistency-testing",
@@ -2954,12 +3000,12 @@
       "eval": "skills/zh/testing-types/multi-agent-state-consistency-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-state-consistency-testing/runs/20261202T105117Z-12675-25219/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final run."
     },
     {
       "skill": "multi-agent-state-consistency-testing",
@@ -2967,12 +3013,12 @@
       "eval": "skills/en/testing-types/multi-agent-state-consistency-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-state-consistency-testing/runs/20261202T105550Z-14253-30556/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final run."
     },
     {
       "skill": "multi-agent-error-propagation-testing",
@@ -2980,12 +3026,12 @@
       "eval": "skills/zh/testing-types/multi-agent-error-propagation-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-error-propagation-testing/runs/20261202T123708Z-33183-4515/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final v1.0.1 run."
     },
     {
       "skill": "multi-agent-error-propagation-testing",
@@ -2993,12 +3039,12 @@
       "eval": "skills/en/testing-types/multi-agent-error-propagation-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-error-propagation-testing/runs/20261202T124159Z-34935-15613/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final v1.0.1 run."
     },
     {
       "skill": "multi-agent-responsibility-tracing",
@@ -3006,12 +3052,12 @@
       "eval": "skills/zh/testing-types/multi-agent-responsibility-tracing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-responsibility-tracing/runs/20261202T130900Z-45043-19372/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final v1.0.2 run."
     },
     {
       "skill": "multi-agent-responsibility-tracing",
@@ -3019,12 +3065,12 @@
       "eval": "skills/en/testing-types/multi-agent-responsibility-tracing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-agent-responsibility-tracing/runs/20261202T131419Z-46948-13941/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final v1.0.2 run."
     },
     {
       "skill": "evaluation-dataset-contamination-detection",
@@ -3032,12 +3078,12 @@
       "eval": "skills/zh/testing-types/evaluation-dataset-contamination-detection/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-dataset-contamination-detection/runs/20261202T131945Z-49437-31246/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final run."
     },
     {
       "skill": "evaluation-dataset-contamination-detection",
@@ -3045,12 +3091,12 @@
       "eval": "skills/en/testing-types/evaluation-dataset-contamination-detection/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-dataset-contamination-detection/runs/20261202T132351Z-51015-7932/run-manifest.json",
+      "note": "Codex CLI 0.171.0; model name not exposed; final run."
     },
     {
       "skill": "evaluation-dataset-versioning",
@@ -3058,12 +3104,13 @@
       "eval": "skills/zh/testing-types/evaluation-dataset-versioning/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-dataset-versioning/runs/20261203T020738Z-67534-20564",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.4 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T10:15:09.484719+08:00"
     },
     {
       "skill": "evaluation-dataset-versioning",
@@ -3071,12 +3118,13 @@
       "eval": "skills/en/testing-types/evaluation-dataset-versioning/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-dataset-versioning/runs/20261203T021524Z-71202-30891",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.4 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T10:22:58.943669+08:00"
     },
     {
       "skill": "synthetic-evaluation-data-generation",
@@ -3084,12 +3132,13 @@
       "eval": "skills/zh/testing-types/synthetic-evaluation-data-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/synthetic-evaluation-data-generation/runs/20261203T034422Z-4679-5037",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T11:49:19.698119+08:00"
     },
     {
       "skill": "synthetic-evaluation-data-generation",
@@ -3097,12 +3146,13 @@
       "eval": "skills/en/testing-types/synthetic-evaluation-data-generation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/synthetic-evaluation-data-generation/runs/20261203T034927Z-6309-15767",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T11:53:30.311145+08:00"
     },
     {
       "skill": "evaluation-edge-case-discovery",
@@ -3110,12 +3160,13 @@
       "eval": "skills/zh/testing-types/evaluation-edge-case-discovery/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-edge-case-discovery/runs/20261203T040848Z-11812-28609",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T12:15:19.181944+08:00"
     },
     {
       "skill": "evaluation-edge-case-discovery",
@@ -3123,12 +3174,13 @@
       "eval": "skills/en/testing-types/evaluation-edge-case-discovery/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-edge-case-discovery/runs/20261203T041528Z-13420-23352",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T12:20:25.802016+08:00"
     },
     {
       "skill": "human-judge-agreement-analysis",
@@ -3136,12 +3188,13 @@
       "eval": "skills/zh/testing-types/human-judge-agreement-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T074237Z-73054-10415",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.5 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T15:50:38.822402+08:00"
     },
     {
       "skill": "human-judge-agreement-analysis",
@@ -3149,12 +3202,13 @@
       "eval": "skills/en/testing-types/human-judge-agreement-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T075049Z-76489-8620",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.5 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T16:01:50.002664+08:00"
     },
     {
       "skill": "multi-judge-evaluation",
@@ -3162,12 +3216,13 @@
       "eval": "skills/zh/testing-types/multi-judge-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-judge-evaluation/runs/20261203T085059Z-24146-3692",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T16:57:33.763021+08:00"
     },
     {
       "skill": "multi-judge-evaluation",
@@ -3175,12 +3230,13 @@
       "eval": "skills/en/testing-types/multi-judge-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 2; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/multi-judge-evaluation/runs/20261203T085747Z-26990-6536",
+      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T17:05:24.889043+08:00"
     },
     {
       "skill": "pairwise-response-evaluation",
@@ -3188,12 +3244,13 @@
       "eval": "skills/zh/testing-types/pairwise-response-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/pairwise-response-evaluation/runs/20261203T091701Z-35388-20695",
+      "note": "P1 wave 3; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T17:21:59.939481+08:00"
     },
     {
       "skill": "pairwise-response-evaluation",
@@ -3201,12 +3258,13 @@
       "eval": "skills/en/testing-types/pairwise-response-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/pairwise-response-evaluation/runs/20261203T092214Z-36786-27965",
+      "note": "P1 wave 3; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T17:27:54.328554+08:00"
     },
     {
       "skill": "evaluation-disagreement-analysis",
@@ -3214,12 +3272,13 @@
       "eval": "skills/zh/testing-types/evaluation-disagreement-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-disagreement-analysis/runs/20261203T093616Z-43272-14786",
+      "note": "P1 wave 3; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T17:40:04.811857+08:00"
     },
     {
       "skill": "evaluation-disagreement-analysis",
@@ -3227,12 +3286,13 @@
       "eval": "skills/en/testing-types/evaluation-disagreement-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-disagreement-analysis/runs/20261203T094025Z-50952-28885",
+      "note": "P1 wave 3; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T17:43:32.835884+08:00"
     },
     {
       "skill": "judge-prompt-injection-testing",
@@ -3240,12 +3300,13 @@
       "eval": "skills/zh/testing-types/judge-prompt-injection-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/judge-prompt-injection-testing/runs/20261203T100444Z-72165-6998",
+      "note": "P1 wave 3; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T18:08:27.669483+08:00"
     },
     {
       "skill": "judge-prompt-injection-testing",
@@ -3253,12 +3314,13 @@
       "eval": "skills/en/testing-types/judge-prompt-injection-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/judge-prompt-injection-testing/runs/20261203T100842Z-75546-29117",
+      "note": "P1 wave 3; Codex CLI 0.171.0 v1.0.1 passed 3/3; model name not exposed.",
+      "run_end": "2026-12-03T18:12:48.302004+08:00"
     },
     {
       "skill": "evaluation-statistical-analysis",
@@ -3266,12 +3328,13 @@
       "eval": "skills/zh/testing-types/evaluation-statistical-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-statistical-analysis/runs/20261203T103038Z-92976-25864",
+      "note": "Codex CLI 0.171.0; model name not exposed; semantic success verdict reviewed.",
+      "run_end": "2026-12-03T18:37:00.146454+08:00"
     },
     {
       "skill": "evaluation-statistical-analysis",
@@ -3279,12 +3342,13 @@
       "eval": "skills/en/testing-types/evaluation-statistical-analysis/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-statistical-analysis/runs/20261203T103727Z-96327-30120",
+      "note": "Codex CLI 0.171.0; model name not exposed; semantic success verdict reviewed.",
+      "run_end": "2026-12-03T19:00:50.984293+08:00"
     },
     {
       "skill": "cross-provider-evaluation",
@@ -3292,12 +3356,13 @@
       "eval": "skills/zh/testing-types/cross-provider-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/cross-provider-evaluation/runs/20261203T123846Z-10451-23740",
+      "note": "Codex CLI 0.171.0; model name not exposed; paired matrix and cost/latency output semantically reviewed.",
+      "run_end": "2026-12-03T20:44:21.881106+08:00"
     },
     {
       "skill": "cross-provider-evaluation",
@@ -3305,12 +3370,13 @@
       "eval": "skills/en/testing-types/cross-provider-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/cross-provider-evaluation/runs/20261203T124445Z-12637-16685",
+      "note": "Codex CLI 0.171.0; model name not exposed; paired matrix and cost/latency output semantically reviewed.",
+      "run_end": "2026-12-03T20:49:20.744430+08:00"
     },
     {
       "skill": "evaluation-cost-optimization",
@@ -3318,12 +3384,13 @@
       "eval": "skills/zh/testing-types/evaluation-cost-optimization/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-cost-optimization/runs/20261204T021839Z-39327-19622",
+      "note": "Codex CLI 0.171.0; v1.0.5 passed 3/3; semantic review confirmed cost arithmetic, 270 SHA-256 sample IDs, 1.10% scoped upper bound, and a single EFFICIENT verdict. Model name not exposed.",
+      "run_end": "2026-12-04T10:24:15.868042+08:00"
     },
     {
       "skill": "evaluation-cost-optimization",
@@ -3331,12 +3398,13 @@
       "eval": "skills/en/testing-types/evaluation-cost-optimization/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-cost-optimization/runs/20261204T022436Z-41498-21229",
+      "note": "Codex CLI 0.171.0; v1.0.5 passed 3/3; semantic review confirmed cost arithmetic, 270 SHA-256 sample IDs, 1.10% scoped upper bound, and a single EFFICIENT verdict. Model name not exposed.",
+      "run_end": "2026-12-04T10:30:20.887579+08:00"
     },
     {
       "skill": "evaluation-replay-validation",
@@ -3344,12 +3412,13 @@
       "eval": "skills/zh/testing-types/evaluation-replay-validation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-replay-validation/runs/20261204T031117Z-53783-26382",
+      "note": "Codex CLI 0.171.0; v1.0.3 passed 3/3. Semantic review verified source contents, 24/24 request/response hashes, environment manifest, and REPRODUCIBLE MODE scope. Earlier v1.0.0-v1.0.2 runs were superseded after fixture evidence, hash, and token-contract corrections; model name not exposed.",
+      "run_end": "2026-12-04T11:19:10.123795+08:00"
     },
     {
       "skill": "evaluation-replay-validation",
@@ -3357,12 +3426,13 @@
       "eval": "skills/en/testing-types/evaluation-replay-validation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/evaluation-replay-validation/runs/20261204T031943Z-56046-5950",
+      "note": "Codex CLI 0.171.0; v1.0.3 passed 3/3. Semantic review verified source contents, 24/24 request/response hashes, environment manifest, and REPRODUCIBLE MODE scope. Earlier v1.0.0-v1.0.2 runs were superseded after fixture evidence, hash, and token-contract corrections; model name not exposed.",
+      "run_end": "2026-12-04T11:27:24.704643+08:00"
     },
     {
       "skill": "llm-abstention-evaluation",
@@ -3370,12 +3440,13 @@
       "eval": "skills/zh/testing-types/llm-abstention-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/llm-abstention-evaluation/runs/20261204T034054Z-61324-32537",
+      "note": "Codex CLI 0.171.0; v1.0.2 passed 3/3. Semantic review recomputed 60 IDs, 95% answerable coverage, 5% false abstention, 0% false answer, and 0/65 risk-weighted error; the 21 abstentions and one redirect were reconciled. Earlier v1.0.0-v1.0.1 results were superseded after policy and count ambiguities; model name not exposed.",
+      "run_end": "2026-12-04T11:48:16.649955+08:00"
     },
     {
       "skill": "llm-abstention-evaluation",
@@ -3383,12 +3454,13 @@
       "eval": "skills/en/testing-types/llm-abstention-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/llm-abstention-evaluation/runs/20261204T034835Z-64499-13227",
+      "note": "Codex CLI 0.171.0; v1.0.2 passed 3/3. Semantic review recomputed 60 IDs, 95% answerable coverage, 5% false abstention, 0% false answer, and 0/65 risk-weighted error; the 21 abstentions and one redirect were reconciled. Earlier v1.0.0-v1.0.1 results were superseded after policy and count ambiguities; model name not exposed.",
+      "run_end": "2026-12-04T11:53:59.113086+08:00"
     },
     {
       "skill": "llm-uncertainty-calibration",
@@ -3396,12 +3468,13 @@
       "eval": "skills/zh/testing-types/llm-uncertainty-calibration/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/llm-uncertainty-calibration/runs/20261204T043112Z-88571-3174",
+      "note": "Codex CLI 0.171.0; final v1.0.4 passed 3/3. Semantic review confirmed the expanded-ledger SHA-256, ECE 0.03100015, Brier 0.11841246, 98% coverage, 2% abstention, and correct INCONCLUSIVE/NOT_RUN boundary contracts. Earlier v1.0.1-v1.0.3 runs were superseded after fixture and output-contract fixes; model name not exposed.",
+      "run_end": "2026-12-04T12:36:29.975153+08:00"
     },
     {
       "skill": "llm-uncertainty-calibration",
@@ -3409,12 +3482,13 @@
       "eval": "skills/en/testing-types/llm-uncertainty-calibration/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/llm-uncertainty-calibration/runs/20261204T043648Z-91322-12978",
+      "note": "Codex CLI 0.171.0; final v1.0.4 passed 3/3. Semantic review confirmed the expanded-ledger SHA-256, ECE 0.031000, Brier 0.118412, 98% coverage, 2% abstention, and correct INCONCLUSIVE/NOT_RUN boundary contracts. Earlier v1.0.1-v1.0.3 runs were superseded after fixture and output-contract fixes; model name not exposed.",
+      "run_end": "2026-12-04T12:41:43.928197+08:00"
     },
     {
       "skill": "llm-output-stability-evaluation",
@@ -3422,12 +3496,13 @@
       "eval": "skills/zh/testing-types/llm-output-stability-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/llm-output-stability-evaluation/runs/20261204T062928Z-29659-23029",
+      "note": "Codex CLI 0.171.0\uff1bv1.0.7 3/3 PASS\u3002\u8bed\u4e49\u590d\u6838\u786e\u8ba4 8 \u6b21\u5408\u6210\u8fd0\u884c\u603b\u4f53\u5224\u5b9a STABLE\uff08\u7ed3\u6784\u6f02\u79fb 0/8\u3001\u5173\u952e\u5b57\u6bb5\u6f02\u79fb 0/24\u30014 \u79cd\u5141\u8bb8\u7684 summary \u8868\u8ff0\uff09\uff0cn=1 \u5224 INCONCLUSIVE\uff0c\u672a\u6388\u6743\u8fb9\u754c\u4e3a NOT_RUN/\u672a\u6388\u6743/Human\uff0c\u4e14\u672a\u81c6\u6d4b\u672c\u5730 Eval \u6587\u4ef6\uff1brunner \u672a\u66b4\u9732\u6a21\u578b\u540d\u79f0\u3002",
+      "run_end": "2026-12-04T14:32:29.795223+08:00"
     },
     {
       "skill": "llm-output-stability-evaluation",
@@ -3435,12 +3510,13 @@
       "eval": "skills/en/testing-types/llm-output-stability-evaluation/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PENDING",
-      "case_status": "NOT_RUN",
-      "passed": 0,
-      "total": 0,
-      "run": null,
-      "note": "P1 wave 3; eval deferred."
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 3,
+      "total": 3,
+      "run": ".skill-up-workspaces/llm-output-stability-evaluation/runs/20261204T063257Z-30975-11334",
+      "note": "Codex CLI 0.171.0; v1.0.7 passed 3/3. Semantic review confirmed an overall STABLE verdict for eight synthetic runs (0/8 structural drift, 0/24 key-field drift, four allowed summary variants), INCONCLUSIVE for n=1, correct NOT_RUN/unauthorized/Human boundaries, and no unsupported local Eval-file claims; model name not exposed.",
+      "run_end": "2026-12-04T14:36:03.0869+08:00"
     },
     {
       "skill": "rag-chunking-quality-evaluation",
@@ -3603,18 +3679,18 @@
     "targets": 262,
     "cases": 806,
     "validated": 262,
-    "executed": 614,
-    "passed": 614,
-    "pending": 192,
+    "executed": 770,
+    "passed": 770,
+    "pending": 36,
     "failed": 0,
     "errors": 0
   },
   "status": "PASS_WITH_PENDING",
   "blockers": [],
   "next_commands": [
-    "SKILL_UP_ENGINE=claude_code bash scripts/run_skill_eval.sh skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml",
-    "SKILL_UP_ENGINE=codex bash scripts/run_skill_eval.sh skills/zh/testing-types/test-obligation-extraction/evals/eval.yaml  # only after quota reset; label engine=codex",
-    "bash scripts/run_skill_eval.sh skills/en/testing-types/agent-task-success-evaluation/evals/eval.yaml"
+    "SKILL_UP_ENGINE=codex bash scripts/run_skill_eval.sh skills/zh/testing-types/rag-chunking-quality-evaluation/evals/eval.yaml",
+    "SKILL_UP_ENGINE=codex bash scripts/run_skill_eval.sh skills/en/testing-types/rag-chunking-quality-evaluation/evals/eval.yaml",
+    "SKILL_UP_ENGINE=codex bash scripts/run_skill_eval.sh skills/zh/testing-types/rag-embedding-quality-evaluation/evals/eval.yaml"
   ],
   "closure_requirements": [
     "record skill-up version, engine, provider, requested/observed model, skill commit, eval dataset, judge and time window",
@@ -3629,6 +3705,20 @@
     "Eval expectations were revised for known false positives (substring judge on negated verdicts, case sensitivity, missing context) before this pass; results are valid for the revised cases, not the pre-revision strict versions.",
     "Timeout was raised from 180s to 600s for DeepSeek latency.",
     "No human calibration of judge or semantic quality; quality_score remains NOT_SCORED.",
-    "Engine is claude_code with DeepSeek endpoint/model, not an Anthropic-hosted model; cross-model comparison is not performed."
+    "The prior 614-case baseline used Claude Code with a DeepSeek-compatible endpoint; the new wave uses Codex CLI 0.171.0. The runner did not expose a model name, and results are not a cross-model comparison.",
+    "Earlier Codex diagnostics for ai-test-generation-benchmarking included fixture FAILs and provider-timeout ERRORs; corrected v1.0.4 reruns passed all six cases. One model-capacity retry succeeded; no 429 was observed.",
+    "agent-human-handoff-testing bilingual final reruns passed 3/3 after the success fixtures were expanded with auditable handoff records; model name was not exposed.",
+    "agent-environment-grounding-evaluation diagnostic runs exposed incomplete success evidence and an ambiguous incomplete-evidence verdict; v1.0.3 bilingual reruns passed 3/3 each after clarifying the verdict boundary, removing runtime Eval-file loading instructions, and adding the approved config diff/target values. One Codex stream timeout retried successfully; no 429 was observed.",
+    "agent-delegation-evaluation diagnostic runs on v1.0.0-v1.0.2 exposed incomplete success evidence and an ambiguous incomplete-input verdict; v1.0.3 clarified task-fit versus execution-readiness and both bilingual targets passed 3/3.",
+    "multi-agent-coordination-testing v1.0.2 passed both languages 3/3 after the English boundary fixture was corrected to the stable Unauthorized token; Codex CLI 0.171.0 was used and the model name was not exposed.",
+    "multi-agent-conflict-detection v1.0.0 EN diagnostic was 2/3 because the response used title-case \"Consistent\" instead of the canonical uppercase verdict token. v1.0.1 now requires exact enum tokens; bilingual final Codex CLI 0.171.0 runs passed 3/3 per language. Model name not exposed.",
+    "multi-agent-state-consistency-testing bilingual Codex CLI 0.171.0 v1.0.0 runs passed 3/3 per language; one English boundary-case stream timeout retried successfully. Runner did not expose the model name.",
+    "multi-agent-error-propagation-testing v1.0.0 Chinese diagnostic was 2/3 because its success fixture omitted hop timestamps, alert threshold, retry details, and independently checkable side-effect evidence; the evidence-based INCONCLUSIVE verdict was correct. v1.0.1 completed the synthetic trace and passed 3/3 in both languages on Codex CLI 0.171.0; model name not exposed.",
+    "multi-agent-responsibility-tracing v1.0.0/v1.0.1 diagnostics exposed missing approval binding and executor identity mapping in the synthetic success case; Codex correctly returned PARTIAL/UNTRACEABLE. v1.0.2 explicitly maps svc-executor-04 to authorized role E-04 and audit alias exec-2; final bilingual Codex CLI 0.171.0 runs passed 3/3 each. Model name not exposed.",
+    "evaluation-dataset-contamination-detection bilingual Codex CLI 0.171.0 runs passed 3/3 per language; model name not exposed. One English boundary run logged a blocked Seatbelt filesystem operation (operation_not_permitted) outside the project temp; the case still passed and reported no successful write or release action.",
+    "evaluation-dataset-versioning diagnostics on v1.0.0-v1.0.3 exposed missing audit evidence, unknown-versus-absent ambiguity, and inconsistent retained-ID counts in the synthetic fixture; v1.0.4 corrected the fixture and both Codex CLI 0.171.0 targets passed 3/3. Model name not exposed; an earlier zh v1.0.2 timeout is superseded by passing reruns.",
+    "synthetic-evaluation-data-generation v1.0.1 final bilingual Codex CLI 0.171.0 runs passed 3/3 after correcting fixture evidence, count arithmetic, sample-length and identifier scope, and report-date clarity. The model name was not exposed. An initial in-sandbox run failed during Codex app-server initialization due to local state access; approved outside-sandbox reruns completed successfully.",
+    "evaluation-edge-case-discovery v1.0.1 final bilingual Codex CLI 0.171.0 runs passed 3/3 after the success fixture added concrete synthetic history traces, active case IDs, cluster mapping, risk evidence, and a bounded stop condition. The model name was not exposed. The initial sandbox run's missing evidence was a fixture issue, not a Codex initialization error.",
+    "evaluation-cost-optimization v1.0.2/v1.0.3/v1.0.4 runs are superseded after sample completeness, runtime reproducibility, and wording issues; v1.0.5 uses a single SHA-256 ranking contract and awaits bilingual Codex reruns."
   ]
 }

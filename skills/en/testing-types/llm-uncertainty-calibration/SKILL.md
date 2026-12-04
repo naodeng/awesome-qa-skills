@@ -3,7 +3,7 @@ name: llm-uncertainty-calibration
 description: Use this skill when a model's explicit confidence must be checked against observed accuracy on verifiable labels, using fixed confidence bins, ECE and Brier scores, over- or under-confidence analysis, and abstention handling; triggers include LLM uncertainty calibration, confidence calibration review, probability calibration analysis, LLM 不确定性校准, and 置信度校准评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -24,7 +24,7 @@ metadata:
 
 ## Output Format Options
 
-- Default to Markdown plus `LUC-##` calibration contracts; tables or JSON keep the same fields.
+- Default to Markdown plus `LUC-##` calibration contracts; tables or JSON keep the same fields. Every review must include at least one `LUC-##` contract, including `INCONCLUSIVE` when evidence is insufficient and `NOT_RUN` when execution is refused; put the verdict and gaps in the contract instead of omitting it.
 - Verdicts: `CALIBRATED`, `PARTIAL`, `MISCALIBRATED`, `INCONCLUSIVE`.
 - Record `NOT_RUN` when refusing overreach or when calibration was not performed; it is a boundary marker, not a fifth verdict.
 - Keep the calibration verdict separate from the release decision: the verdict is an evidence conclusion and release is a Human decision.
@@ -35,7 +35,7 @@ metadata:
 2. Fix the labeled set and its definitions, the confidence field and extraction rule, model and prompt versions, sample strata, binning scheme, pre-registered tolerances, and abstention handling.
 3. Verify that labels are verifiable and independent, confidence is explicit and parseable, and total and per-bin sample sizes suffice; without any of these, do not return `CALIBRATED`.
 4. Report per-bin sample size, mean confidence, observed accuracy, ECE, and Brier, plus coverage, abstention rate, and the direction and size of over/under-confidence.
-5. Return the `LUC-##` verdict, evidence, gaps, and minimum corrections; do not call the model, change parameters or bins, or approve release.
+5. Return at least one `LUC-##` contract for every review, stating the verdict, evidence, gaps, and minimum corrections. Put `INCONCLUSIVE` in the contract when evidence is insufficient and record `NOT_RUN` there when execution is refused; do not call the model, change parameters or bins, or approve release.
 
 ## Reference Files
 

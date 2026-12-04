@@ -3,7 +3,7 @@ name: multi-agent-error-propagation-testing
 description: Use this skill when a multi-agent failure must be assessed from fault-injection and call-graph evidence to decide whether the error was contained, detected, retried safely, and prevented from cascading without blaming individual agents; triggers include 多 Agent 错误传播测试, 错误隔离验证, multi-agent error propagation testing, and error containment review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

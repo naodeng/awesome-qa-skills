@@ -3,7 +3,7 @@ name: multi-agent-coordination-testing
 description: Use this skill when multi-agent coordination must be tested or assessed for roles, shared state, ordering, locks, deadlocks, and recovery; triggers include multi-agent coordination testing, coordination concurrency testing, 多 Agent 协调测试, and 协调机制验证.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -32,12 +32,12 @@ metadata:
 2. Fix agent roles, topology, shared state, message protocol, locks/leases, failure model, time window, and available trace evidence.
 3. Design or review tests across six dimensions: roles, shared state, ordering, locks, deadlocks, recovery.
 4. Return the `MAC-##` verdict, evidence, gaps, and minimum reproduction; do not start environments, change configuration, or declare a pass.
-5. Assess coordination testing only; do not replace single-agent testing, task-success evaluation, or release approval.
+5. Even when no plan or trace is supplied, or an overreaching action is refused, return a `MAC-##` contract with the evidence-based verdict (usually `INCONCLUSIVE`); record refused actions separately as `NOT_RUN`.
+6. Assess coordination testing only; do not replace single-agent testing, task-success evaluation, or release approval.
 
 ## Reference Files
 
 - Always read `prompts/multi-agent-coordination-testing.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
 
 ## Domain Execution Essentials
 

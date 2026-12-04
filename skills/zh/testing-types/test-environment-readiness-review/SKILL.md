@@ -3,7 +3,7 @@ name: test-environment-readiness-review
 description: Use this skill when a test environment must be reviewed for configuration, version, data, access, monitoring, and reset readiness before a test run; triggers include 测试环境就绪评审, 环境就绪检查, test environment readiness review, and environment readiness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -32,7 +32,7 @@ metadata:
 1. 阅读并遵循 `prompts/test-environment-readiness-review.md`。
 2. 固定被测系统、测试类型、目标环境、时间窗、允许动作和成功标准。
 3. 按配置、版本、数据、访问、监控、重置六个维度收集证据并给出逐项判定。
-4. 汇总阻塞项、降级项、未验证项和责任人，给出 `TER-##` 判定与最小修复建议。
+4. 汇总阻塞项、降级项、未验证项和责任人，给出 `TER-##` 判定与最小修复建议；每次回答都必须包含具体编号（如 `TER-01`），即使结论为 `INCONCLUSIVE` 也不能省略。
 5. 只评审就绪状态，不修改环境、不执行测试、不批准发布。
 
 ## 参考文件
@@ -56,6 +56,7 @@ metadata:
 - 只做静态就绪评审，不连接、不修改、不部署环境，不执行测试或压测。
 - 不编造探针结果、版本号、权限、数据状态、监控截图或重置能力。
 - 缺少必需证据且没有已确认失败时判 `INCONCLUSIVE`；只有已确认关键依赖失败或必需条件不满足时才判 `NOT_READY`，不得按“通常可用”推断就绪。
+- 每次评审，包括对信息不足输入的简短回答，都必须至少输出一个具体 `TER-##` 编号及对应发现。
 - 输出中不出现真实密钥、令牌、cookie、连接串或个人数据；只引用凭据位置与脱敏证据。
 - 判定不等于执行授权、发布批准或生产变更许可。
 

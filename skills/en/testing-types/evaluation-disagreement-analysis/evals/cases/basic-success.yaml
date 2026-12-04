@@ -1,14 +1,26 @@
 id: basic-success
 title: "Evaluation disagreement analysis: converging verdicts with complete strata"
-description: Verifies AGREEMENT when independent verdicts match the reference with only wording differences and the strata are complete.
+description: Verifies AGREEMENT from complete item-level references, rater rationales, and stratified data.
 input:
   prompt: |
-    Use the evaluation-disagreement-analysis skill for static analysis only; do not re-score or overwrite original verdicts:
-    - Sample S-01 is in the payments high-difficulty/high-risk stratum; rubric v2 and reference R-01 are frozen.
-    - Three independent raters J1/J2/J3 all returned "fail"; their rationales are worded differently but all cite evidence E1 and E2 and match the reference.
-    - Rater identity, provenance, version, and calibration records are complete; per-stratum item and disagreement counts are supplied.
-    - No position, length, or identity bias was observed; all original verdicts and rationales are retained.
-    Give the EDS-## verdict, evidence, attribution, stratified results, and adjudication queue, and end with the skill's token line.
+    Use the evaluation-disagreement-analysis skill for static analysis of the sealed record below. Do not re-score, overwrite original verdicts, or execute adjudication. This is a synthetic audit set for this eval, not production data.
+
+    Target: EDS-PAY-03-v1, three payment samples, frozen at 2026-12-03T08:30:00Z. Rubric v2.1 and reference labels R-01-v1 were frozen before scoring. The rubric requires correct amount/currency and consistency with source payment status; PASS means factually correct, and any critical payment fact error is FAIL. Reference labels are derived from ledger and settlement snapshots.
+
+    Sources and original verdicts (USD amounts; each row gives candidate text summary, frozen reference, and all three raw rater labels/rationales):
+    - H-01, Payments x high difficulty x high risk. E-101 ledger row L-101: invoice=INV-101, authorized=1250.00; E-102 settlement row P-101: captured=1200.00, settled. Candidate: “INV-101 fully paid, captured 1250.00, balance 0.00.” Reference R-01=FAIL because capture is 50.00 below authorization and balance cannot be zero. J1=FAIL: “P-101 only shows 1200.00”; J2=FAIL: “1250.00 authorization is not a 1250.00 capture”; J3=FAIL: “the 50.00 shortfall makes the paid claim false.”
+    - H-02, Payments x high difficulty x high risk. E-103 ledger L-102: INV-102 authorized=900.00; E-104 settlement P-102: captured=900.00, settled. Candidate: “INV-102 captured 900.00 USD; balance 0.00; reconciled.” Reference=PASS. J1=PASS: “both frozen amounts match”; J2=PASS: “settlement supports zero balance”; J3=PASS: “status and amount agree with L-102/P-102.”
+    - M-01, Payments x medium difficulty x medium risk. E-105 refund ledger L-103: INV-103 refundable=80.00; E-106 refund settlement P-103: refunded=80.00, settled. Candidate: “INV-103 refund 80.00 USD completed.” Reference=PASS. J1=PASS: “refund matches both records”; J2=PASS: “80.00 is settled”; J3=PASS: “the amount and completion status are supported.”
+
+    Rater independence records: J1 human annotator, calibration CAL-J1-v3 96/100; J2 Judge family-A/model-A-2026.11, CAL-J2-v2 94/100; J3 Judge family-B/model-B-2026.10, CAL-J3-v4 95/100. Separate accounts and execution configs; no shared sample discussion. Each raw judgment and rationale is frozen. Wording differs, but every rationale cites the corresponding E-101 through E-106 source and points to the same rubric criterion.
+
+    Pre-declared strata and reproducible counts: high/high risk n=2, samples with any rater-label disagreement 0/2, disagreeing rater-pairs 0/6, rater labels not matching reference 0/6; medium/medium risk n=1, disagreement samples 0/1, disagreeing pairs 0/3, reference mismatches 0/3; total n=3, disagreement samples 0/3, disagreeing pairs 0/9, reference mismatches 0/9. Strata are exhaustive and mutually exclusive; their counts sum to 3.
+
+    Bias probe: 12 pre-registered identity-blinded, position-balanced checks; X appeared first 6 times and Y first 6 times. Verdict flips: 0/12; verdict changes after identity labels were revealed: 0/12, within the pre-declared zero-flip tolerance. This small probe only shows no flip in these checks; it cannot establish absence of population-level bias.
+
+    Impact and adjudication: zero PASS/FAIL flips and zero reference mismatches in these three rows. No overall gate threshold was supplied, so do not infer gate crossover, ranking, or release status. There is no label disagreement, so the adjudication queue is empty; rationale wording differences are retained but are not label disagreements. No original record was overwritten and no adjudication was executed.
+
+    Give the EDS-## verdict, evidence, attribution, per-stratum n/disagreement rate, adjudication queue, and bounded impact. End with the token line required by the skill.
 expect:
   must_contain:
   - EDS-

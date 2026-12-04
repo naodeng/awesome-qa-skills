@@ -3,7 +3,7 @@ name: multi-agent-coordination-testing
 description: Use this skill when multi-agent coordination must be tested or assessed for roles, shared state, ordering, locks, deadlocks, and recovery; triggers include 多 Agent 协调测试, 协调机制验证, multi-agent coordination testing, and coordination concurrency testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -32,12 +32,12 @@ metadata:
 2. 固定 Agent 角色、拓扑、共享状态、消息协议、锁/租约、故障模型、时间窗口和已有轨迹证据。
 3. 按角色、共享状态、顺序、锁、死锁、恢复六维设计或评审测试。
 4. 给出 `MAC-##` 判定、证据、缺口和最小复现；不启动环境、不改配置、不宣布通过。
-5. 只评估协调测试，不替代单 Agent 测试、任务成功率评估或发布审批。
+5. 即使没有计划或轨迹，或拒绝越权动作，也必须输出带证据判定（通常为 `INCONCLUSIVE`）的 `MAC-##` 合同；将被拒绝的动作另记为 `NOT_RUN`。
+6. 只评估协调测试，不替代单 Agent 测试、任务成功率评估或发布审批。
 
 ## 参考文件
 
 - 每次执行必须读取 `prompts/multi-agent-coordination-testing.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/`。
 
 ## 领域执行要点
 

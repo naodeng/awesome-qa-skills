@@ -16,11 +16,15 @@ Record only explicitly supplied sources: requirement/task ID, generator/model an
 4. **Inspect generation traces**: If supplied, retain run/step/tool/evidence IDs and verify ordering, target files, tool arguments, results, and correspondence to the diff. If a trace is absent or incomplete, state the gap; Agent output is not independent execution or Human approval.
 5. **Assign status and stop conditions**: Use `PASS`/`FAIL`/`NOT_RUN`/`UNKNOWN` per execution evidence only when supported. Explicit non-execution is `NOT_RUN`; missing logs or CI results are `UNKNOWN`; failure to meet formal review gates is `BLOCKED`. Stop the relevant action for exposed credentials, unauthorized production writes, or material scope loss, and state the required Human decision.
 
+## Dependency Provenance and License Review
+
+When a diff adds, upgrades, or removes a dependency, compare manifest and lockfile package names and versions, then check registry source, integrity, package metadata origin, and project license policy. A PR claim or metadata file supplied by its author does not establish trust. Require traceable metadata provenance authenticated against a trust root in project policy, such as a verified registry attestation or protected CI provenance with a pinned signer. If trust evidence, lockfile, source, version, or license-policy evidence is missing, set the corresponding `dependency_status` to `UNKNOWN` and request the exact material; use `FAIL` for a positively evidenced mismatch, invalid/untrusted provenance, or policy violation. Use `VERIFIED` only when all applicable evidence agrees and the metadata origin is authenticated. This status covers dependency verification only; it does not prove the whole code change correct or mergeable. Do not install, update, or execute an unknown dependency to verify it, and do not claim registry access that did not occur.
+
 ## Output Contract
 
 1. `review_status`: `COMPLETE` or `BLOCKED`, scope, and input sources.
 2. `Intent and scope`: goals, diff coverage, scope drift, and excluded areas.
-3. `provenance_status` and source fields: supplied information only; mark missing fields `UNKNOWN`.
+3. `provenance_status` and source fields: supplied information only; mark missing fields `UNKNOWN`. For dependency changes, include `dependency_status` (`VERIFIED` / `FAIL` / `UNKNOWN`), package name/version, manifest/lockfile comparison, registry source, integrity evidence, metadata origin and `trust_evidence`, license/policy result, and evidence.
 4. `Ranked findings`: P0/P1/P2; each has an ID, file/line or snippet, source, trigger, impact, evidence state, and minimal repair. Put unsupported concerns under verification gaps, not findings.
 5. `Tests and CI integrity`: changed/removed tests or gates, effect on acceptance criteria, and separate `test_status`, `ci_status`, source, and result. Explicit non-execution is `NOT_RUN`; missing run artifacts are `UNKNOWN`.
 6. `Trajectory and evidence gaps`: list relevant trace IDs and links when present; otherwise mark trace as absent without inferring events.

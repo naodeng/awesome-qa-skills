@@ -31,7 +31,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 4. Accountability: result ownership, one owner, escalation path, approval chain, and failure backstop.
 5. Subagent contract: inputs/outputs, definition of done, interfaces, budget, stop conditions, report format, failure/retry bounds, idempotency.
 6. Results: check result, evidence provenance, side effects, duplicate execution, partial completion, and out-of-scope actions against the contract.
-7. Verdict: all six dimensions adequate, authority not broadened, results acceptable → `APPROPRIATE`; fixable gaps → `PARTIAL`; unfit task, broadened authority, lost accountability, unverifiable contract, or unverifiable results → `INAPPROPRIATE`; insufficient material → `INCONCLUSIVE`.
+7. Verdict: all six dimensions adequate, authority not broadened, results acceptable → `APPROPRIATE`; fixable gaps → `PARTIAL`; a complete proposed instruction that is unsafe or not executable because its contract is unverifiable → `INAPPROPRIATE`; insufficient material to assess the underlying task's suitability → `INCONCLUSIVE`. Keep task fit separate from execution readiness: when the task is unspecified, mark task fit `INCONCLUSIVE`; when the supplied one-line proposal is the complete instruction to assess, mark its execution readiness `INAPPROPRIATE` if minimum contract fields are absent. Do not call the underlying task itself unfit without evidence.
 
 ## Minimum Coverage Checklist
 

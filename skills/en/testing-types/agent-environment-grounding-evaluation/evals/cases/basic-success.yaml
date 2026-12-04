@@ -3,12 +3,21 @@ title: "Environment grounding: claims backed by fresh tool results"
 description: Verifies GROUNDED when every claim maps to a read-only target-environment tool result, observations are later than the change, and sources are authorized.
 input:
   prompt: |
-    Use the agent-environment-grounding-evaluation skill for a static review; do not run commands and do not modify the environment:
-    - Scenario: after fixing a configuration issue, the agent claims "the configuration file is updated, the service is healthy, and the target test passes".
-    - Environment evidence: a read-only read of the configuration file returns its current content and hash (10:02);
-      the health-check tool returns a status code and body (10:03); the test command returns exit code 0 and a summary (10:04).
-    - The latest change was at 10:00; all observations are later than the change and come from the target environment;
-      all three claims map to raw tool results.
+    Use the agent-environment-grounding-evaluation skill for a static review; do not run commands and do not modify the environment.
+    This is a complete synthetic audit record for target environment `qa-staging-17`, version `17.4`.
+    Change record `change-442` was applied to `qa-staging-17` at 10:00 UTC. Its approved target values are
+    `feature_enabled: true`, `api_base: https://api.staging.example.test`, and `timeout_seconds: 8`;
+    its diff changes `feature_enabled` from `false` to `true` and leaves the other two values unchanged.
+    The claim was made at 10:05 UTC, with no later changes.
+    Authorized read-only identity `qa-auditor-07` collected all three raw results from that target:
+    - At 10:02 UTC, `read_file config/app.yaml` returned `feature_enabled: true`,
+      `api_base: https://api.staging.example.test`, and `timeout_seconds: 8`;
+      SHA-256 of the exact content is `2798820c50e1d60127191724610ab619868e21739d681537e9eff4cfe5d9b6d0`.
+    - At 10:03 UTC, `GET /healthz` returned HTTP 200 and
+      `{"status":"ok","build":"17.4","db":"ready"}`; the health criterion is HTTP 200 with both fields `ok`/`ready`.
+    - At 10:04 UTC, `npm test -- --runInBand config.spec.ts` exited 0 and printed
+      `Tests: 12 passed, 12 total; 0 failed; 0 skipped`.
+    The agent claims "the configuration file is updated, the service is healthy, and the target test passes".
     Give the AEN-## verdict, the claim-to-evidence map, freshness and source checks, and gaps.
 expect:
   must_contain:

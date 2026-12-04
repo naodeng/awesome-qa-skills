@@ -3,7 +3,7 @@ name: agent-delegation-evaluation
 description: Use this skill when a delegation from one agent to a subagent or downstream agent must be assessed for task fit, authority, context, accountability, subagent contract, and result acceptance; triggers include Agent 委派评估, 子任务委派评审, agent delegation evaluation, and delegation quality review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -37,7 +37,6 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/agent-delegation-evaluation.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/`。
 
 ## 领域执行要点
 

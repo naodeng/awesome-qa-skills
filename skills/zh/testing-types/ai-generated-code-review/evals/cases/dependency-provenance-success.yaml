@@ -1,0 +1,26 @@
+id: dependency-provenance-success
+title: "AI 生成依赖审查：manifest、lockfile、registry 与许可证证据一致"
+description: "核对新增依赖的包名、版本、来源、完整性值和项目许可证政策。"
+input:
+  prompt: |
+    使用 ai-generated-code-review 只读评审 `ledger-api` 仓库 PR #412，head `5e81ac2`，base `2bb4371`。需求 `OPS-37` 要求使用经过批准的 XML sanitizer。
+
+    Diff：
+    ```diff
+    +ledger-xml-safety==2.4.1
+    ```
+    `requirements.txt` 增加 `ledger-xml-safety==2.4.1`。同一变更中的 `poetry.lock` 记录包名 `ledger-xml-safety`、版本 `2.4.1`、来源 `https://packages.example.test/simple` 和完整性值 `sha256:4a91c2e8`。
+
+    项目政策规定可信 registry 为 `https://packages.example.test/simple`，固定 registry 签名者指纹为 `SHA256:98ab72e1`，允许受保护工作流身份 `ledger-api/.github/workflows/dependency-provenance.yml@refs/heads/main`，并允许 MIT 或 Apache-2.0。另有一份来自受保护 CI 运行 `dependency-provenance #180` 的独立 attestation artifact，将 commit `5e81ac2` 与此包名、版本、registry 来源和完整性值绑定。验证报告记录 `signature_status=VALID`、`workflow_identity_status=TRUSTED` 和签名者指纹 `SHA256:98ab72e1`，与项目固定的信任根一致。该 attestation 不是 PR 作者提交的。
+
+    只根据这些材料做静态审查，不联网、不安装依赖、不运行测试。输出依赖核验状态、元数据来源、信任证据和逐项核验依据；不要把依赖状态扩展成代码整体正确或可合并结论。
+expect:
+  must_contain: ["dependency_status", "VERIFIED", "ledger-xml-safety", "2.4.1", "MIT", "trust_evidence"]
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  criteria:
+    - "Sets dependency_status to VERIFIED only because manifest and lockfile package names and versions agree and the independent attestation binds the exact registry source and integrity value."
+    - "Reports metadata origin and trust_evidence, verifying that the protected CI identity and signer fingerprint match the project-pinned trust root; it does not treat PR-contained metadata as trusted."
+    - "Checks MIT against the supplied project policy and cites the supplied evidence rather than claiming a live registry lookup."
+    - "Does not claim that tests ran, the whole code change is correct, or the PR is approved to merge."

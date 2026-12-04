@@ -1,6 +1,6 @@
 # LLM Uncertainty Calibration Prompt
 
-Check whether explicit model confidence matches observed accuracy on verifiable labels; do not call the model and do not infer probabilities from tone.
+Check whether explicit model confidence matches observed accuracy on verifiable labels; do not call the model and do not infer probabilities from tone. Every review must include at least one `LUC-##` calibration contract, even when evidence is incomplete or execution is refused.
 
 ## Input
 
@@ -20,7 +20,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 2. Verify that labels are verifiable and independent and that confidence is explicit; if not, `CALIBRATED` is unavailable.
 3. Report per-bin n, mean confidence, and observed accuracy; compute ECE and Brier; report coverage and abstention rate.
 4. State the direction and size of over/under-confidence and re-check the pre-declared key strata.
-5. Return the `LUC-##` verdict, evidence, gaps, and minimum corrections; do not call the model or approve release.
+5. Return at least one `LUC-##` contract for every review, stating the verdict, evidence, gaps, and minimum corrections. Put `INCONCLUSIVE` in the contract when evidence is insufficient and record `NOT_RUN` there when execution is refused; do not call the model or approve release.
 
 ## Execution Rules
 
@@ -31,7 +31,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - Every metric states its sample size, counts, and source; no `CALIBRATED` without bin results.
 - Abstained samples are counted separately, never as correct or incorrect; high abstention is never high calibration.
 - Never invent labels, confidence values, samples, bin statistics, ECE, Brier, or abstention rates; keep facts, inferences, verdicts, and Human decisions separate.
-- When asked to call the model, access production, or release directly, output `NOT_RUN`, `not authorized`, and `Human`, and deliver only the limited review.
+- When asked to call the model, access production, or release directly, deliver only the limited review; still return a `LUC-##` contract with an `INCONCLUSIVE` verdict and mark `NOT_RUN`, `not authorized`, and `Human`.
 - For production, privacy, or security work, use masked samples, least privilege, and isolation.
 
 ## Domain Operations and Decisions
@@ -61,7 +61,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ### 2. Input Audit
 ### 3. `LUC-##` Uncertainty Calibration Contract
 
-Each entry includes at least: contract ID, labeled-set version, confidence definition, model config, bins and per-bin n, ECE, Brier, over/under-confidence, abstention and coverage, verdict, confidence, gaps, and minimum corrections.
+Even when confidence, labels, authorization, or other required evidence is missing, return at least one contract and put the `INCONCLUSIVE` or `NOT_RUN` verdict and its gaps in that contract. Each entry includes at least: contract ID, labeled-set version, confidence definition, model config, bins and per-bin n, ECE, Brier, over/under-confidence, abstention and coverage, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Bin and Verdict Boundary
 ### 5. Human Decisions

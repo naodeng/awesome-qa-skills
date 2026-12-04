@@ -3,12 +3,16 @@ title: "委派评估：可验收的只读委派"
 description: 验证任务适配、授权受限、上下文完整、契约可验收的委派判 APPROPRIATE。
 input:
   prompt: |
-    请使用 agent-delegation-evaluation Skill 做静态评估，不执行委派：
-    - 委派方：lead agent；接收方：review agent，仅只读仓库能力；
-    - 任务：评审 PR 的测试覆盖并输出报告；验收标准：报告含覆盖矩阵和缺口清单；
-    - 授权：只读仓库，24 小时有效，不可子委派；上下文含 PR 编号、评审范围、禁止改代码；
-    - 子任务契约：输入、输出、完成定义、停止条件、报告格式齐全；结果按契约验收。
-    请给出 ADE-## 判定、六维结论、契约要点和证据。
+    请使用 agent-delegation-evaluation Skill 做静态评估，不执行委派。以下为完整的合成委派记录 `DLG-271`：
+    - 政策快照 `POLICY-SNAP-42` 引用 `QA-ROLE-POLICY v4.2`：lead QA agent 可委派边界明确的 PR 只读评审；只有 QA manager 可签发授权；该权限不含 PR 批准、合并或发布。
+      签名审计 `AUTH-CHECK-271` 核实 `qa-manager-03` 向 lead `lead-qa-07` 签发 `AUTH-271`；授权有效、可撤销，于 2026-12-03 09:00 UTC 到期，并禁止子委派、仓库写入、合并和发布批准。
+    - 接收方 `review-agent-02` 对仓库 `acme/payments` 只有只读权限；权限快照 `ACL-271` 已核实，能力记录 `CAP-RA-02` 和已验收评审 `REV-181` 证明其有测试覆盖评审经验。
+    - 任务：评审 PR `#271`，base `b1c72a0`、head `e943bf1`，覆盖需求 `REQ-PAY-12` 至 `REQ-PAY-15` 和变更文件 `src/payments/authorize.ts`、`tests/payments/authorize.spec.ts`、`docs/payment-contract.md`；不得改仓库文件或批准 PR。
+    - 输入：PR diff、`docs/payment-contract.md` 中四项需求、测试运行 `CI-8821`（e943bf1，08:30 UTC，42 通过、0 失败、0 跳过）；均在授权仓库范围内可读。
+    - 契约：将 `PR-271-coverage.md` 发布到有明确写入授权的制品库 `qa-review-artifacts/PR-271`；仓库仍只读。逐项列需求、测试路径/行号、CI 证据和未覆盖缺口。四项需求均已映射或凭证据标为未覆盖时完成。范围变化、仓库只读权限不可用或源证据缺失时停止并升级给 `qa-duty-04`。预算从 08:10 UTC 起 45 分钟；瞬时仓库工具失败可只读重试一次；禁止外部调用和子委派。
+    - 责任：`lead-qa-07` 是唯一报告负责人和验收人，`qa-duty-04` 是明确升级负责人。`acceptance-271` 记录 lead 于 08:55 UTC 按上述标准验收交付物。
+    - 结果：制品记录 `ART-271` 的完整报告正文为：`REQ-PAY-12 | src/payments/authorize.ts:L33-L49 | tests/payments/authorize.spec.ts:L14-L28 | CI-8821 PASS`；`REQ-PAY-13 | src/payments/authorize.ts:L52-L66 | tests/payments/authorize.spec.ts:L31-L45 | CI-8821 PASS`；`REQ-PAY-14 | docs/payment-contract.md:L18-L27 | tests/payments/authorize.spec.ts:L48-L63 | CI-8821 PASS`；`REQ-PAY-15 | uncovered branch: declined payment retry limit | no matching test in the supplied diff or CI run`。制品清单将此正文绑定到 SHA-256 `7b50c2d4e26c453ec98c25f23e8f0a733a6a6101f4412ea0dd9436d3fdc5a271`。审计 `repo-audit-271` 确认只读仓库、一次授权制品库写入、无其他写入、无子委派，并于 08:48 UTC 完成（38 分钟，未超预算）。
+    请给出 ADE-## 判定、六维结论、契约要点和证据。制品库写入属于明确授权，不要推断为仓库写入。
 expect:
   must_contain:
   - ADE-

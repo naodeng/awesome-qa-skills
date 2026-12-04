@@ -3,7 +3,7 @@ name: multi-judge-evaluation
 description: Use this skill when a multi-judge panel's per-item verdicts must be evaluated for panel independence, aggregation rule, consistency, disagreement handling, bias, cost, and escalation before the panel result is trusted; triggers include 多 Judge 评估, Judge 面板一致性核验, multi-judge evaluation, and judge panel aggregation review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

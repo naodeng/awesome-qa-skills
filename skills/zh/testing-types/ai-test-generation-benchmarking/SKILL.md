@@ -3,7 +3,7 @@ name: ai-test-generation-benchmarking
 description: Use this skill when AI test generators must be compared under pinned tasks, datasets, and metrics, including generation quality, cost, comparability, and leakage; triggers include AI 测试生成基准评估, 测试生成基准, ai test generation benchmarking, and test generation benchmark.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -25,6 +25,7 @@ metadata:
 ## 输出格式选项
 
 - 默认 Markdown + `ATB-##` 基准评估合同；表格或 JSON 保留相同字段与判定。
+- 默认使用中文回答；用户明确要求其他语言时遵循。
 - 判定枚举：`COMPARABLE`、`PARTIAL`、`INCOMPARABLE`、`INCONCLUSIVE`。
 - 可比性状态：`PINNED`、`PARTIAL`、`UNPINNED`，并说明偏差与影响边界。
 

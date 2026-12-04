@@ -47,6 +47,8 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
    - `CONFLICT`: a material and unresolved fact, action, plan, or authority conflict exists.
    - `INCONCLUSIVE`: identity, referent, version, time, or evidence is insufficient to confirm the same object.
 
+Use the exact uppercase enum token in every finding's verdict field and heading; do not substitute title case or a translated label.
+
 ## Minimum Coverage Checklist
 
 - Agent identities, task, authorization, and shared object

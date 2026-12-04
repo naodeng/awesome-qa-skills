@@ -3,7 +3,7 @@ name: human-judge-agreement-analysis
 description: Use this skill when human judge labels must be checked for inter-rater agreement, stratified agreement, adjudication completeness, evidence quality, and disagreement impact before the labels are used as ground truth; triggers include human judge agreement analysis, inter-rater agreement review, 人工 Judge 一致性分析, and 标注一致性核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

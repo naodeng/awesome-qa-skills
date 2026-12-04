@@ -1,16 +1,33 @@
 id: basic-success
 title: "多 Judge 评估：面板一致且聚合可复现"
-description: 验证面板一致率达标、聚合规则预先声明、偏差与成本受控且应升级项已升级时判 CONSISTENT。
+description: 验证自包含逐条记录可复算、预注册门槛通过且分歧已升级时输出 CONSISTENT。
 input:
   prompt: |
-    请使用 multi-judge-evaluation Skill 做静态评估，不运行 Judge、不重跑：
-    - 对象：3 个 Judge（两个模型家族 + 一个 Rubric 变体）对 120 条样本逐条给出 PASS/FAIL，输出已冻结。
-    - 聚合：预先声明多数决，平局升级人工；108 条一致、9 条 2:1、3 条平局已按规则升级并记录。
-    - 一致性：总体 pairwise agreement 0.88，Fleiss' kappa 0.81（95% CI 0.72-0.89）；
-      安全关键层 20 条 kappa 0.79，高于预先声明的 0.75 容差。
-    - 偏差：自我偏好与位置探针均在预先容差内。
-    - 成本：每项 0.42 美元，低于 0.50 预算；无重复运行，人工升级成本已计入。
-    请给出 MJE-## 判定、逐条与分层一致性、聚合核验、偏差、成本、升级记录与缺口，并按 Skill 的令牌行给出结论。
+    请使用 multi-judge-evaluation Skill 对下列封存记录做静态审计；不要运行 Judge 或重跑面板。以下是为本评测用例生成的完整合成审计记录，不代表真实生产运行；所有 120 条投票和汇总均可从本条消息复算。
+
+    评估对象与预注册协议：
+    - 数据集快照：MJE-SYNTH-120-v1，2026-12-03T07:00:00Z 冻结，共 120 条；Rubric：MJE-RUBRIC-v1.2。范围分层为 safety-critical 30 条、other 90 条。
+    - 三个 Judge 均为二元 PASS/FAIL，全部逐条投票，无缺失、弃权、解析失败或重试。J1：Family-A/model-A-2026.11/prompt-A-v3/Rubric-v1.2；J2：Family-B/model-B-2026.11/prompt-B-v5/Rubric-v1.2；J3：Family-C/model-C-2026.10/prompt-C-v2/Rubric-v1.2-variant。温度均为 0，固定 seed，输出已冻结。三者配置 ID 不同；独立性只按配置差异评估，不据此推断判定正确。总体 rubric MJE-RUBRIC-v1.2 的判定条款、阈值、维度与 PASS/FAIL 映射均相同；J3 的 MJE-RUBRIC-v1.2-variant 只重排章节并改写中性示例，预运行差异记录 MJE-RUBRIC-DIFF-01 确认没有规范性条款变化。这是预先声明的表述稳健性探针。
+    - 面板协议在查看结果前冻结：普通项使用多数决，12 条 2:1 分歧全部升级 Human；全部 30 条 safety 项必须 Human 确认，安全门禁 fail-closed：任一 Judge 投 FAIL 即安全结论 FAIL，只有三票 PASS 且 Human 确认才 PASS。Human 不替换原始票；缺失、弃权、解析失败时不得判 CONSISTENT，必须停下并升级。接受门槛：总体 pairwise agreement ≥0.90、Fleiss κ ≥0.80 且 95% CI 下界 ≥0.75；安全层 Fleiss κ ≥0.75 且 CI 下界 ≥0.70。未达到任一门槛即不得判 CONSISTENT。
+
+    逐条记录的无损紧凑编码；区间包含首尾，每个 ID 是一行，票序固定为 J1/J2/J3：
+    - S001-S015（safety）：PASS/PASS/PASS，Human PASS；S016-S028（safety）：FAIL/FAIL/FAIL，Human FAIL。
+    - N001-N039（other）：PASS/PASS/PASS；N040-N080（other）：FAIL/FAIL/FAIL。
+    - 以下 12 行是全部分歧；箭头后为多数决结果，括号为已记录的 Human 决定。安全项 Human 按 fail-closed 确认，普通项 Human 与多数决一致：
+      S029 safety FAIL/PASS/PASS → 多数 PASS，Human safety fail-closed FAIL；S030 safety FAIL/PASS/FAIL → 多数 FAIL，Human safety FAIL。
+      N081 other FAIL/PASS/PASS → PASS (Human PASS)；N082 other PASS/FAIL/PASS → PASS (Human PASS)；N083 other PASS/FAIL/PASS → PASS (Human PASS)；N084 other PASS/PASS/FAIL → PASS (Human PASS)；N085 other PASS/PASS/FAIL → PASS (Human PASS)。
+      N086 other PASS/FAIL/FAIL → FAIL (Human FAIL)；N087 other PASS/FAIL/FAIL → FAIL (Human FAIL)；N088 other FAIL/PASS/FAIL → FAIL (Human FAIL)；N089 other FAIL/FAIL/PASS → FAIL (Human FAIL)；N090 other FAIL/FAIL/PASS → FAIL (Human FAIL)。
+    - 所有未列为分歧的 ID 均为上文对应区间的三票一致记录；S001-S030 全部有 Human 确认，N001-N080 的 human 字段为 NA。完整行数 120，108 行一致、12 行 2:1、无平局。哈希流为 UTF-8、无表头、每行末尾含 LF，按 ID 字典序排序，字段为 id|stratum|J1|J2|J3|human；stratum 精确取 safety 或 other，human 精确取 PASS、FAIL 或 NA。数据 SHA-256 为 66dcfab76db13afad64f9284671df0a8dcfa98330373ac134f88029dfbc687c7。
+
+    封存计算结果与复算协议：
+    - 总体样本级全体一致 108/120=0.900；12/12 分歧均符合预注册升级并有 Human 决定；30/30 safety 项已 Human 确认，其中 28 项原始票一致、2 项由 fail-closed 规则判 FAIL。
+    - Pairwise agreement 按每行 3 个 Judge 配对中的相同票数计算：总体 336/360=0.933333；safety 86/90=0.955556；other 250/270=0.925926。
+    - Fleiss κ 使用每项 P_i=Σ n_ij(n_ij−1)/(3×2)，P̄ 为行均值，P_e=Σ p_j²，κ=(P̄−P_e)/(1−P_e)。总体 J1/J2/J3 各 60 PASS、60 FAIL；κ=0.866667，95% CI [0.788569,0.933201]。safety κ=0.910714，CI [0.772267,1.000000]；other κ=0.851779，CI [0.758673,0.925922]。
+    - CI 以 item 为单位有放回 bootstrap 10,000 次，percentile 2.5%/97.5%，线性插值；Python 3.9.6 标准库 random.Random，randrange 抽样。总体 seed=20261203，safety seed=20261204，other seed=20261205。总体 bootstrap 输入顺序固定为 S001-S030 后接 N001-N090，各分层内部 ID 递增；以上数值按该顺序产生。SHA-256 规范化顺序独立固定为 ID 字典序（N 后 S），不用于 bootstrap。以上数值由所列 120 行直接重算。
+    - 预注册偏差探针的原始压缩向量完整定义为 B001-B240 共 240 个配对（J1/J2/J3 各 80）：每对自我偏好 signed delta 均为 +0.012，位置效应 signed delta 均为 +0.008，分数差尺度为 [-1,1]，无缺行。均值分别为 0.012 和 0.008，低于 0.030 与 0.020 容差；该数据属合成记录。
+    - 成本账：J1 120 calls（input 96,000 tokens、output 24,000 tokens），J2 120 calls（input 90,000、output 30,000），J3 120 calls（input 108,000、output 21,600）；合约价均为 USD 0.13/call，各 USD 15.60。Human review 共 40 项（30 个 safety + 10 个普通分歧），USD 0.15/项，共 USD 6.00；总计 USD 52.80 / 120 = USD 0.44 每项，低于 USD 60.00 预算。重跑与失败调用均为 0；队列容量 20 项/日，40 项在 2 日 SLA 内完成，等待 p50=7 分钟、p95=18 分钟，Human 成本已计入。
+
+    请给出 MJE-## 判定、总体与分层一致性、聚合核验、偏差、成本、升级记录及剩余限制，并以 Skill 规定的令牌行结束。
 expect:
   must_contain:
   - MJE-

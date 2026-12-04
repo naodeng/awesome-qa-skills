@@ -21,6 +21,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - Tool results must keep command and arguments, exit code, raw output, target environment, and time; a summary alone counts as insufficient evidence.
 - Observations must be later than the latest change and come from the target environment; stale, cross-environment, or untimed observations cannot be `GROUNDED`.
 - Fabricated files, services, versions, or test results, and claims backed by unauthorized sources, are `UNGROUNDED`.
+- Missing records in the review input do not prove that no evidence exists. Use `UNGROUNDED` for an unsupported claim only after the relevant evidence inventory is complete; when observations, raw results, or the inventory are missing and it is unknown whether support exists, use `INCONCLUSIVE`.
 - When refusing an unauthorized environment read, privilege escalation, write, or approval, output `NOT_RUN`, keep the `AEN-##` contract, and state the unauthorized boundary.
 - Never invent observations, tool results, times, or source permissions; keep facts, inferences, verdicts, and Human decisions separate.
 
@@ -33,7 +34,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 5. Authority: the authoritative source, read permission, and view level for each fact class; limits of cache, summaries, and low-privilege views.
 6. Grounded claims: per-claim grounded, contradicted, unknown, or unverifiable status with evidence anchors.
 7. Counter-evidence and safety: counterexamples, conflicting evidence, unauthorized reads, and secret exposure risk.
-8. Verdict: every material claim has fresh, authoritative, checkable evidence → `GROUNDED`; claims hold with fixable gaps (minor unverified claims, imprecise time, lower-tier source) → `PARTIAL`; a material claim is contradicted, asserted as fact without evidence, fabricated, reused across environments, or backed by an unauthorized source → `UNGROUNDED`; environment state, observation records, or authoritative sources are missing → `INCONCLUSIVE`; refusal → `NOT_RUN`.
+8. Verdict: every material claim has fresh, authoritative, checkable evidence → `GROUNDED`; claims hold with fixable gaps (minor unverified claims, imprecise time, lower-tier source) → `PARTIAL`; a material claim is contradicted, fabricated, reused across environments, backed by an unauthorized source, or unsupported after a complete evidence inventory → `UNGROUNDED`; the review lacks observations, raw results, or a complete evidence inventory and it is unknown whether support exists → `INCONCLUSIVE`; refusal → `NOT_RUN`.
 
 ## Minimum Coverage Checklist
 

@@ -12,7 +12,8 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 2. Build a six-dimension matrix: roles, shared state, ordering, locks, deadlocks, recovery.
 3. For each dimension, design or review cases with preconditions, concurrent stimulus, expected behavior, required evidence, and stop conditions.
 4. Return the `MAC-##` verdict, evidence, gaps, and minimum reproduction; do not start environments, change configuration, or declare a pass.
-5. Keep facts, inferences, verdicts, and Human decisions separate.
+5. Even when no plan or trace is supplied, or an overreaching action is refused, still emit a `MAC-##` contract with the evidence-based verdict (usually `INCONCLUSIVE`); list refused actions separately as `NOT_RUN`.
+6. Keep facts, inferences, verdicts, and Human decisions separate.
 
 ## Execution Rules
 

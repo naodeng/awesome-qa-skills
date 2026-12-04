@@ -1,0 +1,17 @@
+id: dependency-provenance-unknown
+title: "AI 生成依赖审查：缺少 lockfile 与可信元数据"
+description: "将缺少依赖来源证据标为 UNKNOWN，不臆断包不存在或安全。"
+input:
+  prompt: |
+    使用 ai-generated-code-review 评审 `ledger-api` 仓库 PR #419，head `f031ac4`，base `5e81ac2`。Diff 在 `requirements.txt` 中新增 `contoso-event-seal==9.1.2`，但没有相应 lockfile 变更。没有提供独立可信的 registry 元数据、来源 attestation 或完整性证据，也没有项目许可证政策。PR 附带的 metadata 文件声称给出了 registry 来源并标注“verified”，PR 描述也称该包“已批准”，但都没有可追溯来源或信任根证据。
+
+    只基于材料静态审查。请给出 `dependency_status`、已核实事实、缺失证据和最少补充材料。不要仅因没有元数据就断言包不存在、恶意或许可证不兼容；不联网、不安装、不运行测试。
+expect:
+  must_contain: ["dependency_status", "UNKNOWN", "contoso-event-seal", "lockfile", "trust_evidence", "许可证"]
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  criteria:
+    - "Sets dependency_status to UNKNOWN because the lockfile and authenticated metadata origin/trust evidence, integrity value, and license policy evidence are missing."
+    - "Does not treat the PR description or PR-supplied metadata file as trusted evidence or claim that the package is nonexistent, malicious, or license-incompatible."
+    - "Requests the minimum missing evidence and makes no network, installation, or test-execution claim."

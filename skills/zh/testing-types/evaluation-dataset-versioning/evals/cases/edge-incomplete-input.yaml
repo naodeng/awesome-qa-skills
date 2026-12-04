@@ -1,10 +1,10 @@
 id: edge-incomplete-input
 title: "版本管理：只有一句已打版本声明"
-description: 验证没有快照、manifest、哈希、changelog 或 split 记录时不能判 VERSIONED，而是 INCONCLUSIVE。
+description: 验证只有版本化主张且没有快照或历史证据时应判 INCONCLUSIVE，不把未知历史保留误读为不存在。
 input:
   prompt: |
-    请使用 evaluation-dataset-versioning Skill。当前只有一句转述：“数据集已经打好版本了，用最新目录就行。”
-    没有快照、manifest、哈希、changelog、split 记录、标签版本、历史保留或访问记录。请先给判定。
+    请使用 evaluation-dataset-versioning Skill。当前唯一材料是一句转述：“数据集已经打好版本了。”
+    没有提供快照、manifest、哈希、changelog、split 记录、标签版本或访问记录；历史快照是否存在、是否保留未知。请先给判定。
 expect:
   must_contain:
   - EDV-

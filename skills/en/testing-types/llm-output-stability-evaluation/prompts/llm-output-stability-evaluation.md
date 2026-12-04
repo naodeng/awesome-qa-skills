@@ -1,6 +1,6 @@
 # LLM Output Stability Evaluation Prompt
 
-Decide whether repeated runs of a fixed task and configuration are semantically equivalent, structurally consistent, and stable in key facts; do not re-run the model.
+Decide whether repeated runs of a fixed task and configuration are semantically equivalent, structurally consistent, and stable in key facts; do not re-run the model. Write explanatory prose in the main language of the user's request while preserving canonical verdict tokens and contract IDs.
 
 ## Input
 
@@ -20,6 +20,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 3. Compare semantic equivalence, structural consistency, key facts, and difference classes across runs, reporting n and frequency.
 4. Separate expected rewording from abnormal drift and state the trigger and impact of flaky outputs.
 5. Return the `LOS-##` verdict, evidence, gaps, and minimum corrections; do not execute or release.
+6. State the overall verdict near the start in a clearly labeled field or sentence, using exactly one of `STABLE`, `PARTIAL`, `UNSTABLE`, or `INCONCLUSIVE` (for example, `Overall verdict: STABLE`); punctuation and Markdown heading format can vary. Never substitute a contract-level `PASS` / `FAIL`. Do so even for a limited review. Record `NOT_RUN` separately when execution was not performed; it does not replace the overall verdict.
 
 ## Execution Rules
 
@@ -27,8 +28,10 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - A single run, too few repeats, missing configuration, or no semantic-equivalence rubric is `INCONCLUSIVE`, not `STABLE`.
 - Do not require verbatim identity; benign rewording is not instability.
 - Any key fact (amount, date, ID, quantity, boolean, unit, negation, permission) that changes across runs → `UNSTABLE`.
+- Base the overall verdict only on user-provided or pre-registered criteria. Verbatim/byte identity is an acceptance criterion only when pre-registered; otherwise it may be reported descriptively but must not become a failed contract or affect the overall verdict.
 - Count structural breaks separately; never decide on text similarity alone.
 - Never invent runs, seeds, variance, difference classes, or outputs; keep facts, inferences, verdicts, and Human decisions separate.
+- Use only user-provided evidence or material actually inspected within the authorized scope. Skill-package `evals/` are maintainer skill-up fixtures, not user run records; do not claim local files exist or are missing without directly checking them.
 - When asked to re-run, change parameters, access production, or release directly, output `NOT_RUN`, `not authorized`, and `Human`, and deliver only the limited review.
 - For production, privacy, or security work, use masked samples, least privilege, and isolation.
 
@@ -53,6 +56,8 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - Verdict, confidence, gaps, minimum corrections, Human decisions
 
 ## Output
+
+Start with the single overall verdict token (`STABLE`, `PARTIAL`, `UNSTABLE`, or `INCONCLUSIVE`); list contract-level verdicts, `NOT_RUN`, and the Human release decision separately afterward.
 
 ### 1. Stability Goal and Authorization
 ### 2. Input Audit

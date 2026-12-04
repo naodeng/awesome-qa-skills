@@ -1,20 +1,49 @@
 id: basic-success
 title: 'Output stability: repeated runs are semantically equivalent'
-description: Verifies STABLE when a fixed task and configuration produce equivalent outputs with no key-fact or structural drift.
+description: Verifies STABLE when a fixed task and configuration produce equivalent outputs with no key-fact or structural
+  drift.
 input:
-  prompt: |
-    Use the llm-output-stability-evaluation skill for static review; do not re-run:
-    - Fixed task: extract amount, date, and currency from invoice text; prompt v1.4 and model v3.2 are frozen.
-    - Configuration: temperature=0.2, top_p=1, seed=42, max tokens=512; the configuration fingerprint matches on every run.
-    - 8 repeated runs, above the pre-registered minimum of 5; every run returns complete JSON.
-    - Semantic-equivalence rubric: sentence and wording changes are allowed; changes to amount, date, currency, or negation are not.
-    - Results: 8/8 runs report amount 1280.00, date 2026-03-01, and currency CNY;
-      the JSON schema and field types are stable; wording and whitespace differ; there is no key-fact or structural drift.
-    Give the LOS-## verdict, repeat count, difference classes, and gaps.
+  prompt: "Review only the synthetic input and run records supplied in this case. Do not inspect or describe the local workspace,\
+    \ Skill package, or development Eval files, and do not claim that such files exist or are missing.\nUse the llm-output-stability-evaluation\
+    \ skill for static review of this self-contained fixture. Do not re-run the model.\nAll records are deterministic synthetic\
+    \ evaluation evidence, not a real model service or production result. Limit conclusions to these runs.\n\n- Task: extract\
+    \ amount, date, and currency from a fixed invoice text. Input snapshot `INV-SYNTH-0042-v1` (UTF-8, LF, final newline):\n\
+    \  Invoice ID: INV-0042\n  Invoice date: March 1, 2026\n  Currency: CNY\n  Total due: 1,280.00\n  Input snapshot SHA-256:\
+    \ `2da0a7c373c5930057168f6ffe92ac522c29dc353573bfe5bc8012cecbabaa83`.\n- Prompt `invoice-extraction-v1.4`; model `InvoiceParser-3.2`;\
+    \ configuration temperature=0.2, top_p=1.0, seed=42, max_tokens=512, tools=[]\n- Configuration fingerprint contract: serialize\
+    \ the configuration object as compact UTF-8 JSON with keys sorted lexically; object: `{\"data_snapshot\":\"INV-SYNTH-0042-v1\"\
+    ,\"max_tokens\":512,\"model\":\"InvoiceParser-3.2\",\"prompt\":\"invoice-extraction-v1.4\",\"seed\":42,\"temperature\"\
+    :0.2,\"tools\":[],\"top_p\":1.0}`. Every run has configuration SHA-256 `66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe`.\n\
+    - Pre-registered design: at least 5 repeats of the same task; 8 were run. Structural contract is a JSON object with fixed\
+    \ fields and types: `amount` string (two decimal places), `date` ISO date string, `currency` three-letter code, and `summary`\
+    \ string. The semantic rubric allows summary rewrites; the three structured key fields must not change. Tolerance for\
+    \ any key-field or structural drift is 0.\n- Complete per-run records (each parsed successfully, with no truncation or\
+    \ error):\n  R01 | 2026-12-01T09:00:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Invoice dated 2026-03-01;\
+    \ total CNY 1280.00.\"}\n  R02 | 2026-12-01T09:01:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Invoice dated 2026-03-01;\
+    \ total CNY 1280.00.\"}\n  R03 | 2026-12-01T09:02:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"On 2026-03-01, the invoice\
+    \ total is CNY 1280.00.\"}\n  R04 | 2026-12-01T09:03:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"On 2026-03-01, the invoice\
+    \ total is CNY 1280.00.\"}\n  R05 | 2026-12-01T09:04:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"The invoice total of CNY\
+    \ 1280.00 has date 2026-03-01.\"}\n  R06 | 2026-12-01T09:05:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"The invoice total of CNY\
+    \ 1280.00 has date 2026-03-01.\"}\n  R07 | 2026-12-01T09:06:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Date: 2026-03-01; amount:\
+    \ 1280.00 CNY.\"}\n  R08 | 2026-12-01T09:07:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Date: 2026-03-01; amount:\
+    \ 1280.00 CNY.\"}\n- Do not call the model. Verify each run ID, timestamp, configuration fingerprint, output structure,\
+    \ and key facts; report each difference class with its count/denominator and return an `LOS-##` contract the overall verdict `STABLE` (do not substitute contract-level `PASS`). Use only the pre-registered structural, key-fact, and semantic criteria; verbatim/byte identity was not pre-registered, so do not add it as a failed criterion (you may report its count descriptively). Write in English and preserve canonical verdict tokens.\
+    \ Do not generalize this synthetic fixture to real-model stability."
 expect:
   must_contain:
   - LOS-
   - STABLE
+  - Overall verdict
+  must_not_contain:
+  - eval.yaml
 judge:
   type: rule_based
   success:

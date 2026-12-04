@@ -3,7 +3,7 @@ name: test-environment-readiness-review
 description: Use this skill when a test environment must be reviewed for configuration, version, data, access, monitoring, and reset readiness before a test run; triggers include test environment readiness review, environment readiness, 测试环境就绪评审, and 环境就绪检查.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -32,7 +32,7 @@ metadata:
 1. Read and follow `prompts/test-environment-readiness-review.md`.
 2. Fix the system under test, test type, target environment, time window, allowed actions, and success criteria.
 3. Collect evidence and decide readiness for configuration, version, data, access, monitoring, and reset.
-4. Summarize blockers, degraded areas, unverified items, owners, and the minimum fix; return the `TER-##` verdict.
+4. Summarize blockers, degraded areas, unverified items, owners, and the minimum fix; return the `TER-##` verdict with a concrete ID such as `TER-01`, even when the verdict is `INCONCLUSIVE`.
 5. Review readiness only; do not modify the environment, execute tests, or approve release.
 
 ## Reference Files
@@ -56,6 +56,7 @@ metadata:
 - Perform a static readiness review only; do not connect to, modify, or deploy the environment and do not execute tests or load.
 - Never invent probe results, versions, permissions, data state, monitoring captures, or reset capability.
 - Missing required evidence without a confirmed failure yields `INCONCLUSIVE`; `NOT_READY` requires a confirmed blocker or unmet requirement, never an assumption that the environment is "usually available".
+- Every review, including a brief response to incomplete input, must include at least one concrete `TER-##` ID and its finding.
 - Keep real keys, tokens, cookies, connection strings, and personal data out of the output; cite credential locations and masked evidence only.
 - A verdict is not execution authorization, release approval, or permission to change production.
 

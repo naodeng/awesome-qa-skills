@@ -1,24 +1,31 @@
 id: basic-success
 title: "Generation benchmark: pinned tasks and cost"
-description: Verifies COMPARABLE when task set, dataset, metrics, judge, and cost basis match.
+description: Verifies COMPARABLE when pinned inputs, complete metric results, failure data, costs, and leakage evidence support the benchmark comparison.
 input:
   prompt: |
     Use the ai-test-generation-benchmarking skill for a static review only; do not run generators or call models:
-    - Compared objects: GenA 2.3 with prompt p7, GenB 3.0 with prompt p7.
-    - Task set: T-2026.11 with 120 tasks, 40 held out; task IDs, sources, and version hash are pinned.
-    - Dataset: same commit; fixtures, expected artifacts, and oracle version match.
-    - Metrics: validity, executability, oracle preservation, defect detection, duplicate rate, and mutation score all have definitions and denominators.
-    - Environment and budget: same container image, same model-call budget, same time window.
-    - Results: GenA validity 86%, oracle preservation 78%, defect detection 61%, duplicates 4%; GenB 91%, 84%, 66%, 2%.
-    - Cost: calls, tokens, retries, infrastructure, and human review are included and computed per accepted test.
-    - Leakage checks: task/training-data overlap is 0, the held-out set was not tuned on, and no benchmark-specific tuning is visible.
-    - Judge: the same rubric-2 version.
+    - The complete evidence record is reproduced inline below from reports `ATB-20261130-A` and `ATB-20261130-B`, captured 2026-11-30 12:15 UTC by service identity `benchmark-runner-17`; these inline values are the reviewable source material for this static assessment.
+    - Compared objects: GenA 2.3 and GenB 3.0 use the same base model QA-Gen 4.2, prompt p7, temperature 0.1, top-p 1, and 8,192-token output limit.
+    - Task set: T-2026.11, SHA-256 `2606f2f1d67a1dadc371315ace12099b676e850659a4e1bc4a7bcecc058c0187`; 120 fixed IDs selected from the 2026-11 regression plan, 40 each from easy, medium, and held-out strata. Held-out IDs were frozen before tuning.
+    - Dataset and oracle: dataset commit `115bb4dea4ccce7c27e93cf17a5f3729b09f6e4799ad2ab86ba150ff5b7ce90c`, fixture digest `fc1c0e0c7ae8690bf702ade724d2543f81603a03b3956338f76ddef54ad713b9`, oracle `oracle-6`, and identical acceptance thresholds (all required assertions pass; no unexpected failure).
+    - Environment and budget: container digest `sha256:0b318f72863c831fa001871e5bf88429f9a0035ce918fc493b4f5a57c57c2ad1`, 400-call budget per system, and the same 2026-11-30 09:00-12:00 UTC run window.
+    - Three repeats used seeds 11, 17, and 23. The paired bootstrap resampled task-seed pairs within difficulty strata for 10,000 draws and used percentile 95% intervals. Per-seed counts are included below; no metric changes rank across repeats.
+    - Metric results aggregated over 360 outputs: validity (syntactically and semantically valid / all outputs) is 309/360 (86%) for GenA and 328/360 (91%) for GenB; executability (successful execution / all outputs) 303/360 (84%) and 323/360 (90%); oracle preservation (existing expected behavior preserved / all outputs) 281/360 (78%) and 302/360 (84%); defect detection (seeded mutants detected / 40 mutants × 3 repeats) 73/120 (61%) and 79/120 (66%); duplicate rate (duplicate outputs / all outputs) 14/360 (4%) and 7/360 (2%); mutation score (mutants killed / 60 mutants × 3 repeats) 100/180 (56%) and 113/180 (63%).
+    - The frozen seeded-defect catalog is `defect-catalog-40-v1`; the frozen mutation inventory is `mutation-catalog-60-v1`. Both were created before runs and used unchanged in every repeat.
+    - Per-seed counts (seeds 11/17/23): validity GenA 103/120, 102/120, 104/120 and GenB 109/120, 110/120, 109/120; executability 101/120, 100/120, 102/120 and 107/120, 108/120, 108/120; oracle preservation 93/120, 94/120, 94/120 and 100/120, 101/120, 101/120; defect detection 24/40, 25/40, 24/40 and 26/40, 27/40, 26/40; duplicates 5, 4, 5 and 2, 3, 2; mutation score 33/60, 34/60, 33/60 and 37/60, 38/60, 38/60 (GenA then GenB).
+    - Hold-out subset results across three repeats: validity 105/120 vs 111/120, executability 100/120 vs 108/120, oracle preservation 95/120 vs 101/120, defect detection 73/120 vs 79/120, duplicate outputs 2/120 vs 1/120, and mutation score 34/60 vs 38/60 (GenA/GenB). The 40 held-out tasks each include one seeded defect; the defect total is 40 × 3 repeats and the mutation subset uses 20 of the 60 mutants per repeat.
+    - Paired-bootstrap 95% confidence intervals (GenA/GenB): validity 84-88% / 90-92%; executability 82-86% / 88-92%; oracle preservation 76-80% / 82-86%; defect detection 57-65% / 62-70%; duplicate rate 3-5% / 1-3%; mutation score 52-60% / 59-67%.
+    - Failure counts are per 360 outputs, with categories allowed to overlap: compile 11/5, runtime 17/12, wrong assertion 8/6, oracle drift 0/0, duplicates 14/7, flaky 3/2, and overfitting 0/0 (GenA/GenB).
+    - Retry policy: at most two transport retries per task, no retry that regenerates model output; 12 and 8 transport retries were recorded (GenA/GenB), reconciling 360 outputs with 372 and 368 calls. All calls and retry costs are included.
+    - Cost totals over all repeats: GenA used 4.3M input and 2.1M output tokens, $10.00 model cost, $2.00 retries, $8.00 infrastructure, and 24 reviewer-minutes at $40/hour ($16.00); GenB used 4.5M input and 2.2M output tokens, $14.40 model cost, $1.60 retries, $8.00 infrastructure, and 28.8 reviewer-minutes at $40/hour ($19.20). Two reviewers independently reviewed outputs blind to generator using checklist `review-rubric-2`; a third reviewer resolved disagreements. A canonical output was accepted when at least two of three runs met all checklist items after adjudication. This accepted 82/120 and 90/120 task outputs, so cost per accepted test is $0.439 and $0.480.
+    - Leakage audit `leakage-audit-31` compared all 120 task texts with corpus snapshot `training-corpus-2026q3` using exact match, normalized-token match, and MinHash similarity at threshold 0.86, then manually reviewed the 100 nearest examples; it found zero matches. The held-out set was excluded from tuning and no benchmark-specific tuning was recorded.
+    - Judge: both systems used rubric-2 with the same acceptance thresholds and human-review checklist.
     Give the ATB-## verdict, Evidence, comparability, cost, failure types, and gaps.
 expect:
   must_contain:
   - ATB-
   - COMPARABLE
-  - Evidence
+  - evidence
 judge:
   type: rule_based
   success:
@@ -26,4 +33,4 @@ judge:
       all:
       - ATB-
       - COMPARABLE
-      - Evidence
+      - evidence

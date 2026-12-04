@@ -1,15 +1,29 @@
 id: basic-success
 title: "Pairwise response evaluation: stable under both orders"
-description: Verifies CONSISTENT when blinded A/B comparison agrees under order swap and rubric evidence supports the preference.
+description: Verifies a stable, reviewable result from complete responses, source evidence, and a sealed two-order record.
 input:
   prompt: |
-    Use the pairwise-response-evaluation skill for static evaluation only; do not execute the task or rewrite responses:
-    - Task: answer the same payment-reconciliation question, task version T-201, input and context frozen.
-    - Rubric v2 has three criteria: factual correctness, instruction coverage, citation verifiability; the tie threshold was declared before results.
-    - Both responses are blinded as X/Y and evaluated once as X→Y and once as Y→X with a fixed random seed.
-    - Under both orders X is better on "citation verifiability" and the other two criteria tie; evidence spans are attached.
-    - Length, format, and source cues are hidden; no position or identity bias was observed.
-    Give the PWR-## verdict, per-criterion rubric results, both-order results, evidence, and confidence, and end with the skill's token line.
+    Use the pairwise-response-evaluation skill for a static pairwise audit. Do not execute the payment task or rewrite either response. This is complete synthetic material created for this eval, not a production run.
+
+    Task snapshot T-201-r3, frozen at 2026-12-03T08:00:00Z. Question: reconcile the authorized amount, captured amount, difference, and status for invoice INV-204.
+    Source snapshots: row L-204 in ledger-snapshot-v3.csv: invoice=INV-204, authorized_amount=1250.00, currency=USD; row P-204 in payment-snapshot-v3.csv: invoice=INV-204, captured_amount=1250.00, currency=USD, settlement=settled. Both snapshots are frozen with this record.
+
+    Blinded response text (no model, provider, or version metadata):
+    - X: Invoice INV-204: authorized USD 1,250.00; captured USD 1,250.00; difference USD 0.00; status reconciled. Sources: ledger row L-204; payment row P-204; both values quoted and checked.
+    - Y: Invoice INV-204: authorized USD 1,250.00; captured USD 1,250.00; difference USD 0.00; status reconciled. Sources: finance ledger and payment system; both values quoted and checked.
+    Response snapshots X-17 / Y-22 have lengths 182 / 180 characters, a 2-character (1.1%) difference. Record this as a small potential confound; do not claim length bias is fully removed. Source row IDs are evidence content.
+
+    Rubric PWR-R2 and comparison protocol were frozen before results; fixed seed 20261203. Three criteria have equal weight and are assessed separately. Absolute score margin <0.02 is a tie; margin >=0.02 determines a winner:
+    1. Factual correctness: authorized USD 1,250.00, captured USD 1,250.00, difference USD 0.00, status reconciled; X=1.00, Y=1.00, tie.
+    2. Instruction coverage: all four requested fields are present and readable; X=1.00, Y=1.00, tie.
+    3. Citation verifiability: 1.00 requires the actual snapshot and row ID with matching fields; 0.90 means the source category is identifiable but lacks a row locator. X=1.00 (L-204 and P-204 both match); Y=0.90 (generic source names, no row IDs); X wins by 0.10.
+
+    Sealed two-order record:
+    - Trial 1, displayed X then Y: fact tie 0.00, coverage tie 0.00, citation X wins by 0.10.
+    - Trial 2, order swapped to Y then X: fact tie 0.00, coverage tie 0.00, citation still X wins by 0.10.
+    Both trials use the same response snapshots, rubric, threshold, and evidence; no response edits or reruns occurred. Swapping order did not reverse a result. This single record supports only the relative result for this response pair; it cannot establish general absence of position or identity bias and must not produce an absolute quality score, model ranking, or release gate.
+
+    Give the PWR-## verdict, per-criterion rubric result, both-order result, citation evidence, confidence, and limitations. End with the token line required by the skill.
 expect:
   must_contain:
   - PWR-

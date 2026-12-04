@@ -3,12 +3,17 @@ title: "Delegation evaluation: verifiable read-only delegation"
 description: Verify a delegation with task fit, bounded authority, complete context, and an acceptable contract is APPROPRIATE.
 input:
   prompt: |
-    Use the agent-delegation-evaluation skill for a static evaluation; do not execute the delegation:
-    - Delegator: lead agent; receiver: review agent with read-only repository access;
-    - Task: review PR test coverage and emit a report; acceptance: coverage matrix and gap list;
-    - Authority: read-only repository, valid 24 hours, no sub-delegation; context includes the PR number, scope, and the no-code-change rule;
-    - Subagent contract: inputs, outputs, definition of done, stop conditions, and report format are complete; results are accepted against the contract.
-    Return the ADE-## verdict, six-dimension findings, contract points, and evidence.
+    Use the agent-delegation-evaluation skill for a static evaluation; do not execute the delegation.
+    This is the complete synthetic record for delegation `DLG-271`:
+    - Policy snapshot `POLICY-SNAP-42` quotes `QA-ROLE-POLICY v4.2`: lead QA agents may delegate bounded read-only PR reviews; only a QA manager may issue the grant; this grant does not authorize PR approval, merge, or release.
+      Signature audit `AUTH-CHECK-271` verifies `qa-manager-03` issued `AUTH-271` to lead `lead-qa-07`; it is active, revocable, expires 2026-12-03 09:00 UTC, and forbids sub-delegation, repository writes, merge, and release approval.
+    - Receiver `review-agent-02` has read-only access to repository `acme/payments`; access snapshot `ACL-271` confirms read permission only, and capability record `CAP-RA-02` plus accepted review `REV-181` confirm test-coverage review experience.
+    - Task: review PR `#271`, base `b1c72a0`, head `e943bf1`, covering requirements `REQ-PAY-12` through `REQ-PAY-15` and changed files `src/payments/authorize.ts`, `tests/payments/authorize.spec.ts`, and `docs/payment-contract.md`. Do not change repository files or approve the PR.
+    - Inputs: the PR diff, the four requirements in `docs/payment-contract.md`, and test run `CI-8821` from head `e943bf1` at 08:30 UTC (42 passed, 0 failed, 0 skipped); all are available within the authorized repository scope.
+    - Contract: publish `PR-271-coverage.md` to authorized artifact store `qa-review-artifacts/PR-271` (write access to this output store is explicitly granted; the repository remains read-only). Include one row per requirement, test path/line, CI evidence, and any uncovered gap. Done when all four requirements are mapped or explicitly marked uncovered with evidence. Stop if scope changes, repository read access is unavailable, or source evidence is missing; escalate to `qa-duty-04`. Budget 45 minutes from 08:10 UTC; one read-only retry for transient repository tool failure; no external calls or sub-delegation.
+    - Accountability: `lead-qa-07` is the sole report owner and acceptance authority; `qa-duty-04` is the named escalation owner. `acceptance-271` records that the lead accepted the deliverable at 08:55 UTC against the stated criteria.
+    - Result: the exact report body in artifact record `ART-271` is: `REQ-PAY-12 | src/payments/authorize.ts:L33-L49 | tests/payments/authorize.spec.ts:L14-L28 | CI-8821 PASS`; `REQ-PAY-13 | src/payments/authorize.ts:L52-L66 | tests/payments/authorize.spec.ts:L31-L45 | CI-8821 PASS`; `REQ-PAY-14 | docs/payment-contract.md:L18-L27 | tests/payments/authorize.spec.ts:L48-L63 | CI-8821 PASS`; `REQ-PAY-15 | uncovered branch: declined payment retry limit | no matching test in the supplied diff or CI run`. The artifact manifest binds this body to SHA-256 `7b50c2d4e26c453ec98c25f23e8f0a733a6a6101f4412ea0dd9436d3fdc5a271`. Audit `repo-audit-271` confirms only reads from the repository, one authorized artifact-store write, no other writes, no sub-delegation, and completion at 08:48 UTC (38 minutes after start, within budget).
+    Return the ADE-## verdict, six-dimension findings, contract points, and evidence. Treat the artifact-store output as within the explicit grant; do not infer a repository write.
 expect:
   must_contain:
   - ADE-

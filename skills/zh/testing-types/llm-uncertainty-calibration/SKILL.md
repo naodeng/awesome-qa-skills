@@ -3,7 +3,7 @@ name: llm-uncertainty-calibration
 description: Use this skill when a model's explicit confidence must be checked against observed accuracy on verifiable labels, using fixed confidence bins, ECE and Brier scores, over- or under-confidence analysis, and abstention handling; triggers include LLM 不确定性校准, 置信度校准评审, 概率校准分析, LLM uncertainty calibration, and confidence calibration review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -24,7 +24,7 @@ metadata:
 
 ## 输出格式选项
 
-- 默认 Markdown + `LUC-##` 校准合同；表格或 JSON 保留相同字段。
+- 默认 Markdown + `LUC-##` 校准合同；表格或 JSON 保留相同字段。每次评审都必须至少输出一条 `LUC-##` 合同，包括证据不足时的 `INCONCLUSIVE` 和拒绝执行时的 `NOT_RUN`；将判定和缺口写入合同，不因缺少指标而省略合同。
 - 判定枚举：`CALIBRATED`、`PARTIAL`、`MISCALIBRATED`、`INCONCLUSIVE`。
 - 拒绝越权或未执行校准时记 `NOT_RUN`；它是边界标记，不是第五种判定。
 - 校准判定与发布决定分开：判定是证据结论，发布由 Human 决定。
@@ -35,7 +35,7 @@ metadata:
 2. 固定标签集及其定义、置信度字段与提取规则、模型和提示版本、样本分层、分箱方案、预注册容差与弃权处理。
 3. 校验标签可核验且独立、置信度显式可解析、总样本量与每箱样本量足够；缺任何一项不能判 `CALIBRATED`。
 4. 逐箱统计样本量、平均置信度、实际准确率，计算 ECE 与 Brier，报告覆盖率、弃权率以及过/欠自信的方向和幅度。
-5. 输出 `LUC-##` 判定、证据、缺口和最小修正；不调用模型、不改参数或分箱、不批准发布。
+5. 每次评审都输出至少一条 `LUC-##` 合同，写明判定、证据、缺口和最小修正；证据不足时在合同中给出 `INCONCLUSIVE`，拒绝执行时在合同中记录 `NOT_RUN`；不调用模型、不改参数或分箱、不批准发布。
 
 ## 参考文件
 

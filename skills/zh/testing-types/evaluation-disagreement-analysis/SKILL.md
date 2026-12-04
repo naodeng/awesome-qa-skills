@@ -3,7 +3,7 @@ name: evaluation-disagreement-analysis
 description: Use this skill when independent raters or judges disagree on evaluation samples and the disagreement must be stratified, attributed, adjudicated, and impact-assessed without overwriting the original verdicts; triggers include 评估分歧分析, 评分分歧归因, evaluation disagreement analysis, and judge disagreement review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

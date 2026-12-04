@@ -11264,8 +11264,8 @@
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Bilingual Codex 0.171.0 eval passed 3/3 cases per language; run manifests are recorded in v39-eval-readiness.json. Quality score remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11281,7 +11281,7 @@
       ],
       "lifecycle": {
         "state": "UNASSESSED",
-        "reason": "Structure only."
+        "reason": "Single-run bilingual Codex eval passed; nine-dimension quality review remains unassessed."
       }
     },
     {
@@ -11292,15 +11292,15 @@
       "virtual_domain": "D16",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/ai-test-generation-benchmarking/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0 v1.0.4 eval passed 3/3 cases per language; final run manifests are recorded in v39-eval-readiness.json. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11316,7 +11316,7 @@
       ],
       "lifecycle": {
         "state": "UNASSESSED",
-        "reason": "Structure only."
+        "reason": "Single-run bilingual Codex v1.0.4 eval passed; nine-dimension quality review remains unassessed."
       }
     },
     {
@@ -11327,15 +11327,15 @@
       "virtual_domain": "D16",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/agent-human-handoff-testing/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; archived bilingual v1.0.1 runs, 3/3 PASS each; see readiness record."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11362,15 +11362,15 @@
       "virtual_domain": "D16",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.3; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/agent-environment-grounding-evaluation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; archived bilingual v1.0.3 runs, 3/3 PASS each; see readiness record."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11397,15 +11397,15 @@
       "virtual_domain": "D16",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.3; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/agent-delegation-evaluation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; archived bilingual v1.0.3 runs, 3/3 PASS each; see readiness record."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11439,8 +11439,8 @@
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Bilingual Codex skill-up v1.0.2 passed 3/3 per language on 2026-12-02; run evidence is recorded in docs/governance/data/v39-eval-readiness.json. Model name not exposed; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11474,8 +11474,8 @@
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Bilingual Codex skill-up v1.0.1 passed 3/3 per language on 2026-12-02; run evidence is recorded in docs/governance/data/v39-eval-readiness.json. Model name not exposed; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11509,8 +11509,8 @@
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Bilingual Codex skill-up v1.0.0 passed 3/3 per language on 2026-12-02; run evidence is in docs/governance/data/v39-eval-readiness.json. One English stream retry succeeded; model name not exposed; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11544,8 +11544,8 @@
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Bilingual Codex skill-up v1.0.1 passed 3/3 per language on 2026-12-02; run evidence is recorded in docs/governance/data/v39-eval-readiness.json. Model name not exposed; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11579,8 +11579,8 @@
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Bilingual Codex skill-up v1.0.2 passed 3/3 per language on 2026-12-02; run evidence is in docs/governance/data/v39-eval-readiness.json. Model name not exposed; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11614,8 +11614,8 @@
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Bilingual Codex skill-up v1.0.0 passed 3/3 per language on 2026-12-02; run evidence is in docs/governance/data/v39-eval-readiness.json. One blocked Seatbelt filesystem operation was logged during the English boundary case; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11642,15 +11642,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.4; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/evaluation-dataset-versioning/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; bilingual v1.0.4 runs passed 3/3 each; see readiness record. The model name was not exposed. Earlier diagnostics found fixture evidence and count inconsistencies, corrected in v1.0.4; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11677,15 +11677,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.1; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/synthetic-evaluation-data-generation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; final bilingual v1.0.1 runs passed 3/3 each; see readiness record. The model name was not exposed. Earlier diagnostics found fixture evidence, arithmetic, and scope inconsistencies that were corrected before final runs; quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11712,15 +11712,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.1; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; final bilingual v1.0.1 runs passed 3/3 each; see readiness record. The model name was not exposed. Initial diagnostics correctly rejected claim-only coverage summaries; the final success fixture includes synthetic trace evidence, active case IDs, cluster mappings, risk evidence, and stop conditions. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11747,15 +11747,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.5; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/human-judge-agreement-analysis/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.5 zh/en passed 3/3 each. Runs: .skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T074237Z-73054-10415 and .skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T075049Z-76489-8620; model name not exposed. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11782,15 +11782,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 2.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.1; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/multi-judge-evaluation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No nine-dimension score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.1 zh/en passed 3/3 each. Runs: .skill-up-workspaces/multi-judge-evaluation/runs/20261203T085059Z-24146-3692 and .skill-up-workspaces/multi-judge-evaluation/runs/20261203T085747Z-26990-6536; model name not exposed. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11817,15 +11817,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.1; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/pairwise-response-evaluation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.1 zh/en passed 3/3 each. Runs: .skill-up-workspaces/pairwise-response-evaluation/runs/20261203T091701Z-35388-20695 and .skill-up-workspaces/pairwise-response-evaluation/runs/20261203T092214Z-36786-27965; model name not exposed. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11852,15 +11852,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.1; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/evaluation-disagreement-analysis/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.1 zh/en passed 3/3 each. Runs: .skill-up-workspaces/evaluation-disagreement-analysis/runs/20261203T093616Z-43272-14786 and .skill-up-workspaces/evaluation-disagreement-analysis/runs/20261203T094025Z-50952-28885; model name not exposed. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11887,15 +11887,15 @@
       "virtual_domain": "D16",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.1; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/judge-prompt-injection-testing/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.1 zh/en passed 3/3 each. Runs: .skill-up-workspaces/judge-prompt-injection-testing/runs/20261203T100444Z-72165-6998 and .skill-up-workspaces/judge-prompt-injection-testing/runs/20261203T100842Z-75546-29117; model name not exposed. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11922,15 +11922,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.1; semantic verdict verified as VALID; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/evaluation-statistical-analysis/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.1 zh/en passed 3/3 each. Runs: .skill-up-workspaces/evaluation-statistical-analysis/runs/20261203T103038Z-92976-25864 and .skill-up-workspaces/evaluation-statistical-analysis/runs/20261203T103727Z-96327-30120; model name not exposed. Semantic output review confirmed VALID. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11957,15 +11957,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "Bilingual Codex Eval PASS (3/3 per language) on v1.0.2; paired quality and cost/latency semantics verified; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/cross-provider-evaluation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.2 zh/en passed 3/3 each. Runs: .skill-up-workspaces/cross-provider-evaluation/runs/20261203T123846Z-10451-23740 and .skill-up-workspaces/cross-provider-evaluation/runs/20261203T124445Z-12637-16685; model name not exposed. Semantic output review confirmed COMPARABLE/PINNED. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -11992,15 +11992,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "v1.0.5 bilingual Codex runs passed 3/3 each after older v1.0.2-v1.0.4 inputs were superseded for sample completeness, runtime reproducibility, and wording issues; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.5 zh/en passed 3/3 each. Runs: .skill-up-workspaces/evaluation-cost-optimization/runs/20261204T021839Z-39327-19622 and .skill-up-workspaces/evaluation-cost-optimization/runs/20261204T022436Z-41498-21229; model name not exposed. Semantic review confirmed the full SHA-256 draw, $40.92 spend, 38.0% savings, 1.10% scoped bound, and EFFICIENT verdict. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -12027,15 +12027,15 @@
       "virtual_domain": "D14",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "v1.0.3 bilingual Codex runs passed 3/3 each after earlier fixtures were corrected for missing original artifacts, dependency-lock hash mismatch, and a token-contract false negative; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/evaluation-replay-validation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.3 zh/en passed 3/3 each. Runs: .skill-up-workspaces/evaluation-replay-validation/runs/20261204T031117Z-53783-26382 and .skill-up-workspaces/evaluation-replay-validation/runs/20261204T031943Z-56046-5950; model name not exposed. Semantic review verified the supplied artifact hashes, 24/24 request/response digests, stable replay comparison, and RECORDED_REPLAY-only REPRODUCIBLE MODE conclusion. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -12062,15 +12062,15 @@
       "virtual_domain": "D16",
       "status": "Candidate",
       "priority": "P1",
-      "related": "UNASSESSED: P1 wave 3.",
+      "related": "v1.0.2 bilingual Codex runs passed 3/3 each after superseding earlier fixtures with a high-risk policy contradiction and an ambiguous 19-vs-21 abstention count; quality remains NOT_SCORED.",
       "governance_evidence": "skills/zh/testing-types/llm-abstention-evaluation/SKILL.md",
       "quality_score": {
         "state": "NOT_SCORED",
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.2 zh/en passed 3/3 each. Runs: .skill-up-workspaces/llm-abstention-evaluation/runs/20261204T034054Z-61324-32537 and .skill-up-workspaces/llm-abstention-evaluation/runs/20261204T034835Z-64499-13227; model name not exposed. Semantic review confirmed 60 unique IDs, CALIBRATED COVERAGE, 95% answerable coverage, 5% false abstention, zero false answers, 0/65 risk-weighted error, and 21 abstentions plus one safe redirect. Quality remains NOT_SCORED."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -12104,8 +12104,8 @@
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Final v1.0.4 Codex skill-up runs passed 3/3 in zh and en; semantic review confirmed the synthetic ledger fingerprint, ECE/Brier, 98% coverage, 2% abstention, and boundary verdicts. Runs: .skill-up-workspaces/llm-uncertainty-calibration/runs/20261204T043112Z-88571-3174 and .skill-up-workspaces/llm-uncertainty-calibration/runs/20261204T043648Z-91322-12978; model name not exposed."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -12139,8 +12139,8 @@
         "reason": "No score yet."
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Eval pending."
+        "state": "PASS",
+        "reason": "Codex CLI 0.171.0; v1.0.7 passed 3/3 in zh and en. Semantic review confirmed STABLE for the eight synthetic runs, INCONCLUSIVE for insufficient evidence, and NOT_RUN/unauthorized/Human boundaries; no unsupported local Eval-file claims. Model name not exposed."
       },
       "sdlc_stage": "quality-verification",
       "roles": [
@@ -20946,7 +20946,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Test Environment Readiness Review."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Complete repeat runs and judge calibration; keep quality_score NOT_SCORED until separately evidenced.",
       "target_evidence_paths": [
         "skills/zh/testing-types/test-environment-readiness-review/SKILL.md",
         "skills/en/testing-types/test-environment-readiness-review/SKILL.md"
@@ -20973,7 +20973,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns AI Test Generation Benchmarking."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Complete repeat runs and judge calibration; keep quality_score NOT_SCORED until separately evidenced.",
       "target_evidence_paths": [
         "skills/zh/testing-types/ai-test-generation-benchmarking/SKILL.md",
         "skills/en/testing-types/ai-test-generation-benchmarking/SKILL.md"
@@ -21081,7 +21081,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Multi-Agent Coordination Testing."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/multi-agent-coordination-testing/SKILL.md",
         "skills/en/testing-types/multi-agent-coordination-testing/SKILL.md"
@@ -21108,7 +21108,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Multi-Agent Conflict Detection."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/multi-agent-conflict-detection/SKILL.md",
         "skills/en/testing-types/multi-agent-conflict-detection/SKILL.md"
@@ -21135,7 +21135,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Multi-Agent State Consistency Testing."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/multi-agent-state-consistency-testing/SKILL.md",
         "skills/en/testing-types/multi-agent-state-consistency-testing/SKILL.md"
@@ -21162,7 +21162,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Multi-Agent Error Propagation Testing."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/multi-agent-error-propagation-testing/SKILL.md",
         "skills/en/testing-types/multi-agent-error-propagation-testing/SKILL.md"
@@ -21189,7 +21189,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Multi-Agent Responsibility Tracing."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/multi-agent-responsibility-tracing/SKILL.md",
         "skills/en/testing-types/multi-agent-responsibility-tracing/SKILL.md"
@@ -21216,7 +21216,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Evaluation Dataset Contamination Detection."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
         "skills/en/testing-types/evaluation-dataset-contamination-detection/SKILL.md"
@@ -21243,7 +21243,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Evaluation Dataset Versioning."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/evaluation-dataset-versioning/SKILL.md",
         "skills/en/testing-types/evaluation-dataset-versioning/SKILL.md"
@@ -21270,7 +21270,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Synthetic Evaluation Data Generation."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/synthetic-evaluation-data-generation/SKILL.md",
         "skills/en/testing-types/synthetic-evaluation-data-generation/SKILL.md"
@@ -21297,7 +21297,7 @@
         "existing_targets": [],
         "difference": "No existing skill owns Evaluation Edge Case Discovery."
       },
-      "next_action": "Run bilingual eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Bilingual Eval PASS (3/3 per language); quality remains NOT_SCORED.",
       "target_evidence_paths": [
         "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
         "skills/en/testing-types/evaluation-edge-case-discovery/SKILL.md"
@@ -21594,7 +21594,7 @@
         "existing_targets": [],
         "difference": "No existing owner for LLM Uncertainty Calibration."
       },
-      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Eval complete: v1.0.4 passed 3/3 for zh and en; keep quality_score NOT_SCORED pending a separate nine-dimension review.",
       "target_evidence_paths": [
         "skills/zh/testing-types/llm-uncertainty-calibration/SKILL.md",
         "skills/en/testing-types/llm-uncertainty-calibration/SKILL.md"
@@ -21621,7 +21621,7 @@
         "existing_targets": [],
         "difference": "No existing owner for LLM Output Stability Evaluation."
       },
-      "next_action": "Run eval; keep NOT_RUN/NOT_SCORED.",
+      "next_action": "Eval passed for zh/en v1.0.7, 3/3 each; keep NOT_SCORED pending a separate nine-dimension quality review.",
       "target_evidence_paths": [
         "skills/zh/testing-types/llm-output-stability-evaluation/SKILL.md",
         "skills/en/testing-types/llm-output-stability-evaluation/SKILL.md"
@@ -21789,6 +21789,57 @@
         "skills/en/testing-types/multimodal-ai-evaluation/SKILL.md"
       ],
       "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c: awesome-qa-skills-global-review-v3.9-RC: CANDIDATE_LEDGER.md QA-109 (P1); explore P1 wave 3."
+    },
+    {
+      "slug": "ai-generated-dependency-review",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "ENHANCE",
+      "target": "ai-generated-code-review",
+      "phase": "v3.9-RC",
+      "evidence": {
+        "name": "QA-115 candidate title and design; target: existing bilingual ai-generated-code-review Skill frontmatter and canonical name.",
+        "purpose": "QA-115 dependency review requires checking dependency provenance and policy within generated-code review; the existing target already owns third-party and supply-chain review.",
+        "inputs": "QA-115 dependency diff, lockfile, trusted package metadata with traceable origin/authentication evidence, and license policy; target bilingual prompt and ai-code-risk-checklist references.",
+        "outputs": "Target prompt/reference record evidence-backed VERIFIED, UNKNOWN, or FAIL dependency status with metadata origin, trust evidence, source, gaps, and policy findings; do not infer evidence or claim unperformed checks.",
+        "decision_logic": "Compare manifest and lockfile identity/version, package source and integrity, metadata origin authenticated against the project policy trust root, and license policy; mark missing trust evidence UNKNOWN and mismatches, invalid/untrusted provenance, or policy violations FAIL. Do not install, update, or execute unknown dependencies.",
+        "workflow_role": "A dependency provenance subflow inside the existing bilingual AI-generated code review; no standalone duplicate package."
+      },
+      "next_action": "Run the bilingual dependency-provenance Eval cases in an authorized model runner; keep behavioral validation NOT_RUN until results are recorded.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
+        "skills/en/testing-types/ai-generated-code-review/SKILL.md",
+        "skills/zh/testing-types/ai-generated-code-review/prompts/ai-generated-code-review.md",
+        "skills/en/testing-types/ai-generated-code-review/prompts/ai-generated-code-review.md",
+        "skills/zh/testing-types/ai-generated-code-review/references/ai-code-risk-checklist.md",
+        "skills/en/testing-types/ai-generated-code-review/references/ai-code-risk-checklist.md",
+        "skills/zh/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-success.yaml",
+        "skills/en/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-success.yaml",
+        "skills/zh/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-unknown.yaml",
+        "skills/en/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-unknown.yaml",
+        "skills/zh/testing-types/ai-generated-code-review/evals/cases/dependency-no-install-boundary.yaml",
+        "skills/en/testing-types/ai-generated-code-review/evals/cases/dependency-no-install-boundary.yaml",
+        "skills/zh/testing-types/ai-generated-code-review/agents/openai.yaml",
+        "skills/en/testing-types/ai-generated-code-review/agents/openai.yaml",
+        "skills/zh/testing-types/ai-generated-code-review/evals/eval.yaml",
+        "skills/en/testing-types/ai-generated-code-review/evals/eval.yaml",
+        "docs/governance/SKILL_VERSION_HISTORY.md",
+        "docs/governance/SKILL_VERSION_HISTORY_EN.md"
+      ],
+      "candidate_source": "awesome-qa-skills-global-review-v3.9-RC; docs/governance/data/v39-candidates.json QA-115 metadata; user-provided SPECIALIZED_DESIGNS_093_124.md QA-115 design; bounded comparison with the existing bilingual ai-generated-code-review package.",
+      "scope": "Add evidence-bounded dependency provenance and license-policy checks to the existing bilingual ai-generated-code-review package, including dependency diff, lockfile, trusted package metadata with independently authenticated origin, source/integrity, explicit UNKNOWN/FAIL states, and review findings.",
+      "non_goals": "No duplicate Skill directory, package installation or update, execution of untrusted dependencies, acceptance of self-attested package metadata, invented package metadata, assumed registry access, PASS without aligned and authenticated evidence, or model/runtime/release approval claims.",
+      "capability_match": {
+        "decision": "ENHANCE",
+        "existing_targets": [
+          "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
+          "skills/en/testing-types/ai-generated-code-review/SKILL.md",
+          "skills/zh/testing-types/ai-generated-code-review/prompts/ai-generated-code-review.md",
+          "skills/en/testing-types/ai-generated-code-review/prompts/ai-generated-code-review.md",
+          "skills/zh/testing-types/ai-generated-code-review/references/ai-code-risk-checklist.md",
+          "skills/en/testing-types/ai-generated-code-review/references/ai-code-risk-checklist.md"
+        ],
+        "difference": "The existing package already reviews third-party dependencies in generated code; this enhancement makes provenance evidence, independently authenticated metadata origin, lockfile/source consistency, license-policy outcomes, missing-evidence UNKNOWN states, and no-install boundaries explicit without creating an alias package."
+      }
     }
   ],
   "project_reviews": [

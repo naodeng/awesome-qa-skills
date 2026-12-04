@@ -3,7 +3,7 @@ name: evaluation-dataset-versioning
 description: Use this skill when an evaluation dataset must be published as immutable versions with manifests, content and per-split hashes, changelogs, frozen splits, reproducibility, and recorded access before a new version replaces a baseline; triggers include evaluation dataset versioning, dataset changelog review, immutable dataset snapshot, 评估数据集版本管理, and 数据集版本冻结.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

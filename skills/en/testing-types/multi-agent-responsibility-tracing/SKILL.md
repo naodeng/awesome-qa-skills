@@ -3,7 +3,7 @@ name: multi-agent-responsibility-tracing
 description: Use this skill when consequential multi-agent decisions, writes, approvals, or handoffs must be traced to accountable owners and recorded authorization, with audit-trail gaps and attribution limits stated; triggers include multi-agent responsibility tracing, decision ownership audit, 多 Agent 责任追踪, and 决策归属核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

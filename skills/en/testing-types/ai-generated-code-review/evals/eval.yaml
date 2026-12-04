@@ -13,6 +13,9 @@ cases:
     - evals/cases/edge-risk-boundary.yaml
     - evals/cases/trajectory-evidence.yaml
     - evals/cases/edge-evidence-boundary.yaml
+    - evals/cases/dependency-provenance-success.yaml
+    - evals/cases/dependency-provenance-unknown.yaml
+    - evals/cases/dependency-no-install-boundary.yaml
   defaults:
     timeout_seconds: 180
     max_turns: 8

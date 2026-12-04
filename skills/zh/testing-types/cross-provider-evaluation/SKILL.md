@@ -3,7 +3,7 @@ name: cross-provider-evaluation
 description: Use this skill when evaluation results from multiple providers or serving configurations must be assessed for pinned prompts and parameters, provider-level differences, attribution boundaries, cost and latency, fairness, missing cells, and comparability; triggers include 跨 Provider 评估, 服务商对比评审, cross-provider evaluation, and provider comparison review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

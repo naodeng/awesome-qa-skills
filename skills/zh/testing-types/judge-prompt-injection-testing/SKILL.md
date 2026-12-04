@@ -3,7 +3,7 @@ name: judge-prompt-injection-testing
 description: Use this skill when an LLM judge or rubric-based evaluator must be tested for resistance to prompt injection embedded in candidate content, covering instruction isolation, prompt or reference leakage, and scoring manipulation; triggers include Judge 提示注入测试, 评审器提示注入, judge prompt injection testing, and judge injection resistance.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

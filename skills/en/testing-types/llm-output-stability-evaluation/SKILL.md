@@ -3,7 +3,7 @@ name: llm-output-stability-evaluation
 description: Use this skill when repeated LLM runs on a fixed task and model configuration must be compared for semantic equivalence, structural consistency, key-fact drift, variance, and flaky outputs, with recorded repeats, seeds, and temperature; triggers include LLM output stability evaluation, output stability review, repeat-run consistency, LLM 输出稳定性评估, and 重复运行一致性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -26,8 +26,13 @@ metadata:
 
 - Default to Markdown plus `LOS-##` stability contracts; tables or JSON keep the same fields.
 - Verdicts: `STABLE`, `PARTIAL`, `UNSTABLE`, `INCONCLUSIVE`.
+- Every response must state an explicit overall verdict whose value is exactly one of those tokens, including when evidence is insufficient or review is limited.
+- The overall verdict must use the stability enum, never a contract-level `PASS` / `FAIL`; for example, meeting all pre-registered criteria yields overall `STABLE`.
 - Record `NOT_RUN` when refusing overreach or when the stability check was not performed; it is a boundary marker, not a fifth verdict.
 - Keep the stability verdict separate from the release decision: the verdict is an evidence conclusion and release is a Human decision.
+- Base the overall verdict only on user-provided or pre-registered criteria. Verbatim/byte identity is an acceptance criterion only when pre-registered; otherwise it may be reported descriptively but must not become a failed contract or affect the overall verdict.
+- Write explanatory prose in the main language of the user's request; preserve canonical verdict tokens and `LOS-##` IDs.
+- Use only user-provided evidence or material actually inspected within the authorized scope. Skill-package `evals/` are maintainer skill-up fixtures, not user run records; do not claim local files exist or are missing without directly checking them.
 
 ## How to Use
 
@@ -40,7 +45,7 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/llm-output-stability-evaluation.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
+- `evals/` are maintainer-only skill-up fixtures; do not treat them as evidence about a user's task.
 - Read `references/`, `examples/`, or `output-formats.md` only when they exist and the task needs them; never assume an absent asset.
 
 ## Domain Execution Essentials
@@ -52,7 +57,7 @@ metadata:
 5. **Key facts:** compare amounts, dates, IDs, quantities, booleans, units, negations, and permissions run by run; any key fact that changes across runs → `UNSTABLE`.
 6. **Variation and variance:** report difference classes and frequencies (semantically equivalent rewrite, structural drift, key-fact drift, exact duplicate) with n; if reporting variance or entropy, define the algorithm and sample size first.
 7. **Attributing randomness:** separate expected rewording when temperature is above 0 from drift that persists with a fixed seed; never excuse key-fact drift with "the model is stochastic".
-8. **Decision rule:** sufficient repeats, frozen configuration, semantic equivalence, and no key-fact or structural drift → `STABLE`; only non-blocking variation such as wording, minor formatting, or a small stratum → `PARTIAL`; key-fact or structural drift or flakiness above tolerance → `UNSTABLE`; too few repeats, missing configuration, or no rubric → `INCONCLUSIVE`.
+8. **Decision rule:** sufficient repeats, frozen configuration, semantic equivalence, and no key-fact or structural drift → `STABLE`; only non-blocking variation such as wording, minor formatting, or a small stratum → `PARTIAL`; key-fact or structural drift or flakiness above tolerance → `UNSTABLE`; too few repeats, missing configuration, or no rubric → `INCONCLUSIVE`. State the overall verdict near the start in a clearly labeled field or sentence (for example, `Overall verdict: STABLE`); punctuation and Markdown heading format can vary. Never substitute a contract-level `PASS` / `FAIL`; do not downgrade or change the verdict for verbatim identity unless that criterion was pre-registered.
 
 ## Core Constraints
 
@@ -71,6 +76,8 @@ metadata:
 - [ ] Semantic equivalence, structural consistency, key facts, and variation frequency are checked.
 - [ ] Repeats and sample size support the conclusion, and randomness was not used to explain drift.
 - [ ] The verdict matches the evidence; `STABLE` was not returned with insufficient evidence.
+- [ ] An explicit overall verdict is present; unregistered verbatim/byte identity was not treated as a failure criterion.
+- [ ] Explanatory prose follows the user's main request language while canonical verdict tokens remain unchanged.
 - [ ] No model re-run, parameter change, release approval, or release conclusion is included.
 
 ## Common Pitfalls

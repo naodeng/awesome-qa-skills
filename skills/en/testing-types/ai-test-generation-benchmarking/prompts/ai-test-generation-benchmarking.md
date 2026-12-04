@@ -1,6 +1,6 @@
 # AI Test Generation Benchmarking Prompt
 
-With tasks, datasets, metrics, and judges pinned, assess AI test generators for generation quality, cost, comparability, and leakage; do not run generators, call models, or publish rankings.
+With tasks, datasets, metrics, and judges pinned, assess AI test generators for generation quality, cost, comparability, and leakage; do not run generators, call models, or publish rankings. Respond in English unless the user explicitly requests another language.
 
 ## Input
 

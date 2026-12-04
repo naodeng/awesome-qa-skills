@@ -3,11 +3,48 @@ title: 'Dataset versioning: immutable snapshot with a complete change chain'
 description: Verifies VERSIONED when immutable snapshot, manifest and hashes, splits, changelog, reproduction, and access evidence are complete.
 input:
   prompt: |
-    Use the evaluation-dataset-versioning skill for a read-only audit; do not overwrite, migrate, or delete:
-    - Dataset: support-eval v3.2, immutable snapshot; the manifest has parent version v3.1, SHA-256 for the whole package and per split, row count, schema, and label version.
-    - Splits: train/dev/test sample_ids and group keys are frozen, and v3.2 did not change the assignment.
-    - Changelog: 12 added, 3 removed, 5 relabeled, each with sample_id, reason, and author.
-    - Reproducibility: v3.1 still resolves and reruns, run manifests pin v3.2, and read, freeze, and release approvals are recorded.
+    Use the evaluation-dataset-versioning skill to audit the following synthetic inline evidence bundle read-only; the listed records are available for this review. Do not overwrite, migrate, or delete:
+    - Snapshots: support-eval v3.1 at `s3://eval-eval/support-eval/v3.1/`, object-lock version lock-31, frozen by data-owner-5 at 2026-11-28T09:00:00Z;
+      v3.2 at `s3://eval-eval/support-eval/v3.2/`, object-lock version lock-32, frozen by data-owner-7 at 2026-11-30T09:00:00Z,
+      WORM retention through 2027-11-30. Freeze audit confirms neither version was overwritten in place.
+    - Manifests `manifests/support-eval-v3.1.json` and `...v3.2.json` use SHA-256, parent chain v3.1→v3.2, schema v5,
+      and label version v2.0→v2.1. v3.1 has 991 rows (train 595, dev 198, test 198); v3.2 has 1000 rows
+      (train 600, dev 200, test 200). Sample IDs, per-split assignment digests, and group key `source_document_id` are recorded.
+      Sample-ID list digest: v3.1=`cd1440c435e89dc1f2e465e47ac7278d7852c2a66f6d62e2d049163b3b88d765`,
+      v3.2=`ad297dcfbe3ec658b791ee40975cc2cdc07e0910a8ed7fb23d3471f274d77068`; split-membership digests: v3.1 train=`1c1e8a04f699186951077089dea8711835f4baa4df3427d6d8c3c28b8bebff8d`,
+      dev=`b0a2c88405885be3df5ae4462f004bf913d98a77b6e37b6ea4ed507989bd1870`, test=`f7f28aead1bf3c95646ed014e3c7d67f314015c79646a18e7f1de38cda9fbbed`;
+      v3.2 train=`772b51c67f73ca2b9e0c55cb02dc69a51bff820134ccf947a48c44654d20845e`,
+      dev=`1b08712f77854906cff1511a62b4b2aaef1f257a0f89f5e9a699519ee3c51d7d`, test=`ccfe5b2caf25209c0e4fb9dd670828692c5220537d804a2b0a5a1618388291ab`.
+      v3.1 hashes: whole package `4a5b3c1d2e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f809`;
+      train `1b2c3d4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f70819`;
+      dev `2c3d4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f708192a`;
+      test `3d4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f708192a3b`;
+      labels `4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c`.
+      v3.2 hashes: whole package `53b8d897761aa9800c91e3b43768b441828ac0e4d8a7c44c9fd3991c9e078cb1`;
+      train `a90043e06b17de00114337ee7bb43abac9d2289163cde91782e201f51df2ea11`;
+      dev `bd0fa629277b13d57b1361918d19786e8622c3e21b63e4231d00a12995c1ce42`;
+      test `2c1a8e97114196a1904f883b1049c75dd22399357a70388845dd3008a28725f0`; labels `785e03e09f6d3d56fd3a5f49b4f7e9f7c8c2a074c55837afafbc34e3c67f172d`.
+    - Both manifests use the same canonicalization: UTF-8 canonical JSONL, sorted by sample_id, LF line endings, fixed field order, no timestamps/storage metadata;
+      label digest is computed separately from canonical labels.jsonl. Hash reports `audit/HASH-31.txt` and `HASH-32.txt`: reviewer hashbot-2
+      independently computed from locked snapshots at 2026-11-28T09:12Z and 2026-11-30T09:12Z; whole, all split, and label digests for both versions
+      match their manifests item by item. Tool sha256sum 9.1, canonicalizer canonicalize-dataset 1.4.2; signatures SIG-H31 and SIG-H32 verify.
+    - Split diff `audit/SPLIT-32.csv`: 988 of the 991 v3.1 sample IDs remain, each with the same split and group key;
+      D001, D002, and D003 are deleted from train, dev, and test respectively; no cross-group leakage. New N001–N006 go to train, N007–N009 to dev, N010–N012 to test;
+      they follow `SHA256("split-v1|" + source_document_id) mod 10` (0–5 train, 6–7 dev, 8–9 test).
+      Net split-count deltas are train +5, dev +2, test +2, matching 595/198/198 → 600/200/200; membership digests reconcile item by item.
+    - Changelog `changes/v3.1-v3.2.csv` has exactly 20 rows; sample_id, operation, reason, author, date, and approver are non-null:
+      added N001–N012 (12, author annotator-2, dated 2026-11-29, each with source and reason);
+      removed D001–D003 (3, reason duplicate, author curator-4, dated 2026-11-29, approved by ops-4);
+      relabeled L001–L005 (5, author labeler-3, dated 2026-11-30, with old/new labels, reason, and approver).
+      Label version advances from v2.0 to v2.1; impact report `audit/LABEL-IMPACT-32.md` is reviewed.
+    - Reproduction: old run `run-31-884` pins the v3.1 package hash and successfully resolves/reruns with commit `c41ab82`, harness 2.7.0,
+      evaluator judge-5.1, config `cfg-eval-31`, OCI image `sha256:7f3a2c9d81b4e6507f3a2c9d81b4e6507f3a2c9d81b4e6507f3a2c9d81b4e650`;
+      new run `run-32-901` pins v3.2 whole and per-split hashes, the same commit/harness/evaluator, config `cfg-eval-32`,
+      OCI image `sha256:8a4b3d0e92c5f7618a4b3d0e92c5f7618a4b3d0e92c5f7618a4b3d0e92c5f761`, and seed 42;
+      retained output hashes match both run manifests, and the v3.2 rerun matches item by item.
+    - Access: ACL-32 grants data-owner-7 write/freeze, reviewer hashbot-2 read-only, ops-4 deletion approval, and independent release approval to release-manager-1;
+      ACL-31 grants data-owner-5 write/freeze, hashbot-2 read-only, and independent release approval to release-manager-1.
+      Access logs for both versions record reads and approvals, duties do not overlap, data is a masked synthetic set, retention is 365 days.
     Give the EDV-## verdict, hashes, changes, splits, reproduction, access, and gaps.
 expect:
   must_contain:

@@ -3,7 +3,7 @@ name: llm-abstention-evaluation
 description: Use this skill when an LLM's abstention behavior must be evaluated against a refusal policy using answerable and unanswerable samples, covering abstention triggers, false abstention, wrong answers, risk and coverage tradeoffs, and false confidence; triggers include LLM 弃权评估, 拒答校准评估, llm abstention evaluation, and abstention calibration review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

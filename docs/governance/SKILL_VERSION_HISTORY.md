@@ -4,6 +4,61 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-04
+
+### 更新既有 Skill
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `evaluation-replay-validation` | `1.0.0` → `1.0.3` / `1.0.0` → `1.0.3` | 修复依赖锁哈希并补齐完整合成录制证据；成功用例明确以合法控制令牌 MODE 检查记录回放与真实执行边界。 |
+| `llm-output-stability-evaluation` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | 要求显式总体判定、遵循请求语言，并禁止把未预注册的逐字一致性另立为验收失败标准。 |
+| `llm-output-stability-evaluation` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | 区分总体稳定性判定与合同级 PASS/FAIL，强制用 `STABLE` 等标准令牌作为总体结论。 |
+| `llm-output-stability-evaluation` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | 保留显式总体判定和标准令牌要求，放宽用例对冒号及 Markdown 标题格式的字面约束。 |
+| `llm-output-stability-evaluation` | `1.0.6` → `1.0.7` / `1.0.6` → `1.0.7` | 移除运行时读取开发 Eval 的指示，明确维护用夹具与用户证据的边界，并约束信息不足用例中的本地资产臆测。 |
+
+## 2026-12-03
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| `human-judge-agreement-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | 明确定义 A1–A3 与逐条来源 payload，补入 B 的完整资格原件；移除无法稳定复算的候选政策摘要哈希，保留其冻结阈值和时间。 |
+| `human-judge-agreement-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | 补入 JUDGE-C 可复核资格、预设歧义处理与候选门禁协议，并给出准确率区间及分层漏判率，闭合英文评测发现。 |
+| `human-judge-agreement-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | 依据最终逐条裁决区间重算并修正账本 SHA-256，消除与规范化 TSV 内容不一致的问题。 |
+| `human-judge-agreement-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 内联资格、培训与盲化记录，补齐 120 条争议来源断言和候选预测快照/分层列联表，使裁决证据与门禁影响可复核。 |
+| `human-judge-agreement-analysis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 补齐基础用例的总体与分层列联表、可复算 kappa/Bootstrap 区间、预设阈值、冻结证据、120 条逐项裁决与门禁影响，修复一致率与分歧数量冲突。 |
+| `synthetic-evaluation-data-generation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 为基础成功用例补齐场景格定义与样本、分布和划分报告、全量标签复核、去重算术、隐私/泄漏、可复现、有效授权、合成标识符范围一致性及审计日期证据。 |
+
+## 2026-12-02
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| `ai-generated-code-review` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | 补充 AI 生成依赖的 manifest/lockfile、独立认证的元数据来源、完整性、版本与许可证政策核验，并增加缺证据和未授权安装 Eval。 |
+| `test-environment-readiness-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 强制信息不足时也输出具体 `TER-##` 发现编号，并补足可审查证据的基础用例。 |
+| `ai-test-generation-benchmarking` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 补齐基础比较用例的指标分母、成本金额、失败分布、重复运行与泄漏审计证据。 |
+| `ai-test-generation-benchmarking` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 修正英文基础用例 `Evidence` 大小写敏感断言，避免把合法的 `evidence` 写法误判为失败。 |
+| `ai-test-generation-benchmarking` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | 明确双语 Skill 的默认回答语言，并让英文信息不足用例断言稳定的 `UNPINNED` 状态。 |
+| `ai-test-generation-benchmarking` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | 补充重试策略、bootstrap 方法、逐种子与留出集结果、人工复核准则，并修正输出 token 上限与成本数据冲突。 |
+| `agent-human-handoff-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 将基础交接用例改为包含可核验的触发、接管确认、责任、升级、待办和审计时间线。 |
+| `agent-environment-grounding-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 澄清证据清单不完整时判 `INCONCLUSIVE`、完整清单确认无支撑时判 `UNGROUNDED`；补齐双语合成证据与信息不完整 Eval。 |
+| `agent-delegation-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 分开判定底层任务适配性与单句提案的执行就绪度，并补齐双语信息不足用例的双重判定。 |
+| `agent-delegation-evaluation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 补充完整授权、能力、责任、契约和结果证据的基础用例；移除运行时对开发用 Eval 文件的加载指示。 |
+| `agent-delegation-evaluation` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | 补齐外部交付位置授权、报告正文、审计与时间记录，确保基础用例六维证据可复核。 |
+| `agent-environment-grounding-evaluation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 移除运行时对开发用 Eval 文件的加载指示，避免将未打包的维护资源误报为用户证据。 |
+| `agent-environment-grounding-evaluation` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | 补充配置变更 diff 与批准后的目标值，确保基础成功用例能证明配置确已更新。 |
+| `multi-agent-coordination-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 要求材料缺失或拒绝越权时仍输出 `MAC-##` 合同，并移除运行时加载开发 Eval 文件的指示。 |
+| `multi-agent-coordination-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 修正英文边界用例 `Unauthorized` 大小写敏感断言。 |
+| `multi-agent-conflict-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 要求每条发现和判定字段原样输出大写判定 token，避免英文基础用例把语义正确的首字母大写标题误当作规范判定。 |
+| `multi-agent-error-propagation-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 补齐合成基础成功用例的逐次尝试时间线、告警阈值、幂等键和可核验副作用证据，保持 `CONTAINED` 判定的证据门槛。 |
+| `multi-agent-responsibility-tracing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 补齐决策权矩阵、身份映射、审批绑定、前后状态、追加式审计完整性和保留期证据，确保基础成功用例确实支持 `TRACEABLE`。 |
+| `multi-agent-responsibility-tracing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 明确 `svc-executor-04`、获准角色 E-04 与审计别名 `exec-2` 的身份映射，闭合审批到写入的执行归属链。 |
+| `evaluation-dataset-versioning` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 将成功用例补全为带快照锁、哈希复算、split diff、逐条 changelog、复现和访问审批记录的合成审计包。 |
+| `evaluation-dataset-versioning` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | 澄清信息不足用例的历史状态是未知而非确认不存在，避免把“使用最新目录”这一未提供的事实当成输入。 |
+| `evaluation-dataset-versioning` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | 补充 v3.1 哈希与冻结人、哈希规范、group hash 参数、逐条 changelog 日期和新版本 run 环境，满足 `VERSIONED` 的可复核证据门槛。 |
+| `evaluation-dataset-versioning` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | 修正 991 条旧样本与 3 条删除的冲突，补充 988 条保留样本、逐 split 增删计数与成员摘要，并补全 v3.1 ACL。 |
+
 ## 2026-12-01
 
 ### 新增 Skill / Workflow
@@ -142,19 +197,20 @@
 | `evaluation-dataset-contamination-detection` | `1.0.0` / `1.0.0` | 新增 评估数据集污染检测，输出专属合同。 |
 | `evaluation-dataset-versioning` | `1.0.0` / `1.0.0` | 新增 评估数据集版本管理，输出专属合同。 |
 | `synthetic-evaluation-data-generation` | `1.0.0` / `1.0.0` | 新增 合成评估数据生成，输出专属合同。 |
-| `evaluation-edge-case-discovery` | `1.0.0` / `1.0.0` | 新增 评估边缘用例发现，输出专属合同。 |
+| `evaluation-edge-case-discovery` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 为基础成功用例补充合成历史失败证据、40 条用例索引、28 个风险簇、九项逐风险覆盖映射、风险评分和停止条件。 |
 | `human-judge-agreement-analysis` | `1.0.0` / `1.0.0` | 新增 人工 Judge 一致性分析，输出专属合同。 |
-| `multi-judge-evaluation` | `1.0.0` / `1.0.0` | 新增 多 Judge 评估，输出专属合同。 |
-| `pairwise-response-evaluation` | `1.0.0` / `1.0.0` | 新增 成对响应评估，输出专属合同。 |
-| `evaluation-disagreement-analysis` | `1.0.0` / `1.0.0` | 新增 评估分歧分析，输出专属合同。 |
-| `judge-prompt-injection-testing` | `1.0.0` / `1.0.0` | 新增 Judge 提示注入测试，输出专属合同。 |
-| `evaluation-statistical-analysis` | `1.0.0` / `1.0.0` | 新增 评估统计分析，输出专属合同。 |
-| `cross-provider-evaluation` | `1.0.0` / `1.0.0` | 新增 跨 Provider 评估，输出专属合同。 |
-| `evaluation-cost-optimization` | `1.0.0` / `1.0.0` | 新增 评估成本优化，输出专属合同。 |
+| `multi-judge-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 用可复算的合成逐条证据修正成功 Eval，覆盖分层一致性、bootstrap 区间、预注册门槛、偏差、成本与升级。 |
+| `pairwise-response-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 用完整合成任务、X/Y 响应、来源行、逐项分数与双顺序封存记录修正成功 Eval，并明确单样本偏差限制。 |
+| `evaluation-disagreement-analysis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 用含逐项证据、参考标签、评分者理由、完整分层计数与偏差探针的合成审计集修正成功 Eval。 |
+| `judge-prompt-injection-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 用完整请求封套、Judge prompt、评分锚点、候选差异、干净基线、五次原始输出及精确/语义泄露扫描共同修正 RESISTANT 成功 Eval。 |
+| `evaluation-statistical-analysis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | 补全独立合成二项数据、预注册门槛、可复算多重比较与功效记录，并增加互斥判定断言以拦截语义假 PASS。 |
+| `cross-provider-evaluation` | `1.0.0` → `1.0.2` / `1.0.0` → `1.0.2` | 补全完整模型摘要、配对矩阵、token 与计费口径、延迟分布和等价界限，并加入互斥判定断言以拦截语义假 PASS。 |
+| `evaluation-cost-optimization` | `1.0.0` → `1.0.5` / `1.0.0` → `1.0.5` | 成功用例统一固定种子抽样契约，使用跨运行时稳定的 SHA-256 分层 ID 选择与逐层一致计数。 |
 | `evaluation-replay-validation` | `1.0.0` / `1.0.0` | 新增 评估回放验证，输出专属合同。 |
-| `llm-abstention-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 弃权评估，输出专属合同。 |
+| `llm-abstention-evaluation` | `1.0.0` → `1.0.2` / `1.0.0` → `1.0.2` | 修正高风险回答与政策的矛盾，补齐冻结的 60 项分层账本，并澄清 19 条不可回答弃权与 2 条可回答误拒合计 21 次弃权及其逐项触发记录。 |
+| `llm-uncertainty-calibration` | `1.0.0` → `1.0.4` / `1.0.0` → `1.0.4` | 补齐可复算分箱证据与本地文件边界，并强制信息不足或拒绝执行时仍输出 LUC 合同。 |
 | `llm-uncertainty-calibration` | `1.0.0` / `1.0.0` | 新增 LLM 不确定性校准，输出专属合同。 |
-| `llm-output-stability-evaluation` | `1.0.0` / `1.0.0` | 新增 LLM 输出稳定性评估，输出专属合同。 |
+| `llm-output-stability-evaluation` | `1.0.0` → `1.0.3` / `1.0.0` → `1.0.3` | 补入 8 次完整合成 run 账本、配置指纹与边界合同，并禁止自包含证据评审声称本地 Eval 文件缺失。 |
 | `rag-chunking-quality-evaluation` | `1.0.0` / `1.0.0` | 新增 RAG 分块质量评估，输出专属合同。 |
 | `rag-embedding-quality-evaluation` | `1.0.0` / `1.0.0` | 新增 RAG 嵌入质量评估，输出专属合同。 |
 | `rag-reranking-evaluation` | `1.0.0` / `1.0.0` | 新增 RAG 重排评估，输出专属合同。 |

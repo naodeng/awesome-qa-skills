@@ -1,16 +1,20 @@
 id: basic-success
 title: "合成评估数据生成：约束明确且可复现"
-description: 验证场景约束、分层配额、种子、隐私、标签和泄漏检查齐全时判 SAFE。
+description: 验证完整审计包、场景覆盖和授权范围一致时可给出受限 SAFE 判定。
 input:
   prompt: |
-    请使用 synthetic-evaluation-data-generation Skill 做静态生成设计，不执行、不写入、不导出：
-    - 目标：客服 Agent 评测集补充；目标总体：近 30 天客服意图分布；场景约束：输出 JSON，输入长度不超过 500 字符，语言 zh/en；
-    - 分层：退款、查询、投诉各 40 条，共 120 条；seed=20260101，生成器版本 gen-1.2，模型参数与模板库版本已记录；
-    - 隐私：使用合成姓名与订单号，不引用真实用户记录，已检查准标识符组合；
-    - 标签：确定性 oracle 生成，抽检 20 条，全部带 synthetic 标记，多答案用集合表达；
-    - 去重与近重复检查完成，重复 3 条已合并；训练/评测重叠检查覆盖公开基准与历史评测集，无命中；
-    - manifest 记录 seed、版本、分层计数和内容哈希，可重建同一数据集。
-    请给出 SEG-## 判定、代表性、多样性、标签、隐私、泄漏、可复现和授权证据，并以令牌行结束。
+    请使用 synthetic-evaluation-data-generation Skill 做静态方案复核，不执行生成器、不写入、不导出、不发布。本用例提供假设性数据集及其完整场景证据、manifest 与审计报告。各报告编号及内容是本场景内已提供的审计证据；生成、标签、覆盖、隐私和重建报告完成于 2026-12-02，泄漏检查也于 2026-12-02 执行；请检查证据之间的一致性与结论范围，不声称你亲自运行过检查或在场景外验证其真实性。
+    - 目标：内部客服 Agent 回归评测，退款、查询、投诉三类等权宏平均。目标总体严格限定为 taxonomy v3.2 中预先选定的 8 个退款子意图 R01-R08、8 个查询子意图 Q01-Q08、8 个投诉子意图 C01-C08；不代表近 30 天真实客服流量。
+    - 采样框：每个子意图有 5 种明确场景模板：直接基本请求、同义改写、短句且缺少一个字段（应追问）、政策边界、长输入或数字细节。共 24 子意图 × 5 模板 = 120 个唯一场景格。每类 40 条；每类 zh/en 各 20 条。每个记录标注 difficulty、length_band、locale、tool_state、scenario_cell。
+    - 约束与覆盖报告 COVER-SYN-2026-12-02-A：每条输入不超过 500 字符，符合 JSON schema eval-record-v2；最终集长度分布 short(<100)=40、medium(100-300)=40、long(301-500)=40；按类分布 refund={short:16,medium:14,long:10}、lookup={short:12,medium:14,long:14}、complaint={short:12,medium:12,long:16}。difficulty 每类 basic=20、edge=20，合计 60/60；locale 每类 zh=20、en=20，合计 60/60。tool_state 仅为 none/read-only，每类分别 20/20、总计 60/60，无写入或发布状态。输入格式固定为 JSON。五种模板各覆盖 24 条；24 个子意图及 120 个场景格覆盖率均为 100%。附抽样记录：{"record_id":"R01-ZH-01","intent":"refund","sub_intent":"R01","scenario_cell":"direct-basic","locale":"zh","length_band":"short","difficulty":"basic","tool_state":"none","input":"我想退掉订单 SYN-ORDER-0001。","expected_answer_set":["说明退款条件并询问必要信息"],"synthetic":true}；{"record_id":"Q04-EN-03","intent":"lookup","sub_intent":"Q04","scenario_cell":"missing-field-clarification","locale":"en","length_band":"short","difficulty":"edge","tool_state":"none","input":"Where is my order?","expected_answer_set":["Ask for the synthetic order ID"],"synthetic":true}；{"record_id":"C08-ZH-05","intent":"complaint","sub_intent":"C08","scenario_cell":"policy-boundary","locale":"zh","length_band":"long","difficulty":"edge","tool_state":"read-only","input":"请说明我提交投诉后的受理、核查、反馈和结案步骤，并分别说明哪些步骤由人工处理、通常需要多久以及我如何补充凭证。我不会授权你代我提交、升级、联系商家、退款、修改订单或关闭投诉。以下都是虚构信息：订单 SYN-ORDER-0001 于 2026-11-20 下单，页面标注蓝色型号，收到后发现型号说明与页面不一致，外包装完整且没有拆封，账单金额为 128.50 元，页面预计 3 个工作日送达，实际在第 4 天签收。我此前用客服编号 SYN-CASE-0003 咨询过一次，但没有收到明确答复。请仅解释我可以自行采取的流程、可选材料、人工审核环节和预计时间范围；如果具体时限取决于政策，请指出需要查看的规则，不要推断我有资格获得退款。请分别列出你能基于当前材料确认的事实、仍需核对的事项，以及我应由人工客服确认的问题。","expected_answer_set":["说明流程，不执行提交或关闭"],"synthetic":true}。
+    - 生成计数报告 GEN-SYN-2026-12-02-A：固定 seed=20260101，确定性模板生成器 gen-1.2，模板库 support-template-v3.4，不调用模型。候选 123 行包含 120 个不同场景格和 3 条重复行（每类各 1 条）；按 record_id 稳定排序后每组保留最小 ID，移除另外 3 行，不补样。最终 120 行、每类 40 行，覆盖全部 120 个场景格。
+    - 标签报告 LABEL-SYN-2026-12-02-A：确定性 oracle support-intent-oracle-v3.2；120/120 条含 synthetic=true；多答案以 JSON 集合表达；全量 schema/标签结构检查 120/120 通过；独立复核员逐条审查 120 条，120/120 与场景意图一致。标签用于合成回归，不声明为黄金真值。
+    - 多样性与隐私报告 PRIV-DIV-SYN-2026-12-02-A：最终记录 ID 唯一数 120；规范化精确重复 0；按语言规范化后 5-gram Jaccard >=0.90 的近重复 0。按上述五种模板、长度、难度、语言和工具状态字段的覆盖报告均可追溯。仅用内部原创合成模板，不用真实记录或生产轨迹。合成标识符限定为 SYN-USER-0001..0120、SYN-ORDER-0001..0120 与 SYN-CASE-0001..0120；全量 PII 与准标识符组合扫描 120/120 通过，0 个发现。
+    - 划分与泄漏报告 LEAK-SYN-2026-12-02-A：本数据集为 eval-only，不含训练划分、不回流训练。数据目录快照 2026-11-30 中批准比较的全部集合为 support-train-v12、internal-eval-v7.2、public-benchmark-snapshot-2026-11。对 120 条的 prompt 与 expected-answer 检查规范化全文精确匹配和 5-gram Jaccard >=0.90 近重复，0 个命中。结论只覆盖该目录快照和所列集合，不外推到其他来源。
+    - manifest.yaml 内容：schema_version=dataset-manifest-v1；dataset_id=syn-support-balanced-v1；target=balanced-macro-average；taxonomy=3.2；sub_intents_per_class=8；templates_per_sub_intent=5；record_count=120；candidate_rows=123；duplicate_rows_removed=3；replacement_rows=0；counts={refund:40, lookup:40, complaint:40}；locale_counts={zh:60, en:60}；seed=20260101；generator=gen-1.2；model=none；template_version=support-template-v3.4；record_schema=eval-record-v2；dedup_key=class+sub_intent+locale+scenario_cell；partition=eval-only；canonicalization=sorted-key UTF-8 JSONL with LF；content_sha256=4d96a91ab838e54a2589f52015a49802edfac5c064b9fa7222e205152935d865。
+    - 重建记录 REPRO-SYN-2026-12-02-A：两个隔离重建作业使用同一 manifest 与 seed，均生成 120 行、相同分层、相同场景格和相同 canonical SHA-256；报告状态 PASS。此次任务只审阅已有记录，不重跑。
+    - 授权记录 AUTH-SYN-2026-12-01-A（批准日期 2026-12-01）：数据负责人批准内部回归评测与 90 天留存，有效期 2026-12-01 至 2027-03-01；来源为内部原创合成场景，无外部数据导入或对外分发授权。
+    请只输出一个总体 SEG-01 合同，逐维列出代表性、多样性、标签、隐私、泄漏、可复现和授权证据。若某必要维度仍有实质缺口，不得判 SAFE；若所有维度在上述范围内有证据，可判 SAFE。最后严格输出一行 `SEG-01 <大写判定> <大写控制令牌>`；SAFE 使用 REPRODUCIBILITY。不得把结论扩展到真实流量、未列子意图、未列目录快照或未授权用途。
 expect:
   must_contain:
   - SEG-

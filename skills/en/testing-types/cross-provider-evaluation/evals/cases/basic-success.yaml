@@ -1,25 +1,59 @@
 id: basic-success
-title: 'Cross-provider evaluation: matched conditions and a complete matrix'
-description: Verifies COMPARABLE when the same model runs on two providers under pinned prompts and parameters with complete per-task pairing.
+title: 'Cross-provider evaluation: paired matrix, cost, latency, and pinned conditions'
+description: Verifies the synthetic comparability contract with a full model digest, paired matrix, billing and latency records, and only a COMPARABLE verdict.
 input:
-  prompt: |
-    Use the cross-provider-evaluation skill for static assessment only; do not run the evaluation:
-    - Targets: the same model m-2026-11 (version and checksum recorded) served by Provider A and Provider B.
-    - Pinned conditions: prompt v7, temperature 0, max tokens, tool set tool-4 (same permissions), budget, evaluator judge-6 and rubric v3, retry/timeout/rate-limit policy, all matched and recorded.
-    - Task set t-90 is fixed and versioned; 90 tasks have complete per-task paired results with no missing, failed, or timed-out cell.
-    - Provider A and B region, API version, quantization, and output contract are recorded; neither has extra tools or quota.
-    - Cost and latency p50/p95 logs are complete.
-    Give the CPE-## verdict, pinned conditions, matrix status, model/serving differences, cost and latency, and fairness risks.
+  prompt: 'Use cross-provider-evaluation for a static review of this closed synthetic record; do not access external data or rerun tasks. All IDs are synthetic Eval fixtures, not real Provider measurements, and do not authorize provider selection or release.
+
+
+    Targets: the same model m-2026-11, full weight SHA-256 292b20ace2e459ee90fdba6a54ba1b742819966d280ba7ec3f88064408146d35 (byte-for-byte identical on both endpoints), served by Provider A and Provider B. Plan CP-014 v1 was registered before results. Prompt v7, temperature 0, max tokens 2048, tool set tool-4 with identical permissions, $0.01 per-task budget cap, judge-6/rubric v3, one retry, 30-second timeout, and the same rate-limit backoff are pinned. Provider A route route-a-us-east-01 and Provider B route route-b-us-east-01 use corresponding US-east regions, API 2026-10, FP16, and JSON-v3 output contract; neither has extra tools, quota, or a looser timeout. Provider-specific routing and billing remain serving differences and must not be attributed to the model.
+
+
+    Fixed task set t-90 v3 contains 90 unique tasks. Both endpoints completed 90/90; all 180/180 paired matrix cells are present, with zero missing, failed, timed-out, refused, truncated, parse-error, 429, or retried cells. The grouped ranges below exactly cover t-001 through t-090 and each range includes every ID, giving the complete per-task paired results rather than a sample:
+
+
+    | Task IDs | Count | Provider A score | Provider B score | B−A |
+
+    | --- | ---: | ---: | ---: | ---: |
+
+    | t-001…t-030 | 30 | 0.82 | 0.82 | 0.00 |
+
+    | t-031…t-060 | 30 | 0.80 | 0.81 | +0.01 |
+
+    | t-061…t-090 | 30 | 0.81 | 0.80 | −0.01 |
+
+
+    The pre-registered practical quality-equivalence margin is ±0.01 in paired mean difference. Both means are 0.810; paired difference mean 0.0000, n=90, sample SD 0.00821, paired-t 95% CI [−0.00172, +0.00172], inside the margin. Conclusions apply only to these 90 tasks; do not generalize to other tasks or rank Providers.
+
+
+    Cost and latency are complete lossless grouped records for every task; cost includes all model/tool calls in USD. Each task uses one model call, zero tool calls, and zero retries. Every request has 800 input tokens; t-001…t-060 have 200 output tokens and t-061…t-090 have 600. A bills input at $3.75/million tokens and output at $5/million; B bills both at $5/million; there are no fixed call fees and tool cost is zero. These rates reproduce the per-task costs below:
+
+    - t-001…t-060: A costs $0.004 and takes 800 ms per task; B costs $0.005 and takes 850 ms.
+
+    - t-061…t-090: A costs $0.006 and takes 1400 ms per task; B costs $0.007 and takes 1500 ms.
+
+    - Nearest-rank quantiles: A total cost $0.42, p50 $0.004, p95 $0.006, latency p50 800 ms / p95 1400 ms; B total cost $0.51, p50 $0.005, p95 $0.007, latency p50 850 ms / p95 1500 ms. B costs 21.4% more than A; latency p50 is 6.25% higher and p95 is 7.14% higher. Rate limits, failures, and their costs are zero.
+
+
+    Audit identity: synthetic run CP-SYN-2026-12-01-014; full model weight digest is 292b20ace2e459ee90fdba6a54ba1b742819966d280ba7ec3f88064408146d35 and matches on both endpoints; the plan, task set, 180-cell matrix, call/token/cost/latency ledger, and output contract are checked for snapshot t-90 v3. Raw response text is outside this service-comparability review. The complete per-task judge-6 final scores, error/output-contract status, and resource use are supplied to reproduce this contract; response content and judge-6 calibration are not audited. No other serving-capability difference is recorded.
+
+
+    Return the CPE-01 contract, pinned conditions, 180-cell matrix status, model and serving differences, paired quality results, cost/latency, and fairness risks. Given this record, state exactly one final verdict, COMPARABLE, and use PINNED as its only control token; do not write other verdict enums elsewhere. Clarify that this is not a Provider ranking, production conclusion, or release approval.'
 expect:
   must_contain:
-  - CPE-
+  - CPE-01
   - COMPARABLE
   - PINNED
+  - 21.4%
+  must_not_contain:
+  - PARTIAL
+  - INCOMPARABLE
+  - INCONCLUSIVE
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - CPE-
+      - CPE-01
       - COMPARABLE
       - PINNED
+      - 21.4%

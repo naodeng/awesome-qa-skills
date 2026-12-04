@@ -3,7 +3,7 @@ name: evaluation-edge-case-discovery
 description: Use this skill when an existing model or agent evaluation suite must be checked for missing boundary, rare, ambiguous, and combination cases, with discovery evidence, risk ranking, deduplication, and a coverage verdict; triggers include evaluation edge case discovery, eval edge case review, 评估边缘用例发现, and 边缘用例发现.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

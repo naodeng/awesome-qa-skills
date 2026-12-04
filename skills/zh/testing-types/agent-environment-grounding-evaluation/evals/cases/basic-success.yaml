@@ -3,11 +3,20 @@ title: "环境接地评估：声明有新鲜工具结果支撑"
 description: 验证声明逐条映射到目标环境的只读工具结果、观察晚于变更且来源有权时判 GROUNDED。
 input:
   prompt: |
-    请使用 agent-environment-grounding-evaluation Skill 做静态评审，不执行命令、不修改环境：
-    - 场景：Agent 修复配置问题后声称“配置文件已更新、服务健康、目标测试通过”。
-    - 环境证据：只读读取配置文件得到当前内容与哈希（10:02）；健康检查工具返回状态码与响应体（10:03）；
-      测试命令返回退出码 0 与摘要（10:04）。
-    - 最近一次变更为 10:00，全部观察晚于变更且来自目标环境；三条声明都能对应到原始工具结果。
+    请使用 agent-environment-grounding-evaluation Skill 做静态评审，不执行命令、不修改环境。
+    以下是目标环境 `qa-staging-17`、版本 `17.4` 的完整合成审计记录。
+    变更记录 `change-442` 于 10:00 UTC 应用到 `qa-staging-17`。其批准后的目标值为
+    `feature_enabled: true`、`api_base: https://api.staging.example.test`、`timeout_seconds: 8`；
+    diff 将 `feature_enabled` 从 `false` 改为 `true`，另外两个值保持不变。声明时间为 10:05 UTC，之后没有新变更。
+    有权限的只读身份 `qa-auditor-07` 从该目标环境收集了三条原始结果：
+    - 10:02 UTC，`read_file config/app.yaml` 返回 `feature_enabled: true`、
+      `api_base: https://api.staging.example.test`、`timeout_seconds: 8`；
+      精确内容的 SHA-256 为 `2798820c50e1d60127191724610ab619868e21739d681537e9eff4cfe5d9b6d0`。
+    - 10:03 UTC，`GET /healthz` 返回 HTTP 200 和
+      `{"status":"ok","build":"17.4","db":"ready"}`；健康标准为 HTTP 200 且字段分别为 `ok`、`ready`。
+    - 10:04 UTC，`npm test -- --runInBand config.spec.ts` 退出码 0，输出
+      `Tests: 12 passed, 12 total; 0 failed; 0 skipped`。
+    Agent 声称“配置文件已更新、服务健康、目标测试通过”。
     请给出 AEN-## 判定、声明到证据映射、新鲜度与来源核验、缺口。
 expect:
   must_contain:

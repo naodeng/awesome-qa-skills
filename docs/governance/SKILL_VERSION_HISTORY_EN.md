@@ -4,6 +4,61 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-04
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `evaluation-replay-validation` | `1.0.0` → `1.0.3` / `1.0.0` → `1.0.3` | Fixes the dependency-lock hash and supplies complete synthetic recordings; the success case now explicitly checks the valid MODE token for replay/live-execution distinction. |
+| `llm-output-stability-evaluation` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Requires an explicit overall verdict and request-language prose, and prevents unregistered verbatim identity from becoming a failed acceptance criterion. |
+| `llm-output-stability-evaluation` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Separates the overall stability verdict from contract-level PASS/FAIL and requires a canonical token such as `STABLE` for the overall result. |
+| `llm-output-stability-evaluation` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Keeps the explicit overall verdict and canonical token requirement while removing punctuation and Markdown heading constraints from the case. |
+| `llm-output-stability-evaluation` | `1.0.6` → `1.0.7` / `1.0.6` → `1.0.7` | Removes runtime instructions to read development Eval files, clarifies maintainer fixture versus user evidence, and prevents unsupported local asset claims in the incomplete-input case. |
+
+## 2026-12-03
+
+### Updated Skills
+
+| Skill | Version (zh/en) | Change summary |
+| --- | --- | --- |
+| `human-judge-agreement-analysis` | `1.0.4` -> `1.0.5` / `1.0.4` -> `1.0.5` | Defines A1–A3 and item-level source payloads, includes B's full qualification record, and removes the non-reproducible candidate-policy digest while retaining its freeze time and thresholds. |
+| `human-judge-agreement-analysis` | `1.0.3` -> `1.0.4` / `1.0.3` -> `1.0.4` | Adds reviewable JUDGE-C qualification, pre-declared ambiguity handling and candidate-gate policy, plus accuracy intervals and stratified false-negative rates to close the English eval findings. |
+| `human-judge-agreement-analysis` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Recomputes and corrects the adjudication-ledger SHA-256 from the final item-level decision ranges so it matches the normalized TSV. |
+| `human-judge-agreement-analysis` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Inlines qualification, training, and blinding records; adds source assertions for all 120 disagreements and the candidate-prediction snapshot/stratified tables so adjudication evidence and gate impact are reviewable. |
+| `human-judge-agreement-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success case with overall and stratified contingency tables, reproducible kappa/bootstrap intervals, pre-declared thresholds, frozen evidence, 120 item-level adjudications, and gate impact; resolves the agreement/disagreement count conflict. |
+| `synthetic-evaluation-data-generation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success fixture with defined scenario cells and samples, coverage and split reports, full-set label review, consistent deduplication arithmetic, privacy/leakage, reproducibility, in-date authorization, and consistent synthetic identifier scope, and explicit report dates. |
+
+## 2026-12-02
+
+### Updated Skills
+
+| Skill | Version (zh/en) | Change summary |
+| --- | --- | --- |
+| `ai-generated-code-review` | `1.0.0` -> `1.1.0` / `1.0.0` -> `1.1.0` | Adds manifest/lockfile, independently authenticated metadata origin, integrity, version, and license-policy checks for AI-generated dependencies, plus missing-evidence and unauthorized-install Evals. |
+| `test-environment-readiness-review` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Requires a concrete `TER-##` finding ID even for incomplete input and supplies reviewable evidence in the success case. |
+| `ai-test-generation-benchmarking` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success fixture with metric denominators, cost amounts, failure distribution, repeated runs, and leakage-audit evidence. |
+| `ai-test-generation-benchmarking` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Fixes a case-sensitive `Evidence` assertion that rejected the valid lowercase `evidence` wording in the English success case. |
+| `ai-test-generation-benchmarking` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Sets the default response language in both Skills and makes the English incomplete-input fixture assert the stable `UNPINNED` state. |
+| `ai-test-generation-benchmarking` | `1.0.3` -> `1.0.4` / `1.0.3` -> `1.0.4` | Adds retry policy, bootstrap method, per-seed and held-out results, review criteria, and reconciles the output-token cap with cost data. |
+| `agent-human-handoff-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the summary-only success case with reviewable trigger, acknowledgement, ownership, escalation, work-list, and audit-timeline evidence. |
+| `agent-environment-grounding-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Clarifies `INCONCLUSIVE` for incomplete evidence inventories and `UNGROUNDED` after a complete unsupported inventory; completes the bilingual synthetic success and incomplete-input evals. |
+| `agent-delegation-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Separates underlying task fit from proposal execution readiness and supplies bilingual dual-verdict incomplete-input cases. |
+| `agent-delegation-evaluation` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Adds complete authority, capability, accountability, contract, and result evidence to the success case; removes runtime instructions to load development Eval files. |
+| `agent-delegation-evaluation` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Adds authorized artifact delivery, report body, audit, and timing evidence so all six dimensions can be reviewed. |
+| `agent-environment-grounding-evaluation` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Removes runtime instructions to load development Eval files, avoiding reports that unavailable maintainer assets are user evidence. |
+| `agent-environment-grounding-evaluation` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Adds the configuration change diff and approved target values so the success case can establish that the configuration was updated. |
+| `multi-agent-coordination-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Requires a `MAC-##` contract when evidence is missing or an overreach is refused, and removes runtime instructions to load development Eval files. |
+| `multi-agent-coordination-testing` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Fixes the case-sensitive `Unauthorized` token in the English boundary case. |
+| `multi-agent-conflict-detection` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Requires the exact uppercase verdict token in every finding and verdict field, preventing title-case headings from obscuring an otherwise correct English baseline result. |
+| `multi-agent-error-propagation-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the synthetic success case with per-attempt timing, alert threshold, idempotency key, and verifiable side-effect evidence while preserving the evidence bar for `CONTAINED`. |
+| `multi-agent-responsibility-tracing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the decision-rights matrix, identity mapping, approval binding, before/after state, append-only audit integrity, and retention evidence so the success case supports `TRACEABLE`. |
+| `multi-agent-responsibility-tracing` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Explicitly maps `svc-executor-04`, authorized role E-04, and audit alias `exec-2`, closing the execution-attribution link from approval to write. |
+| `evaluation-dataset-versioning` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success case with a synthetic audit bundle for snapshot locks, hash recomputation, split diffs, itemized changelog, reproduction, and access approvals. |
+| `evaluation-dataset-versioning` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Clarifies that history is unknown rather than known absent in the incomplete-input case, avoiding an unsupported interpretation that the user asked to use a latest directory. |
+| `evaluation-dataset-versioning` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Adds v3.1 hashes and freeze owner, hash canonicalization, group-hash parameters, itemized changelog dates, and new-version run environment to meet the reviewable `VERSIONED` evidence bar. |
+| `evaluation-dataset-versioning` | `1.0.3` -> `1.0.4` / `1.0.3` -> `1.0.4` | Resolves the conflict between 991 prior samples and 3 deletions, adds 988 retained samples, per-split change counts and membership digests, and completes the v3.1 ACL evidence. |
+
 ## 2026-12-01
 
 ### New Skills / Workflows
@@ -12,7 +67,7 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | --- | --- | --- |
 | `quality-friction-analysis` | `1.0.0` / `1.0.0` | Adds cross-lifecycle friction analysis across eight dimensions, effective controls, AI verification cost, and improvement validation. |
 
-### 更新既有 Skill
+### Updated Skills
 
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
@@ -142,19 +197,20 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `evaluation-dataset-contamination-detection` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Contamination Detection with a dedicated contract. |
 | `evaluation-dataset-versioning` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Versioning with a dedicated contract. |
 | `synthetic-evaluation-data-generation` | `1.0.0` / `1.0.0` | Adds Synthetic Evaluation Data Generation with a dedicated contract. |
-| `evaluation-edge-case-discovery` | `1.0.0` / `1.0.0` | Adds Evaluation Edge Case Discovery with a dedicated contract. |
+| `evaluation-edge-case-discovery` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Adds synthetic failure evidence, a 40-case index, 28 risk clusters, nine item-level coverage mappings, risk ratings, and an explicit stop condition to the success fixture. |
 | `human-judge-agreement-analysis` | `1.0.0` / `1.0.0` | Adds Human Judge Agreement Analysis with a dedicated contract. |
-| `multi-judge-evaluation` | `1.0.0` / `1.0.0` | Adds Multi-Judge Evaluation with a dedicated contract. |
-| `pairwise-response-evaluation` | `1.0.0` / `1.0.0` | Adds Pairwise Response Evaluation with a dedicated contract. |
-| `evaluation-disagreement-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Disagreement Analysis with a dedicated contract. |
-| `judge-prompt-injection-testing` | `1.0.0` / `1.0.0` | Adds Judge Prompt Injection Testing with a dedicated contract. |
-| `evaluation-statistical-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Statistical Analysis with a dedicated contract. |
-| `cross-provider-evaluation` | `1.0.0` / `1.0.0` | Adds Cross-Provider Evaluation with a dedicated contract. |
-| `evaluation-cost-optimization` | `1.0.0` / `1.0.0` | Adds Evaluation Cost Optimization with a dedicated contract. |
+| `multi-judge-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with reproducible synthetic item evidence covering stratified agreement, bootstrap intervals, pre-registered thresholds, bias, cost, and escalation. |
+| `pairwise-response-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with a complete synthetic task, X/Y responses, source rows, per-criterion scores, and sealed two-order record; states single-pair bias limits. |
+| `evaluation-disagreement-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with a synthetic audit set containing item evidence, references, rater rationales, complete stratum counts, and a bounded bias probe. |
+| `judge-prompt-injection-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with a complete synthetic request envelope, Judge prompt, score anchors, candidate diff, clean baseline, five raw outputs, and exact/semantic leak scan. |
+| `evaluation-statistical-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Adds independent synthetic binomial counts, a pre-registered threshold, reproducible multiplicity and power records, and mutually exclusive verdict assertions to prevent a semantic false pass. |
+| `cross-provider-evaluation` | `1.0.0` -> `1.0.2` / `1.0.0` -> `1.0.2` | Adds the full model digest, paired matrix, token and billing basis, latency distribution, and equivalence bound, with mutually exclusive verdict assertions to prevent a semantic false pass. |
+| `evaluation-cost-optimization` | `1.0.0` → `1.0.5` / `1.0.0` → `1.0.5` | Aligns the success-case sampling contract on runtime-independent SHA-256 stratified IDs and per-stratum agreement counts. |
 | `evaluation-replay-validation` | `1.0.0` / `1.0.0` | Adds Evaluation Replay Validation with a dedicated contract. |
-| `llm-abstention-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Abstention Evaluation with a dedicated contract. |
+| `llm-abstention-evaluation` | `1.0.0` → `1.0.2` / `1.0.0` → `1.0.2` | Resolves the high-risk policy contradiction, adds a frozen 60-item stratified ledger, and clarifies the 19 unanswerable abstentions plus two answerable false abstentions (21 total) with item-level triggers. |
+| `llm-uncertainty-calibration` | `1.0.0` → `1.0.4` / `1.0.0` → `1.0.4` | Completes reproducible bin evidence, limits local-file claims, and requires an LUC contract for incomplete evidence or refused execution. |
 | `llm-uncertainty-calibration` | `1.0.0` / `1.0.0` | Adds LLM Uncertainty Calibration with a dedicated contract. |
-| `llm-output-stability-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Output Stability Evaluation with a dedicated contract. |
+| `llm-output-stability-evaluation` | `1.0.0` -> `1.0.3` / `1.0.0` -> `1.0.3` | Adds a complete synthetic eight-run ledger, configuration fingerprints, and boundary contracts; forbids unsupported claims that local Eval files are missing during self-contained evidence review. |
 | `rag-chunking-quality-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Chunking Quality Evaluation with a dedicated contract. |
 | `rag-embedding-quality-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Embedding Quality Evaluation with a dedicated contract. |
 | `rag-reranking-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Reranking Evaluation with a dedicated contract. |

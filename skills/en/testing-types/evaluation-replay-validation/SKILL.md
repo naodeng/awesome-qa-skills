@@ -3,7 +3,7 @@ name: evaluation-replay-validation
 description: Use this skill when a recorded agent or evaluation run must be replayed to check replay determinism, recorded inputs and outputs, environment pinning, drift, and whether a success claim is supported; triggers include evaluation replay validation, replay determinism review, 评估回放验证, and 回放一致性核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

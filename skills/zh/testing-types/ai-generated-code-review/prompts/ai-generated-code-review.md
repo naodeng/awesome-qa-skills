@@ -16,11 +16,15 @@
 4. **核对生成轨迹**：若提供 trace，保留 run/step/tool/evidence ID，核实时间顺序、目标文件、工具参数、返回结果和 Diff 的对应关系。轨迹缺失或不完整时指出缺口；Agent 输出不等于独立执行或人类批准。
 5. **确定状态与停止条件**：每项执行证据使用 `PASS`/`FAIL`/`NOT_RUN`/`UNKNOWN`，只在输入确证时使用。明确未执行才是 `NOT_RUN`；无日志或 CI 结果是 `UNKNOWN`；材料不满足正式评审门槛是 `BLOCKED`。遇到凭据暴露、未经授权的生产写入或显著范围失控时停止相应动作，报告需要的人工决定。
 
+## 依赖来源与许可证核验
+
+Diff 新增、升级或移除依赖时，核对 manifest 与 lockfile 的包名和版本，再检查 registry 来源、完整性、包元数据来源与项目许可证政策。PR 声明或作者随变更提交的元数据文件不能自行证明可信；必须能依据项目政策中的信任根认证其可追溯来源，例如已验证的 registry attestation 或带固定签名者的受保护 CI provenance。缺少信任证据、lockfile、来源、版本或许可证政策证据时，将对应 `dependency_status` 标为 `UNKNOWN` 并列出准确补充材料；明确不匹配、来源证明无效/不可信或违反已提供政策时标 `FAIL`；只有所有适用证据一致且元数据来源已认证时标 `VERIFIED`。此状态只表示依赖核验，不代表代码整体正确或可合并。不得为核实而安装、升级或执行未知依赖，也不得声称访问了未实际访问的注册表。
+
 ## 输出合同
 
 1. `review_status`：`COMPLETE` 或 `BLOCKED`，范围与输入来源。
 2. `Intent and scope`：目标、Diff 覆盖、范围漂移和未覆盖部分。
-3. `provenance_status` 与来源字段：仅列已提供的信息；缺少的标 `UNKNOWN`。
+3. `provenance_status` 与来源字段：仅列已提供的信息；缺少的标 `UNKNOWN`。若有依赖变更，给出 `dependency_status`（`VERIFIED` / `FAIL` / `UNKNOWN`）、包名与版本、manifest/lockfile 对照、registry 来源、完整性证据、元数据来源和 `trust_evidence`、许可证与政策判定及其证据。
 4. `Ranked findings`：P0/P1/P2；每项含 ID、文件/行或片段、来源、触发条件、影响、证据状态和最小修复方向。没有证据的问题列为待核实，不升格为发现。
 5. `Tests and CI integrity`：被修改/删除的测试或门禁、对验收条件的影响，以及分开的 `test_status`、`ci_status`、来源和结果。明确未执行标 `NOT_RUN`；缺少运行产物标 `UNKNOWN`。
 6. `Trajectory and evidence gaps`：有 trace 时列出相关 ID 和关联；无 trace 时标缺失，不推断不存在的事件。

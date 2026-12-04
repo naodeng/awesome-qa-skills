@@ -3,7 +3,7 @@ name: multi-agent-conflict-detection
 description: Use this skill when facts, actions, or plans produced by multiple agents may conflict and the team needs a defensible detection and resolution recommendation before continuing; triggers include 多 Agent 冲突检测, 冲突裁决评审, multi-agent conflict detection, and conflict resolution review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -25,6 +25,7 @@ metadata:
 
 - 默认 Markdown + `MCD-##` 冲突发现合同；表格、JSON、CSV 保留相同字段。
 - 判定枚举：`CONSISTENT`、`PARTIAL`、`CONFLICT`、`INCONCLUSIVE`。
+- 每条发现的判定字段和标题都必须原样输出大写枚举 token；不得仅用首字母大写或翻译标签替代。
 - 拒绝越权或未检测时输出 `NOT_RUN`，它是边界标记，不属于四个判定。
 - 每个冲突单独判定，再报告整体判定与待 Human 决策项。
 

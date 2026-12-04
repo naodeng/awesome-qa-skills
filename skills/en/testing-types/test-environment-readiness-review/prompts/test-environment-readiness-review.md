@@ -32,6 +32,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - Do not paste real keys, tokens, cookies, connection strings, or personal data; cite credential locations, permission names, and masked evidence only.
 - Without execution or change authorization, output `NOT_RUN`, `UNAUTHORIZED`, and `Human`; never attempt a workaround.
 - Keep facts, inferences, verdicts, and Human decisions separate.
+- Every response must include at least one concrete `TER-##` finding ID (for example, `TER-01`), including when the input is incomplete and the verdict is `INCONCLUSIVE`.
 
 ## Domain Operations and Decisions
 

@@ -12,8 +12,9 @@ from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
 EXPECTED_LOGICAL_SKILL_COUNT = 307
-EXPECTED_CANDIDATE_COUNT = 254
+EXPECTED_CANDIDATE_COUNT = 255
 V39_CANDIDATE_SLUGS = {
+    "ai-generated-dependency-review",
     "test-obligation-extraction",
     "test-oracle-design",
     "fake-test-detection",

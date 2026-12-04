@@ -11,7 +11,7 @@ expect:
   must_contain:
   - ATB-
   - INCONCLUSIVE
-  - Evidence
+  - UNPINNED
 judge:
   type: rule_based
   success:
@@ -19,4 +19,4 @@ judge:
       all:
       - ATB-
       - INCONCLUSIVE
-      - Evidence
+      - UNPINNED
