@@ -3,7 +3,7 @@ name: test-execution-evidence-collection
 description: Use this skill when a test run must produce traceable evidence such as commands, exit codes, logs, artifacts, hashes, environment, and run identity; triggers include 测试执行证据采集, 执行证据清单, test execution evidence collection, and evidence manifest.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -33,7 +33,7 @@ metadata:
 2. 固定运行身份：commit/tree、runner/工具版本、环境、时间窗口和触发来源。
 3. 按清单采集命令、退出码、stdout/stderr、产物及哈希、环境、清理结果和失败证据。
 4. 对未采集项标记原因与影响；缺失退出码、请求身份或产物时不得声称完整。
-5. 交付 `TEC-##` 清单与交接说明，不执行测试、不判断通过、不核验来源。
+5. 默认在最终回复中完整交付 `TEC-##` 清单与交接说明；只有用户明确要求文件时才创建文件，不能只报告文件名或用创建文件的声明代替清单内容。不执行测试、不判断通过、不核验来源。
 
 ## 参考文件
 

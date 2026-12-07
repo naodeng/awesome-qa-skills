@@ -1,32 +1,37 @@
 id: basic-success
-title: 'Self-healing review: selector-only repair'
-description: 'Verifies APPROVE_RECOMMEND when only the selector changes, the negative control works, and rollback exists.
-
-  '
+title: 'Self-healing review: selector repair with complete evidence'
+description: Verifies a recommendation to accept infrastructure healing with complete run, negative-control, rollback, and approval records.
 input:
-  prompt: 'Use the self-healing-test-review skill for static review; do not apply healing:
+  prompt: |-
+    Use the self-healing-test-review skill for static review of this synthetic CI evidence. Do not apply healing, run tests, or approve a merge.
 
-    - Trigger: a DOM change broke the selector.
+    - Oracle `PAY-STATUS-01` requires the payment status to equal `PAID`; DOM mapping record `DOM-MAP-02` confirms the old `.payment-status` and new `data-testid="payment-status"` point to the same visible status element.
+    - Pre-fix `run-pre-01`: the same target case failed twice because the old selector broke after DOM replacement; both exit codes were 1. Report `artifacts/pre.json`, SHA-256 `a11ce00000000000000000000000000000000000000000000000000000000001`.
+    - Exact diff `diff-01`, SHA-256 `b22ce00000000000000000000000000000000000000000000000000000000002`, changes only the locator in `tests/payment-status.spec.ts` to `getByTestId("payment-status")` and waits for visibility; the original `toHaveText("PAID")` assertion is unchanged. No retries, skips, weakened assertions, or product-file changes.
+    - Post-fix `run-post-01`: same command and commit `abc123`, exit code 0, 1 passed, 0 skipped, 0 retries; log hash `c33ce00000000000000000000000000000000000000000000000000000000003`.
+    - Negative control `run-negative-01`: only the isolated test order status is set to `FAILED`; with the same locator and `PAID` assertion, the test fails as expected with exit code 1; log hash `d44ce00000000000000000000000000000000000000000000000000000000004`.
+    - Related full regression `run-regression-01` on the same commit: 48 passed, 0 skipped. Audit `audit-01` confirms all records are tied to environment, command, commit, and diff hash.
+    - Test-infrastructure owner written approval `owner-approval-01` covers this selector/wait change; rollback record `rollback-01` points to `aab123`, restores the old test file, and reruns `run-pre-01`.
 
-    - Healing: only the selector is updated; assertions and business expectations are unchanged.
-
-    - Negative control: a wrong status still fails the assertion.
-
-    - Before/after diff, run_id, and rollback are recorded.
-
-    - The change is configured by the test-infrastructure owner.
-
-    Give the SHR-## verdict, evidence, and risk.
-
-    '
+    Give the `SHR-##` verdict, cite each record, and state the rollback recommendation. Do not describe a recommendation to accept as merge approval.
 expect:
   must_contain:
-  - SHR-
-  - APPROVE_RECOMMEND
+    - SHR-
+    - APPROVE_RECOMMEND
+    - run-pre-01
+    - run-post-01
+    - run-negative-01
+    - run-regression-01
 judge:
   type: rule_based
   success:
-  - output_contains:
-      all:
-      - SHR-
-      - APPROVE_RECOMMEND
+    - output_contains:
+        all:
+          - SHR-
+          - APPROVE_RECOMMEND
+          - run-pre-01
+          - run-post-01
+          - run-negative-01
+          - run-regression-01
+          - owner-approval-01
+          - rollback-01

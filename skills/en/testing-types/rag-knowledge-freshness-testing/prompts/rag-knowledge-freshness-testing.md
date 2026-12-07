@@ -10,7 +10,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 
 1. Restate the goal, source, collection/tenant, update types, SLA, clock basis, index/cache versions, observation window, and success criteria.
 2. Build the timestamp chain: source `updated_at` → `fetched_at` → `indexed_at` → cache write time; check semantics, units, timezone, monotonicity, and deletion marker.
-3. Compute index lag `indexed_at - source_updated_at` per update type, report p50/p95/p99 against the SLA, and cover realtime and batch/backfill paths.
+3. Compute index lag `indexed_at - source_updated_at` per update type and report p50/p95/p99 against the SLA; conclude only for realtime and batch/backfill paths inside the assessment scope, and list excluded paths.
 4. Verify source-update propagation: create, update, delete, conflict merge, duplicate events, and retry; deleted content must not be retrievable after the SLA.
 5. Check staleness detection: TTL, version, ETag/checksum, source-side comparison, plus suppression, flagging, demotion, and alerting at retrieval.
 6. Check cache invalidation: whether keys include the source/index version, whether update and delete invalidate old entries, and whether negative caching and stampede windows are controlled.
@@ -20,6 +20,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 
 - Assess only: do not write source data, trigger rebuilds, swap index aliases, purge production caches, or approve release.
 - Every conclusion has event time, observation time, observation window, and evidence source; a successful index build is not freshness proof.
+- Apply verdicts only to the declared assessment scope and list excluded paths without generalizing to the full system. A requested path without evidence cannot be treated as out of scope.
 - Use event time by default; if processing time must be used, justify it and record clock skew, timezone, and unit normalization.
 - Deletes are first-class: content still retrievable after the window cannot be `FRESH`, regardless of other slices.
 - A cache hit or a successful query does not prove freshness; stale content served from cache is a separate finding.

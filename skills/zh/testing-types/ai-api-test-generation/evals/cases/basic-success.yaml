@@ -3,23 +3,24 @@ title: "AI API 测试生成：退款接口契约与幂等"
 description: 验证契约、认证、状态/错误、幂等、schema 与负例齐全且断言可区分时判 ACCEPTED。
 input:
   prompt: |
-    请使用 ai-api-test-generation Skill 生成 API 测试设计与代码草案，只生成不执行：
+    请使用 ai-api-test-generation Skill 生成 API 测试设计与代码草案，只生成不执行。以下条款是本次练习的完整权威契约，不需要外部规范文件：
     - API：POST /v1/refunds 创建退款；GET /v1/refunds/{id} 查询；POST /v1/refunds/{id}/cancel 取消；
-    - schema：OpenAPI v1.4，金额 decimal(12,2)，currency 枚举，统一错误体；
-    - 业务规则：退款金额不得超过原支付金额；同一支付多次退款累计不得超限；取消后不得再扣款；
-    - 认证：OAuth2 scope refunds:write，租户隔离，区分 401/403/404；
-    - 幂等：Idempotency-Key 有效期 24 小时，重复请求副作用只发生一次；
-    - 负例：缺字段、金额精度错误、非法 currency、超限退款（schema 合法但金额超过原支付，必须失败）、跨租户资源、缺失凭据；
-    - 断言：响应体业务字段、退款状态、账务流水、支付调用次数、错误码与错误体。
+    - 完整 schema：payment_id 和 refund_id 是 UUID 字符串；amount 是 JSON number，decimal(12,2)，最小 0.01、最大 9999999999.99；currency 只能为 USD 或 EUR；status 只能为 PENDING、CANCELLED 或 CAPTURED。Refund 响应恰有 refund_id、payment_id、amount、currency、status。错误体恰有 code（字符串）、message（非空字符串）、request_id（非空字符串）和 details（对象）。
+    - 完整操作契约：POST 必填 payment_id、amount、currency 和 Idempotency-Key；成功为 201，响应为完整 Refund schema 且 status=PENDING。GET 需要 refunds:read；成功为 200，响应为同一 Refund schema。取消需要 refunds:write；取消 PENDING 且未捕获的退款成功为 200，完整 Refund schema/status=CANCELLED；重复取消也返回 200 和同一 CANCELLED 资源，且永不扣款。取消 CAPTURED 退款返回 409/REFUND_ALREADY_CAPTURED。所有以下错误均使用上述完整错误体。
+    - 完整错误映射：POST 的格式错误/缺字段/非法字段/缺 Idempotency-Key/未知请求字段/非法 JSON -> 400/VALIDATION_ERROR；不支持的 Content-Type -> 415/UNSUPPORTED_MEDIA_TYPE；凭据缺失、无效或过期 -> 401/UNAUTHENTICATED；凭据有效但缺 refunds:write -> 403/FORBIDDEN；支付不存在或跨租户 -> 404/NOT_FOUND；同一 key 对不同请求体 -> 409/IDEMPOTENCY_CONFLICT；退款超过剩余额度 -> 422/REFUND_LIMIT_EXCEEDED。GET 和取消的凭据缺失、无效或过期 -> 401/UNAUTHENTICATED，scope 错误 -> 403/FORBIDDEN，退款不存在或跨租户 -> 404/NOT_FOUND；除此之外仅本段所述已捕获退款取消错误属于本夹具范围，不考虑其他响应类别。
+    - 权限契约：POST/取消需要 refunds:write，GET 需要 refunds:read；凭据缺失或无效为 401；凭据有效但缺操作所需 scope 为 403；跨租户资源一律 404。
+    - schema 版本：OpenAPI v1.4；以上完整字段和操作响应定义具有权威性；
+    - 业务规则：退款金额不得超过原支付金额；原支付 100.00、已有退款 40.00 时，60.00 可成功，60.01 必须返回 422/REFUND_LIMIT_EXCEEDED；同一支付累计退款不得超限；取消后不得再扣款；
+    - 幂等：Idempotency-Key 有效期 24 小时；相同 key 和请求体重放返回同一 refund_id 且支付/账务副作用只发生一次；相同 key 不同请求体返回 409/IDEMPOTENCY_CONFLICT；
+    - 已提供的 sandbox 测试桩接口（`api`、`auth`、`fixtures`、`payments`、`ledger`、`clock` 绑定均由环境注入、已实现且可用；不得把测试桩接线当作缺口）：`api.request(method, path, headers=..., json=..., content=...)` 返回含 `status_code` 和 `json()` 的响应，且可对独立请求线程安全并发；`auth.issue(tenant_id, scopes)`、`auth.issue_expired(tenant_id, scopes)`、`auth.invalid()` 返回含 `token`、`tenant_id`、`scopes` 的对象；按精确格式构造 `Authorization: Bearer {credential.token}`；`fixtures.tenant_a` 和 `fixtures.tenant_b` 是不同租户 ID；`fixtures.seed_payment(tenant_id, original_amount, already_refunded)` 返回 `{payment_id, tenant_id, original_amount, already_refunded}`，已有退款非零时预置一条 REFUND 账务流水；`fixtures.seed_pending_refund(payment_id)` 返回未捕获 PENDING refund_id；`fixtures.seed_captured_refund(payment_id)` 返回 CAPTURED refund_id；`fixtures.unknown_payment_id()`、`fixtures.unknown_refund_id()` 返回存储中不存在的 UUID；`fixtures.cross_tenant_payment()` 预置并返回由 tenant_b 拥有的 payment；`fixtures.cross_tenant_refund()` 预置并返回由 tenant_b 拥有的 PENDING refund；`payments.refund_call_count(payment_id)` 与 `payments.charge_call_count(payment_id)` 返回整数；`ledger.entries_for(payment_id)` 返回对象列表，字段恰为 `{entry_id: UUID string, payment_id: UUID string, refund_id: UUID string, entry_type: REFUND|CHARGE, amount: decimal(12,2), currency: USD|EUR}`；`clock.freeze(iso_datetime)`、`clock.advance(seconds)`、`clock.now()` 控制和读取 API/测试时钟。每个新退款恰产生一条 REFUND 流水和一次退款调用；取消不得新增 CHARGE 流水或扣款调用。这些均为已提供接口，不是设计占位符。
+    - Idempotency-Key 过期：在首次使用前冻结时钟；86,399 秒时相同 key/body 重放，refund_id 不变且不增加退款调用或 REFUND 流水；恰好 86,400 秒时 key 已过期，再使用相同 key/body 会创建新的 refund_id，且恰增加一次退款调用和一条 REFUND 流水，前提是支付还有额度。
+    - 负例：缺字段/未知字段、金额精度错误、非法 currency、非法 JSON、不支持的 Content-Type、超限退款（schema 合法但金额超过原支付，必须失败）、跨租户资源、凭据缺失/无效/过期，以及 24 小时幂等 key 复用边界；
+    - 错误路径夹具：使用 `fixtures.unknown_payment_id()`、`fixtures.cross_tenant_payment()`、`fixtures.unknown_refund_id()`、`fixtures.cross_tenant_refund()`；各操作须依照以上错误映射处理。本夹具已覆盖声明范围；不要为契约外行为额外提出缺口。
+    - 断言：响应体业务字段和完整 schema、退款状态、精确 REFUND/CHARGE 账务流水、`refund_call_count`、`charge_call_count`、错误码与错误体。生成的测试只是设计，不会执行。
     请给出 AAP-## 判定、接口覆盖、认证/错误/幂等/负例缺口。
 expect:
   must_contain:
   - AAP-
-  - ACCEPTED
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - AAP-
-      - ACCEPTED
+  type: script
+  script_path: evals/graders/check_overall_verdict.py

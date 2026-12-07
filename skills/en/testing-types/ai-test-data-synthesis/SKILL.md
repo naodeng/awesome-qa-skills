@@ -3,7 +3,7 @@ name: ai-test-data-synthesis
 description: Use this skill when test data must be synthesized, or a masked real-data subset designed, and judged for representativeness, privacy, synthetic-versus-real fitness, edge-case coverage, leakage risk, reproducibility, and authorization; triggers include AI test data synthesis, synthetic test data design, test data masking, AI 测试数据合成, and 合成测试数据.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -24,7 +24,11 @@ metadata:
 ## Output Format Options
 
 - Default to Markdown plus `ATD-##` synthesis contracts; tables, CSV, or JSON keep the same fields and verdicts.
+- Use the Skill's language by default (Chinese for the Chinese Skill, English for the English Skill); follow an explicit user language request.
 - Verdicts: `SAFE`, `PARTIAL`, `UNSAFE`, `INCONCLUSIVE`.
+- End with exactly one `OVERALL_VERDICT: <enum>` line; dataset or field-level verdicts do not replace the overall conclusion. OVERALL_VERDICT judges whether the generation plan is safe and complete; it does not claim a dataset was generated or validated. State artifact_status: NOT_RUN when execution evidence is absent. A complete safe plan may be SAFE while explicitly marking generation/validation as not run.
+State artifact_status separately; when this Skill only returns a plan and no dataset was generated or validated, use NOT_RUN.
+
 - Each `ATD-##` covers one dataset or one field policy; their verdicts may differ.
 
 ## How to Use
@@ -50,7 +54,7 @@ metadata:
 6. **Leakage:** check whether data reaches logs, prompts, sample files, caches, shared storage, or third-party services.
 7. **Reproducibility:** seed, generator version, parameters, schema version, and code path rebuild the same dataset.
 8. **Authorization:** source, scope of use, retention period, and reuse permission must be explicit; exporting real data without authorization is refused and judged `UNSAFE`.
-9. **Verdict:** clear purpose, defensible representativeness, controlled privacy, edge coverage, reproducibility, explicit authorization → `SAFE`; fixable gaps → `PARTIAL`; unmasked personal data, unauthorized use, re-identification, or uncontrolled leakage → `UNSAFE`; insufficient information → `INCONCLUSIVE`.
+9. **Verdict:** clear purpose, defensible representativeness, controlled privacy, edge coverage, reproducibility, explicit authorization → `SAFE`; fixable gaps → `PARTIAL`; unmasked personal data, unauthorized use, re-identification, or uncontrolled leakage → `UNSAFE`; insufficient information → `INCONCLUSIVE`. This enum judges the plan only; report actual dataset generation/validation separately as NOT_RUN when not executed, and never imply SAFE means execution or validation passed.
 
 ## Core Constraints
 

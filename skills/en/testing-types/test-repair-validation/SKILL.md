@@ -3,7 +3,7 @@ name: test-repair-validation
 description: Use this skill when a test repair must be independently validated for root cause, oracle preservation, regression, and absence of weakening; triggers include test repair validation, repair acceptance, 测试修复验证, and 修复回归核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

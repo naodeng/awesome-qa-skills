@@ -3,7 +3,7 @@ name: test-effectiveness-analysis
 description: Use this skill when you need evidence-bounded the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans; triggers include 测试有效性 and test effectiveness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.13"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -24,6 +24,9 @@ metadata:
 ## 输出格式选项
 
 - 默认输出 Markdown，按领域风险、证据状态、优先级和边界组织。
+- 每条 TEA 发现必须分别列出“来源”“证据状态”和“区分度状态”：证据状态描述输入材料的支持程度，区分度状态描述受控错误运行结果；不得合并为一个泛称状态或只在描述中暗示。
+- 默认用中文回答；用户明确要求其他语言时使用指定语言。
+- 输入审计须显式列出 known、missing、conflicting、stale、out_of_scope、assumptions 六类；某类为空时写明“无”，不要省略。
 - 用户要求表格、CSV、JSON 或工单格式时，保留相同的发现字段、证据和决策边界。
 - 输出进入自动化流程前，先确认 schema、枚举值、必填项和证据来源。
 
@@ -31,7 +34,7 @@ metadata:
 
 1. 先阅读并遵循 `prompts/test-effectiveness-analysis.md`，包括输入审计、领域覆盖和输出顺序。
 2. 提取范围、环境、版本、时间窗口、约束、成功标准和可用证据，重点检查测试信号、风险覆盖、漏检限制、误信号、验证计划。
-3. 先区分已确认事实、证据支持的推断、候选建议和 Human 决策，再按风险与证据强度排序。
+3. 先区分已确认事实、证据支持的推断、候选建议和 Human 决策，再按风险与证据强度排序；每条发现（包括证据不完整的发现）都要有唯一可见的 `TEA-##` 编号。
 4. 把高风险项转成前置条件、步骤、预期结果或判断标准、所需证据和验证方法。
 5. 信息不足时交付受限初版，明确哪些结论不能成立，不把静态材料写成执行结果。
 

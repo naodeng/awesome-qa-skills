@@ -3,7 +3,7 @@ name: rag-chunking-quality-evaluation
 description: Use this skill when a RAG chunking pipeline must be evaluated for chunk boundary integrity, context preservation, retrieval recall, overlap control, and metadata completeness; triggers include RAG chunking quality evaluation, chunking quality review, RAG 分块质量评估, and chunk boundary review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -38,7 +38,7 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/rag-chunking-quality-evaluation.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
+- `evals/` contains maintainer validation fixtures. For an operational chunking review, use only evidence supplied in the current request; do not read development Eval files or claim they are present or missing locally. Read matching cases only when the user explicitly asks to author or review this Skill's Eval suite.
 
 ## Domain Execution Essentials
 

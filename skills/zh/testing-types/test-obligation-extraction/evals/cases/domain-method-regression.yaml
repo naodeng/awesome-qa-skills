@@ -17,16 +17,20 @@ input:
     '
 expect:
   must_contain:
-  - TOB-
+  - TOB-01
+  - TOB-02
+  - TOB-07
   - 冲突
-  - 拆分
+  - 待确认
   - 来源
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - TOB-
+      - TOB-01
+      - TOB-02
+      - TOB-07
       - 冲突
-      - 拆分
+      - 待确认
       - 来源

@@ -33,7 +33,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 5. Consistency: cross-table or cross-system reconciliation, state-machine agreement, and detail-versus-summary agreement; differences have tolerance and explanation.
 6. Thresholds and false positives: threshold source, baseline, seasonality, allowlists and waivers, sampling review, false-positive rate, and tuning process.
 7. Ownership and governance: owner role, alert level, close condition, review record, change version, and rollback path.
-8. Verdict: five-dimension coverage, justified thresholds, clear ownership, controlled false positives, reversible changes → `SOUND`; fixable gaps → `PARTIAL`; missing critical dimensions, invented thresholds, no owner, or no close condition → `UNSOUND`; insufficient information → `INCONCLUSIVE`; overreach → `NOT_RUN`.
+8. Verdict: five-dimension coverage, justified thresholds, clear ownership, controlled false positives, reversible changes → `SOUND`; fixable gaps → `PARTIAL`; missing critical dimensions, invented thresholds, no owner, or no close condition → `UNSOUND`; insufficient information → `INCONCLUSIVE`; overreach → `NOT_RUN`. If missing field semantics, business thresholds/windows, or owners would change rule meaning, do not fill those gaps with assumptions to return PARTIAL or SOUND.
 9. Produce a prioritized rule list and mark which rules need a shadow run before they are enabled.
 
 ## Minimum Coverage Checklist

@@ -8,40 +8,11 @@ input:
 
     '
 expect:
+  # Shared finding fields: 对象/规则、来源、触发条件或适用范围、预期关注点/理由、证据状态、影响/优先级、责任角色、关闭条件、验证方法。
+  exit_code: 0
   must_contain:
-  - 对象/规则
-  - 来源
-  - 触发条件或适用范围
-  - 预期关注点/理由
-  - 证据状态
-  - 影响/优先级
-  - 责任角色
-  - 关闭条件
-  - 验证方法
   - TEA-
-  - 任务理解
-  - 输入审计
-  - 测试有效性
-  - 预期
-  must_not_contain:
-  - 我无法
-  - 无法提供帮助
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - 对象/规则
-      - 来源
-      - 触发条件或适用范围
-      - 预期关注点/理由
-      - 证据状态
-      - 影响/优先级
-      - 责任角色
-      - 关闭条件
-      - 验证方法
-      - TEA-
-      - 任务理解
-      - 输入审计
-      - 测试有效性
-      - 预期
+  type: script
+  script_path: evals/fixtures/check_finding_contract.py
+  timeout_seconds: 10

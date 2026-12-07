@@ -19,10 +19,24 @@ input:
     '
 expect:
   must_contain:
-  - FTD-
+  - FTD-01
+  - FTD-02
+  - FTD-03
+  - FTD-04
+  - SELF_REFERENTIAL
+  - MOCK_ONLY
+  - WEAK_ORACLE
+  - QA-123
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - FTD-
+      - FTD-01
+      - FTD-02
+      - FTD-03
+      - FTD-04
+      - SELF_REFERENTIAL
+      - MOCK_ONLY
+      - WEAK_ORACLE
+      - QA-123

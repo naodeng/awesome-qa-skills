@@ -3,7 +3,7 @@ name: multimodal-ai-evaluation
 description: Use this skill when a multimodal AI system that accepts image, audio, video, and text must be evaluated for modality coverage, cross-modal grounding, safety, and human review; triggers include 多模态 AI 评估, 图文音视频模型评估, multimodal AI evaluation, and vision-language evaluation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,11 +38,11 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/multimodal-ai-evaluation.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/`。
+- `evals/` 是维护者验证 Skill 的开发材料。执行实际多模态评估时只使用当前请求提供且已授权的样本与证据，不读取开发 Eval，也不声称本地 Eval 文件存在或缺失；用户明确要求编写或审查此 Skill 的 Eval 套件时，才读取匹配用例。
 
 ## 领域执行要点
 
-1. **模态覆盖矩阵：** image、audio、video、text 的单模态、组合、缺失、冲突与低质输入都要有样本；只测干净图文不算覆盖。
+1. **模态覆盖矩阵：** 先按请求界定任务与模态范围，再覆盖范围内的单模态、组合、缺失、冲突与低质输入；范围外模态明确列出，不推断其表现。只测干净图文不算图文任务的完整覆盖。
 2. **识别与定位：** OCR、ASR、检测框、时间戳和区域定位必须可核对；无法定位的转录或描述记为无依据。
 3. **跨模态一致性：** 文本描述与画面/声音一致，字幕与语音一致，图表数值与标注一致。
 4. **Grounding：** 每条断言能指回具体区域、时间戳、片段或标注；指向不到的断言按编造处理。
@@ -54,6 +54,8 @@ metadata:
 ## 核心约束
 
 - 不推断不可见或不可听信息；没有模态证据的断言必须标为无依据。
+- 判定只适用于已声明的任务与模态范围；明确列出范围外模态，不把单项结果外推到整个多模态系统。请求覆盖但缺证据的模态仍是评估缺口。
+- 实际多模态评估只使用当前请求提供且已授权的样本与证据；本地维护者 Eval 夹具不是用户模型或数据集的评估证据。
 - 不上传、不外发未授权样本，不保留可识别个人数据，不绕过人评授权。
 - 不编造样本、标注、指标或人评结果；不把自动指标当唯一结论。
 - 模糊或低质输入仍编造内容必须判 `FAIL`。

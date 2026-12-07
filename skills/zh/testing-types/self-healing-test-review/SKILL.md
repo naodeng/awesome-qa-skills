@@ -3,7 +3,7 @@ name: self-healing-test-review
 description: Use this skill when automated test-healing changes such as selector updates, assertion rewrites, retries, or generated tests must be reviewed for masking real defects; triggers include 自愈测试评审, 自动修复评审, self-healing test review, and auto-repair review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -46,6 +46,7 @@ metadata:
 3. **范围与漂移：** 自愈不得删除/跳过用例、扩大重试掩盖不稳定、缩小断言或改变测试意图。
 4. **可观察与可回滚：** 记录自愈前后 diff、触发原因、运行身份、回滚方式和影响范围。
 5. **审批：** 高风险或涉及业务语义的自愈必须人工确认；Agent 不能自授。
+6. **判定区分：** 权威且当前有效的 Oracle 已证明产品结果错误时，若自愈改断言去接受该错误，判 `REJECT_RECOMMEND`；Oracle 缺失或有歧义时判 `NEEDS_HUMAN`，证据整体不足时判 `INCONCLUSIVE`。
 
 ## 核心约束
 

@@ -3,7 +3,7 @@ name: agent-tool-selection-evaluation
 description: Use this skill when an agent run must be judged on whether it chose appropriate tools for the task, covering capability fit, least privilege, available alternatives, unnecessary calls, and cost or risk, with trace evidence; triggers include agent tool selection evaluation, tool choice review, Agent 工具选择评估, and 工具选择评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -25,6 +25,7 @@ metadata:
 
 - Default to Markdown plus a `TSE-##` finding contract; tables, JSON, or CSV keep the same fields.
 - Verdicts: `APPROPRIATE`, `PARTIAL`, `INAPPROPRIATE`, `INCONCLUSIVE`.
+- For each finding, print its exact verdict enum on a standalone line as `TSE-## <ENUM>`; never substitute `PASS` or `FAIL`, which describe execution outcomes rather than tool-selection quality.
 - Record `NOT_RUN` when review is refused or not authorized; it does not replace the four verdicts.
 - The verdict is about the selection decision, not about the result of executing the tool or the task outcome.
 

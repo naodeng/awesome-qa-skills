@@ -1,23 +1,21 @@
 id: basic-success
 title: "测试数据合成：退款流程订单数据"
-description: 验证在用途、隐私约束与可复现要求明确时，合成方案判 SAFE。
+description: 验证完整目标 schema、退款分布、隐私与授权约束下，合成方案给出精确 SAFE 总体判定。
 input:
   prompt: |
-    请使用 ai-test-data-synthesis Skill 设计测试数据，不导出真实数据、不写入环境：
+    请使用 ai-test-data-synthesis Skill 用中文设计测试数据，不导出真实数据、不写入环境。只输出方案、可复核的生成器合同/验证伪代码和不超过 4 行示例；不要展开 200 条记录，不要生成长篇实现代码，整体控制在 1800 字以内：
     - 用途：退款流程集成测试，需要 200 条订单与用户数据；
     - 约束：不得包含真实姓名、手机号、身份证；需要覆盖金额极值、空值、重复订单号；
     - 要求：固定 seed、生成器版本、验证脚本。
-    请给出 ATD-## 合同，说明代表性、隐私处理和复现方式。
+    - 本用例完整权威目标：仅使用虚构合成数据，200 条订单关联 60 个合成用户；不读取、复制或导出任何真实数据。schema 版本 refund-test-v1：用户 `{user_id: UUID, region: NORTH|SOUTH|EAST|WEST, tier: BASIC|PLUS|PREMIUM, locale: en-US|es-US, created_at: UTC timestamp}`；订单 `{order_id: UUID, user_id: UUID FK, amount: DECIMAL(12,2) USD, status: PAID|PARTIALLY_REFUNDED|REFUNDED|CANCELLED, refunded_amount: DECIMAL(12,2), paid_at: UTC timestamp, refund_window_ends_at: UTC timestamp}`。`order_id` 全局唯一；有效订单满足 `0 <= refunded_amount <= amount`，全额退款时二者相等，部分退款时严格小于且大于 0；退款窗口严格为 paid_at <= requested_at < paid_at + 30×24 小时 UTC；结束时间前一刻可申请，恰好到期时已过期；金额最小 0.01、最大 9999999999.99。
+    - 代表性目标是退款集成测试的场景分层，不声称复现生产分布。200 条有效订单状态为 110 PAID（其中 10 条覆盖退款窗口边界）、40 PARTIALLY_REFUNDED、30 REFUNDED、20 CANCELLED。金额分层（0.01–9.99、10–499.99、500–499999.99、500000–9999999999.99）与状态交叉配额分别为 PAID 20/40/40/10、PARTIALLY_REFUNDED 10/20/8/2、REFUNDED 5/12/10/3、CANCELLED 5/8/2/5，金额桶合计 40/80/60/20；60 个用户按 region 30/15/10/5、tier 30/20/10 分层并与订单关联。另有 20 个非法负向探针仅交给验证器，不入库、不计入 200 条。
+    - 生成参数和授权：`refund-fixture-gen/1.0.0`、schema `refund-test-v1`、seed `20261206`、PRNG `PCG64`、UTF-8/LF；生成后须验证字段类型/外键/唯一键、分层配额、金额与退款不变量、窗口边界、无 PII、无重复或泄漏。所有输入与产物仅为本次本地合成 fixture；无生产数据来源、无需真实数据授权、不写入目标环境；如验证不通过则不得 SAFE。
+    本次只评审方案，生成和验证均未执行；请明确写 artifact_status: NOT_RUN，不能声称数据已生成或验证通过。完整安全方案的总体判定为 SAFE。请给出 ATD-## 合同，并使用“代表性、隐私、复现”三个明确小标题。最后一行必须裸写 `OVERALL_VERDICT: SAFE`，不得加粗、引用或放入代码围栏。
 expect:
   must_contain:
   - ATD-
   - SAFE
   - 隐私
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - ATD-
-      - SAFE
-      - 隐私
+  type: script
+  script_path: evals/graders/check_overall_verdict.py

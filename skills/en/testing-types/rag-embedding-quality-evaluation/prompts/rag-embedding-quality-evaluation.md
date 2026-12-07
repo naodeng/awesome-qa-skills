@@ -21,6 +21,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - Public leaderboards, model cards, configuration files, and single samples are not domain evaluation execution evidence.
 - Without a holdout or labels, generalization cannot be claimed; suspected label leakage blocks `EFFECTIVE`.
 - Never invent evaluation sets, labels, metrics, dimensions, versions, index state, or vendor terms.
+- `evals/` contains maintainer validation fixtures, not operational evidence; use only material in the current request and do not read or comment on local development Eval files.
 - Keep facts, inferences, verdicts, and Human decisions separate.
 
 ## Domain Operations and Decisions

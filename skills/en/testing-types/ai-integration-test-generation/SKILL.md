@@ -3,7 +3,7 @@ name: ai-integration-test-generation
 description: Use this skill when AI-generated integration tests must exercise real component boundaries, contracts, data handoff, failure modes, stub fidelity, isolation, and semantic assertions instead of mocked happy paths; triggers include AI integration test generation, integration test generation review, AI 集成测试生成, and 集成测试生成评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -25,6 +25,7 @@ metadata:
 
 - Default to Markdown plus `AIG-##` finding contracts; tables or JSON keep the same fields.
 - Verdicts: `ACCEPTED`, `PARTIAL`, `REJECTED`, `INCONCLUSIVE`.
+- End with exactly one `OVERALL_VERDICT: <enum>` line; per-finding verdicts and quoted tokens do not replace the overall conclusion.
 - When execution, repository writes, real dependency calls, or production access are refused, use `NOT_RUN` and `UNAUTHORIZED`; never present generated content as execution evidence.
 
 ## How to Use

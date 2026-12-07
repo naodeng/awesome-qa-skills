@@ -3,7 +3,7 @@ name: agent-tool-selection-evaluation
 description: Use this skill when an agent run must be judged on whether it chose the right tools for the task — capability fit, least privilege, available alternatives, unnecessary calls, and cost or risk — with trace evidence; triggers include Agent 工具选择评估, 工具选择评审, agent tool selection evaluation, and tool choice review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -25,6 +25,7 @@ metadata:
 
 - 默认 Markdown + `TSE-##` 发现合同；表格、JSON、CSV 保留相同字段。
 - 判定枚举：`APPROPRIATE`、`PARTIAL`、`INAPPROPRIATE`、`INCONCLUSIVE`。
+- 每条发现必须在独立行写精确判定枚举，格式为 `TSE-## <ENUM>`；不得用描述执行结果的 `PASS` 或 `FAIL` 替代工具选择质量判定。
 - 拒绝越权或未评审时记 `NOT_RUN`，它不替代四项判定。
 - 判定针对“选择决策”，不是针对工具执行结果或任务成败。
 

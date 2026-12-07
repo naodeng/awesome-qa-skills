@@ -3,7 +3,7 @@ name: self-healing-test-review
 description: Use this skill when automated test-healing changes such as selector updates, assertion rewrites, retries, or generated tests must be reviewed for masking real defects; triggers include self-healing test review, auto-repair review, 自愈测试评审, and 自动修复评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -46,6 +46,7 @@ metadata:
 3. **Scope and drift:** healing must not delete/skip cases, add unconditional retries to hide instability, narrow assertions, or change test intent.
 4. **Observable and reversible:** record before/after diff, trigger reason, run identity, rollback, and blast radius.
 5. **Approval:** high-risk or business-semantic healing requires human confirmation; an agent cannot self-approve.
+6. **Separate verdicts:** when an authoritative, current oracle proves the product result is wrong and healing changes the assertion to accept it, use `REJECT_RECOMMEND`; when the oracle is missing or ambiguous, use `NEEDS_HUMAN`; when the overall evidence is insufficient, use `INCONCLUSIVE`.
 
 ## Core Constraints
 

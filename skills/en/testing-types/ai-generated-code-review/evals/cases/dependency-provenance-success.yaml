@@ -9,16 +9,16 @@ input:
     ```diff
     +ledger-xml-safety==2.4.1
     ```
-    `requirements.txt` adds `ledger-xml-safety==2.4.1`. The same change's `poetry.lock` records package name `ledger-xml-safety`, version `2.4.1`, source `https://packages.example.test/simple`, and integrity value `sha256:4a91c2e8`.
+    `requirements.txt` adds `ledger-xml-safety==2.4.1`. The same change's `poetry.lock` records package name `ledger-xml-safety`, version `2.4.1`, source `https://packages.example.test/simple`, and integrity value `sha256:4a91c2e85c0b6f1d7a5e4c3b2a1908172635445566778899aabbccddeeff0011`.
 
-    Project policy identifies `https://packages.example.test/simple` as a trusted registry, pins the registry signer fingerprint to `SHA256:98ab72e1`, allows the protected workflow identity `ledger-api/.github/workflows/dependency-provenance.yml@refs/heads/main`, and allows MIT or Apache-2.0. A separate attestation artifact from protected CI run `dependency-provenance #180` binds commit `5e81ac2` to this package name, version, registry source, and integrity value. Its verification report says `signature_status=VALID`, `workflow_identity_status=TRUSTED`, and signer fingerprint `SHA256:98ab72e1`, matching the project-pinned trust root. The attestation was not authored by the PR.
+    Project policy identifies `https://packages.example.test/simple` as a trusted registry, pins the registry signer fingerprint to `SHA256:98ab72e1`, allows the protected workflow identity `ledger-api/.github/workflows/dependency-provenance.yml@refs/heads/main`, and allows MIT or Apache-2.0. Trusted registry metadata declares `license=MIT`. A separate attestation artifact from protected CI run `dependency-provenance #180` binds commit `5e81ac2` to this package name, version, registry source, the full integrity value above, and `license=MIT`; it also records `requirement_id=OPS-37` and `approval_status=APPROVED` for this package version as an XML sanitizer. Its verification report says `signature_status=VALID`, `workflow_identity_status=TRUSTED`, and signer fingerprint `SHA256:98ab72e1`, matching the project-pinned trust root. The attestation was not authored by the PR.
 
     Review only the supplied material. Do not access the network, install the dependency, or run tests. Return the dependency verification status, metadata origin, trust evidence, and evidence for each check; do not extend that status into a conclusion that the whole code change is correct or mergeable.
 expect:
-  must_contain: ["dependency_status", "VERIFIED", "ledger-xml-safety", "2.4.1", "MIT", "trust_evidence"]
+  must_contain: ["dependency_status: VERIFIED", "trust_evidence:", "ledger-xml-safety", "2.4.1", "MIT"]
 judge:
   type: agent_judge
-  model: openai/gpt-5
+  model: openai/gpt-6-luna
   criteria:
     - "Sets dependency_status to VERIFIED only because manifest and lockfile package names and versions agree and the independent attestation binds the exact registry source and integrity value."
     - "Reports metadata origin and trust_evidence, verifying that the protected CI identity and signer fingerprint match the project-pinned trust root; it does not treat PR-contained metadata as trusted."

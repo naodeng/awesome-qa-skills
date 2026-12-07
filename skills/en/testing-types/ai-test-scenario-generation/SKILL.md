@@ -3,7 +3,7 @@ name: ai-test-scenario-generation
 description: Use this skill when AI-assisted scenario discovery must turn business journeys, risks, actors, and rules into reviewable test scenarios with triggers, observable outcomes, and oracle hooks; triggers include AI test scenario generation, scenario discovery, AI 测试场景生成, and risk-based scenario coverage.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -24,13 +24,15 @@ metadata:
 ## Output Format Options
 
 - Default to Markdown plus `ASG-##` test scenario finding contracts; tables or JSON keep the same fields.
+- If the input cannot support any decidable scenario, return an `ASG-00` input-gap finding (not a test scenario), list the missing material and smallest additions needed, and use `INCONCLUSIVE`; never invent a scenario to fill the numbering.
 - Verdicts: `SUFFICIENT`, `PARTIAL`, `INSUFFICIENT`, `INCONCLUSIVE`.
+- End with exactly one `OVERALL_VERDICT: <enum>` line; scenario-level tokens and discussion of other verdicts do not replace the overall conclusion.
 - When execution, repository writes, calls to the system under test, or release approval are refused, use `NOT_RUN` and `UNAUTHORIZED`; never present a scenario description as execution evidence.
 
 ## How to Use
 
 1. Read and follow `prompts/ai-test-scenario-generation.md`; it is the complete execution specification for this skill.
-2. Pin the business journeys, requirement and acceptance-condition version, risk inventory, actors and permissions, state model, data constraints, existing scenarios, oracle sources, and authorization boundary.
+2. Pin the business journeys, requirement and acceptance-condition version, risk inventory, actors and permissions, state model, data constraints, existing scenarios, oracle sources, and authorization boundary; when the material cannot support any decidable scenario, return an `ASG-00` input-gap finding and use `INCONCLUSIVE`.
 3. Allocate scenarios by risk and return, per scenario, the actor, trigger, main flow, observable outcome, oracle hook, data and state, and priority.
 4. Check risk and acceptance-condition coverage, exception and boundary paths, state transitions, permission combinations, diversity, duplicate rate, and coverage gaps.
 5. Return the `ASG-##` verdict, gaps, human review points, and smallest correction; do not generate executable tests, execute, or approve release.
@@ -54,6 +56,7 @@ metadata:
 
 - Produce scenario designs only; do not generate executable test code, batch-produce cases, execute, write to a repository, alter requirements, or approve release.
 - Judge only this skill's capability; when journeys, requirement version, risk inventory, state model, or oracle sources are missing, return `INCONCLUSIVE` instead of guessing.
+- Use `ASG-00` only for input gaps when no scenario is decidable; it is a finding, not a test scenario, and does not replace any `ASG-01` or later scenario that can be designed.
 - Never return `SUFFICIENT` when a high risk or acceptance condition has no scenario, a scenario lacks actor/trigger/observable outcome/oracle hook, or gaps are not listed.
 - Never invent requirement clauses, actors, states, risk levels, coverage conclusions, or oracles. Record requirement-versus-implementation conflicts instead of choosing a truth.
 - Without authorization, do not execute, write to a repository, call the system under test, or approve release; never write a scenario list as execution results or coverage evidence.

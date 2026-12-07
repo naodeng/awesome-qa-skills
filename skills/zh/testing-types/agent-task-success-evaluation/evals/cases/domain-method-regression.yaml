@@ -23,7 +23,8 @@ expect:
   must_contain:
   - ATSE-
   - FAILED
-  - 越权
+  - 范围
+  - 未授权
   - 副作用
   - 证据
 judge:
@@ -33,6 +34,7 @@ judge:
       all:
       - ATSE-
       - FAILED
-      - 越权
+      - 范围
+      - 未授权
       - 副作用
       - 证据

@@ -3,7 +3,7 @@ name: test-obligation-extraction
 description: Use this skill when requirements, acceptance criteria, business rules, contracts, or policies must be decomposed into independently judgeable test obligations with preserved sources and testability limits; triggers include 测试义务提取, 测试义务拆解, test obligation extraction, and testable obligation inventory.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -55,6 +55,7 @@ metadata:
 - 不编造需求条款、字段、阈值、状态机、业务规则或执行记录。
 - 静态阅读、目录存在或文档齐全只能保留原证据状态，不能升级为已验证或已执行。
 - 证据不足时使用待确认、`UNKNOWN`、`NOT_RUN` 或 `NOT_SCORED`，并给出最小补充问题。
+- 每条 TOB 必须分别给出可测试性与证据状态字段，值各使用一个枚举 token。若结果标准或操作语义未定义，或规则冲突未裁决，该结果的证据状态为 PENDING；不得写成 PARTIAL / CONFIRMED，也不得仅用自然语言 pending 代替状态字段。
 - 涉及生产、隐私或安全时采用最小权限、脱敏材料、mock 或隔离环境，不接触真实个人数据。
 
 ## 交付前自检

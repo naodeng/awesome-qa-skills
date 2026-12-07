@@ -3,7 +3,7 @@ name: rag-reranking-evaluation
 description: Use this skill when a RAG reranking stage must be judged for top-k quality, order effects, latency, cross-encoder fit, and metric correctness against a fixed candidate set and baseline; triggers include RAG reranking evaluation, reranker quality review, RAG 重排评估, and 重排器评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -38,7 +38,7 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/rag-reranking-evaluation.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
+- `evals/` contains maintainer validation fixtures. For an operational reranking review, use only evidence supplied in the current request; do not read development Evals or claim local Eval files are present or missing. Read matching cases only when the user explicitly asks to author or review this Skill's Eval suite.
 
 ## Domain Execution Essentials
 
@@ -53,6 +53,7 @@ metadata:
 ## Core Constraints
 
 - Assess and recommend only; do not rerun ranking jobs, modify indexes, deploy or switch models, or approve release.
+- Use only evidence supplied in the current request; local development Eval fixtures are not operational reranking evidence.
 - When unauthorized or asked for production actions, output `NOT_RUN` and `UNAUTHORIZED` while keeping the `RRE-##` contract.
 - Every conclusion needs a baseline, candidate snapshot, label version, metric definition, and evidence source.
 - Never invent metrics, latency, slices, model behavior, or production traffic data; keep facts, inferences, verdicts, and Human decisions separate.

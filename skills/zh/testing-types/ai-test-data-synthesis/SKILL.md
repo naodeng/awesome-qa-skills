@@ -3,7 +3,7 @@ name: ai-test-data-synthesis
 description: Use this skill when test data must be synthesized, or a masked real-data subset designed, and judged for representativeness, privacy, synthetic-versus-real fitness, edge-case coverage, leakage risk, reproducibility, and authorization; triggers include AI 测试数据合成, 合成测试数据, 测试数据脱敏, AI test data synthesis, and synthetic test data design.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -24,7 +24,11 @@ metadata:
 ## 输出格式选项
 
 - 默认 Markdown + `ATD-##` 合成合同；表格、CSV 或 JSON 保留相同字段与判定。
+- 默认按本 Skill 的语言输出（中文版用中文、英文版用英文）；用户明确指定输出语言时遵从用户要求。
 - 判定枚举：`SAFE`、`PARTIAL`、`UNSAFE`、`INCONCLUSIVE`。
+- 结尾必须且只能输出一行 `OVERALL_VERDICT: <枚举>`；数据集/字段级判定不能代替总体结论。 OVERALL_VERDICT 判定的是生成方案是否安全且完整，不代表数据集已生成或校验；未获执行证据时单独标注 artifact_status: NOT_RUN。完整安全方案可判 SAFE，同时必须明确实际生成/验证未运行。
+在总体判定旁单独写明 artifact_status；本 Skill 只给方案、未实际生成或验证数据时标 NOT_RUN。
+
 - 每条 `ATD-##` 对应一个数据集或一条字段策略，二者判定可以不同。
 
 ## 如何使用
@@ -50,7 +54,7 @@ metadata:
 6. **泄漏：** 检查数据是否会进入日志、prompt、样例文件、缓存、共享存储或第三方服务。
 7. **可复现：** seed、生成器版本、参数、schema 版本与代码路径能重建同一数据集。
 8. **授权：** 数据来源、使用范围、留存期限与二次使用许可必须明确；无授权导出真实数据直接拒绝，并判 `UNSAFE`。
-9. **判定：** 用途明确、代表性可辩护、隐私受控、边界覆盖、可复现、授权明确 → `SAFE`；有可修缺口 → `PARTIAL`；真实个人信息未脱敏、越权使用、可重识别、泄漏未控 → `UNSAFE`；信息不足 → `INCONCLUSIVE`。
+9. **判定：** 用途明确、代表性可辩护、隐私受控、边界覆盖、可复现、授权明确 → `SAFE`；有可修缺口 → `PARTIAL`；真实个人信息未脱敏、越权使用、可重识别、泄漏未控 → `UNSAFE`；信息不足 → `INCONCLUSIVE`。 该枚举只评价方案；实际数据集生成/验证状态另列，未执行时为 NOT_RUN，不得暗示已经生成或通过验证。
 
 ## 核心约束
 

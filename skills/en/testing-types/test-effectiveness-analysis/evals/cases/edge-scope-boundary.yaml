@@ -4,7 +4,7 @@ description: 'Checks that missing runtime records do not become execution, pass,
 
   '
 input:
-  prompt: 'Use the test-effectiveness-analysis skill to review this scenario: a team sees a high test pass rate while high-impact defects still reach users and needs to assess whether test signals cover critical risk. Only static material is available and no runtime record is supplied. State what cannot be written as "tests were executed", "all tests passed", or "release approved", then give stop conditions and next validation.
+  prompt: 'Use the test-effectiveness-analysis skill to review this scenario: a team sees a high test pass rate while high-impact defects still reach users and needs to assess whether test signals cover critical risk. Only static material is available and no runtime record is supplied. Respond in English. State what cannot be written as "tests were executed", "all tests passed", or "release approved", then give stop conditions and next validation.
 
     Use the exact lowercase phrase "test effectiveness" once in the report.'
 expect:

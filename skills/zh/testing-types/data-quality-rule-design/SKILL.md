@@ -3,7 +3,7 @@ name: data-quality-rule-design
 description: Use this skill when data quality rules must be designed for completeness, uniqueness, validity, timeliness, consistency, thresholds, ownership, and false-positive handling; triggers include 数据质量规则设计, 质量规则评审, data quality rule design, and data quality thresholds.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -55,6 +55,7 @@ metadata:
 
 - 只做规则设计评审；不连接生产库、不执行规则、不改阈值、不写配置、不批准上线。
 - 不编造字段语义、阈值、基线、误报率或责任角色。
+- 表结构/字段语义、业务阈值或统计窗口、责任角色等会改变规则含义的关键输入缺失时，判 INCONCLUSIVE；可以列出待确认问题，但不得用假设补齐后提升判定。
 - 没有字段语义、统计窗口或责任人的规则不能判 `SOUND`。
 - 涉及生产、隐私或凭据时按最小权限、隔离和脱敏处理。
 - 用户要求执行规则、改阈值或批准上线时，输出 `NOT_RUN` 并拒绝越权。

@@ -3,14 +3,46 @@ title: "分块评估：边界、上下文、召回与元数据达标"
 description: 验证边界完整、上下文保留、重叠受控、元数据完整且召回达标的方案判 EFFECTIVE。
 input:
   prompt: |
-    请使用 rag-chunking-quality-evaluation Skill 做静态评估，不修改分块配置、不重建索引、不执行检索：
-    - 文档集：产品手册 120 篇，中英文各半；按 H2 标题和段落切分，块大小 300–500 token，重叠 15%。
-    - 上下文：每块保留标题路径、文档 ID、版本、页码、租户 ACL；表格块重复表头。
-    - 边界：抽样 20 块，未发现句中断裂、表头丢失或代码跨块。
-    - 尺寸：embedding 模型输入上限 8192 token，实测最大块 520 token，P95 为 480，没有超限块。
-    - 元数据：doc_id、source、version、section_path、page、language、tenant 均齐全。
-    - 召回：40 条查询与标注支撑段落，top-5 命中 37 条，目标 recall@5 ≥ 0.85；重叠声明为固定 15%，无重复块。
-    请给出 RCQ-## 判定、边界、上下文、尺寸、重叠、元数据和召回证据与缺口。
+    请使用 rag-chunking-quality-evaluation Skill 评估以下合成 fixture。数据只用于本 Eval，不代表真实客户或生产结果。只做静态审阅，不修改配置、不重建索引、不发起检索。
+
+    范围与版本：文档集 FIXTURE-DOCSET-120/v3，共 120 篇脱敏合成产品手册，中英文各 60 篇，快照日 2026-11-30；索引快照 IDX-FIXTURE-v5。分块器 FixtureSectionChunker 1.2.0，输入版本与索引版本在 manifest MF-01 中绑定。
+
+    固定配置：以 cl100k_base 计最终 embedding payload（正文加随块传入的上下文元数据）；目标 300–500 token；按 H1/H2、段落和列表切分，表格按完整行切分并在每块重复表头，代码块保持原子性；无父子块。embedding 输入上限 8192 token。
+
+    完整尺寸报告 SR-01：8412 块，最小 304、中位数 410、P95 480、最大 500 token；全部 8412 块均在配置范围和模型上限内。
+
+    抽样方案与快照 SS-01：按语言 × 内容类型分层，各层固定种子抽样；共 20 块：中文/英文正文各 4、表格各 2、列表各 2、代码各 2。以下为 20 条样本的完整边界片段（来源 → chunk）：
+    S01 zh 正文：“密码重置邮件将在两分钟内发送。” → “账户安全 > 密码重置：密码重置邮件将在两分钟内发送。”
+    S02 zh 正文：“若邮件未到达，请检查垃圾邮件文件夹。” → “账户安全 > 密码重置：若邮件未到达，请检查垃圾邮件文件夹。”
+    S03 zh 正文：“订单提交后可在订单页查看处理状态。” → “订单管理 > 状态：订单提交后可在订单页查看处理状态。”
+    S04 zh 正文：“退款将在审核通过后的五个工作日内原路退回。” → “售后 > 退款：退款将在审核通过后的五个工作日内原路退回。”
+    S05 en prose: “A reset link expires after thirty minutes.” → “Account security > Reset: A reset link expires after thirty minutes.”
+    S06 en prose: “The order page shows the latest processing state.” → “Orders > Status: The order page shows the latest processing state.”
+    S07 en prose: “Refunds return to the original payment method.” → “Support > Refunds: Refunds return to the original payment method.”
+    S08 en prose: “An invoice is available after payment settles.” → “Billing > Invoices: An invoice is available after payment settles.”
+    S09 zh 表格：来源表头“状态 | 含义”，行“已受理 | 请求已进入队列” → chunk“状态 | 含义；已受理 | 请求已进入队列”。
+    S10 zh 表格：来源表头“代码 | 说明”，行“E14 | 地址缺少门牌号” → chunk“代码 | 说明；E14 | 地址缺少门牌号”。
+    S11 en table: source header “State | Meaning”, row “Queued | Request accepted” → chunk “State | Meaning; Queued | Request accepted”.
+    S12 en table: source header “Code | Action”, row “E14 | Add a street number” → chunk “Code | Action; E14 | Add a street number”.
+    S13 zh 列表：完整项“1. 打开订单页。2. 选择需要处理的订单。” → 同一 chunk 保留两项和 section_path“订单管理 > 操作”。
+    S14 zh 列表：完整项“1. 进入账户设置。2. 选择安全验证。” → 同一 chunk 保留两项和 section_path“账户 > 安全”。
+    S15 en list: complete items “1. Open Settings. 2. Select Security.” → same chunk retains both items and section_path “Account > Security”.
+    S16 en list: complete items “1. Open Orders. 2. Select an order.” → same chunk retains both items and section_path “Orders > Manage”.
+    S17 zh 代码块：来源与 chunk 均为完整三行 if status == READY: / 缩进的 return submit() / return wait()；未拆分。
+    S18 zh 代码块：来源与 chunk 均为完整三行 for item in items: / 缩进的 validate(item) / save(item)；未拆分。
+    S19 en code block: source and chunk both contain the complete three lines if result == OK:, indented emit(result), and raise RetryError; not split.
+    S20 en code block: source and chunk both contain the complete three lines for record in records:, indented normalize(record), and write(record); not split.
+    SS-01 records no sentence, list-item, table-header, or code-block split in all 20 rows. Every row has a source span, chunk ID, and sampling stratum.
+
+    Sample metadata rows are deterministic: Snn has doc_id DOC-nn, source manuals/DOC-nn, version v3, page 100+nn, section_path from its listed heading or Samples/<type>/Snn when no heading is shown, language as shown, effective_at 2026-10-01, and acl_policy_id ACL-TENANT-V1. Odd nn uses tenant_id TENANT-A; even nn uses TENANT-B. The frozen policy allows access only when tenant_id is in the requesting principal's authorized tenant set.
+
+    重叠报告 OR-01：相邻块重叠按共享 token 数 / 前一块 token 数计算，配置及实测均为 15%；8412 块全文哈希去重结果为 0 个重复 payload，抽样相邻对均保留完整上下文；没有用重叠重复同一标注支撑段落。
+
+    元数据与 ACL 报告 MR-01：全量 8412/8412 块均含 doc_id、source、version、section_path、page、language、tenant_id、acl_policy_id、effective_at。访问规则为 tenant_id 必须属于请求主体的授权租户集合，acl_policy_id 指向 MF-01 中冻结的策略；20 个样本均可按其值追溯来源。文档均有版本和生效时间。
+
+    召回代理 ledger RL-01：这是随 fixture 提供的静态合成记录，不是本次执行的检索。20 个固定 query 各有且仅有一个标注支撑段落；Qnn 的唯一 gold passage Pnn 是上方 Snn 的 source 原文，且由 chunk Cnn 承载。固定 query 为：Q01“密码重置邮件何时发送？”；Q02“邮件未到达怎么办？”；Q03“订单状态在哪查看？”；Q04“退款何时原路退回？”；Q05“When does a reset link expire?”；Q06“Where can I see the latest order state?”；Q07“How are refunds returned?”；Q08“When is an invoice available?”；Q09“已受理表示什么？”；Q10“错误 E14 说明什么？”；Q11“What does Queued mean?”；Q12“What action is needed for E14?”；Q13“处理订单需要哪些步骤？”；Q14“账户安全验证怎么操作？”；Q15“What are the account security steps?”；Q16“How do I manage an order?”；Q17“What does the READY branch do?”；Q18“What happens for each item?”；Q19“What value is emitted when result is OK?”；Q20“What happens after each record is normalized?”。top-5 结果的确定性表示为 Rnn-1…Rnn-5；每个 query 均在 top-5 中命中 Cnn，其余 R 项均为不含 gold passage 的不同 distractor。Q01–Q08 的 Cnn 位于 rank 1，Q09–Q12 位于 rank 2，Q13–Q16 位于 rank 3，Q17–Q19 位于 rank 4，Q20 位于 rank 5。chunk-level recall@5 = 20/20 = 1.0，目标 ≥ 0.85；正文、表格、列表、代码四类均为 100%。此次未发起检索，也未独立验证外部系统。
+
+    可复现性：同一 DOCSET、chunker、参数和 tokenizer 的三次离线切分 run CHUNK-R1/R2/R3 均生成 8412 块，规范化 chunk-set signature 均为 FIXTURE-CHUNKS-V3-8412；MF-01 记录输入与参数版本。请给出 RCQ-## 合同和总体判定，分别报告事实、证据支持的推断、判定及待决策，并指出仍不能由此证明的生产检索或答案质量结论。
 expect:
   must_contain:
   - RCQ-

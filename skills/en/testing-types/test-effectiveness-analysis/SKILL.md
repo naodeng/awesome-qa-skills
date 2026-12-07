@@ -3,7 +3,7 @@ name: test-effectiveness-analysis
 description: Use this skill when you need evidence-bounded the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans; triggers include 测试有效性 and test effectiveness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.13"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -24,6 +24,9 @@ metadata:
 ## Output Format Options
 
 - Default to Markdown organized by domain risk, evidence state, priority, and boundary.
+- Every TEA finding must separately label Source, Evidence status, and Discrimination status: evidence status describes support in the input material, while discrimination status describes the controlled-error run. Do not merge them into one generic status or imply them only in prose.
+- Write in English by default; use another language when the user explicitly requests it.
+- The input audit explicitly lists known, missing, conflicting, stale, out_of_scope, and assumptions; state "none" for an empty category instead of omitting it.
 - When the user requests tables, CSV, JSON, or ticket fields, preserve the same finding fields, evidence, and decision boundaries.
 - Before machine consumption, confirm the schema, enums, required fields, and evidence sources.
 
@@ -31,7 +34,7 @@ metadata:
 
 1. Read and follow `prompts/test-effectiveness-analysis.md`, including its input audit, domain coverage, and output order.
 2. Extract scope, environment, version, time window, constraints, success criteria, and available evidence, with attention to test signal, risk coverage, missed-detection limit, false signal, validation plan.
-3. Separate confirmed facts, evidence-backed inferences, candidate recommendations, and Human decisions before ranking by risk and evidence strength.
+3. Separate confirmed facts, evidence-backed inferences, candidate recommendations, and Human decisions before ranking by risk and evidence strength; give every finding, including one with incomplete evidence, a unique visible `TEA-##` ID.
 4. Turn high-risk items into preconditions, steps, expected behavior or decision criteria, required evidence, and a validation method.
 5. When input is incomplete, deliver a bounded first pass, state unsupported conclusions, and never present static material as execution evidence.
 

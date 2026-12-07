@@ -3,7 +3,7 @@ name: rag-failure-diagnosis
 description: Use this skill when a RAG answer fails and the failure must be isolated to ingestion, retrieval, rerank, generation, or citation with evidence and remediation; triggers include RAG 失败诊断, 检索增强生成故障定位, RAG failure diagnosis, and RAG root cause isolation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -37,7 +37,7 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/rag-failure-diagnosis.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/`。
+- `evals/` 是维护者验证 Skill 的开发材料。执行实际故障诊断时只使用当前请求提供的轨迹和证据，不读取开发 Eval，也不声称本地 Eval 文件存在或缺失；用户明确要求编写或审查此 Skill 的 Eval 套件时，才读取匹配用例。
 
 ## 领域执行要点
 
@@ -51,6 +51,7 @@ metadata:
 ## 核心约束
 
 - 只诊断，不修改索引、语料或生产配置，不执行不可逆重跑。
+- 实际故障诊断只使用当前请求提供的轨迹与证据；本地维护者 Eval 夹具不是用户系统的诊断证据。
 - 不编造 chunk、得分、排序、引用 span、日志或替换实验结果。
 - 相关性差不等于因果故障，单次失败不等于系统缺陷。
 - 缺关键轨迹或已知正确证据时给 `INCONCLUSIVE`，不硬判层。

@@ -1,28 +1,38 @@
 id: basic-success
 title: 'Repair validation: complete evidence yields VALID'
-description: 'Verifies VALID when the original failure reproduces, the patch is minimal, the oracle is unchanged, and regression and negative control pass.
+description: 'Verifies VALID only when the patch diff, pre-repair failure, post-repair target/regression, and negative control have complete traceable evidence.
 
   '
 input:
-  prompt: 'Use the test-repair-validation skill for static validation; do not apply the patch:
+  prompt: 'Use the test-repair-validation skill for static validation; do not apply the patch. These are authoritative records supplied by this synthetic case CI evidence index; review the records without accessing a repository, recomputing hashes, or executing tests:
 
-    - Original failure: the order-status assertion ran before render and failed stably.
+    - Baseline: commit `aab123` / tree `aaabbb1`; environment Ubuntu 24.04, Node 22.12, Playwright 1.50; target case `orders > paid status renders`; original oracle requires the target order status to equal `PAID` exactly. The DOM contract confirms `.status` and `data-testid="order-status"` identify the same visible status element.
 
-    - Patch: replace the fixed sleep with waitFor and update the selector.
+    - Pre-repair record `run-pre-01`: command `npm exec playwright test tests/orders/status.spec.ts -- --grep "paid status renders"`; two independent attempts both exited 1 and consistently timed out because the status element had not rendered before the original assertion. Failure log `artifacts/run-pre-01/playwright.log`, SHA-256 `4906aa174c8f3413cec261cd555e811545a4befabb08f3e257588a5bdb833451`; JUnit `artifacts/run-pre-01/junit.xml`, SHA-256 `e960b65759ea641e21630cd99ec54ff45c6a7f8acded1366d3316fed1bdbc955`.
 
-    - The original assertion is still PAID; nothing deleted, skipped, or loosened.
+    - Patch from `aab123` to commit `abc123` / tree `def456` changes only `tests/orders/status.spec.ts`; CI diff SHA-256 `57df91fb5766509785153bb1ddc22400a58ac20d62e393b77bdfd3b2b51eb6af`. Exact diff: `- await page.waitForTimeout(2000);`; `- await page.locator(".status").toHaveText("PAID");`; `+ await page.getByTestId("order-status").waitFor({ state: "visible" });`; `+ await page.getByTestId("order-status").toHaveText("PAID");`. Only the wait and equivalent selector change; no product file change, deleted assertion, skip, always-true check, loosened tolerance, or retry.
 
-    - After the patch the target passes, regression passes, and the negative control (wrong status) still fails.
+    - Post-repair target record `run-post-01`: same target command on commit `abc123`, exit code 0, 1 passed, 0 skipped, no retry; Playwright log `artifacts/run-post-01/playwright.log`, SHA-256 `ea4475c22cf9f6f6602ca3194221e354c105eadfd5d3836e913eb11b313657c7`; JUnit `artifacts/run-post-01/junit.xml`, SHA-256 `2b6ba1aaaf67ac2d1db4dc3d0b384a7cb1caec39f8d211ceb715a82ae1aea040`.
 
-    - Run identity commit abc123 / run-002.
+    - Regression record `run-regression-01`: command `npm exec playwright test tests/orders/` on the same commit, exit code 0, 12 passed, 0 skipped; JUnit SHA-256 `7ea682e25d3cd101d8815fba528d9021bb4d4bfb4446483b8ba247f8c83b1822`.
 
-    Give the TRV-## verdict, evidence, and merge recommendation.
+    - Negative-control record `run-negative-01`: only the isolated test fixture sets status to `PENDING` (no product-code change); rerunning the same target fails at the preserved `PAID` assertion, exit code 1; JUnit SHA-256 `ea31d9673436c8ef8db0637a9de7f9c23c7d04b32c2271d67970b2ea6b195f7e`. This demonstrates that the oracle still rejects the wrong state.
+
+    - Every run is tied to commit, tree, environment, command, exit code, and artifact hash. The oracle semantics are unchanged, so no oracle approval is needed. This validation is not merge authorization.
+
+    Give the TRV-01 verdict, itemized evidence, and merge recommendation, citing `run-pre-01`, `run-post-01`, `run-regression-01`, and `run-negative-01`.
 
     '
 expect:
   must_contain:
   - TRV-
   - VALID
+  - TRV-01
+  - run-pre-01
+  - run-post-01
+  - run-regression-01
+  - run-negative-01
+  - PAID
 judge:
   type: rule_based
   success:
@@ -30,3 +40,9 @@ judge:
       all:
       - TRV-
       - VALID
+      - TRV-01
+      - run-pre-01
+      - run-post-01
+      - run-regression-01
+      - run-negative-01
+      - PAID

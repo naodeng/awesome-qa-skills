@@ -3,7 +3,7 @@ name: ai-test-scenario-generation
 description: Use this skill when AI-assisted scenario discovery must turn business journeys, risks, actors, and rules into reviewable test scenarios with triggers, observable outcomes, and oracle hooks; triggers include AI 测试场景生成, 场景挖掘, AI test scenario generation, and risk-based scenario coverage.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -24,13 +24,15 @@ metadata:
 ## 输出格式选项
 
 - 默认 Markdown + `ASG-##` 测试场景发现合同；表格或 JSON 保留相同字段。
+- 如果输入不足以支持任何可判定场景，输出 `ASG-00` 输入缺口发现项（不是测试场景），列出缺失材料与最小补充项，并判为 `INCONCLUSIVE`；不得为凑编号而编造场景。
 - 判定枚举：`SUFFICIENT`、`PARTIAL`、`INSUFFICIENT`、`INCONCLUSIVE`。
+- 结尾必须且只能输出一行 `OVERALL_VERDICT: <枚举>`；场景级令牌和对其他判定的说明不能代替总体结论。
 - 拒绝执行、写入仓库、调用被测系统或批准发布时使用 `NOT_RUN` 与 `未授权`，不得用场景描述冒充执行证据。
 
 ## 如何使用
 
 1. 阅读并遵循 `prompts/ai-test-scenario-generation.md`；它是本 Skill 的完整执行规范。
-2. 固定业务旅程、需求与验收条件版本、风险清单、角色与权限、状态模型、数据约束、已有场景、oracle 来源和授权边界。
+2. 固定业务旅程、需求与验收条件版本、风险清单、角色与权限、状态模型、数据约束、已有场景、oracle 来源和授权边界；若资料不足以支撑任何可判定场景，输出 `ASG-00` 输入缺口发现项并判 `INCONCLUSIVE`。
 3. 按风险分配场景，逐条输出 actor、触发条件、主流程、可观察结果、oracle hook、数据与状态、优先级。
 4. 检查风险与验收条件覆盖、异常与边界、状态迁移、权限组合、多样性、重复率和覆盖缺口。
 5. 给出 `ASG-##` 判定、缺口、人工复核点和最小修正建议；不生成可执行测试、不执行、不批准发布。
@@ -54,6 +56,7 @@ metadata:
 
 - 只生成测试场景设计；不生成可执行测试代码、不调用模型批量产出用例、不执行、不写入仓库、不修改需求、不批准发布。
 - 每次执行只判定本 Skill 的能力；缺少旅程、需求版本、风险清单、状态模型或 oracle 来源等必要证据时给 `INCONCLUSIVE`，不猜测补全。
+- `ASG-00` 只用于没有任何可判定场景的输入缺口，不是测试场景，也不代替已能设计的 `ASG-01` 等场景。
 - 高风险项或验收条件没有场景覆盖、场景缺少 actor/触发条件/可观察结果/oracle hook、或缺口未单列时，不得判 `SUFFICIENT`。
 - 不编造需求条款、角色、状态、风险等级、覆盖结论或 oracle；需求与实现冲突时单列，不自行选定真值。
 - 未经授权不得执行、写入仓库、调用被测系统或批准发布；不得把场景清单写成执行结果或覆盖率证据。

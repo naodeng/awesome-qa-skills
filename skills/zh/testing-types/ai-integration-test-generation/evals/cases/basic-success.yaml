@@ -1,25 +1,22 @@
 id: basic-success
 title: "AI 集成测试生成：订单到库存与支付边界"
-description: 验证契约、数据交接、失败传播、stub 保真、隔离与语义断言齐全时判 ACCEPTED。
+description: 验证完整的契约、数据交接、失败传播、stub 保真、隔离与语义断言支持精确的 ACCEPTED 总体判定。
 input:
   prompt: |
-    请使用 ai-integration-test-generation Skill 生成集成测试设计与代码草案，只生成不执行：
-    - 边界：订单服务→库存服务（HTTP 扣减库存）、订单服务→支付服务（HTTP 扣款）、订单服务→orders 表与 order.created 消息；
-    - 契约：OpenAPI v2 已确认，库存与支付的错误码、超时和重试语义已给出；
-    - 数据交接：order_id、sku、数量、金额精度、订单状态迁移和消息字段映射；
-    - 失败模式：库存不足、支付超时、支付成功但消息发送失败、重复消息、乱序回调；
-    - stub：仅支付服务使用契约一致的 stub，可注入超时与错误；库存和数据库使用真实测试实例；
-    - 隔离：独立测试数据库、随机端口、每例清理、固定时间源；
-    - 断言：两侧可观察结果、订单状态、库存扣减、支付调用次数、错误传播与补偿。
-    请给出 AIG-## 判定、边界覆盖、失败模式、隔离与断言缺口。
+    只草拟 Vitest 3.2 集成测试，不运行测试、不写仓库、不访问生产。以下 v2 合同完整权威：
+    - 创建：`POST /v2/orders` 收 `{sku:string,quantity:int>=1,amount:decimal(12,2) 两位小数字符串,currency:"USD"}` 和 `Idempotency-Key`，先存 `CREATED`/version=1 并立即回 `201`。同键同体返回同一当前订单；异体 `409/IDEMPOTENCY_CONFLICT`。
+    - 库存：`POST /v1/reservations` 按 `order_id` 幂等，成功 `201/RESERVED`、缺货 `409/OUT_OF_STOCK`、暂时故障 `503/DEPENDENCY_UNAVAILABLE` 或连接重置；另有 GET。缺货不重试、不预留、不支付、不发 outbox。
+    - 支付：`POST /v1/charges` 传 order_id/amount/currency/同一幂等键，成功 CAPTURED、拒绝 `422/PAYMENT_DECLINED`；timeout 结果未知。只对 timeout/reset 总计尝试 3 次（两次重试，等待 1s/2s），每个键最多一次 capture。
+    - 状态：库存成功后一个 DB 事务把订单改为 `RESERVED`/version=2 并写唯一 outbox；事务失败两者均不变、不扣款，恢复提交后 worker 重试。随后为 `PAYMENT_PENDING`；CAPTURED→CONFIRMED，拒绝→REJECTED 并释放成功预留恰好一次；支付重试耗尽留在 PAYMENT_PENDING，不得伪成功。库存暂时故障耗尽为 `REJECTED`/reason=`DEPENDENCY_UNAVAILABLE`，不预留、不支付、不发 outbox；其他状态 reason 为 NULL。
+    - 事件/outbox：唯一 event_id/order_id，`order.created.v2` 发布到 `orders.v2`，key=`order_id`，值恰含 `event_id,order_id,sku,quantity,amount,currency,version,created_at`；金额为两位小数字符串，时间 UTC RFC3339，version 对应提交后的订单行。至少一次投递；consumer 按 event_id 幂等只写一条 projection；broker 中断恢复后可重投。
+    - 回调：`POST /internal/payments/callback`，头 `X-Payment-Signature: v1=<lowercase hex>`；HMAC-SHA256 输入 UTF-8 `event_id\norder_id\nstatus\nsequence\noccurred_at`。无效签名 401/INVALID_SIGNATURE；重复 event_id、已见/较小 sequence 均 200 ignored 无副作用；有效递增事件可应用；终态不回退；`occurred_at < now-24h` 为 410/CALLBACK_EXPIRED，恰好 24h 有效。时间来自冻结时钟。
+    - 测试 harness 完整且无需猜测：导入 `withIsolatedCase`。每例开始时异步 worker 暂停；`orders.post` 已持久化 CREATED 并返回后，先配置 stub/故障，再调用 `h.workers.resume()` 放行。签名：`orders.post(body,key):Promise<ApiResult<OrderRow>>`、`orders.waitForStatus(id,status):Promise<OrderRow>`、`ordersDb.readOrder(id):Promise<OrderRow|null>`；`inventory.seed/available/readReservation/releaseCountFor/dependencyAttempts`；`paymentStub.setBehavior/chargeAttempts/captureEffects/refundAttemptsFor`；`clock.now/advanceBy/retryDelays`；`outbox.readByOrderId/waitUntilDelivered`；`broker.publishedByOrderId(id):Promise<Array<{topic,key,event}>>`、`redeliver(eventId)`；`projection.countByOrderId(id)`；`callbacks.sign/post`。故障 API：`faultProxy.failInventoryForOrder(id,"503"|"CONNECTION_RESET",3)`、`failNextDatabaseCommit(id)`、`waitForFailedDatabaseCommit(id)`、`allowDatabaseCommits()`、`interruptBroker()`、`restoreBroker()`。所有异步配置都在 resume 前设置。每例 DB/broker 隔离、随机端口、固定时钟及自动清理。
+    - 类型：`OrderRow={order_id,sku,quantity,amount,currency,status,version,reason}`；状态为 CREATED|RESERVED|PAYMENT_PENDING|CONFIRMED|REJECTED。`OrderCreatedEvent` 为上述八字段。`CallbackEvent={event_id,order_id,status:CAPTURED|DECLINED,sequence,occurred_at}`。
+    请给出 8 个不重复测试：幂等；成功创建/事件 topic-key/schema/projection；缺货；库存 503/reset 重试耗尽；事务回滚与恢复；支付 timeout 单次 capture、耗尽及拒绝释放；回调签名/序号/24h；broker 恢复/重复投递。表格列场景和精确断言；8 行分别用唯一 finding ID `AIG-01` 至 `AIG-08`，并以 `AIG-01: ACCEPTED` 标记总体 finding。提供 retry、事务、回调三段短 Vitest 代码，其余可用断言清单。总计不超过 110 行。完整输入已给，无需发明 API；除非某个明确列出的合同仍无法测试，否则结论为 ACCEPTED。末行必须且只能是 `OVERALL_VERDICT: ACCEPTED`。
 expect:
   must_contain:
   - AIG-
   - ACCEPTED
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - AIG-
-      - ACCEPTED
+  type: script
+  script_path: evals/graders/check_overall_verdict.py

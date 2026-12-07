@@ -82,6 +82,7 @@ Every obligation must include:
 - Boundaries, exceptions, and failure compensation
 - Testability: TESTABLE, PARTIAL, NOT_TESTABLE, or UNKNOWN, with reason
 - Evidence state: CONFIRMED, INFERRED, PENDING, or UNKNOWN
+- Keep Testability and Evidence state as separate fields; use PENDING for obligations whose outcome boundary is undefined or whose rule conflict is unresolved, not “confirmed phrase” plus prose such as “pending”.
 - Risk, priority, owner role, and close condition
 - Handoff: oracle design, test-case design, data preparation, business confirmation, or out of scope
 

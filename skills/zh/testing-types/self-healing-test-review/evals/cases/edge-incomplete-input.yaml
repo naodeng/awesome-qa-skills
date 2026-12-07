@@ -12,7 +12,7 @@ expect:
   - INCONCLUSIVE
   - 负控制
   - 证据
-  - 缺口
+  - 缺失
 judge:
   type: rule_based
   success:
@@ -21,4 +21,4 @@ judge:
       - INCONCLUSIVE
       - 负控制
       - 证据
-      - 缺口
+      - 缺失

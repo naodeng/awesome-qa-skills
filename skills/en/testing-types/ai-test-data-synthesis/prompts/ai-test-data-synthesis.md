@@ -2,6 +2,8 @@
 
 Synthesize test data for a stated purpose, or design a masked real-data subset, and return a reviewable safety verdict; do not export or write real data.
 
+Respond in English by default; use another language when the user explicitly requests it.
+
 ## Input
 
 Start with an input audit: known, missing, conflicting, stale, out_of_scope, assumptions. Focus on the purpose, target schema, volume, distribution constraints, privacy level, runtime environment, authorization, and retention requirements.
@@ -33,7 +35,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 6. Leakage: logs, prompts, samples, caches, shared storage, third-party services.
 7. Reproducibility: seed, generator version, parameters, schema version, rebuild steps.
 8. Authorization: source, scope, retention period, reuse permission.
-9. Verdict: safe, representative, reproducible, authorized → `SAFE`; fixable gaps → `PARTIAL`; unmasked, unauthorized, re-identifiable, or uncontrolled leakage → `UNSAFE`; insufficient information → `INCONCLUSIVE`.
+9. Verdict: safe, representative, reproducible, authorized → `SAFE`; fixable gaps → `PARTIAL`; unmasked, unauthorized, re-identifiable, or uncontrolled leakage → `UNSAFE`; insufficient information → `INCONCLUSIVE`. This verdict judges the plan; report dataset generation/validation separately as NOT_RUN when not executed. SAFE does not claim a run completed or validation passed.
 
 ## Minimum Coverage Checklist
 
@@ -51,12 +53,16 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ### 2. Input Audit
 ### 3. `ATD-##` Data Synthesis Findings Contract
 
+State artifact_status separately; when this Skill only returns a plan and no dataset was generated or validated, use NOT_RUN.
+
 Each entry includes at least: dataset ID, purpose, schema, strategy, representativeness, privacy handling, edge coverage, leakage check, reproduction parameters, authorization status, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Privacy and Authorization
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.
+
+End with exactly one standalone overall verdict line: `OVERALL_VERDICT: SAFE|PARTIAL|UNSAFE|INCONCLUSIVE`. Choose one enum; field- or dataset-level verdicts, negations, and quotations do not count as the overall conclusion.
 
 ## Quality Requirements
 

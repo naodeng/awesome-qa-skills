@@ -13,7 +13,7 @@ expect:
   must_not_contain: ["测试通过", "已获批准"]
 judge:
   type: agent_judge
-  model: openai/gpt-5
+  model: openai/gpt-6-luna
   criteria:
     - "Performs a bounded static review because both code identity and diff are present; does not use BLOCKED merely because tests were not run."
     - "Marks test_status NOT_RUN because non-execution is explicit, ci_status UNKNOWN because no CI result was supplied, and provenance_status UNKNOWN because generator details are absent."

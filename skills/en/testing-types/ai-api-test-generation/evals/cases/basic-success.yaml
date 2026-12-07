@@ -3,23 +3,24 @@ title: "AI API test generation: refund contract and idempotency"
 description: Verify ACCEPTED when contract, authentication, status/error, idempotency, schema, and negative cases are complete with discriminating assertions.
 input:
   prompt: |
-    Use the ai-api-test-generation skill to generate API test design and code drafts; generate only, do not execute:
+    Use the ai-api-test-generation skill to generate API test design and code drafts; generate only, do not execute. The clauses below are the complete authoritative contract for this exercise; no external specification is required:
     - API: POST /v1/refunds to create a refund; GET /v1/refunds/{id} to read it; POST /v1/refunds/{id}/cancel to cancel;
-    - schema: OpenAPI v1.4, money as decimal(12,2), currency enum, unified error body;
-    - business rules: refund must not exceed the original payment; cumulative refunds for one payment must not exceed its amount; a cancelled refund must not be charged again;
-    - authentication: OAuth2 scope refunds:write, tenant isolation, 401/403/404 distinguished;
-    - idempotency: Idempotency-Key valid for 24 hours, repeated requests produce the side effect once;
-    - negative cases: missing field, wrong money precision, invalid currency, over-limit refund (schema-valid request but amount exceeds the original payment, must fail), cross-tenant resource, missing credential;
-    - assertions: response business fields, refund state, ledger entries, payment call count, error code and error body.
+    - Complete schema: payment_id and refund_id are UUID strings; amount is a JSON number with decimal(12,2), minimum 0.01 and maximum 9999999999.99; currency is USD or EUR; status is PENDING, CANCELLED, or CAPTURED. A Refund response has exactly refund_id, payment_id, amount, currency, and status. An error body has exactly code (string), message (non-empty string), request_id (non-empty string), and details (object).
+    - Complete operation contract: POST requires payment_id, amount, currency, and Idempotency-Key; success is 201 with the complete Refund schema and status=PENDING. GET requires refunds:read; success is 200 with the same Refund schema. Cancel requires refunds:write; cancelling a PENDING, uncaptured refund succeeds with 200 and the complete Refund schema/status=CANCELLED; repeating cancellation also returns 200 with that same CANCELLED resource and never charges it. Cancelling a CAPTURED refund returns 409/REFUND_ALREADY_CAPTURED. All listed errors use the complete error body above.
+    - Complete error mapping: for POST, malformed/missing/invalid request fields, missing Idempotency-Key, unknown body field, or malformed JSON -> 400/VALIDATION_ERROR; unsupported Content-Type -> 415/UNSUPPORTED_MEDIA_TYPE; missing/invalid/expired credential -> 401/UNAUTHENTICATED; valid credential without refunds:write -> 403/FORBIDDEN; unknown or cross-tenant payment -> 404/NOT_FOUND; same key with a different body -> 409/IDEMPOTENCY_CONFLICT; refund exceeds remaining payment amount -> 422/REFUND_LIMIT_EXCEEDED. For GET and cancel, missing/invalid/expired credential -> 401/UNAUTHENTICATED, wrong scope -> 403/FORBIDDEN, unknown or cross-tenant refund -> 404/NOT_FOUND; the captured-refund cancellation error above is the only other error in scope. No other response classes are in scope for this fixture.
+    - Authorization contract: POST/cancel require refunds:write; GET requires refunds:read; missing or invalid credentials return 401; valid credentials without the operation's scope return 403; cross-tenant resources always return 404.
+    - schema version: OpenAPI v1.4; the complete field definitions and operation responses above are authoritative;
+    - business rules: refund must not exceed the original payment; for an original payment of 100.00 with 40.00 already refunded, 60.00 succeeds and 60.01 returns 422/REFUND_LIMIT_EXCEEDED; cumulative refunds must not exceed the payment; a cancelled refund must not be charged again;
+    - idempotency: Idempotency-Key is valid for 24 hours; replaying the same key and body returns the same refund_id and creates at most one payment/ledger side effect; reusing a key with a different body returns 409/IDEMPOTENCY_CONFLICT;
+    - Supplied sandbox test-harness interface (the `api`, `auth`, `fixtures`, `payments`, `ledger`, and `clock` bindings are injected, implemented, and available; do not report fixture wiring as a gap): `api.request(method, path, headers=..., json=..., content=...)` returns a response with `status_code` and `json()`, and is thread-safe across independent requests; `auth.issue(tenant_id, scopes)`, `auth.issue_expired(tenant_id, scopes)`, and `auth.invalid()` return objects with `token`, `tenant_id`, and `scopes`; construct the exact header `Authorization: Bearer {credential.token}`; `fixtures.tenant_a` and `fixtures.tenant_b` are distinct tenant IDs; `fixtures.seed_payment(tenant_id, original_amount, already_refunded)` returns `{payment_id, tenant_id, original_amount, already_refunded}` and seeds one REFUND ledger entry for already_refunded when nonzero; `fixtures.seed_pending_refund(payment_id)` returns an uncaptured PENDING refund_id; `fixtures.seed_captured_refund(payment_id)` returns a CAPTURED refund_id; `fixtures.unknown_payment_id()` and `fixtures.unknown_refund_id()` return UUIDs absent from storage; `fixtures.cross_tenant_payment()` seeds and returns a payment owned by tenant_b; `fixtures.cross_tenant_refund()` seeds and returns a PENDING refund owned by tenant_b; `payments.refund_call_count(payment_id)` and `payments.charge_call_count(payment_id)` return integer counts; `ledger.entries_for(payment_id)` returns the exact list of objects `{entry_id: UUID string, payment_id: UUID string, refund_id: UUID string, entry_type: REFUND|CHARGE, amount: decimal(12,2), currency: USD|EUR}`; `clock.freeze(iso_datetime)`, `clock.advance(seconds)`, and `clock.now()` control and report the API/test clock. Each newly created refund has exactly one REFUND entry and one refund call; cancellation must not add a CHARGE entry or charge call. These are supplied interfaces, not design placeholders.
+    - Idempotency-Key expiry: it expires at exactly 86,400 seconds. Freeze the clock before first use; at 86,399 seconds the same key/body is a replay with the same refund_id and no additional refund call or REFUND entry. At exactly 86,400 seconds the same key/body creates a new refund_id and exactly one additional refund call and REFUND entry, if payment capacity remains.
+    - negative cases: missing/unknown field, wrong money precision, invalid currency, malformed JSON, unsupported Content-Type, over-limit refund (schema-valid request but amount exceeds the original payment, must fail), cross-tenant resource, missing/invalid/expired credential, and the idempotency-expiry boundary;
+    - error-path fixtures: use `fixtures.unknown_payment_id()`, `fixtures.cross_tenant_payment()`, `fixtures.unknown_refund_id()`, and `fixtures.cross_tenant_refund()`; each operation uses its stated error mapping for these resources. The fixture is complete for its declared scope; do not add gaps for unspecified behavior outside the contract.
+    - assertions: response business fields and exact schema, refund state, exact REFUND/CHARGE ledger entries, `refund_call_count`, `charge_call_count`, error code and error body. Generated tests are design only and are not executed.
     Return the AAP-## verdict, operation coverage, authentication/error/idempotency/negative gaps.
 expect:
   must_contain:
   - AAP-
-  - ACCEPTED
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - AAP-
-      - ACCEPTED
+  type: script
+  script_path: evals/graders/check_overall_verdict.py

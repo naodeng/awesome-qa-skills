@@ -3,7 +3,7 @@ name: fake-test-detection
 description: Use this skill when test source, runner configuration, or test reports must be checked for empty, skipped, always-true, assertion-free, or silently swallowed tests; triggers include fake test detection, empty test scan, 无效测试检测, and 假测试检测.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -24,6 +24,7 @@ metadata:
 ## Output Format Options
 
 - Default to Markdown organized by finding class, file location, confidence, impact, and remediation validation.
+- Assign every finding a unique `FTD-##` ID. Include it in the overview table's first column and reuse the same ID in its detailed contract heading.
 - When the user requests tables, CSV, JSON, or ticket fields, preserve the same `FTD-##` fields, evidence, and evidence states.
 - Before machine consumption, confirm the schema, class enums, severity scale, and evidence-reference format.
 
@@ -54,6 +55,7 @@ metadata:
 - Detect statically or from reports only; do not execute tests, modify source, change CI, or approve release.
 - Do not turn "skipped" into "passed", or "empty tests exist" into "the suite is ineffective".
 - Never invent file content, line numbers, run records, coverage, or skip reasons; mark unreadable files `UNKNOWN`.
+- When evidence is too thin to assign a detection class to a named test, label that test `UNKNOWN` and state the smallest evidence needed; do not infer validity or invalidity from its name.
 - When evidence is insufficient, use pending confirmation, `UNKNOWN`, `NOT_RUN`, or `NOT_SCORED` and give the smallest validation action.
 - For production, privacy, or security work, use masked test source and never read real credentials, personal data, or production logs.
 

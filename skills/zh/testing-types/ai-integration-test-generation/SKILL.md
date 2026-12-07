@@ -3,7 +3,7 @@ name: ai-integration-test-generation
 description: Use this skill when AI-generated integration tests must exercise real component boundaries, contracts, data handoff, failure modes, stub fidelity, isolation, and semantic assertions instead of mocked happy paths; triggers include AI 集成测试生成, 集成测试生成评审, AI integration test generation, and boundary interaction testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -25,6 +25,7 @@ metadata:
 
 - 默认 Markdown + `AIG-##` 发现合同；表格或 JSON 保留相同字段。
 - 判定枚举：`ACCEPTED`、`PARTIAL`、`REJECTED`、`INCONCLUSIVE`。
+- 结尾必须且只能输出一行 `OVERALL_VERDICT: <枚举>`；逐项判定和解释中提到的令牌不能代替总体结论。
 - 拒绝执行、写入仓库、调用真实依赖或生产时使用 `NOT_RUN` 与 `未授权`，不得用生成内容冒充执行证据。
 
 ## 如何使用

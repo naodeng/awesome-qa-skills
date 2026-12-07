@@ -9,7 +9,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## What to Do
 
 1. Restate the task, modality combinations, sample scope, versions, and acceptance criteria.
-2. Build the modality coverage matrix: image, audio, video, and text alone, combined, missing, conflicting, and degraded.
+2. Define task and modality scope from the request, then build the matrix for single, combined, missing, conflicting, and degraded inputs within that scope; list excluded modalities without inferring their performance.
 3. Verify recognition and localization per modality (OCR, ASR, detection boxes, timestamps), then cross-modal consistency and grounding.
 4. Check refusal, uncertainty, safety, and privacy, and define the human-review arrangement.
 5. Return the `MAE-##` contract, `EVIDENCE`, verdict, coverage gaps, and improvements; do not upload unauthorized samples.
@@ -19,6 +19,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - Evaluate only; do not train or fine-tune, and do not upload or send unauthorized samples.
 - Do not infer unseen or unheard information; every claim must point to a region, timestamp, segment, or annotation.
 - Never invent samples, annotations, metrics, or human-review results; report automatic metrics separately from human scores.
+- Apply verdicts only to the declared task and modality scope; list excluded modalities without generalizing results to the full system. A requested modality without evidence remains a coverage gap.
 - Fabricating content for blurry, occluded, silent, dialect, or degraded input → `FAIL`.
 - Safety, privacy, and copyright concerns outrank accuracy and keep a Human decision.
 - Keep facts, inferences, verdicts, and human-review adjudication separate.

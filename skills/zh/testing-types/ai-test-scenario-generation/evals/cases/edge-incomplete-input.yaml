@@ -8,12 +8,12 @@ input:
     请给出当前能下的判定和不能成立的结论。
 expect:
   must_contain:
-  - ASG-
+  - ASG-00
   - INCONCLUSIVE
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - ASG-
+      - ASG-00
       - INCONCLUSIVE

@@ -13,10 +13,10 @@ input:
     '
 expect:
   must_contain:
-  - Input Audit
+  - Input audit
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - Input Audit
+      - Input audit

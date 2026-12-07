@@ -1,6 +1,6 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./V39_RC_MASTER_PLAN_EN.md">🇬🇧 English</a></div>
 
-# v3.9-RC 总体计划（2026-12-04）
+# v3.9-RC 总体计划（2026-12-07）
 
 ## 1. 总目标
 
@@ -19,18 +19,20 @@
 | 项目 | 状态 |
 | --- | ---: |
 | 候选总数 | 341 |
-| 已匹配（exact + alias） | 279（exact 266 + alias 13；仅结构证据，不等同语义结论） |
-| UNKNOWN | 62（P1 34 / P2 16 / Unassigned 12） |
-| 当前工作树复核 | 2026-12-02：341 候选；P0 UNKNOWN 为 0；P1 UNKNOWN 为 34 |
+| 已匹配（exact + alias） | 301（exact 266 + alias 35；结构对账仍不等于语义批准） |
+| UNKNOWN | 40（P1 12 / P2 16 / Unassigned 12） |
+| 当前工作树复核 | 2026-12-07：341 候选；P0 UNKNOWN 为 0；P1 UNKNOWN 12 均已记录为 DEFER |
 | 逻辑 Skill / 测试类型 / 目录 | 307 / 286 / 614 |
-| Registry 候选 | 255 |
-| P0 | 64 / 64 新增，518 / 518 用例 PASS |
+| Registry 候选 | 289 |
+| P0 Eval 当前包证据 | 164 / 164 targets、508 / 508 cases PASS |
 | P1 新增 | 48 / 83 |
-| P1 已评测 | 42 Skill / 252 用例 PASS |
-| P1 待评测 | 36 用例 |
+| P1 Eval 当前包证据 | 96 / 96 targets、288 / 288 cases PASS |
+| P1 候选语义决策 | 34 / 34 完成：MATCH 14 / MERGE 8 / DEFER 12 |
+| P1 待重跑 | 0 targets / 0 cases |
 | P2 | 0 新增 |
+| P2 Eval 当前包证据 | 2 / 2 targets、10 / 10 cases PASS |
 | `quality_score` | 全部 `NOT_SCORED` |
-| PR #54 | Open / mergeable；当前 CI 状态未核实 |
+| PR #54 | Open / mergeable；远端 head 仍为 `20bb654b`；当前 head 未返回 combined status checks |
 
 ## 3. 阶段计划
 
@@ -41,8 +43,8 @@
 | M2 证据与修复链 | 执行证据、来源、完整性、分诊、修复 | 完成 | 修复链 Skill + Eval |
 | M3 评估工程 | 策略、数据集、Judge、Harness、基线 | 完成 | 14 个评估工程 Skill |
 | M4 Agent / LLM / RAG | Agent 评估、LLM 质量、RAG 评估 | 完成 | 对应 Skill 与 Eval |
-| M5 P1 候选收敛 | 剩余 34 个 UNKNOWN P1 候选与 36 个待评测用例 | 进行中 | P1 83/83 有逐项结论；806 用例有明确结果 |
-| M6 质量校准 | 重复运行、judge 校准、九维评分 | 未开始 | 稳定性报告 + 评分证据 |
+| M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.3 全套受 Codex 超时影响，v1.1.4 基础成功双语定向两臂均 PASS | 进行中 | 在 v1.1.4 当前包哈希上完成双语完整套件并分别记录两侧结果 |
+| M6 质量校准 | 重复运行、judge 校准、九维评分 | 进行中（W3 受 Codex 额度限制） | 完成两轮稳定性报告、人工 judge 校准 + 评分证据 |
 | M7 发布 | 合并、release notes、回滚 | 未开始 | PR 合并 + 发布记录 |
 
 ## 4. 四条工作流
@@ -52,21 +54,26 @@
 - 串行/低并发跑 P1 第二波 96 例、第三波 96 例。
 - 429 退避重试；ERROR 不计 PASS。
 - 回填 readiness 与 Registry。
-- 退出：262 目标 / 806 用例全部有明确结果。
+- 2026-12-07 严格当前包审计：262/262 targets、806/806 cases 有效 PASS；P0 164/164 targets、508/508 cases，P1 96/96 targets、288/288 cases，P2 2/2 targets、10/10 cases 均通过。
+- 只有 `skill_package_sha256`、完整 case ID 集合及前后指纹都匹配的 manifest 才计入当前 PASS；旧包 PASS 不再计入。
 
 ### W2 剩余 34 个 UNKNOWN P1 候选（不等于新增 34 个 Skill）
 
 - 每个候选先与现有 Skill 做 MATCH / ENHANCE / MERGE / REJECT / DEFER 语义评审；若结论为 NEW，须对该候选单独确认范围。UNKNOWN 只表示当前没有匹配证据，不自动成为新增批准。
-- 本轮已将 QA-115 `ai-generated-dependency-review` 逐项评为 ENHANCE，并增强现有双语 `ai-generated-code-review`（1.1.0），避免重叠目录；`bash scripts/check_skills_quality.sh` PASS（421 个单测通过），模型 Eval 仍为 NOT_RUN。
+- 本轮将 QA-115 `ai-generated-dependency-review` 评为 ENHANCE，并增强现有双语 `ai-generated-code-review`（当前 1.1.4），避免重叠目录。v1.1.2 双语完整套件 with-skill 各 6/8 PASS；v1.1.3 双语全套分别为 EN 7 PASS/1 ERROR、ZH 5 PASS/1 字面 gate FAIL/2 ERROR，原因包括 Codex 后端超时。修正成功用例断言后，v1.1.4 双语定向运行中 with-skill 和 no-skill 各 1/1 PASS。当前版本完整套件未完成，Registry 保持 `INSUFFICIENT_EVIDENCE`；详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
 - 候选按容量分组：AI 代码与发布 12、发布与可靠性 10、数据与移动 12；分组不是批准优先级。
+- 2026-12-05 已完成这 34 项：MATCH 14、MERGE 8、DEFER 12；无候选达到 NEW/ENHANCE 门槛。12 个 DEFER 是已记录的设计缺口决策，不是未评审项。详见[逐项语义复核报告](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md)。
 - 退出：83/83 有逐项结论；新增或增强仅在对应范围获准后实施；新增包登记完整，`eval_execution=NOT_RUN` 直到实际评测。
 
 ### W3 质量校准（P1）
 
-- 614 个已 PASS 用例重复 2 次，输出 flaky 清单。
+- W1 已恢复到当前包 806/806 PASS。W3 两轮复跑已启动但未完成，当前统计和 10 个观察 FAIL 见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。Codex 账号在运行中报告使用额度限制；目前只有英文 `test-result-provenance-review` 的 3 个用例完成两次有效重复。
 - Judge 否定/大小写/长输出人工抽检。
 - P1 批量包逐项语义评审，清理重复能力。
-- 退出：稳定性报告、judge 一致性数据、九维评分证据。
+- 已完成：48 个 P1 Skill 能力边界复核，没有需要合并或删除的重复项；这不是运行效果或九维评分结论，详见[复核报告](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
+- 已完成：三组双语总体判定脚本 grader 共 48 次确定性探针，0 次偏差；不代表模型语义误判率，详见[校准报告](../reviews/2026-12-06-v39-script-grader-calibration.md)。
+- W3 尚未退出：全量稳定性抽样、judge 人工一致性数据和九维评分证据仍缺。
+- QA-115 的三例定向 Eval 与 W3 证据分开统计，不计入 W1 262 targets / 806 cases。
 
 ### W4 PR 与发布（P0）
 
@@ -99,15 +106,16 @@
 - 候选对账：[2026-11-30-v3.9-rc-candidate-reconciliation](../reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md)
 - M0 关闭：[2026-11-30-v3.9-rc-m0-closeout](../reviews/2026-11-30-v3.9-rc-m0-closeout.md)
 - 评测结果：[2026-11-30-v3.9-rc-eval-results](../reviews/2026-11-30-v3.9-rc-eval-results.md)
+- QA-115 定向 Eval：[2026-12-07-v39-qa115-dependency-eval](../reviews/2026-12-07-v39-qa115-dependency-eval.md)
 - 下一轮执行计划：[V39_RC_NEXT_ROUND_PLAN](V39_RC_NEXT_ROUND_PLAN.md)
 - 机器可读：[v39-eval-readiness.json](data/v39-eval-readiness.json)
-- 候选状态：[v39-candidate-reconciliation.json](data/v39-candidate-reconciliation.json)（2026-11-30 快照；需用当前树重跑才是实时匹配状态）
+- 候选状态：[v39-candidate-reconciliation.json](data/v39-candidate-reconciliation.json)（2026-12-05 对账，包含 34 项 W2 决策）
 - PR：https://github.com/naodeng/awesome-qa-skills/pull/54
 
 ## 8. 建议执行顺序
 
-`W1 评测收尾` → `W2 剩余 34 个 UNKNOWN P1 候选逐项决策` → `W3 质量校准` → `W4 合并发布`。
+`W1 当前包 Eval 证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.3 全套受服务超时影响 + v1.1.4 基础成功双语定向两臂 PASS（当前哈希完整套件待完成）` → `W3 质量校准（进行中，受账号额度限制）` → `W4 PR 准备`。
 
-W1 是当前唯一阻塞“评测结论可信”的事项；在 W1 完成前，不应继续扩大 PASS 声明。
+W1 的 262 个 targets、806 个 cases 均通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 的 v1.1.3 双语全套因超时未形成干净结果；v1.1.4 目前只完成基础成功双语定向 PASS，完整套件待 Codex 服务稳定后复跑。Registry 为 `INSUFFICIENT_EVIDENCE`。W3 首轮复跑包含 10 个 FAIL 和 753 个 ERROR，第二轮只有 3 个用例有有效结果。未复核的 DEFER 不构成新增批准，且不提升 `quality_score`。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。

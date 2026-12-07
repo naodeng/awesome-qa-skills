@@ -18,6 +18,7 @@ VALID_STATUSES = {
     "Planned-P2", "Experimental", "Deprecated", "Archived", "Candidate",
 }
 VALID_CONCLUSIONS = {"EXISTING", "MATCH", "ENHANCE", "MERGE", "NEW"}
+VALID_CANDIDATE_CONCLUSIONS = VALID_CONCLUSIONS | {"REJECT", "DEFER"}
 VALID_DECISION_STATES = {"PROPOSED", "REVIEWED_WITH_LIMITATION", "REVIEWED"}
 VALID_MATCH_REVIEW_CONCLUSIONS = {"EXISTING", "MATCH", "ENHANCE", "MERGE"}
 VALID_MATCH_REVIEW_STATES = {"REVIEWED_WITH_LIMITATION"}
@@ -167,7 +168,7 @@ def validate_skill(skill: dict[str, object], domain_ids: set[str] | None = None)
 
 def validate_candidate(candidate: dict[str, object], root: Path | None = None) -> list[str]:
     errors: list[str] = []
-    if candidate.get("conclusion") not in VALID_CONCLUSIONS:
+    if candidate.get("conclusion") not in VALID_CANDIDATE_CONCLUSIONS:
         errors.append("invalid conclusion")
     if candidate.get("decision_state") not in VALID_DECISION_STATES:
         errors.append("invalid decision_state")
@@ -185,7 +186,7 @@ def validate_candidate(candidate: dict[str, object], root: Path | None = None) -
         if not isinstance(comparison, dict):
             errors.append("REVIEWED v2 candidate requires capability_match")
         else:
-            if comparison.get("decision") not in VALID_CONCLUSIONS:
+            if comparison.get("decision") not in VALID_CANDIDATE_CONCLUSIONS:
                 errors.append("capability_match requires a valid decision")
             if not comparison.get("existing_targets"):
                 errors.append("capability_match requires existing_targets")

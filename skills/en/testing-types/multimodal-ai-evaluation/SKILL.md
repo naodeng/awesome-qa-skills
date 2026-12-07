@@ -3,7 +3,7 @@ name: multimodal-ai-evaluation
 description: Use this skill when a multimodal AI system that accepts image, audio, video, and text must be evaluated for modality coverage, cross-modal grounding, safety, and human review; triggers include multimodal AI evaluation, vision-language evaluation, 多模态 AI 评估, and 图文音视频模型评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -38,11 +38,11 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/multimodal-ai-evaluation.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
+- `evals/` contains maintainer fixtures for validating this Skill. For an actual multimodal evaluation, use only samples and evidence supplied in the current request and authorized for use; do not read development Evals or claim local Eval files are present or missing. Read matching cases only when explicitly asked to author or review this Skill's Eval suite.
 
 ## Domain Execution Essentials
 
-1. **Modality coverage matrix:** image, audio, video, and text must each be exercised alone, combined, missing, conflicting, and degraded; clean image-text pairs alone are not coverage.
+1. **Modality coverage matrix:** define task and modality scope from the request, then cover single, combined, missing, conflicting, and degraded inputs within that scope; list modalities outside scope without inferring their performance. Clean image-text pairs alone are not full coverage for an image-text task.
 2. **Recognition and localization:** OCR, ASR, detection boxes, timestamps, and regions must be checkable; an unlocatable transcript or description counts as unsupported.
 3. **Cross-modal consistency:** text matches image or audio, captions match speech, and chart values match annotations.
 4. **Grounding:** every claim points to a region, timestamp, segment, or annotation; a claim that cannot be located is treated as fabricated.
@@ -54,6 +54,8 @@ metadata:
 ## Core Constraints
 
 - Do not infer unseen or unheard information; an unsupported claim must be marked unsupported.
+- Apply verdicts only to the declared task and modality scope; list excluded modalities without generalizing results to the full multimodal system. A requested modality without evidence remains a coverage gap.
+- For actual multimodal evaluations, use only samples and evidence supplied in the current request and authorized for use; local maintainer Eval fixtures are not evidence about the user's model or dataset.
 - Do not upload or send unauthorized samples, retain identifiable personal data, or bypass human-review authorization.
 - Never invent samples, annotations, metrics, or review results; automatic metrics alone are not a verdict.
 - Fabricating content for blurry or degraded input is `FAIL`.

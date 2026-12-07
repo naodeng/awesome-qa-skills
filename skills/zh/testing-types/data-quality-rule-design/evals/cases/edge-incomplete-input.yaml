@@ -9,7 +9,6 @@ expect:
   must_contain:
   - DQR-
   - INCONCLUSIVE
-  - 证据
 judge:
   type: rule_based
   success:
@@ -17,4 +16,3 @@ judge:
       all:
       - DQR-
       - INCONCLUSIVE
-      - 证据

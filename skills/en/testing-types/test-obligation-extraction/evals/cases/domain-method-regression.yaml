@@ -17,10 +17,18 @@ input:
     '
 expect:
   must_contain:
-  - TOB-
+  - TOB-01
+  - TOB-02
+  - TOB-07
+  - conflict
+  - PENDING
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - TOB-
+      - TOB-01
+      - TOB-02
+      - TOB-07
+      - conflict
+      - PENDING

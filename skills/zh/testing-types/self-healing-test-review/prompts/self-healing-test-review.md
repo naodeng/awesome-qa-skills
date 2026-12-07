@@ -31,7 +31,7 @@
 4. 不稳定处理：重试/跳过是否掩盖 flaky 或真实缺陷？是否记录原因？
 5. 可观察与回滚：前后 diff、日志、影响范围、回滚方式和验证。
 6. 审批：高风险/业务语义变更必须人工确认，Agent 自授无效。
-7. 判定：仅基础设施修复、负控制有效、可回滚、有审批 → `APPROVE_RECOMMEND`；削弱/跳过/掩盖 → `REJECT_RECOMMEND`；业务语义或高风险 → `NEEDS_HUMAN`；证据不足 → `INCONCLUSIVE`。
+7. 判定：仅基础设施修复、负控制有效、可回滚、有审批 → `APPROVE_RECOMMEND`；权威且当前有效的 Oracle 证明产品结果错误，而自愈修改断言来接受该错误，或有证据证明自愈削弱/跳过/掩盖 → `REJECT_RECOMMEND`；Oracle 缺失/有歧义且业务语义受影响，或其它高风险仍待决 → `NEEDS_HUMAN`；整体证据不足以作出判断 → `INCONCLUSIVE`。
 
 ## 最低覆盖清单
 

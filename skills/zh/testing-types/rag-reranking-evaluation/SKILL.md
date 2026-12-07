@@ -3,7 +3,7 @@ name: rag-reranking-evaluation
 description: Use this skill when a RAG reranking stage must be judged for top-k quality, order effects, latency, cross-encoder fit, and metric correctness against a fixed candidate set and baseline; triggers include RAG 重排评估, 重排器评估, reranking evaluation, and reranker quality review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,7 +38,7 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/rag-reranking-evaluation.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/` 下的匹配用例。
+- `evals/` 是维护者验证 Skill 的开发材料。执行实际重排评估时只使用当前请求提供的证据，不读取开发 Eval，也不声称本地 Eval 文件存在或缺失；用户明确要求编写或审查此 Skill 的 Eval 套件时，才读取匹配用例。
 
 ## 领域执行要点
 
@@ -53,6 +53,7 @@ metadata:
 ## 核心约束
 
 - 只做评估与建议，不执行重排任务、不修改索引、不部署或切换模型、不批准上线。
+- 只评审当前请求提供的证据；本地开发 Eval 夹具不是实际重排评估证据。
 - 未授权或要求生产操作时输出 `NOT_RUN` 与 `UNAUTHORIZED`，保留 `RRE-##` 合同。
 - 每个结论必须有基线、候选池快照、标注版本、指标口径和证据来源。
 - 不编造指标、延迟、切片、模型行为或生产流量数据；事实、推断、判定和 Human 决策分开。

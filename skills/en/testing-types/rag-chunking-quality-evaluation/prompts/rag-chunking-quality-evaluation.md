@@ -21,6 +21,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - A static snapshot, label file, or present configuration is not proof that retrieval was verified; keep the original evidence state.
 - Without labels or recall samples, the recall dimension is `INCONCLUSIVE` and the overall verdict cannot exceed `PARTIAL`.
 - Never invent chunk content, metrics, labels, metadata, ACLs, or versions.
+- `evals/` contains maintainer validation fixtures, not operational evidence; use only material in the current request and do not read or comment on local development Eval files.
 - Keep facts, inferences, verdicts, and Human decisions separate.
 
 ## Domain Operations and Decisions

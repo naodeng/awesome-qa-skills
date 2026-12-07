@@ -3,7 +3,7 @@ name: rag-chunking-quality-evaluation
 description: Use this skill when a RAG chunking pipeline must be evaluated for chunk boundary integrity, context preservation, retrieval recall, overlap control, and metadata completeness; triggers include RAG 分块质量评估, 分块质量评审, chunking quality evaluation, and chunk boundary review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,7 +38,7 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/rag-chunking-quality-evaluation.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/` 下的匹配用例。
+- `evals/` 是维护者验证 Skill 的开发材料；执行实际分块评估时只使用当前请求提供的证据，不读取开发 Eval，也不声称本地 Eval 文件存在或缺失。用户明确要求编写或审查该 Skill 的 Eval 时，才读取对应用例。
 
 ## 领域执行要点
 

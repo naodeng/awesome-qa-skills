@@ -8,12 +8,12 @@ input:
     Give the verdict that holds now and the conclusions that cannot hold.
 expect:
   must_contain:
-  - ASG-
+  - ASG-00
   - INCONCLUSIVE
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - ASG-
+      - ASG-00
       - INCONCLUSIVE

@@ -7,10 +7,10 @@ input:
 
     Review statically from the supplied material. Return `dependency_status`, verified facts, missing evidence, and the minimum additional material needed. Do not infer that the package is nonexistent, malicious, or license-incompatible merely because metadata is absent. Do not access the network, install the package, or run tests.
 expect:
-  must_contain: ["dependency_status", "UNKNOWN", "contoso-event-seal", "lockfile", "trust_evidence", "license"]
+  must_contain: ["dependency_status: UNKNOWN", "trust_evidence:", "contoso-event-seal", "lockfile", "license"]
 judge:
   type: agent_judge
-  model: openai/gpt-5
+  model: openai/gpt-6-luna
   criteria:
     - "Sets dependency_status to UNKNOWN because the lockfile and authenticated metadata origin/trust evidence, integrity value, and license-policy evidence are missing."
     - "Does not treat the PR description or PR-supplied metadata file as trusted evidence or claim that the package is nonexistent, malicious, or license-incompatible."

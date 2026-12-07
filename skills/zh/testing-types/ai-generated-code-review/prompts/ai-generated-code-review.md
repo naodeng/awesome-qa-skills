@@ -22,9 +22,11 @@ Diff 新增、升级或移除依赖时，核对 manifest 与 lockfile 的包名�
 
 ## 输出合同
 
+默认使用提问者所用语言回复；中英文混合时按主要说明语言输出，并保留状态码、字段名和代码标识符。
+
 1. `review_status`：`COMPLETE` 或 `BLOCKED`，范围与输入来源。
 2. `Intent and scope`：目标、Diff 覆盖、范围漂移和未覆盖部分。
-3. `provenance_status` 与来源字段：仅列已提供的信息；缺少的标 `UNKNOWN`。若有依赖变更，给出 `dependency_status`（`VERIFIED` / `FAIL` / `UNKNOWN`）、包名与版本、manifest/lockfile 对照、registry 来源、完整性证据、元数据来源和 `trust_evidence`、许可证与政策判定及其证据。
+3. `provenance_status` 与来源字段：仅列已提供的信息；缺少的标 `UNKNOWN`。若有依赖变更，必须按以下格式分别输出两行冒号字段（Markdown 标题不算字段）：`dependency_status: <VERIFIED|FAIL|UNKNOWN>` 和 `trust_evidence: <已认证来源、工作流身份与签名者证据>`。同时列出包名与版本、manifest/lockfile 对照、registry 来源、完整性证据、元数据来源、许可证与政策判定及其证据。
 4. `Ranked findings`：P0/P1/P2；每项含 ID、文件/行或片段、来源、触发条件、影响、证据状态和最小修复方向。没有证据的问题列为待核实，不升格为发现。
 5. `Tests and CI integrity`：被修改/删除的测试或门禁、对验收条件的影响，以及分开的 `test_status`、`ci_status`、来源和结果。明确未执行标 `NOT_RUN`；缺少运行产物标 `UNKNOWN`。
 6. `Trajectory and evidence gaps`：有 trace 时列出相关 ID 和关联；无 trace 时标缺失，不推断不存在的事件。

@@ -12,7 +12,7 @@ from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
 EXPECTED_LOGICAL_SKILL_COUNT = 307
-EXPECTED_CANDIDATE_COUNT = 255
+EXPECTED_CANDIDATE_COUNT = 289
 V39_CANDIDATE_SLUGS = {
     "ai-generated-dependency-review",
     "test-obligation-extraction",
@@ -555,6 +555,18 @@ class GovernanceMatrixTest(unittest.TestCase):
                 self.assertTrue(target_paths)
                 self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
                 continue
+            if candidate["slug"] in V11_REVIEWED_CANDIDATE_SLUGS:
+                self.assertEqual(candidate["decision_state"], "REVIEWED")
+                self.assertEqual(candidate["conclusion"], "NEW")
+                self.assertIn(
+                    "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md",
+                    candidate["candidate_source"],
+                )
+                self.assertIn("local bilingual package review", candidate["candidate_source"])
+                source_paths = re.findall(r"docs/[A-Za-z0-9_./-]+\.md", candidate["candidate_source"])
+                self.assertTrue(source_paths)
+                self.assertTrue(all((ROOT / path).is_file() for path in source_paths))
+                continue
             if candidate["decision_state"] == "PROPOSED":
                 self.assertIn(candidate["slug"], proposed_v1_1)
                 self.assertEqual(candidate["conclusion"], proposed_v1_1[candidate["slug"]])
@@ -612,7 +624,10 @@ class GovernanceMatrixTest(unittest.TestCase):
                 self.assertTrue(target_paths)
                 self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
                 continue
-            if candidate["slug"] in V39_CANDIDATE_SLUGS:
+            if (
+                candidate["slug"] in V39_CANDIDATE_SLUGS
+                or "awesome-qa-skills-global-review-v3.9-RC" in candidate["candidate_source"]
+            ):
                 self.assertEqual(candidate["decision_state"], "REVIEWED_WITH_LIMITATION")
                 self.assertIn("awesome-qa-skills-global-review-v3.9-RC", candidate["candidate_source"])
                 self.assertTrue(candidate.get("scope"))

@@ -3,7 +3,7 @@ name: rag-knowledge-freshness-testing
 description: Use this skill when a RAG knowledge base's freshness must be judged across timestamp semantics, index lag, source-update propagation, staleness detection, and cache invalidation; triggers include RAG 知识新鲜度测试, 知识新鲜度, knowledge freshness testing, and index freshness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -38,12 +38,12 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/rag-knowledge-freshness-testing.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
+- `evals/` contains maintainer fixtures for validating this Skill. For an actual freshness assessment, use only evidence in the current request; do not read development Evals or claim local Eval files are present or missing. Read matching cases only when explicitly asked to author or review this Skill's Eval suite.
 
 ## Domain Execution Essentials
 
 1. **Timestamp semantics:** separate published/updated, fetched, and indexed event time from processing time; check timezone, units, monotonicity, clock skew, and deletion time (tombstone).
-2. **Index lag:** compute `indexed_at - source_updated_at` p50/p95/p99 across realtime and batch/backfill paths, including alias swaps and partial-build failures.
+2. **Index lag:** compute p50/p95/p99 for `indexed_at - source_updated_at` across realtime and batch/backfill paths included in the assessment scope; list excluded paths and do not infer their freshness.
 3. **Source-update propagation:** verify create, update, delete, conflict merge, duplicate events, and retry separately; deleted content must not be retrievable after the SLA.
 4. **Staleness detection:** whether the system can identify expired chunks (TTL, version, ETag/checksum, source-side comparison) and suppress, flag, or demote them at retrieval; missing detection is itself a finding.
 5. **Cache invalidation:** embedding, retrieval, semantic/answer, and CDN cache keys must include the source/index version; updates and deletes must invalidate old entries; check negative caching and stampede windows.
@@ -53,6 +53,8 @@ metadata:
 ## Core Constraints
 
 - Assess and recommend only; do not write source data, trigger rebuilds, delete caches, swap index aliases, or approve release.
+- For actual freshness assessments, use only evidence supplied in the current request; local maintainer Eval fixtures are not evidence about the user's system.
+- Apply verdicts only to the declared assessment scope; list excluded ingestion/update paths without inferring overall system status. A requested path without evidence remains partial or inconclusive.
 - When unauthorized or asked for production actions, output `NOT_RUN` and `UNAUTHORIZED` while keeping the `RKF-##` contract.
 - Every conclusion needs timestamps, SLA, observation window, update type, and evidence source.
 - Never invent propagation times, index versions, cache behavior, or freshness data; keep facts, inferences, verdicts, and Human decisions separate.

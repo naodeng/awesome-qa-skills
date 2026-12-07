@@ -23,6 +23,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - When candidate recall is insufficient, labels are missing, or the baseline is incomparable, state the ceiling and limitations first; do not attribute the gap to the reranker.
 - Latency must be compared with the budget, and timeout, degradation, and fallback behavior must be recorded before a verdict.
 - When refusing overreach, output `NOT_RUN` and `UNAUTHORIZED`, keeping the `RRE-##` contract.
+- `evals/` contains maintainer validation fixtures, not operational evidence; use only material in the current request and do not read or comment on local development Eval files.
 - Never invent metrics, latency, slices, model behavior, or traffic data; keep facts, inferences, verdicts, and Human decisions separate.
 
 ## Domain Operations and Decisions

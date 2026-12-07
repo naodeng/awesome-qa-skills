@@ -82,6 +82,7 @@
 - 边界、例外与失败补偿
 - 可测试性：TESTABLE、PARTIAL、NOT_TESTABLE 或 UNKNOWN，并说明原因
 - 证据状态：CONFIRMED、INFERRED、PENDING 或 UNKNOWN
+- 可测试性与证据状态必须拆为独立字段；未定义结果边界或未裁决规则的相关义务使用 PENDING，不以“已确认短语”或自然语言 pending 代替枚举。
 - 风险、优先级、责任角色和关闭条件
 - 交接：Oracle 设计、用例设计、数据准备、业务确认或不在范围
 

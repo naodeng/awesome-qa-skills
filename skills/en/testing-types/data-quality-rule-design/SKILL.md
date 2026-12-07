@@ -3,7 +3,7 @@ name: data-quality-rule-design
 description: Use this skill when data quality rules must be designed for completeness, uniqueness, validity, timeliness, consistency, thresholds, ownership, and false-positive handling; triggers include data quality rule design, data quality thresholds, 数据质量规则设计, and 质量规则评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -55,6 +55,7 @@ metadata:
 
 - Review rule design only; do not connect to production databases, execute rules, change thresholds, write configuration, or approve go-live.
 - Never invent field semantics, thresholds, baselines, false-positive rates, or owner roles.
+- If missing schema/field semantics, business thresholds or measurement windows, or owner roles would change rule meaning, return INCONCLUSIVE. You may list questions, but do not fill the gaps with assumptions to raise the verdict.
 - A rule without field semantics, a measurement window, or an owner cannot be `SOUND`.
 - For production, privacy, or credentials, apply least privilege, isolation, and masking.
 - When asked to execute rules, change thresholds, or approve go-live, output `NOT_RUN` and refuse the overreach.

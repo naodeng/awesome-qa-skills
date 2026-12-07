@@ -1,23 +1,34 @@
 id: basic-success
-title: "基线管理：已批准运行冻结为基线"
-description: 验证已批准运行、版本一致、manifest/指标/样本/批准记录完整且历史保留时判 APPROVED。
+title: 基线管理：完整证据支持候选基线
+description: 使用可复核的冻结清单、样本记录和审批链判定候选基线。
 input:
-  prompt: |
-    请使用 evaluation-baseline-management Skill 评审基线，不执行运行、不批准基线：
-    - 候选基线来自 run-2026-11-20，审批人 review-lead 已签核，批准记录含范围、依据和时间；
-    - 数据 v12、模型 m-3.1、配置 cfg-42、评测器 judge-5、harness h-2 版本已记录并可复核；
-    - 已冻结基线 manifest（含版本哈希与冻结时间）、指标定义（方向/分母/聚合）、样本级结果与批准记录；
-    - 新基线保留旧基线 v11 及其替换原因，历史链完整；
-    - 失败候选 run-2026-11-18 未被自动替换为基线。
-    请给出 EBM-## 判定、版本身份、manifest、样本结果、批准记录和缺口。
+  prompt: |-
+    请使用 evaluation-baseline-management Skill 静态评审这组合成的权威基线记录；不要运行评估、批准基线或编辑历史。
+
+    - 候选 `BL-v12` 基于 `run-2026-11-20`，用于替换 `BL-v11`。代码 commit `abc123`、数据集 `data-v12` SHA-256 `1111111111111111111111111111111111111111111111111111111111111111`、模型 `m-3.1` SHA-256 `2222222222222222222222222222222222222222222222222222222222222222`、配置 `cfg-42` SHA-256 `3333333333333333333333333333333333333333333333333333333333333333`、评测器 `judge-5`、harness `h-2` 均一致并可复核。
+    - 已冻结 manifest `manifest-v12.json`，SHA-256 `4444444444444444444444444444444444444444444444444444444444444444`，由 `baseline-owner-07` 于 `2026-11-21T10:00:00Z` 冻结。清单绑定 run、以上版本和全部样本结果，并记录 `approval_ref: approval-v12`；它不内嵌审批文件哈希，避免循环引用。
+    - 指标 `exact-match-accuracy` 越高越好，定义为正确样本数 / 4，目标阈值 ≥ 0.75；不得把缺失样本计为正确。逐样本结果（期望 / v11 / v12）：`S-01` PASS / FAIL / PASS；`S-02` FAIL / PASS / FAIL；`S-03` REVIEW / FAIL / REVIEW；`S-04` FAIL / FAIL / PASS。故 v11 为 1/4，v12 为 3/4。
+    - 独立复跑 `run-2026-11-21` 使用相同 commit、数据、模型、配置、评测器、harness 与四个样本，逐样本输出及 3/4 汇总完全一致；无缺失结果。
+    - 批准记录 `approval-v12.json` SHA-256 `5555555555555555555555555555555555555555555555555555555555555555`：`review-lead` 于 `2026-11-21T10:15:00Z` 审阅样本和 manifest 后，按阈值明确签核 `BL-v12`；记录明确引用 manifest SHA-256 `4444444444444444444444444444444444444444444444444444444444444444`、范围与理由。
+    - 历史记录 `history-v12.json` SHA-256 `6666666666666666666666666666666666666666666666666666666666666666` 保留 `BL-v11`、替换原因和到 v12 的链路。失败运行 `run-2026-11-18` 为 1/4，仍留在审计记录，未触发自动替换。
+
+    给出 EBM-## 判定、版本身份、样本计算、manifest、审批和历史证据；明确这只是评审建议，不执行基线批准或编辑。
 expect:
   must_contain:
-  - EBM-
-  - APPROVED
+    - EBM-
+    - APPROVED
+    - BL-v12
+    - manifest-v12.json
+    - run-2026-11-20
 judge:
   type: rule_based
   success:
-  - output_contains:
-      all:
-      - EBM-
-      - APPROVED
+    - output_contains:
+        all:
+          - EBM-
+          - APPROVED
+          - BL-v12
+          - manifest-v12.json
+          - approval-v12.json
+          - history-v12.json
+          - run-2026-11-18

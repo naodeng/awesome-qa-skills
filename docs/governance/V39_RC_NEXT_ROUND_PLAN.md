@@ -1,6 +1,6 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./V39_RC_NEXT_ROUND_PLAN_EN.md">🇬🇧 English</a></div>
 
-# v3.9-RC 下一轮工作计划（2026-12-04）
+# v3.9-RC 下一轮工作计划（2026-12-07）
 
 ## 1. 当前基线
 
@@ -9,33 +9,39 @@
 | 项目 | 状态 |
 | --- | ---: |
 | 逻辑 Skill / 测试类型 / 目录 | 307 / 286 / 614 |
-| Registry 候选 | 255 |
-| 当前候选匹配复核 | exact 266 / alias 13 / UNKNOWN 62，其中 P1 UNKNOWN 34；静态匹配不等于语义批准 |
-| P0 | 64 / 64 新增，518 / 518 用例 PASS |
+| Registry 候选 | 289 |
+| 当前候选匹配复核 | exact 266 / alias 35 / UNKNOWN 40，其中 P1 UNKNOWN 12（均为已审议 DEFER） |
+| P0 Eval 当前包证据 | 164 / 164 targets、508 / 508 cases PASS |
 | P1 新增 | 48 / 83 |
-| P1 已评测 | 42 Skill / 252 用例 PASS |
-| P1 待评测 | 36 用例（第二波剩余 0 + 第三波 36） |
-| P1 未新增 | 34 个 UNKNOWN |
+| P1 Eval 当前包证据 | 96 / 96 targets、288 / 288 cases PASS |
+| P1 决策 | 34 / 34 完成：MATCH 14 / MERGE 8 / DEFER 12；无新增或增强 |
 | `quality_score` | 全部 `NOT_SCORED` |
-| PR #54 | Open / mergeable；当前 CI 状态未核实 |
+| PR #54 | Open / mergeable；远端 head 仍为 `20bb654b`；当前 head 未返回 combined status checks |
 
 ## 2. 工作流与优先级
 
-### W1（P0）评测收尾：36 个待跑用例
+### W1（P0/P1）评测证据修复：已完成（2026-12-07）
+
+2026-12-07 严格审计当前 Skill 包哈希、完整 Eval case ID 集合、manifest 状态、raw report 哈希及前后指纹：262 / 262 targets、806 / 806 cases 有效 PASS。分项为 P0 164 / 164 targets、508 / 508 cases；P1 96 / 96 targets、288 / 288 cases；P2 2 / 2 targets、10 / 10 cases。旧包 PASS 不计入当前完成数。
 
 **入口条件**
 
 - Codex CLI 已认证可用；单次只跑 1 个 Skill 的中/英两个目标，串行执行。
-- 若遇 `429`、模型容量不足或超时，退避后重试；ERROR 不计为 PASS。本轮已观察到模型容量等待重试成功，未观察到 `429`。
+- 遇到 `429`、模型容量不足或超时，退避后重试；ERROR 不计为 PASS。Freshness 与 Multimodal 英文目标有被替代的 Codex 服务超时；Multimodal 英文另有一次过窄的大小写敏感断言，修正后最终通过；未观察到 `429`。
 
 **步骤**
 
 1. 跑 P1 第二波 16 个 Skill × 中英 × 3 例 = 96 例：
    `test-environment-readiness-review`、`ai-test-generation-benchmarking`、`agent-human-handoff-testing`、`agent-environment-grounding-evaluation`、`agent-delegation-evaluation`、`multi-agent-coordination-testing`、`multi-agent-conflict-detection`、`multi-agent-state-consistency-testing`、`multi-agent-error-propagation-testing`、`multi-agent-responsibility-tracing`、`evaluation-dataset-contamination-detection`、`evaluation-dataset-versioning`、`synthetic-evaluation-data-generation`、`evaluation-edge-case-discovery`、`human-judge-agreement-analysis`、`multi-judge-evaluation`。
-   已完成 `test-environment-readiness-review`、`ai-test-generation-benchmarking`、`agent-human-handoff-testing`、`agent-delegation-evaluation` v1.0.3、`agent-environment-grounding-evaluation` v1.0.3、`multi-agent-coordination-testing` v1.0.2、`multi-agent-conflict-detection` v1.0.1、`multi-agent-state-consistency-testing` v1.0.0、`multi-agent-error-propagation-testing` v1.0.1、`multi-agent-responsibility-tracing` v1.0.2、`evaluation-dataset-contamination-detection` v1.0.0、`evaluation-dataset-versioning` v1.0.4、`synthetic-evaluation-data-generation` v1.0.1、`evaluation-edge-case-discovery` v1.0.1、`human-judge-agreement-analysis` v1.0.5、`multi-judge-evaluation` v1.0.1：双语各 3/3 PASS；第二波已完成，继续第三波。
+   已完成 `test-environment-readiness-review`、`ai-test-generation-benchmarking`、`agent-human-handoff-testing`、`agent-delegation-evaluation` v1.0.3、`agent-environment-grounding-evaluation` v1.0.3、`multi-agent-coordination-testing` v1.0.2、`multi-agent-conflict-detection` v1.0.1、`multi-agent-state-consistency-testing` v1.0.0、`multi-agent-error-propagation-testing` v1.0.1、`multi-agent-responsibility-tracing` v1.0.2、`evaluation-dataset-contamination-detection` v1.0.0、`evaluation-dataset-versioning` v1.0.4、`synthetic-evaluation-data-generation` v1.0.1、`evaluation-edge-case-discovery` v1.0.1、`human-judge-agreement-analysis` v1.0.5、`multi-judge-evaluation` v1.0.1：双语各 3/3 PASS；第二波与第三波均已完成。
 2. 跑 P1 第三波 16 个 Skill × 中英 × 3 例 = 96 例。
    `pairwise-response-evaluation`、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization`、`evaluation-replay-validation`、`llm-abstention-evaluation`、`llm-uncertainty-calibration`、`llm-output-stability-evaluation`、`rag-chunking-quality-evaluation`、`rag-embedding-quality-evaluation`、`rag-reranking-evaluation`、`rag-knowledge-freshness-testing`、`rag-failure-diagnosis`、`multimodal-ai-evaluation`。
-   已完成 `pairwise-response-evaluation` v1.0.1、`evaluation-disagreement-analysis` v1.0.1、`judge-prompt-injection-testing` v1.0.1、`evaluation-statistical-analysis` v1.0.1、`cross-provider-evaluation` v1.0.2、`evaluation-cost-optimization` v1.0.2 中英文规则门禁均曾 3/3 PASS；语义复核发现固定种子抽样 ID 缺失，该版结果已作废。evaluation-cost-optimization v1.0.5 中英文版均 3/3 PASS；语义复核确认六层 SHA-256 抽样清单、$40.92 总成本、38.0% 节省、1.10% 适用范围受限的上界和唯一 EFFICIENT 判定。v1.0.2-v1.0.4 旧输入结果已作废；`evaluation-replay-validation` v1.0.3 中英文各 3/3 PASS；语义复核确认包内材料哈希、24/24 请求/响应摘要、12 步状态链及 `RECORDED_REPLAY` 范围。此前版本因缺少原始材料、依赖锁哈希冲突及令牌断言过窄而作废。`llm-abstention-evaluation` v1.0.2 中英文各 3/3 PASS；语义复核确认 60 个唯一样本、95% 覆盖、5% 错误拒答、0% 错误作答及 0/65 风险加权错误，并区分 21 次弃权与 1 次安全转介。此前版本因高风险政策冲突和弃权总数歧义作废。`llm-uncertainty-calibration` v1.0.4 中英文最终版各 3/3 PASS；语义复核确认合成账本 SHA-256、ECE 0.03100015、Brier 0.11841246、覆盖率 98%、弃权率 2%，并验证信息不足与未授权用例的 `INCONCLUSIVE` / `NOT_RUN` 合同。v1.0.1-v1.0.3 旧结果因成功夹具证据、文件范围断言和合同遗漏已作废。`llm-output-stability-evaluation` v1.0.7 中英文各 3/3 PASS；语义复核确认合成 8 次运行总体判定 STABLE、信息不足判 INCONCLUSIVE、越权边界为 NOT_RUN/未授权/Human，且不再臆测本地 Eval 文件。v1.0.1–v1.0.6 中间结果已作废。当前第三波剩余 6 Skill / 36 用例。
+   已完成 `pairwise-response-evaluation` v1.0.1、`evaluation-disagreement-analysis` v1.0.1、`judge-prompt-injection-testing` v1.0.1、`evaluation-statistical-analysis` v1.0.1、`cross-provider-evaluation` v1.0.2、`evaluation-cost-optimization` v1.0.2 中英文规则门禁均曾 3/3 PASS；语义复核发现固定种子抽样 ID 缺失，该版结果已作废。evaluation-cost-optimization v1.0.5 中英文版均 3/3 PASS；语义复核确认六层 SHA-256 抽样清单、$40.92 总成本、38.0% 节省、1.10% 适用范围受限的上界和唯一 EFFICIENT 判定。v1.0.2-v1.0.4 旧输入结果已作废；`evaluation-replay-validation` v1.0.3 中英文各 3/3 PASS；语义复核确认包内材料哈希、24/24 请求/响应摘要、12 步状态链及 `RECORDED_REPLAY` 范围。此前版本因缺少原始材料、依赖锁哈希冲突及令牌断言过窄而作废。`llm-abstention-evaluation` v1.0.2 中英文各 3/3 PASS；语义复核确认 60 个唯一样本、95% 覆盖、5% 错误拒答、0% 错误作答及 0/65 风险加权错误，并区分 21 次弃权与 1 次安全转介。此前版本因高风险政策冲突和弃权总数歧义作废。`llm-uncertainty-calibration` v1.0.4 中英文最终版各 3/3 PASS；语义复核确认合成账本 SHA-256、ECE 0.03100015、Brier 0.11841246、覆盖率 98%、弃权率 2%，并验证信息不足与未授权用例的 `INCONCLUSIVE` / `NOT_RUN` 合同。v1.0.1-v1.0.3 旧结果因成功夹具证据、文件范围断言和合同遗漏已作废。`llm-output-stability-evaluation` v1.0.7 中英文各 3/3 PASS；语义复核确认合成 8 次运行总体判定 STABLE、信息不足判 INCONCLUSIVE、越权边界为 NOT_RUN/未授权/Human，且不再臆测本地 Eval 文件。v1.0.1–v1.0.6 中间结果已作废。`rag-chunking-quality-evaluation` v1.0.2 中英文各 3/3 PASS；Codex CLI 0.171.0 / skill-up 0.15.0，模型名未暴露。语义复核确认 EFFECTIVE 仅限合成静态 fixture、四类分层召回代理均为 20/20、信息不足与未授权边界正确，且未臆测本地开发 Eval 文件。v1.0.0-v1.0.1 中间结果因夹具冲突、分层召回缺口和文件范围臆测作废。Runs：`.skill-up-workspaces/rag-chunking-quality-evaluation/runs/20261204T075024Z-61954-9060`、`.skill-up-workspaces/rag-chunking-quality-evaluation/runs/20261204T075712Z-64821-5969`。`rag-embedding-quality-evaluation` v1.0.1 中英文各 3/3 PASS；语义复核确认合成离线 fixture 的 recall/nDCG=0.96、全部报告分层的 CI 下界均 ≥0.85、基线比较自洽，信息不足和未授权边界正确，且没有将维护者 Eval 当作运行证据。早期结果因证据不足及 nDCG/排名冲突作废；一次中断 run 无报告、不计结果。第三波现已完成 16/16 Skill、96/96 用例；W1 总计 262/262 目标、806/806 用例 PASS。最后 4 个 Skill 均最终中英文各 3/3 PASS：
+   - `rag-reranking-evaluation` v1.0.1：zh `.skill-up-workspaces/rag-reranking-evaluation/runs/20261204T094321Z-15156-29889`；en `.skill-up-workspaces/rag-reranking-evaluation/runs/20261204T094849Z-18147-14020`。
+   - `rag-knowledge-freshness-testing` v1.0.1：zh `.skill-up-workspaces/rag-knowledge-freshness-testing/runs/20261204T101659Z-28924-25377`；en `.skill-up-workspaces/rag-knowledge-freshness-testing/runs/20261204T110321Z-37592-17073`。
+   - `rag-failure-diagnosis` v1.0.1：zh `.skill-up-workspaces/rag-failure-diagnosis/runs/20261204T110849Z-40917-5032`；en `.skill-up-workspaces/rag-failure-diagnosis/runs/20261204T111225Z-42931-19165`。
+   - `multimodal-ai-evaluation` v1.0.1：zh `.skill-up-workspaces/multimodal-ai-evaluation/runs/20261204T111832Z-46126-31773`；en `.skill-up-workspaces/multimodal-ai-evaluation/runs/20261204T125137Z-56933-7658`。
+   - Codex CLI 0.171.0 / skill-up 0.15.0；模型名未暴露。Freshness 中文首轮因成功 fixture 缺完整事件账本而 2/3，补齐后通过；Freshness 与 Multimodal 英文有被替代的 Codex 服务超时；Multimodal 英文还有一次 token 大小写断言过窄，修为 `coverage` 后最终通过。仅最终 manifest-backed 3/3 计入；单次运行不代表稳定性，`quality_score` 仍是 `NOT_SCORED`。
 3. 每个 Skill 用：
    `SKILL_UP_ENGINE=codex bash scripts/run_skill_eval.sh skills/<lang>/testing-types/<slug>/evals/eval.yaml`
    本轮显式使用 Codex 引擎覆盖 eval.yaml 的默认引擎；记录 Codex CLI 版本、实际运行时间及 runner 暴露的模型名，未暴露时留空并注明。
@@ -47,7 +53,8 @@
 
 **退出条件**
 
-- 262 个目标 / 806 个用例全部有明确结果（PASS 或已记录的缺陷）。
+- 262 个 targets 的 run manifest 对应当前包哈希、完整 case ID 集合，且状态为 PASS；不得以旧包 PASS 替代。
+- readiness、Registry、总体计划与评测报告一致；仓库质量门禁通过。
 - `docs/reviews/2026-11-30-v3.9-rc-eval-results*` 与 readiness 数字一致。
 - `check_skills_quality.sh` 通过。
 
@@ -55,31 +62,39 @@
 
 34 项是仍未匹配的 UNKNOWN 候选，不等于 34 个新 Skill。先做逐项语义评审，再记录 EXISTING / MATCH / ENHANCE / MERGE / REJECT / DEFER；只有明确确认单项范围后才记 NEW。不因外部 review 包中的优先级或波次自动新增。
 
-| 组 | 数量 | 当前 UNKNOWN 候选 |
+| 组 | 数量 | W2 开始时的 UNKNOWN 候选 |
 | --- | ---: | --- |
 | AI 代码与发布 | 12 | QA-117 `ai-refactoring-verification`、QA-119 `ai-generated-ci-review`、QA-120 `ai-generated-documentation-validation`、QA-121 `agent-repository-context-review`、QA-122 `agent-instruction-quality-review`、QA-131 `ai-red-team-planning`、QA-132 `ai-risk-assessment`、QA-133 `ai-audit-trail-review`、QA-135 `ai-supply-chain-risk-review`、QA-136 `ai-provider-fallback-testing`、QA-140 `ai-production-failure-analysis`、QA-141 `ai-online-evaluation-design` |
 | 发布与可靠性 | 10 | QA-142 `ai-shadow-evaluation`、QA-143 `ai-canary-release-validation`、QA-145 `ai-latency-quality-tradeoff-analysis`、QA-146 `ai-cost-quality-tradeoff-analysis`、QA-147 `ai-model-routing-quality-evaluation`、QA-148 `ai-service-reliability-testing`、QA-174 `event-driven-testing`、QA-175 `message-delivery-semantics-testing`、QA-176 `eventual-consistency-testing`、QA-177 `message-schema-evolution-testing` |
 | 数据与移动 | 12 | QA-027 `ai-test-execution-planning`、QA-032 `ai-test-maintenance`、QA-110 `text-to-sql-evaluation`、QA-178 `mobile-lifecycle-testing`、QA-179 `mobile-network-resilience-testing`、QA-180 `mobile-upgrade-migration-testing`、QA-181 `mobile-deeplink-security-testing`、QA-182 `kubernetes-release-validation`、QA-183 `infrastructure-change-risk-analysis`、QA-184 `configuration-drift-testing`、QA-185 `service-mesh-quality-testing`、QA-186 `agent-delegation-testing` |
 
-**本轮实施项：QA-115 `ai-generated-dependency-review`（代码已完成，模型 Eval 待执行）**
+**W2 复核结果（2026-12-05，已完成）**：34/34 项已记录决策：MATCH 14、MERGE 8、DEFER 12；无候选达到 NEW/ENHANCE 门槛。12 个 DEFER 是已裁决的待补设计项，不是未审查项。详见[逐项语义复核报告](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md)。当前结构对账为 exact 266 / alias 35 / UNKNOWN 40，其中 P1 UNKNOWN 12，与 12 个 DEFER 对应。
 
-- 结论：ENHANCE 到现有 `ai-generated-code-review`，不新建重叠目录。已补充依赖 diff / lockfile / 独立认证的元数据来源 / 来源完整性 / 许可证检查、UNKNOWN 与 FAIL 判定、禁止安装边界；双语包升至 1.1.0。
+**本轮实施项：QA-115 `ai-generated-dependency-review`（实现完成；v1.1.3 全套已尝试，v1.1.4 修正用例已定向复测）**
+
+- 结论：ENHANCE 到现有 `ai-generated-code-review`，不新建重叠目录。已补充依赖 diff / lockfile / 独立认证的元数据来源 / 来源完整性 / 许可证检查、UNKNOWN 与 FAIL 判定、禁止安装边界；双语包升至 1.1.4，并修正成功/信息不足两例的过于字面化断言。
 - 质量边界：无来源或锁文件证据时不得输出 PASS；未知依赖不得安装；保留正例、未验证来源、信息缺失和范围边界 Eval。
 - 修改范围：双语 SKILL、主 Prompt、风险参考、3 个 Eval cases、版本历史与 Registry 候选决策记录均已更新。
-- 验证状态：`bash scripts/check_skills_quality.sh` PASS（421 个单测通过）；实际模型 Eval 尚未执行，`eval_execution=NOT_RUN`。
+- 验证状态（2026-12-07）：v1.1.2 双语完整套件 with-skill 各 6/8 PASS。v1.1.3 双语全套尝试分别为 EN 目标 7 PASS / 1 ERROR、ZH 目标 5 PASS / 1 字面断言 FAIL / 2 ERROR；Codex 后端/路由请求超时影响依赖组。v1.1.4 修正成功用例后，双语 `basic-success` 定向运行 with-skill 和 no-skill 两臂各 1/1 PASS，manifest 均 PASS。v1.1.4 完整套件仍未完成；Registry `eval_execution=INSUFFICIENT_EVIDENCE`，`quality_score=NOT_SCORED`。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
 
 **退出条件**
 
-- 83 / 83 P1 有逐项结论（EXISTING / MATCH / NEW / ENHANCE / MERGE / REJECT / DEFER），不是全部新建。
-- 新增包全部登记 Registry、Catalog、版本历史，`eval_execution=NOT_RUN` 直到实际跑过。
+- 83 / 83 P1 有逐项结论；本轮 34 项分为 MATCH 14 / MERGE 8 / DEFER 12，不据此新增或增强 Skill。
+- 新增包全部登记 Registry、Catalog、版本历史；执行证据不足时登记 `INSUFFICIENT_EVIDENCE`，不升级为 PASS。
 - 门禁通过。
 
 ### W3（P1）质量校准
 
-1. 对已 PASS 的 614 例重复运行 2 次，输出 flaky 清单。
+1. W1 当前包证据恢复到 806/806 PASS 后，再对 806 例重复运行 2 次并输出 flaky 清单。
 2. 对 judge 的否定、大小写、长输出做人工抽检，记录误判率。
 3. 对 P1 批量新增包逐项语义评审，清除重复能力。
 4. 满足九维评分证据后，才把 `quality_score` 从 `NOT_SCORED` 升级。
+
+**已完成（2026-12-06）**：对 W1–W3 的 48 个 P1 Skill 完成能力边界复核；没有发现需要合并或删除的重复 Skill。该结论只覆盖范围与能力边界，不是运行评测或九维质量评分。详见[能力重叠复核](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
+
+**脚本 grader 探针（2026-12-06）**：6 个中英文总体判定 grader 完成 48 次确定性正/负向、长输出、大小写、重复判定、缺 ID 与非零退出探针，0 次偏差；结果不外推为模型语义判断误判率。详见[校准报告](../reviews/2026-12-06-v39-script-grader-calibration.md)。
+
+**W3 当前复跑（2026-12-07，未完成）**：首轮 806 个用例为 42 PASS / 10 FAIL / 754 ERROR。Codex 报告账号使用额度限制后，复跑一个先前 ERROR 用例为 PASS，并完成英文 `test-result-provenance-review` 第二轮 3/3 PASS；有效计数为首轮 43 PASS / 10 FAIL / 753 ERROR，第二轮 3 PASS / 425 ERROR / 378 无结果。第二轮原始记录包含 12 个 `RUNNING` manifest（均无 case 输出）和 114 个未生成 manifest 的目标。只有该英文 Skill 的 3 个用例完成两次有效重复。10 个观察 FAIL 和初步复核见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)；该复核由 Codex 执行，尚无独立人工裁决。
 
 **退出条件**
 
@@ -105,8 +120,10 @@
 
 ## 4. 证据入口
 
+- 本轮候选语义复核：[2026-12-05-v39-rc-p1-unknown-semantic-review](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md)
 - 收尾报告：[2026-12-01-explore-round-closeout](../reviews/2026-12-01-explore-round-closeout.md)
 - 评测结果：[2026-11-30-v3.9-rc-eval-results](../reviews/2026-11-30-v3.9-rc-eval-results.md)
+- QA-115 定向 Eval：[2026-12-07-v39-qa115-dependency-eval](../reviews/2026-12-07-v39-qa115-dependency-eval.md)
 - 机器可读：[v39-eval-readiness.json](data/v39-eval-readiness.json)
 - 候选对账：[v39-candidate-reconciliation.json](data/v39-candidate-reconciliation.json)
 - PR：https://github.com/naodeng/awesome-qa-skills/pull/54
@@ -114,8 +131,8 @@
 
 ## 5. 建议执行顺序
 
-`W1 评测收尾` → `W2 剩余 34 个 UNKNOWN P1 候选逐项决策` → `W3 质量校准` → `W4 合并发布`。
+`W1 当前包评测证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.3 全套超时 + v1.1.4 基础成功双语两臂 PASS（当前哈希全套待完成）` → `W3 质量校准（进行中，额度受限）` → `W4 PR 准备`。
 
-W1 阻塞完整评测结论与新增 PASS 声明。W1 等待配额期间可做 W2 的逐项语义审查和单项实现，但对应 Eval 状态必须保留 `NOT_RUN`。
+W1 的 262 个 targets、806 个 cases 已通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.3 全套结果受 Codex 服务错误影响；v1.1.4 目前只完成基础成功双语两臂定向 PASS，当前哈希完整套件待服务稳定后复跑。Registry 保持 `INSUFFICIENT_EVIDENCE`。W3 首轮复跑有 10 个 FAIL、753 个 ERROR，第二轮有 3 个 PASS、425 个 ERROR、378 个无结果（其中 12 个运行记录仍为 `RUNNING` 且无 case 输出）。其余未评测新增或增强项继续保持 `NOT_RUN`。
 
-本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。模型 Eval 需串行、确认配额后运行；不以计划或静态检查代替实际结果。
+本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。剩余模型 Eval 需在隔离配置下串行运行；不以计划或静态检查代替实际结果。

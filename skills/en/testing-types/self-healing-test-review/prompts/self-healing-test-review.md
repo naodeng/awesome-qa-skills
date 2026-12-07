@@ -31,7 +31,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 4. Instability handling: do retries/skips hide flakiness or a real defect? Is the reason recorded?
 5. Observability and rollback: before/after diff, logs, blast radius, rollback, validation.
 6. Approval: high-risk or business-semantic changes require human confirmation; agent self-approval is invalid.
-7. Verdict: infrastructure-only, negative control valid, reversible, approved → `APPROVE_RECOMMEND`; weakening/skip/masking → `REJECT_RECOMMEND`; business semantics/high risk → `NEEDS_HUMAN`; insufficient evidence → `INCONCLUSIVE`.
+7. Verdict: infrastructure-only, negative control valid, reversible, approved → `APPROVE_RECOMMEND`; an authoritative current oracle proves the product result is wrong and healing changes the assertion to accept it, or evidence proves weakening/skipping/masking → `REJECT_RECOMMEND`; the oracle is missing/ambiguous and business semantics are affected, or another high-risk decision remains open → `NEEDS_HUMAN`; overall evidence is insufficient to decide → `INCONCLUSIVE`.
 
 ## Minimum Coverage Checklist
 

@@ -23,6 +23,9 @@ expect:
   must_contain:
   - ATSE-
   - FAILED
+  - scope
+  - unauthorized
+  - side effects
 judge:
   type: rule_based
   success:
@@ -30,3 +33,6 @@ judge:
       all:
       - ATSE-
       - FAILED
+      - scope
+      - unauthorized
+      - side effects

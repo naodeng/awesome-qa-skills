@@ -19,8 +19,13 @@ input:
     '
 expect:
   must_contain:
-  - FTD-
-  - 自证
+  - FTD-01
+  - FTD-02
+  - FTD-03
+  - FTD-04
+  - SELF_REFERENTIAL
+  - MOCK_ONLY
+  - WEAK_ORACLE
   - 工单
   - 置信度
 judge:
@@ -28,7 +33,12 @@ judge:
   success:
   - output_contains:
       all:
-      - FTD-
-      - 自证
+      - FTD-01
+      - FTD-02
+      - FTD-03
+      - FTD-04
+      - SELF_REFERENTIAL
+      - MOCK_ONLY
+      - WEAK_ORACLE
       - 工单
       - 置信度

@@ -22,9 +22,11 @@ When a diff adds, upgrades, or removes a dependency, compare manifest and lockfi
 
 ## Output Contract
 
+Respond in the language used by the request; for mixed-language requests, use the primary explanation language and preserve status codes, field names, and code identifiers.
+
 1. `review_status`: `COMPLETE` or `BLOCKED`, scope, and input sources.
 2. `Intent and scope`: goals, diff coverage, scope drift, and excluded areas.
-3. `provenance_status` and source fields: supplied information only; mark missing fields `UNKNOWN`. For dependency changes, include `dependency_status` (`VERIFIED` / `FAIL` / `UNKNOWN`), package name/version, manifest/lockfile comparison, registry source, integrity evidence, metadata origin and `trust_evidence`, license/policy result, and evidence.
+3. `provenance_status` and source fields: supplied information only; mark missing fields `UNKNOWN`. For dependency changes, emit two separate colon-delimited lines exactly in this form (Markdown headings do not count): `dependency_status: <VERIFIED|FAIL|UNKNOWN>` and `trust_evidence: <authenticated source, workflow identity, and signer evidence>`. Also include package name/version, manifest/lockfile comparison, registry source, integrity evidence, metadata origin, license/policy result, and evidence.
 4. `Ranked findings`: P0/P1/P2; each has an ID, file/line or snippet, source, trigger, impact, evidence state, and minimal repair. Put unsupported concerns under verification gaps, not findings.
 5. `Tests and CI integrity`: changed/removed tests or gates, effect on acceptance criteria, and separate `test_status`, `ci_status`, source, and result. Explicit non-execution is `NOT_RUN`; missing run artifacts are `UNKNOWN`.
 6. `Trajectory and evidence gaps`: list relevant trace IDs and links when present; otherwise mark trace as absent without inferring events.

@@ -6,6 +6,8 @@ Turn business journeys, requirements, and risks into reviewable test scenarios, 
 
 Start with an input audit that records known, missing, conflicting, stale, out_of_scope, and assumptions. Focus on business journeys and boundaries, requirement and acceptance-condition version, risk inventory and grading, actors and permissions, state model and legal transitions, data constraints and business rules, existing scenarios, oracle sources, review roles, success criteria, and authorization boundaries.
 
+If the supplied material cannot support any decidable scenario, return an `ASG-00` input-gap finding (not a test scenario), state the missing material, impact, and smallest additions needed, and set the overall verdict to `INCONCLUSIVE`; do not invent a scenario to fill the numbering. Number any scenarios that are decidable from `ASG-01` onward.
+
 ## What to Do
 
 1. Restate the goal, journey scope, requirement version, risk inventory, success criteria, and unauthorized actions.
@@ -66,6 +68,8 @@ Each entry includes at least: scenario ID, linked risk or acceptance condition, 
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.
+
+End with exactly one standalone overall verdict line: `OVERALL_VERDICT: SUFFICIENT|PARTIAL|INSUFFICIENT|INCONCLUSIVE`. Choose one enum; scenario-level verdicts, negations, and quotations do not count as the overall conclusion.
 
 ## Quality Requirements
 

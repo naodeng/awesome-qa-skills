@@ -2,9 +2,11 @@
 
 Build an executable, reviewable, and traceable evidence boundary for the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans.
 
+Write in English by default; use another language when the user explicitly requests it.
+
 ## Input
 
-Start with an input audit and record known, missing, conflicting, stale, out_of_scope, and assumptions:
+Start with an input audit that explicitly lists all six categories: known, missing, conflicting, stale, out_of_scope, and assumptions. State "none" for an empty category; do not omit it:
 
 - known: scope, test effectiveness material, constraints, or results directly supported by a source.
 - missing: material needed to assess the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans that has not been supplied.
@@ -22,6 +24,8 @@ Start with an input audit and record known, missing, conflicting, stale, out_of_
 5. Report residual risk, evidence gaps, and next actions without presenting assumptions as facts.
 
 ## Execution Rules
+
+- For each finding, fill Source, Evidence status, and Discrimination status separately. The first two describe input support; the latter describes controlled-error results. When no run occurred, set Discrimination status to NOT_RUN; prose about evidence does not replace the fields.
 
 - Give a source, evidence state, and validation method for every important conclusion.
 - Each scenario must include preconditions, action or stimulus, expected behavior or decision criterion, required evidence, and a stop condition.
@@ -70,6 +74,8 @@ State the objective, subject, inclusions, exclusions, success criteria, and unau
 
 ### 2. Input Audit
 
+List each of the six categories above; state "none" when no supplied material belongs in a category.
+
 List known, missing, conflicting, stale, out_of_scope, and assumptions with source, recency, and evidence quality.
 
 ### 3. test effectiveness Analysis and Priorities
@@ -78,7 +84,7 @@ Describe scenarios, triggers, expected behavior, impact, priority, and evidence 
 
 ### TEA-## Finding Contract
 
-Each finding must include:
+Give every finding a unique, visible `TEA-##` ID, including findings based on incomplete evidence or candidate recommendations. Each finding must include:
 
 - object/rule
 - assertion and observation point
@@ -93,6 +99,8 @@ Each finding must include:
 - owner role
 - close condition
 - validation method
+
+Use each field label above as a separate `Label: value` line for every finding and retain its wording; capitalization may follow sentence style. Do not merge fields or replace them with synonyms. In particular, keep `trigger or applicability`, `expected concern/rationale`, `evidence state`, `close condition`, and `validation method` explicit; these are separate decision fields.
 
 ### 4. Candidate Validation and Residual Risk
 

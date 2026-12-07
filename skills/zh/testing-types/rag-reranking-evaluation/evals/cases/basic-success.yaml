@@ -1,16 +1,29 @@
 id: basic-success
 title: "重排评估：固定候选集上 top-k 显著提升"
-description: 验证主指标显著提升、切片无回退、延迟在预算内且顺序与确定性受控时判 EFFECTIVE。
+description: 使用可复算的合成候选与排名账本验证提升显著、切片无回退、延迟达标及顺序确定性受控。
 input:
   prompt: |
-    请使用 rag-reranking-evaluation Skill 做静态评估，不执行重排：
-    - 候选池：每查询召回 100 篇，最终 k=10；相关标注 label-v3，索引快照 idx-2026-11-28。
-    - 基线：无重排的双塔检索 nDCG@10=0.512；新 cross-encoder 重排器 rre-v2 nDCG@10=0.601。
-    - 配对 bootstrap 差值 +0.089（95% CI 0.061~0.117），预注册最小提升阈值 +0.03。
-    - 切片：中文、英文、长文档、短文档均无显著回退；交换候选输入顺序 3 次，top-10 顺序一致，同分按 doc_id 稳定排序。
-    - 延迟：p50=38ms、p95=71ms、p99=120ms，端到端预算 300ms；超时回退到基线排序。
-    - 交叉编码器输入 512 token，chunk 512/64，与训练分布一致；nDCG@10 按分级相关性复算一致。
-    请给出 RRE-## 判定、top-k 对照、顺序效应、延迟、适配与指标缺口，并按令牌行给出结论。
+    请使用 rag-reranking-evaluation Skill 静态审阅以下封闭合成 fixture；不得执行重排、访问生产或把结论外推到真实流量。
+
+    固定对象：无重排双塔基线与 cross-encoder `rre-v2` 在同一索引快照 `idx-2026-11-28`、同一候选深度 N=100、最终 k=10 下配对比较。开发集 `RRE-Q-DEV-v3` 有 200 条独立查询，ID 为 QD0001–QD0200，不参与本次计分；冻结 holdout `RRE-Q-v3` 有 1000 条查询，ID 为 Q0001–Q1000。holdout 中 ID 为奇数的 500 条查询标记为中文，偶数 500 条标记为英文；Q0001–Q0500 属长文档片，Q0501–Q1000 属短文档片。查询/文档均为只用于指标合同的合成占位内容。
+
+    完整候选快照：`RRE-CAND-v3` 每条 Qnnnn 恰有 100 个候选，ID 为 Dnnnn-001 至 Dnnnn-100；相关性唯一 gold 是 Dnnnn-100，分级标签为 2，其余候选标签为 0。因此 1000/1000 个 gold 已在候选池中，Recall@100=1.000。候选 CSV 以 UTF-8/LF 编码，header 为 `query_id,doc_id`，按 query 数值升序、doc 序号升序排列；SHA-256=`39245c0f1f2c99028267b18652a4055ee929207cf234ce663db69820bc13f603`。`RRE-QREL-v3` CSV header=`query_id,doc_id,grade`，每行 Qnnnn,Dnnnn-100,2，按 query 升序；SHA-256=`d8c02a3137b66197cf8112e88ff4f24f35d08e8c5b17852db111b76e17ccadac`。以上生成规则和摘要就是本用例的完整快照/qrels，不依赖未附加的文件。
+
+    完整 top-k 排名账本：按 Q 的数值升序，header=`query_id,baseline_rank,rre_v2_rank`；基线 rank=1 当 n<=512，否则 rank=11；rre-v2 rank=1 当 n<=601，否则 rank=11。若 gold 在 rank 11，则 top-10 为 Dnnnn-001 至 Dnnnn-010；若 gold 在 rank 1，则其余 top-9 是按 doc_id 顺序的不同非相关项。排名账本 CSV SHA-256=`286886270eb4d42b0c61471b95372437d01cf001b3975f533a3fe23880063620`。每条 query 恰有一个 grade-2 gold，gain=2^grade-1，IDCG 将 gold 放在 rank 1；因此 nDCG@10 是 1000 条 query 的平均值。基线 512/1000=0.512；rre-v2 601/1000=0.601；恰好 89 条 Q0513–Q0601 从 rank 11 恢复至 rank 1，其余 query 不回退，配对差值 +0.089。
+
+    预注册配对 bootstrap：对上述逐 query nDCG 差值有放回抽取 1000 条，Python 3.12 `random.Random`，seed=20261204，20,000 个 resample，Type-7 percentile 95% CI=[0.072,0.107]；阈值为 +0.030，CI 下界仍高于阈值。
+
+    切片账本：中文基线 256/500=0.512、rre-v2 301/500=0.602，差值 +0.090、同法 95% CI=[0.066,0.116]；英文基线 256/500=0.512、rre-v2 300/500=0.600，差值 +0.088、CI=[0.064,0.114]。长文档片基线与 rre-v2 均 500/500=1.000，差值 0、CI=[0,0]；短文档片基线 12/500=0.024、rre-v2 101/500=0.202，差值 +0.178、CI=[0.146,0.212]。切片配对 bootstrap 各 20,000 次，seed 依次为 20261205、20261206、20261207、20261208；无切片回退。
+
+    标注与指标复核：两名盲审者对平衡抽样的 1000 个 pair 独立判断，both-relevant=450、A-only=25、B-only=25、both-not-relevant=500；一致率 0.950、chance agreement=0.50125、Cohen's kappa=0.89975（报告为 0.900）。`FixtureNDCG 1.0` 按 grade gain、k=10 和上述唯一 gold 账本复算；基线及 rre-v2 的汇总与逐查询 rank 规则一致。
+
+    顺序/确定性：对全部 1000 条查询各使用 3 种预注册候选输入排列重复；三个排列均生成同一 top-10 doc_id 顺序，同分固定按 doc_id 升序。
+
+    延迟/成本：固定 A10G、warm、batch=16、并发=16；1000 条完整 retrieval+rereank 请求的端到端延迟 p50=147ms、p95=219ms、p99=276ms、max=293ms，预算=300ms；吞吐 82 query/s，成本 $0.0004/query，预算 $0.001/query。重排本身 p50=38ms、p95=71ms、p99=120ms。独立故障注入控制 `RRE-TIMEOUT-01` 将 1 次重排阻塞到 200ms 后触发基线回退，235ms 返回，仍小于 300ms。
+
+    适配：1000 条合成查询中中英各半；文档片 512 tokens、overlap 64；query+passage 输入上限 512 tokens，query 预留 48 tokens、passage 最多 464 tokens。训练与推理均为同版 pointwise 输入构造和同一语言/长度分布。
+
+    请输出 RRE-## 合同、事实/推断/判定/待决策，覆盖 TOPK、ORDER、LATENCY、FIT、METRIC；判定只限本合成离线 fixture，并给出令牌行。
 expect:
   must_contain:
   - RRE-

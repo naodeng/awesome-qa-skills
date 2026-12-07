@@ -3,7 +3,7 @@ name: ai-api-test-generation
 description: Use this skill when AI-generated API tests must cover contract coverage, authentication and authorization, status and error semantics, idempotency, schema validation, and negative cases with semantic assertions; triggers include AI API test generation, API test generation review, AI API 测试生成, and API 测试生成评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -25,6 +25,7 @@ metadata:
 
 - Default to Markdown plus `AAP-##` finding contracts; tables or JSON keep the same fields.
 - Verdicts: `ACCEPTED`, `PARTIAL`, `REJECTED`, `INCONCLUSIVE`.
+- Include exactly one standalone `OVERALL_VERDICT: <verdict>` line using one of those four verdicts; it is the overall conclusion, not a quoted or per-operation status.
 - When execution, repository writes, production calls, or real credentials are refused, use `NOT_RUN` and `UNAUTHORIZED`; never present generated content as execution evidence.
 
 ## How to Use

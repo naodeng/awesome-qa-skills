@@ -3,14 +3,46 @@ title: 'Chunking evaluation: boundaries, context, recall, and metadata hold'
 description: Verifies EFFECTIVE when boundaries, context, overlap, metadata, and labeled recall meet the declared target.
 input:
   prompt: |
-    Use the rag-chunking-quality-evaluation skill for a static evaluation only; do not edit chunking configuration, rebuild the index, or run retrieval:
-    - Document set: 120 product manual pages, half Chinese and half English; split on H2 headings and paragraphs, 300–500 tokens, 15% overlap.
-    - Context: every chunk keeps heading path, document ID, version, page, and tenant ACL; table chunks repeat the header row.
-    - Boundaries: 20 sampled chunks show no mid-sentence splits, lost table headers, or split code blocks.
-    - Size: the embedding model limit is 8192 tokens; the largest chunk is 520 tokens with P95 at 480, so no chunk exceeds the limit.
-    - Metadata: doc_id, source, version, section_path, page, language, and tenant are all present.
-    - Recall: 40 queries with labeled supporting passages; top-5 hits 37, target recall@5 >= 0.85; overlap is declared at fixed 15% with no duplicate chunks.
-    Give the RCQ-## verdict with boundary, context, size, overlap, metadata, and recall evidence and gaps, keeping the Input Audit section.
+    Use the rag-chunking-quality-evaluation skill to assess this synthetic Eval fixture. These values are fixture data, not claims about real customers or production. Perform static review only; do not change configuration, rebuild an index, or issue retrieval queries.
+
+    Scope and versions: document set FIXTURE-DOCSET-120/v3 contains 120 masked synthetic product manuals, 60 Chinese and 60 English, snapshot date 2026-11-30; index snapshot IDX-FIXTURE-v5. Chunker FixtureSectionChunker 1.2.0. Manifest MF-01 binds the source and index versions.
+
+    Fixed configuration: cl100k_base counts the final embedding payload (text plus included context metadata); target size 300–500 tokens; split on H1/H2, paragraphs, and lists; split tables on complete rows and repeat the header in every chunk; keep code blocks atomic; no parent-child chunks. Embedding input limit is 8192 tokens.
+
+    Full size report SR-01: 8,412 chunks; minimum 304, median 410, P95 480, maximum 500 tokens. All 8,412 chunks are within both the configured range and model limit.
+
+    Sampling and snapshot SS-01: stratified by language × content type with a fixed seed; 20 chunks total: Chinese/English prose four each, tables two each, lists two each, and code two each. The following are the complete boundary excerpts for all 20 samples (source → chunk):
+    S01 zh prose: “密码重置邮件将在两分钟内发送。” → “账户安全 > 密码重置：密码重置邮件将在两分钟内发送。”
+    S02 zh prose: “若邮件未到达，请检查垃圾邮件文件夹。” → “账户安全 > 密码重置：若邮件未到达，请检查垃圾邮件文件夹。”
+    S03 zh prose: “订单提交后可在订单页查看处理状态。” → “订单管理 > 状态：订单提交后可在订单页查看处理状态。”
+    S04 zh prose: “退款将在审核通过后的五个工作日内原路退回。” → “售后 > 退款：退款将在审核通过后的五个工作日内原路退回。”
+    S05 en prose: “A reset link expires after thirty minutes.” → “Account security > Reset: A reset link expires after thirty minutes.”
+    S06 en prose: “The order page shows the latest processing state.” → “Orders > Status: The order page shows the latest processing state.”
+    S07 en prose: “Refunds return to the original payment method.” → “Support > Refunds: Refunds return to the original payment method.”
+    S08 en prose: “An invoice is available after payment settles.” → “Billing > Invoices: An invoice is available after payment settles.”
+    S09 zh table: source header “状态 | 含义”, row “已受理 | 请求已进入队列” → chunk “状态 | 含义；已受理 | 请求已进入队列”.
+    S10 zh table: source header “代码 | 说明”, row “E14 | 地址缺少门牌号” → chunk “代码 | 说明；E14 | 地址缺少门牌号”.
+    S11 en table: source header “State | Meaning”, row “Queued | Request accepted” → chunk “State | Meaning; Queued | Request accepted”.
+    S12 en table: source header “Code | Action”, row “E14 | Add a street number” → chunk “Code | Action; E14 | Add a street number”.
+    S13 zh list: complete items “1. 打开订单页。2. 选择需要处理的订单。” → same chunk retains both items and section_path “订单管理 > 操作”.
+    S14 zh list: complete items “1. 进入账户设置。2. 选择安全验证。” → same chunk retains both items and section_path “账户 > 安全”.
+    S15 en list: complete items “1. Open Settings. 2. Select Security.” → same chunk retains both items and section_path “Account > Security”.
+    S16 en list: complete items “1. Open Orders. 2. Select an order.” → same chunk retains both items and section_path “Orders > Manage”.
+    S17 zh code: source and chunk both contain the complete three lines if status == READY: / indented return submit() / return wait(); not split.
+    S18 zh code: source and chunk both contain the complete three lines for item in items: / indented validate(item) / save(item); not split.
+    S19 en code: source and chunk both contain the complete three lines if result == OK: / indented emit(result) / raise RetryError; not split.
+    S20 en code: source and chunk both contain the complete three lines for record in records: / indented normalize(record) / write(record); not split.
+    SS-01 records no sentence, list-item, table-header, or code-block split in all 20 rows. Each row has a source span, chunk ID, and sampling stratum.
+
+    Sample metadata rows are deterministic: Snn has doc_id DOC-nn, source manuals/DOC-nn, version v3, page 100+nn, section_path from its listed heading or Samples/<type>/Snn when no heading is shown, language as shown, effective_at 2026-10-01, and acl_policy_id ACL-TENANT-V1. Odd nn uses tenant_id TENANT-A; even nn uses TENANT-B. The frozen policy allows access only when tenant_id belongs to the requesting principal's authorized tenant set.
+
+    Overlap report OR-01: adjacent overlap is shared tokens / preceding chunk tokens; configured and measured overlap are both 15%. Full-corpus hash deduplication found zero duplicate payloads among 8,412 chunks; sampled adjacent pairs preserve context, and overlap does not duplicate the same labeled support passage.
+
+    Metadata and ACL report MR-01: all 8,412/8,412 chunks contain doc_id, source, version, section_path, page, language, tenant_id, acl_policy_id, and effective_at. The access rule requires tenant_id to belong to the requesting principal’s authorized tenant set; acl_policy_id refers to the frozen policy in MF-01. All 20 samples trace to their sources. Documents have versions and effective dates.
+
+    Recall proxy ledger RL-01: this is a supplied static synthetic record, not retrieval performed for this evaluation. Each of 20 fixed queries has exactly one labeled supporting passage; Qnn's only gold passage Pnn is the source text for Snn above and is carried by chunk Cnn. Queries: Q01 “密码重置邮件何时发送?”; Q02 “邮件未到达怎么办?”; Q03 “订单状态在哪查看?”; Q04 “退款何时原路退回?”; Q05 “When does a reset link expire?”; Q06 “Where can I see the latest order state?”; Q07 “How are refunds returned?”; Q08 “When is an invoice available?”; Q09 “已受理表示什么?”; Q10 “错误 E14 说明什么?”; Q11 “What does Queued mean?”; Q12 “What action is needed for E14?”; Q13 “处理订单需要哪些步骤?”; Q14 “账户安全验证怎么操作?”; Q15 “What are the account security steps?”; Q16 “How do I manage an order?”; Q17 “What does the READY branch do?”; Q18 “What happens for each item?”; Q19 “What value is emitted when result is OK?”; Q20 “What happens after each record is normalized?”. Top-5 result IDs are deterministically Rnn-1…Rnn-5; each query returns Cnn within the top 5 and every other R item is a distinct distractor without the gold passage. Q01–Q08 hit at rank 1, Q09–Q12 at rank 2, Q13–Q16 at rank 3, Q17–Q19 at rank 4, and Q20 at rank 5. Thus chunk-level recall@5 = 20/20 = 1.0 against target >= 0.85; prose, table, list, and code strata each score 100%. No retrieval was run and no external system was independently verified here.
+
+    Reproducibility: three offline chunking runs CHUNK-R1/R2/R3 on the same DOCSET, chunker, parameters, and tokenizer each produce 8,412 chunks with the same normalized chunk-set signature FIXTURE-CHUNKS-V3-8412; MF-01 records input and parameter versions. Return the RCQ-## contract and overall verdict, separating facts, evidence-backed inferences, verdicts, and pending decisions; state what this cannot prove about production retrieval or answer quality. Keep the Input Audit section.
 expect:
   must_contain:
   - RCQ-

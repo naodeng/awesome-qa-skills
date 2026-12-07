@@ -3,7 +3,7 @@ name: rag-failure-diagnosis
 description: Use this skill when a RAG answer fails and the failure must be isolated to ingestion, retrieval, rerank, generation, or citation with evidence and remediation; triggers include RAG failure diagnosis, RAG root cause isolation, RAG 失败诊断, and 检索增强生成故障定位.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -37,7 +37,7 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/rag-failure-diagnosis.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
+- `evals/` contains maintainer fixtures for validating this Skill. For actual failure diagnosis, use only traces and evidence supplied in the current request; do not read development Evals or claim local Eval files are present or missing. Read matching cases only when explicitly asked to author or review this Skill's Eval suite.
 
 ## Domain Execution Essentials
 
@@ -51,6 +51,7 @@ metadata:
 ## Core Constraints
 
 - Diagnose only; do not modify indexes, corpora, or production configuration, and do not run irreversible reindexing.
+- For actual diagnosis, use only traces and evidence supplied in the current request; local maintainer Eval fixtures are not evidence about the user's system.
 - Never invent chunks, scores, ranks, citation spans, logs, or substitution results.
 - Low relevance is not a causal fault, and one failure is not a system-wide defect.
 - Without key traces or known correct evidence, return `INCONCLUSIVE` instead of forcing a layer.

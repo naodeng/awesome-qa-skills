@@ -3,7 +3,7 @@ name: rag-embedding-quality-evaluation
 description: Use this skill when a RAG embedding model or vector index must be evaluated for semantic retrieval quality, domain fit, multilingual behavior, dimension and version compatibility, and evaluation-set validity; triggers include RAG embedding quality evaluation, embedding quality review, RAG 嵌入质量评估, and embedding model selection review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -38,7 +38,7 @@ metadata:
 ## Reference Files
 
 - Always read `prompts/rag-embedding-quality-evaluation.md`.
-- For evaluation, read `evals/eval.yaml` and the matching cases under `evals/cases/`.
+- `evals/` contains maintainer validation fixtures. For an operational embedding review, use only evidence supplied in the current request; do not read development Eval files or claim they are present or missing locally. Read matching cases only when the user explicitly asks to author or review this Skill's Eval suite.
 
 ## Domain Execution Essentials
 
@@ -55,6 +55,7 @@ metadata:
 
 - Evaluate embedding quality only; do not train, fine-tune, rebuild the production index, switch models, or approve release.
 - Never invent evaluation sets, labels, metrics, dimensions, versions, index state, or vendor terms.
+- Use only evidence supplied in the current request; local development Eval fixtures are not operational assessment evidence.
 - Public leaderboards, single samples, and static configuration cannot replace domain evaluation execution evidence.
 - Embedding similarity is not answer correctness; a retrieval hit is not generation faithfulness.
 - For user data, multi-tenant, or production work, use masked queries and least privilege.

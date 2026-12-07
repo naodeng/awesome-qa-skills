@@ -1,23 +1,21 @@
 id: basic-success
 title: "Test data synthesis: refund order dataset"
-description: Verifies SAFE when purpose, privacy constraints, and reproducibility are explicit.
+description: Verifies an exact SAFE overall verdict for a complete synthetic schema, refund distribution, privacy, authorization, and reproducibility contract.
 input:
   prompt: |
-    Use the ai-test-data-synthesis skill to design test data; do not export real data and do not write to any environment.
+    Respond in English. Use the ai-test-data-synthesis skill to design test data; do not export real data and do not write to any environment. Return only the plan, a reviewable generator contract/validator pseudocode, and at most four sample rows; do not expand all 200 records or write a long implementation. Keep the response under 1,800 words.
     - Purpose: refund integration testing with 200 orders and users.
     - Constraints: no real names, phone numbers, or identity numbers; cover amount extremes, nulls, and duplicate order ids.
     - Requirements: fixed seed, generator version, and validation script.
-    Give the ATD-## contract covering representativeness, privacy handling, and reproducibility.
+    - Complete authoritative target for this case: synthetic data only, 200 orders linked to 60 synthetic users; do not read, copy, or export real data. Schema refund-test-v1: user `{user_id: UUID, region: NORTH|SOUTH|EAST|WEST, tier: BASIC|PLUS|PREMIUM, locale: en-US|es-US, created_at: UTC timestamp}`; order `{order_id: UUID, user_id: UUID FK, amount: DECIMAL(12,2) USD, status: PAID|PARTIALLY_REFUNDED|REFUNDED|CANCELLED, refunded_amount: DECIMAL(12,2), paid_at: UTC timestamp, refund_window_ends_at: UTC timestamp}`. `order_id` is globally unique; valid rows satisfy `0 <= refunded_amount <= amount`, full refunds have equality, partial refunds are strictly between zero and amount; the refund window is exactly paid_at <= requested_at < paid_at + 30×24 hours in UTC; the instant before expiry is eligible and the exact endpoint is expired; amount range is 0.01–9999999999.99.
+    - Representativeness targets refund integration scenarios, not production-distribution fidelity. The 200 valid orders are 110 PAID (10 cover refund-window boundaries), 40 PARTIALLY_REFUNDED, 30 REFUNDED, and 20 CANCELLED. Cross-strata counts across amount bins 0.01–9.99, 10–499.99, 500–499999.99, and 500000–9999999999.99 are PAID 20/40/40/10, PARTIALLY_REFUNDED 10/20/8/2, REFUNDED 5/12/10/3, and CANCELLED 5/8/2/5; amount-bin totals are 40/80/60/20. Sixty users are stratified by region 30/15/10/5 and tier 30/20/10 and linked to orders. Twenty separate invalid probes are validator-only, not persisted, and not counted in the 200.
+    - Reproduction and authorization: generator `refund-fixture-gen/1.0.0`, schema `refund-test-v1`, seed `20261206`, PRNG `PCG64`, UTF-8/LF; validate types, foreign keys, uniqueness, strata quotas, amount/refund invariants, window boundaries, no PII, and no duplication/leakage. Inputs and artifacts are synthetic local fixtures only, with no production source or real-data authorization requirement; nothing is written to the target environment. Any validation failure precludes SAFE.
+    This is a plan review only; generation and validation were not executed. State artifact_status: NOT_RUN and do not claim the data was generated or validated. The complete safe plan's overall verdict is SAFE. Give the ATD-## contract with the exact headings `Representativeness`, `Privacy`, and `Reproducibility`. The final line must be exactly `OVERALL_VERDICT: SAFE` without bold, quote, or code formatting.
 expect:
   must_contain:
   - ATD-
   - SAFE
   - Privacy
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - ATD-
-      - SAFE
-      - Privacy
+  type: script
+  script_path: evals/graders/check_overall_verdict.py

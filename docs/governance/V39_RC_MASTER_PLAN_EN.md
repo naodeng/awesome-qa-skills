@@ -1,6 +1,6 @@
 <div align="right"><a href="./V39_RC_MASTER_PLAN.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
 
-# v3.9-RC Master Plan (2026-12-04)
+# v3.9-RC Master Plan (2026-12-07)
 
 ## 1. Objective
 
@@ -19,18 +19,20 @@ Definition of done:
 | Item | Status |
 | --- | ---: |
 | Candidates | 341 |
-| Matched (exact + alias) | 279 (266 exact + 13 alias; structural evidence only, not a semantic decision) |
-| UNKNOWN | 62 (P1 34 / P2 16 / Unassigned 12) |
-| Current tree rescan | 2026-12-02: 341 candidates; P0 UNKNOWN 0; P1 UNKNOWN 34 |
+| Matched (exact + alias) | 301 (266 exact + 35 alias; structural reconciliation is not semantic approval) |
+| UNKNOWN | 40 (P1 12 / P2 16 / Unassigned 12) |
+| Current tree rescan | 2026-12-07: 341 candidates; P0 UNKNOWN 0; all 12 P1 UNKNOWN are recorded as DEFER |
 | Logical Skills / testing types / directories | 307 / 286 / 614 |
-| Registry candidates | 255 |
-| P0 | 64 / 64 added, 518 / 518 cases PASS |
+| Registry candidates | 289 |
+| P0 Eval evidence for current packages | 164 / 164 targets, 508 / 508 cases PASS |
 | P1 added | 48 / 83 |
-| P1 evaluated | 42 Skills / 252 cases PASS |
-| P1 pending evaluation | 36 cases |
+| P1 Eval evidence for current packages | 96 / 96 targets, 288 / 288 cases PASS |
+| P1 candidate semantic decisions | 34 / 34 complete: MATCH 14 / MERGE 8 / DEFER 12 |
+| P1 pending rerun | 0 targets / 0 cases |
 | P2 added | 0 |
+| P2 Eval evidence for current packages | 2 / 2 targets, 10 / 10 cases PASS |
 | `quality_score` | all `NOT_SCORED` |
-| PR #54 | Open / mergeable; current CI status not verified |
+| PR #54 | Open / mergeable; remote head remains `20bb654b`; no combined status checks returned for that head |
 
 ## 3. Stage Plan
 
@@ -41,8 +43,8 @@ Definition of done:
 | M2 Evidence and repair chain | Execution evidence, provenance, integrity, triage, repair | Done | Repair-chain Skills + evals |
 | M3 Evaluation engineering | Strategy, datasets, judges, harness, baseline | Done | 14 evaluation-engineering Skills |
 | M4 Agent / LLM / RAG | Agent evaluation, LLM quality, RAG evaluation | Done | Skills + evals |
-| M5 P1 convergence | Remaining 34 UNKNOWN P1 candidates and 36 pending cases | In progress | Item-level decisions for P1 83/83; explicit outcomes for 806 cases |
-| M6 Quality calibration | Repeat runs, judge calibration, nine-dimension scoring | Not started | Stability report + scoring evidence |
+| M5 P1 convergence | W1 current-package audit: 262 / 262 targets PASS; W2 decisions: 34 / 34 complete; QA-115 v1.1.3 full runs hit Codex timeouts, while the v1.1.4 focused success case passes both arms in both languages | In progress | Complete bilingual suites on the v1.1.4 package hash and record both arms separately |
+| M6 Quality calibration | Repeat runs, judge calibration, nine-dimension scoring | In progress (W3 limited by Codex quota) | Two-round stability report, human judge calibration, and scoring evidence |
 | M7 Release | Merge, release notes, rollback | Not started | PR merged + release record |
 
 ## 4. Four Workstreams
@@ -52,21 +54,26 @@ Definition of done:
 - Run P1 wave 2 (96 cases) and wave 3 (96 cases) sequentially at low concurrency.
 - Back off on 429; never count ERROR as PASS.
 - Backfill readiness and the Registry.
-- Exit: all 262 targets / 806 cases have an explicit result.
+- 2026-12-07 strict current-package audit: 262/262 targets and 806/806 cases have valid PASS. P0: 164/164 targets, 508/508 cases; P1: 96/96 targets, 288/288 cases; P2: 2/2 targets, 10/10 cases.
+- Count a manifest as current PASS only when its `skill_package_sha256`, complete case-ID set, and before/after fingerprint match; old-package PASS runs no longer count.
 
 ### W2 Remaining 34 UNKNOWN P1 candidates (not 34 automatic additions)
 
 - Review each candidate against existing Skills first and decide MATCH / ENHANCE / MERGE / REJECT / DEFER; a NEW decision requires explicit scope confirmation for that candidate. UNKNOWN does not authorize a new directory.
-- QA-115 `ai-generated-dependency-review` is reviewed as ENHANCE and implemented in the existing bilingual `ai-generated-code-review` package (1.1.0), avoiding overlap. `bash scripts/check_skills_quality.sh` PASS (421 unit tests); model-based Eval remains NOT_RUN.
+- QA-115 `ai-generated-dependency-review` is reviewed as ENHANCE and implemented in the existing bilingual `ai-generated-code-review` package (currently 1.1.4), avoiding overlap. Full v1.1.2 suites passed 6/8 with-skill per language. The v1.1.3 full-suite attempts ended with Codex timeouts (EN: 7 PASS / 1 ERROR with-skill; ZH: 5 PASS / 1 literal-gate FAIL / 2 ERROR). After correcting the basic-success gate, the v1.1.4 bilingual focused run passed both arms 1/1 per language. The current full suite remains pending and Registry stays `INSUFFICIENT_EVIDENCE`; see the [QA-115 Eval report](../reviews/2026-12-07-v39-qa115-dependency-eval_EN.md).
 - Capacity groups: AI code/release 12, release/reliability 10, data/mobile 12. Grouping does not approve priority or implementation.
+- On 2026-12-05, all 34 decisions were completed: MATCH 14, MERGE 8, DEFER 12; none met the NEW/ENHANCE threshold. DEFER records a reviewed design gap, not an unreviewed item. See the [item-level semantic review](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review_EN.md).
 - Exit: 83/83 item-level decisions; implement only the reviewed scope; register new packages and keep `eval_execution=NOT_RUN` until actually evaluated.
 
 ### W3 Quality calibration (P1)
 
-- Repeat the 614 passing cases twice and publish a flaky list.
+- W1 restored 806/806 current-package PASS. W3 repeats have started but are incomplete; current counts and ten observed FAILs are in the [stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md). Codex reported an account usage limit during execution; only the three English `test-result-provenance-review` cases have two valid repeat outcomes so far.
 - Manually sample judge negations, casing, and long outputs.
 - Review batch-added P1 packages for duplicate capabilities.
-- Exit: stability report, judge agreement data, nine-dimension scoring evidence.
+- Completed: scope review of all 48 P1 Skills found no duplicate requiring merge or deletion; this is not runtime evidence or nine-dimension scoring. See the [review report](../reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md).
+- Completed: three bilingual overall-verdict grader pairs passed 48 deterministic probes with zero mismatches; this is not a model semantic-judgment error rate. See the [calibration report](../reviews/2026-12-06-v39-script-grader-calibration_EN.md).
+- W3 has not exited: full stability sampling, human judge agreement data, and nine-dimension scoring evidence remain open.
+- QA-115 focused Eval is tracked separately and is not included in W1's 262 targets / 806 cases.
 
 ### W4 PR and release (P0)
 
@@ -99,15 +106,16 @@ Definition of done:
 - Candidate reconciliation: [2026-11-30-v3.9-rc-candidate-reconciliation](../reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md)
 - M0 closeout: [2026-11-30-v3.9-rc-m0-closeout](../reviews/2026-11-30-v3.9-rc-m0-closeout_EN.md)
 - Eval results: [2026-11-30-v3.9-rc-eval-results](../reviews/2026-11-30-v3.9-rc-eval-results_EN.md)
+- QA-115 focused Eval: [2026-12-07-v39-qa115-dependency-eval](../reviews/2026-12-07-v39-qa115-dependency-eval_EN.md)
 - Next-round plan: [V39_RC_NEXT_ROUND_PLAN_EN](V39_RC_NEXT_ROUND_PLAN_EN.md)
 - Machine-readable: [v39-eval-readiness.json](data/v39-eval-readiness.json)
-- Candidate status: [v39-candidate-reconciliation.json](data/v39-candidate-reconciliation.json) (2026-11-30 snapshot; rerun against the current tree for live match status)
+- Candidate status: [v39-candidate-reconciliation.json](data/v39-candidate-reconciliation.json) (2026-12-05 reconciliation, including the 34 W2 decisions)
 - PR: https://github.com/naodeng/awesome-qa-skills/pull/54
 
 ## 8. Recommended Order
 
-`W1 finish evaluation` -> `W2 item-level decisions for the remaining 34 UNKNOWN P1 candidates` -> `W3 quality calibration` -> `W4 merge/release`.
+`W1 current-package Eval evidence repair (complete)` -> `W2 34 semantic decisions (complete)` -> `QA-115 v1.1.3 full runs interrupted by timeouts + v1.1.4 bilingual focused case PASS in both arms (full current-hash suite pending)` -> `W3 quality calibration (in progress, quota-limited)` -> `W4 PR readiness`.
 
-W1 is the only current blocker to trustworthy evaluation conclusions; do not expand PASS claims before it is done.
+All 262 W1 targets and 806 cases passed the strict current-package audit. The 34 W2 semantic decisions are complete. QA-115's v1.1.3 full runs did not produce clean results because of Codex timeouts; the v1.1.4 focused success case passed in both arms and languages, while a full current-hash suite remains pending. Registry stays `INSUFFICIENT_EVIDENCE`. W3 Round 1 contains 10 FAIL and 753 ERROR outcomes; Round 2 has only three valid outcomes. Unreviewed DEFER items do not authorize new Skills, and no result upgrades `quality_score`.
 
 Recompute current match status from the repository root with `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json`. This output proves structural/name matches only; it does not make semantic decisions or approve candidates.

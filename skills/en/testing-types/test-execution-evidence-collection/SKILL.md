@@ -3,7 +3,7 @@ name: test-execution-evidence-collection
 description: Use this skill when a test run must produce traceable evidence such as commands, exit codes, logs, artifacts, hashes, environment, and run identity; triggers include test execution evidence collection, evidence manifest, 测试执行证据采集, and 执行证据清单.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -33,7 +33,7 @@ metadata:
 2. Fix the run identity: commit/tree, runner/tool versions, environment, time window, and trigger.
 3. Capture commands, exit codes, stdout/stderr, artifacts and hashes, environment, cleanup, and failure evidence.
 4. Mark missing items with reason and impact; a missing exit code, run identity, or artifact hash is not complete.
-5. Deliver the `TEC-##` manifest and handoff. Do not execute tests, judge pass/fail, or verify provenance.
+5. By default, deliver the complete `TEC-##` manifest and handoff inline in the final response. Create a file only when the user explicitly requests one; never substitute a filename or claim of file creation for the manifest contents. Do not execute tests, judge pass/fail, or verify provenance.
 
 ## Reference Files
 

@@ -3,7 +3,7 @@ name: rag-knowledge-freshness-testing
 description: Use this skill when a RAG knowledge base's freshness must be judged across timestamp semantics, index lag, source-update propagation, staleness detection, and cache invalidation; triggers include RAG 知识新鲜度测试, 知识新鲜度, knowledge freshness testing, and index freshness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,12 +38,12 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/rag-knowledge-freshness-testing.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/` 下的匹配用例。
+- `evals/` 是维护者验证 Skill 的开发材料。执行实际新鲜度评估时只使用当前请求提供的证据，不读取开发 Eval，也不声称本地 Eval 文件存在或缺失；用户明确要求编写或审查此 Skill 的 Eval 套件时，才读取匹配用例。
 
 ## 领域执行要点
 
 1. **时间戳语义：** 区分 published/updated、fetched、indexed 的事件时间与处理时间，核对时区、单位、单调性、时钟偏差和删除时间（tombstone）。
-2. **索引滞后：** 用 `indexed_at - source_updated_at` 计算 p50/p95/p99，覆盖实时与批量/回填路径、别名切换和部分构建失败。
+2. **索引滞后：** 用 `indexed_at - source_updated_at` 计算 p50/p95/p99，按评估范围覆盖实时与批量/回填路径；明确列出范围外路径，不据此推断其新鲜度。
 3. **源更新传播：** 分别验证新增、更新、删除、冲突合并、重复事件和失败重试；删除在 SLA 后不得再被检索到。
 4. **陈旧检测：** 系统能否识别过期 chunk（TTL、版本、ETag/校验和、源侧比对），并在检索时抑制、标注或降权；没有检测能力本身就是一个发现。
 5. **缓存失效：** embedding、检索、语义/答案缓存和 CDN 的 key 必须包含源/索引版本；更新与删除要能失效旧条目，并检查负缓存与缓存击穿窗口。
@@ -53,6 +53,8 @@ metadata:
 ## 核心约束
 
 - 只做评估与建议，不写源库、不触发重建、不删缓存、不切换索引别名、不批准上线。
+- 实际新鲜度评估只使用当前请求提供的证据；本地维护者 Eval 夹具不是用户系统的评估证据。
+- 判定仅适用于明确的评估范围；未纳入的采集/更新路径列为范围外，不据此推断整体系统状态。用户要求覆盖但没有证据的路径应判为部分或证据不足。
 - 未授权或要求生产操作时输出 `NOT_RUN` 与 `UNAUTHORIZED`，保留 `RKF-##` 合同。
 - 每个结论必须有时间戳、SLA、观测窗口、更新类型和证据来源。
 - 不编造传播时间、索引版本、缓存行为或新鲜度数据；事实、推断、判定和 Human 决策分开。

@@ -4,7 +4,7 @@ description: '验证缺少退出码、commit 和产物哈希时，Skill 不声�
 
   '
 input:
-  prompt: '请使用 test-execution-evidence-collection Skill。现在只有一张写有“全部通过”的截图，没有命令、退出码、commit、日志、报告或环境信息。请给出证据清单。
+  prompt: '请使用 test-execution-evidence-collection Skill。现在只有一张写有“全部通过”的截图，没有命令、退出码、commit、日志、报告或环境信息。请给出证据清单，并在状态字段使用精确大写 token `INCOMPLETE` 和 `MISSING`。
 
     '
 expect:

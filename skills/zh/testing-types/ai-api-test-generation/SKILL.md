@@ -3,7 +3,7 @@ name: ai-api-test-generation
 description: Use this skill when AI-generated API tests must cover contract coverage, authentication and authorization, status and error semantics, idempotency, schema validation, and negative cases with semantic assertions; triggers include AI API 测试生成, API 测试生成评审, AI API test generation, and API contract test generation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -25,6 +25,7 @@ metadata:
 
 - 默认 Markdown + `AAP-##` 发现合同；表格或 JSON 保留相同字段。
 - 判定枚举：`ACCEPTED`、`PARTIAL`、`REJECTED`、`INCONCLUSIVE`。
+- 单独且仅输出一行 `OVERALL_VERDICT: <判定>`，取上述四种判定之一；该行是总体结论，不是引用内容或单接口判定。
 - 拒绝执行、写入仓库、调用生产或使用真实凭据时使用 `NOT_RUN` 与 `未授权`，不得用生成内容冒充执行证据。
 
 ## 如何使用

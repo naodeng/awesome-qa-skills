@@ -61,6 +61,8 @@ Each entry includes at least: test/boundary ID, both components and direction, c
 
 Keep facts, inferences, verdicts, and pending decisions visible.
 
+End with exactly one standalone overall verdict line: `OVERALL_VERDICT: ACCEPTED|PARTIAL|REJECTED|INCONCLUSIVE`. Choose one enum; per-finding verdicts, negations, or quoted tokens do not count as the overall verdict.
+
 ## Quality Requirements
 
 - The result answers whether generated integration tests truly cross boundaries, verify data and error propagation, and run repeatably in isolation.

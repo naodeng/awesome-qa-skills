@@ -62,6 +62,7 @@ Each entry includes at least: test/operation ID, contract clause and business ru
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.
+Include exactly one standalone `OVERALL_VERDICT: <verdict>` line, where `<verdict>` is `ACCEPTED`, `PARTIAL`, `REJECTED`, or `INCONCLUSIVE`. The line is the overall conclusion and must not be copied into examples or quoted source text.
 
 ## Quality Requirements
 

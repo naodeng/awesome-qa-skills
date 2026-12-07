@@ -3,7 +3,7 @@ name: test-obligation-extraction
 description: Use this skill when requirements, acceptance criteria, business rules, contracts, or policies must be decomposed into independently judgeable test obligations with preserved sources and testability limits; triggers include test obligation extraction, 测试义务提取, and testable obligation inventory.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -55,6 +55,7 @@ metadata:
 - Never invent requirement clauses, fields, thresholds, state machines, business rules, or execution records.
 - Static reading, directory presence, or complete documents retain their evidence state and cannot become verified or executed.
 - When evidence is insufficient, use pending confirmation, `UNKNOWN`, `NOT_RUN`, or `NOT_SCORED` and give the smallest open question.
+- Give every TOB separate Testability and Evidence state fields, each with one canonical enum token. When outcome criteria or operational meaning are undefined, or a rule conflict is unresolved, that outcome's evidence state is PENDING; do not collapse it into PARTIAL / CONFIRMED or replace the field with prose such as “pending”.
 - For production, privacy, or security work, use least privilege, masked material, mocks, or isolation; never touch real personal data.
 
 ## Delivery Checklist

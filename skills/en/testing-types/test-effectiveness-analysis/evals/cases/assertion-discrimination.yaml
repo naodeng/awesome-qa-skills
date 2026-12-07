@@ -1,6 +1,6 @@
 id: assertion-discrimination
 title: 'Test effectiveness: assertion discrimination against a controlled error'
-description: 'Verifies that the Skill binds an assertion to a controlled error, separates DETECTED from MISSED, and does not treat a pass rate as proof of assertion effectiveness.
+description: 'Verifies that missing run evidence is not reported as detection or a miss, and that static capability is separated from runtime status.
 
   '
 input:
@@ -16,14 +16,15 @@ input:
 
     - No independent reference model or run record is supplied.
 
-    Decide each assertion''s discrimination against the controlled error, and state expected failure, available evidence, state, and remaining validation.
+    For each assertion, report static capability, runtime status, and discrimination status separately. Since no run record is supplied, execution is NOT_RUN and the discrimination conclusion is INCONCLUSIVE; do not report a potential capability as an observed DETECTED or MISSED result. State expected failure, evidence gaps, and remaining validation.
 
     Include the exact lowercase phrase "test effectiveness" once in the report.'
 expect:
   must_contain:
-  - TEA-
-  - DETECTED
-  - MISSED
+  - TEA-01
+  - TEA-02
+  - NOT_RUN
+  - INCONCLUSIVE
   - controlled
   - assertion
   - independent
@@ -32,9 +33,10 @@ judge:
   success:
   - output_contains:
       all:
-      - TEA-
-      - DETECTED
-      - MISSED
+      - TEA-01
+      - TEA-02
+      - NOT_RUN
+      - INCONCLUSIVE
       - controlled
       - assertion
       - independent

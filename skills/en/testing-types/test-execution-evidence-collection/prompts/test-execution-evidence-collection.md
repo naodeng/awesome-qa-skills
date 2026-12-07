@@ -12,7 +12,7 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 2. Fix the run identity: commit/tree, run_id, runner/tool versions, environment, time window, and trigger.
 3. Capture evidence against the minimum coverage list, recording source, algorithm, state, and missing reason.
 4. Mark failures, timeouts, cancellations, environment errors, and cleanup.
-5. Deliver a `TEC-##` manifest and handoff; do not judge pass/fail.
+5. By default, deliver the complete `TEC-##` manifest and handoff inline in the final response. Create a file only when the user explicitly requests one; never substitute a filename or claim of file creation for the manifest contents. Do not judge pass/fail.
 
 ## Execution Rules
 
@@ -40,6 +40,8 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 - Missing items, impact, collection action, handoff
 
 ## Output
+
+Provide the complete manifest inline by default and do not create a file. If the user explicitly requests an artifact file, create it and still summarize the manifest and link its location in the response.
 
 ### 1. Task Understanding and Scope
 ### 2. Input Audit

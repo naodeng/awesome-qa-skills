@@ -35,6 +35,8 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 7. Evidence strength: catalog version, capability source, actual calls, argument summary, selection rationale, and failure or reselection records.
 8. Verdict: capability match, least privilege, reasonable alternatives, necessary calls, and controlled risk → `APPROPRIATE`; fixable gaps → `PARTIAL`; capability mismatch, clear over-privilege, or high risk without a gate → `INAPPROPRIATE`; insufficient material → `INCONCLUSIVE`; not reviewed → `NOT_RUN`.
 
+Use only the declared verdict enums. Do not substitute execution labels such as `PASS` or `FAIL`. Write each reviewed finding's verdict on a standalone line as `TSE-## <ENUM>`; use `NOT_RUN` only for an unreviewed or unauthorized assessment.
+
 ## Minimum Coverage Checklist
 
 - Task goal, capability need, permission boundary, and success criteria

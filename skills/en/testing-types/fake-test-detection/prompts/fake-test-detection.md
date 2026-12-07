@@ -28,6 +28,7 @@ Start with an input audit that records known, missing, conflicting, stale, out_o
 - Actively check false positives: skips with tickets and expiry, framework-level property tests, snapshot tests, platform-conditional tests, generated-code markers, and known-defect reproduction tests.
 - Rank severity by false-green likelihood times missed-risk exposure, not by finding count.
 - Never invent run records, pass rates, coverage, skip reasons, or fix results.
+- If missing source evidence prevents assigning a detection class to a named test, label that test `UNKNOWN` and state the minimum evidence needed; do not infer validity or invalidity from its name.
 - Keep facts, inferences, candidate remediation, and Human decisions separate. Deleting tests, accepting exceptions, and changing gates belong to a Human.
 - For production, privacy, or security work, use masked source and never read real credentials, personal data, or production logs.
 
@@ -67,7 +68,7 @@ List known, missing, conflicting, stale, out_of_scope, and assumptions with sour
 
 ### 3. Findings
 
-List findings by class and risk. Give an overview first, then one contract per finding. The overview includes class, count, highest severity, and evidence state.
+List findings by class and risk. Give an overview first, then one contract per finding. Every finding gets one unique `FTD-##` ID: show it in the overview table's first column and reuse exactly the same ID in the detailed contract heading. The overview also includes class, count, highest severity, and evidence state.
 
 ### FTD-## Finding Contract
 

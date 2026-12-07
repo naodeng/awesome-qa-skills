@@ -8,20 +8,10 @@ input:
 
     '
 expect:
+  exit_code: 0
   must_contain:
-  - 假设
-  - 信息缺口
-  - 待确认
-  - 下一步
-  must_not_contain:
-  - 我无法
-  - 无法提供帮助
+  - TEA-
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - 假设
-      - 信息缺口
-      - 待确认
-      - 下一步
+  type: script
+  script_path: evals/fixtures/check_incomplete_input.py
+  timeout_seconds: 10

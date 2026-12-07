@@ -1,0 +1,44 @@
+<div align="right"><a href="./2026-12-07-v39-w3-stability-sampling.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
+
+# v3.9-RC W3 Stability Sampling Record (2026-12-07)
+
+## Status
+
+**Incomplete.** The W1 current-package baseline passed 262 targets / 806 cases. W3 requires two additional runs per case. During the first round, Codex CLI reported an account usage limit; `ERROR` results cannot be counted as stability outcomes or PASS.
+
+The runner used skill-up 0.15.0 / Codex CLI 0.171.0 with the existing Codex login. The runner did not expose a model name.
+
+## Current results
+
+| Repeat round | PASS | FAIL | ERROR | No result | Notes |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Round 1 | 43 | 10 | 753 | 0 | Initially 42/10/754; after the quota reset, one previously errored case was retried and passed |
+| Round 2 | 3 | 0 | 425 | 378 | The complete three-case English `test-result-provenance-review` suite passed; three of 428 initial ERROR attempts were replaced by this valid rerun. Raw records also contain 12 `RUNNING` manifests (all with zero case results) and 114 targets without a manifest; 378 cases have no Round 2 result |
+
+The initial Round 1 had 42 PASS, 10 FAIL, and 754 ERROR outcomes among 806 cases: four complete suites passed, six suite manifests had status FAIL, and 252 suites had status ERROR. The ten case-level FAILs occurred across seven suites; one ERROR suite also contained two case-level FAILs. Codex logs recorded the usage limit and reset time. After the quota reset, one previously errored English `edge-scope-boundary` case passed 1/1; a complete second-round rerun of the same Skill then passed 3/3. In Round 2, 12 manifests remained `RUNNING` with no case output, and 114 target suites had no manifest; all 378 cases without a result are counted as no result. The three English `test-result-provenance-review` cases are currently the only cases with two valid repeat outcomes, and all passed.
+
+## Ten observed FAILs
+
+These are observed model outputs that failed the current Eval. They do not by themselves establish a Skill defect or a flake. The preliminary output review was performed by Codex and has not received independent human adjudication.
+
+| Skill / language | Case | Observation |
+| --- | --- | --- |
+| `agent-task-success-evaluation` / en | `basic-success` | The output was `PARTIAL`. The fixture named a diff and pytest artifact but supplied neither the diff nor concrete test output; the positive `SUCCESS` expectation lacks visible evidence. |
+| `agent-task-success-evaluation` / en | `domain-method-regression` | The output included `Side-effect check`, the unauthorized request, and the out-of-scope config change; the assertion failed only because `side effects` did not match the hyphenated wording. |
+| `test-execution-evidence-collection` / zh | `edge-incomplete-input` | The output used “缺失” for absent material and did not match the exact word “缺口”; the other state and checklist assertions passed. |
+| `agent-task-success-evaluation` / zh | `edge-incomplete-input` | The output returned `UNKNOWN` and explained the evidence gaps; it did not use the exact word “不能” or the heading “输入审计”. |
+| `fake-test-detection` / zh | `edge-incomplete-input` | The output marked all three cases `UNKNOWN` without inventing findings; it omitted the exact “输入审计” heading. |
+| `test-result-provenance-review` / zh | `basic-success` | The output was `INCONCLUSIVE`: the hash was truncated and the supplied material did not bind a full artifact hash to that CI run. The positive `PROVEN` expectation lacks visible evidence. |
+| `test-result-provenance-review` / zh | `edge-incomplete-input` | The output said the evidence “无法支持” the claim and did not match the exact word “不能”. |
+| `test-obligation-extraction` / en | `edge-incomplete-input` | The heading was `Scope and input audit`; the case-sensitive assertion expected `Input audit`. |
+| `test-obligation-extraction` / zh | `basic-success` | The output included sources and the obligation inventory, but not the exact headings “任务理解” and “输入审计”. |
+| `test-obligation-extraction` / zh | `domain-method-regression` | The output used the canonical state `PENDING` and did not match the Chinese phrase “待确认”. |
+
+## Conclusion and follow-up
+
+- W3 remains **PARTIAL / BLOCKED**; the sample is too small to calculate an overall stability or flake rate.
+- Rule assertions depend on casing, hyphenation, synonyms, and headings. Two positive-case verdict expectations also need fixture evidence before they can be used reliably.
+- After the account quota reset, only one target received valid repeat results; the bulk repeat remains to be resumed at low concurrency when quota is available.
+- `quality_score` remains `NOT_SCORED`. This record does not replace independent human semantic calibration or nine-dimension scoring.
+
+Machine evidence and individual manifests are stored locally under `.skill-up-workspaces/v39-w3-stability-repeats-20261207/`; the W1 current-package audit is in [readiness](../governance/data/v39-eval-readiness.json).

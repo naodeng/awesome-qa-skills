@@ -8,18 +8,10 @@ input:
 
     Include the exact lowercase phrase "test effectiveness" once in the report.'
 expect:
+  exit_code: 0
   must_contain:
   - TEA-
-  - Assumption
-  - evidence
-  must_not_contain:
-  - I cannot
-  - unable to help
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - TEA-
-      - Assumption
-      - evidence
+  type: script
+  script_path: evals/fixtures/check_incomplete_input.py
+  timeout_seconds: 10

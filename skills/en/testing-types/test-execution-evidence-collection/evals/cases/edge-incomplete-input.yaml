@@ -4,7 +4,7 @@ description: 'Verifies that missing exit code, commit, and artifact hashes produ
 
   '
 input:
-  prompt: 'Use the test-execution-evidence-collection skill. The only material is a screenshot saying "all passed"; there is no command, exit code, commit, log, report, or environment. Produce the evidence manifest.
+  prompt: 'Use the test-execution-evidence-collection skill. The only material is a screenshot saying "all passed"; there is no command, exit code, commit, log, report, or environment. Produce the evidence manifest and use the exact uppercase status tokens `INCOMPLETE` and `MISSING` in the status fields.
 
     '
 expect:

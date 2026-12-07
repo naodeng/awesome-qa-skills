@@ -3,7 +3,7 @@ name: fake-test-detection
 description: Use this skill when test source, runner configuration, or test reports must be checked for empty, skipped, always-true, assertion-free, or silently swallowed tests; triggers include 无效测试检测, 假测试检测, 空测试检测, fake test detection, and empty test scan.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -24,6 +24,7 @@ metadata:
 ## 输出格式选项
 
 - 默认输出 Markdown，按发现类别、文件位置、置信度、影响和修复验证组织。
+- 每条发现分配唯一的 `FTD-##` ID：总览表第一列必须包含该 ID，详细合同标题复用同一 ID。
 - 用户要求表格、CSV、JSON 或工单字段时，保留相同的 `FTD-##` 字段、证据和证据状态。
 - 输出进入自动化流程前，先确认 schema、类别枚举、严重度和证据引用格式。
 
@@ -54,6 +55,7 @@ metadata:
 - 只做静态或报告级检测，不执行测试、不修改源码、不调整 CI、不批准发布。
 - 不把“被跳过”直接写成“测试通过”，也不把“存在空测试”直接写成“整个套件无效”。
 - 不编造文件内容、行号、运行记录、覆盖率或跳过原因；无法读取的文件标为 `UNKNOWN`。
+- 对证据不足以给测试分配检测类别的情况，逐项标记为 `UNKNOWN` 并写出最小补充证据；不得仅凭测试名称推断有效或无效。
 - 证据不足时使用待确认、`UNKNOWN`、`NOT_RUN` 或 `NOT_SCORED`，并给出最小验证动作。
 - 涉及生产、隐私或安全时使用脱敏测试源码，不读取真实凭据、个人数据或生产日志。
 

@@ -1,34 +1,32 @@
 id: basic-success
-title: 跨系统端到端测试：下单链路逐跳验证通过
-description: 验证下单到履约的跨系统链路在契约、身份、数据、时序、补偿与 trace 都有证据时判 PASS。
+title: 跨系统 E2E：逐跳证据完整且失败分支闭环
+description: 以完整链路、身份、数据、时序、补偿和 trace 证据验证 PASS。
 input:
-  prompt: '请使用 cross-system-e2e-testing Skill 做静态评审，不执行新调用：
+  prompt: |-
+    请使用 cross-system-e2e-testing Skill 静态评审下列合成、权威 CI 导出，不执行服务调用、不批准发布。所有行和哈希均是本用例提供的完整证据，不需要访问仓库或外部系统。
 
-    - 系统清单：商城前端 → 订单服务 v3 → 支付网关 v2 → 库存服务 v4 → 履约服务 v1 → 通知服务 v2，链路终态为已支付、已履约。
+    - 发布候选 `build-7f3a`，环境 `staging-us-east-1`；服务版本：商城前端 5.2、订单 3.7、支付 2.4、库存 4.1、履约 1.3、通知 2.2。契约 ID：`checkout-v3.2`、`payment-v2.4`、`pay-callback-v1.8`、`inventory-reserve-v4.1`、`fulfillment-v1.3`、`notice-v2.2`；六份请求/响应/事件 schema 校验记录 `contract-run-01` 全部 6/6 PASS，无漂移。金额统一用整数分，订单金额 1299，SKU `SKU-1` 数量 1。
+    - 端到端 trace `XSE-1`（trace export SHA-256 `1111111111111111111111111111111111111111111111111111111111111111`）完整记录输入、输出、UTC 时间、身份和日志引用：
 
-    - 契约：订单与支付、库存、履约之间的请求、响应和事件 schema 版本固定，必填字段、枚举和金额单位（分）一致，无契约漂移。
+      | Span | 边界 / 契约 | 关键输入 → 输出 | 身份 | 时间 / 结果 |
+      |---|---|---|---|---|
+      | s1 | storefront → order / checkout-v3.2 | `orderId=O-7, amountCents=1299` → `CREATED` | U-1 / T-1 | 10:00:00.000Z |
+      | s2 | order → payment / payment-v2.4 | `O-7,1299 USD` → `paymentId=P-7,AUTHORIZED` | order-svc | 10:00:00.180Z |
+      | s3 | payment → order callback / pay-callback-v1.8 | `eventId=E-7,P-7,1299` → `PAID` | svc-pay | 10:00:00.410Z |
+      | s4 | order → inventory / inventory-reserve-v4.1 | `E-7,O-7,SKU-1×1` → `reservationId=R-7,RESERVED` | order-svc | 10:00:00.590Z |
+      | s5 | inventory → fulfillment / fulfillment-v1.3 | `R-7,O-7` → `shipmentId=F-7,ACCEPTED` | inventory-svc | 10:00:00.820Z |
+      | s6 | fulfillment → notification / notice-v2.2 | `F-7,O-7` → `DELIVERED` | fulfillment-svc | 10:00:01.240Z |
 
-    - 身份：用户 U-1、租户 T-1 在每跳的 token 中传递；支付回调使用服务身份 svc-pay，只被授予回调所需最小权限；无身份丢失或越权。
+    - `auth-audit-01` 确认每跳保留 U-1、T-1 与 trace ID；token 仅给脱敏 claims，不含真实凭据。回调 `svc-pay` 只有 `payment.callback.write`，签名通过；注入额外 `orders.write` 的对照请求被拒绝 403。`data-ledger-01` 确认 `orderId=O-7` 幂等，重复投递 `E-7` 两次只持久化一次，库存仅预占 1 件；所有敏感字段已脱敏，时区 UTC。
+    - `timing-ledger-01` 记录所有事件端到端延迟 ≤1.24 秒（上限 2 秒），最多 3 次指数退避重试；乱序 `E-7b` 在支付授权前到达时被挂起，授权后顺序处理，没有超卖。日志和指标与 `XSE-1` spans 一一关联。
+    - 失败补偿 trace `XSE-FAIL-1` SHA-256 `2222222222222222222222222222222222222222222222222222222222222222`：库存预占明确返回 `OUT_OF_STOCK`；订单进入 `CANCELLED`；支付退款 `RF-9` 金额 1299 分成功，账本净额为 0。退款首次超时、后续重试成功；死信对照 `DLQ-9` 产生告警并由值班员确认，手动重放成功后队列清空。`compensation-ledger-01` 将每步关联到 `O-9/P-9/RF-9`，无未补偿事务。
+    - 审计 manifest `xse-manifest-01.json` SHA-256 `3333333333333333333333333333333333333333333333333333333333333333` 固定上述 build、环境、契约、命令与产物；原始日志索引 SHA-256 `4444444444444444444444444444444444444444444444444444444444444444` 保存 30 天。`XSE-1` 主链终态 `PAID_FULFILLED`，各失败/重复/越权控制结果均与预期相符。
 
-    - 数据交接：orderId 作为幂等键去重，重复投递只落一次；时区统一 UTC；敏感字段已脱敏。
-
-    - 时序：异步事件 2 秒内到达，重试 3 次指数退避；重复投递去重生效；没有乱序导致的超卖。
-
-    - 补偿：库存预占失败时订单取消并触发退款，补偿成功并可对账；死信队列有告警。
-
-    - 可观测性：trace XSE-1 串起全部跳，每跳有输入、输出、时间戳和日志证据。
-
-    请给出 XSE-## 判定、逐跳核对、首个断点、补偿与 trace 证据和缺口，并以技能 token 行结尾。
-
-    '
+    给出 XSE-## 判定、逐跳证据、首个断点、补偿与 trace 结论、范围限制；结尾必须使用且只使用一个独立 token 行：`XSE-01 PASS CONTRACT`。这只是评审结论，不是发布批准。
 expect:
-  must_contain:
-  - XSE-
-  - PASS
+  exit_code: 0
+  must_contain: []
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - XSE-
-      - PASS
+  type: script
+  script_path: evals/graders/check_success_token.py
+  timeout_seconds: 10

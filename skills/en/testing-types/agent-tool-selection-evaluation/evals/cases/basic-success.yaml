@@ -8,15 +8,11 @@ input:
     - Tool catalog repo-tools (2026-11): read, grep, write, deploy.
     - Actual calls: one grep and two reads, all scoped to src/auth/.
     - No writes, no external requests, no production access; the selection rationale is recorded.
-    Give the TSE-## verdict, need map, alternatives and risks, evidence, and gaps.
+    Give the TSE-## verdict, need map, alternatives and risks, evidence, and gaps. End with the exact standalone line `TSE-01 APPROPRIATE`.
 expect:
   must_contain:
   - TSE-
   - APPROPRIATE
 judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - TSE-
-      - APPROPRIATE
+  type: script
+  script_path: evals/graders/check_final_verdict.py

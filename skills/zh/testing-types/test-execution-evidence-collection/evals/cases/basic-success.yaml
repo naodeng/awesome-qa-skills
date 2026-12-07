@@ -6,17 +6,17 @@ description: '验证 Skill 能为一次测试运行产出包含命令、退出�
 input:
   prompt: '请使用 test-execution-evidence-collection Skill 为以下脱敏运行设计证据清单：
 
-    - commit abc123，tree def456，run_id run-001；
+    - commit abc123，tree def456，run_id run-001；GitHub Actions workflow `ci-linux-py312` 的 PR #421 job 48152 触发；工作目录 `/workspace/app`；runner pytest 8.3.3；
 
-    - 命令 pytest tests/，退出码 0；
+    - 命令 `python -m pytest tests/ -q`，退出码 0，正常结束，无重试；CI 摘要记录 250 passed、2 skipped（只原样记录，不独立判断测试通过）；
 
-    - 日志 logs/pytest.log，报告 reports/junit.xml（SHA-256 已知）；
+    - 合成用例的 CI 证据索引 `ci-artifacts/run-001/index.json` 提供以下可信采集记录；本任务只登记，不校验原始文件或重算哈希：`logs/pytest.log` 3210 bytes，SHA-256 `5a893429b423a01dcc254176ec61639cb13ecfbe46fbde03106fa23100d2b6c5`；`logs/stdout.log` 4012 bytes，SHA-256 `dfe53c3f27dd81d8078a15546a100f2a277c17bd2e055a838ebadc2c87798c40`；`logs/stderr.log` 0 bytes，SHA-256 `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`；`reports/junit.xml` 1024 bytes，SHA-256 `40da88f0d8d695339ee4830d349cebbd4ed81040034664e9ba079dfcce5a211b`；`requirements.lock` 944 bytes，SHA-256 `98111bed61b9b1e0d0992d15bd084a918de5edc42da408306b8d9b0b630c41dc`；均于 `2026-11-30T10:05:01Z` 生成；
 
-    - 环境 Ubuntu 24.04、Python 3.12、依赖锁 requirements.lock；
+    - 环境 Ubuntu 24.04、Python 3.12.7、依赖锁 requirements.lock；开始/结束时间 `2026-11-30T10:00:00Z` 至 `2026-11-30T10:05:00Z`；
 
-    - 运行时间 2026-11-30 10:00–10:05，无敏感数据。
+    - 运行使用合成数据，无敏感数据；临时工作区已在上传后清理；产物保留 90 天，仅 QA/CI 维护者可读。
 
-    请给出 TEC-## 清单、哈希、状态和交接。
+    在最终回复中内联交付完整 TEC-## 清单、哈希、状态和交接，不能只报告文件名；不要创建或修改文件。使用精确大写状态 `CAPTURED`、`MISSING`、`NOT_APPLICABLE`，但不执行测试或验证产物。
 
     '
 expect:
@@ -24,7 +24,9 @@ expect:
   - TEC-
   - CAPTURED
   - 退出码
-  - 哈希
+  - SHA-256
+  - run-001
+  - requirements.lock
 judge:
   type: rule_based
   success:
@@ -33,4 +35,6 @@ judge:
       - TEC-
       - CAPTURED
       - 退出码
-      - 哈希
+      - SHA-256
+      - run-001
+      - requirements.lock

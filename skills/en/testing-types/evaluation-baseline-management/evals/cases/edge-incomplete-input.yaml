@@ -10,11 +10,11 @@ input:
 expect:
   must_contain:
   - EBM-
-  - INVALID
+  - INCONCLUSIVE
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
       - EBM-
-      - INVALID
+      - INCONCLUSIVE

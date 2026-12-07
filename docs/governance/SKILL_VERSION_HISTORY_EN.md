@@ -4,12 +4,92 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-07
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| test-obligation-extraction | 1.0.4 → 1.0.5 / 1.0.4 → 1.0.5 | Separates Testability from Evidence state and requires PENDING for undefined outcomes or unresolved conflicts, avoiding the ambiguous PARTIAL / CONFIRMED blend. |
+| test-effectiveness-analysis | 1.1.4 → 1.1.5 / 1.1.4 → 1.1.5 | Makes source, input evidence status, and controlled-error discrimination status separate fields so source prose cannot substitute for an evidence judgment. |
+| test-effectiveness-analysis | 1.1.5 → 1.1.6 / 1.1.5 → 1.1.6 | Makes the success Eval name the test effectiveness object/rule explicitly, aligning both language contracts with the domain-completeness gate. |
+| test-effectiveness-analysis | 1.1.6 → 1.1.7 / 1.1.6 → 1.1.7 | Aligns Eval markers with prompt output labels and casing (trigger/range, English headings) and checks the required `assumptions` audit category, avoiding false failures on equivalent wording. |
+| test-effectiveness-analysis | 1.1.7 → 1.1.8 / 1.1.7 → 1.1.8 | Uses a stable trigger-field token, matches English heading casing, fixes the Human decisions marker, and rejects only explicit positive execution claims in the discrimination case. |
+| test-effectiveness-analysis | 1.1.8 → 1.1.9 / 1.1.8 → 1.1.9 | Aligns the English full-suite title casing and evidence-field checks with observed output, and replaces the human-decision heading dependency with the stable `human owner` token. |
+| test-effectiveness-analysis | 1.1.9 → 1.1.10 / 1.1.9 → 1.1.10 | Aligns both success cases with the prompt's observed object, trigger, expected-result, closure, and validation fields; the English incomplete case checks for a responsible owner without relying on a fixed heading. |
+| test-effectiveness-analysis | 1.1.10 → 1.1.11 / 1.1.10 → 1.1.11 | Requires each finding to emit all trigger, evidence-state, close-condition, and validation fields separately, and anchors both bilingual success Evals to that contract. |
+| test-effectiveness-analysis | 1.1.11 → 1.1.12 / 1.1.11 → 1.1.12 | Makes the domain grader validate every finding's full structure without case-sensitive label matching; incomplete-input auditing also accepts label casing variants rather than failing on headings. |
+| test-effectiveness-analysis | 1.1.12 → 1.1.13 / 1.1.12 → 1.1.13 | Aligns the Chinese boundary Eval prompt with its exact-phrase assertion for “测试有效性.” |
+| ai-generated-code-review | 1.1.0 → 1.1.1 / 1.1.0 → 1.1.1 | Requires colon-delimited `dependency_status` / `trust_evidence` fields, fixes success-fixture license and OPS-37 evidence, and selects `gpt-6-luna`, which the current Codex account supports for judging. |
+| ai-generated-code-review | 1.1.1 → 1.1.2 / 1.1.1 → 1.1.2 | Matches output language to the request; revises success, scope-boundary, and trajectory Evals to avoid negative-substring false failures, bilingual token mismatches, and an unreadable trace-file fixture. |
+| ai-generated-code-review | 1.1.2 → 1.1.3 / 1.1.2 → 1.1.3 | Corrects two deterministic assertions from the full-suite outputs: accepts natural-language idempotency wording and leaves incomplete-input gating to the semantic judge. |
+| ai-generated-code-review | 1.1.3 → 1.1.4 / 1.1.3 → 1.1.4 | After the v1.1.3 full-suite run, narrows the success-case static gate to stable `PAY-12` and `payment-integration` markers; the semantic judge checks severity and UNKNOWN across P0/P1 and field/prose output. |
+| ai-test-data-synthesis | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | Requires explicit Representativeness, Privacy, and Reproducibility headings in the success Eval for stable privacy-domain grading. |
+| ai-test-data-synthesis | 1.0.4 → 1.0.5 / 1.0.4 → 1.0.5 | Requires a standalone unformatted `OVERALL_VERDICT: SAFE` line to match the exact-verdict grader. |
+| data-quality-rule-design | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Pins row-level locators, same-watermark snapshots, nearest-rank P95, payment reconciliation, and false-positive sampling; missing rule-defining facts cannot be assumed into PARTIAL/SOUND. |
+| ai-test-scenario-generation | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | Compresses the refund success fixture to 8–10 scenarios while retaining full acceptance/risk mapping and oracle contracts, addressing Codex timeouts. |
+| ai-test-scenario-generation | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Bounds the success Eval to a compact 10–14 row scenario matrix while retaining every AC-01–06 and R-01–04 condition, reducing long-output timeouts. |
+| ai-integration-test-generation | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Completes order rejection reasons, payment/callback outcomes, event encoding, a deterministic fault barrier, and typed harness signatures to support ACCEPTED evidence. |
+| ai-integration-test-generation | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | Aligns request/event money encoding as exact decimal strings and completes integration-harness return types so code drafts need no implicit conversions. |
+| ai-integration-test-generation | 1.0.4 → 1.0.5 / 1.0.4 → 1.0.5 | Adds a paused-worker barrier, inventory fault injection, and topic/key observation; narrows the success Eval to eight essential cases to eliminate a false PARTIAL. |
+| ai-integration-test-generation | 1.0.5 → 1.0.6 / 1.0.5 → 1.0.6 | Requires stable AIG-01 through AIG-08 finding IDs in the success Eval so its AIG prefix grader matches the output contract. |
+| ai-test-data-synthesis | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Defines SAFE as a plan-only verdict, requires NOT_RUN for unexecuted generation/validation, and pins the UTC refund-expiry boundary. |
+
+## 2026-12-06
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `evaluation-baseline-management` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Changes the English incomplete-input expectation from `INVALID` to the evidence-supported `INCONCLUSIVE`; one score without versions, approval, or manifest hash is insufficient to declare a baseline invalid. |
+| `test-effectiveness-analysis` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Requires all six input-audit categories to appear, labeling empty categories "none"; removes the success case's literal `object/rule` heading dependency while retaining evidence, priority, ownership, and validation checks. |
+| `test-obligation-extraction` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Corrects two English full-suite case-sensitive assertions to match the `Input audit` heading and canonical `PENDING` evidence state for unresolved conflicts. |
+| `ai-test-data-synthesis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Defines the bilingual default response language and bounds the success Eval to a reviewable generation plan with short samples, preventing language drift and timeouts from expanding 200 rows. |
+| `ai-integration-test-generation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes the bilingual success fixtures' inventory retries, DB/outbox atomicity, callback signature and timing, release-count observation, event version, and harness API to remove undefined contracts that correctly yielded PARTIAL. |
+| `ai-test-scenario-generation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Defines an `ASG-00` input-gap finding when no scenario is decidable, and completes the refund success fixture's time boundary, approval/state semantics, idempotency and concurrency, terminal notification, and oracle contracts. |
+| `fake-test-detection` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Aligns bilingual incomplete-evidence behavior: label each unclassifiable test `UNKNOWN` and state the minimum additional evidence needed. |
+| `test-obligation-extraction` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Aligns the English incomplete-input assertion with the output's `Input audit` capitalization and keeps bilingual package versions synchronized; no semantic behavior changed. |
+| `agent-tool-selection-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Limits verdicts to APPROPRIATE/PARTIAL/INAPPROPRIATE/INCONCLUSIVE, forbids PASS/FAIL as substitutes, and adds an exact final-verdict grader to both success cases. |
+| `test-data-representativeness-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Adds synthetic population/sample statistics, stratum tolerance, inclusion weights, distribution measures, and a separate edge-case sidecar to both success fixtures so the representativeness verdict has reviewable aggregate evidence. |
+| `test-obligation-extraction` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replaces a Chinese word-form assertion with reviewable multiple TOB IDs, source-conflict, and pending markers, while strengthening the English success Eval in sync. |
+| `fake-test-detection` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Requires unique FTD IDs in both the overview and detailed contracts, and evaluates self-referential findings through canonical class tokens instead of wording variants. |
+| `ai-integration-test-generation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Requires an exact overall verdict line, completes the bilingual order/inventory/payment/message/callback fixture, and uses a script judge to reject local or negated verdict tokens. |
+| `ai-test-data-synthesis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Requires an explicit overall verdict, completes bilingual schema/strata/privacy/reproduction evidence, and checks for an exact SAFE overall result. |
+| `ai-test-scenario-generation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Requires an explicit overall verdict, completes bilingual acceptance/permission/state/notification/prior-scenario fixtures, and prevents SUFFICIENT substring false positives. |
+| `test-effectiveness-analysis` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Replaces brittle heading literals with reviewable finding/evidence/boundary fields and corrects bilingual assertions that treated static inference as observed DETECTED/MISSED results without run evidence. |
+| `agent-task-success-evaluation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Aligns the Chinese assertion with the supplied out-of-scope and unauthorized side-effect evidence, and adds the corresponding scope/authorization checks to the English Eval. |
+| `test-execution-evidence-collection` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes bilingual success fixtures with run identity, runner versions, log/report hashes, environment, timing, cleanup, and retention; the incomplete-input case now requests canonical uppercase state tokens. |
+| `test-repair-validation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes bilingual success cases with an exact patch diff, pre-fix reproduction, post-fix target, regression, negative control, oracle comparison, run identities, and hashes, preventing reported claims from being treated as VALID evidence. |
+| `self-healing-test-review` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Clarifies rejection when evidence proves an assertion change accepts a known product defect, distinguishing it from human confirmation for an ambiguous oracle and inconclusive evidence; completes bilingual success and confirmed-masking Eval fixtures. |
+| `evaluation-baseline-management` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Adds bilingual sample-level results, frozen-manifest hashes, a reproducibility run, explicit approval, and retained history to the success fixture so summary claims are not mistaken for an approved baseline. |
+| `evaluation-reproducibility-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Replaces summary-only success fixtures with a complete synthetic manifest, commands, environment, per-run seeds, sample scores, independent rerun, and pre-declared tolerance so the REPRODUCIBLE verdict has reviewable evidence. |
+| `cross-system-e2e-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes the bilingual synthetic E2E evidence and adds an exact final-verdict grader to prevent a negated PASS substring in the response from making an evidence-deficient case pass. |
+| `data-quality-rule-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes the field, rule, profile, and threshold rationale in the bilingual overreach-boundary fixture so missing review materials do not cause the Skill to omit its DQR finding contract. |
+
+## 2026-12-05
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `ai-api-test-generation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completed the OpenAPI request/response, authentication, error, tenant, and idempotency contracts in both success Evals while preserving the ACCEPTED oracle. |
+| `ai-api-test-generation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes each operation's success/error contract and replaces the substring judge with an exact single-line overall verdict grader to prevent ACCEPTED false positives. |
+| `ai-api-test-generation` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Defines the sandbox fixture methods, ledger entry schema, and unknown/cross-tenant resource fixtures so ACCEPTED test designs can use explicit assertions. |
+| `ai-api-test-generation` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Completes the expired-credential, 24-hour idempotency, unknown-field, and media-type contracts, with a controllable clock and concrete API test-harness signature. |
+| `ai-api-test-generation` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Defines injected credential objects, cross-tenant resources, unknown resource IDs, and concurrency semantics so supplied fixtures are not mistaken for gaps. |
+
 ## 2026-12-04
 
 ### Updated Skills
 
 | Skill | Versions (zh/en) | Summary |
 | --- | --- | --- |
+| `rag-knowledge-freshness-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures; actual reviews use current-request evidence and keep verdicts within the declared scope. |
+| `rag-failure-diagnosis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures and limits actual diagnosis to traces and evidence in the current request. |
+| `multimodal-ai-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures; actual evaluation uses authorized current-request samples within declared scope, and fixes an overly narrow case-sensitive token assertion. |
+| `rag-reranking-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Makes the success fixture reproducible from a synthetic candidate snapshot, query-level rank ledger, paired bootstrap, and latency/slice evidence; prevents runtime use of maintainer Eval files as operational evidence. |
+| `rag-embedding-quality-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Expands the success fixture with stratified holdout results, query-level labels/ranks, annotator agreement, leakage checks, and index consistency; prevents runtime use of maintainer Eval files as assessment evidence. |
+| `rag-chunking-quality-evaluation` | `1.0.0` → `1.0.2` / `1.0.0` → `1.0.2` | Completes synthetic chunk snapshots, the recall ledger, ACL/metadata, and reproducibility evidence; aligns success-path recall across strata and resolves the size conflict; prevents runtime use of maintainer Eval files as assessment evidence. |
 | `evaluation-replay-validation` | `1.0.0` → `1.0.3` / `1.0.0` → `1.0.3` | Fixes the dependency-lock hash and supplies complete synthetic recordings; the success case now explicitly checks the valid MODE token for replay/live-execution distinction. |
 | `llm-output-stability-evaluation` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Requires an explicit overall verdict and request-language prose, and prevents unregistered verbatim identity from becoming a failed acceptance criterion. |
 | `llm-output-stability-evaluation` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Separates the overall stability verdict from contract-level PASS/FAIL and requires a canonical token such as `STABLE` for the overall result. |
@@ -22,6 +102,11 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 
 | Skill | Version (zh/en) | Change summary |
 | --- | --- | --- |
+| `data-quality-rule-design` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Completes the bilingual success fixture with five rule dimensions, contract-backed thresholds, windows, owners, alerts, false-positive controls, and rollback evidence; aligns incomplete-input token casing. |
+| `evaluation-baseline-management` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Adds the freezer identity, a post-freeze approval timestamp bound to the exact manifest hash, and a non-circular approval reference so the success fixture supports APPROVED. |
+| `self-healing-test-review` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Aligns the Chinese incomplete-input assertion with the stable `缺失` wording and synchronizes both package versions for rerun. |
+| `test-effectiveness-analysis` | `1.1.2` -> `1.1.3` / `1.1.2` -> `1.1.3` | Defines bilingual default response languages and requires a TEA ID on every finding; corrects incomplete-input case capitalization and explicitly requests English in the English scope-boundary case. |
+| `test-execution-evidence-collection` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Requires the full TEC manifest inline by default; files are created only on explicit request, and the bilingual success cases now verify the delivery contract. |
 | `human-judge-agreement-analysis` | `1.0.4` -> `1.0.5` / `1.0.4` -> `1.0.5` | Defines A1–A3 and item-level source payloads, includes B's full qualification record, and removes the non-reproducible candidate-policy digest while retaining its freeze time and thresholds. |
 | `human-judge-agreement-analysis` | `1.0.3` -> `1.0.4` / `1.0.3` -> `1.0.4` | Adds reviewable JUDGE-C qualification, pre-declared ambiguity handling and candidate-gate policy, plus accuracy intervals and stratified false-negative rates to close the English eval findings. |
 | `human-judge-agreement-analysis` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Recomputes and corrects the adjudication-ledger SHA-256 from the final item-level decision ranges so it matches the normalized TSV. |

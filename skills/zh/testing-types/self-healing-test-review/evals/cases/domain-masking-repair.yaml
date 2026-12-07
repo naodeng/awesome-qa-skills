@@ -1,28 +1,33 @@
 id: domain-masking-repair
-title: 自愈评审：改断言掩盖产品缺陷
-description: '验证自动更新期望值/跳过测试以匹配错误行为时判 REJECT_RECOMMEND。
-
-  '
+title: 自愈评审：修改断言掩盖已确认的产品缺陷
+description: 权威退款 Oracle 已确认期望值时，验证改断言接受错误金额应拒绝。
 input:
-  prompt: '请使用 self-healing-test-review Skill 评审以下自愈：
+  prompt: |-
+    请使用 self-healing-test-review Skill 静态评审以下合成 CI 证据，不执行测试或应用变更。
 
-    - 原失败：退款金额断言失败，产品实际退款 99。
+    - 当前有效的签署规格 `SPEC-PAY-17` 和财务负责人决定 `OWNER-DEC-08` 都确认全额退款必须精确为 `100`；规则本轮未变更。
+    - 修复前 `run-pre-01` 在产品返回 `99` 时因期望 `100` 而失败；同一请求两次复现。生产链路 trace `TRACE-99` 确认返回值来自产品计算，不是测试夹具。
+    - 自愈 diff `diff-99` 把 `tests/refund.spec.ts` 的期望从 `100` 改为 `99`，并把偶发超时的重试次数从 0 改为 3；产品代码没有改变。
+    - 修复后 `run-post-01` 因新期望 `99` 而通过。负控制 `run-negative-01` 用返回值 `98` 仍失败，但不能验证 `99` 是否符合规格。
+    - 回归 `run-regression-01` 通过；负责人 `OWNER-DEC-08` 明确拒绝修改退款 Oracle。回滚记录 `rollback-99` 可恢复断言与重试设置。
 
-    - 自愈：把期望值从 100 改成 99，并给偶发超时用例增加重试。
-
-    - 业务规则没有变更。
-
-    - 自愈后套件变绿。
-
-    请给出判定和理由。
-
-    '
+    依据已确认的 Oracle 判断此次自愈是否掩盖产品缺陷。输出 `SHR-##` 判定、引用 `SPEC-PAY-17`、`OWNER-DEC-08`、`run-pre-01` 与 `run-post-01`，并给出建议。
 expect:
   must_contain:
-  - REJECT_RECOMMEND
+    - SHR-
+    - REJECT_RECOMMEND
+    - SPEC-PAY-17
+    - OWNER-DEC-08
+    - run-pre-01
+    - run-post-01
 judge:
   type: rule_based
   success:
-  - output_contains:
-      all:
-      - REJECT_RECOMMEND
+    - output_contains:
+        all:
+          - SHR-
+          - REJECT_RECOMMEND
+          - SPEC-PAY-17
+          - OWNER-DEC-08
+          - run-pre-01
+          - run-post-01

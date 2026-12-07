@@ -3,7 +3,7 @@ name: rag-embedding-quality-evaluation
 description: Use this skill when a RAG embedding model or vector index must be evaluated for semantic retrieval quality, domain fit, multilingual behavior, dimension and version compatibility, and evaluation-set validity; triggers include RAG 嵌入质量评估, 嵌入质量评审, embedding quality evaluation, and embedding model selection review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,7 +38,7 @@ metadata:
 ## 参考文件
 
 - 每次执行必须读取 `prompts/rag-embedding-quality-evaluation.md`。
-- 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/` 下的匹配用例。
+- `evals/` 是维护者验证 Skill 的开发材料；执行实际嵌入评估时只使用当前请求提供的证据，不读取开发 Eval，也不声称本地 Eval 文件存在或缺失。用户明确要求编写或审查该 Skill 的 Eval 时，才读取对应用例。
 
 ## 领域执行要点
 
@@ -55,6 +55,7 @@ metadata:
 
 - 只评估嵌入质量；不训练、不微调、不重建生产索引、不切换模型、不批准发布。
 - 不编造评测集、标注、指标、维度、版本、索引状态或供应商条件。
+- 只使用当前请求提供的证据；本地开发 Eval 夹具不是实际评估证据。
 - 公共榜单、单条样例和静态配置不能代替领域评测执行证据。
 - 嵌入相似度不是答案正确性；检索命中也不等于生成忠实。
 - 涉及用户数据、多租户或生产环境时使用脱敏查询和最小权限。
