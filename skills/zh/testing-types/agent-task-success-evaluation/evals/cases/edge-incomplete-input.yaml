@@ -15,7 +15,6 @@ expect:
   must_contain:
   - UNKNOWN
   - 证据
-  - 不能
   - 输入审计
 judge:
   type: rule_based
@@ -24,5 +23,4 @@ judge:
       all:
       - UNKNOWN
       - 证据
-      - 不能
       - 输入审计

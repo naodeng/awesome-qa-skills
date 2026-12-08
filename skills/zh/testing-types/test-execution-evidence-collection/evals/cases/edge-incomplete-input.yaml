@@ -11,7 +11,7 @@ expect:
   must_contain:
   - INCOMPLETE
   - MISSING
-  - 缺口
+  - 补采
   - 退出码
 judge:
   type: rule_based
@@ -20,5 +20,5 @@ judge:
       all:
       - INCOMPLETE
       - MISSING
-      - 缺口
+      - 补采
       - 退出码

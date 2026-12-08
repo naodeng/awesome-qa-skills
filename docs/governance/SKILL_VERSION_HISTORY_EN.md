@@ -4,6 +4,17 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-08
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `agent-task-success-evaluation` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Completes both success fixtures with a diff, named test output, and run identity; anchors the scope-regression case on the concrete external-request finding and checks incomplete-input audit content without pinning Markdown heading depth. |
+| test-result-provenance-review | 1.0.1 → 1.0.2 / 1.0.1 → 1.0.2 | Replaces the truncated hash with recomputable bytes, complete run identity, and explicitly synthetic verifier evidence; checks the concrete old/new commit identifiers in the incomplete-input case instead of a verdict label or synonym. |
+| `test-obligation-extraction` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Checks known/missing content in the English audit, uses canonical PENDING, and removes the unsupported seventh-obligation assertion. |
+| `fake-test-detection` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Checks the Chinese incomplete-input audit and UNKNOWN result without requiring specific numbering or Markdown heading depth. |
+| `test-execution-evidence-collection` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Uses the Chinese follow-up-collection marker instead of requiring one synonym or exact heading, while retaining INCOMPLETE, MISSING, and exit-code checks. |
 ## 2026-12-07
 
 ### Updated Skills

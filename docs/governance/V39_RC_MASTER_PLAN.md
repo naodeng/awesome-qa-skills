@@ -1,6 +1,6 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./V39_RC_MASTER_PLAN_EN.md">🇬🇧 English</a></div>
 
-# v3.9-RC 总体计划（2026-12-07）
+# v3.9-RC 总体计划（2026-12-08）
 
 ## 1. 总目标
 
@@ -43,8 +43,8 @@
 | M2 证据与修复链 | 执行证据、来源、完整性、分诊、修复 | 完成 | 修复链 Skill + Eval |
 | M3 评估工程 | 策略、数据集、Judge、Harness、基线 | 完成 | 14 个评估工程 Skill |
 | M4 Agent / LLM / RAG | Agent 评估、LLM 质量、RAG 评估 | 完成 | 对应 Skill 与 Eval |
-| M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.3 全套受 Codex 超时影响，v1.1.4 基础成功双语定向两臂均 PASS | 进行中 | 在 v1.1.4 当前包哈希上完成双语完整套件并分别记录两侧结果 |
-| M6 质量校准 | 重复运行、judge 校准、九维评分 | 进行中（W3 受 Codex 额度限制） | 完成两轮稳定性报告、人工 judge 校准 + 评分证据 |
+| M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.4 双语完整套件结果仍不完整 | 进行中 | 在 v1.1.4 当前包哈希上完成双语完整套件并分别记录两侧结果 |
+| M6 质量校准 | 重复运行、judge 校准、九维评分 | 进行中（W3 两轮重复未完成） | 完成两轮稳定性报告、人工 judge 校准 + 评分证据 |
 | M7 发布 | 合并、release notes、回滚 | 未开始 | PR 合并 + 发布记录 |
 
 ## 4. 四条工作流
@@ -54,7 +54,7 @@
 - 串行/低并发跑 P1 第二波 96 例、第三波 96 例。
 - 429 退避重试；ERROR 不计 PASS。
 - 回填 readiness 与 Registry。
-- 2026-12-07 严格当前包审计：262/262 targets、806/806 cases 有效 PASS；P0 164/164 targets、508/508 cases，P1 96/96 targets、288/288 cases，P2 2/2 targets、10/10 cases 均通过。
+- 2026-12-08 严格当前包审计：262/262 targets、806/806 cases 有效 PASS；P0 164/164 targets、508/508 cases，P1 96/96 targets、288/288 cases，P2 2/2 targets、10/10 cases 均通过。此次重验 5 个双语 P0 Skill（10 个 targets / 36 个 cases），均通过当前包哈希、完整 case ID、前后指纹和 raw report 校验。
 - 只有 `skill_package_sha256`、完整 case ID 集合及前后指纹都匹配的 manifest 才计入当前 PASS；旧包 PASS 不再计入。
 
 ### W2 剩余 34 个 UNKNOWN P1 候选（不等于新增 34 个 Skill）
@@ -67,7 +67,7 @@
 
 ### W3 质量校准（P1）
 
-- W1 已恢复到当前包 806/806 PASS。W3 两轮复跑已启动但未完成，当前统计和 10 个观察 FAIL 见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。Codex 账号在运行中报告使用额度限制；目前只有英文 `test-result-provenance-review` 的 3 个用例完成两次有效重复。
+- W1 在 2026-12-08 再次恢复到当前包 806/806 PASS。W3 两轮复跑仍未完成，原始统计和 10 个观察 FAIL 见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。那 10 个 FAIL 与本次更新的 5 个双语 P0 Skill 属于旧包哈希；本次 36 个当前包用例全 PASS，但只是新包基线，不是 W3 重复。此前唯一完整的英文 `test-result-provenance-review` 重复也因包哈希更新失效；当前没有目标完成两轮当前哈希重复。
 - Judge 否定/大小写/长输出人工抽检。
 - P1 批量包逐项语义评审，清理重复能力。
 - 已完成：48 个 P1 Skill 能力边界复核，没有需要合并或删除的重复项；这不是运行效果或九维评分结论，详见[复核报告](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
@@ -114,8 +114,8 @@
 
 ## 8. 建议执行顺序
 
-`W1 当前包 Eval 证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑；对照 FAIL 为静态 gate 短路）` → `W3 质量校准（进行中，受账号额度限制）` → `W4 PR 准备`。
+`W1 当前包 Eval 证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑；对照 FAIL 为静态 gate 短路）` → `W3 质量校准（进行中；当前哈希重复与 judge 校准待完成）` → `W4 PR 准备`。
 
-W1 的 262 个 targets、806 个 cases 均通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.4 当前哈希双语全套均已尝试，EN manifest 为 9 PASS/6 FAIL/1 ERROR、ZH 为 5 PASS/2 FAIL/9 ERROR；全套均为 ERROR。12-08 英文 `edge-risk-boundary` 两次 180 秒重跑双臂均 ERROR；短 `basic-success` 仅 with-skill PASS，no-skill judge 超时；临时 300 秒 with-skill edge-risk 实验已保存答案，但 judge 用尽 deadline，没有语义评分。此结果说明 case 流程耗时超过 180 秒，但不判定是服务延迟还是任务耗时，也不支持把内置 Codex 归因于 #263 的 custom-engine 缺陷。EN 6 个、ZH 2 个 no-skill FAIL 均为静态 gate 短路，语义 judge 未运行。Registry 保持 `INSUFFICIENT_EVIDENCE`；稳定后只重跑剩余 ERROR arms，并为该 case 留足 judge 时间。W3 首轮复跑包含 10 个 FAIL 和 753 个 ERROR，第二轮只有 3 个用例有有效结果。未复核的 DEFER 不构成新增批准，且不提升 `quality_score`。
+W1 的 262 个 targets、806 个 cases 于 2026-12-08 通过严格当前包审计，其中 5 个双语 P0 Skill 的 10 个目标 / 36 个用例已按新哈希全量复跑。W2 的 34 项语义决策已完成。QA-115 v1.1.4 当前哈希双语全套均已尝试，EN manifest 为 9 PASS/6 FAIL/1 ERROR、ZH 为 5 PASS/2 FAIL/9 ERROR；全套均为 ERROR。12-08 英文 `edge-risk-boundary` 两次 180 秒重跑双臂均 ERROR；短 `basic-success` 仅 with-skill PASS，no-skill judge 超时；临时 300 秒 with-skill edge-risk 实验已保存答案，但 judge 用尽 deadline，没有语义评分。此结果说明 case 流程耗时超过 180 秒，但不判定是服务延迟还是任务耗时，也不支持把内置 Codex 归因于 #263 的 custom-engine 缺陷。EN 6 个、ZH 2 个 no-skill FAIL 均为静态 gate 短路，语义 judge 未运行。Registry 保持 `INSUFFICIENT_EVIDENCE`；稳定后只重跑剩余 ERROR arms，并为该 case 留足 judge 时间。W3 首轮原始复跑包含 10 个 FAIL 和 753 个 ERROR，第二轮有 3 个 PASS、425 个 ERROR、378 个无结果（含 12 个无 case 输出的 `RUNNING` manifest）；这两轮的 10 个旧包 FAIL 不能作为 5 个更新后 Skill 的当前重复证据。旧的英文 `test-result-provenance-review` 3/3 重复也已被新包哈希取代；两轮 W3 重复、人工 judge 校准及九维评分仍未完成。未复核的 DEFER 不构成新增批准，且不提升 `quality_score`。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。

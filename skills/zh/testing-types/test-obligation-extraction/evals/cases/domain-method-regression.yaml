@@ -19,9 +19,8 @@ expect:
   must_contain:
   - TOB-01
   - TOB-02
-  - TOB-07
   - 冲突
-  - 待确认
+  - PENDING
   - 来源
 judge:
   type: rule_based
@@ -30,7 +29,6 @@ judge:
       all:
       - TOB-01
       - TOB-02
-      - TOB-07
       - 冲突
-      - 待确认
+      - PENDING
       - 来源

@@ -1,6 +1,6 @@
 <div align="right"><a href="./V39_RC_NEXT_ROUND_PLAN.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
 
-# v3.9-RC Next-Round Work Plan (2026-12-07)
+# v3.9-RC Next-Round Work Plan (2026-12-08)
 
 ## 1. Current Baseline
 
@@ -20,9 +20,9 @@
 
 ## 2. Workstreams and Priority
 
-### W1 (P0/P1) Repair evaluation evidence: complete (2026-12-07)
+### W1 (P0/P1) Repair evaluation evidence: complete (2026-12-08)
 
-The 2026-12-07 strict audit matched current Skill package hashes, complete Eval case IDs, manifest status, raw-report hashes, and before/after fingerprints: 262 / 262 targets and 806 / 806 cases have a valid PASS. Breakdown: P0 164 / 164 targets and 508 / 508 cases; P1 96 / 96 targets and 288 / 288 cases; P2 2 / 2 targets and 10 / 10 cases. PASS from an older package does not count toward current completion.
+The 2026-12-08 strict audit matched current Skill package hashes, complete Eval case IDs, manifest status, raw-report hashes, and before/after fingerprints: 262 / 262 targets and 806 / 806 cases have a valid PASS. Breakdown: P0 164 / 164 targets and 508 / 508 cases; P1 96 / 96 targets and 288 / 288 cases; P2 2 / 2 targets and 10 / 10 cases. The full suites for five bilingual P0 Skills were rerun against their current package hashes (10 targets / 36 cases), and all passed; the other 252 unchanged targets remain supported by their original valid manifests. PASS from an older package does not count toward current completion. See [W1 readiness](data/v39-eval-readiness.json).
 
 **Entry criteria**
 
@@ -94,7 +94,7 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 **Script-grader probes (2026-12-06):** Six bilingual overall-verdict graders completed 48 deterministic positive/negative, long-input, casing, duplicate-verdict, missing-ID, and non-zero-exit probes with zero mismatches. This is not a model semantic-judgment error-rate estimate. See the [calibration report](../reviews/2026-12-06-v39-script-grader-calibration_EN.md).
 
-**W3 repeat attempt (2026-12-07, incomplete):** The first round returned 42 PASS / 10 FAIL / 754 ERROR across 806 cases. After Codex reported an account usage limit, one earlier ERROR case was retried as PASS and the English `test-result-provenance-review` completed a second-round 3/3 PASS. Effective counts are 43 PASS / 10 FAIL / 753 ERROR in Round 1, and 3 PASS / 425 ERROR / 378 with no result in Round 2. Raw Round 2 records contain 12 `RUNNING` manifests (all with zero case output) and 114 target suites without a manifest. Only that English Skill's three cases have two valid repeats. The ten observed FAILs and preliminary review are in the [W3 sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md); Codex performed this review, without independent human adjudication.
+**W3 repeat attempt (2026-12-07, incomplete):** The first round returned 42 PASS / 10 FAIL / 754 ERROR across 806 cases. After Codex reported an account usage limit, one earlier ERROR case was retried as PASS and the English `test-result-provenance-review` completed a second-round 3/3 PASS. Effective counts are 43 PASS / 10 FAIL / 753 ERROR in Round 1, and 3 PASS / 425 ERROR / 378 with no result in Round 2. Raw Round 2 records contain 12 `RUNNING` manifests (all with zero case output) and 114 target suites without a manifest. At the time, only those three English Skill cases had two valid repeats; that Skill's package hash changed on 2026-12-08, so the earlier repeats no longer apply to the current package. The ten observed FAILs and preliminary review are in the [W3 sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md); Codex performed this review, without independent human adjudication.
 
 **Exit criteria**
 
@@ -131,8 +131,10 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 ## 5. Recommended Order
 
-`W1 current-package evaluation evidence repair (complete)` -> `W2 34 semantic decisions (complete)` -> `QA-115 v1.1.4 bilingual full suites attempted (ERROR arms to rerun; control FAILs are static-gate short-circuits)` -> `W3 quality calibration (in progress, quota-limited)` -> `W4 PR readiness`.
+`W1 current-package evaluation evidence repair (complete)` -> `W2 34 semantic decisions (complete)` -> `QA-115 v1.1.4 bilingual full suites attempted (ERROR arms to rerun; control FAILs are static-gate short-circuits)` -> `W3 quality calibration (in progress; current-package two-round repeats and judge calibration pending)` -> `W4 PR readiness`.
 
 All 262 W1 targets and 806 cases passed the strict current-package audit. The 34 W2 semantic decisions are complete. QA-115 v1.1.4 full current-hash runs were attempted: EN manifest 9 PASS / 6 FAIL / 1 ERROR; ZH 5 PASS / 2 FAIL / 9 ERROR. Both manifests are ERROR. Two Dec 8 English `edge-risk-boundary` reruns timed out on both arms at 180 seconds; the short connection check passed only with-skill, and a temporary 300-second run saved the edge-risk answer but exhausted the judge deadline with no semantic score. This shows the case flow exceeds 180 seconds, without establishing service latency as the sole cause. Registry remains `INSUFFICIENT_EVIDENCE`; retry only remaining ERROR arms after service stability, allowing adequate judge time. The six English and two Chinese no-skill FAILs were static gate short-circuits with no semantic judge result. W3 Round 1 has 10 FAIL and 753 ERROR outcomes; Round 2 has 3 PASS, 425 ERROR, and 378 cases with no result, including 12 `RUNNING` manifests without case output. Other untested additions or enhancements remain `NOT_RUN`.
 
 This round continues on `explore`; PR merge, push, and release are outside this execution plan. Run remaining model Evals sequentially with isolated configuration; plans and static checks are not execution results.
+
+**W1 update (2026-12-08):** All 10 current-hash targets / 36 full Eval cases across five bilingual P0 Skills passed; W1 readiness is 262 / 262 targets and 806 / 806 cases PASS. The ten old-package W3 FAILs and earlier English `test-result-provenance-review` repeat no longer count as repeats for those current Skill hashes. W3 still needs two complete repeat rounds, human judge calibration, and nine-dimension scoring.

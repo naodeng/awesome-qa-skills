@@ -7282,7 +7282,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; current-package W1 audit on 2026-12-07 confirms zh/en PASS. Per-language case counts, package SHA-256, exact case IDs, input fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One sample per case; quality_score remains NOT_SCORED."
+        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; the 2026-12-08 W1 current-package audit confirms zh/en full-suite PASS (4/4 per language). Package SHA-256, exact case IDs, before/after fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One W1 baseline sample per case; W3 repeats and judge calibration remain incomplete; quality_score remains NOT_SCORED."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7366,7 +7366,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; current-package W1 audit on 2026-12-07 confirms zh/en PASS. Per-language case counts, package SHA-256, exact case IDs, input fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One sample per case; quality_score remains NOT_SCORED."
+        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; the 2026-12-08 W1 current-package audit confirms zh/en full-suite PASS (4/4 per language). Package SHA-256, exact case IDs, before/after fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One W1 baseline sample per case; W3 repeats and judge calibration remain incomplete; quality_score remains NOT_SCORED."
       },
       "sdlc_stage": "test-design-and-preparation",
       "roles": [
@@ -7408,7 +7408,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; current-package W1 audit on 2026-12-07 confirms zh/en PASS. Per-language case counts, package SHA-256, exact case IDs, input fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One sample per case; quality_score remains NOT_SCORED."
+        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; the 2026-12-08 W1 current-package audit confirms zh/en full-suite PASS (4/4 per language). Package SHA-256, exact case IDs, before/after fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One W1 baseline sample per case; W3 repeats and judge calibration remain incomplete; quality_score remains NOT_SCORED."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [
@@ -7450,7 +7450,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; current-package W1 audit on 2026-12-07 confirms zh/en PASS. Per-language case counts, package SHA-256, exact case IDs, input fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One sample per case; quality_score remains NOT_SCORED."
+        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; the 2026-12-08 W1 current-package audit confirms zh/en full-suite PASS (3/3 per language). Package SHA-256, exact case IDs, before/after fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One W1 baseline sample per case; W3 repeats and judge calibration remain incomplete; quality_score remains NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [
@@ -7492,7 +7492,7 @@
       },
       "eval_execution": {
         "state": "PASS",
-        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; current-package W1 audit on 2026-12-07 confirms zh/en PASS. Per-language case counts, package SHA-256, exact case IDs, input fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One sample per case; quality_score remains NOT_SCORED."
+        "reason": "Codex CLI 0.171.0 / skill-up 0.15.0; the 2026-12-08 W1 current-package audit confirms zh/en full-suite PASS (3/3 per language). Package SHA-256, exact case IDs, before/after fingerprints, and raw report hashes are recorded in docs/governance/data/v39-eval-readiness.json. One W1 baseline sample per case; W3 repeats and judge calibration remain incomplete; quality_score remains NOT_SCORED."
       },
       "sdlc_stage": "test-execution-and-analysis",
       "roles": [

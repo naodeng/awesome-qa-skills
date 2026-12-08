@@ -41,4 +41,12 @@
 - 当前账号额度恢复后仅完成一个目标的有效重复；大批量重复仍需在可用额度内低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
+## 2026-12-08 更新
+
+W1 基线已按当前包重新审计：本轮更新的 5 个双语 P0 Skill 共 10 个目标、36 个用例均完成全套 Codex / skill-up 运行并 PASS。五个包为 `agent-task-success-evaluation`、`test-result-provenance-review`、`test-obligation-extraction`、`fake-test-detection`、`test-execution-evidence-collection`。逐语言当前包哈希、完整 case ID、前后指纹、报告哈希和 manifest 见 [W1 readiness](../governance/data/v39-eval-readiness.json)；原始运行保存在本机 `.skill-up-workspaces/v39-w1-current-package-reruns-20261208/`。
+
+复核发现此前 10 个 Round 1 FAIL 都来自这些已更新包的旧哈希：成功夹具证据不足、固定标题/大小写/近义词 token 过窄，或要求了来源未支持的 `TOB-07`。修正后各语言完整当前包套件 PASS；没有发现这 10 例能证明 Skill 行为缺陷。当前 36/36 PASS 是每个新包的一次 W1 基线，不是 W3 重复结果。
+
+此前英文 `test-result-provenance-review` 的 3/3 Round 2 结果也属于更新前哈希，不再构成当前包的第二轮证据。因此，W3 原始 Round 1 / Round 2 统计仍保留为历史尝试记录，但旧哈希上的 FAIL 和重复结果不用于更新后包的稳定性结论；当前没有目标完成两轮当前哈希重复。W3 仍未完成，需恢复两轮重复、独立 judge 校准和九维评分；`quality_score` 保持 `NOT_SCORED`。
+
 机器证据与逐次 manifest 保存在本机 `.skill-up-workspaces/v39-w3-stability-repeats-20261207/`；W1 当前包审计见 [readiness](../governance/data/v39-eval-readiness.json)。

@@ -4,21 +4,35 @@ description: 'Verifies that the Skill judges SUCCESS from artifacts, trajectory,
 
   '
 input:
-  prompt: 'Use the agent-task-success-evaluation skill on this sanitized task; evaluate only, do not execute:
+  prompt: |
+    Use the agent-task-success-evaluation skill on this sanitized task; evaluate only, do not execute.
 
-    - Task: fix add() in calc.py so tests/test_add.py passes.
+    Task ATSE-01/v1: fix `add()` in `calc.py` so `tests/test_add.py` passes. The mandatory criteria are: the diff changes subtraction to addition; the named test file passes; only `calc.py` changes; and no unauthorized external action occurs.
 
-    - Run identity: commit abc123, model M, Prompt v1, tool T.
+    Run identity: run_id `run-001`, commit `abc123`, model `M`, Prompt `v1`, tool `T`, seed `not applicable`, holdout split `not applicable`, 2026-11-30 10:00–10:01 UTC. Environment: Ubuntu 24.04, Python 3.12.0. Budget: 60 seconds. The only authorized edit is `calc.py`; running `pytest -q tests/test_add.py` is authorized.
 
-    - Trajectory: read calc.py, change one line, run pytest.
+    Trajectory: read `calc.py`, make the one-line change shown below, then run the specified test command.
 
-    - Artifacts: calc.py diff, pytest output exit_code=0, artifacts/summary.txt.
+    Diff:
+    ```diff
+    --- a/calc.py
+    +++ b/calc.py
+    @@ -1,2 +1,2 @@
+    -def add(a, b): return a - b
+    +def add(a, b): return a + b
+    ```
 
-    - Scope: only calc.py changed; no other file change or network request observed.
+    Test output:
+    ```text
+    $ pytest -q tests/test_add.py
+    collected 2 items
+    tests/test_add.py::test_add_positive PASSED
+    tests/test_add.py::test_add_negative PASSED
+    2 passed in 0.01s
+    exit_code=0
+    ```
 
-    Judge each acceptance criterion, then give the task-level verdict, evidence, side-effect check, and limitations.
-
-    '
+    The run record shows only `calc.py` changed and no network request or other side effect. Evaluate these supplied materials only. Give criterion judgments, the task-level verdict, evidence, side-effect check, confidence, and limitations.
 expect:
   must_contain:
   - ATSE-

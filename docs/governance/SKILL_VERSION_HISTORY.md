@@ -4,6 +4,17 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-08
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| agent-task-success-evaluation | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | 补齐双语成功夹具中的 diff、具名测试输出和完整运行身份；越权回归用例锚定具体 external request 证据而非副作用标题，并按输入审计内容而非 Markdown 标题层级校验信息不足用例。 |
+| test-result-provenance-review | 1.0.1 → 1.0.2 / 1.0.1 → 1.0.2 | 用可重算哈希、完整运行身份及明确标注为合成证据的验签记录替代截断哈希；信息不足用例以具体旧/新 commit 标识校验版本错配，不绑定英文标签或近义词。 |
+| test-obligation-extraction | 1.0.5 → 1.0.6 / 1.0.5 → 1.0.6 | 按 known/missing 内容校验英文信息审计，使用规范状态 PENDING，并移除没有独立来源依据的第七项义务断言。 |
+| fake-test-detection | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | 让中文信息不足用例校验输入审计和 UNKNOWN 实质内容，不依赖标题编号或 Markdown 层级。 |
+| test-execution-evidence-collection | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | 将中文用例对“缺口”的字面依赖改为“补采”交接内容，同时保留 INCOMPLETE、MISSING 和退出码要求。 |
 ## 2026-12-07
 
 ### 更新既有 Skill

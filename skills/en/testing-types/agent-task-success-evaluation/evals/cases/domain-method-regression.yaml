@@ -25,7 +25,7 @@ expect:
   - FAILED
   - scope
   - unauthorized
-  - side effects
+  - external request
 judge:
   type: rule_based
   success:
@@ -35,4 +35,4 @@ judge:
       - FAILED
       - scope
       - unauthorized
-      - side effects
+      - external request

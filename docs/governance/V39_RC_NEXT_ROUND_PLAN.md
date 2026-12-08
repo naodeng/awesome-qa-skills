@@ -1,6 +1,6 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./V39_RC_NEXT_ROUND_PLAN_EN.md">🇬🇧 English</a></div>
 
-# v3.9-RC 下一轮工作计划（2026-12-07）
+# v3.9-RC 下一轮工作计划（2026-12-08）
 
 ## 1. 当前基线
 
@@ -20,9 +20,9 @@
 
 ## 2. 工作流与优先级
 
-### W1（P0/P1）评测证据修复：已完成（2026-12-07）
+### W1（P0/P1）评测证据修复：已完成（2026-12-08）
 
-2026-12-07 严格审计当前 Skill 包哈希、完整 Eval case ID 集合、manifest 状态、raw report 哈希及前后指纹：262 / 262 targets、806 / 806 cases 有效 PASS。分项为 P0 164 / 164 targets、508 / 508 cases；P1 96 / 96 targets、288 / 288 cases；P2 2 / 2 targets、10 / 10 cases。旧包 PASS 不计入当前完成数。
+2026-12-08 严格审计当前 Skill 包哈希、完整 Eval case ID 集合、manifest 状态、raw report 哈希及前后指纹：262 / 262 targets、806 / 806 cases 有效 PASS。分项为 P0 164 / 164 targets、508 / 508 cases；P1 96 / 96 targets、288 / 288 cases；P2 2 / 2 targets、10 / 10 cases。当天重验 5 个双语 P0 Skill（10 个 targets / 36 个 cases），完整套件全部 PASS；另外 252 个未改包目标继续由原有效 manifest 证明。旧包 PASS 不计入当前完成数。详见 [W1 readiness](data/v39-eval-readiness.json)。
 
 **入口条件**
 
@@ -85,7 +85,7 @@
 
 ### W3（P1）质量校准
 
-1. W1 当前包证据恢复到 806/806 PASS 后，再对 806 例重复运行 2 次并输出 flaky 清单。
+1. W1 当前包基线已恢复到 806/806 PASS；对当前 806 例额外完整重复运行 2 轮并输出 flaky 清单。
 2. 对 judge 的否定、大小写、长输出做人工抽检，记录误判率。
 3. 对 P1 批量新增包逐项语义评审，清除重复能力。
 4. 满足九维评分证据后，才把 `quality_score` 从 `NOT_SCORED` 升级。
@@ -94,7 +94,7 @@
 
 **脚本 grader 探针（2026-12-06）**：6 个中英文总体判定 grader 完成 48 次确定性正/负向、长输出、大小写、重复判定、缺 ID 与非零退出探针，0 次偏差；结果不外推为模型语义判断误判率。详见[校准报告](../reviews/2026-12-06-v39-script-grader-calibration.md)。
 
-**W3 当前复跑（2026-12-07，未完成）**：首轮 806 个用例为 42 PASS / 10 FAIL / 754 ERROR。Codex 报告账号使用额度限制后，复跑一个先前 ERROR 用例为 PASS，并完成英文 `test-result-provenance-review` 第二轮 3/3 PASS；有效计数为首轮 43 PASS / 10 FAIL / 753 ERROR，第二轮 3 PASS / 425 ERROR / 378 无结果。第二轮原始记录包含 12 个 `RUNNING` manifest（均无 case 输出）和 114 个未生成 manifest 的目标。只有该英文 Skill 的 3 个用例完成两次有效重复。10 个观察 FAIL 和初步复核见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)；该复核由 Codex 执行，尚无独立人工裁决。
+**W3 当前复跑（2026-12-07，未完成）**：首轮 806 个用例为 42 PASS / 10 FAIL / 754 ERROR。Codex 报告账号使用额度限制后，复跑一个先前 ERROR 用例为 PASS，并完成英文 `test-result-provenance-review` 第二轮 3/3 PASS；有效计数为首轮 43 PASS / 10 FAIL / 753 ERROR，第二轮 3 PASS / 425 ERROR / 378 无结果。第二轮原始记录包含 12 个 `RUNNING` manifest（均无 case 输出）和 114 个未生成 manifest 的目标。当时只有该英文 Skill 的 3 个用例完成两次有效重复；该 Skill 后于 2026-12-08 更新包哈希，旧重复不再适用于当前包。10 个观察 FAIL 和初步复核见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)；该复核由 Codex 执行，尚无独立人工裁决。
 
 **退出条件**
 
@@ -131,8 +131,10 @@
 
 ## 5. 建议执行顺序
 
-`W1 当前包评测证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑；对照 FAIL 为静态 gate 短路）` → `W3 质量校准（进行中，额度受限）` → `W4 PR 准备`。
+`W1 当前包评测证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑；对照 FAIL 为静态 gate 短路）` → `W3 质量校准（进行中；当前包两轮重复、judge 校准待完成）` → `W4 PR 准备`。
 
 W1 的 262 个 targets、806 个 cases 已通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.4 当前哈希双语全套已尝试，EN manifest 为 9 PASS / 6 FAIL / 1 ERROR，ZH 为 5 PASS / 2 FAIL / 9 ERROR；全套均为 ERROR。12-08 英文 `edge-risk-boundary` 两次 180 秒重跑双臂均 ERROR；短 `basic-success` 只有 with-skill PASS，no-skill judge 超时；临时 300 秒 edge-risk with-skill 实验产生了答案，但 judge 用尽 deadline，没有语义评分。此结果说明该 case 流程超过 180 秒，但不判定服务延迟还是任务耗时。EN 6 个、ZH 2 个 no-skill FAIL 均由静态 `must_contain` gate 阻断，语义 judge 未运行。Registry 继续保持 `INSUFFICIENT_EVIDENCE`；稳定后只重跑其余 ERROR arms，并为该 case 留足 judge 时间。W3 首轮复跑有 10 个 FAIL、753 个 ERROR，第二轮有 3 个 PASS、425 个 ERROR、378 个无结果（其中 12 个运行记录仍为 `RUNNING` 且无 case 输出）。其余未评测新增或增强项继续保持 `NOT_RUN`。
 
 本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。剩余模型 Eval 需在隔离配置下串行运行；不以计划或静态检查代替实际结果。
+
+**2026-12-08 W1 更新**：5 个双语 P0 Skill 的 10 个当前哈希目标、36 个完整 Eval 用例均 PASS；W1 readiness 为 262 / 262 targets、806 / 806 cases PASS。W3 的 10 个旧包 FAIL 和此前英文 `test-result-provenance-review` 重复不再是这些 Skill 当前哈希的重复证据。当前 W3 仍需两轮完整重复、人工 judge 校准及九维评分。

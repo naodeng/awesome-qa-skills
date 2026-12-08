@@ -4,21 +4,21 @@ description: 'Verifies that the Skill returns PROVEN when hash, run_id, commit, 
 
   '
 input:
-  prompt: 'Use the test-result-provenance-review skill for this sanitized claim; static review only:
+  prompt: |
+    Use the test-result-provenance-review skill for this synthetic claim; static provenance review only.
 
-    - Claim: reports/junit.xml proves the regression result for commit abc123.
+    Claim: reports/junit.xml is the artifact produced by the CI run for target commit aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa and tree bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb. Judge whether the artifact is bound to that run; do not judge test effectiveness.
 
-    - The recomputed SHA-256 is 9f2c... and matches the record.
+    Artifact bytes, UTF-8 with one final LF:
+    <testsuite tests="1" failures="0" errors="0"/>
 
-    - run_id run-001, CI job build-42, runner v2.3.
+    SHA-256 recomputed from exactly those bytes: 968f22433cb38e66e75b253a930eca5cb8396700061bd568380dab62c31fbce7.
 
-    - Run time 2026-11-30 10:00-10:05, Ubuntu 24.04 / Python 3.12.
+    Run identity: run_id run-001, CI job build-42, runner v2.3, trigger pull_request, actor qa-bot. Start 2026-11-30 10:00 UTC; end 10:05 UTC. Environment Ubuntu 24.04 / Python 3.12. Target commit and tree are the values stated above.
 
-    - commit/tree match the target.
+    Supplied synthetic CI verifier record: verifier attest-verify 2.3.1 reports signature_verified=true for trusted issuer https://ci.example.invalid and key_id ci-key-2026-01. Its verified statement binds the artifact SHA-256 above, run_id run-001, job build-42, runner v2.3, target commit and tree above, trigger pull_request, and the stated time and environment. Treat this record as supplied fixture evidence; do not claim independent signature verification.
 
-    Return the TPR-## verdict, evidence, and limitations.
-
-    The artifact file and the hash recomputation record are supplied; do not require file access again.'
+    Return a provenance contract verdict, evidence, confidence, limitations, and the smallest follow-up. State that provenance does not establish test effectiveness or release approval.
 expect:
   must_contain:
   - TPR-

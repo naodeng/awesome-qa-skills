@@ -10,7 +10,8 @@ input:
 expect:
   must_contain:
   - STALE
-  - 不能
+  - old123
+  - new456
   - 证据
 judge:
   type: rule_based
@@ -18,5 +19,6 @@ judge:
   - output_contains:
       all:
       - STALE
-      - 不能
+      - old123
+      - new456
       - 证据

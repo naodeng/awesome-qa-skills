@@ -41,4 +41,12 @@ These are observed model outputs that failed the current Eval. They do not by th
 - After the account quota reset, only one target received valid repeat results; the bulk repeat remains to be resumed at low concurrency when quota is available.
 - `quality_score` remains `NOT_SCORED`. This record does not replace independent human semantic calibration or nine-dimension scoring.
 
+## Update (2026-12-08)
+
+The W1 baseline was re-audited against current packages. Five bilingual P0 Skills completed full Codex / skill-up suites: 10 targets and 36 cases all PASS. The packages are `agent-task-success-evaluation`, `test-result-provenance-review`, `test-obligation-extraction`, `fake-test-detection`, and `test-execution-evidence-collection`. Per-language package hashes, complete case IDs, before/after fingerprints, report hashes, and manifests are recorded in [W1 readiness](../governance/data/v39-eval-readiness.json); raw runs remain locally under `.skill-up-workspaces/v39-w1-current-package-reruns-20261208/`.
+
+Review of the ten Round 1 FAILs found that each belonged to an older hash of one of these updated packages: incomplete success-fixture evidence, brittle heading/casing/synonym tokens, or an unsupported `TOB-07` expectation. After correction, the full current-package suite passed in each language; these observations do not establish Skill behavior defects. The 36/36 PASS results are one W1 baseline run per updated package, not W3 repeats.
+
+The earlier English `test-result-provenance-review` Round 2 3/3 run also predates the package update and no longer counts as a second-round result for the current hash. The Round 1 / Round 2 totals above remain historical attempt counts; old-hash FAIL and repeat outcomes are excluded from stability conclusions for updated packages. No target has completed both W3 repeat rounds on its current hash. W3 remains incomplete: two repeat rounds, independent judge calibration, and nine-dimension scoring are still required; `quality_score` remains `NOT_SCORED`.
+
 Machine evidence and individual manifests are stored locally under `.skill-up-workspaces/v39-w3-stability-repeats-20261207/`; the W1 current-package audit is in [readiness](../governance/data/v39-eval-readiness.json).
