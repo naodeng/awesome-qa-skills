@@ -16,7 +16,7 @@
 | P1 Eval evidence for current packages | 96 / 96 targets, 288 / 288 cases PASS |
 | P1 decisions | 34 / 34 complete: MATCH 14 / MERGE 8 / DEFER 12; no additions or enhancements |
 | `quality_score` | all `NOT_SCORED` |
-| PR #54 | Open / mergeable; remote head remains `20bb654b`; no combined status checks returned for that head |
+| PR #54 | Open / mergeable; all five checks passed on remote head `20bb654b` (2026-12-08); local commits remain unpushed and have no corresponding CI result |
 
 ## 2. Workstreams and Priority
 
@@ -104,8 +104,8 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 ### W4 PR and Release
 
-1. Wait for PR #54 quality/plugin CI.
-2. Address new Codex or human review findings.
+1. PR #54's current remote head `20bb654b` has five successful GitHub checks (2026-12-08); the local `explore` commits remain unpushed and have no CI result yet.
+2. PR #54 has no unresolved inline review thread; the new commits still need later review.
 3. Merge to `main` and update release notes.
 4. Do not merge unevaluated PASS claims.
 

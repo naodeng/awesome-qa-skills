@@ -32,7 +32,7 @@ Definition of done:
 | P2 added | 0 |
 | P2 Eval evidence for current packages | 2 / 2 targets, 10 / 10 cases PASS |
 | `quality_score` | all `NOT_SCORED` |
-| PR #54 | Open / mergeable; remote head remains `20bb654b`; no combined status checks returned for that head |
+| PR #54 | Open / mergeable; all five checks passed on remote head `20bb654b` (2026-12-08); local commits are unpushed and outside those checks |
 
 ## 3. Stage Plan
 
@@ -80,7 +80,7 @@ Definition of done:
 - Wait for CI, address review, merge `main`.
 - Release notes state what was and was not evaluated.
 - Exit: PR merged, release record, rollback plan.
-- Current work stays on `explore`; merge and release remain later stages.
+- Checked 2026-12-08: PR #54 has no unresolved inline review threads. Its five successful checks apply only to remote head `20bb654b`, not the local unpushed commits. Work stays on `explore`; push, merge, and release remain later stages.
 
 ## 5. Decision Rules
 

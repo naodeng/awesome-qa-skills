@@ -16,7 +16,7 @@
 | P1 Eval 当前包证据 | 96 / 96 targets、288 / 288 cases PASS |
 | P1 决策 | 34 / 34 完成：MATCH 14 / MERGE 8 / DEFER 12；无新增或增强 |
 | `quality_score` | 全部 `NOT_SCORED` |
-| PR #54 | Open / mergeable；远端 head 仍为 `20bb654b`；当前 head 未返回 combined status checks |
+| PR #54 | Open / mergeable；远端 head `20bb654b` 的 5 项 checks 均成功（2026-12-08）；本地仍有未推送提交，尚无对应 CI 结果 |
 
 ## 2. 工作流与优先级
 
@@ -104,8 +104,8 @@
 
 ### W4 PR 与发布
 
-1. 等 PR #54 的 quality/plugin CI 完成。
-2. 处理 Codex 或人工 review 的新 finding。
+1. PR #54 当前远端 head `20bb654b` 的 5 项 GitHub checks 已成功（2026-12-08）；本地 `explore` 尚有未推送提交，因此尚无对应 CI 结果。
+2. PR #54 当前无未解决 inline review thread；新提交仍需后续 review。
 3. 合并到 `main`，更新 release notes。
 4. 不合入未评测的 PASS 声明。
 

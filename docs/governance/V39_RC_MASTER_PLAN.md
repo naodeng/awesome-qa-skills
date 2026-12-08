@@ -32,7 +32,7 @@
 | P2 | 0 新增 |
 | P2 Eval 当前包证据 | 2 / 2 targets、10 / 10 cases PASS |
 | `quality_score` | 全部 `NOT_SCORED` |
-| PR #54 | Open / mergeable；远端 head 仍为 `20bb654b`；当前 head 未返回 combined status checks |
+| PR #54 | Open / mergeable；远端 head `20bb654b` 的 5 项 checks 均成功（2026-12-08）；本地仍有未推送提交，不在这些 checks 覆盖范围内 |
 
 ## 3. 阶段计划
 
@@ -80,7 +80,7 @@
 - 等 CI，处理 review，合并 `main`。
 - 发布说明写清已评测/未评测边界。
 - 退出：PR 合并、发布记录、回滚方案。
-- 本轮工作继续在 `explore`；合并与发布仍属于后续阶段。
+- 2026-12-08 核对：PR #54 无未解决 inline review threads；5 项成功 checks 只对应远端 head `20bb654b`，不覆盖本地未推送提交。本轮工作继续在 `explore`；推送、合并与发布仍属于后续阶段。
 
 ## 5. 决策规则
 
