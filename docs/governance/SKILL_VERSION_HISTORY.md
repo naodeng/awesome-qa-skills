@@ -15,6 +15,10 @@
 | test-obligation-extraction | 1.0.5 → 1.0.6 / 1.0.5 → 1.0.6 | 按 known/missing 内容校验英文信息审计，使用规范状态 PENDING，并移除没有独立来源依据的第七项义务断言。 |
 | fake-test-detection | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | 让中文信息不足用例校验输入审计和 UNKNOWN 实质内容，不依赖标题编号或 Markdown 层级。 |
 | test-execution-evidence-collection | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | 将中文用例对“缺口”的字面依赖改为“补采”交接内容，同时保留 INCOMPLETE、MISSING 和退出码要求。 |
+| ai-generated-code-review | 1.1.4 → 1.1.5 / 1.1.4 → 1.1.5 | 将 scope-risk 双语用例明确为离线合成输入，修正文件数启发式与 NOT_RUN/UNKNOWN、Human 决策验收，并只为该高工作量 case 设置 240 秒时限。 |
+| ai-generated-code-review | 1.1.5 → 1.1.6 / 1.1.5 → 1.1.6 | 将 evidence-boundary 双语用例明确为离线合成输入，禁止获取公开 Skill 或仓库资料；修复 no-skill 对照在外查后触发 deadline 的评测混杂。 |
+| ai-generated-code-review | 1.1.6 → 1.1.7 / 1.1.6 → 1.1.7 | 要求在状态字段显式使用 `UNKNOWN`，并将未授权作为 `NOT_RUN` 的独立原因，补强证据与授权边界。 |
+| ai-generated-code-review | 1.1.7 → 1.1.8 / 1.1.7 → 1.1.8 | 将 evidence-boundary 与未授权安装边界用例提升到 240 秒，给高耗时的 no-skill 输出和 judge 留出时间。 |
 ## 2026-12-07
 
 ### 更新既有 Skill

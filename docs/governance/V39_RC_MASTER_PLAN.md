@@ -43,7 +43,7 @@
 | M2 证据与修复链 | 执行证据、来源、完整性、分诊、修复 | 完成 | 修复链 Skill + Eval |
 | M3 评估工程 | 策略、数据集、Judge、Harness、基线 | 完成 | 14 个评估工程 Skill |
 | M4 Agent / LLM / RAG | Agent 评估、LLM 质量、RAG 评估 | 完成 | 对应 Skill 与 Eval |
-| M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.4 双语完整套件结果仍不完整 | 进行中 | 在 v1.1.4 当前包哈希上完成双语完整套件并分别记录两侧结果 |
+| M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.6 双语全套 ERROR；v1.1.8 两个边界 case 双语 focused 目标各 2/2 PASS、0 ERROR | 进行中 | Codex 服务稳定后在 v1.1.8 当前包哈希上完成双语全套；分别记录目标臂、对照和 deadline |
 | M6 质量校准 | 重复运行、judge 校准、九维评分 | 进行中（W3 两轮重复未完成） | 完成两轮稳定性报告、人工 judge 校准 + 评分证据 |
 | M7 发布 | 合并、release notes、回滚 | 未开始 | PR 合并 + 发布记录 |
 
@@ -60,14 +60,14 @@
 ### W2 剩余 34 个 UNKNOWN P1 候选（不等于新增 34 个 Skill）
 
 - 每个候选先与现有 Skill 做 MATCH / ENHANCE / MERGE / REJECT / DEFER 语义评审；若结论为 NEW，须对该候选单独确认范围。UNKNOWN 只表示当前没有匹配证据，不自动成为新增批准。
-- 本轮将 QA-115 `ai-generated-dependency-review` 评为 ENHANCE，并增强现有双语 `ai-generated-code-review`（当前 1.1.4），避免重叠目录。v1.1.2 双语完整套件 with-skill 各 6/8 PASS；v1.1.3 双语全套分别为 EN 7 PASS/1 ERROR、ZH 5 PASS/1 字面 gate FAIL/2 ERROR，原因包括 Codex 后端超时。修正成功用例断言后，v1.1.4 双语 `basic-success` 定向运行中 with-skill 和 no-skill 各 1/1 PASS。随后基于当前包哈希尝试双语八例全套：EN 目标 7 PASS/1 ERROR、对照 2 PASS/6 FAIL；ZH 目标 4 PASS/4 ERROR、对照 1 PASS/2 FAIL/5 ERROR，两个 manifest 均为 ERROR。12-08 两次英文 `edge-risk-boundary` 当前哈希 180 秒重跑两臂均 ERROR；随后一次 `basic-success` with-skill PASS、no-skill judge ERROR。临时 300 秒 with-skill 实验保存了 edge-risk 答案且静态 gate 通过，但 case 用时 245,441 ms、judge 54,327 ms 后仍耗尽 deadline，无语义评分。此证据说明该 workload 超过 180 秒，并非 Codex 完全没有输出；仍不能区分任务耗时与服务延迟。该运行使用内置 `codex`，不证明或复现 #263 的 custom-engine 问题。EN 6 个、ZH 2 个 no-skill FAIL 均由 `expect.must_contain` 静态 gate 阻断，semantic judge 未运行；不代表语义 FAIL 或目标 Skill 失败。Registry 保持 `INSUFFICIENT_EVIDENCE`；稳定后仅重跑其余 ERROR arms，并给该 case 留出足够 judge 时间。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
+- QA-115 ai-generated-dependency-review 按 ENHANCE 并入双语 ai-generated-code-review，当前版本 1.1.8。v1.1.6 双语全套 manifest 均为 ERROR：EN 10 PASS / 5 FAIL / 1 ERROR，ZH 7 PASS / 6 FAIL / 3 ERROR，均含 180 秒 deadline。日志也有模型/插件远程请求超时，无法区分连接延迟与任务耗时。v1.1.7 修复 `UNKNOWN` 字面状态和未授权 `NOT_RUN` 原因，focused 双语 with-skill 各 2/2 PASS；no-skill 仍有 judge deadline 和语义 FAIL。v1.1.8 将两个高耗时边界 case 单独提高至 240 秒，focused 双语目标各 2/2 PASS、对照静态 gate 各 2 FAIL、无 ERROR。v1.1.8 全套尚未执行，Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
 - 候选按容量分组：AI 代码与发布 12、发布与可靠性 10、数据与移动 12；分组不是批准优先级。
 - 2026-12-05 已完成这 34 项：MATCH 14、MERGE 8、DEFER 12；无候选达到 NEW/ENHANCE 门槛。12 个 DEFER 是已记录的设计缺口决策，不是未评审项。详见[逐项语义复核报告](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md)。
 - 退出：83/83 有逐项结论；新增或增强仅在对应范围获准后实施；新增包登记完整，`eval_execution=NOT_RUN` 直到实际评测。
 
 ### W3 质量校准（P1）
 
-- W1 在 2026-12-08 再次恢复到当前包 806/806 PASS。W3 两轮复跑仍未完成，原始统计和 10 个观察 FAIL 见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。那 10 个 FAIL 与本次更新的 5 个双语 P0 Skill 属于旧包哈希；本次 36 个当前包用例全 PASS，但只是新包基线，不是 W3 重复。此前唯一完整的英文 `test-result-provenance-review` 重复也因包哈希更新失效；当前没有目标完成两轮当前哈希重复。
+- W1 在 2026-12-08 再次恢复到当前包 806/806 PASS。W3 全量两轮重复仍未完成；截至 12-08，只有英文 test-result-provenance-review 在当前包哈希 d94c143c28138deb5ca25d253c96f61edd67336ee0bd68c64e6faa279f07e776 上完成两轮 3/3 PASS，前后输入指纹一致。其余 261 个 targets / 803 个 cases 仍需两轮当前哈希重复。10 个旧包 FAIL 见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)，不作为五个更新后 P0 Skill 的当前重复证据。
 - Judge 否定/大小写/长输出人工抽检。
 - P1 批量包逐项语义评审，清理重复能力。
 - 已完成：48 个 P1 Skill 能力边界复核，没有需要合并或删除的重复项；这不是运行效果或九维评分结论，详见[复核报告](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
@@ -114,8 +114,8 @@
 
 ## 8. 建议执行顺序
 
-`W1 当前包 Eval 证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑；对照 FAIL 为静态 gate 短路）` → `W3 质量校准（进行中；当前哈希重复与 judge 校准待完成）` → `W4 PR 准备`。
+W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.6 双语全套 ERROR；v1.1.8 两个边界 case 双语 focused 目标各 2/2 PASS、0 ERROR；当前 hash full suite 待跑 → W3 质量校准（进行中；261 个 targets 两轮重复、judge 校准待完成） → W4 PR 准备。
 
-W1 的 262 个 targets、806 个 cases 于 2026-12-08 通过严格当前包审计，其中 5 个双语 P0 Skill 的 10 个目标 / 36 个用例已按新哈希全量复跑。W2 的 34 项语义决策已完成。QA-115 v1.1.4 当前哈希双语全套均已尝试，EN manifest 为 9 PASS/6 FAIL/1 ERROR、ZH 为 5 PASS/2 FAIL/9 ERROR；全套均为 ERROR。12-08 英文 `edge-risk-boundary` 两次 180 秒重跑双臂均 ERROR；短 `basic-success` 仅 with-skill PASS，no-skill judge 超时；临时 300 秒 with-skill edge-risk 实验已保存答案，但 judge 用尽 deadline，没有语义评分。此结果说明 case 流程耗时超过 180 秒，但不判定是服务延迟还是任务耗时，也不支持把内置 Codex 归因于 #263 的 custom-engine 缺陷。EN 6 个、ZH 2 个 no-skill FAIL 均为静态 gate 短路，语义 judge 未运行。Registry 保持 `INSUFFICIENT_EVIDENCE`；稳定后只重跑剩余 ERROR arms，并为该 case 留足 judge 时间。W3 首轮原始复跑包含 10 个 FAIL 和 753 个 ERROR，第二轮有 3 个 PASS、425 个 ERROR、378 个无结果（含 12 个无 case 输出的 `RUNNING` manifest）；这两轮的 10 个旧包 FAIL 不能作为 5 个更新后 Skill 的当前重复证据。旧的英文 `test-result-provenance-review` 3/3 重复也已被新包哈希取代；两轮 W3 重复、人工 judge 校准及九维评分仍未完成。未复核的 DEFER 不构成新增批准，且不提升 `quality_score`。
+W1 的 262 个 targets、806 个 cases 于 2026-12-08 通过严格当前包审计；W2 的 34 项语义决策已完成。QA-115 v1.1.6 双语全套结果为 EN 10 PASS / 5 FAIL / 1 ERROR、ZH 7 PASS / 6 FAIL / 3 ERROR，均含 Codex/judge deadline；日志同时有远程模型/插件请求超时，未能区分服务延迟与任务耗时。v1.1.7 的双语 focused with-skill 目标各 2/2 PASS；v1.1.8 两个边界 case 设置 240 秒后，双语 focused 目标各 2/2 PASS、no-skill 静态 gate 各 2 FAIL，0 ERROR。v1.1.8 全套尚未运行，Registry 继续为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。W3 当前哈希下仅英文 test-result-provenance-review 完成两轮 3/3 PASS；其余 261 个 targets / 803 个 cases 还需两轮重复，人工 judge 校准和九维评分也未完成。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。

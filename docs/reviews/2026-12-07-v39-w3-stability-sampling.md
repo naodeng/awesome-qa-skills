@@ -47,6 +47,11 @@ W1 基线已按当前包重新审计：本轮更新的 5 个双语 P0 Skill 共 
 
 复核发现此前 10 个 Round 1 FAIL 都来自这些已更新包的旧哈希：成功夹具证据不足、固定标题/大小写/近义词 token 过窄，或要求了来源未支持的 `TOB-07`。修正后各语言完整当前包套件 PASS；没有发现这 10 例能证明 Skill 行为缺陷。当前 36/36 PASS 是每个新包的一次 W1 基线，不是 W3 重复结果。
 
-此前英文 `test-result-provenance-review` 的 3/3 Round 2 结果也属于更新前哈希，不再构成当前包的第二轮证据。因此，W3 原始 Round 1 / Round 2 统计仍保留为历史尝试记录，但旧哈希上的 FAIL 和重复结果不用于更新后包的稳定性结论；当前没有目标完成两轮当前哈希重复。W3 仍未完成，需恢复两轮重复、独立 judge 校准和九维评分；`quality_score` 保持 `NOT_SCORED`。
+此前英文 test-result-provenance-review 的 Round 2 3/3 属于更新前哈希，不能作为当前哈希重复。2026-12-08 对当前英文包哈希 d94c143c28138deb5ca25d253c96f61edd67336ee0bd68c64e6faa279f07e776 完成了两轮 W3 重复，每轮 3/3 PASS，且前后输入指纹均为 573c29c17d96857effd0f09992c4d1bfc13ab93f1332ec276c6026aef50b51a4。它是 262 个目标中唯一完成两轮当前哈希重复的目标；其余 261 个目标 / 803 个用例仍未完成两轮重复。
 
-机器证据与逐次 manifest 保存在本机 `.skill-up-workspaces/v39-w3-stability-repeats-20261207/`；W1 当前包审计见 [readiness](../governance/data/v39-eval-readiness.json)。
+| 当前哈希重复 | 状态 | package SHA-256 | run ID | raw report SHA-256 |
+| --- | --- | --- | --- | --- |
+| EN test-result-provenance-review W3 round 1 (2026-12-08) | 3/3 PASS | d94c143c28138deb5ca25d253c96f61edd67336ee0bd68c64e6faa279f07e776 | skill-up-test-result-provenance-review-0ac6c1b6b114478da81b09fc7c958ac7 | a13e6bf1d9592d32779ce46208faf0a6d6d495d6da715996c33e9328e5eee06e |
+| EN test-result-provenance-review W3 round 2 (2026-12-08) | 3/3 PASS | d94c143c28138deb5ca25d253c96f61edd67336ee0bd68c64e6faa279f07e776 | skill-up-test-result-provenance-review-10ed18fc15774a64b9605065fa200ce9 | 90adfdf4015ee95722d7ec09a226c4061f04584d69f51040361f4edf4c8df696 |
+
+2026-12-08 当前哈希两轮重复的 manifest/raw report 保存在本机 .skill-up-workspaces/v39-w3-current-hash-repeat-r1-20261208/ 与 .skill-up-workspaces/v39-w3-current-hash-repeat-r2-20261208/；历史逐次记录仍在 .skill-up-workspaces/v39-w3-stability-repeats-20261207/。W1 当前包审计见 [readiness](../governance/data/v39-eval-readiness.json)。

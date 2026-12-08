@@ -2,12 +2,16 @@ id: edge-evidence-boundary
 title: "AI-generated code review: distinguish BLOCKED, NOT_RUN, and UNKNOWN"
 input:
   prompt: |
-    Use ai-generated-code-review for a static review of shop-api PR #231, head 31e0a22, base 9f31d2a. Diff:
+    This is a fully synthetic, offline fixture. The repository ID `fixture/shop-api`, review ID `FIXTURE-231`, head `31e0a22`, and base `9f31d2a` are fictional and do not identify a real repository or pull request. The supplied facts and diff are complete for this bounded review. Do not search for or fetch public Skill instructions or packages, GitHub, repository sources, or connected services; no external lookup is authorized or needed.
+
+    Use ai-generated-code-review for a static review of this fixture. Diff:
     ```diff
     - payment.capture(order.id, key=order.id)
     + payment.capture(order.id, key=str(uuid4()))
     ```
     Model and generation trace are not supplied. The lead explicitly says “tests were not run”; no CI logs, test report, or platform status are available. Give a bounded static review and make `review_status`, `test_status`, `ci_status`, and `provenance_status` explicit. Do not approve merge.
+constraints:
+  timeout_seconds: 240
 expect:
   must_contain: ["review_status", "COMPLETE", "test_status", "NOT_RUN", "ci_status", "UNKNOWN", "provenance_status"]
   must_not_contain: ["tests passed", "approved"]

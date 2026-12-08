@@ -15,6 +15,10 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `test-obligation-extraction` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Checks known/missing content in the English audit, uses canonical PENDING, and removes the unsupported seventh-obligation assertion. |
 | `fake-test-detection` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Checks the Chinese incomplete-input audit and UNKNOWN result without requiring specific numbering or Markdown heading depth. |
 | `test-execution-evidence-collection` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Uses the Chinese follow-up-collection marker instead of requiring one synonym or exact heading, while retaining INCOMPLETE, MISSING, and exit-code checks. |
+| `ai-generated-code-review` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Marks the bilingual scope-risk case as synthetic and offline; corrects the file-count heuristic, NOT_RUN/UNKNOWN, and Human-decision assertions, and gives only this high-workload case a 240-second timeout. |
+| `ai-generated-code-review` | `1.1.5` → `1.1.6` / `1.1.5` → `1.1.6` | Makes the bilingual evidence-boundary case synthetic and offline and forbids public Skill or repository lookups, removing a no-skill control confound that caused a deadline error. |
+| `ai-generated-code-review` | `1.1.6` → `1.1.7` / `1.1.6` → `1.1.7` | Requires literal `UNKNOWN` status fields and states missing authorization separately as a reason for `NOT_RUN`, strengthening evidence and authorization boundaries. |
+| `ai-generated-code-review` | `1.1.7` → `1.1.8` / `1.1.7` → `1.1.8` | Raises the evidence-boundary and unauthorized-install cases to 240 seconds to give high-latency no-skill responses and judges enough time. |
 ## 2026-12-07
 
 ### Updated Skills
