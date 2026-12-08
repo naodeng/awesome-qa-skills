@@ -7115,7 +7115,7 @@
       },
       "eval_execution": {
         "state": "INSUFFICIENT_EVIDENCE",
-        "reason": "QA-115 v1.1.4 full runs used current hashes but both manifests ended ERROR: EN target 7 PASS/1 ERROR, control 2 PASS/6 FAIL; ZH target 4 PASS/4 ERROR, control 1 PASS/2 FAIL/5 ERROR. A Dec 8 current-hash English edge-risk-boundary rerun also timed out on both arms at 180 seconds, with matching before/after fingerprints. No with-skill semantic FAIL was recorded; service errors leave evidence incomplete. Retain INSUFFICIENT_EVIDENCE; see the 2026-12-07 bilingual QA-115 report."
+        "reason": "QA-115 v1.1.4 full runs used current hashes but both manifests ended ERROR: EN target 7 PASS/1 ERROR, control 2 PASS/6 FAIL; ZH target 4 PASS/4 ERROR, control 1 PASS/2 FAIL/5 ERROR. Two Dec 8 current-hash English edge-risk-boundary reruns timed out on both arms at 180 seconds, with matching before/after fingerprints. All 6 EN and 2 ZH no-skill FAILs were static expect.must_contain gate short-circuits; semantic judges were skipped. No with-skill semantic FAIL was recorded; service errors leave evidence incomplete. Retain INSUFFICIENT_EVIDENCE; see the 2026-12-07 bilingual QA-115 report."
       },
       "sdlc_stage": "development-and-continuous-integration",
       "roles": [
@@ -21937,7 +21937,7 @@
         "decision_logic": "Compare manifest and lockfile identity/version, package source and integrity, metadata origin authenticated against the project policy trust root, and license policy; mark missing trust evidence UNKNOWN and mismatches, invalid/untrusted provenance, or policy violations FAIL. Do not install, update, or execute unknown dependencies.",
         "workflow_role": "A dependency provenance subflow inside the existing bilingual AI-generated code review; no standalone duplicate package."
       },
-      "next_action": "After Codex service connectivity stabilizes, rerun the remaining v1.1.4 ERROR arms against the unchanged current package hashes; the Dec 8 English edge-risk-boundary retry timed out on both arms. Separately review the no-skill control FAILs and keep INSUFFICIENT_EVIDENCE until the full-suite evidence is complete.",
+      "next_action": "After Codex service connectivity stabilizes, rerun the remaining v1.1.4 ERROR arms against the unchanged current package hashes; two Dec 8 English edge-risk-boundary retries timed out on both arms. The no-skill FAILs were static gate short-circuits with no semantic judge result. Keep INSUFFICIENT_EVIDENCE until the full-suite evidence is complete.",
       "target_evidence_paths": [
         "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
         "skills/en/testing-types/ai-generated-code-review/SKILL.md",

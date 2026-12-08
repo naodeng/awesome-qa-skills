@@ -75,7 +75,7 @@
 - 结论：ENHANCE 到现有 `ai-generated-code-review`，不新建重叠目录。已补充依赖 diff / lockfile / 独立认证的元数据来源 / 来源完整性 / 许可证检查、UNKNOWN 与 FAIL 判定、禁止安装边界；双语包升至 1.1.4，并修正成功/信息不足两例的过于字面化断言。
 - 质量边界：无来源或锁文件证据时不得输出 PASS；未知依赖不得安装；保留正例、未验证来源、信息缺失和范围边界 Eval。
 - 修改范围：双语 SKILL、主 Prompt、风险参考、3 个 Eval cases、版本历史与 Registry 候选决策记录均已更新。
-- 验证状态（2026-12-07 至 08）：v1.1.2 双语完整套件 with-skill 各 6/8 PASS。v1.1.3 双语全套尝试分别为 EN 目标 7 PASS / 1 ERROR、ZH 目标 5 PASS / 1 字面断言 FAIL / 2 ERROR；Codex 后端/路由请求超时影响依赖组。v1.1.4 修正成功用例后，双语 `basic-success` 定向运行 with-skill 和 no-skill 两臂各 1/1 PASS，manifest 均 PASS。随后按当前包哈希尝试双语八例全套：EN 目标 7 PASS / 1 ERROR、对照 2 PASS / 6 FAIL；ZH 目标 4 PASS / 4 ERROR、对照 1 PASS / 2 FAIL / 5 ERROR。两份 full manifest 均为 ERROR；没有 with-skill 语义 FAIL，但 Codex 超时、流断连、路由发现及 Apps MCP 握手错误造成证据不完整。12-08 对英文 `edge-risk-boundary` 当前哈希定向复跑时，两臂再次在 180 秒处 ERROR，前后输入指纹一致。Registry 继续为 `eval_execution=INSUFFICIENT_EVIDENCE`，`quality_score=NOT_SCORED`。服务恢复后再重跑其余 ERROR arms，并单独审阅 no-skill FAIL。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
+- 验证状态（2026-12-07 至 08）：v1.1.2 双语完整套件 with-skill 各 6/8 PASS。v1.1.3 双语全套尝试分别为 EN 目标 7 PASS / 1 ERROR、ZH 目标 5 PASS / 1 字面断言 FAIL / 2 ERROR；Codex 后端/路由请求超时影响依赖组。v1.1.4 修正成功用例后，双语 `basic-success` 定向运行 with-skill 和 no-skill 两臂各 1/1 PASS，manifest 均 PASS。随后按当前包哈希尝试双语八例全套：EN 目标 7 PASS / 1 ERROR、对照 2 PASS / 6 FAIL；ZH 目标 4 PASS / 4 ERROR、对照 1 PASS / 2 FAIL / 5 ERROR。两份 full manifest 均为 ERROR；没有 with-skill 语义 FAIL，但 Codex 超时、流断连、路由发现及 Apps MCP 握手错误造成证据不完整。12-08 对英文 `edge-risk-boundary` 两次当前哈希定向复跑时，两臂均在 180 秒处 ERROR，前后输入指纹各自一致。EN 6 个、ZH 2 个 no-skill FAIL 均由 `expect.must_contain` 静态 gate 阻断，semantic judge 未运行；这些是静态对照状态，不代表 semantic FAIL 或 with-skill FAIL。Registry 继续为 `eval_execution=INSUFFICIENT_EVIDENCE`，`quality_score=NOT_SCORED`。服务恢复后再重跑其余 ERROR arms。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
 
 **退出条件**
 
@@ -131,8 +131,8 @@
 
 ## 5. 建议执行顺序
 
-`W1 当前包评测证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑，对照 FAIL 待审）` → `W3 质量校准（进行中，额度受限）` → `W4 PR 准备`。
+`W1 当前包评测证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑；对照 FAIL 为静态 gate 短路）` → `W3 质量校准（进行中，额度受限）` → `W4 PR 准备`。
 
-W1 的 262 个 targets、806 个 cases 已通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.4 当前哈希双语全套已尝试，EN manifest 为 9 PASS / 6 FAIL / 1 ERROR，ZH 为 5 PASS / 2 FAIL / 9 ERROR；全套均为 ERROR。12-08 英文 `edge-risk-boundary` 定向重跑两臂再次超时；Registry 继续保持 `INSUFFICIENT_EVIDENCE`，待服务恢复后重跑其余 ERROR arms 并审阅 no-skill 对照 FAIL。W3 首轮复跑有 10 个 FAIL、753 个 ERROR，第二轮有 3 个 PASS、425 个 ERROR、378 个无结果（其中 12 个运行记录仍为 `RUNNING` 且无 case 输出）。其余未评测新增或增强项继续保持 `NOT_RUN`。
+W1 的 262 个 targets、806 个 cases 已通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.4 当前哈希双语全套已尝试，EN manifest 为 9 PASS / 6 FAIL / 1 ERROR，ZH 为 5 PASS / 2 FAIL / 9 ERROR；全套均为 ERROR。12-08 英文 `edge-risk-boundary` 两次定向重跑两臂均超时；EN 6 个、ZH 2 个 no-skill FAIL 均由静态 `must_contain` gate 阻断，语义 judge 未运行。Registry 继续保持 `INSUFFICIENT_EVIDENCE`，待服务恢复后重跑其余 ERROR arms。W3 首轮复跑有 10 个 FAIL、753 个 ERROR，第二轮有 3 个 PASS、425 个 ERROR、378 个无结果（其中 12 个运行记录仍为 `RUNNING` 且无 case 输出）。其余未评测新增或增强项继续保持 `NOT_RUN`。
 
 本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。剩余模型 Eval 需在隔离配置下串行运行；不以计划或静态检查代替实际结果。
