@@ -60,7 +60,7 @@
 ### W2 剩余 34 个 UNKNOWN P1 候选（不等于新增 34 个 Skill）
 
 - 每个候选先与现有 Skill 做 MATCH / ENHANCE / MERGE / REJECT / DEFER 语义评审；若结论为 NEW，须对该候选单独确认范围。UNKNOWN 只表示当前没有匹配证据，不自动成为新增批准。
-- 本轮将 QA-115 `ai-generated-dependency-review` 评为 ENHANCE，并增强现有双语 `ai-generated-code-review`（当前 1.1.4），避免重叠目录。v1.1.2 双语完整套件 with-skill 各 6/8 PASS；v1.1.3 双语全套分别为 EN 7 PASS/1 ERROR、ZH 5 PASS/1 字面 gate FAIL/2 ERROR，原因包括 Codex 后端超时。修正成功用例断言后，v1.1.4 双语定向运行中 with-skill 和 no-skill 各 1/1 PASS。当前版本完整套件未完成，Registry 保持 `INSUFFICIENT_EVIDENCE`；详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
+- 本轮将 QA-115 `ai-generated-dependency-review` 评为 ENHANCE，并增强现有双语 `ai-generated-code-review`（当前 1.1.4），避免重叠目录。v1.1.2 双语完整套件 with-skill 各 6/8 PASS；v1.1.3 双语全套分别为 EN 7 PASS/1 ERROR、ZH 5 PASS/1 字面 gate FAIL/2 ERROR，原因包括 Codex 后端超时。修正成功用例断言后，v1.1.4 双语 `basic-success` 定向运行中 with-skill 和 no-skill 各 1/1 PASS。随后基于当前包哈希尝试双语八例全套：EN 目标 7 PASS/1 ERROR、对照 2 PASS/6 FAIL；ZH 目标 4 PASS/4 ERROR、对照 1 PASS/2 FAIL/5 ERROR。两个 manifest 均为 ERROR；目标侧没有语义 FAIL，但服务超时/断流及路由、MCP 错误使证据不完整。12-08 英文 `edge-risk-boundary` 单例重跑中两臂再次在 180 秒处 ERROR。Registry 保持 `INSUFFICIENT_EVIDENCE`；服务恢复后重跑其余 ERROR arms，并单独审阅对照 FAIL。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
 - 候选按容量分组：AI 代码与发布 12、发布与可靠性 10、数据与移动 12；分组不是批准优先级。
 - 2026-12-05 已完成这 34 项：MATCH 14、MERGE 8、DEFER 12；无候选达到 NEW/ENHANCE 门槛。12 个 DEFER 是已记录的设计缺口决策，不是未评审项。详见[逐项语义复核报告](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md)。
 - 退出：83/83 有逐项结论；新增或增强仅在对应范围获准后实施；新增包登记完整，`eval_execution=NOT_RUN` 直到实际评测。
@@ -114,8 +114,8 @@
 
 ## 8. 建议执行顺序
 
-`W1 当前包 Eval 证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.3 全套受服务超时影响 + v1.1.4 基础成功双语定向两臂 PASS（当前哈希完整套件待完成）` → `W3 质量校准（进行中，受账号额度限制）` → `W4 PR 准备`。
+`W1 当前包 Eval 证据修复（已完成）` → `W2 34 项语义决策（已完成）` → `QA-115 v1.1.4 双语全套已尝试（ERROR arms 待重跑，对照 FAIL 待审）` → `W3 质量校准（进行中，受账号额度限制）` → `W4 PR 准备`。
 
-W1 的 262 个 targets、806 个 cases 均通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 的 v1.1.3 双语全套因超时未形成干净结果；v1.1.4 目前只完成基础成功双语定向 PASS，完整套件待 Codex 服务稳定后复跑。Registry 为 `INSUFFICIENT_EVIDENCE`。W3 首轮复跑包含 10 个 FAIL 和 753 个 ERROR，第二轮只有 3 个用例有有效结果。未复核的 DEFER 不构成新增批准，且不提升 `quality_score`。
+W1 的 262 个 targets、806 个 cases 均通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.4 当前哈希双语全套均已尝试，EN manifest 为 9 PASS/6 FAIL/1 ERROR、ZH 为 5 PASS/2 FAIL/9 ERROR；全套均为 ERROR。12-08 英文 `edge-risk-boundary` 定向重跑两臂再次超时；Registry 继续为 `INSUFFICIENT_EVIDENCE`，待服务恢复后重跑其余 ERROR arms，并审阅 no-skill 对照 FAIL。W3 首轮复跑包含 10 个 FAIL 和 753 个 ERROR，第二轮只有 3 个用例有有效结果。未复核的 DEFER 不构成新增批准，且不提升 `quality_score`。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。

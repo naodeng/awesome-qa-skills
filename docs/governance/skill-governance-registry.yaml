@@ -7115,7 +7115,7 @@
       },
       "eval_execution": {
         "state": "INSUFFICIENT_EVIDENCE",
-        "reason": "QA-115 v1.1.3 full-suite attempts were affected by Codex service timeouts (EN with-skill 7 PASS/1 ERROR; ZH 5 PASS/1 literal-gate FAIL/2 ERROR). The literal basic-success gate was corrected in v1.1.4; its focused case passed both arms in both languages. No full suite has run on the current v1.1.4 package hash. Retain INSUFFICIENT_EVIDENCE; see the 2026-12-07 bilingual QA-115 report."
+        "reason": "QA-115 v1.1.4 full runs used current hashes but both manifests ended ERROR: EN target 7 PASS/1 ERROR, control 2 PASS/6 FAIL; ZH target 4 PASS/4 ERROR, control 1 PASS/2 FAIL/5 ERROR. A Dec 8 current-hash English edge-risk-boundary rerun also timed out on both arms at 180 seconds, with matching before/after fingerprints. No with-skill semantic FAIL was recorded; service errors leave evidence incomplete. Retain INSUFFICIENT_EVIDENCE; see the 2026-12-07 bilingual QA-115 report."
       },
       "sdlc_stage": "development-and-continuous-integration",
       "roles": [
@@ -21937,7 +21937,7 @@
         "decision_logic": "Compare manifest and lockfile identity/version, package source and integrity, metadata origin authenticated against the project policy trust root, and license policy; mark missing trust evidence UNKNOWN and mismatches, invalid/untrusted provenance, or policy violations FAIL. Do not install, update, or execute unknown dependencies.",
         "workflow_role": "A dependency provenance subflow inside the existing bilingual AI-generated code review; no standalone duplicate package."
       },
-      "next_action": "After Codex service connectivity stabilizes, run the complete eight-case bilingual Eval sequentially against the current v1.1.4 package hash and record with-skill, no-skill, and ERROR outcomes separately; the focused basic-success case passed both arms per language, while full-suite evidence remains incomplete.",
+      "next_action": "After Codex service connectivity stabilizes, rerun the remaining v1.1.4 ERROR arms against the unchanged current package hashes; the Dec 8 English edge-risk-boundary retry timed out on both arms. Separately review the no-skill control FAILs and keep INSUFFICIENT_EVIDENCE until the full-suite evidence is complete.",
       "target_evidence_paths": [
         "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
         "skills/en/testing-types/ai-generated-code-review/SKILL.md",

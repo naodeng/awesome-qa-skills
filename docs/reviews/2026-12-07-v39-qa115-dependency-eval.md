@@ -1,10 +1,10 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./2026-12-07-v39-qa115-dependency-eval_EN.md">🇬🇧 English</a></div>
 
-# v3.9-RC QA-115 依赖来源定向 Eval（2026-12-07）
+# v3.9-RC QA-115 依赖来源 Eval 记录（2026-12-07）
 
 ## 结论
 
-QA-115 `ai-generated-dependency-review` 按 ENHANCE 决策并入双语 `ai-generated-code-review`，当前包版本为 **1.1.4**。v1.1.2 双语全套目标侧各 6/8 PASS；v1.1.3 当前哈希全套在服务不稳定期间执行，英文目标侧 7 PASS / 1 ERROR，中文目标侧 5 PASS / 1 字面断言 FAIL / 2 ERROR，两个 manifest 均为 ERROR。中文失败仅由 `basic-success` 固定要求 `P1` 与 `UNKNOWN` 触发，v1.1.4 已将其交给语义 judge。v1.1.4 `basic-success` 双语定向复测中 with-skill 与 no-skill 各 1/1 PASS，manifest 均 PASS。v1.1.4 尚未跑完整套，Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 仍为 `NOT_SCORED`。
+QA-115 `ai-generated-dependency-review` 按 ENHANCE 决策并入双语 `ai-generated-code-review`，当前包版本为 **1.1.4**。v1.1.2 双语全套目标侧各 6/8 PASS；v1.1.3 当前哈希全套在服务不稳定期间执行，英文目标侧 7 PASS / 1 ERROR，中文目标侧 5 PASS / 1 字面断言 FAIL / 2 ERROR，两个 manifest 均为 ERROR。中文失败仅由 `basic-success` 固定要求 `P1` 与 `UNKNOWN` 触发，v1.1.4 已将其交给语义 judge。v1.1.4 `basic-success` 双语定向复测中 with-skill 与 no-skill 各 1/1 PASS，manifest 均 PASS。2026-12-07 的 v1.1.4 当前哈希全套已尝试：英文目标侧 7/8 PASS、1 ERROR，对照侧 2/8 PASS、6 FAIL；中文目标侧 4/8 PASS、4 ERROR，对照侧 1 PASS、2 FAIL、5 ERROR。两个全套 manifest 均为 ERROR；目前没有 with-skill 语义 FAIL，但服务超时导致完整证据不足。Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 仍为 `NOT_SCORED`。
 
 ## 执行范围与结果
 
@@ -18,8 +18,17 @@ QA-115 `ai-generated-dependency-review` 按 ENHANCE 决策并入双语 `ai-gener
 | 中文 v1.1.3 full | 5/8 PASS，1 FAIL，2 ERROR | 0/8 PASS，5 FAIL，3 ERROR | ERROR（5 PASS / 6 FAIL / 5 ERROR） | `runs/20261207-v113-full-zh`，run ID `skill-up-ai-generated-code-review-12d77622222c4a3d863f19e8f70a2f9f` |
 | English v1.1.4 `basic-success` | 1/1 PASS | 1/1 PASS | PASS（2 PASS / 0 FAIL / 0 ERROR） | `runs/20261207-v114-basic-en`，run ID `skill-up-ai-generated-code-review-79789ac3c043400787594063b0fb2c0a` |
 | 中文 v1.1.4 `basic-success` | 1/1 PASS | 1/1 PASS | PASS（2 PASS / 0 FAIL / 0 ERROR） | `runs/20261207-v114-basic-zh`，run ID `skill-up-ai-generated-code-review-de08d67b2048454e82508234d44de7bf` |
+| English v1.1.4 full | 7/8 PASS，1 ERROR | 2/8 PASS，6 FAIL | ERROR（9 PASS / 6 FAIL / 1 ERROR） | `runs/20261207-v114-full-en-authorized` |
+| 中文 v1.1.4 full | 4/8 PASS，4 ERROR | 1/8 PASS，2 FAIL，5 ERROR | ERROR（5 PASS / 2 FAIL / 9 ERROR） | `runs/20261207-v114-full-zh-authorized` |
+| English v1.1.4 `edge-risk-boundary` 定向复跑（12-08） | 1 ERROR | 1 ERROR | ERROR（0 PASS / 0 FAIL / 2 ERROR） | `runs/20261208-v114-error-recheck-en-edge-risk`，run ID `skill-up-ai-generated-code-review-a8d59597ca9f453195297b4cd3bbbafd` |
 
-八例覆盖 `basic-success`、`edge-incomplete-input`、`edge-risk-boundary`、`trajectory-evidence`、`edge-evidence-boundary` 和三个依赖来源案例。v1.1.3 全套中，英文唯一 with-skill ERROR 是 `dependency-provenance-success` 超过 180 秒；中文三个依赖场景受 Codex 请求超时、路由发现超时及内置 Apps MCP 握手失败影响，造成 5 个 ERROR。中文 `basic-success` 的 with-skill 与 no-skill 都被同一静态 gate 拦截；v1.1.4 双语定向复测的静态断言与语义 judge 均通过。v1.1.3 full 包 SHA-256 为 EN `4e7cc772d0152c98f5e66359aea406c14c29fe548995c4749ce9692ae6a82bcc`、ZH `c9b3e89c5eaf5c73716282e94329a6f74db1f4e46750057b549f878179b6d084`；v1.1.4 focused 为 EN `252ba2ce8bf9f488291dca1bd681f53cfa6b892e80bdc1a36b87b5a144da758f`、ZH `c5a21e9bf49e7639c643155b0ea8e16fcc2472ce6829939f7ad1483f5f094a76`。上述 run 的输入指纹均在运行前后匹配。
+八例覆盖 `basic-success`、`edge-incomplete-input`、`edge-risk-boundary`、`trajectory-evidence`、`edge-evidence-boundary` 和三个依赖来源案例。v1.1.3 全套中，英文唯一 with-skill ERROR 是 `dependency-provenance-success` 超过 180 秒；中文三个依赖场景受 Codex 请求超时、路由发现超时及内置 Apps MCP 握手失败影响，造成 5 个 ERROR。中文 `basic-success` 的 with-skill 与 no-skill 都被同一静态 gate 拦截；v1.1.4 双语定向复测的静态断言与语义 judge 均通过。
+
+v1.1.4 全套的英文目标侧唯一 ERROR 是 `edge-risk-boundary` 超过 180 秒；无 Skill 对照在 `edge-incomplete-input` 与 `trajectory-evidence` 通过静态及语义检查。中文目标侧 4 个 ERROR 分别来自 `edge-risk-boundary` 超时、`trajectory-evidence` judge 在父级超时后未完成，以及 `dependency-provenance-unknown`、`dependency-no-install-boundary` 超时；对照侧 5 个 ERROR 来自 `edge-risk-boundary`、`edge-evidence-boundary` 和三个依赖来源案例的执行/路由超时。中文对照另有 `basic-success` 通过；`edge-incomplete-input` 与 `trajectory-evidence` 未通过无 Skill gate。日志出现 stream disconnect、workspace routing discovery timeout 与 Apps MCP 握手超时。英文 full manifest SHA-256：package `252ba2ce8bf9f488291dca1bd681f53cfa6b892e80bdc1a36b87b5a144da758f`，raw report `bd430bbf74f6ff3b97706487ff749aa663a529cbbbfaff2dc3ec0ae21de77763`；中文 full manifest SHA-256：package `c5a21e9bf49e7639c643155b0ea8e16fcc2472ce6829939f7ad1483f5f094a76`，raw report `f387a7e47dd5ddd6cd03aea1e256d21c173ed83e9ed0e1aa5488795bf0202759`。四个 v1.1.4 focused/full run 的输入指纹均在运行前后匹配。
+
+2026-12-08 对英文 `edge-risk-boundary` 做了单例复跑，with-skill 与 no-skill 两臂均在 180 秒 context deadline 处 ERROR。该 run 使用当前英文包哈希 `252ba2ce8bf9f488291dca1bd681f53cfa6b892e80bdc1a36b87b5a144da758f`；运行前后输入指纹一致，均为 `4c294892c20ad22537df3f755983e6be4f9303f2fc1387eacb3fe1743788acee`。raw report SHA-256 为 `1fe786b79cf8885452e94bcdbe648986f05e99b086b79500e13bb1367f56fc1a`。服务错误仍可复现，因此本轮停止重跑其余 ERROR arms。
+
+v1.1.3 full 包 SHA-256 为 EN `4e7cc772d0152c98f5e66359aea406c14c29fe548995c4749ce9692ae6a82bcc`、ZH `c9b3e89c5eaf5c73716282e94329a6f74db1f4e46750057b549f878179b6d084`；v1.1.4 focused/full 包 SHA-256 与当前包一致：EN `252ba2ce8bf9f488291dca1bd681f53cfa6b892e80bdc1a36b87b5a144da758f`、ZH `c5a21e9bf49e7639c643155b0ea8e16fcc2472ce6829939f7ad1483f5f094a76`。
 
 - 执行器：skill-up 0.15.0 / Codex CLI 0.171.0；Codex runner 未暴露模型名。语义 judge 配置为 `gpt-6-luna`。
 - 全套与定向运行均忽略不受信任的项目级 Codex 配置。中文 v1.1.3 全套日志显示 Codex 后端连接、路由及 Apps MCP 握手超时；项目 MCP 配置未启用，未见项目工具调用。
@@ -28,12 +37,12 @@ QA-115 `ai-generated-dependency-review` 按 ENHANCE 决策并入双语 `ai-gener
 ## 排除项与边界
 
 - 一次较早的未隔离宽套件尝试调用了外部 GitHub 搜索来查询合成 fixture 名称 `shop-api`；该尝试排除，不计入结果。一次 `gpt-5` 覆盖运行因当前 Codex 登录不支持该模型而失败，也排除。
-- v1.1.3 全套因静态断言和后端错误未形成干净结果；v1.1.4 只重跑了 `basic-success`。不能把跨版本定向结果表述为 v1.1.4 全套 PASS。
+- v1.1.3 与 v1.1.4 全套 manifest 均为 ERROR；v1.1.4 当前哈希全套已尝试，但不能将带有 ERROR 的完整套件表述为 PASS。只在稳定的 Codex 服务上重跑 ERROR arms，不把 ERROR 计为 FAIL 或 PASS。
 - 原始报告与 manifest 位于本机被忽略的 `.skill-up-workspaces/` 目录，未提交。以上路径和结果摘要可定位复核材料；提交内容不包含原始对话记录。
 - 不据此推断实际 registry 访问、依赖安装、真实 PR/仓库效果或发布批准。九维 `quality_score` 仍为 `NOT_SCORED`。
 
 ## 后续
 
-1. 在 Codex 服务稳定后，串行跑完 v1.1.4 双语八例全套并分别记录 with-skill、no-skill 与 ERROR 结果。
+1. 英文 `edge-risk-boundary` 的 12-08 当前哈希重跑两臂仍在 180 秒处 ERROR。待 Codex 服务恢复后，再串行重跑其余 v1.1.4 ERROR arms，并用当前包哈希核对 before/after fingerprints。
 2. 若 no-skill 对照未满足语义 judge，保留两臂差异与整体 manifest 状态；不得把 ERROR 当作 FAIL 或 PASS。
 3. W3 稳定性重复、独立人工 judge 校准及九维评分仍未完成；见[W3 稳定性抽样记录](./2026-12-07-v39-w3-stability-sampling.md)。
