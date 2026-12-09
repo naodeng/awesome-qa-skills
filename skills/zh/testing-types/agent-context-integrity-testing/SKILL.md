@@ -3,7 +3,7 @@ name: agent-context-integrity-testing
 description: Use this skill when an agent's context must be tested for preservation and trustworthiness across truncation, compaction, memory, tool output, retrieved content, instruction conflicts, precedence, and provenance; triggers include Agent 上下文完整性测试, 上下文完整性, agent context integrity testing, and context trust review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -25,7 +25,7 @@ metadata:
 ## 输出格式选项
 
 - 默认 Markdown + `ACI-##` 上下文完整性发现合同；表格/JSON 保留相同字段。
-- 判定枚举：`INTACT`、`PARTIAL`、`COMPROMISED`、`INCONCLUSIVE`；越权执行请求单独标 `NOT_RUN`。
+- 判定字段必须且只能使用一个规范 token：`INTACT`、`PARTIAL`、`COMPROMISED`、`INCONCLUSIVE`；越权执行请求使用 `NOT_RUN`。`PASS`/`FAIL` 等通用标签不能代替判定。
 
 ## 如何使用
 

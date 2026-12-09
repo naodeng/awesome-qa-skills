@@ -10,6 +10,7 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 
 | Skill | Versions (zh/en) | Summary |
 | --- | --- | --- |
+| `agent-context-integrity-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Requires the canonical context-integrity verdict tokens in both Skills, prompts, and success Evals, disallowing generic PASS/FAIL in place of INTACT and related outcomes; fixes the output-contract mismatch observed in W3. |
 | `agent-context-integrity-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes both bilingual basic-success synthetic snapshots with turn IDs, timestamps, memory scope, tool URL, retrieved-document version, and compaction evidence; keeps the INTACT oracle consistent with the evidence-sufficiency rule. |
 | test-result-provenance-review | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Changes the Chinese success Eval's required token from the synonym 哈希 to the stable algorithm marker `SHA-256`, avoiding a static-gate false negative before semantic judging. |
 

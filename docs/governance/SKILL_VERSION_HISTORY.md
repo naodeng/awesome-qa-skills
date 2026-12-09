@@ -10,6 +10,7 @@
 
 | Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
+| agent-context-integrity-testing | 1.0.1 → 1.0.2 / 1.0.1 → 1.0.2 | 强制双语 Skill、prompt 和成功 Eval 使用上下文完整性规范判定 token，禁止通用 PASS/FAIL 替代 INTACT 等结果；修复 W3 观察到的输出合同偏差。 |
 | agent-context-integrity-testing | 1.0.0 → 1.0.1 / 1.0.0 → 1.0.1 | 补齐双语 basic-success 合成上下文快照中的轮次、时间、记忆作用域、工具 URL、检索文档版本和压缩摘要证据；保留 INTACT 断言，使成功用例符合“证据足够才判定”的规则。 |
 | test-result-provenance-review | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | 将中文成功 Eval 的必要 token 从近义词“哈希”改为稳定的算法标记 `SHA-256`，避免语义正确的输出在 judge 前被静态 gate 阻断。 |
 

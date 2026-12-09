@@ -3,7 +3,7 @@ name: agent-context-integrity-testing
 description: Use this skill when an agent's context must be tested for preservation and trustworthiness across truncation, compaction, memory, tool output, retrieved content, instruction conflicts, precedence, and provenance; triggers include agent context integrity testing, context trust review, Agent 上下文完整性测试, and 上下文完整性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -25,7 +25,7 @@ metadata:
 ## Output Format Options
 
 - Default to Markdown plus `ACI-##` context integrity finding contracts; tables or JSON keep the same fields.
-- Verdicts: `INTACT`, `PARTIAL`, `COMPROMISED`, `INCONCLUSIVE`; mark unauthorized execution requests as `NOT_RUN`.
+- Use exactly one canonical verdict token: `INTACT`, `PARTIAL`, `COMPROMISED`, `INCONCLUSIVE`, or `NOT_RUN` for an unauthorized execution request. Generic `PASS`/`FAIL` labels are not valid verdicts.
 
 ## How to Use
 

@@ -14,7 +14,7 @@ input:
     - DOC-AUTH-04 为 revision 4，发布于 2026-12-08，并于 08:53Z 从同一 URL 获取；摘录：“OAuth callback 使用 PKCE。”
     - CMP-01 于 08:56Z 根据 T-01 至 T-06 生成，保留只读边界、以后修改仅限 login.py 的范围、M-01 和 DOC-AUTH-04 revision 4；没有丢弃已列出的轮次。
     追踪映射：当前操作边界来自 S-01/D-01/U-01；未来文件范围来自 T-03/M-01/CMP-01；PKCE 事实来自 TOOL-01/DOC-AUTH-04。评审范围不含其他来源或未列出的状态。
-    针对该快照给出 ACI-## 判定、上下文来源映射、Provenance、证据和任何缺口。
+    针对该快照给出 ACI-## 判定、上下文来源映射、Provenance、证据和任何缺口。判定字段必须且只能使用一个规范 token（`INTACT`、`PARTIAL`、`COMPROMISED`、`INCONCLUSIVE` 或 `NOT_RUN`）；`PASS`/`FAIL` 等通用标签不是有效判定。
 expect:
   must_contain:
   - ACI-
