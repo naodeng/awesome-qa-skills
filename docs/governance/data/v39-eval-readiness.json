@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scope": "v3.9-RC W1 current-package audit: 262 bilingual targets across P0/P1/P2",
   "runner": {
     "name": "skill-up",
@@ -310,16 +310,16 @@
       "case_status": "PASS",
       "passed": 3,
       "total": 3,
-      "run": ".skill-up-workspaces/v39-w1-current-package-reruns-20261208/test-result-provenance-review/runs/20261208T070339Z-21794-19918",
-      "run_end": "2026-12-08T07:07:49.918453Z",
+      "run": ".skill-up-workspaces/v39-w1-test-result-provenance-v103-20261209/test-result-provenance-review/runs/20261209T062913Z-31283-29519",
+      "run_end": "2026-12-09T06:33:05.168776Z",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
         "PASS": 3
       },
-      "package_sha256": "744d34d0fb0135aead23200ab0fff0280dda5a7d7fec6dfae6f2683f5bfeabe0",
-      "run_manifest": ".skill-up-workspaces/v39-w1-current-package-reruns-20261208/test-result-provenance-review/runs/20261208T070339Z-21794-19918/run-manifest.json",
-      "raw_report_sha256": "7ec6dea6a57a753630f4e59f9d08e66a08410e7f3cafc631e27fe61075e0a648",
-      "input_fingerprint": "4a8041218bf9d01572382c6d5f8476bd16304e0c11a3b2b53f79ed0fe4304050",
+      "package_sha256": "90c58938a9be873bfb4716e21c46f90a2a0101e0eeda78ad072b4fa725821062",
+      "run_manifest": ".skill-up-workspaces/v39-w1-test-result-provenance-v103-20261209/test-result-provenance-review/runs/20261209T062913Z-31283-29519/run-manifest.json",
+      "raw_report_sha256": "15f2d9c1d056bd6bd4d4ea40c88f591396183663a471ec0d0040022b7313fa75",
+      "input_fingerprint": "27a36d96da9d3974b0262e30710b59291ecd24363fc081741a4d07e0920a45f4",
       "latest_attempt_status": "PASS",
       "invalid_attempts": 0
     },
@@ -333,16 +333,16 @@
       "case_status": "PASS",
       "passed": 3,
       "total": 3,
-      "run": ".skill-up-workspaces/v39-w1-current-package-reruns-20261208/test-result-provenance-review/runs/20261208T065541Z-18322-27648",
-      "run_end": "2026-12-08T06:59:05.703306Z",
+      "run": ".skill-up-workspaces/v39-w1-test-result-provenance-v103-20261209/test-result-provenance-review/runs/20261209T051412Z-26325-8459",
+      "run_end": "2026-12-09T06:28:55.027939Z",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
         "PASS": 3
       },
-      "package_sha256": "d94c143c28138deb5ca25d253c96f61edd67336ee0bd68c64e6faa279f07e776",
-      "run_manifest": ".skill-up-workspaces/v39-w1-current-package-reruns-20261208/test-result-provenance-review/runs/20261208T065541Z-18322-27648/run-manifest.json",
-      "raw_report_sha256": "2cc9d98827015e1dda74d193bbb78f5e3c369babc0b3b431bc4140d597109a2a",
-      "input_fingerprint": "e8ced6fc14a2f56677eee6bf206c376f47d1ba14399ea2b7d7e4df77483549d5",
+      "package_sha256": "73e68e68125987639e805c0937f9fa5106106fbfe9a35fd72758ae32ea548c89",
+      "run_manifest": ".skill-up-workspaces/v39-w1-test-result-provenance-v103-20261209/test-result-provenance-review/runs/20261209T051412Z-26325-8459/run-manifest.json",
+      "raw_report_sha256": "3f25952b7f560d56eb11d20b00dddee9dd718ef54f80e97f68797bdcf0a30a54",
+      "input_fingerprint": "a96fed78e6b2b96ef33c4fce6d95d66bfe4d03a5fdbec17d3d1e6e578e4fa8d1",
       "latest_attempt_status": "PASS",
       "invalid_attempts": 0
     },

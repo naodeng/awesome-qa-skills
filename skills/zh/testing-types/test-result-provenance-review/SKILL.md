@@ -3,7 +3,7 @@ name: test-result-provenance-review
 description: Use this skill when test results, logs, or artifacts must be checked against the claimed commit, run, environment, time, and hash; triggers include 测试结果来源核验, 执行证据溯源, test result provenance review, and artifact provenance check.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

@@ -4,18 +4,18 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线已通过 262 个目标 / 806 个用例；W3 计划要求每个用例额外重复两次。本次 Codex CLI 在首轮过程中报告账号使用额度上限，不能把 `ERROR` 当成稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，test-result-provenance-review 的 EN/ZH v1.0.3 两个 targets 已完成两轮各 3/3 PASS，累计 2/262 targets、6/806 cases；其余 260 targets / 800 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
-## 当前结果
+## 2026-12-07 批量重跑结果（历史）
 
 | 重复轮次 | PASS | FAIL | ERROR | 无结果 | 说明 |
 | --- | ---: | ---: | ---: | ---: | --- |
 | 第 1 轮 | 43 | 10 | 753 | 0 | 初跑为 42/10/754；额度恢复后，将一个先前 ERROR 用例重跑为 PASS |
 | 第 2 轮 | 3 | 0 | 425 | 378 | 英文 `test-result-provenance-review` 的整套 3 例重跑通过；428 个初始 ERROR 中有 3 个被该有效重跑替代。原始记录另有 12 个 `RUNNING` manifest（均无 case 结果）及 114 个未生成 manifest 的目标；合计 378 个用例没有第二轮结果 |
 
-初次第 1 轮的 806 例中，42 PASS、10 FAIL、754 ERROR；对应 4 个完整套件 PASS、6 个套件 manifest 状态 FAIL、252 个套件状态 ERROR。10 个 case 级 FAIL 分布在 7 个套件中，其中一个 ERROR 套件另有 2 个 case 级 FAIL。Codex 日志记录使用额度限制及恢复时间。额度恢复后，一个此前 ERROR 的英文 `edge-scope-boundary` 用例复跑 1/1 PASS；随后同一 Skill 的第二轮整套复跑 3/3 PASS。第二轮剩余 12 个 manifest 停留在 `RUNNING` 且没有 case 输出，另有 114 个目标未启动；这 378 个用例均计为无结果。因此目前只有英文 `test-result-provenance-review` 的 3 个用例完成了两次有效重复，且均 PASS。
+初次第 1 轮的 806 例中，42 PASS、10 FAIL、754 ERROR；对应 4 个完整套件 PASS、6 个套件 manifest 状态 FAIL、252 个套件状态 ERROR。10 个 case 级 FAIL 分布在 7 个套件中，其中一个 ERROR 套件另有 2 个 case 级 FAIL。Codex 日志记录使用额度限制及恢复时间。额度恢复后，一个此前 ERROR 的英文 `edge-scope-boundary` 用例复跑 1/1 PASS；随后同一 Skill 的第二轮整套复跑 3/3 PASS。第二轮剩余 12 个 manifest 停留在 `RUNNING` 且没有 case 输出，另有 114 个目标未启动；这 378 个用例均计为无结果。该历史批次仅英文 `test-result-provenance-review` 的 3 个用例完成两次有效重复；它后来因包哈希更新而被新结果取代。
 
 ## 10 个观察到的 FAIL
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / BLOCKED**；当前样本不足以计算全量稳定率或 flake 率。
 - 规则断言中存在大小写、连字符、近义表达和标题依赖。两项正向预期的夹具证据也需修订后再用于判定。
-- 当前账号额度恢复后仅完成一个目标的有效重复；大批量重复仍需在可用额度内低并发续跑。
+- 截至 2026-12-09，两个语言目标都已在 v1.0.3 当前哈希下完成两轮重复；其余 260 targets / 800 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -55,3 +55,24 @@ W1 基线已按当前包重新审计：本轮更新的 5 个双语 P0 Skill 共 
 | EN test-result-provenance-review W3 round 2 (2026-12-08) | 3/3 PASS | d94c143c28138deb5ca25d253c96f61edd67336ee0bd68c64e6faa279f07e776 | skill-up-test-result-provenance-review-10ed18fc15774a64b9605065fa200ce9 | 90adfdf4015ee95722d7ec09a226c4061f04584d69f51040361f4edf4c8df696 |
 
 2026-12-08 当前哈希两轮重复的 manifest/raw report 保存在本机 .skill-up-workspaces/v39-w3-current-hash-repeat-r1-20261208/ 与 .skill-up-workspaces/v39-w3-current-hash-repeat-r2-20261208/；历史逐次记录仍在 .skill-up-workspaces/v39-w3-stability-repeats-20261207/。W1 当前包审计见 [readiness](../governance/data/v39-eval-readiness.json)。
+
+## 2026-12-09 更新
+
+### `test-result-provenance-review` 断言修复与复跑
+
+2026-12-09 的旧哈希复跑先暴露出中文 `basic-success` 的静态 gate 误报：Round 1 为 3/3 PASS；Round 2 为 2 PASS / 1 FAIL，失败输出已给出完整 SHA-256 和 `PROVEN`，但没有中文同义词“哈希”，导致 `expect.must_contain` 在 judge 前短路。它不是语义 judge 判定，旧哈希结果不计入当前版本稳定性。修复将中英文 Skill 从 1.0.2 升至 1.0.3，并把中文成功用例的必需 token 改为稳定算法标记 `SHA-256`；双语版本历史已记录。
+
+修复后的 v1.0.3 中英文 W1 当前包基线各 3/3 PASS。随后每个语言目标在两轮 W3 重复中均为 3/3 PASS，package SHA 与前后输入指纹在基线和两轮间保持一致。有效当前哈希进度因此为 2/262 targets、6/806 cases 完成两轮；其余 260 targets / 800 cases 仍待两轮重复。
+
+| Run | 状态 | Package SHA-256 | 输入指纹（前后相同） | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| v1.0.3 W1 baseline EN | 3/3 PASS | `73e68e68125987639e805c0937f9fa5106106fbfe9a35fd72758ae32ea548c89` | `a96fed78e6b2b96ef33c4fce6d95d66bfe4d03a5fdbec17d3d1e6e578e4fa8d1` | `skill-up-test-result-provenance-review-07728b9b40f64f118d525ffb894637cb` | `3f25952b7f560d56eb11d20b00dddee9dd718ef54f80e97f68797bdcf0a30a54` |
+| v1.0.3 W1 baseline ZH | 3/3 PASS | `90c58938a9be873bfb4716e21c46f90a2a0101e0eeda78ad072b4fa725821062` | `27a36d96da9d3974b0262e30710b59291ecd24363fc081741a4d07e0920a45f4` | `skill-up-test-result-provenance-review-1379d940face45319a4d89a82438236b` | `15f2d9c1d056bd6bd4d4ea40c88f591396183663a471ec0d0040022b7313fa75` |
+| v1.0.3 W3 round 1 EN | 3/3 PASS | `73e68e68125987639e805c0937f9fa5106106fbfe9a35fd72758ae32ea548c89` | `a96fed78e6b2b96ef33c4fce6d95d66bfe4d03a5fdbec17d3d1e6e578e4fa8d1` | `skill-up-test-result-provenance-review-353f0dd896eb4ba19ec923e268c0467b` | `ef93dc355694c059cc7a8f883b57924edbeaaaef2eb30599293c910c78bd9e84` |
+| v1.0.3 W3 round 1 ZH | 3/3 PASS | `90c58938a9be873bfb4716e21c46f90a2a0101e0eeda78ad072b4fa725821062` | `27a36d96da9d3974b0262e30710b59291ecd24363fc081741a4d07e0920a45f4` | `skill-up-test-result-provenance-review-f34f1bf75ff5416a80ebaddd0896b2da` | `2a33fbdcbf9eb8e5d65991fb001a6c8d7f316801cb4981fce21b1c93233afd29` |
+| v1.0.3 W3 round 2 EN | 3/3 PASS | `73e68e68125987639e805c0937f9fa5106106fbfe9a35fd72758ae32ea548c89` | `a96fed78e6b2b96ef33c4fce6d95d66bfe4d03a5fdbec17d3d1e6e578e4fa8d1` | `skill-up-test-result-provenance-review-b6ad76c92c4f4247ac3c963be0bedf83` | `22ed2f3d5b89a9cda55f2cd0a66b340b4151e07f3ca59dd9484b562d86dae708` |
+| v1.0.3 W3 round 2 ZH | 3/3 PASS | `90c58938a9be873bfb4716e21c46f90a2a0101e0eeda78ad072b4fa725821062` | `27a36d96da9d3974b0262e30710b59291ecd24363fc081741a4d07e0920a45f4` | `skill-up-test-result-provenance-review-53a93e40195f406aa8732efaa4d83ba3` | `85d418907462377e21edeb6daa32e3252577143e1fc811f55faa1c75d3ed853d` |
+
+Manifest 与原始报告保存在本机忽略目录 `.skill-up-workspaces/v39-w1-test-result-provenance-v103-20261209/`、`.skill-up-workspaces/v39-w3-test-result-provenance-v103-r1-20261209/` 和 `.skill-up-workspaces/v39-w3-test-result-provenance-v103-r2-20261209/`；W1 机器可读条目已更新至 v1.0.3。英文 W1 基线期间 Codex 出现 stream disconnect / request timeout，CLI 自动重试后 suite 仍以 3/3 PASS 完成；本组有效 v1.0.3 manifests 没有 case-level deadline 或 ERROR。该连接证据只说明本次重试恢复，不证明服务长期稳定。
+
+完整 W3 两轮重复、独立人工 judge 校准和九维评分仍未完成；`quality_score` 维持 `NOT_SCORED`。

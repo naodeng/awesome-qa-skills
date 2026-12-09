@@ -4,6 +4,14 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-09
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| test-result-provenance-review | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Changes the Chinese success Eval's required token from the synonym 哈希 to the stable algorithm marker `SHA-256`, avoiding a static-gate false negative before semantic judging. |
+
 ## 2026-12-08
 
 ### Updated Skills

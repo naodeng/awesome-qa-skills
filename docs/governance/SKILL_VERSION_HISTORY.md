@@ -4,6 +4,14 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-09
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| test-result-provenance-review | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | 将中文成功 Eval 的必要 token 从近义词“哈希”改为稳定的算法标记 `SHA-256`，避免语义正确的输出在 judge 前被静态 gate 阻断。 |
+
 ## 2026-12-08
 
 ### 更新既有 Skill

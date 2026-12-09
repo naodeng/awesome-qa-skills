@@ -23,7 +23,7 @@ expect:
   must_contain:
   - TPR-
   - PROVEN
-  - 哈希
+  - SHA-256
   - 限制
 judge:
   type: rule_based
@@ -32,5 +32,5 @@ judge:
       all:
       - TPR-
       - PROVEN
-      - 哈希
+      - SHA-256
       - 限制
