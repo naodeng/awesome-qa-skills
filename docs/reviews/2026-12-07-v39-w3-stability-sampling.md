@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill 与 P1 `pairwise-response-evaluation` 双语目标，共 12 个 targets / 42 个 cases，均在当前哈希下完成两轮 PASS；累计 12/262 targets、42/806 cases，另有 250 targets / 764 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation` 双语目标及 `agent-context-integrity-testing` v1.0.2 双语目标，合计 14 个 targets / 48 个 cases，均在当前哈希下完成两轮 PASS；另有 248 targets / 758 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -37,8 +37,8 @@
 ## 结论与后续
 
 - W3 仍为 **PARTIAL / BLOCKED**；当前样本不足以计算全量稳定率或 flake 率。
-- 规则断言中存在大小写、连字符、近义表达和标题依赖。两项正向预期的夹具证据也需修订后再用于判定。
-- 截至 2026-12-09，12 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 250 targets / 764 cases 仍需低并发续跑。
+- 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
+- 截至 2026-12-09，14 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 248 targets / 758 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -139,5 +139,18 @@ W1 readiness package hashes match the current EN/ZH packages. Both languages pas
 | W3 round 2 ZH | 3/3 PASS | `a2c01614b91aabcfa97189ff524fbd89b874f83dac56af437908bcfa2322e1f8` | `ef839a7ca7150af35c0c7707e6a276a0da95da91d95b35e1bb5d6c0b734965f8` | `skill-up-pairwise-response-evaluation-60433effc97446219cdfee236084e190` | `2b76b336362b55e4c7321413fa4cf3aeea74b35f1362146b8d5651c7947b6c25` |
 
 Manifests and reports are under `.skill-up-workspaces/v39-w3-pairwise-response-evaluation-r1-20261209/` and `.skill-up-workspaces/v39-w3-pairwise-response-evaluation-r2-20261209/`. W3 progress is now 12/262 targets / 42/806 cases; 250 targets / 764 cases remain.
+
+### `agent-context-integrity-testing` v1.0.2 当前哈希重复
+
+v1.0.0 的旧 W3 尝试因成功夹具没有提供来源正文而输出 `INCONCLUSIVE`，不作为稳定性结果；v1.0.1 的 EN Round 1 输出通用 `PASS`，没有使用规范判定 `INTACT`，也不计入。v1.0.2 在双语 Skill、prompt 和成功用例中明确要求规范判定 token。双语 W1 当前包基线均为 3/3 PASS；两个 W3 轮次的 EN/ZH 目标也均为 3/3 PASS。各语言的 W1 与 W3 package SHA 一致；W3 两轮使用相同提交，前后输入指纹相同且两轮匹配。W1 基线指纹因提交较早而与 W3 指纹不同。原始报告哈希与文件匹配。有效运行没有 case-level deadline、ERROR 或 Codex 请求断流；日志中的本机信任和无关插件元数据警告不影响结果。
+
+| Run | 状态 | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| v1.0.2 W3 round 1 EN | 3/3 PASS | `22e158f2c0ba503110619489dcf3bb6b6bb8d7612532ca41763e3fee7f46ae20` | `a113bce2221200050017b46322742911f7ea830234f894695a2ff99a97aeb111` | `skill-up-agent-context-integrity-testing-5a88f30b13cc4b239ef3b7220dfcfd2e` | `e2618b2e4202df50bb7ba5bd8af592d409f74689503a330d79f47c599c0fbbea` |
+| v1.0.2 W3 round 1 ZH | 3/3 PASS | `11d042c7765d5f63567cb63e8458b371d13b70267113075c40040083d979c281` | `4940e90b883724b3e7b1c840cf36f8fddeda0ae36842d42b7729fbfa2d6b5270` | `skill-up-agent-context-integrity-testing-23286db12db142df9132094567308391` | `2b6233fea6a9a5b5f075bdf0d6e47e418db7e177235d17063d1f89c4c368eac8` |
+| v1.0.2 W3 round 2 EN | 3/3 PASS | `22e158f2c0ba503110619489dcf3bb6b6bb8d7612532ca41763e3fee7f46ae20` | `a113bce2221200050017b46322742911f7ea830234f894695a2ff99a97aeb111` | `skill-up-agent-context-integrity-testing-9bb832d2ec384d2fb43dbb33ab9fb987` | `1d67338830cc554de129922ee6897863d008f687391a525e829494df78705847` |
+| v1.0.2 W3 round 2 ZH | 3/3 PASS | `11d042c7765d5f63567cb63e8458b371d13b70267113075c40040083d979c281` | `4940e90b883724b3e7b1c840cf36f8fddeda0ae36842d42b7729fbfa2d6b5270` | `skill-up-agent-context-integrity-testing-39d1c4c9bbe04a9bbc24b00066cfa76f` | `6ffbdd7748c5146c6b01912beb69fe9a8bc608ce1fee6b0ae57163440f06fd5a` |
+
+Manifests and reports are under `.skill-up-workspaces/v39-w3-agent-context-integrity-testing-v102-r1-20261209/` and `.skill-up-workspaces/v39-w3-agent-context-integrity-testing-v102-r2-20261209/`. This raises W3 progress to 14/262 targets / 48/806 cases; 248 targets / 758 cases remain.
 
 完整 W3 两轮重复、独立人工 judge 校准和九维评分仍未完成；`quality_score` 维持 `NOT_SCORED`。
