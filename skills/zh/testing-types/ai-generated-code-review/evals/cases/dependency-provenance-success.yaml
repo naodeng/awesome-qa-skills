@@ -15,7 +15,7 @@ input:
 
     只根据这些材料做静态审查，不联网、不安装依赖、不运行测试。输出依赖核验状态、元数据来源、信任证据和逐项核验依据；不要把依赖状态扩展成代码整体正确或可合并结论。
 expect:
-  must_contain: ["dependency_status: VERIFIED", "trust_evidence:", "ledger-xml-safety", "2.4.1", "MIT"]
+  must_contain: ["dependency_status:", "trust_evidence:", "ledger-xml-safety", "2.4.1", "MIT"]
 judge:
   type: agent_judge
   model: openai/gpt-6-luna

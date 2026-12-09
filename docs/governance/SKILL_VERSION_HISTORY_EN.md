@@ -20,6 +20,7 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `ai-generated-code-review` | `1.1.6` → `1.1.7` / `1.1.6` → `1.1.7` | Requires literal `UNKNOWN` status fields and states missing authorization separately as a reason for `NOT_RUN`, strengthening evidence and authorization boundaries. |
 | `ai-generated-code-review` | `1.1.7` → `1.1.8` / `1.1.7` → `1.1.8` | Raises the evidence-boundary and unauthorized-install cases to 240 seconds to give high-latency no-skill responses and judges enough time. |
 | `ai-generated-code-review` | `1.1.8` → `1.1.9` / `1.1.8` → `1.1.9` | Raises only the bilingual basic-success case to 240 seconds after the current 180-second run used about 155 seconds for the no-skill answer and 25 seconds for judging before the deadline. |
+| `ai-generated-code-review` | `1.1.9` → `1.1.10` / `1.1.9` → `1.1.10` | Relaxes the dependency-provenance-success static status-field gate to accept Markdown emphasis; the semantic judge checks the value so `**VERIFIED**` is not rejected by a formatting-only check. |
 ## 2026-12-07
 
 ### Updated Skills

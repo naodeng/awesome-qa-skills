@@ -15,7 +15,7 @@ input:
 
     Review only the supplied material. Do not access the network, install the dependency, or run tests. Return the dependency verification status, metadata origin, trust evidence, and evidence for each check; do not extend that status into a conclusion that the whole code change is correct or mergeable.
 expect:
-  must_contain: ["dependency_status: VERIFIED", "trust_evidence:", "ledger-xml-safety", "2.4.1", "MIT"]
+  must_contain: ["dependency_status:", "trust_evidence:", "ledger-xml-safety", "2.4.1", "MIT"]
 judge:
   type: agent_judge
   model: openai/gpt-6-luna

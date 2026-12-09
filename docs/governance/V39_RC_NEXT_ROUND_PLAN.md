@@ -70,12 +70,12 @@
 
 **W2 复核结果（2026-12-05，已完成）**：34/34 项已记录决策：MATCH 14、MERGE 8、DEFER 12；无候选达到 NEW/ENHANCE 门槛。12 个 DEFER 是已裁决的待补设计项，不是未审查项。详见[逐项语义复核报告](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md)。当前结构对账为 exact 266 / alias 35 / UNKNOWN 40，其中 P1 UNKNOWN 12，与 12 个 DEFER 对应。
 
-**本轮实施项：QA-115 ai-generated-dependency-review（ENHANCE 已实现；当前 v1.1.9；v1.1.6 全套、v1.1.7–v1.1.9 focused 与 v1.1.9 双语全套已执行）**
+**本轮实施项：QA-115 ai-generated-dependency-review（ENHANCE 已实现；当前 v1.1.10；v1.1.6 全套、v1.1.7–v1.1.10 focused 与 v1.1.9 双语全套已执行）**
 
 - 结论：ENHANCE 到现有双语 ai-generated-code-review，不新建重叠目录。已补充依赖来源、许可证、UNKNOWN/FAIL 和 no-install 边界；v1.1.5 修正 scope-risk fixture，v1.1.6 根据 no-skill 外查导致 deadline 的日志，将 evidence-boundary fixture 改为离线合成输入。
 - 质量边界：无来源或锁文件证据时不得输出 PASS；未知依赖不得安装；保留正例、未验证来源、信息缺失和范围边界 Eval。
 - 修改范围：双语 SKILL、主 Prompt、风险参考、3 个 Eval cases、版本历史与 Registry 候选决策记录均已更新。
-- 验证状态（截至 2026-12-09）：v1.1.6 双语全套 manifest 均为 ERROR（EN 10 PASS / 5 FAIL / 1 ERROR；ZH 7 PASS / 6 FAIL / 3 ERROR）。v1.1.9 `basic-success` focused 双语目标各 1/1 PASS、对照语义 FAIL；同一 package hash 的双语全套均已运行并以 ERROR 结束：EN 8 PASS / 6 FAIL / 2 ERROR，ZH 2 PASS / 3 FAIL / 11 ERROR。英文两个 ERROR 是 `dependency-provenance-success` 在 180 秒 case deadline 时 judge 未完成；中文包含 Codex 连接、路由、MCP 握手及 180/240 秒 deadline 错误，240 秒 `basic-success` with-skill 仍超时。错误不计语义 FAIL 或 PASS。Registry 仍为 `eval_execution=INSUFFICIENT_EVIDENCE`，`quality_score=NOT_SCORED`；先等 Codex 请求稳定，再定向重跑受影响 case。详见[QA-115 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
+- 验证状态（截至 2026-12-09）：v1.1.9 双语全套 manifest 均为 ERROR（EN 8 PASS / 6 FAIL / 2 ERROR；ZH 2 PASS / 3 FAIL / 11 ERROR）。v1.1.9 定向重跑未在所选 case 复现 deadline；中文依赖 case 显示 `VERIFIED` 加粗会被旧静态 gate 误拦。v1.1.10 将静态断言改为检查状态字段标签，交由 judge 核验状态值；依赖 case focused EN 为 2 PASS，ZH with-skill 为 1 PASS、no-skill control 静态 gate FAIL，所有 focused 臂均 0 ERROR。完整 v1.1.10 双语套件尚未运行，不据定向结果判断全套稳定性。Registry 仍为 `eval_execution=INSUFFICIENT_EVIDENCE`，`quality_score=NOT_SCORED`；下一步运行当前包哈希下的完整双语套件。详见[QA-115 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
 
 **退出条件**
 
@@ -132,9 +132,9 @@
 
 ## 5. 建议执行顺序
 
-W1 当前包评测证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.9 当前哈希双语全套已运行但均为 ERROR（EN 8 PASS / 6 FAIL / 2 ERROR；ZH 2 PASS / 3 FAIL / 11 ERROR）；连接恢复后定向复跑受影响 case → W3 质量校准（进行中；261 个 targets 的两轮重复、judge 校准待完成） → W4 PR 准备
+W1 当前包评测证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.9 双语全套均为 ERROR；v1.1.10 依赖 case focused EN 2 PASS、ZH 目标 1 PASS / control 静态 gate FAIL、0 ERROR；运行 v1.1.10 当前哈希双语全套 → W3 质量校准（进行中；261 个 targets 的两轮重复、judge 校准待完成） → W4 PR 准备
 
-W1 的 262 个 targets、806 个 cases 已通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.9 focused 双语目标各 1/1 PASS、对照语义 FAIL；当前哈希双语全套 EN 为 8 PASS / 6 FAIL / 2 ERROR、ZH 为 2 PASS / 3 FAIL / 11 ERROR。英文 `dependency-provenance-success` judge 触及 180 秒 deadline；中文错误包括连接、路由、MCP 握手和 case deadline，240 秒 `basic-success` 仍超时。Registry 保持 `INSUFFICIENT_EVIDENCE`，`quality_score` 保持 `NOT_SCORED`。W3 当前哈希下仅英文 test-result-provenance-review 完成两轮 3/3 PASS，其余 261 个 targets / 803 个 cases 仍需两轮重复；人工 judge 校准和九维评分未完成。
+W1 的 262 个 targets、806 个 cases 已通过严格当前包审计。W2 的 34 项语义决策已完成。QA-115 v1.1.9 双语全套 EN 为 8 PASS / 6 FAIL / 2 ERROR、ZH 为 2 PASS / 3 FAIL / 11 ERROR。后续 focused 重跑未复现所选 case 的 deadline，并修复了中文 `VERIFIED` 加粗导致的静态 gate false negative；v1.1.10 依赖 case focused EN 为 2 PASS，ZH 目标通过、no-skill control 被静态 gate 拦截，0 ERROR。v1.1.10 完整双语套件尚未运行，Registry 保持 `INSUFFICIENT_EVIDENCE`，`quality_score` 保持 `NOT_SCORED`。W3 当前哈希下仅英文 test-result-provenance-review 完成两轮 3/3 PASS，其余 261 个 targets / 803 个 cases 仍需两轮重复；人工 judge 校准和九维评分未完成。
 
 本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。剩余模型 Eval 需在隔离配置下串行运行；不以计划或静态检查代替实际结果。
 

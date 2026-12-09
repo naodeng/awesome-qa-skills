@@ -20,6 +20,7 @@
 | ai-generated-code-review | 1.1.6 → 1.1.7 / 1.1.6 → 1.1.7 | 要求在状态字段显式使用 `UNKNOWN`，并将未授权作为 `NOT_RUN` 的独立原因，补强证据与授权边界。 |
 | ai-generated-code-review | 1.1.7 → 1.1.8 / 1.1.7 → 1.1.8 | 将 evidence-boundary 与未授权安装边界用例提升到 240 秒，给高耗时的 no-skill 输出和 judge 留出时间。 |
 | ai-generated-code-review | 1.1.8 → 1.1.9 / 1.1.8 → 1.1.9 | 将 basic-success 双语用例单独提升到 240 秒；当前 180 秒运行中 no-skill answer 用时约 155 秒，judge 约 25 秒后触发 deadline。 |
+| ai-generated-code-review | 1.1.9 → 1.1.10 / 1.1.9 → 1.1.10 | 放宽 dependency-provenance-success 的静态状态字段检查，允许 Markdown 强调格式；由语义 judge 核验状态值，避免 `**VERIFIED**` 被 gate 误拒。 |
 ## 2026-12-07
 
 ### 更新既有 Skill
