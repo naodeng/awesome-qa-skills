@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing` 与 `evaluation-statistical-analysis` 双语目标，合计 20 个 targets / 66 个 cases，均在当前哈希下完成两轮 PASS；另有 242 targets / 740 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis` 与 `cross-provider-evaluation` 双语目标，合计 22 个 targets / 72 个 cases，均在当前哈希下完成两轮 PASS；另有 240 targets / 734 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / IN PROGRESS**；当前样本不足以计算全量稳定率或 flake 率。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-09，20 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 242 targets / 740 cases 仍需低并发续跑。
+- 截至 2026-12-09，22 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 240 targets / 734 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -195,3 +195,16 @@ EN/ZH W1 readiness 包哈希与当前 Skill 包一致。四次 W3 运行均为 3
 | W3 round 2 ZH | 3/3 PASS | `4cd915c453bc0157704f382263d439dee39145bc52be67ea1ec5e9e94e9d7139` | `63753d761e05b5eb297d2fd5c8eaf24a0e58615e62e637f945e442d3af299755` | `skill-up-evaluation-statistical-analysis-bc0da075f0334fec8126439d42a658f5` | `72ad7bbc1a314a2698d87f129bd374557e037d9f6f4bc8887ad54539ab156690` |
 
 Manifests and raw reports are under `.skill-up-workspaces/v39-w3-evaluation-statistical-analysis-r1-20261209/` and `.skill-up-workspaces/v39-w3-evaluation-statistical-analysis-r2-20261209/`. W3 now has 20/262 targets / 66/806 cases complete across both rounds; 242 targets / 740 cases still need two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+
+### `cross-provider-evaluation` v1.0.2 当前哈希重复
+
+EN/ZH W1 readiness 包哈希与当前 Skill 包一致。四次 W3 运行均为 3/3 PASS；同一语言两轮使用相同提交、包哈希和输入指纹，前后指纹匹配，raw report SHA-256 均与文件一致。Codex CLI 为 0.171.0，skill-up 为 0.15.0，模型名未暴露。完整运行时长为 4.41–4.92 分钟；manifest 未记录 case-level deadline、ERROR 或 stale reason。日志中的未信任项目配置及无关插件 metadata 提示不影响结果。四个 manifest 的 `dirty_path_count=1` 对应运行期间保留的无关 `.gitignore` 修改。
+
+| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `4c4c1c5474f096897b4eb65ad584975c11bc9bed7e88c286b26b412d9b379bc1` | `aa22d2e33c4c33be189c8291a09a781d578af8caaad2dfb8262aa73bea532660` | `skill-up-cross-provider-evaluation-7bcdfe47e4f34c4ea73e66ef4dc02764` | `9a91b24e0fcda60eee7f00d3fa456611b64412db2db67c2d23c4583e66ec9cb6` |
+| W3 round 1 ZH | 3/3 PASS | `0bb93ab327bad4e78c6be78598d07063ac0fca1e2bdfc77cc8cb805c0ccef028` | `a3bebe96e62156da35d333a0504ffc2fd20b05fc0bd58fe91412b8d94c3dc3ac` | `skill-up-cross-provider-evaluation-5bd3e9592ebe44f388a4775c123d7336` | `55fb0679cd226a19553aa9c68ddf4a35bf48ebf885b6d2684ec8be095da312a3` |
+| W3 round 2 EN | 3/3 PASS | `4c4c1c5474f096897b4eb65ad584975c11bc9bed7e88c286b26b412d9b379bc1` | `aa22d2e33c4c33be189c8291a09a781d578af8caaad2dfb8262aa73bea532660` | `skill-up-cross-provider-evaluation-ef923d68f40043409cd02b414e79def0` | `c6d3b19900ffb0f6e4ca95ac9452db157bd5d9e334e44ae5f4e1d9f1cb7a060a` |
+| W3 round 2 ZH | 3/3 PASS | `0bb93ab327bad4e78c6be78598d07063ac0fca1e2bdfc77cc8cb805c0ccef028` | `a3bebe96e62156da35d333a0504ffc2fd20b05fc0bd58fe91412b8d94c3dc3ac` | `skill-up-cross-provider-evaluation-7513f4343cf443288692b9979750333a` | `20f8e66910ba5c2a9c3c7159fcbef696914a7a441289adbbce2ee6a46e8cf55a` |
+
+Manifests and raw reports are under `.skill-up-workspaces/v39-w3-cross-provider-evaluation-r1-20261209/` and `.skill-up-workspaces/v39-w3-cross-provider-evaluation-r2-20261209/`. W3 now has 22/262 targets / 72/806 cases complete across both rounds; 240 targets / 734 cases still need two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
