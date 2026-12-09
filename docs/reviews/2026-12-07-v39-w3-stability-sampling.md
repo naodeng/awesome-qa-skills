@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，test-result-provenance-review 和 test-execution-evidence-collection 的 EN/ZH 目标均完成两轮，test-obligation-extraction 与 fake-test-detection 的 EN/ZH 目标两轮均各 4/4 PASS；累计 8/262 targets、28/806 cases，另有 254 targets / 778 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill 的 10 个 targets / 36 个 cases 均在当前哈希下完成两轮 PASS；累计 10/262 targets、36/806 cases，另有 252 targets / 770 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / BLOCKED**；当前样本不足以计算全量稳定率或 flake 率。
 - 规则断言中存在大小写、连字符、近义表达和标题依赖。两项正向预期的夹具证据也需修订后再用于判定。
-- 截至 2026-12-09，八个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 254 targets / 778 cases 仍需低并发续跑。
+- 截至 2026-12-09，10 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 252 targets / 770 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -112,6 +112,19 @@ W1 readiness package hashes match the current EN/ZH packages. Both languages pas
 | W3 round 2 EN | 4/4 PASS | `2f09db3fda5555346b0d9297ffc4b85230a10de435a59b551ab173de395ffb5f` | `8d5ad1a1e021b84a3ff277c63a226538f576b25eef294319fbdade30a0dff6bc` | `skill-up-fake-test-detection-db7447c00ac0400eb8bde7e99bdfdb3e` | `2e8278cddae27c72b72eb4bf4a8bd91ae6a9d76185a9d8c014b7213b6693a86c` |
 | W3 round 2 ZH | 4/4 PASS | `7c3b0abe9e1d80759fde21e9934da9d4e576e2157320abdbcbde1441ac62c7f0` | `2f3858c4d10169862df29577f41cad88f22f21cbf7e34a207d5c88771003f3ad` | `skill-up-fake-test-detection-c14b1795f163411e8bcbd1f89eb6d1b2` | `de6f3773399ff3aa0d0f5b336e2e5f49845ce2e4a9d7b15309bd02a90e24915c` |
 
-Manifests and reports are under `.skill-up-workspaces/v39-w3-fake-test-detection-r1-20261209/` and `.skill-up-workspaces/v39-w3-fake-test-detection-r2-20261209/`. W3 progress is now 8/262 targets / 28/806 cases; 254 targets / 778 cases remain.
+Manifests and reports are under `.skill-up-workspaces/v39-w3-fake-test-detection-r1-20261209/` and `.skill-up-workspaces/v39-w3-fake-test-detection-r2-20261209/`. When these repeats completed, W3 progress reached 8/262 targets / 28/806 cases; 254 targets / 778 cases remained.
+
+### `agent-task-success-evaluation` current-hash repeats
+
+W1 readiness package hashes match the current EN/ZH packages. Both languages passed all four cases in both W3 rounds. Within each language, package SHA, commit, and before/after input fingerprints match across rounds; all raw report hashes match their files. No case-level deadline, ERROR, or Codex request disconnect occurred. Codex emitted non-fatal warnings about project-local trust and unrelated local plugin metadata. This completes two repeats for all five refreshed bilingual P0 Skills (10 targets / 36 cases).
+
+| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 4/4 PASS | `e01762e42f0e82cf0b72a4aea0abb1eeb9c731a2470028a9b369ee0e6b22bd0f` | `fdf2f5d925e571c863346520d0bbbff60f35814701d9d8339b2d9e32f382f44d` | `skill-up-agent-task-success-evaluation-c440845b61874960badded4eb6536450` | `a44df114bff0890ce0cf28b402b892172f8f3960ad15cca602a641d9a9b7f53b` |
+| W3 round 1 ZH | 4/4 PASS | `601c0a5d42485569cf21fc6a52cd75fde69fcdd7894b8cbe492c47aeca2ea3d9` | `2b53ee59d677b2ca1fc661b67320a206b00b204cfe4a7113854d91657b43b9b3` | `skill-up-agent-task-success-evaluation-73ae771f0d934172a003d04621048eca` | `e255a9322df58a6a273cba1190442e63d638004916be2443042e78a49741d816` |
+| W3 round 2 EN | 4/4 PASS | `e01762e42f0e82cf0b72a4aea0abb1eeb9c731a2470028a9b369ee0e6b22bd0f` | `fdf2f5d925e571c863346520d0bbbff60f35814701d9d8339b2d9e32f382f44d` | `skill-up-agent-task-success-evaluation-7745cf48d8934c69b1525ba92644defe` | `9ae4b2c20d458953088cde39cf0732ea806f964e16b5f4401b306f2ff2db26fb` |
+| W3 round 2 ZH | 4/4 PASS | `601c0a5d42485569cf21fc6a52cd75fde69fcdd7894b8cbe492c47aeca2ea3d9` | `2b53ee59d677b2ca1fc661b67320a206b00b204cfe4a7113854d91657b43b9b3` | `skill-up-agent-task-success-evaluation-c184cf30ce7247d7858a7a3484e9810e` | `a9f71dbdfa3f2846918bcea2b66e6bfa65ec2138c8182e8caa8b799b1e671db2` |
+
+Manifests and reports are under `.skill-up-workspaces/v39-w3-agent-task-success-evaluation-r1-20261209/` and `.skill-up-workspaces/v39-w3-agent-task-success-evaluation-r2-20261209/`. W3 progress is now 10/262 targets / 36/806 cases; 252 targets / 770 cases remain.
 
 完整 W3 两轮重复、独立人工 judge 校准和九维评分仍未完成；`quality_score` 维持 `NOT_SCORED`。
