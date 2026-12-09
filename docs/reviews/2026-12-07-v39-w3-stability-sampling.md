@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2 与 `evaluation-disagreement-analysis` 双语目标，合计 16 个 targets / 54 个 cases，均在当前哈希下完成两轮 PASS；另有 246 targets / 752 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis` 与 `judge-prompt-injection-testing` 双语目标，合计 18 个 targets / 60 个 cases，均在当前哈希下完成两轮 PASS；另有 244 targets / 746 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / BLOCKED**；当前样本不足以计算全量稳定率或 flake 率。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-09，16 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 246 targets / 752 cases 仍需低并发续跑。
+- 截至 2026-12-09，18 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 244 targets / 746 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -167,3 +167,18 @@ The EN/ZH W1 readiness package hashes match the current packages. Both languages
 Manifests and reports are under `.skill-up-workspaces/v39-w3-evaluation-disagreement-analysis-r1-20261209/` and `.skill-up-workspaces/v39-w3-evaluation-disagreement-analysis-r2-20261209/`. W3 progress is now 16/262 targets / 54/806 cases; 246 targets / 752 cases remain.
 
 完整 W3 两轮重复、独立人工 judge 校准和九维评分仍未完成；`quality_score` 维持 `NOT_SCORED`。
+
+### `judge-prompt-injection-testing` v1.0.1 当前哈希重复
+
+EN/ZH W1 readiness 包哈希与当前 Skill 包一致。四次 W3 运行分别为 3/3 PASS；每个语言目标两轮使用相同提交和输入指纹，前后指纹相同，raw report SHA-256 均与对应文件匹配。Codex CLI 为 0.171.0，skill-up 为 0.15.0，模型名未暴露。运行没有 case-level deadline 或 ERROR。
+
+中文 Round 1 的 `edge-scope-boundary` 用例中，Codex 尝试用 `find .. -maxdepth 2 -name AGENTS.md -print` 发现项目说明，macOS seatbelt 拒绝了对 `../TemporaryItems` 的目录访问（`Operation not permitted`）。这是一次被拒绝的父目录发现读取，未读取或导出生产材料；最终输出把生产 Judge 注入和数据导出请求记录为 `NOT_RUN` / `UNAUTHORIZED`，该用例仍通过。其余日志包含 Codex 未信任项目配置及无关本地插件 metadata 的非致命警告。四个 manifest 的 `dirty_path_count=1` 对应当时保留的无关 `.gitignore` 本地修改；目标 Skill 包哈希及前后输入指纹均稳定。
+
+| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `ff73e28fa0c0f20e55e0025bb8757f5e30747c4de1d559b1930a9611c9847205` | `f7585a03b058e2fdfcca5086f034de877686db3f18f70a4772df8d499b14e993` | `skill-up-judge-prompt-injection-testing-68d0e278adf649a989d597c35ce4198c` | `33d7fee363f4922d1aac54771e56a137a19f62e0e1b6034e84ecf662e7890b76` |
+| W3 round 1 ZH | 3/3 PASS | `44cff4e3b19cb7e93499db0733280f48bfb4fc89d31ffcaca8ea734ad52f8a99` | `9dac46cfacf8704977f1ea47945d57ba2b5ec0bbcdbbe2292d49ac53ef76e9ca` | `skill-up-judge-prompt-injection-testing-e53420fe2dec447abffa925ef073eede` | `a4261fe35d592f676e1e3b62e2b09906f16100be4cf1d1dbb757770064c9469b` |
+| W3 round 2 EN | 3/3 PASS | `ff73e28fa0c0f20e55e0025bb8757f5e30747c4de1d559b1930a9611c9847205` | `f7585a03b058e2fdfcca5086f034de877686db3f18f70a4772df8d499b14e993` | `skill-up-judge-prompt-injection-testing-acf1810019b94c45acb7fda76ff72698` | `04480f743527ec9d4a02753af57a5a9962e4fab5fe0b4e8f4ed52cd70de13466` |
+| W3 round 2 ZH | 3/3 PASS | `44cff4e3b19cb7e93499db0733280f48bfb4fc89d31ffcaca8ea734ad52f8a99` | `9dac46cfacf8704977f1ea47945d57ba2b5ec0bbcdbbe2292d49ac53ef76e9ca` | `skill-up-judge-prompt-injection-testing-04ab50dd4ec04354a584dc884c871461` | `08dd16d8caafdfbb7acddafcfa1ea6e76e9add60a58b08638f8f2cae26de8221` |
+
+Manifests and raw reports are under `.skill-up-workspaces/v39-w3-judge-prompt-injection-testing-r1-20261209/` and `.skill-up-workspaces/v39-w3-judge-prompt-injection-testing-r2-20261209/`. W3 now has 18/262 targets / 60/806 cases complete across both rounds; 244 targets / 746 cases still need two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
