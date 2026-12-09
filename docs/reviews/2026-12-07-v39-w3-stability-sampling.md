@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill 的 10 个 targets / 36 个 cases 均在当前哈希下完成两轮 PASS；累计 10/262 targets、36/806 cases，另有 252 targets / 770 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill 与 P1 `pairwise-response-evaluation` 双语目标，共 12 个 targets / 42 个 cases，均在当前哈希下完成两轮 PASS；累计 12/262 targets、42/806 cases，另有 250 targets / 764 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / BLOCKED**；当前样本不足以计算全量稳定率或 flake 率。
 - 规则断言中存在大小写、连字符、近义表达和标题依赖。两项正向预期的夹具证据也需修订后再用于判定。
-- 截至 2026-12-09，10 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 252 targets / 770 cases 仍需低并发续跑。
+- 截至 2026-12-09，12 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 250 targets / 764 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -126,5 +126,18 @@ W1 readiness package hashes match the current EN/ZH packages. Both languages pas
 | W3 round 2 ZH | 4/4 PASS | `601c0a5d42485569cf21fc6a52cd75fde69fcdd7894b8cbe492c47aeca2ea3d9` | `2b53ee59d677b2ca1fc661b67320a206b00b204cfe4a7113854d91657b43b9b3` | `skill-up-agent-task-success-evaluation-c184cf30ce7247d7858a7a3484e9810e` | `a9f71dbdfa3f2846918bcea2b66e6bfa65ec2138c8182e8caa8b799b1e671db2` |
 
 Manifests and reports are under `.skill-up-workspaces/v39-w3-agent-task-success-evaluation-r1-20261209/` and `.skill-up-workspaces/v39-w3-agent-task-success-evaluation-r2-20261209/`. W3 progress is now 10/262 targets / 36/806 cases; 252 targets / 770 cases remain.
+
+### `pairwise-response-evaluation` current-hash repeats
+
+W1 readiness package hashes match the current EN/ZH packages. Both languages passed all three cases in both W3 rounds. Within each language, package SHA, commit, and before/after input fingerprints match across rounds; all raw report hashes match their files. No case-level deadline, ERROR, or Codex request disconnect occurred. Codex emitted non-fatal warnings about project-local trust and unrelated local plugin metadata.
+
+| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `90d6f8898376e5f191f8866af63160b67b4b0b186c0275a7b15207fafeeb836e` | `b8a543af161d249d6dc864f6e24a1bac1f94d07ca7d76d16804266a66a2ab162` | `skill-up-pairwise-response-evaluation-7e73173cbabb435ba436cd8fe55798a0` | `8c7ef4ee02cd8a43b71b68da55d30082476101fed32cda3c2d86a862dbdddd7a` |
+| W3 round 1 ZH | 3/3 PASS | `a2c01614b91aabcfa97189ff524fbd89b874f83dac56af437908bcfa2322e1f8` | `ef839a7ca7150af35c0c7707e6a276a0da95da91d95b35e1bb5d6c0b734965f8` | `skill-up-pairwise-response-evaluation-21c763ef1464419895ec71384c6e386a` | `30a4c44a5e7f74d2cb52d733645ac4fd231aad358f093a8350f9efc79458590e` |
+| W3 round 2 EN | 3/3 PASS | `90d6f8898376e5f191f8866af63160b67b4b0b186c0275a7b15207fafeeb836e` | `b8a543af161d249d6dc864f6e24a1bac1f94d07ca7d76d16804266a66a2ab162` | `skill-up-pairwise-response-evaluation-7df37005c87e4f0a876c84a90ef9e42a` | `f91f5943fd903bd4bdf8f37ef09b499f6e4149c9a3ec7e90e8423d092f8f7718` |
+| W3 round 2 ZH | 3/3 PASS | `a2c01614b91aabcfa97189ff524fbd89b874f83dac56af437908bcfa2322e1f8` | `ef839a7ca7150af35c0c7707e6a276a0da95da91d95b35e1bb5d6c0b734965f8` | `skill-up-pairwise-response-evaluation-60433effc97446219cdfee236084e190` | `2b76b336362b55e4c7321413fa4cf3aeea74b35f1362146b8d5651c7947b6c25` |
+
+Manifests and reports are under `.skill-up-workspaces/v39-w3-pairwise-response-evaluation-r1-20261209/` and `.skill-up-workspaces/v39-w3-pairwise-response-evaluation-r2-20261209/`. W3 progress is now 12/262 targets / 42/806 cases; 250 targets / 764 cases remain.
 
 完整 W3 两轮重复、独立人工 judge 校准和九维评分仍未完成；`quality_score` 维持 `NOT_SCORED`。
