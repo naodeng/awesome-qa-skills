@@ -132,9 +132,9 @@
 
 ## 5. 建议执行顺序
 
-W1 当前包评测证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套各为 12 PASS / 4 控制静态 gate FAIL / 0 ERROR，目标各 8/8 PASS → W3 质量校准（进行中；258 个 targets / 794 个 cases 需两轮重复，人工 judge 校准与九维评分待完成） → W4 PR 准备
+W1 当前包评测证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套各为 12 PASS / 4 控制静态 gate FAIL / 0 ERROR，目标各 8/8 PASS → W3 质量校准（进行中；256 个 targets / 786 个 cases 需两轮重复，人工 judge 校准与九维评分待完成） → W4 PR 准备
 
-W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-09 更新 test-result-provenance-review EN/ZH v1.0.3 两个目标的 W1 基线。W2 的 34 项语义决策已完成。QA-115 v1.1.10 双语完整套件各为 12 PASS / 4 FAIL / 0 ERROR；两侧 with-skill targets 各 8/8 PASS，4 个 no-skill control 静态 gate FAIL 均未进入 judge。该组运行未出现 case-level deadline；英文基线中 Codex 有请求断流/超时，CLI 重试后通过。Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 仍为 `NOT_SCORED`。W3 当前哈希下 test-result-provenance-review 与 test-execution-evidence-collection 的 EN/ZH 共 4 个 targets 各完成两轮 3/3 PASS，其余 258 个 targets / 794 个 cases 仍需两轮重复；人工 judge 校准和九维评分未完成。
+W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-09 更新 test-result-provenance-review EN/ZH v1.0.3 两个目标的 W1 基线。W2 的 34 项语义决策已完成。QA-115 v1.1.10 双语完整套件各为 12 PASS / 4 FAIL / 0 ERROR；两侧 with-skill targets 各 8/8 PASS，4 个 no-skill control 静态 gate FAIL 均未进入 judge。该组运行未出现 case-level deadline；英文基线中 Codex 有请求断流/超时，CLI 重试后通过。Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 仍为 `NOT_SCORED`。W3 当前哈希下 test-result-provenance-review 与 test-execution-evidence-collection 的 EN/ZH 四个目标各完成两轮 PASS，test-obligation-extraction EN/ZH 两个目标各完成两轮 4/4 PASS；共 6 个 targets / 20 个 cases 已完成，其余 256 个 targets / 786 个 cases 仍需两轮重复；人工 judge 校准和九维评分未完成。
 
 本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。剩余模型 Eval 需在隔离配置下串行运行；不以计划或静态检查代替实际结果。
 
@@ -143,6 +143,6 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 ## 10. Codex 续跑（2026-12-09）
 
 - `test-result-provenance-review` 中文 v1.0.2 Round 2 暴露静态 token gate 误报：输出有完整 SHA-256 与 `PROVEN`，但缺中文“哈希”，在 judge 前 FAIL。已将双语 Skill 升至 v1.0.3，中文成功用例改为检查 `SHA-256`。
-- v1.0.3 EN/ZH W1 当前包基线各 3/3 PASS；两侧 W3 两轮均为 3/3 PASS。每种语言的 baseline / round 1 / round 2 package SHA 和前后指纹一致。`test-execution-evidence-collection` EN/ZH 两轮也各 3/3 PASS，W3 达到 4/262 targets、12/806 cases 完成两轮；258 targets / 794 cases 未完成。
+- v1.0.3 EN/ZH W1 当前包基线各 3/3 PASS；两侧 W3 两轮均为 3/3 PASS。每种语言的 baseline / round 1 / round 2 package SHA 和前后指纹一致。`test-execution-evidence-collection` EN/ZH 两轮也各 3/3 PASS；`test-obligation-extraction` EN/ZH 各两轮 4/4 PASS。W3 达到 6/262 targets、20/806 cases 完成两轮；256 targets / 786 cases 未完成。
 - 证据表、run IDs、package SHA、输入指纹、raw report SHA 与本地 manifest 路径见[W3 稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)；W1 机器可读条目已更新见 [readiness](data/v39-eval-readiness.json)。英文 W1 执行中出现 Codex stream disconnect/request timeout，CLI 重试后通过；有效 case 结果均无 deadline / ERROR。
 - 全量 W3 重复、独立人工 judge 校准和九维评分仍未完成；`quality_score=NOT_SCORED`。
