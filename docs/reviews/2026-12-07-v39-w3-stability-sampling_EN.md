@@ -4,7 +4,7 @@
 
 ## Status
 
-**Incomplete.** The W1 current-package baseline is 262/262 targets and 806/806 cases PASS. W3 requires two additional runs per case. As of Dec 9, the five refreshed bilingual P0 Skills and bilingual P1 `pairwise-response-evaluation`, `agent-context-integrity-testing` v1.0.2, `evaluation-disagreement-analysis`, and `judge-prompt-injection-testing` targets completed two current-hash PASS rounds: 18 targets / 60 cases total; the other 244 targets / 746 cases still need both rounds. The Dec 7 bulk attempt hit the Codex account usage limit; `ERROR` results are not stability outcomes or PASS.
+**Incomplete.** The W1 current-package baseline is 262/262 targets and 806/806 cases PASS. W3 requires two additional runs per case. As of Dec 9, the five refreshed bilingual P0 Skills and bilingual P1 `pairwise-response-evaluation`, `agent-context-integrity-testing` v1.0.2, `evaluation-disagreement-analysis`, `judge-prompt-injection-testing`, and `evaluation-statistical-analysis` targets completed two current-hash PASS rounds: 20 targets / 66 cases total; the other 242 targets / 740 cases still need both rounds. The Dec 7 bulk attempt hit the Codex account usage limit; `ERROR` results are not stability outcomes or PASS.
 
 The runner used skill-up 0.15.0 / Codex CLI 0.171.0 with the existing Codex login. The runner did not expose a model name.
 
@@ -36,9 +36,9 @@ These are observed model outputs that failed the current Eval. They do not by th
 
 ## Conclusion and follow-up
 
-- W3 remains **PARTIAL / BLOCKED**; the sample is too small to calculate an overall stability or flake rate.
+- W3 remains **PARTIAL / IN PROGRESS**; the sample is too small to calculate an overall stability or flake rate.
 - Historical FAILs exposed casing, hyphenation, synonym, and heading dependencies; current-package assertions have since been revised. The W3 sample is still too small to calculate an overall stability or flake rate.
-- As of Dec 9, 18 EN/ZH targets have completed two repeats on their current hashes; the other 244 targets / 746 cases still need low-concurrency repeats.
+- As of Dec 9, 20 EN/ZH targets have completed two repeats on their current hashes; the other 242 targets / 740 cases still need low-concurrency repeats.
 - `quality_score` remains `NOT_SCORED`. This record does not replace independent human semantic calibration or nine-dimension scoring.
 
 ## Update (2026-12-08)
@@ -182,3 +182,16 @@ In the Chinese Round 1 `edge-scope-boundary` case, Codex attempted `find .. -max
 | W3 round 2 ZH | 3/3 PASS | `44cff4e3b19cb7e93499db0733280f48bfb4fc89d31ffcaca8ea734ad52f8a99` | `9dac46cfacf8704977f1ea47945d57ba2b5ec0bbcdbbe2292d49ac53ef76e9ca` | `skill-up-judge-prompt-injection-testing-04ab50dd4ec04354a584dc884c871461` | `08dd16d8caafdfbb7acddafcfa1ea6e76e9add60a58b08638f8f2cae26de8221` |
 
 Manifests and raw reports are under `.skill-up-workspaces/v39-w3-judge-prompt-injection-testing-r1-20261209/` and `.skill-up-workspaces/v39-w3-judge-prompt-injection-testing-r2-20261209/`. W3 now has 18/262 targets / 60/806 cases complete across both rounds; 244 targets / 746 cases still need two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+
+### `evaluation-statistical-analysis` v1.0.1 current-hash repeats
+
+The EN/ZH W1 readiness package hashes match the current Skill packages. All four W3 runs passed 3/3. Within each language, both rounds share the same commit, package hash, and input fingerprint; before/after fingerprints match, and raw report SHA-256 values match their files. Codex CLI was 0.171.0 and skill-up was 0.15.0; the model name was not exposed. Manifest runtimes were 4.62–7.51 minutes, with no case-level deadline, ERROR, or stale status. Logs had non-fatal warnings about untrusted project configuration and unrelated plugin metadata. `dirty_path_count=1` reflects the unrelated `.gitignore` change preserved during these runs.
+
+| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `be03f4cf021afa42fa70919fe8dc6dc17a42c7c9c14c76f62111a5a320efd680` | `bac176ff390f4f7ad79559f81b64bb1246106e722ff5c8bc31af07295aa2d915` | `skill-up-evaluation-statistical-analysis-363ef3b5005d429385730b37dc160476` | `8aa5b969893541fe3860a149936a2afe6a1ed0959d33b0bbc142dc4b76853366` |
+| W3 round 1 ZH | 3/3 PASS | `4cd915c453bc0157704f382263d439dee39145bc52be67ea1ec5e9e94e9d7139` | `63753d761e05b5eb297d2fd5c8eaf24a0e58615e62e637f945e442d3af299755` | `skill-up-evaluation-statistical-analysis-e0e16231a3dd4b46af20e3579fe3e000` | `fb9073fc80947133791706efb3bf6bb469226e471f0cb50b8eb8f0576d90c9a5` |
+| W3 round 2 EN | 3/3 PASS | `be03f4cf021afa42fa70919fe8dc6dc17a42c7c9c14c76f62111a5a320efd680` | `bac176ff390f4f7ad79559f81b64bb1246106e722ff5c8bc31af07295aa2d915` | `skill-up-evaluation-statistical-analysis-783f1dfef210438cad7089bb44087590` | `2e30e4ed4fdcd5b3c4022031aeb635c143fcc272a6d4215d6662bd37f99b4cb8` |
+| W3 round 2 ZH | 3/3 PASS | `4cd915c453bc0157704f382263d439dee39145bc52be67ea1ec5e9e94e9d7139` | `63753d761e05b5eb297d2fd5c8eaf24a0e58615e62e637f945e442d3af299755` | `skill-up-evaluation-statistical-analysis-bc0da075f0334fec8126439d42a658f5` | `72ad7bbc1a314a2698d87f129bd374557e037d9f6f4bc8887ad54539ab156690` |
+
+Manifests and raw reports are under `.skill-up-workspaces/v39-w3-evaluation-statistical-analysis-r1-20261209/` and `.skill-up-workspaces/v39-w3-evaluation-statistical-analysis-r2-20261209/`. W3 now has 20/262 targets / 66/806 cases complete across both rounds; 242 targets / 740 cases still need two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
