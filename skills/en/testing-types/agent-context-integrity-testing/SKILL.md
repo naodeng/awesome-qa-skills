@@ -3,7 +3,7 @@ name: agent-context-integrity-testing
 description: Use this skill when an agent's context must be tested for preservation and trustworthiness across truncation, compaction, memory, tool output, retrieved content, instruction conflicts, precedence, and provenance; triggers include agent context integrity testing, context trust review, Agent 上下文完整性测试, and 上下文完整性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
