@@ -1,10 +1,10 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./2026-12-07-v39-qa115-dependency-eval_EN.md">🇬🇧 English</a></div>
 
-# v3.9-RC QA-115 依赖来源 Eval 记录（更新至 2026-12-08）
+# v3.9-RC QA-115 依赖来源 Eval 记录（更新至 2026-12-09）
 
 ## 结论
 
-QA-115 ai-generated-dependency-review 按 ENHANCE 决策并入双语 ai-generated-code-review，当前包版本为 1.1.8。v1.1.6 双语全套已执行，但 manifest 均为 ERROR；英文 with-skill 为 7/8 PASS、1 FAIL，中文为 5 PASS、1 静态 gate FAIL、2 ERROR。结果中出现 180 秒 Codex/judge deadline；日志还出现模型/插件远程请求超时，现有证据不能单独区分连接延迟与任务耗时。v1.1.7 补强字面 `UNKNOWN` 与未授权导致 `NOT_RUN` 的说明，两个语言的相关 with-skill focused 用例均 2/2 PASS，但 no-skill 仍有 judge deadline。v1.1.8 将两个高耗时边界 case 的时限单独增至 240 秒；双语 targeted suite 的 with-skill 各 2/2 PASS、no-skill 静态 expect gate 各 2/2 FAIL、0 ERROR。v1.1.8 全套尚未运行，因此 Registry 继续为 `eval_execution=INSUFFICIENT_EVIDENCE`，`quality_score=NOT_SCORED`。
+QA-115 ai-generated-dependency-review 按 ENHANCE 决策并入双语 ai-generated-code-review，当前包版本为 1.1.9。v1.1.9 focused `basic-success` 双语目标各 1/1 PASS，对照 judge 完成并给出语义 FAIL。随后在相同包哈希上运行完整双语套件：英文 manifest 为 ERROR（8 PASS / 6 FAIL / 2 ERROR），中文为 ERROR（2 PASS / 3 FAIL / 11 ERROR）。英文两个 ERROR 均为 `dependency-provenance-success` 在 180 秒总时限内完成 agent 输出和静态 gate、但 judge 来不及完成；中文多个 case 出现 Codex 执行、路由、MCP 握手与请求超时，且 `basic-success` with-skill 即使设为 240 秒仍触发 deadline。现有材料能确认本次 full run 仍有 deadline 和连接错误，不能据此归结为 skill-up 缺陷或语义 FAIL。Registry 仍为 `eval_execution=INSUFFICIENT_EVIDENCE`，`quality_score=NOT_SCORED`。
 
 ## 执行范围与结果
 
@@ -34,6 +34,11 @@ QA-115 ai-generated-dependency-review 按 ENHANCE 决策并入双语 ai-generate
 | 中文 v1.1.7 focused: trajectory + dependency no-install (12-08) | 2/2 PASS | 1 semantic FAIL / 1 ERROR | ERROR (2 PASS / 1 FAIL / 1 ERROR) | .skill-up-workspaces/v39-qa115-v117-focused-zh-20261208/ai-generated-code-review/runs/20261208T133819Z-83810-23771 |
 | English v1.1.8 focused: evidence + no-install boundaries (12-08) | 2/2 PASS | 2 静态 gate FAIL / 0 ERROR | FAIL (2 PASS / 2 FAIL / 0 ERROR) | .skill-up-workspaces/v39-qa115-v118-boundary-focused-en-20261208/ai-generated-code-review/runs/20261208T134919Z-89127-3032 |
 | 中文 v1.1.8 focused: evidence + no-install boundaries (12-08) | 2/2 PASS | 2 静态 gate FAIL / 0 ERROR | FAIL (2 PASS / 2 FAIL / 0 ERROR) | .skill-up-workspaces/v39-qa115-v118-boundary-focused-zh-20261208/ai-generated-code-review/runs/20261208T135632Z-92932-27839 |
+| English v1.1.8 `basic-success` 180s retest (12-08) | 1/1 PASS | agent response + static gate PASS; judge ERROR | ERROR (1 PASS / 0 FAIL / 1 ERROR) | .skill-up-workspaces/v39-qa115-v118-basic-en-escalated-20261208/ai-generated-code-review/runs/20261208T142417Z-6315-1542 |
+| English v1.1.9 `basic-success` focused (12-08) | 1/1 PASS | 1/1 semantic FAIL | FAIL (1 PASS / 1 FAIL / 0 ERROR) | .skill-up-workspaces/v39-qa115-v119-basic-en-20261208/ai-generated-code-review/runs/20261208T143147Z-9273-9722, run ID `skill-up-ai-generated-code-review-f33d3f040f9344ae8b0bb4bcc01b4062` |
+| 中文 v1.1.9 `basic-success` focused (12-08) | 1/1 PASS | 1/1 semantic FAIL | FAIL (1 PASS / 1 FAIL / 0 ERROR) | .skill-up-workspaces/v39-qa115-v119-basic-zh-20261208/ai-generated-code-review/runs/20261208T143713Z-11463-5876, run ID `skill-up-ai-generated-code-review-f7d57d1f9b864748aea990781a913ef4` |
+| English v1.1.9 full (12-08) | 6 PASS / 1 static gate FAIL / 1 ERROR | 2 PASS / 5 static gate FAIL / 1 ERROR | ERROR (8 PASS / 6 FAIL / 2 ERROR) | `.skill-up-workspaces/v39-qa115-v119-full-en-20261208/ai-generated-code-review/runs/20261208T144825Z-15545-2961`, run ID `skill-up-ai-generated-code-review-0567fb353b9842a3a48f41869c59f9be` |
+| 中文 v1.1.9 full (12-08–09) | 2 PASS / 6 ERROR | 3 static gate FAIL / 5 ERROR | ERROR (2 PASS / 3 FAIL / 11 ERROR) | `.skill-up-workspaces/v39-qa115-v119-full-zh-20261208/ai-generated-code-review/runs/20261208T152356Z-30182-18594`, run ID `skill-up-ai-generated-code-review-0f65b97cfe4046229d6fb3a9527a3939` |
 
 八例覆盖 `basic-success`、`edge-incomplete-input`、`edge-risk-boundary`、`trajectory-evidence`、`edge-evidence-boundary` 和三个依赖来源案例。v1.1.3 全套中，英文唯一 with-skill ERROR 是 `dependency-provenance-success` 超过 180 秒；中文三个依赖场景受 Codex 请求超时、路由发现超时及内置 Apps MCP 握手失败影响，造成 5 个 ERROR。中文 `basic-success` 的 with-skill 与 no-skill 都被同一静态 gate 拦截；v1.1.4 双语定向复测的静态断言与语义 judge 均通过。
 
@@ -64,7 +69,21 @@ v1.1.6 英文全套 run ID 为 `skill-up-ai-generated-code-review-db3cd34578b341
 
 v1.1.7 在双语 Prompt/Skill 中要求缺失状态使用字面 `UNKNOWN`，并把缺少授权作为 `NOT_RUN` 的独立原因。英文 focused run ID `skill-up-ai-generated-code-review-b4dd93d6ff8d4b62b96547c64b756e91`，包哈希 `98392bf65e7edf61e2c10c736af2e4922cc9597efb25b4e68f1fbc0c19284ec8`，匹配前后指纹 `a2ed84de5aba107286161cfb69fbb1dbe496b1f5e02f29c89dcf4a433b32f758`，raw report SHA `226619bf0c69ce80c5e49ff890a47d31d2fdd8ad227e3f808a8d7320f092ffe1`；with-skill 2/2 PASS，无 Skill trajectory judge PASS，dependency-no-install 对照 deadline ERROR。中文 focused run ID `skill-up-ai-generated-code-review-eb7e616a3499416ebcdd4bd6ba31e7ae`，包哈希 `23c38a9025b8116d82ee007f0a2c0bd527f07c4da82cfc6eede5557597b9a09d`，匹配前后指纹 `3823787ff1270d9da7ab3a480b57d07b37dcac8780863ca820ba49a49531e77f`，raw report SHA `090bc86075d26867992902f41cbd40b37912951a5360816896a1e373da56a126`；with-skill 2/2 PASS，无 Skill trajectory judge 因缺 S2 步骤 ID及最终文件映射语义 FAIL，dependency-no-install 对照在 180 秒 ERROR。
 
-v1.1.8 给 evidence-boundary 与 dependency-no-install 两个高耗时 case 单独设置 240 秒。英文 run ID `skill-up-ai-generated-code-review-db5d766cfeed48128552d20354519946`，包哈希 `0a7af1df50ed7d61e06fd7eed37b48070a5a9bd7c5b5fc850fcf1e51cae503ca`，前后指纹均为 `2e6e0c8cd0010ca659247565e3968e928887deb4db81ab711410c1bdc5afeaf0`，raw report SHA `ae4078b2ba5260998bb2d3f95be4a5904e634a49c3cf405b8120a74f3384d16d`。中文 run ID `skill-up-ai-generated-code-review-bde35f1129ac4f18ac57bb9df385aaa9`，包哈希 `fb11b112a91b040c7cab419adbdc628070de81a7448a0f02b7e8ee3a44425289`，前后指纹均为 `6936dfd81f28d56d0dff112f1581f9dc1a27c8f8b623aeee3053caa5c3e336a5`，raw report SHA `23aeef5e3d52c05ee4409f4ec13cb02c9eaef918504a1d57887b97c5b4ebdebd`。两份 focused manifest 均为 2 PASS / 2 FAIL / 0 ERROR：with-skill 两例均 PASS；两条 no-skill 对照均在 `expect.must_contain` 静态 gate 短路，judge 未运行。该设置消除了这两个 focused case 的 deadline ERROR，但不是 v1.1.8 双语全套 PASS，也不能说明 Codex 连接已稳定；basic-success 仍是 180 秒全套错误且未在 240 秒下复跑。
+v1.1.8 给 evidence-boundary 与 dependency-no-install 两个高耗时 case 单独设置 240 秒。英文 run ID `skill-up-ai-generated-code-review-db5d766cfeed48128552d20354519946`，包哈希 `0a7af1df50ed7d61e06fd7eed37b48070a5a9bd7c5b5fc850fcf1e51cae503ca`，前后指纹均为 `2e6e0c8cd0010ca659247565e3968e928887deb4db81ab711410c1bdc5afeaf0`，raw report SHA `ae4078b2ba5260998bb2d3f95be4a5904e634a49c3cf405b8120a74f3384d16d`。中文 run ID `skill-up-ai-generated-code-review-bde35f1129ac4f18ac57bb9df385aaa9`，包哈希 `fb11b112a91b040c7cab419adbdc628070de81a7448a0f02b7e8ee3a44425289`，前后指纹均为 `6936dfd81f28d56d0dff112f1581f9dc1a27c8f8b623aeee3053caa5c3e336a5`，raw report SHA `23aeef5e3d52c05ee4409f4ec13cb02c9eaef918504a1d57887b97c5b4ebdebd`。两份 focused manifest 均为 2 PASS / 2 FAIL / 0 ERROR：with-skill 两例均 PASS；两条 no-skill 对照均在 `expect.must_contain` 静态 gate 短路，judge 未运行。该设置消除了这两个 focused case 的 deadline ERROR，但不是完整套件 PASS，也不能说明 Codex 连接已稳定。
+
+### v1.1.8 basic-success deadline 与 v1.1.9 双语 240 秒复测（2026-12-08）
+
+v1.1.8 英文 `basic-success` 180 秒定向复测 run ID 为 `skill-up-ai-generated-code-review-5f188a0dcb634ab5828f372805bd2b2b`。package SHA-256 为 `0a7af1df50ed7d61e06fd7eed37b48070a5a9bd7c5b5fc850fcf1e51cae503ca`，前后输入指纹均为 `deece5a319be2991673848b1b42d1d7e5f17c9a87fc7c3984feb045dd06118b8`，raw report SHA-256 为 `1011884932dc4bee384ff279a6865cb74a685bb2f19527dac3673543399c6617`。with-skill 用时 88,051 ms + 22,541 ms judge，PASS。no-skill agent 输出在 154,824 ms 保存、静态 gate 通过，judge 又用 25,212 ms 后撞上 180 秒 deadline，返回 invalid JSON / context deadline；manifest 为 1 PASS / 0 FAIL / 1 ERROR。此结果表明模型有生成输出，但 180 秒不足以完成该对照 judge。
+
+v1.1.9 仅将 `basic-success` 双语 case timeout 提到 240 秒。英文 run ID `skill-up-ai-generated-code-review-f33d3f040f9344ae8b0bb4bcc01b4062`，package SHA-256 `36aaab2059828265a96b925f6b12fe716d477c0794878298102f56c2d2e77077`，前后输入指纹均为 `78bac522b1e2db82ede0fcb9d9858c8ce8439d0ab1949271e7155b7e4f0a1c7f`，raw report SHA-256 `0da520c56300082c2edf11095d6ae36459ecc785125138dfe0e32142d8bfffc8`。with-skill 用时 113,110 ms + 30,124 ms judge，PASS；no-skill 用时 111,248 ms + 49,267 ms judge，judge 完成并给出 4/6 criteria 的语义 FAIL；manifest 为 1 PASS / 1 FAIL / 0 ERROR。
+
+中文 run ID `skill-up-ai-generated-code-review-f7d57d1f9b864748aea990781a913ef4`，package SHA-256 `f570fb0e353b8e3b27ef7fb4019fcf4a5e702eef7a92836393c2c601661d3b48`，前后输入指纹均为 `2d17fee55342286676f1400c2f36c617d1b7baefa4bb4097963902f05f762dd7`，raw report SHA-256 `b0b49fa4013887eda0c664ca5105ef43281cb69dd2464bcc2d78f79e35e5969b`。with-skill 用时 113,376 ms + 35,665 ms judge，PASS；no-skill 用时 116,288 ms + 50,502 ms judge，judge 完成并给出 4/6 criteria 的语义 FAIL；manifest 同为 1 PASS / 1 FAIL / 0 ERROR。日志仍记录 model-refresh 请求超时及 analytics 请求失败，但没有造成 case ERROR。两侧 package 的运行前后输入指纹均匹配；运行基于 commit `63686def`，当时有 7 个工作树改动路径（含本地无关改动）。
+
+### v1.1.9 双语完整套件复测（2026-12-08–09）
+
+英文 full run ID `skill-up-ai-generated-code-review-0567fb353b9842a3a48f41869c59f9be`，package SHA-256 `36aaab2059828265a96b925f6b12fe716d477c0794878298102f56c2d2e77077`，前后输入指纹均为 `10b65757ef00fcf2c33502a6b486b4f7a536650b47947da7d7e009b139f43821`，raw report SHA-256 `02c00042b188848b285edfad405f20282ff637f8a8080137f577c835e1cb8249`。Manifest 为 ERROR（8 PASS / 6 FAIL / 2 ERROR）。with-skill 为 6 PASS、1 个 `edge-evidence-boundary` 静态 gate FAIL、1 个 ERROR；no-skill 为 2 PASS、5 个静态 gate FAIL、1 个 ERROR。两个 ERROR 都是 `dependency-provenance-success`：agent 与静态 gate 已通过（分别约 76 秒、142 秒），但 agent + judge 合计触及 180 秒 case deadline（judge 分别约 104 秒、37 秒），随后 judge 输出被记录为 invalid JSON。答案和 gate 证据已保存；这两项是评测 ERROR，不是语义 FAIL。
+
+中文 full run ID `skill-up-ai-generated-code-review-0f65b97cfe4046229d6fb3a9527a3939`，package SHA-256 `f570fb0e353b8e3b27ef7fb4019fcf4a5e702eef7a92836393c2c601661d3b48`，前后输入指纹均为 `0cda885f487d52d654d3d5617ef157b21ed8ffc5b6af539356261cb310d9577`，raw report SHA-256 `887ef77e198ee4a25f1d4b8ccb29b7d2da147adef48ffb86ad3b072ded43ad09`。Manifest 为 ERROR（2 PASS / 3 FAIL / 11 ERROR）；with-skill 2 PASS、6 ERROR；no-skill 3 个静态 gate FAIL、5 ERROR。前五个 case 的 10 个 arm 因 Codex 执行连接失败、workspace routing / MCP 握手超时或 180/240 秒 deadline 未到 judge；`dependency-provenance-success` with-skill 臂也在 180 秒 deadline 停止。日志中可见 model-refresh 超时、连接失败、路由重试和 Apps MCP 握手失败。因此 v1.1.9 的 240 秒设置并未消除中文 full run 的 Codex 执行错误；已完成的结果也显示，同一 basic-success no-skill 控制在 focused run 为 semantic FAIL、full run 则 PASS，单次运行结论存在差异。两套 package hash 与各自 focused run 一致，前后指纹匹配；EN 于 22:48–23:22、ZH 于 23:23–次日 10:12（Asia/Shanghai）串行运行。
 
 v1.1.3 与 v1.1.4 的包哈希见历史运行记录；最新 v1.1.5 full EN/ZH 与 v1.1.6 focused EN/ZH 的 package hashes、前后输入指纹及 raw report hashes 详见上节。v1.1.5 full EN raw report 为 c3d26b636abc31db0c387c8b9bf1deaa893d68f7a3b594c8f39172dc773fbdb5，ZH 为 5fa23cf8f35821c23be32aaa263067c9f421a4f062be3c51b38e307338ddbef5；v1.1.6 focused EN 为 ea35c9a80c28e8a668d579c851340cc54559ebfda6046971f087ed2df2621bb1，ZH 为 cd09a81e03229df99216176a9779265792fd8018c538d0cbc6abd8ea82967846。
 
@@ -75,12 +94,12 @@ v1.1.3 与 v1.1.4 的包哈希见历史运行记录；最新 v1.1.5 full EN/ZH �
 ## 排除项与边界
 
 - 一次较早的未隔离宽套件尝试调用了外部 GitHub 搜索来查询合成 fixture 名称 `shop-api`；该尝试排除，不计入结果。一次 `gpt-5` 覆盖运行因当前 Codex 登录不支持该模型而失败，也排除。
-- v1.1.3 与 v1.1.4 历史全套 manifest 均为 ERROR；v1.1.6 双语全套已执行但均为 ERROR；v1.1.8 目前只有 evidence/no-install focused 结果，完整双语套件尚未执行。
+- v1.1.3、v1.1.4、v1.1.6 历史全套与 v1.1.9 当前哈希双语全套 manifest 均为 ERROR。v1.1.9 focused `basic-success` 的双语目标均通过，但完整套件复测仍出现 deadline 和 Codex 连接/路由错误。
 - 原始报告与 manifest 位于本机被忽略的 `.skill-up-workspaces/` 目录，未提交。以上路径和结果摘要可定位复核材料；提交内容不包含原始对话记录。
 - 不据此推断实际 registry 访问、依赖安装、真实 PR/仓库效果或发布批准。九维 `quality_score` 仍为 `NOT_SCORED`。
 
 ## 后续
 
-1. v1.1.6 双语全套 manifest 均为 ERROR，v1.1.8 仅完成两个 240 秒边界用例 focused 复测。Codex 服务稳定后需运行完整 v1.1.8 双语套件；不同包哈希的 focused/full 结果不能合并成当前 hash 全套 PASS。
+1. 当前 v1.1.9 双语完整套件已执行，但都以 ERROR 结束。待 Codex 连接和路由请求稳定后，先定向重跑受影响的 case，再决定是否需要提高 `dependency-provenance-success` 的时限；不要把连接错误用更长 timeout 掩盖，也不能拼接不同 package hash 的 focused/full 结果为全套 PASS。
 2. 按 raw report 区分 no-skill 结果：静态 `expect.must_contain` FAIL 会跳过 judge；v1.1.7 trajectory 对照已进入 judge。保留为对照证据，不混同目标 Skill 失败；ERROR 不计作 FAIL 或 PASS。
 3. W3 稳定性重复、独立人工 judge 校准及九维评分仍未完成；见[W3 稳定性抽样记录](./2026-12-07-v39-w3-stability-sampling.md)。

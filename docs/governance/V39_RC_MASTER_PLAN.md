@@ -1,6 +1,6 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./V39_RC_MASTER_PLAN_EN.md">🇬🇧 English</a></div>
 
-# v3.9-RC 总体计划（2026-12-08）
+# v3.9-RC 总体计划（2026-12-09）
 
 ## 1. 总目标
 
@@ -43,7 +43,7 @@
 | M2 证据与修复链 | 执行证据、来源、完整性、分诊、修复 | 完成 | 修复链 Skill + Eval |
 | M3 评估工程 | 策略、数据集、Judge、Harness、基线 | 完成 | 14 个评估工程 Skill |
 | M4 Agent / LLM / RAG | Agent 评估、LLM 质量、RAG 评估 | 完成 | 对应 Skill 与 Eval |
-| M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.6 双语全套 ERROR；v1.1.8 两个边界 case 双语 focused 目标各 2/2 PASS、0 ERROR | 进行中 | Codex 服务稳定后在 v1.1.8 当前包哈希上完成双语全套；分别记录目标臂、对照和 deadline |
+| M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.9 当前哈希双语全套已运行，EN 8 PASS / 6 FAIL / 2 ERROR，ZH 2 PASS / 3 FAIL / 11 ERROR | 进行中 | Codex 连接与路由恢复后定向重跑受影响 case；区分语义、静态 gate、deadline 与连接 ERROR |
 | M6 质量校准 | 重复运行、judge 校准、九维评分 | 进行中（W3 两轮重复未完成） | 完成两轮稳定性报告、人工 judge 校准 + 评分证据 |
 | M7 发布 | 合并、release notes、回滚 | 未开始 | PR 合并 + 发布记录 |
 
@@ -60,7 +60,7 @@
 ### W2 剩余 34 个 UNKNOWN P1 候选（不等于新增 34 个 Skill）
 
 - 每个候选先与现有 Skill 做 MATCH / ENHANCE / MERGE / REJECT / DEFER 语义评审；若结论为 NEW，须对该候选单独确认范围。UNKNOWN 只表示当前没有匹配证据，不自动成为新增批准。
-- QA-115 ai-generated-dependency-review 按 ENHANCE 并入双语 ai-generated-code-review，当前版本 1.1.8。v1.1.6 双语全套 manifest 均为 ERROR：EN 10 PASS / 5 FAIL / 1 ERROR，ZH 7 PASS / 6 FAIL / 3 ERROR，均含 180 秒 deadline。日志也有模型/插件远程请求超时，无法区分连接延迟与任务耗时。v1.1.7 修复 `UNKNOWN` 字面状态和未授权 `NOT_RUN` 原因，focused 双语 with-skill 各 2/2 PASS；no-skill 仍有 judge deadline 和语义 FAIL。v1.1.8 将两个高耗时边界 case 单独提高至 240 秒，focused 双语目标各 2/2 PASS、对照静态 gate 各 2 FAIL、无 ERROR。v1.1.8 全套尚未执行，Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
+- QA-115 ai-generated-dependency-review 按 ENHANCE 并入双语 ai-generated-code-review，当前版本 1.1.9。v1.1.6 双语全套为 ERROR（EN 10 PASS / 5 FAIL / 1 ERROR；ZH 7 PASS / 6 FAIL / 3 ERROR）。v1.1.9 `basic-success` focused 双语目标各 1/1 PASS，对照 judge 完成并语义 FAIL；相同 package hashes 上的双语全套也已运行，但 EN 为 8 PASS / 6 FAIL / 2 ERROR，ZH 为 2 PASS / 3 FAIL / 11 ERROR。英文 `dependency-provenance-success` 两臂均在 180 秒总时限处 judge ERROR；中文多例存在 Codex 连接、workspace routing、MCP 握手和 case deadline 错误，`basic-success` with-skill 在 240 秒仍超时。ERROR 不计为语义 FAIL 或 PASS，Registry 维持 `INSUFFICIENT_EVIDENCE`，`quality_score` 维持 `NOT_SCORED`。待服务请求稳定后定向重跑受影响 case。详见[QA-115 Eval 报告](../reviews/2026-12-07-v39-qa115-dependency-eval.md)。
 - 候选按容量分组：AI 代码与发布 12、发布与可靠性 10、数据与移动 12；分组不是批准优先级。
 - 2026-12-05 已完成这 34 项：MATCH 14、MERGE 8、DEFER 12；无候选达到 NEW/ENHANCE 门槛。12 个 DEFER 是已记录的设计缺口决策，不是未评审项。详见[逐项语义复核报告](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md)。
 - 退出：83/83 有逐项结论；新增或增强仅在对应范围获准后实施；新增包登记完整，`eval_execution=NOT_RUN` 直到实际评测。
@@ -114,8 +114,8 @@
 
 ## 8. 建议执行顺序
 
-W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.6 双语全套 ERROR；v1.1.8 两个边界 case 双语 focused 目标各 2/2 PASS、0 ERROR；当前 hash full suite 待跑 → W3 质量校准（进行中；261 个 targets 两轮重复、judge 校准待完成） → W4 PR 准备。
+W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.9 当前哈希双语全套已运行但 manifest 均 ERROR（EN 8 PASS / 6 FAIL / 2 ERROR；ZH 2 PASS / 3 FAIL / 11 ERROR）；受影响 case 待连接恢复后定向复跑 → W3 质量校准（进行中；261 个 targets 两轮重复、judge 校准待完成） → W4 PR 准备。
 
-W1 的 262 个 targets、806 个 cases 于 2026-12-08 通过严格当前包审计；W2 的 34 项语义决策已完成。QA-115 v1.1.6 双语全套结果为 EN 10 PASS / 5 FAIL / 1 ERROR、ZH 7 PASS / 6 FAIL / 3 ERROR，均含 Codex/judge deadline；日志同时有远程模型/插件请求超时，未能区分服务延迟与任务耗时。v1.1.7 的双语 focused with-skill 目标各 2/2 PASS；v1.1.8 两个边界 case 设置 240 秒后，双语 focused 目标各 2/2 PASS、no-skill 静态 gate 各 2 FAIL，0 ERROR。v1.1.8 全套尚未运行，Registry 继续为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。W3 当前哈希下仅英文 test-result-provenance-review 完成两轮 3/3 PASS；其余 261 个 targets / 803 个 cases 还需两轮重复，人工 judge 校准和九维评分也未完成。
+W1 的 262 个 targets、806 个 cases 于 2026-12-08 通过严格当前包审计；W2 的 34 项语义决策已完成。QA-115 v1.1.9 focused 双语 `basic-success` 目标各 1/1 PASS、对照语义 FAIL、0 ERROR；当前哈希双语全套 EN 为 8 PASS / 6 FAIL / 2 ERROR，ZH 为 2 PASS / 3 FAIL / 11 ERROR。英文 ERROR 是 `dependency-provenance-success` 的 180 秒 judge deadline；中文 ERROR 主要涉及 Codex 连接、路由、MCP 握手和 case deadline，240 秒 `basic-success` 仍未完成。Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。W3 当前哈希下仅英文 test-result-provenance-review 完成两轮 3/3 PASS；其余 261 个 targets / 803 个 cases 还需两轮重复，人工 judge 校准和九维评分也未完成。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。

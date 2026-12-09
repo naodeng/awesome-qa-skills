@@ -1,6 +1,6 @@
 <div align="right"><a href="./V39_RC_NEXT_ROUND_PLAN.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
 
-# v3.9-RC Next-Round Work Plan (2026-12-08)
+# v3.9-RC Next-Round Work Plan (2026-12-09)
 
 ## 1. Current Baseline
 
@@ -70,12 +70,12 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 **W2 review result (2026-12-05, complete):** all 34 decisions are recorded: MATCH 14, MERGE 8, DEFER 12; none met the NEW/ENHANCE threshold. The 12 DEFER items are reviewed design gaps, not unreviewed candidates. See the [item-level semantic review](../reviews/2026-12-05-v39-rc-p1-unknown-semantic-review_EN.md). The current structural rescan is exact 266 / alias 35 / UNKNOWN 40, including 12 P1 UNKNOWN corresponding to the 12 DEFER decisions.
 
-**Implemented this round: QA-115 ai-generated-dependency-review (ENHANCE complete; current package v1.1.8; v1.1.6 full plus v1.1.7 and v1.1.8 focused runs executed)**
+**Implemented this round: QA-115 ai-generated-dependency-review (ENHANCE complete; current package v1.1.9; v1.1.6 full, v1.1.7–v1.1.9 focused, and v1.1.9 bilingual full runs executed)**
 
 - Decision: ENHANCE the existing bilingual ai-generated-code-review; do not create an overlapping directory. Dependency provenance, license, UNKNOWN/FAIL, and no-install boundaries are included. v1.1.5 corrected the scope-risk fixture; v1.1.6 makes the evidence-boundary fixture synthetic and offline after logs showed an external public-Skill lookup preceding a no-skill deadline error.
 - Quality boundary: no PASS without source or lockfile evidence; never install an unknown dependency; retain success, unverified-source, incomplete-input, and scope-boundary evals.
 - Files: bilingual SKILL, main prompt, risk reference, three Eval cases, version histories, and the Registry candidate decision record are updated.
-- Verification status (through Dec 8, 2026): the v1.1.6 bilingual full manifests ended ERROR (EN 10 PASS / 5 FAIL / 1 ERROR; ZH 7 PASS / 6 FAIL / 3 ERROR), including 180-second deadlines. Logs also showed remote model/plugin request timeouts, so evidence does not separate connection delay from task duration. v1.1.7 added literal `UNKNOWN` status and the missing-authorization reason for `NOT_RUN`; focused with-skill targets passed 2/2 per language, while no-skill still had a judge deadline and a semantic FAIL. v1.1.8 raises the timeout to 240 seconds for only evidence-boundary and dependency-no-install-boundary; focused with-skill targets passed 2/2 per language, with two static-gate FAILs per no-skill arm and 0 ERROR. The v1.1.8 full bilingual suite has not run. Registry remains `eval_execution=INSUFFICIENT_EVIDENCE` and `quality_score=NOT_SCORED`. See the [QA-115 report](../reviews/2026-12-07-v39-qa115-dependency-eval_EN.md).
+- Verification status (through Dec 9, 2026): the v1.1.6 bilingual full manifests ended ERROR (EN 10 PASS / 5 FAIL / 1 ERROR; ZH 7 PASS / 6 FAIL / 3 ERROR). The v1.1.8 English basic-success retest at 180 seconds passed with-skill but saved the no-skill answer and errored in judging. v1.1.9 raises only this bilingual case to 240 seconds; focused with-skill targets passed 1/1 per language and both no-skill judges completed with semantic FAIL, 0 ERROR. The Chinese logs still showed a model-refresh request timeout and analytics request failure, without blocking evaluation. The full v1.1.9 suites ran on the same package hashes but both manifests ended ERROR: EN 8 PASS / 6 FAIL / 2 ERROR; ZH 2 PASS / 3 FAIL / 11 ERROR. English errors were 180-second judge deadlines for `dependency-provenance-success`; Chinese errors included Codex connectivity, routing, MCP handshake, and case deadlines, including `basic-success` with-skill at 240 seconds. Registry remains `eval_execution=INSUFFICIENT_EVIDENCE` and `quality_score=NOT_SCORED`. See the [QA-115 report](../reviews/2026-12-07-v39-qa115-dependency-eval_EN.md).
 
 **Exit criteria**
 
@@ -132,9 +132,9 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 ## 5. Recommended Order
 
-W1 current-package evaluation evidence repair (complete) -> W2 34 semantic decisions (complete) -> QA-115 v1.1.6 bilingual full manifests ERROR; v1.1.8 two boundary cases focused at 240s pass 2/2 per language with 0 ERROR; current-hash full suite pending -> W3 quality calibration (in progress; 261 targets need two repeats, judge calibration pending) -> W4 PR readiness
+W1 current-package evaluation evidence repair (complete) -> W2 34 semantic decisions (complete) -> QA-115 v1.1.6 bilingual full manifests ERROR; v1.1.9 basic-success focused targets pass 1/1 per language, controls semantic FAIL, 0 ERROR; current-hash bilingual full suites ended ERROR; rerun affected cases after service recovery -> W3 quality calibration (in progress; 261 targets need two repeats, judge calibration pending) -> W4 PR readiness
 
-All 262 W1 targets / 806 cases passed the strict current-package audit. The 34 W2 semantic decisions are complete. QA-115 v1.1.6 bilingual full results were EN 10 PASS / 5 FAIL / 1 ERROR and ZH 7 PASS / 6 FAIL / 3 ERROR. These runs include 180-second deadlines; logs also show remote model/plugin request timeouts and do not distinguish connection delay from task duration. v1.1.7 focused with-skill targets passed 2/2 per language. v1.1.8 focused targets for two boundary cases with 240-second timeouts passed 2/2 per language; no-skill static gates had two FAILs each and 0 ERROR. The v1.1.8 full bilingual suite has not run, so Registry remains `INSUFFICIENT_EVIDENCE` and `quality_score` remains `NOT_SCORED`. For W3, only English test-result-provenance-review has two current-hash 3/3 PASS repeat rounds; the other 261 targets / 803 cases still need both rounds, and human judge calibration and nine-dimension scoring remain open.
+All 262 W1 targets / 806 cases passed the strict current-package audit. The 34 W2 semantic decisions are complete. QA-115 v1.1.6 bilingual full results were EN 10 PASS / 5 FAIL / 1 ERROR and ZH 7 PASS / 6 FAIL / 3 ERROR. The v1.1.8 English basic-success retest at 180 seconds still errored in the no-skill judge. After raising only this case to 240 seconds in v1.1.9, bilingual focused targets passed 1/1 per language, while controls completed with semantic FAIL and 0 ERROR. The Chinese run still logged remote model-refresh and analytics request failures without a case ERROR. The v1.1.9 full suites ended ERROR, so Registry stays `INSUFFICIENT_EVIDENCE` and `quality_score` stays `NOT_SCORED`. For W3, only English test-result-provenance-review has two current-hash 3/3 PASS repeat rounds; the other 261 targets / 803 cases still need both rounds, and human judge calibration and nine-dimension scoring remain open.
 
 This round continues on `explore`; PR merge, push, and release are outside this execution plan. Run remaining model Evals sequentially with isolated configuration; plans and static checks are not execution results.
 

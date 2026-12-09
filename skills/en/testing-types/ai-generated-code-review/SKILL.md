@@ -3,7 +3,7 @@ name: ai-generated-code-review
 description: Use this skill when reviewing AI- or Agent-generated production code, patches, or coding-agent PRs for scope drift, dependency/API provenance or license policy, silent fallbacks, CI integrity, behavior tests, or evidence gaps; triggers include AI-generated code review, AI dependency review, Agent PR review, and AI 生成代码评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.8"
+  version: "1.1.9"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

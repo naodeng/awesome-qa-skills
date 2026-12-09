@@ -19,6 +19,7 @@
 | ai-generated-code-review | 1.1.5 → 1.1.6 / 1.1.5 → 1.1.6 | 将 evidence-boundary 双语用例明确为离线合成输入，禁止获取公开 Skill 或仓库资料；修复 no-skill 对照在外查后触发 deadline 的评测混杂。 |
 | ai-generated-code-review | 1.1.6 → 1.1.7 / 1.1.6 → 1.1.7 | 要求在状态字段显式使用 `UNKNOWN`，并将未授权作为 `NOT_RUN` 的独立原因，补强证据与授权边界。 |
 | ai-generated-code-review | 1.1.7 → 1.1.8 / 1.1.7 → 1.1.8 | 将 evidence-boundary 与未授权安装边界用例提升到 240 秒，给高耗时的 no-skill 输出和 judge 留出时间。 |
+| ai-generated-code-review | 1.1.8 → 1.1.9 / 1.1.8 → 1.1.9 | 将 basic-success 双语用例单独提升到 240 秒；当前 180 秒运行中 no-skill answer 用时约 155 秒，judge 约 25 秒后触发 deadline。 |
 ## 2026-12-07
 
 ### 更新既有 Skill

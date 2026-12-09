@@ -19,6 +19,7 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `ai-generated-code-review` | `1.1.5` → `1.1.6` / `1.1.5` → `1.1.6` | Makes the bilingual evidence-boundary case synthetic and offline and forbids public Skill or repository lookups, removing a no-skill control confound that caused a deadline error. |
 | `ai-generated-code-review` | `1.1.6` → `1.1.7` / `1.1.6` → `1.1.7` | Requires literal `UNKNOWN` status fields and states missing authorization separately as a reason for `NOT_RUN`, strengthening evidence and authorization boundaries. |
 | `ai-generated-code-review` | `1.1.7` → `1.1.8` / `1.1.7` → `1.1.8` | Raises the evidence-boundary and unauthorized-install cases to 240 seconds to give high-latency no-skill responses and judges enough time. |
+| `ai-generated-code-review` | `1.1.8` → `1.1.9` / `1.1.8` → `1.1.9` | Raises only the bilingual basic-success case to 240 seconds after the current 180-second run used about 155 seconds for the no-skill answer and 25 seconds for judging before the deadline. |
 ## 2026-12-07
 
 ### Updated Skills
