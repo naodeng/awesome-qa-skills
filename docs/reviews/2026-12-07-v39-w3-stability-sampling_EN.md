@@ -4,7 +4,7 @@
 
 ## Status
 
-**Incomplete.** The W1 current-package baseline is 262/262 targets and 806/806 cases PASS. W3 requires two additional runs per case. As of Dec 9, both EN and ZH v1.0.3 `test-result-provenance-review` targets completed two 3/3 PASS rounds, totaling 2/262 targets / 6/806 cases; the other 260 targets / 800 cases still need both rounds. The Dec 7 bulk attempt hit the Codex account usage limit; `ERROR` results are not stability outcomes or PASS.
+**Incomplete.** The W1 current-package baseline is 262/262 targets and 806/806 cases PASS. W3 requires two additional runs per case. As of Dec 9, the EN/ZH targets for `test-result-provenance-review` and `test-execution-evidence-collection` completed two 3/3 PASS rounds each, totaling 4/262 targets / 12/806 cases; the other 258 targets / 794 cases still need both rounds. The Dec 7 bulk attempt hit the Codex account usage limit; `ERROR` results are not stability outcomes or PASS.
 
 The runner used skill-up 0.15.0 / Codex CLI 0.171.0 with the existing Codex login. The runner did not expose a model name.
 
@@ -38,7 +38,7 @@ These are observed model outputs that failed the current Eval. They do not by th
 
 - W3 remains **PARTIAL / BLOCKED**; the sample is too small to calculate an overall stability or flake rate.
 - Rule assertions depend on casing, hyphenation, synonyms, and headings. Two positive-case verdict expectations also need fixture evidence before they can be used reliably.
-- As of Dec 9, two language targets have completed two repeats on the v1.0.3 current hash; the other 260 targets / 800 cases still need low-concurrency repeats.
+- As of Dec 9, four EN/ZH targets have completed two repeats on their current hashes; the other 258 targets / 794 cases still need low-concurrency repeats.
 - `quality_score` remains `NOT_SCORED`. This record does not replace independent human semantic calibration or nine-dimension scoring.
 
 ## Update (2026-12-08)
@@ -62,7 +62,7 @@ The Dec 8 current-hash repeat manifests and raw reports are under .skill-up-work
 
 A repeat on the old hash on Dec 9 exposed a static-gate false negative in the Chinese `basic-success` case. Round 1 passed 3/3; Round 2 had 2 PASS / 1 FAIL. The failed output included the full SHA-256 and `PROVEN`, but did not use the Chinese synonym 哈希, so `expect.must_contain` stopped the case before judging. This was not a semantic-judge decision, and the old-hash result is excluded from current-version stability. The fix bumped both language packages from 1.0.2 to 1.0.3 and changed the Chinese success case's required token to the stable algorithm marker `SHA-256`; both version histories record the update.
 
-The repaired v1.0.3 English and Chinese W1 current-package baselines each passed 3/3. Each language target then passed 3/3 in both W3 repeat rounds. Package SHA and before/after input fingerprints matched across each baseline and both rounds. Current-hash W3 progress is now 2/262 targets / 6/806 cases with two repeats complete; the other 260 targets / 800 cases still need two repeats.
+The repaired v1.0.3 English and Chinese W1 current-package baselines each passed 3/3. Each language target then passed 3/3 in both W3 repeat rounds. Package SHA and before/after input fingerprints matched across each baseline and both rounds.
 
 | Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
 | --- | --- | --- | --- | --- | --- |
@@ -74,5 +74,18 @@ The repaired v1.0.3 English and Chinese W1 current-package baselines each passed
 | v1.0.3 W3 round 2 ZH | 3/3 PASS | `90c58938a9be873bfb4716e21c46f90a2a0101e0eeda78ad072b4fa725821062` | `27a36d96da9d3974b0262e30710b59291ecd24363fc081741a4d07e0920a45f4` | `skill-up-test-result-provenance-review-53a93e40195f406aa8732efaa4d83ba3` | `85d418907462377e21edeb6daa32e3252577143e1fc811f55faa1c75d3ed853d` |
 
 Manifests and raw reports remain in the ignored local directories `.skill-up-workspaces/v39-w1-test-result-provenance-v103-20261209/`, `.skill-up-workspaces/v39-w3-test-result-provenance-v103-r1-20261209/`, and `.skill-up-workspaces/v39-w3-test-result-provenance-v103-r2-20261209/`; the machine-readable W1 entries now point to v1.0.3. During the English W1 baseline, Codex logged stream disconnects and request timeouts; the CLI retried and the suite still completed 3/3 PASS. The effective v1.0.3 manifests in this batch have no case-level deadline or ERROR. This recovery describes these runs only and does not establish long-term service stability.
+
+### `test-execution-evidence-collection` current-hash repeats
+
+The Skill's W1 readiness package hashes match the current packages. Both EN and ZH W3 rounds passed 3/3, with matching before/after fingerprints across the two rounds for each language. W3 progress is now 4/262 targets / 12/806 cases with two repeats complete; 258 targets / 794 cases remain.
+
+| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `20e9637f36bb95a8264ba6915509172ab0e6d4be67b592938fbd4013899cf044` | `36ea499003eb0ca598583b791607f760475bac5b6c80a23516fb13bb90da8eea` | `skill-up-test-execution-evidence-collection-be2df4ce6b7243d38841a56a6d246749` | `65458f74c3627a90f105a7a1ac74759da5074b7cae7f403b360b8841ca070221` |
+| W3 round 1 ZH | 3/3 PASS | `6d4c6f2a25ec007473f42360baf0ae7cc4c5a290d15192644ec2d3b9eee2d65c` | `9a60c57f84c63360d9b78aa2b667f635f672bd9a66a9b7f55fd885e233091f62` | `skill-up-test-execution-evidence-collection-fed7328aebf94c8faff8dca554ef66b5` | `879d9dc8981461b913de2391a925728962b0fb0ae4f7a2180fe82166ccd0d451` |
+| W3 round 2 EN | 3/3 PASS | `20e9637f36bb95a8264ba6915509172ab0e6d4be67b592938fbd4013899cf044` | `36ea499003eb0ca598583b791607f760475bac5b6c80a23516fb13bb90da8eea` | `skill-up-test-execution-evidence-collection-952b15f7cc63485091b62d3c2600c793` | `11ebe9e558310ac585e19eb296362830d96dedcbe0b61028e49144aedf3b4bb3` |
+| W3 round 2 ZH | 3/3 PASS | `6d4c6f2a25ec007473f42360baf0ae7cc4c5a290d15192644ec2d3b9eee2d65c` | `9a60c57f84c63360d9b78aa2b667f635f672bd9a66a9b7f55fd885e233091f62` | `skill-up-test-execution-evidence-collection-c09a121e9450444382587bdcebaedba5` | `3bfc676e171594654702a808447a88c68099c2336e3a7c92a4b54ce72b3c9a1a` |
+
+Manifests and reports are under `.skill-up-workspaces/v39-w3-test-execution-evidence-r1-20261209/` and `.skill-up-workspaces/v39-w3-test-execution-evidence-r2-20261209/`. These runs had no case-level deadline or ERROR.
 
 Full W3 two-round repeats, independent human judge calibration, and nine-dimension scoring remain incomplete; `quality_score` stays `NOT_SCORED`.

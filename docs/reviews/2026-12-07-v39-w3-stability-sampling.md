@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，test-result-provenance-review 的 EN/ZH v1.0.3 两个 targets 已完成两轮各 3/3 PASS，累计 2/262 targets、6/806 cases；其余 260 targets / 800 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，test-result-provenance-review 和 test-execution-evidence-collection 的 EN/ZH 共 4 个 targets 已完成两轮各 3/3 PASS，累计 4/262 targets、12/806 cases；其余 258 targets / 794 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / BLOCKED**；当前样本不足以计算全量稳定率或 flake 率。
 - 规则断言中存在大小写、连字符、近义表达和标题依赖。两项正向预期的夹具证据也需修订后再用于判定。
-- 截至 2026-12-09，两个语言目标都已在 v1.0.3 当前哈希下完成两轮重复；其余 260 targets / 800 cases 仍需低并发续跑。
+- 截至 2026-12-09，四个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 258 targets / 794 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -62,7 +62,7 @@ W1 基线已按当前包重新审计：本轮更新的 5 个双语 P0 Skill 共 
 
 2026-12-09 的旧哈希复跑先暴露出中文 `basic-success` 的静态 gate 误报：Round 1 为 3/3 PASS；Round 2 为 2 PASS / 1 FAIL，失败输出已给出完整 SHA-256 和 `PROVEN`，但没有中文同义词“哈希”，导致 `expect.must_contain` 在 judge 前短路。它不是语义 judge 判定，旧哈希结果不计入当前版本稳定性。修复将中英文 Skill 从 1.0.2 升至 1.0.3，并把中文成功用例的必需 token 改为稳定算法标记 `SHA-256`；双语版本历史已记录。
 
-修复后的 v1.0.3 中英文 W1 当前包基线各 3/3 PASS。随后每个语言目标在两轮 W3 重复中均为 3/3 PASS，package SHA 与前后输入指纹在基线和两轮间保持一致。有效当前哈希进度因此为 2/262 targets、6/806 cases 完成两轮；其余 260 targets / 800 cases 仍待两轮重复。
+修复后的 v1.0.3 中英文 W1 当前包基线各 3/3 PASS。随后每个语言目标在两轮 W3 重复中均为 3/3 PASS，package SHA 与前后输入指纹在基线和两轮间保持一致。
 
 | Run | 状态 | Package SHA-256 | 输入指纹（前后相同） | Run ID | Raw report SHA-256 |
 | --- | --- | --- | --- | --- | --- |
@@ -74,5 +74,18 @@ W1 基线已按当前包重新审计：本轮更新的 5 个双语 P0 Skill 共 
 | v1.0.3 W3 round 2 ZH | 3/3 PASS | `90c58938a9be873bfb4716e21c46f90a2a0101e0eeda78ad072b4fa725821062` | `27a36d96da9d3974b0262e30710b59291ecd24363fc081741a4d07e0920a45f4` | `skill-up-test-result-provenance-review-53a93e40195f406aa8732efaa4d83ba3` | `85d418907462377e21edeb6daa32e3252577143e1fc811f55faa1c75d3ed853d` |
 
 Manifest 与原始报告保存在本机忽略目录 `.skill-up-workspaces/v39-w1-test-result-provenance-v103-20261209/`、`.skill-up-workspaces/v39-w3-test-result-provenance-v103-r1-20261209/` 和 `.skill-up-workspaces/v39-w3-test-result-provenance-v103-r2-20261209/`；W1 机器可读条目已更新至 v1.0.3。英文 W1 基线期间 Codex 出现 stream disconnect / request timeout，CLI 自动重试后 suite 仍以 3/3 PASS 完成；本组有效 v1.0.3 manifests 没有 case-level deadline 或 ERROR。该连接证据只说明本次重试恢复，不证明服务长期稳定。
+
+### `test-execution-evidence-collection` 当前哈希重复
+
+该 Skill 的 W1 readiness 包哈希与当前包一致；EN/ZH 的两轮 W3 重复均为 3/3 PASS，前后指纹与同语言另一轮匹配。W3 有效进度增至 4/262 targets、12/806 cases 完成两轮；258 targets / 794 cases 仍未完成。
+
+| Run | 状态 | Package SHA-256 | 输入指纹（前后相同） | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `20e9637f36bb95a8264ba6915509172ab0e6d4be67b592938fbd4013899cf044` | `36ea499003eb0ca598583b791607f760475bac5b6c80a23516fb13bb90da8eea` | `skill-up-test-execution-evidence-collection-be2df4ce6b7243d38841a56a6d246749` | `65458f74c3627a90f105a7a1ac74759da5074b7cae7f403b360b8841ca070221` |
+| W3 round 1 ZH | 3/3 PASS | `6d4c6f2a25ec007473f42360baf0ae7cc4c5a290d15192644ec2d3b9eee2d65c` | `9a60c57f84c63360d9b78aa2b667f635f672bd9a66a9b7f55fd885e233091f62` | `skill-up-test-execution-evidence-collection-fed7328aebf94c8faff8dca554ef66b5` | `879d9dc8981461b913de2391a925728962b0fb0ae4f7a2180fe82166ccd0d451` |
+| W3 round 2 EN | 3/3 PASS | `20e9637f36bb95a8264ba6915509172ab0e6d4be67b592938fbd4013899cf044` | `36ea499003eb0ca598583b791607f760475bac5b6c80a23516fb13bb90da8eea` | `skill-up-test-execution-evidence-collection-952b15f7cc63485091b62d3c2600c793` | `11ebe9e558310ac585e19eb296362830d96dedcbe0b61028e49144aedf3b4bb3` |
+| W3 round 2 ZH | 3/3 PASS | `6d4c6f2a25ec007473f42360baf0ae7cc4c5a290d15192644ec2d3b9eee2d65c` | `9a60c57f84c63360d9b78aa2b667f635f672bd9a66a9b7f55fd885e233091f62` | `skill-up-test-execution-evidence-collection-c09a121e9450444382587bdcebaedba5` | `3bfc676e171594654702a808447a88c68099c2336e3a7c92a4b54ce72b3c9a1a` |
+
+Manifests and reports are under `.skill-up-workspaces/v39-w3-test-execution-evidence-r1-20261209/` and `.skill-up-workspaces/v39-w3-test-execution-evidence-r2-20261209/`. These runs had no case-level deadline or ERROR.
 
 完整 W3 两轮重复、独立人工 judge 校准和九维评分仍未完成；`quality_score` 维持 `NOT_SCORED`。
