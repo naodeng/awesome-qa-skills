@@ -3,7 +3,7 @@ name: rag-knowledge-freshness-testing
 description: Use this skill when a RAG knowledge base's freshness must be judged across timestamp semantics, index lag, source-update propagation, staleness detection, and cache invalidation; triggers include RAG 知识新鲜度测试, 知识新鲜度, knowledge freshness testing, and index freshness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

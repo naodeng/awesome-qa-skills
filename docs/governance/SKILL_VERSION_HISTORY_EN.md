@@ -119,7 +119,7 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 
 | Skill | Versions (zh/en) | Summary |
 | --- | --- | --- |
-| `rag-knowledge-freshness-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures; actual reviews use current-request evidence and keep verdicts within the declared scope. |
+| `rag-knowledge-freshness-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Resolves the D038 timestamp-order ambiguity in the success Eval fixture by placing the tombstone write after `fetched_at`; index lag, end-to-end delay, and SLA statistics are unchanged. |
 | `rag-failure-diagnosis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures and limits actual diagnosis to traces and evidence in the current request. |
 | `multimodal-ai-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures; actual evaluation uses authorized current-request samples within declared scope, and fixes an overly narrow case-sensitive token assertion. |
 | `rag-reranking-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Makes the success fixture reproducible from a synthetic candidate snapshot, query-level rank ledger, paired bootstrap, and latency/slice evidence; prevents runtime use of maintainer Eval files as operational evidence. |
