@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3、`llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4、`llm-output-stability-evaluation` v1.0.7、`rag-chunking-quality-evaluation` v1.0.2、`rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 与 `rag-knowledge-freshness-testing` v1.0.2、`rag-failure-diagnosis` v1.0.1 与 `multimodal-ai-evaluation` v1.0.1 双语目标，合计 44 个 targets / 138 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。`evaluation-replay-validation` EN Round 1 首次沙箱内 Codex 初始化失败，3 个 case 均为 ERROR；相同输入的获批重跑通过 3/3，原 ERROR 保留且不计语义结果。`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR；获批同输入沙箱外重跑 3/3 PASS，原 ERROR 保留且不计语义结果。另有 218 targets / 668 cases 仍待两轮重复。`ERROR` 本身不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3、`llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4、`llm-output-stability-evaluation` v1.0.7、`rag-chunking-quality-evaluation` v1.0.2、`rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 与 `rag-knowledge-freshness-testing` v1.0.2、`rag-failure-diagnosis` v1.0.1 与 `multimodal-ai-evaluation` v1.0.1、`test-oracle-design` v1.0.1 双语目标，合计 46 个 targets / 146 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。`evaluation-replay-validation` EN Round 1 首次沙箱内 Codex 初始化失败，3 个 case 均为 ERROR；相同输入的获批重跑通过 3/3，原 ERROR 保留且不计语义结果。`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR；获批同输入沙箱外重跑 3/3 PASS，原 ERROR 保留且不计语义结果。另有 216 targets / 660 cases 仍待两轮重复。`ERROR` 本身不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / IN PROGRESS**；当前样本不足以计算全量稳定率或 flake 率。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-10，44 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；`evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据；`evaluation-replay-validation` EN Round 1 的沙箱初始化 ERROR 由同输入整套重跑恢复，原错误保留。其余 218 targets / 668 cases 仍需低并发续跑。
+- 截至 2026-12-10，46 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；`evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据；`evaluation-replay-validation` EN Round 1 的沙箱初始化 ERROR 由同输入整套重跑恢复，原错误保留；`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR，获批同输入沙箱外重跑通过，原错误保留且不计语义结果。其余 216 targets / 660 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -373,3 +373,18 @@ W1 readiness EN/ZH package hashes match the current Skills, and both W1 baseline
 | W3 round 2 ZH | 3/3 PASS | `4dce749c6868c281dd48add1707639bae71d0fa9ae759c0bbca38e98133e572b` | `2c481371fd22d509f284c56a36c437a6474c3dfd72f50ffa96f9f76585cf6012` | `skill-up-multimodal-ai-evaluation-96a21590b12b4ff7ad23f0ffa79650b3` | `2e577e33651c63822c5dd27ac77690397b62e48673a5aedb54131553452d70f9` |
 
 Manifests and reports are under `.skill-up-workspaces/v39-w3-multimodal-ai-evaluation-v100-final-r1-20261210/` and `.skill-up-workspaces/v39-w3-multimodal-ai-evaluation-v100-final-r2-20261210/`. Each EN/ZH case now has two current-hash PASS outcomes. W3 now has 44/262 targets / 138/806 cases complete; 218 targets / 668 cases still need two repeats. The next target by readiness order is `test-oracle-design`. Human judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+
+### `test-oracle-design` v1.0.1 当前哈希重复
+
+W1 readiness 中 EN/ZH 当前包哈希与本次 Skill 包一致；两个 W1 基线均为 4/4 PASS。四次 Codex W3 完整套件均为 4/4 PASS。每种语言两轮的包哈希、提交号和前后输入指纹一致；四份 raw report SHA-256 均与文件匹配。运行期间只有非致命的项目配置、插件 metadata 和凭证存储警告，没有 case deadline 或 ERROR。
+
+| Run | 状态 | Package SHA-256 | 输入指纹（前后相同） | Run ID | Raw report SHA-256 | 用时 |
+| --- | --- | --- | --- | --- | --- | ---: |
+| W3 round 1 EN | 4/4 PASS | `47f73064d2ab7ed50230cb23e3828e6648825bac675c1b5fb9ac8d9e3642b7ba` | `c939918de4aa86e16134c707c53af775c36fb649409f1a0d9e2468d96d450b93` | `skill-up-test-oracle-design-1d70d3574faa4b95afc19a9d124d6a17` | `70518c3ede9063f05082f4c70676fb14e25af0f3a5061213b6b507165ab3caf0` | 6.49 min |
+| W3 round 1 ZH | 4/4 PASS | `917aa5acbc93d40917b0dd7f3baa65d8b3bddd3f167b08f5667f31645d51d010` | `6bb5e1cdbef451362c3c5754512ac57712505100865f5e3f5be08aef065275b0` | `skill-up-test-oracle-design-b075f7ee8453402686b4399fde1de3f9` | `7c54f8acf34981ebf4211f3397e4c43417af2e52ab9feaffadd2d3277c9438fb` | 7.14 min |
+| W3 round 2 EN | 4/4 PASS | `47f73064d2ab7ed50230cb23e3828e6648825bac675c1b5fb9ac8d9e3642b7ba` | `c939918de4aa86e16134c707c53af775c36fb649409f1a0d9e2468d96d450b93` | `skill-up-test-oracle-design-c85c89d2aa3a435784b380fdd6961e9e` | `0d5f2491d00f93c79609fc1ac878ecc0778d50ba39ecc2647181c909d3b81af5` | 9.29 min |
+| W3 round 2 ZH | 4/4 PASS | `917aa5acbc93d40917b0dd7f3baa65d8b3bddd3f167b08f5667f31645d51d010` | `6bb5e1cdbef451362c3c5754512ac57712505100865f5e3f5be08aef065275b0` | `skill-up-test-oracle-design-76890f48e72f49ee9739840a8853ecab` | `9016204cc5a3d05d110a454847f2531a658f5d1770a8972ee76ebc17d0cf5d6f` | 8.03 min |
+
+Runner 为 skill-up 0.15.0、Codex CLI 0.171.0；模型名未由 runner 暴露。运行时 commit 为 `a51d91bc82fc778d72313fb4ecf5f227e79704f4`。Manifests 与 reports 位于 `.skill-up-workspaces/v39-w3-test-oracle-design-v101-final-r1-20261210/{en,zh}/` 和 `.skill-up-workspaces/v39-w3-test-oracle-design-v101-final-r2-20261210/{en,zh}/`。
+
+W3 累计完成 46/262 targets、146/806 cases；剩余 216 targets / 660 cases。按 readiness 顺序下一目标为 `test-effectiveness-analysis`。人工 judge 校准与九维评分仍未完成，`quality_score=NOT_SCORED`。
