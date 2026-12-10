@@ -3,7 +3,7 @@ name: evaluation-cost-optimization
 description: Use this skill when an evaluation cost plan must be assessed for baseline cost, budget, risk-tiered sampling, caching, judge cost, coverage tradeoffs, and miss risk; triggers include 评估成本优化, 评测降本评审, evaluation cost optimization, and eval budget review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

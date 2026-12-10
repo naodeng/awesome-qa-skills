@@ -67,7 +67,7 @@
 
 ### W3 质量校准（P1）
 
-- W1 当前包审计仍为 262/262 targets、806/806 cases PASS；12-09 更新了 test-result-provenance-review v1.0.3 与 agent-context-integrity-testing v1.0.2 的双语基线。W3 全量两轮重复未完成；五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing`、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis` 与 `cross-provider-evaluation` 双语目标，合计 22 个 targets / 72 个 cases，均已完成两轮当前哈希重复并 PASS，package SHA 与前后输入指纹匹配。其余 240 个 targets / 734 个 cases 仍需两轮重复。旧包 FAIL 与无效尝试见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)，不作为更新包的当前重复证据。
+- W1 当前包审计仍为 262/262 targets、806/806 cases PASS；12-09 更新了 test-result-provenance-review v1.0.3 与 agent-context-integrity-testing v1.0.2 的双语基线。W3 全量两轮重复未完成；五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing`、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation` 与 `evaluation-cost-optimization` v1.0.6 双语目标，合计 24 个 targets / 78 个 cases，均已取得两次当前哈希 PASS case 证据，且 package SHA 与前后输入指纹匹配。`evaluation-cost-optimization` EN Round 2 全套有一个 600 秒 deadline ERROR；同包哈希 `basic-success` focused retry 为 1/1 PASS，原全套 ERROR 保留。其余 238 个 targets / 728 个 cases 仍需两轮重复。旧包 FAIL 与无效尝试见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)，不作为更新包的当前重复证据。
 - Judge 否定/大小写/长输出人工抽检。
 - P1 批量包逐项语义评审，清理重复能力。
 - 已完成：48 个 P1 Skill 能力边界复核，没有需要合并或删除的重复项；这不是运行效果或九维评分结论，详见[复核报告](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
@@ -114,8 +114,10 @@
 
 ## 8. 建议执行顺序
 
-W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3 质量校准（进行中；240 个 targets / 734 个 cases 需两轮重复，人工 judge 校准与九维评分待完成） → W4 PR 准备。
+W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3 质量校准（进行中；238 个 targets / 728 个 cases 需两轮重复，人工 judge 校准与九维评分待完成） → W4 PR 准备。
 
-W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-09 更新 test-result-provenance-review EN/ZH v1.0.3 与 agent-context-integrity-testing EN/ZH v1.0.2 当前包基线。W2 的 34 项语义决策已完成。QA-115 v1.1.10 双语全套各为 12 PASS / 4 FAIL / 0 ERROR；with-skill 目标各 8/8 PASS，控制静态 gate FAIL 不含语义 judge 结论。未观察到 case-level deadline，但英文 W1 运行有请求断流/超时并由 CLI 重试恢复。Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。W3 当前哈希下五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing`、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis` 与 `cross-provider-evaluation` 双语目标，共 22 个 targets / 72 个 cases，均已完成两轮 PASS；其余 240 个 targets / 734 个 cases 仍需两轮，人工 judge 校准和九维评分也未完成。
+W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-09 更新 test-result-provenance-review EN/ZH v1.0.3 与 agent-context-integrity-testing EN/ZH v1.0.2 当前包基线。W2 的 34 项语义决策已完成。QA-115 v1.1.10 双语全套各为 12 PASS / 4 FAIL / 0 ERROR；with-skill 目标各 8/8 PASS，控制静态 gate FAIL 不含语义 judge 结论。未观察到 case-level deadline，但英文 W1 运行有请求断流/超时并由 CLI 重试恢复。Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。W3 当前哈希下五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing`、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation` 与 `evaluation-cost-optimization` v1.0.6 双语目标，共 24 个 targets / 78 个 cases，均已取得每个 case 两次 PASS；其中 `evaluation-cost-optimization` EN Round 2 全套保留一个 600 秒 deadline ERROR，由同包哈希 focused retry 补齐 `basic-success` 的第二次 PASS。其余 238 个 targets / 728 个 cases 仍需两轮，人工 judge 校准和九维评分也未完成。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。
+
+2026-12-10 更新：`evaluation-cost-optimization` v1.0.6 EN/ZH W1 当前包基线均 3/3 PASS；W3 Round 1 EN/ZH 与 Round 2 ZH 全套均 3/3 PASS。Round 2 EN 全套为 2 PASS + 1 个 600 秒 deadline ERROR；同包哈希 `basic-success` focused retry 为 1/1 PASS。故该目标每个 case 均有两次 PASS 证据，但原全套 ERROR 仍保留。W3 共完成 24/262 targets、78/806 cases；尚有 238 targets、728 cases 需两轮复跑。下一项按执行顺序为 `evaluation-replay-validation`。独立 judge 校准和九维评分仍未完成，`quality_score=NOT_SCORED`。

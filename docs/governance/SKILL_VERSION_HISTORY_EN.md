@@ -4,6 +4,14 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-10
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `evaluation-cost-optimization` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Widens the bilingual success-case numeric gate to accept the correct rounded 1.10% bound or the more precise 1.1034% form, preventing a precision-format assertion from rejecting a correct answer. |
+
 ## 2026-12-09
 
 ### Updated Skills

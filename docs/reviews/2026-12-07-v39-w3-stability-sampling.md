@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-09，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis` 与 `cross-provider-evaluation` 双语目标，合计 22 个 targets / 72 个 cases，均在当前哈希下完成两轮 PASS；另有 240 targets / 734 cases 仍待两轮重复。2026-12-07 批量执行曾遇到账号额度限制，`ERROR` 不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation` 与 `evaluation-cost-optimization` v1.0.6 双语目标，合计 24 个 targets / 78 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。另有 238 targets / 728 cases 仍待两轮重复。`ERROR` 本身不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / IN PROGRESS**；当前样本不足以计算全量稳定率或 flake 率。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-09，22 个 EN/ZH 目标已在各自当前哈希下完成两轮重复；其余 240 targets / 734 cases 仍需低并发续跑。
+- 截至 2026-12-10，24 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；其中 `evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据。其余 238 targets / 728 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -92,7 +92,7 @@ Manifests and reports are under `.skill-up-workspaces/v39-w3-test-execution-evid
 
 The EN/ZH W1 readiness package hashes match the current Skill packages. Both languages passed all four cases in both W3 rounds. Within each language, package SHA, commit, and before/after input fingerprints match across rounds; all raw report hashes match their files. These runs had no case-level deadline, ERROR, or Codex request disconnect. Codex emitted non-fatal warnings about project-local trust and unrelated local plugin metadata.
 
-| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| Run | Status | Package SHA-256 | Input fingerprint | Run ID | Raw report SHA-256 |
 | --- | --- | --- | --- | --- | --- |
 | W3 round 1 EN | 4/4 PASS | `701820078ffb17ffdf9d3371af2a051cab4f0db1e4ed840e179e69e85a5f9b5e` | `382dd76fbfeb57ef8290732f85ff4bde4bbebb72d90db0b7c6207b77683742f7` | `skill-up-test-obligation-extraction-8930c48bc0624cc485a9b0af47a3950c` | `a9ae7436e1cd80a02f1da44b0b8a79513440f1d1909f2048b2df767eddbbbaa7` |
 | W3 round 1 ZH | 4/4 PASS | `7b4e69a3068f9a44536a5a6af9ef2281bad12c0d8a76ad9d625d75c74adfc446` | `c3e0f33efd1863137945d867d33daa5325f0319f4dd35e2af060dca96fcb7239` | `skill-up-test-obligation-extraction-47446abdd171429588381ad261a44796` | `9930e674e41e85563f76dc0439455f0045857a5a9619280631b69f1adf38aab0` |
@@ -207,4 +207,20 @@ EN/ZH W1 readiness 包哈希与当前 Skill 包一致。四次 W3 运行均为 3
 | W3 round 2 EN | 3/3 PASS | `4c4c1c5474f096897b4eb65ad584975c11bc9bed7e88c286b26b412d9b379bc1` | `aa22d2e33c4c33be189c8291a09a781d578af8caaad2dfb8262aa73bea532660` | `skill-up-cross-provider-evaluation-ef923d68f40043409cd02b414e79def0` | `c6d3b19900ffb0f6e4ca95ac9452db157bd5d9e334e44ae5f4e1d9f1cb7a060a` |
 | W3 round 2 ZH | 3/3 PASS | `0bb93ab327bad4e78c6be78598d07063ac0fca1e2bdfc77cc8cb805c0ccef028` | `a3bebe96e62156da35d333a0504ffc2fd20b05fc0bd58fe91412b8d94c3dc3ac` | `skill-up-cross-provider-evaluation-7513f4343cf443288692b9979750333a` | `20f8e66910ba5c2a9c3c7159fcbef696914a7a441289adbbce2ee6a46e8cf55a` |
 
-Manifests and raw reports are under `.skill-up-workspaces/v39-w3-cross-provider-evaluation-r1-20261209/` and `.skill-up-workspaces/v39-w3-cross-provider-evaluation-r2-20261209/`. W3 now has 22/262 targets / 72/806 cases complete across both rounds; 240 targets / 734 cases still need two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+Manifests and raw reports are under `.skill-up-workspaces/v39-w3-cross-provider-evaluation-r1-20261209/` and `.skill-up-workspaces/v39-w3-cross-provider-evaluation-r2-20261209/`. W3 then had 22/262 targets / 72/806 cases complete across both rounds; 240 targets / 734 cases still needed two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+
+### `evaluation-cost-optimization` v1.0.6 当前哈希重复
+
+EN/ZH W1 readiness 包哈希与 v1.0.6 当前包一致。W3 Round 1 EN/ZH 与 Round 2 ZH 全套均为 3/3 PASS；Round 2 EN 全套为 2/3 PASS，`basic-success` 在 600 秒 case deadline 处为 ERROR。随后同包哈希 focused retry 的 `basic-success` 为 1/1 PASS，因此三个 case 均各有两次 W3 PASS 结果；原全套 ERROR 保留，不改记为整套 PASS。同一语言两轮全套的提交号、包哈希和输入指纹一致，前后指纹匹配，raw report SHA-256 与文件匹配；focused retry 的输入指纹因 `--include-case-name basic-success` 参数不同而不同，且其前后指纹一致。提交为 `d1be7836864443db3c1cd101acfbba89b79169f1`；Codex CLI 为 0.171.0，skill-up 为 0.15.0，模型名未暴露。W3 全套运行用时：Round 1 EN 7.01 分钟、ZH 20.20 分钟；Round 2 EN 31.85 分钟、ZH 8.65 分钟；EN focused retry 3.56 分钟。Round 1 ZH 有一次 websocket 空闲超时后恢复；Round 2 EN 的 600 秒 case deadline 是唯一全套 ERROR。`dirty_path_count=14` 包含六个双语 Skill / 版本记录文件、七个治理与证据文档及原有 `.gitignore` 修改。日志中的项目配置与无关插件 metadata 提示为非致命。
+
+`v1.0.5` 中文第二轮曾有 2/3 PASS：Codex 输出更精确且数学正确的 `1.1034%`，但成功用例和规则断言只接受字面量 `1.10%`，所以被静态字符串门禁拒绝（manifest：`.skill-up-workspaces/v39-w3-evaluation-cost-optimization-r2-20261209/evaluation-cost-optimization/runs/zh/run-manifest.json`）。v1.0.6 双语 Eval 现在通过 `judge.success.output_contains.any` 精确接受 `1.10%` 或 `1.1034%`，其余通用必需 token 仍由 `all` 检查；不使用数字前缀匹配。此前前缀匹配版本的通过结果已由最终精确条件版本取代，不计入本节。初始 v1.0.6 英文 W1 诊断运行也只得 2/3：judge 列表最后一项缩进错误，被解析为与前一项合并（manifest：`.skill-up-workspaces/v39-w1-evaluation-cost-optimization-v106-20261210/en/run-manifest.json`）；修正 YAML 列表后，W1 EN/ZH 均 3/3 PASS。另，最终 Round 2 EN 全套中的 `basic-success` 因 600 秒 case deadline 记为 ERROR；按此前计划单项重跑后 1/1 PASS，见下表。上述无效条件诊断不计入最终通过证据；全套 ERROR 仍明确保留。
+
+| Run | Status | Package SHA-256 | Matching input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `521109d4c6be17b1e77cca733b0e653158bbd8d4b45efbad5cd3ccefa03e7b70` | `a7e7f6e0c8bde7e8b852ee28e02d52a2500818c81500e1bfa3a8c4693ff952a3` | `skill-up-evaluation-cost-optimization-37ec7a04ba4045d18982ec96a9d87d45` | `dfde4c3b13bd9d925b4315b4585fbbfcdb716d0f7e6ae9fd0c17b3c77ebc0d26` |
+| W3 round 1 ZH | 3/3 PASS | `bb9e103852ce0a4ba739c791b7f44878de544089529b1a4282d637f5a86f71f1` | `f22e2c1f436a2ccffa07715b9ff5e8324382404bb127976f9110fe2fe509d4f0` | `skill-up-evaluation-cost-optimization-2852d0b0b7184da2ae0c91223c0d12e9` | `36d09ad47c365958278a6c9bd4cce1bccda0b1276ad1f861639aa2bb0e837638` |
+| W3 round 2 EN full suite | 2/3 PASS, 1 ERROR (`basic-success`, 600s deadline) | `521109d4c6be17b1e77cca733b0e653158bbd8d4b45efbad5cd3ccefa03e7b70` | `a7e7f6e0c8bde7e8b852ee28e02d52a2500818c81500e1bfa3a8c4693ff952a3` | `skill-up-evaluation-cost-optimization-b2ae1b83c77c4656ad1f18412ae4fbca` | `a8e749bcc8db9e5d9d58c1fcd0b9bc381bc296d5d35da9778f500d8fdf606722` |
+| W3 round 2 ZH | 3/3 PASS | `bb9e103852ce0a4ba739c791b7f44878de544089529b1a4282d637f5a86f71f1` | `f22e2c1f436a2ccffa07715b9ff5e8324382404bb127976f9110fe2fe509d4f0` | `skill-up-evaluation-cost-optimization-3eb3167d83344b8aa0a1d56f02c1a896` | `dcd1755e9d780bad2f3bfae795dc51f91a05c007586a02d04c6c787b802d7fb4` |
+| W3 round 2 EN focused retry (`basic-success`) | 1/1 PASS | `521109d4c6be17b1e77cca733b0e653158bbd8d4b45efbad5cd3ccefa03e7b70` | `c3bdfb5aea11f018fe4ee04300e799a65d680ecb157272e4182c341a4527f9f1` | `skill-up-evaluation-cost-optimization-e34fba006428484aabd31181ce62051b` | `8429f9ab63dbabbefd7541e6e7cbd349764f719f2bb662ab296fa18d60daaf4e` |
+
+W1 manifests and raw reports are under `.skill-up-workspaces/v39-w1-evaluation-cost-optimization-v106-final-20261210/`. W3 manifests and raw reports are under `.skill-up-workspaces/v39-w3-evaluation-cost-optimization-v106-final-r1-20261210/`, `.skill-up-workspaces/v39-w3-evaluation-cost-optimization-v106-final-r2-20261210/`, and `.skill-up-workspaces/v39-w3-evaluation-cost-optimization-v106-final-r2-retry-20261210/`. Each of the three case IDs now has two current-hash PASS outcomes across W3; the original EN Round 2 full-suite ERROR remains part of the record. W3 now has 24/262 targets / 78/806 cases complete across both rounds; 238 targets / 728 cases still need two repeats. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.

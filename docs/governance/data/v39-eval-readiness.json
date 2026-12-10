@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scope": "v3.9-RC W1 current-package audit: 262 bilingual targets across P0/P1/P2",
   "runner": {
     "name": "skill-up",
@@ -5800,17 +5800,17 @@
       "case_status": "PASS",
       "passed": 3,
       "total": 3,
-      "run": ".skill-up-workspaces/evaluation-cost-optimization/runs/20261204T021839Z-39327-19622",
-      "note": "Codex CLI 0.171.0; v1.0.5 passed 3/3; semantic review confirmed cost arithmetic, 270 SHA-256 sample IDs, 1.10% scoped upper bound, and a single EFFICIENT verdict. Model name not exposed.",
-      "run_end": "2026-12-04T02:24:15.868042Z",
+      "run": ".skill-up-workspaces/v39-w1-evaluation-cost-optimization-v106-final-20261210/zh",
+      "note": "Codex CLI 0.171.0; v1.0.6 exact-alternative package passed 3/3 on Dec 10. The success judge accepts exactly 1.10% rounded or 1.1034% precise. W1 package hash matches W3 full-suite runs; model name not exposed.",
+      "run_end": "2026-12-10T03:30:31.328450Z",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
         "PASS": 3
       },
-      "package_sha256": "26e287c35b5acfb7d773d93b44187a8ab2adaa3a973afa1d649744778b40689b",
-      "run_manifest": ".skill-up-workspaces/evaluation-cost-optimization/runs/20261204T021839Z-39327-19622/run-manifest.json",
-      "raw_report_sha256": "8f055da2701dd26fdd182a7f3d54a5ae1cce14789fd36599d444d9e823971055",
-      "input_fingerprint": "e6b447362c5b557ec1edfe8a9565c833c7212e6b8a95e18ba5eb4c72bcc6d836",
+      "package_sha256": "bb9e103852ce0a4ba739c791b7f44878de544089529b1a4282d637f5a86f71f1",
+      "run_manifest": ".skill-up-workspaces/v39-w1-evaluation-cost-optimization-v106-final-20261210/zh/run-manifest.json",
+      "raw_report_sha256": "c65c619415dcb952da233d71b71ca21bea01760aa1ab2047334a92473606d3e0",
+      "input_fingerprint": "f22e2c1f436a2ccffa07715b9ff5e8324382404bb127976f9110fe2fe509d4f0",
       "latest_attempt_status": "PASS",
       "invalid_attempts": 0
     },
@@ -5824,19 +5824,19 @@
       "case_status": "PASS",
       "passed": 3,
       "total": 3,
-      "run": ".skill-up-workspaces/evaluation-cost-optimization/runs/20261204T022436Z-41498-21229",
-      "note": "Codex CLI 0.171.0; v1.0.5 passed 3/3; semantic review confirmed cost arithmetic, 270 SHA-256 sample IDs, 1.10% scoped upper bound, and a single EFFICIENT verdict. Model name not exposed.",
-      "run_end": "2026-12-04T02:30:20.887579Z",
+      "run": ".skill-up-workspaces/v39-w1-evaluation-cost-optimization-v106-final-20261210/en",
+      "note": "Codex CLI 0.171.0; v1.0.6 exact-alternative package passed 3/3 on Dec 10. The success judge accepts exactly 1.10% rounded or 1.1034% precise. An earlier misindented YAML attempt returned 2/3 and is superseded. Model name not exposed.",
+      "run_end": "2026-12-10T03:23:19.287487Z",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
         "PASS": 3
       },
-      "package_sha256": "105363955c548d5c5e0e1847609b1f3639949eb94872a7dfa8696fe180c89bad",
-      "run_manifest": ".skill-up-workspaces/evaluation-cost-optimization/runs/20261204T022436Z-41498-21229/run-manifest.json",
-      "raw_report_sha256": "cc806b6380981d9978863a96c709e86f5e44943b4816867c382dc887450a9b25",
-      "input_fingerprint": "cfd242b85064d35192db654a2f37a21c90bac0b8003a5d60bcaca6c73349d605",
+      "package_sha256": "521109d4c6be17b1e77cca733b0e653158bbd8d4b45efbad5cd3ccefa03e7b70",
+      "run_manifest": ".skill-up-workspaces/v39-w1-evaluation-cost-optimization-v106-final-20261210/en/run-manifest.json",
+      "raw_report_sha256": "84dde138ec8383bc342865bc0770027bf9c4734d89a0054b918c5e7ce61b4ca7",
+      "input_fingerprint": "a7e7f6e0c8bde7e8b852ee28e02d52a2500818c81500e1bfa3a8c4693ff952a3",
       "latest_attempt_status": "PASS",
-      "invalid_attempts": 0
+      "invalid_attempts": 1
     },
     {
       "skill": "evaluation-replay-validation",
