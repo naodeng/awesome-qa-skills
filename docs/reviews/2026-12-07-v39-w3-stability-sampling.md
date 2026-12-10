@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3 双语目标，合计 26 个 targets / 84 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。`evaluation-replay-validation` EN Round 1 首次沙箱内 Codex 初始化失败，3 个 case 均为 ERROR；相同输入的获批重跑通过 3/3，原 ERROR 保留且不计语义结果。另有 236 targets / 722 cases 仍待两轮重复。`ERROR` 本身不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3、`llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4、`llm-output-stability-evaluation` v1.0.7、`rag-chunking-quality-evaluation` v1.0.2、`rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 双语目标，合计 38 个 targets / 120 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。`evaluation-replay-validation` EN Round 1 首次沙箱内 Codex 初始化失败，3 个 case 均为 ERROR；相同输入的获批重跑通过 3/3，原 ERROR 保留且不计语义结果。另有 224 targets / 686 cases 仍待两轮重复。`ERROR` 本身不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / IN PROGRESS**；当前样本不足以计算全量稳定率或 flake 率。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-10，26 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；`evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据；`evaluation-replay-validation` EN Round 1 的沙箱初始化 ERROR 由同输入整套重跑恢复，原错误保留。其余 236 targets / 722 cases 仍需低并发续跑。
+- 截至 2026-12-10，38 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；`evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据；`evaluation-replay-validation` EN Round 1 的沙箱初始化 ERROR 由同输入整套重跑恢复，原错误保留。其余 224 targets / 686 cases 仍需低并发续跑。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -303,3 +303,16 @@ W1 readiness 中的 EN/ZH 包哈希与当前 Skill 包一致：EN `dd1c77769af14
 | W3 round 2 ZH | 3/3 PASS | `90caabe7a2c605544185fbd3f559cc593168bc2e4ed47e6af7226066ab7d21de` | `4fc90aca7c73736d59e7193fe2d2de06b63e253b7348d36e46963b2c93154149` | `skill-up-rag-embedding-quality-evaluation-23d375726f194356a6a825fa2a23f339` | `3a28d017e6f2a7aa9f0f53f4f901e47bd7a58545ccac0422beb8fed0534ca358` |
 
 Manifests and reports are under `.skill-up-workspaces/v39-w3-rag-embedding-quality-evaluation-v101-final-r1-20261210/` and `.skill-up-workspaces/v39-w3-rag-embedding-quality-evaluation-v101-final-r2-20261210/`. Each EN/ZH case now has two current-hash PASS outcomes. W3 now has 36/262 targets / 114/806 cases complete; 226 targets / 692 cases still need two repeats. The next target in execution order is `rag-reranking-evaluation`. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+
+### `rag-reranking-evaluation` v1.0.1 当前哈希重复
+
+W1 readiness 中的 EN/ZH 包哈希与当前 Skill 包一致：EN `f8c5f310c1e6138c1e19b77408ab8eb1e638271fcd2fed914ae10efb250e05af`，ZH `f20761b3f7c04737940a68888245778cd80f8a1486f6df9bf00bb84808050235`。四次 W3 完整套件均 3/3 PASS；每种语言的 Round 1 与 Round 2 使用相同 commit、包 SHA 与输入指纹，运行前后指纹相同，raw report SHA-256 均与文件匹配。提交为 `69eff76f33f9409cdc943a2598d2bb723255bd94`；Codex CLI 0.171.0 / skill-up 0.15.0，模型名未暴露。四次用时分别为 EN R1 6.85 分钟、ZH R1 5.71 分钟、EN R2 5.77 分钟、ZH R2 7.00 分钟，无 case deadline 或 ERROR。Codex 配置、插件 metadata 与凭证存储提示均为非致命；`dirty_path_count=1` 是运行时已有的 `.gitignore` 修改。
+
+| Run | Status | Package SHA-256 | Input fingerprint | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W3 round 1 EN | 3/3 PASS | `f8c5f310c1e6138c1e19b77408ab8eb1e638271fcd2fed914ae10efb250e05af` | `0e8486907c4b52533632e060eda77a448a70567e024dd9bb77c8836ef80f034d` | `skill-up-rag-reranking-evaluation-99828e2f00d34052b82e03707086e3de` | `08b19a3f33346730da6a5ef4205eaa2fd40cdca9d6d8203fffc8466ea4ede835` |
+| W3 round 1 ZH | 3/3 PASS | `f20761b3f7c04737940a68888245778cd80f8a1486f6df9bf00bb84808050235` | `d7f661d64492d6f8791e1caef9bd9fa19ac81fc1fb8a4b7cc5c0c2bd99ca2f00` | `skill-up-rag-reranking-evaluation-9e79b83f23374a5eb05a0e3c8a56efcd` | `66d7d29c4defd898571ebba4025755db013c3be2f419de793e9b77ce53ba36ac` |
+| W3 round 2 EN | 3/3 PASS | `f8c5f310c1e6138c1e19b77408ab8eb1e638271fcd2fed914ae10efb250e05af` | `0e8486907c4b52533632e060eda77a448a70567e024dd9bb77c8836ef80f034d` | `skill-up-rag-reranking-evaluation-d6be892abf73441aadbfc5b08215d34e` | `976f5765e91074e240958c2edd96cc8d6771f92836640f108cc08c8b486215f7` |
+| W3 round 2 ZH | 3/3 PASS | `f20761b3f7c04737940a68888245778cd80f8a1486f6df9bf00bb84808050235` | `d7f661d64492d6f8791e1caef9bd9fa19ac81fc1fb8a4b7cc5c0c2bd99ca2f00` | `skill-up-rag-reranking-evaluation-80c9edcfe5c842b9ac368b2ba909d75e` | `a172530d8c4caf353306b1436577e89ee847dff54f66117c16e34c9250dcd4f5` |
+
+Manifests and reports are under `.skill-up-workspaces/v39-w3-rag-reranking-evaluation-v101-final-r1-20261210/` and `.skill-up-workspaces/v39-w3-rag-reranking-evaluation-v101-final-r2-20261210/`. Each EN/ZH case now has two current-hash PASS outcomes. W3 now has 38/262 targets / 120/806 cases complete; 224 targets / 686 cases still need two repeats. The next target in execution order is `rag-knowledge-freshness-testing`. Independent judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
