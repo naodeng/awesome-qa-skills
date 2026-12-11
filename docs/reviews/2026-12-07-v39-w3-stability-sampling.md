@@ -793,3 +793,17 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 3/3 PASS | `cf6bb4343cf18bfa9e653ab9cf700a856a8caa385edee35db15949e378451ec2` | `555c9c31e8f999070f48da2f730a7fd840ebd3f17fe190b9ad29b7e0d7026757` | `3bef3ae049aa63605a8c0d6b8633d764152d7db32d750616f604b0afb10efdde` | `skill-up-ai-test-generation-strategy-d19d045f8e1e4e518c205bc8e552b5ed` | `.skill-up-workspaces/v39-w3-lite-ai-test-generation-strategy-20261211/zh/run-manifest.json` |
 
 此次新增 2 个全 PASS 目标 / 6 个 PASS case 的一次观测。W3-Lite 完整运行观测现为 108/262 targets、356/806 cases；全 PASS 覆盖为 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，58 targets / 200 cases已有一轮观测，154 targets / 450 cases暂无观测。下一 P0 候选为 `test-generation-context-engineering`（QA-002）；EN/ZH 当前哈希与 W1 readiness 一致、各有 3 个 case，执行前复核是否已有 Codex W3 证据。
+
+
+## W3-Lite Run 29: test-generation-context-engineering（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致。此前同包 Codex W3 Round 1 的 EN/ZH 三个 case 均为 ERROR，不计 PASS 或有效稳定性结果；本轮保留旧错误，另对每种语言完整 3-case Eval 各运行一轮，使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 4`。EN/ZH 均为 2 PASS / 1 FAIL / 0 ERROR，语义失败为 `edge-incomplete-input`，未重跑。EN 用时 149.7 秒，ZH 用时 148.2 秒。ZH Codex 日志出现一次 system skills 目录非空安装错误，但全部 case 均得到 PASS/FAIL 终态，run manifest 没有 ERROR。
+
+Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `48d2c3f55b270a55eb60ee362fd428ef9133e05d`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `1654b6608a69cd0a5beeaf145801fae6d8e7abbdd2ac7d7a87c44bf6a4238099` | `bb2bb0c54435a7ac690fe3b71ea778e6189e7cdfc7b05ce2ed81f0c0ec32c1f0` | `3072cda4802c752f75e4b316f4b6a9cdf1484d62feb270d34744ae3efcfdac5e` | `skill-up-test-generation-context-engineering-efa717fbc3b1435abe61168bf245f280` | `.skill-up-workspaces/v39-w3-lite-test-generation-context-engineering-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `b4e7fd80bd5277147d259a0ed7da03c50e5dbf7255e1540bf7c88c67829f9d5d` | `765d3b2f0f8e28b88579f375372b5b3badb69e5e4933f979a60e46c2a69f42db` | `7637ec7481fa83b31eb22f68c9ef9c66b49fecebdc40a87406400920723561aa` | `skill-up-test-generation-context-engineering-e712596bf3fd4eab93e8720c5f78bb3f` | `.skill-up-workspaces/v39-w3-lite-test-generation-context-engineering-20261211/zh/run-manifest.json` |
+
+此次新增 2 个目标 / 6 个 case 的一次观测，其中 4 PASS、2 FAIL。W3-Lite 完整运行观测现为 112/262 targets、368/806 cases；全 PASS 覆盖保持 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，62 targets / 212 cases已有一轮观测，150 targets / 438 cases暂无观测。下一 P0 候选为 `test-oracle-validation`（QA-015）；EN/ZH 当前包哈希与 W1 readiness 一致、各有 3 个 case，之前同包 W3 Round 1 为 3 ERROR，执行前继续核对相关证据。

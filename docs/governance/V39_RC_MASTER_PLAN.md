@@ -224,3 +224,8 @@ testability-analysis 是 P0，但 W1 readiness 没有中英文基线条目，本
 ### W3-Lite Run 28 更新（2026-12-11）
 
 ai-test-generation-strategy EN/ZH 当前包哈希与 W1 readiness 一致；两侧 W1 完整 3-case Eval 均为 3/3 PASS。本轮各单轮一次，使用 `--parallelism 4`，EN/ZH 均 3/3 PASS、0 ERROR；同语言三个 case 同时启动。观测覆盖为 108/262 targets、356/806 cases；全 PASS 覆盖为 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，58 targets / 200 cases已有一轮观测，154 targets / 450 cases暂无观测。下一 P0 候选 QA-002 `test-generation-context-engineering`；W1 当前哈希匹配、双语各 3 个 case，执行前核对 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 29 更新（2026-12-11）
+
+test-generation-context-engineering EN/ZH 当前包哈希与 W1 readiness 一致；此前同包 Codex W3 Round 1 两侧各 3 个 case 均 ERROR，不计 PASS。本轮完整 3-case Eval 各单轮，使用 `--parallelism 4`，EN/ZH 均为 2 PASS / 1 FAIL / 0 ERROR；`edge-incomplete-input` 语义 FAIL 未重跑。ZH 日志出现一次 system skills 目录非空安装错误，但 manifest 无 ERROR。观测覆盖为 112/262 targets、368/806 cases；全 PASS 覆盖保持 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，62 targets / 212 cases已有一轮观测，150 targets / 438 cases暂无观测。下一 P0 候选 QA-015 `test-oracle-validation`；W1 当前哈希匹配、双语各 3 个 case，之前同包 W3 Round 1 有 3 ERROR，执行前核对证据。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
