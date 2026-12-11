@@ -172,7 +172,7 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 - P0、已有明确高影响风险的目标，以及 Skill 包哈希与 W1 基线不一致的目标，执行该语言完整 Eval 一轮。包哈希变化时，先为当前包补齐 W1 全套基线，再跑 W3 一轮。
 - 其他稳定 P1/P2 目标每个语言目标选一个代表 case：优先选择安全、权限、发布、风险边界或信息不足场景；没有合适边界场景时选基本成功路径。选择的 case ID 与理由写入 W3 报告。
 - FAIL 保留为语义失败；ERROR、timeout、BLOCKED 不计通过或有效样本，不自动重试。若之后需要恢复，只能作为单独标识的新一轮执行，保留原始结果，不覆盖历史证据。
-- 同时运行的 Codex case 上限先设为 2；出现 429 或运行 ERROR 时退回串行。W1、W3 包哈希、commit、前后指纹、run ID 和 raw report SHA 均记录。
+- 同一语言 Eval 内的 Codex case 并发默认设为 2；EN 与 ZH 两套 Eval 仍串行，避免共享本地 Codex/Skill 安装状态。出现 429 或运行 ERROR 时退回串行。已有不同目标的 p2/p4 耗时不是同目标对照，暂不据此宣称具体提速比例；p4 曾出现 system skills 目录安装竞争告警，因此先以 p2 作为效率与稳定性的折中。W1、W3 包哈希、commit、前后指纹、run ID 和 raw report SHA 均记录。
 - 分开维护 W3-Lite 抽样覆盖和严格双轮稳定性。W3-Lite 样本 PASS 不计入严格双轮总数，不代表未抽样 case 通过，也不代替 judge 校准或九维评分。
 
 当前起点：50/262 targets、164/806 cases 至少有一轮 W3 观测；严格双轮完成 48/262 targets、156/806 cases。212 targets / 642 cases 暂无 W3 观测。下一目标 ai-test-failure-triage 在候选优先级中为 P0，EN/ZH 各完整运行 3 个 case 一轮；两个语言包哈希均与 W1 readiness 一致。
@@ -351,3 +351,12 @@ QA-031 `self-healing-test-review` 当前 EN/ZH 包哈希与 W1 readiness 一致�
 ### W3-Lite Run 35 更新（2026-12-11）
 
 QA-038 `agent-trajectory-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致；完整 3-case Eval 各单轮，使用 `--parallelism 2`。双语均为 2 PASS / 1 语义 FAIL、0 ERROR，失败 case 均为 `basic-success`：英文缺少 `TRUSTWORTHY` 和 `evidence`，中文缺少 `TRUSTWORTHY`；保留结果、未重跑。观测覆盖为 124/262 targets、408/806 cases；全 PASS 为 81/262 targets、259/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，74 targets / 250 cases已有一轮观测、140 targets / 400 cases暂无观测。下一目标从剩余 P0 队列按优先级选择，并核对 W1 readiness 与 Codex W3 证据。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+### 并发策略更新（2026-12-11）
+
+skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已用于多个 3–4 case W3-Lite 套件。当前证据支持将 p2 作为默认配置，但不同目标的 case 耗时不具备同目标、同包的串行/并发对照，不能据此量化节省比例。暂不提高至 p4：早前 p4 运行出现过一次共享 system skills 目录安装竞争告警。EN 与 ZH 保持串行；如出现 429 或运行 ERROR，后续运行降为串行。
+
+
+### W3-Lite Run 36 更新（2026-12-11）
+
+QA-039 `agent-planning-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 4-case Eval 各单轮，使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`；两侧均为 3 PASS / 1 语义 FAIL / 0 ERROR。EN `basic-success` 缺少 `goal` 和 `Verification`，ZH `edge-incomplete-input` 缺少 `INCONCLUSIVE`；失败均保留、未重跑。EN 用时 202.3 秒，ZH 178.9 秒。Raw report SHA 已重算，前后输入指纹匹配。至少一轮覆盖升至 126/262 targets、416/806 cases；全 PASS 仍为 81/262 targets、259/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，76 targets / 258 cases已有一轮观测，138 targets / 392 cases暂无观测。下一 P0 目标 QA-042 `agent-side-effect-verification`；此前 W3 记录是全 ERROR，执行前复核当前包哈希与 W1 readiness。详情见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
