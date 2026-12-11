@@ -306,3 +306,8 @@ requirement-gap-analysis 是 P0，但 W1 readiness 没有中英文基线记录�
 ### W3-Lite Run 26 更新（2026-12-11）
 
 acceptance-criteria-review 是 P0，但 W1 readiness 没有中英文基线条目，本轮记录当前包哈希、不声称与 W1 匹配。EN/ZH 完整 4-case Eval 各单轮，使用 `--parallelism 2`，分别为 1 PASS / 2 FAIL / 1 ERROR 和 2 PASS / 1 FAIL / 1 ERROR；EN `basic-success`、ZH `edge-risk-priority` 超过 180 秒 deadline，ERROR 保留且未重跑；语义 FAIL 未重跑。观测覆盖为 104/262 targets、334/806 cases；全 PASS 覆盖为 75/262、239/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，54 targets / 178 cases有一轮，158 targets / 472 cases暂无观测。下一 P0 为 testability-analysis；W1 readiness 无中英文基线条目，执行前记录当前包哈希并核对 Codex W3 证据。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 27 更新（2026-12-11）
+
+testability-analysis 是 P0，但 W1 readiness 没有中英文基线条目，本轮只记录当前包哈希。EN/ZH 完整 8-case Eval 各单轮，使用 `--parallelism 2`，分别为 3 PASS / 3 FAIL / 2 ERROR 和 3 PASS / 2 FAIL / 3 ERROR；5 个 ERROR 来自 judge JSON 校验/修正失败，ZH `review-existing-seam-control` 同时超过 180 秒 deadline。语义 FAIL 未重跑。Raw report SHA 已核对；本轮直接使用 skill-up CLI，manifest 与输入指纹事后重建，未由启动时证据包装器捕获。观测覆盖为 106/262 targets、350/806 cases；全 PASS 覆盖为 75/262、239/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，56 targets / 194 cases有一轮，156 targets / 456 cases暂无观测。下一 P0 从剩余队列按优先级选取，执行前核对 W1 readiness 与 Codex W3 证据。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
