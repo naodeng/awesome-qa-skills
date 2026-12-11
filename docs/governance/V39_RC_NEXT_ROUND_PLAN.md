@@ -206,3 +206,8 @@ ai-guardrail-evaluation EN/ZH 当前哈希完整套件各一轮，使用 `--para
 ### W3-Lite Run 6 更新（2026-12-11）
 
 ai-production-monitoring-design EN/ZH 当前哈希完整套件各一轮，使用 `--parallelism 2`：两边各 1/3 PASS、2 FAIL、0 ERROR，语义 FAIL 未重跑。观测覆盖现为 62/262 targets、200/806 cases；全 PASS 覆盖仍为 55/262、179/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，14 targets / 44 cases有一轮，200 targets / 606 cases暂无观测。下一 P0 为 ai-quality-drift-detection；开跑前核对 W1 包哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 7 更新（2026-12-11）
+
+ai-quality-drift-detection EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR；均使用 `--parallelism 2`。观测覆盖达到 64/262 targets、206/806 cases；全 PASS 覆盖 57/262、185/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，16 targets / 50 cases有一轮，198 targets / 600 cases暂无观测。下一 P0 为 ai-production-trace-analysis；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

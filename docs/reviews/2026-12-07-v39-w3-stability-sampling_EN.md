@@ -527,3 +527,15 @@ The current EN/ZH package hashes for this P0 target match W1 readiness. Each ful
 | ZH | 1 PASS / 2 FAIL / 0 ERROR | basic-success FAIL; edge-incomplete-input PASS; edge-scope-boundary FAIL | `b65d1c969e873fb6728169eb69960031fc1b49945983299cf53e83ad6dd3479b` | `e5607d5460560b955974d2a1f5b0677622ebedbdcb4c433f04d2771a05216028` | `04f30ef233c0a6b83352a720cd072cceb5d1238c26a65b32d31316d1c633593d` | `skill-up-ai-production-monitoring-design-593ee7ef7450445eb14a42cd4b0cc3d5` | `.skill-up-workspaces/v39-w3-lite-ai-production-monitoring-design-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 6 cases, with 2 PASS and 4 FAIL. Completed W3-Lite observations now cover 62/262 targets and 200/806 cases; all-PASS coverage remains 55/262 targets and 179/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 14 targets / 44 cases have one observation and 200 targets / 606 cases have none. Next P0 target: `ai-quality-drift-detection`; recheck its EN/ZH W1 hashes and Codex W3 evidence before execution.
+
+
+## W3-Lite Run 7: ai-quality-drift-detection (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness. Each full three-case Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 2`. Both languages passed 3/3 with 0 ERROR. EN took 96.8 seconds and ZH 145.6 seconds; passing semantic results were not rerun. Raw report SHA values match the files, before/after fingerprints match, and both runs used commit `5f591783c56c44ff756fe8c1afbaac9265a58293`; `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `4900e7b551fedd7bc174697e6cc58acbb2a06c975a1930eb807711607c6df752` | `e1b2f4fc887e990fb986e77e6cf39c5e6722c52c6d9425e47d03a59e103d1c0d` | `e942bfb8e9b3d93470bdf760bf49526774868ab6d6f2070f8da37c2577af8b92` | `skill-up-ai-quality-drift-detection-a9f1955c757e4710806562075bd2dc78` | `.skill-up-workspaces/v39-w3-lite-ai-quality-drift-detection-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `dbbe96855185a003f43e54f2e21d65ad824fabffd14f99d07224690344bb7bab` | `d2dde273a74b5f6f03da87c65f5ad183120565248286645c1b850ed1bc8e0d00` | `7ebce14e156eba2a7d9ed5e299601be766169aa75f7ee7a5e159eccce51fd765` | `skill-up-ai-quality-drift-detection-c430f0f85746464bba496a93e5472014` | `.skill-up-workspaces/v39-w3-lite-ai-quality-drift-detection-20261211/zh/run-manifest.json` |
+
+This adds 2 all-PASS targets / 6 PASS cases. Completed W3-Lite observations now cover 64/262 targets and 206/806 cases; all-PASS coverage is 57/262 targets and 185/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 16 targets / 50 cases have one observation and 198 targets / 600 cases have none. Next P0 target: `ai-production-trace-analysis`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.
