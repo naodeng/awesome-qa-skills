@@ -707,3 +707,15 @@ The current EN/ZH package hashes for this P0 target match W1 readiness. Each ful
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `6681c246d9ac87010b242b112ff7ccc210806c2483f6a09cc3a3d6cd9c46dfc6` | `7c66d43092fe67976c3ad1bf8bd1cb739ecbfe2dddc78f9f5a468542a6bc8e87` | `3b836e0131d4fe17c60a226a440232046cb24ec431cf3e0e6998fb51c1260525` | `skill-up-contract-drift-analysis-9d82936e8b2545179f2c7b42ef3abcaf` | `.skill-up-workspaces/v39-w3-lite-contract-drift-analysis-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 6 cases, with 5 PASS and 1 FAIL. Completed W3-Lite observations now cover 94/262 targets and 290/806 cases; all-PASS coverage is 73/262 targets and 233/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 44 targets / 134 cases have one observation and 168 targets / 516 cases have none. Next P0 target: `ai-generated-code-verification`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.
+
+
+## W3-Lite Run 22: ai-generated-code-verification (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness. Each full three-case Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 2`. Both EN and ZH passed 3/3 with 0 ERROR. EN took 217.3 seconds and ZH 182.4 seconds. Raw report SHA values match the files, before/after fingerprints match, and both runs used commit `7237cc773aca566dae424bb9b73a84e4a20f6051`; `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `5d860c0da137412a4a91186bb3df66e71bc0071a51e677d6b6a29b66b488dc2e` | `3e14d2838bcd640a82660bf2ebad4816491924ed9ae04321619d61ecb5d85f65` | `7527833d63f22e15d01787184ba386b22f9bec019ccdc86d3dcc775d57183c3d` | `skill-up-ai-generated-code-verification-9a6d581632cb486c9ceedf4bebb36c15` | `.skill-up-workspaces/v39-w3-lite-ai-generated-code-verification-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `f6b7c9254c3fe2eaf59bd929cd9168c9126cad8ccfd878a6471f485325b4ba04` | `027bcae59a443909009d4fbfee8bb554921c7e6c3260a3e5b2e44c7a1e606328` | `dc67443cfa89a7ebf9e34bf9adf5b827ed9dd7f57c90f06164a33f6bbce89706` | `skill-up-ai-generated-code-verification-811479c340ca41459c654eddf9235026` | `.skill-up-workspaces/v39-w3-lite-ai-generated-code-verification-20261211/zh/run-manifest.json` |
+
+This adds 2 all-PASS targets / 6 PASS cases. Completed W3-Lite observations now cover 96/262 targets and 296/806 cases; all-PASS coverage is 75/262 targets and 239/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 46 targets / 140 cases have one observation and 166 targets / 510 cases have none. Next P0 target: `requirements-analysis`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.

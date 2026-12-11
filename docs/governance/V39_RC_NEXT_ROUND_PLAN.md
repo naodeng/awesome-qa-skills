@@ -281,3 +281,8 @@ quality-evidence-integrity-review EN/ZH 当前哈希完整套件各单轮：EN 1
 ### W3-Lite Run 21 更新（2026-12-11）
 
 contract-drift-analysis EN/ZH 当前哈希完整套件各单轮：EN 3/3 PASS，ZH 2/3 PASS、`edge-scope-boundary` 1 FAIL，均 0 ERROR，使用 `--parallelism 2`；语义失败未重跑。观测覆盖为 94/262 targets、290/806 cases；全 PASS 覆盖为 73/262、233/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，44 targets / 134 cases有一轮，168 targets / 516 cases暂无观测。下一 P0 为 ai-generated-code-verification；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 22 更新（2026-12-11）
+
+ai-generated-code-verification EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR，使用 `--parallelism 2`。观测覆盖为 96/262 targets、296/806 cases；全 PASS 覆盖为 75/262、239/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，46 targets / 140 cases有一轮，166 targets / 510 cases暂无观测。下一 P0 为 requirements-analysis；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
