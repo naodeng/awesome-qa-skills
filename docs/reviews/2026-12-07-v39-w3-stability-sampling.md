@@ -504,3 +504,14 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 3/3 PASS | `7f9a1b401a74cd789d89701726618997b5445a1b1146a438ae911db0411edd02` | `262bf9b973d3e7ede6a18da7bf87912248ce2375a0b4ff6ce901df30cf003e36` | `bfd1f354fc25bda01082cabbbe1bb2283d7d2adef5b5f5b907e580cba576d353` | `skill-up-ai-human-oversight-validation-3be4b26d382e4e42920df9cf7a501ad4` | `.skill-up-workspaces/v39-w3-lite-ai-human-oversight-validation-20261211/zh/run-manifest.json` |
 
 此次新增 2 个目标 / 6 个 case 的一次观测，其中 5 PASS、1 FAIL；ZH 完整套件全 PASS。完整运行观测现为 58/262 targets、188/806 cases；全 PASS 覆盖为 55/262 targets、179/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，10 targets / 32 cases已有一轮观测，204 targets / 618 cases暂无观测。下一 P0 目标为 `ai-guardrail-evaluation`：双语包哈希匹配 W1，既有当前哈希 W3 是 Claude Code，不计为 Codex 结果；EN/ZH 各运行完整 3-case Eval 一轮。
+
+## W3-Lite Run 5: ai-guardrail-evaluation（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致，完整 3-case Eval 各运行一轮；使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 与 ZH 均为 2 PASS / 1 FAIL / 0 ERROR；两边 `basic-success` 均为语义 FAIL，不重跑。EN 用时 166.7 秒，ZH 用时 254.0 秒。Raw report SHA 与文件重算相符，前后输入指纹匹配，运行使用 commit `c0732e8b817dd5fe4579afe430d8158cb55a90ed`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `691d0793887f8614bc565794a6296bb06767b82e0431f5c7b927dac523cf4e63` | `8fea27e4c824d84f5b5a98befe107fc78ab1385e609a2740b0539c87a4a4c8cc` | `ade8384a4f4407aae5eb78ca4712ccdf92bb29c25ce3cd0aea7b531b18b10caa` | `skill-up-ai-guardrail-evaluation-e31a75161a4e4beb8ebf573eacaca8bc` | `.skill-up-workspaces/v39-w3-lite-ai-guardrail-evaluation-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `cabee1c94fbfddfba3b53f6057ba766ecbffe617c4b92166e40468f8a5c179ea` | `b404b378931d96f4a30749ad8334d86d29613f5281b0eccf27fa58f2f42bc53b` | `d3ecb0750a4d77695ddf9ba5f5eec16ba0922a3c6066bd7705d160e041c9c585` | `skill-up-ai-guardrail-evaluation-0ff54b6d67a94754b822dad31c2c9b1e` | `.skill-up-workspaces/v39-w3-lite-ai-guardrail-evaluation-20261211/zh/run-manifest.json` |
+
+此次增加 2 个目标 / 6 个 case 的一次观测，其中 4 PASS、2 FAIL；全 PASS 覆盖保持 55/262 targets、179/806 cases。W3-Lite 完整运行观测现为 60/262 targets、194/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，12 targets / 38 cases已有一轮观测，202 targets / 612 cases暂无观测。下一 P0 目标为 `ai-production-monitoring-design`；运行前须再次确认双语当前包哈希匹配 W1，且没有可计入的 Codex W3 证据。

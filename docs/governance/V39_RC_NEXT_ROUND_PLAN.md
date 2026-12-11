@@ -197,3 +197,7 @@ agent-untrusted-context-testing EN/ZH 当前哈希完整套件各单轮 3/3 PASS
 ### W3-Lite Run 4 更新（2026-12-11）
 
 ai-human-oversight-validation EN/ZH 当前哈希完整套件各一轮：EN 2/3 PASS、1 FAIL，ZH 3/3 PASS，均 0 ERROR；未重跑。完整运行观测为 58/262 targets、188/806 cases；全 PASS 覆盖为 55/262、179/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，10 targets / 32 cases已有一轮，204 targets / 618 cases暂无观测。下一 P0 是 ai-guardrail-evaluation；双语包哈希匹配 W1，已有 Claude Code W3 不计 Codex 结果，EN/ZH 各完整运行 3-case 一轮。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+### W3-Lite Run 5 更新（2026-12-11）
+
+ai-guardrail-evaluation EN/ZH 当前哈希完整套件各一轮，使用 `--parallelism 2`：两边均为 2/3 PASS、1 FAIL、0 ERROR，`basic-success` 均语义失败且未重跑。W3-Lite 观测达到 60/262 targets、194/806 cases；全 PASS 覆盖仍为 55/262、179/806；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，12 targets / 38 cases有一轮，202 targets / 612 cases暂无观测。下一 P0 为 ai-production-monitoring-design；执行前复核 W1 哈希和 Codex W3 记录。证据见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
