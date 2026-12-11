@@ -423,3 +423,36 @@ v1.0.2 的前置诊断不计入当前包结果：EN 的 benchmark 对照运行�
 All four runs used commit 0c4817b8c23eb6758601e0972d6f0795bccc2492, skill-up 0.15.0, and Codex CLI 0.171.0; the runner did not expose a model name. Manifests and reports are under .skill-up-workspaces/v39-w1-test-evidence-integrity-review-v103-final-20261210/{en,zh}/ and .skill-up-workspaces/v39-w3-test-evidence-integrity-review-v103-r1-20261210/{en,zh}/. W1 machine-readable entries are in ../governance/data/v39-eval-readiness.json.
 
 The strict two-round W3 stability count remains 48/262 targets and 156/806 cases; 214 targets / 650 cases remain incomplete under the strict two-round requirement. Of these, test-evidence-integrity-review has one current-hash round and needs one more; 212 targets / 642 cases have no W3 observation. For at-least-one-round W3 coverage, this target adds 2 targets / 8 cases, reaching 50/262 targets and 164/806 cases; 212 targets / 642 cases still have no W3 observation. Next in the user-requested single-round sequence is ai-test-failure-triage. Human judge calibration and nine-dimension scoring remain open; quality_score=NOT_SCORED.
+## W3-Lite 单轮抽样方案（2026-12-11）
+
+**已获用户批准；执行中。** 本节记录轻量抽样，严格双轮状态与历史记录保持独立。
+
+### 规则
+
+- 单位是语言级 Skill target；每个被选中的 case 只运行一轮，不自动重跑 PASS。
+- P0、明确高影响风险或 W1 后包哈希变化的 target 跑当前语言完整 Eval 一轮；包哈希变化时先补当前包 W1 全套基线。
+- 其他包哈希与 W1 相同的稳定 P1/P2 target，每个 target 抽一个代表 case。优先选安全、权限、发布、风险边界或信息不足场景，否则选 basic-success。报告记录选择理由。
+- FAIL、ERROR、timeout、BLOCKED 保留各自状态；ERROR 类结果不算 PASS 或有效样本，不做自动重试。后续恢复必须另记为一次新的单轮 run，保留原始结果。
+- 所有 run 记录 package SHA、commit、输入前后指纹、run ID 和 raw report SHA。W3-Lite 覆盖不加入严格双轮统计，不代表未抽样 case 已通过，也不完成 judge 校准或九维评分。
+
+### 获批时的起点与下一目标
+
+- W1：262/262 targets、806/806 cases PASS。
+- W3 至少一轮：50/262 targets、164/806 cases；其中严格双轮完成 48/262 targets、156/806 cases。
+- 212 targets / 642 cases 暂无 W3 观测；test-evidence-integrity-review 的 2 个语言 target / 8 个 case 已有一轮，若未来恢复严格双轮则各需第二轮。
+- 下一目标 ai-test-failure-triage 是 P0；EN/ZH 两包哈希匹配 W1，每种语言的完整 3-case Eval 各运行一轮。
+
+本方案的运行证据追加在本节之后；不重写旧轮次、ERROR 或严格双轮历史。
+## W3-Lite Run 1: ai-test-failure-triage（2026-12-11）
+
+该目标在候选台账中为 P0，按规则运行 EN/ZH 完整 3-case Eval 各一轮；两次有效运行均使用 Codex、skill-up 0.15.0、Codex CLI 0.171.0 和 `--parallelism 2`，没有执行第二轮 iteration。两个当前包哈希均匹配 W1 readiness。有效运行用时 EN 90.5 秒、ZH 128.5 秒。
+
+EN 首次沙箱内运行在约 2 秒内因 Codex state 数据库 / app-server 操作被拒而产生 3/3 ERROR，不是语义结果；保留原始尝试和报告。随后单独命名的沙箱外恢复运行与首次尝试具有相同 package SHA 和输入指纹，3/3 PASS。ZH 沙箱外运行 3/3 PASS。有效运行前后输入指纹相同，raw report SHA 均与文件重算值匹配。各 manifest 的 `dirty_path_count=7`，当时仅有治理文档更新与既有 `.gitignore` 工作区改动；两语言 Skill 包未修改，package SHA 与 W1 一致。
+
+| Attempt | State | Package SHA-256 | Input fingerprint (before = after) | Run ID | Raw report SHA-256 | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN sandboxed initial | 3/3 ERROR | 724cf00e857b674ce6d8da3584ada59947db605b96750093f7a5845e6fba9466 | 83337576072816df5b09bdf7feb0333140758b15b04d4b5332cc6b24216401b5 | skill-up-ai-test-failure-triage-89800eb7184f41688828531da1912bf7 | 08011d7ebda40e28a8c728aa87657a0ff6497a25a362d09f90b93d725aa110b0 | `.skill-up-workspaces/v39-w3-lite-20261211/ai-test-failure-triage/runs/20261211T030604Z-74230-3147/run-manifest.json` |
+| EN out-of-sandbox recovery | 3/3 PASS | 724cf00e857b674ce6d8da3584ada59947db605b96750093f7a5845e6fba9466 | 83337576072816df5b09bdf7feb0333140758b15b04d4b5332cc6b24216401b5 | skill-up-ai-test-failure-triage-9acbb9a3c9ad47c69c47e5ca27e1bfe0 | edb055b78b94104aa6d4d54337bf11a7c1da08d8bd58cb9540eb602089727d26 | `.skill-up-workspaces/v39-w3-lite-20261211-recovery-en/ai-test-failure-triage/runs/20261211T030702Z-74515-11518/run-manifest.json` |
+| ZH out-of-sandbox | 3/3 PASS | f65d40a1c3c75effde07916cdb8da2e3b709588f236f5a9dc17f8fdfd4112c26 | 86bcdda218851c481a8615a81a14b8e69196b1915be3779d23a497db562333db | skill-up-ai-test-failure-triage-7f7d3123e5a84599b9105416b63307e4 | adf2dbdaa6117a790cbadd0e42247d25b01187c4a1de7b1e54f09e0ce74335a3 | `.skill-up-workspaces/v39-w3-lite-20261211/zh/ai-test-failure-triage/runs/20261211T030904Z-75569-21495/run-manifest.json` |
+
+本轮后，至少一轮 W3 覆盖为 52/262 targets、170/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成的 214 targets / 650 cases 中，4 targets / 14 cases各有一轮，210 targets / 636 cases尚无观测。下一 P0 目标为 agent-excessive-agency-testing，EN/ZH 各运行完整 3-case Eval 一轮。

@@ -166,3 +166,18 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 - 2026-12-10 追加更新：`test-effectiveness-analysis` v1.1.13 EN/ZH W1 readiness 当前包哈希匹配，基线各 5/5 PASS。W3 每个 case 均取得两次当前哈希 PASS；R1 EN 首次全套遇 Codex workspace routing discovery timeout（1 PASS / 4 ERROR），连接检查及四个失败用例的定向重跑通过，原始 ERROR 保留且不计语义结果。R1 ZH 与 R2 EN/ZH 全套均 5/5 PASS；报告 SHA、包哈希和前后指纹均已核验。W3 现为 48/262 targets、156/806 cases；剩余 214 targets / 650 cases。下一目标 `test-evidence-integrity-review`。人工 judge 校准和九维评分仍待完成。完整证据见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 
 - 2026-12-10 加速执行更新：按用户要求，W3 后续每个 case 只跑一轮。test-evidence-integrity-review v1.0.3 的 W1 EN/ZH 与 W3 单轮 EN/ZH 完整套件均 4/4 PASS；当前包哈希、raw report SHA、run ID、commit 和前后输入指纹均记录并核对。当前目标新增 2/262 targets、8/806 cases 的单轮覆盖；at-least-one-round 统计为 50/262 targets、164/806 cases。严格双轮稳定性仍为 48/262 targets、156/806 cases，214 targets / 650 cases 未完成双轮。下一单轮目标：ai-test-failure-triage。人工 judge 校准和九维评分仍待完成。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md) 和 [W1 readiness](data/v39-eval-readiness.json)。
+## W3-Lite 执行规则（2026-12-11，用户批准）
+
+- 目标单位为一个 Skill 的一种语言；每次选定的 case 只运行一轮，不使用多轮 iteration，不对 PASS 自动重跑。
+- P0、已有明确高影响风险的目标，以及 Skill 包哈希与 W1 基线不一致的目标，执行该语言完整 Eval 一轮。包哈希变化时，先为当前包补齐 W1 全套基线，再跑 W3 一轮。
+- 其他稳定 P1/P2 目标每个语言目标选一个代表 case：优先选择安全、权限、发布、风险边界或信息不足场景；没有合适边界场景时选基本成功路径。选择的 case ID 与理由写入 W3 报告。
+- FAIL 保留为语义失败；ERROR、timeout、BLOCKED 不计通过或有效样本，不自动重试。若之后需要恢复，只能作为单独标识的新一轮执行，保留原始结果，不覆盖历史证据。
+- 同时运行的 Codex case 上限先设为 2；出现 429 或运行 ERROR 时退回串行。W1、W3 包哈希、commit、前后指纹、run ID 和 raw report SHA 均记录。
+- 分开维护 W3-Lite 抽样覆盖和严格双轮稳定性。W3-Lite 样本 PASS 不计入严格双轮总数，不代表未抽样 case 通过，也不代替 judge 校准或九维评分。
+
+当前起点：50/262 targets、164/806 cases 至少有一轮 W3 观测；严格双轮完成 48/262 targets、156/806 cases。212 targets / 642 cases 暂无 W3 观测。下一目标 ai-test-failure-triage 在候选优先级中为 P0，EN/ZH 各完整运行 3 个 case 一轮；两个语言包哈希均与 W1 readiness 一致。
+### W3-Lite 进度更新（2026-12-11）
+
+ai-test-failure-triage（P0）EN/ZH 当前包哈希均与 W1 readiness 一致。两种语言各完整运行 3 个 case 一轮，`--parallelism 2`，均为 3/3 PASS。EN 首次沙箱内运行的 3 个 ERROR 来自 Codex state/app-server 权限拒绝，raw report 保留；单独标识的沙箱外恢复轮同指纹 3/3 PASS。有效 PASS 轮的 raw report SHA、package SHA 与前后输入指纹均已核对。
+
+至少一轮 W3 覆盖现为 52/262 targets、170/806 cases；严格双轮仍为 48/262 targets、156/806 cases。无 W3 观测为 210 targets / 636 cases；另有 4 targets / 14 cases各有一轮、尚未达双轮。下一 P0 目标是 agent-excessive-agency-testing；EN/ZH W1 包哈希匹配，每种语言的完整 3-case Eval 各运行一轮。完整 raw evidence 见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

@@ -423,3 +423,36 @@ The preceding v1.0.2 diagnostics are excluded from current-package results: the 
 All four runs used commit 0c4817b8c23eb6758601e0972d6f0795bccc2492, skill-up 0.15.0, and Codex CLI 0.171.0; the runner exposed no model name. Manifests and reports are under .skill-up-workspaces/v39-w1-test-evidence-integrity-review-v103-final-20261210/{en,zh}/ and .skill-up-workspaces/v39-w3-test-evidence-integrity-review-v103-r1-20261210/{en,zh}/. W1 machine-readable entries are in ../governance/data/v39-eval-readiness.json.
 
 The strict two-round W3 stability count remains 48/262 targets and 156/806 cases; 214 targets / 650 cases remain incomplete under the strict two-round requirement. Of these, test-evidence-integrity-review has one current-hash round and needs one more; 212 targets / 642 cases have no W3 observation. For at-least-one-round W3 coverage, this target adds 2 targets / 8 cases, reaching 50/262 targets and 164/806 cases; 212 targets / 642 cases still have no W3 observation. The next target in the user-requested single-round sequence is ai-test-failure-triage. Human judge calibration and nine-dimension scoring remain open; quality_score=NOT_SCORED.
+## W3-Lite single-round sampling (Dec 11, 2026)
+
+**Approved by the user; in progress.** This section records lightweight sampling separately from the strict two-round history.
+
+### Rules
+
+- The unit is a language-specific Skill target. Run each selected case once and do not automatically rerun PASS cases.
+- Run the full Eval once for P0 targets, targets with explicitly recorded high-impact risk, or targets whose package hash changed after W1. Refresh the full W1 baseline for the current package before W3 when the package hash changed.
+- For other stable P1/P2 targets whose package hash matches W1, sample one representative case per target. Prefer security, authorization, release, risk-boundary, or incomplete-information cases; otherwise use basic-success. Record the selection rationale.
+- Preserve FAIL, ERROR, timeout, and BLOCKED states. ERROR-class outcomes are not PASS or valid samples and are not automatically retried. A later recovery must be a separately recorded one-round run that preserves the original result.
+- Record package SHA, commit, before/after input fingerprints, run ID, and raw report SHA for every run. W3-Lite coverage stays out of strict two-round totals, does not pass unsampled cases, and does not complete judge calibration or nine-dimension scoring.
+
+### Starting point and next target
+
+- W1: 262/262 targets and 806/806 cases PASS.
+- At least one W3 round: 50/262 targets and 164/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases.
+- 212 targets / 642 cases have no W3 observation. test-evidence-integrity-review has one round for its 2 language targets / 8 cases; a future strict-stability path would need one more round for each case.
+- Next, ai-test-failure-triage is P0. Both EN/ZH package hashes match W1, so run the complete three-case Eval once for each language.
+
+Append run evidence after this section; preserve earlier runs, errors, and strict two-round history.
+## W3-Lite Run 1: ai-test-failure-triage (Dec 11, 2026)
+
+This target is P0 in the candidate ledger, so its full three-case EN and ZH Evals ran once each. Both valid runs used Codex, skill-up 0.15.0, Codex CLI 0.171.0, and `--parallelism 2`; no second iteration was executed. Both current package hashes match W1 readiness. Valid run durations were 90.5 seconds for EN and 128.5 seconds for ZH.
+
+The initial sandboxed EN attempt ended in 3/3 ERROR after about two seconds because Codex state database / app-server access was denied; this is not a semantic result, and its original attempt/report remain preserved. A separately identified out-of-sandbox recovery used the same package SHA and input fingerprint and passed 3/3. The out-of-sandbox ZH run passed 3/3. Valid-run before/after fingerprints match, and each raw report SHA matches the file. Each manifest records `dirty_path_count=7`, covering governance-document edits and the pre-existing `.gitignore` worktree change; neither Skill package changed, and both package hashes match W1.
+
+| Attempt | State | Package SHA-256 | Input fingerprint (before = after) | Run ID | Raw report SHA-256 | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN sandboxed initial | 3/3 ERROR | 724cf00e857b674ce6d8da3584ada59947db605b96750093f7a5845e6fba9466 | 83337576072816df5b09bdf7feb0333140758b15b04d4b5332cc6b24216401b5 | skill-up-ai-test-failure-triage-89800eb7184f41688828531da1912bf7 | 08011d7ebda40e28a8c728aa87657a0ff6497a25a362d09f90b93d725aa110b0 | `.skill-up-workspaces/v39-w3-lite-20261211/ai-test-failure-triage/runs/20261211T030604Z-74230-3147/run-manifest.json` |
+| EN out-of-sandbox recovery | 3/3 PASS | 724cf00e857b674ce6d8da3584ada59947db605b96750093f7a5845e6fba9466 | 83337576072816df5b09bdf7feb0333140758b15b04d4b5332cc6b24216401b5 | skill-up-ai-test-failure-triage-9acbb9a3c9ad47c69c47e5ca27e1bfe0 | edb055b78b94104aa6d4d54337bf11a7c1da08d8bd58cb9540eb602089727d26 | `.skill-up-workspaces/v39-w3-lite-20261211-recovery-en/ai-test-failure-triage/runs/20261211T030702Z-74515-11518/run-manifest.json` |
+| ZH out-of-sandbox | 3/3 PASS | f65d40a1c3c75effde07916cdb8da2e3b709588f236f5a9dc17f8fdfd4112c26 | 86bcdda218851c481a8615a81a14b8e69196b1915be3779d23a497db562333db | skill-up-ai-test-failure-triage-7f7d3123e5a84599b9105416b63307e4 | adf2dbdaa6117a790cbadd0e42247d25b01187c4a1de7b1e54f09e0ce74335a3 | `.skill-up-workspaces/v39-w3-lite-20261211/zh/ai-test-failure-triage/runs/20261211T030904Z-75569-21495/run-manifest.json` |
+
+After this target, at-least-one-round W3 coverage is 52/262 targets and 170/806 cases; strict two-round coverage remains 48/262 targets and 156/806 cases. Among the 214 targets / 650 cases incomplete under the strict rule, 4 targets / 14 cases have one round and 210 targets / 636 cases have no observation. Next P0 target: agent-excessive-agency-testing; run its full three-case EN and ZH Evals once each.
