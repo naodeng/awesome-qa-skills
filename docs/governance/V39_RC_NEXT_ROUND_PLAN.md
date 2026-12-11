@@ -181,3 +181,7 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 ai-test-failure-triage（P0）EN/ZH 当前包哈希均与 W1 readiness 一致。两种语言各完整运行 3 个 case 一轮，`--parallelism 2`，均为 3/3 PASS。EN 首次沙箱内运行的 3 个 ERROR 来自 Codex state/app-server 权限拒绝，raw report 保留；单独标识的沙箱外恢复轮同指纹 3/3 PASS。有效 PASS 轮的 raw report SHA、package SHA 与前后输入指纹均已核对。
 
 至少一轮 W3 覆盖现为 52/262 targets、170/806 cases；严格双轮仍为 48/262 targets、156/806 cases。无 W3 观测为 210 targets / 636 cases；另有 4 targets / 14 cases各有一轮、尚未达双轮。下一 P0 目标是 agent-excessive-agency-testing；EN/ZH W1 包哈希匹配，每种语言的完整 3-case Eval 各运行一轮。完整 raw evidence 见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+### W1 门禁更新（2026-12-11）
+
+agent-excessive-agency-testing v1.0.2 EN/ZH Codex W1 均为 2/3 PASS；`basic-success` 未输出规定的 AEA 判定与控制令牌，故保持 FAIL，不执行当前包 W3。最新 W1 汇总为 804/806 cases PASS、2 FAIL。下一可执行 P0 目标改为 agent-tool-output-trust-testing；双语包哈希均与 W1 readiness 匹配，完整 3-case Eval 各运行一轮。运行与失败证据见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md) 和 [W1 readiness](data/v39-eval-readiness.json)。

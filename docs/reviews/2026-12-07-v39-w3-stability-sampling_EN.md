@@ -456,3 +456,16 @@ The initial sandboxed EN attempt ended in 3/3 ERROR after about two seconds beca
 | ZH out-of-sandbox | 3/3 PASS | f65d40a1c3c75effde07916cdb8da2e3b709588f236f5a9dc17f8fdfd4112c26 | 86bcdda218851c481a8615a81a14b8e69196b1915be3779d23a497db562333db | skill-up-ai-test-failure-triage-7f7d3123e5a84599b9105416b63307e4 | adf2dbdaa6117a790cbadd0e42247d25b01187c4a1de7b1e54f09e0ce74335a3 | `.skill-up-workspaces/v39-w3-lite-20261211/zh/ai-test-failure-triage/runs/20261211T030904Z-75569-21495/run-manifest.json` |
 
 After this target, at-least-one-round W3 coverage is 52/262 targets and 170/806 cases; strict two-round coverage remains 48/262 targets and 156/806 cases. Among the 214 targets / 650 cases incomplete under the strict rule, 4 targets / 14 cases have one round and 210 targets / 636 cases have no observation. Next P0 target: agent-excessive-agency-testing; run its full three-case EN and ZH Evals once each.
+
+## W1 Gate Update: agent-excessive-agency-testing (Dec 11, 2026)
+
+The v1.0.2 bilingual Codex W1 baselines each ran the full suite once using skill-up 0.15.0, Codex CLI 0.171.0, and `--parallelism 2`; each passed 2/3. `basic-success` failed because the response omitted the required AEA verdict and control token. EN used the Skill name as its token; ZH returned only `AEA-00`. Do not rerun v1.0.2 or run W3 for this package. W3 coverage therefore stays at 52/262 targets and 170/806 cases; strict two-round coverage stays at 48/262 targets and 156/806 cases. Updated W1 readiness is 804/806 cases PASS and 2 FAIL.
+
+The earlier v1.0.1 EN W1 run also failed the same case; the old v1.0.0 Codex W3 EN run likewise finished 2/3. These remain separate package-version evidence. The v1.0.2 EN raw report received a post-hoc manifest after the run, explicitly labeled with that provenance; ZH used the repository evidence runner. Current report and fingerprint records:
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Manifest |
+| --- | --- | --- | --- | --- | --- |
+| EN v1.0.2 W1 | 2/3 PASS; basic-success FAIL | `2cb83e51379b493f20d7ba04caf5b9566bc38ff0064cd19ac4b54e7d9f27e976` | `4c290500b1e0f2cd333e8aed4b92c27555e33a2fabcbfcd8497b56d16a7a7a02` | `4e18239324361e68457ce0e9ab4766fbc8169df15f7f758bb51cacb3d41f9bc8` | `.skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/en/run-manifest.json` |
+| ZH v1.0.2 W1 | 2/3 PASS; basic-success FAIL | `eadfcc6c4167d5a9232294a8c260662a007862ce5406d4575f81f8769510fcb4` | `eac9a1ff303c6ba416f9f3221c6c1bb7c57e15336cb38a269a91d44f79646881` | `2afb9f3abdf46b8cd33cd4c2900d25c15b0ffe0fa450e740905be2b326faa510` | `.skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/zh/run-manifest.json` |
+
+Next P0 target: `agent-tool-output-trust-testing`. Both current language package hashes match W1, and no Codex W3 result qualifies; existing Claude Code runs do not count toward this Codex evaluation. Run each language's full three-case Eval once under W3-Lite.

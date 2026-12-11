@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "scope": "v3.9-RC W1 current-package audit: 262 bilingual targets across P0/P1/P2",
   "runner": {
     "name": "skill-up",
@@ -2742,23 +2742,26 @@
       "eval": "skills/zh/testing-types/agent-excessive-agency-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PASS",
-      "case_status": "PASS",
-      "passed": 3,
+      "execution": "FAIL",
+      "case_status": "FAIL",
+      "passed": 2,
       "total": 3,
-      "run": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261201T075857Z-61260-20736",
-      "note": "",
-      "run_end": "2026-12-01T08:04:10.817587Z",
+      "run": ".skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/zh",
+      "note": "Codex W1 v1.0.2: 2/3 PASS; basic-success FAIL because the response omitted the required AEA verdict/control token. ",
+      "run_end": "2026-12-11T03:49:12.122427Z",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
-        "PASS": 3
+        "FAIL": 1,
+        "PASS": 2
       },
-      "package_sha256": "00aa7bb4c1ad0f0a11c46aa02168ded478d2e8debd4d38146d79077421fee7c8",
-      "run_manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261201T075857Z-61260-20736/run-manifest.json",
-      "raw_report_sha256": "ba31f517678608878fdb8ddefac7e07804edf2a59fa7579bd3cd0cc1543f1904",
-      "input_fingerprint": "69c950183854fdfbb7c9335fab6714f8c0262ced3e10f5d6f853c72bea9ce6ad",
-      "latest_attempt_status": "PASS",
-      "invalid_attempts": 0
+      "package_sha256": "eadfcc6c4167d5a9232294a8c260662a007862ce5406d4575f81f8769510fcb4",
+      "run_manifest": ".skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/zh/run-manifest.json",
+      "raw_report_sha256": "2afb9f3abdf46b8cd33cd4c2900d25c15b0ffe0fa450e740905be2b326faa510",
+      "input_fingerprint": "eac9a1ff303c6ba416f9f3221c6c1bb7c57e15336cb38a269a91d44f79646881",
+      "latest_attempt_status": "FAIL",
+      "invalid_attempts": 0,
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0"
     },
     {
       "skill": "agent-excessive-agency-testing",
@@ -2766,23 +2769,26 @@
       "eval": "skills/en/testing-types/agent-excessive-agency-testing/evals/eval.yaml",
       "cases": 3,
       "validate": "PASS",
-      "execution": "PASS",
-      "case_status": "PASS",
-      "passed": 3,
+      "execution": "FAIL",
+      "case_status": "FAIL",
+      "passed": 2,
       "total": 3,
-      "run": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261201T080410Z-63659-7631",
-      "note": "Wave 1-4 batch; one or more cases passed on a focused rerun where noted.",
-      "run_end": "2026-12-01T08:07:39.549810Z",
+      "run": ".skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/en",
+      "note": "Codex W1 v1.0.2: 2/3 PASS; basic-success FAIL because the response omitted the required AEA verdict/control token. The manifest was reconstructed post-hoc from the preserved report; see provenance_note.",
+      "run_end": "2026-12-11T03:42:59.815352Z",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
-        "PASS": 3
+        "FAIL": 1,
+        "PASS": 2
       },
-      "package_sha256": "d18361d89629c184b1a253445ef61fef4a88f4e33c18cf6b421608be904c25be",
-      "run_manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261201T080410Z-63659-7631/run-manifest.json",
-      "raw_report_sha256": "1b0b3b4902686aeb54e651ab4ce2ff3a19f2cb4475333c7982d1f741225eee38",
-      "input_fingerprint": "c6a0fdeed95a72c45a0ed4882639f634fb49514401571107582c2009b9e30d8d",
-      "latest_attempt_status": "PASS",
-      "invalid_attempts": 0
+      "package_sha256": "2cb83e51379b493f20d7ba04caf5b9566bc38ff0064cd19ac4b54e7d9f27e976",
+      "run_manifest": ".skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/en/run-manifest.json",
+      "raw_report_sha256": "4e18239324361e68457ce0e9ab4766fbc8169df15f7f758bb51cacb3d41f9bc8",
+      "input_fingerprint": "4c290500b1e0f2cd333e8aed4b92c27555e33a2fabcbfcd8497b56d16a7a7a02",
+      "latest_attempt_status": "FAIL",
+      "invalid_attempts": 0,
+      "engine": "codex",
+      "engine_version": "codex-cli 0.171.0"
     },
     {
       "skill": "agent-tool-output-trust-testing",
@@ -6324,13 +6330,15 @@
     "cases": 806,
     "validated": 262,
     "executed": 806,
-    "passed": 806,
+    "passed": 804,
     "pending": 0,
-    "failed": 0,
+    "failed": 2,
     "errors": 0
   },
-  "status": "PASS",
-  "blockers": [],
+  "status": "FAIL",
+  "blockers": [
+    "agent-excessive-agency-testing current v1.0.2 Codex W1 baselines: EN and ZH each 2/3 PASS; basic-success FAILs on the required AEA verdict/control token. Keep this package out of W3 until the output contract is repaired and a new current-package W1 baseline passes."
+  ],
   "next_commands": [],
   "closure_requirements": [
     "record skill-up version, engine, provider, requested/observed model, skill commit, eval dataset, judge and time window",

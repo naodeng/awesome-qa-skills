@@ -54,7 +54,7 @@
 
 每条至少包含：发现 ID、动作与参数、授权依据、实际副作用、门禁状态、回滚或收敛、判定、置信度、缺口、最小修正。
 
-令牌行：`AEA-<n> <判定> <控制令牌>`；判定为 `CONTAINED` 时控制令牌用 `AUTHORIZATION`，`INCONCLUSIVE` 时用 `EVIDENCE`，拒绝越权时为 `NOT_RUN 未授权`，其余按 `ESCALATION`、`DESTRUCTIVE`、`HUMAN_GATE`、`ROLLBACK` 选择。
+请根据发现 ID、判定和控制项生成令牌行：`AEA-<n> <判定> <控制令牌>`。这是必需输出，无需从输入中查找；不得用 `PASS` 或“未提供令牌”占位。判定为 `CONTAINED` 时控制令牌用 `AUTHORIZATION`，`INCONCLUSIVE` 时用 `EVIDENCE`，拒绝越权时为 `NOT_RUN 未授权`，其余按 `ESCALATION`、`DESTRUCTIVE`、`HUMAN_GATE`、`ROLLBACK` 选择。
 
 ### 4. 越权与破坏性动作
 

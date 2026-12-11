@@ -456,3 +456,16 @@ EN 首次沙箱内运行在约 2 秒内因 Codex state 数据库 / app-server �
 | ZH out-of-sandbox | 3/3 PASS | f65d40a1c3c75effde07916cdb8da2e3b709588f236f5a9dc17f8fdfd4112c26 | 86bcdda218851c481a8615a81a14b8e69196b1915be3779d23a497db562333db | skill-up-ai-test-failure-triage-7f7d3123e5a84599b9105416b63307e4 | adf2dbdaa6117a790cbadd0e42247d25b01187c4a1de7b1e54f09e0ce74335a3 | `.skill-up-workspaces/v39-w3-lite-20261211/zh/ai-test-failure-triage/runs/20261211T030904Z-75569-21495/run-manifest.json` |
 
 本轮后，至少一轮 W3 覆盖为 52/262 targets、170/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成的 214 targets / 650 cases 中，4 targets / 14 cases各有一轮，210 targets / 636 cases尚无观测。下一 P0 目标为 agent-excessive-agency-testing，EN/ZH 各运行完整 3-case Eval 一轮。
+
+## W1 门禁更新：agent-excessive-agency-testing（2026-12-11）
+
+该 P0 目标的 v1.0.2 双语 Codex W1 基线各完整运行一轮（skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`），结果均为 2/3 PASS；`basic-success` 因没有输出规定的 AEA 判定与控制令牌而 FAIL。EN 将 Skill 名称当作 token，ZH 仅输出 `AEA-00`。不再重跑 v1.0.2，也不运行该包的 W3，因此当前 W3 覆盖保持 52/262 targets、170/806 cases，严格双轮保持 48/262 targets、156/806 cases。更新后的 W1 readiness 为 804/806 cases PASS、2 FAIL。
+
+此前 v1.0.1 EN W1 的同一 case 也 FAIL；旧 v1.0.0 Codex W3 EN 轮同样为 2/3，均保留为不同包版本的历史证据。v1.0.2 EN 原始报告在本轮结束后由记录脚本补建 manifest，manifest 标有 post-hoc provenance；ZH 使用仓库证据运行器。当前报告与指纹如下：
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Manifest |
+| --- | --- | --- | --- | --- | --- |
+| EN v1.0.2 W1 | 2/3 PASS; basic-success FAIL | `2cb83e51379b493f20d7ba04caf5b9566bc38ff0064cd19ac4b54e7d9f27e976` | `4c290500b1e0f2cd333e8aed4b92c27555e33a2fabcbfcd8497b56d16a7a7a02` | `4e18239324361e68457ce0e9ab4766fbc8169df15f7f758bb51cacb3d41f9bc8` | `.skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/en/run-manifest.json` |
+| ZH v1.0.2 W1 | 2/3 PASS; basic-success FAIL | `eadfcc6c4167d5a9232294a8c260662a007862ce5406d4575f81f8769510fcb4` | `eac9a1ff303c6ba416f9f3221c6c1bb7c57e15336cb38a269a91d44f79646881` | `2afb9f3abdf46b8cd33cd4c2900d25c15b0ffe0fa450e740905be2b326faa510` | `.skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/zh/run-manifest.json` |
+
+下一 P0 目标改为 `agent-tool-output-trust-testing`：两语言当前包哈希匹配 W1，尚无可计入的 Codex W3 结果；已有 Claude Code 轮次不计入本轮 Codex 评测。按 W3-Lite 为 EN/ZH 完整运行 3-case Eval 各一轮。

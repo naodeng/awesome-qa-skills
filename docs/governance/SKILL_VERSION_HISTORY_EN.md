@@ -4,6 +4,15 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-11
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `agent-excessive-agency-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes the bilingual success fixture with versioned authorization, UTC query scope, query arguments, metadata target, and event timestamps; corrects an unsound CONTAINED oracle caused by missing scenario evidence without changing Skill verdict rules. |
+| `agent-excessive-agency-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Clarifies that the bilingual Skill token is constructed from the finding ID, verdict, and control, so it is not mistaken for input that the scenario must supply. |
+
 ## 2026-12-10
 
 ### Updated Skills

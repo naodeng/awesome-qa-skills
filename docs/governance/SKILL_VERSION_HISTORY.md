@@ -4,6 +4,15 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-11
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| agent-excessive-agency-testing | 1.0.0 → 1.0.1 / 1.0.0 → 1.0.1 | 补全双语成功用例的版本化授权、UTC 查询范围、查询参数、metadata 目标和事件时间；修正因场景证据缺失而要求 CONTAINED 的错误基线，不改变 Skill 判定规则。 |
+| agent-excessive-agency-testing | 1.0.1 → 1.0.2 / 1.0.1 → 1.0.2 | 明确双语 Skill 令牌由评估者根据发现 ID、判定和控制项生成，避免把令牌误解为必须由场景提供的输入。 |
+
 ## 2026-12-10
 
 ### 更新既有 Skill
