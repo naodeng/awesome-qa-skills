@@ -167,3 +167,6 @@ Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `business-
 
 
 Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `cross-system-e2e-testing` both passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations cover 72/262 targets and 230/806 cases; all-PASS coverage is 60/262 targets and 194/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `distributed-transaction-testing`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `distributed-transaction-testing` both passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations cover 74/262 targets and 236/806 cases; all-PASS coverage is 62/262 targets and 200/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `business-state-consistency-testing`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

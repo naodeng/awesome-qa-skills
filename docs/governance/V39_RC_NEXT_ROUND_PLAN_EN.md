@@ -231,3 +231,8 @@ The current-hash full EN/ZH suites for business-workflow-testing each ran once w
 ### W3-Lite Run 11 Update (Dec 11, 2026)
 
 The current-hash full EN/ZH suites for cross-system-e2e-testing each passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations now cover 72/262 targets and 230/806 cases; all-PASS coverage is 60/262 and 194/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 24 targets / 74 cases have one round and 190 targets / 576 cases have none. Next P0 target: distributed-transaction-testing; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 12 Update (Dec 11, 2026)
+
+The current-hash full EN/ZH suites for distributed-transaction-testing each passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations now cover 74/262 targets and 236/806 cases; all-PASS coverage is 62/262 and 200/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 26 targets / 80 cases have one round and 188 targets / 570 cases have none. Next P0 target: business-state-consistency-testing; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

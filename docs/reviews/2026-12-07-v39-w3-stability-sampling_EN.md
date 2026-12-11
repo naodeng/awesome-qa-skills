@@ -587,3 +587,15 @@ The current EN/ZH package hashes for this P0 target match W1 readiness. Each ful
 | ZH | 3/3 PASS | `7c9340e8f5c8509a19c49917af4cba9ee80e98ff0fa39e422067ddb5b128184d` | `a128158149983d4f73d7a69e545ea1bc1367b293346d9418d6f34518318eb99f` | `1115c8d21e10651388c16fb188a8622892e65ff8213851451d0c2259f92a4368` | `skill-up-cross-system-e2e-testing-5da59d26d511484e88aefca11927f3ad` | `.skill-up-workspaces/v39-w3-lite-cross-system-e2e-testing-20261211/zh/run-manifest.json` |
 
 This adds 2 all-PASS targets / 6 PASS cases. Completed W3-Lite observations now cover 72/262 targets and 230/806 cases; all-PASS coverage is 60/262 targets and 194/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 24 targets / 74 cases have one observation and 190 targets / 576 cases have none. Next P0 target: `distributed-transaction-testing`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.
+
+
+## W3-Lite Run 12: distributed-transaction-testing (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness. Each full three-case Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 2`. Both languages passed 3/3 with 0 ERROR. EN took 117.7 seconds and ZH 146.3 seconds. Raw report SHA values match the files, before/after fingerprints match, and both runs used commit `9ee5126cf798e9b57c3e0fd00bf09dc119a33192`; `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `05cefeb89f4393a929d86137bf4432ab8e827eee1562b76ba1a4116f3c446367` | `83fe614f18380308ec76246506358f5c8d14afcb1e8fdc9ad20c2da1f2cf4173` | `806a2496e959c2fbfc9e72c77c63b8702eac09d7b6742b6274d99e32ce4bc66d` | `skill-up-distributed-transaction-testing-8d89421583b0409395f2b83a58f48e90` | `.skill-up-workspaces/v39-w3-lite-distributed-transaction-testing-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `6bf109ce35aa9a14cb7f417ed76fe99388f3bafe63ea3095c339c375842de2f2` | `1fc6c496d07a52404117e5e683ac36bdaeef694186f03a1234302cf35b72d515` | `5d6f6479542037488c86ed03b36615cca8b0f2b3e730adc4c06729d0f4109f07` | `skill-up-distributed-transaction-testing-674c362b5fd148a59a6915b0ec0ab10b` | `.skill-up-workspaces/v39-w3-lite-distributed-transaction-testing-20261211/zh/run-manifest.json` |
+
+This adds 2 all-PASS targets / 6 PASS cases. Completed W3-Lite observations now cover 74/262 targets and 236/806 cases; all-PASS coverage is 62/262 targets and 200/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 26 targets / 80 cases have one observation and 188 targets / 570 cases have none. Next P0 target: `business-state-consistency-testing`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.

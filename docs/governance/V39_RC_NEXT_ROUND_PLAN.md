@@ -231,3 +231,8 @@ business-workflow-testing EN/ZH 当前哈希完整套件各一轮（`--paralleli
 ### W3-Lite Run 11 更新（2026-12-11）
 
 cross-system-e2e-testing EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR，使用 `--parallelism 2`。观测覆盖达到 72/262 targets、230/806 cases；全 PASS 覆盖为 60/262、194/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，24 targets / 74 cases有一轮，190 targets / 576 cases暂无观测。下一 P0 为 distributed-transaction-testing；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 12 更新（2026-12-11）
+
+distributed-transaction-testing EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR（`--parallelism 2`）。观测覆盖达到 74/262 targets、236/806 cases；全 PASS 覆盖为 62/262、200/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，26 targets / 80 cases有一轮，188 targets / 570 cases暂无观测。下一 P0 为 business-state-consistency-testing；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
