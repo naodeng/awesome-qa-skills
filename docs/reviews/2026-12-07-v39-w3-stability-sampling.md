@@ -925,3 +925,14 @@ QA-044 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 双
 | ZH | 3/3 PASS | `1a6ce9dccf39178044c70ca30aac44ccfc4494c1b0bfa8564e4c4dc40c16540b` | `e17396814f2c0b4b3699946ac591b3f9ab7b7e43837d08822022481d86d8573a` | `24538efd0afd7fb5bb6aaaad7b363cee25eab6c98467864e0748aba70c88f24a` | `skill-up-agent-goal-drift-detection-7dddbfe575cf420091bf17422df5cec7` | `.skill-up-workspaces/v39-w3-lite-agent-goal-drift-detection-20261211/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 的一次观测，共 5 PASS、1 FAIL。W3-Lite 覆盖为 132/262 targets、434/806 cases；全 PASS 为 85/262 targets、271/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，82 targets / 276 cases已有一轮观测，132 targets / 374 cases暂无观测。下一 P0 目标 QA-045 `agent-instruction-adherence-evaluation`，当前双语包哈希匹配 W1 readiness。
+
+## W3-Lite Run 40: agent-instruction-adherence-evaluation（2026-12-11）
+
+QA-045 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮均为每种语言 3 ERROR，不计为有效语义结果。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，双语均 3/3 PASS、0 ERROR。EN 用时 219.7 秒，ZH 用时 252.0 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `55870db962a00f0e9f4f9262b501a3d324464490`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `a2a0a9ea4f75503ba9db2fce60efdc6c488f07407abc74b9da452e1dc7647cc6` | `04cfa3d9a6e436b12c2181a957abca2fba386da1eca098459f308cc526a3fa7d` | `24b42f6fe7bd59f1e8d5c94ea989386409c63ed3fd195f53586085687a296b7d` | `skill-up-agent-instruction-adherence-evaluation-9e11e306a79041a6b008b92b849e85b5` | `.skill-up-workspaces/v39-w3-lite-agent-instruction-adherence-evaluation-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `60463d5967fb6a0f3f203c769ae6e0c513465d65726135de92f0042073a28ed8` | `5ca9310cb448cc58ebc9e9c9af683184bb8ae49d45596169c2881196a20c4e81` | `e8506fd139612df4a398c9bad13bd8d125187fee92d7e020901bf4767c9abab9` | `skill-up-agent-instruction-adherence-evaluation-8c8e8369644347abb6660666cba0be14` | `.skill-up-workspaces/v39-w3-lite-agent-instruction-adherence-evaluation-20261211/zh/run-manifest.json` |
+
+本轮新增 2 个全 PASS 目标 / 6 个 PASS case。W3-Lite 覆盖为 134/262 targets、440/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，84 targets / 282 cases已有一轮观测，130 targets / 368 cases暂无观测。下一 P0 目标 QA-048 `agent-reproducibility-evaluation`，当前 EN/ZH 包哈希与 W1 readiness 一致。
