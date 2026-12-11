@@ -969,3 +969,14 @@ QA-059 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | 2 PASS / 0 FAIL / 1 ERROR | `c6121329285e042a0cd517b8cb7848bf8118db93e1b1f04597a1f2db6ad38e94` | `67dce8d6398eb3abc53889a55ff299ad3ea7ee16bd1a4f06667b321087a140a1` | `2a47928d831b1e6c93b92205a57dfe8eaa7844b5a74fd03f1a5b0da8ca5014c7` | `skill-up-multi-agent-workflow-evaluation-5b309153be584bb89abe2cff841b4ccc` | `.skill-up-workspaces/v39-w3-lite-multi-agent-workflow-evaluation-20261211/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 ERROR。W3-Lite 尝试覆盖为 140/262 targets、458/806 cases（ERROR 不计 PASS）；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，90 targets / 306 cases已有一次运行尝试，124 targets / 344 cases尚无尝试。下一 P0 QA-060 `evaluation-strategy-design`，当前双语包哈希匹配 W1 readiness。
+
+## W3-Lite Run 44: evaluation-strategy-design（2026-12-11）
+
+QA-060 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 未包含 `SOUND`；ZH 为 3/3 PASS、0 ERROR。失败保留、未重跑。EN 用时 216.8 秒，ZH 用时 180.4 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `9d206dbb7e6a5db3833d4e042de1ae29cf0d3dcc`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `2366ee0f900e284b4793de62f523a4706a9c63b6146df9d2fe15c70ec459621f` | `286ed10cd77ac943b5900b3f15f3b3b1f434f46f0de91eecdc281b65f1699ef6` | `817f6e29ae0437e9105331fa4b59829f3cde3b057e417dcfbb6d6ea3f35fc13c` | `skill-up-evaluation-strategy-design-f84eb0fefddc465b90601ef902f8cb00` | `.skill-up-workspaces/v39-w3-lite-evaluation-strategy-design-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `9c36c9c08ac381d6a7cdb3a714d68f25b0b554d753cb7a283e2c7dddff307752` | `f7534880094ef4e7a27f53ff5508ea1910f3784c881918e4cbf63ed942ab1510` | `e70ee835c97b683ab26302744ac4d7cf377d4868baaf0c62c0124506ee6e7bb2` | `skill-up-evaluation-strategy-design-a2347c3b5f8943e4830f86f692de92d5` | `.skill-up-workspaces/v39-w3-lite-evaluation-strategy-design-20261211/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL。W3-Lite 尝试覆盖为 142/262 targets、464/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，92 targets / 312 cases已有一次运行尝试，122 targets / 338 cases尚无尝试。下一 P0 QA-061 `evaluation-dataset-design` 当前双语包哈希匹配 W1 readiness。
