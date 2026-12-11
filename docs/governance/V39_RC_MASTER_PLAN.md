@@ -164,3 +164,6 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 
 
 2026-12-11 W3-Lite 进度：business-workflow-testing EN/ZH 当前哈希完整套件各单轮后分别为 2/3 与 3/3 PASS，1 个语义 FAIL、0 ERROR、未重跑（`--parallelism 2`）。观测覆盖 70/262 targets、224/806 cases；全 PASS 为 58/262、188/806；严格双轮保持 48/262、156/806。下一 P0：cross-system-e2e-testing。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+2026-12-11 W3-Lite 进度：cross-system-e2e-testing EN/ZH 当前哈希完整套件均单轮 3/3 PASS、0 ERROR（`--parallelism 2`）。观测覆盖 72/262 targets、230/806 cases；全 PASS 为 60/262 targets、194/806 cases；严格双轮保持 48/262、156/806。下一 P0：distributed-transaction-testing。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

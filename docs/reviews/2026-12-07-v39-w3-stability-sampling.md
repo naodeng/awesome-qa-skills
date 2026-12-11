@@ -575,3 +575,15 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 3/3 PASS | `c7ca045c1f37a09048a79f4ca54c3c7c25944c2528ce454de7fb7bf1ac3537b4` | `c7b94e9ee5ef494d3a40ecc6bdbb6e262d0a2d97961445b25e1d2f1dcd8cd17e` | `a814f77adf2afaa0c3393e7a374c65da161dd52868c084a6a664f34c2d296e63` | `skill-up-business-workflow-testing-f800e9b319004346a93a11bf4b88a0a3` | `.skill-up-workspaces/v39-w3-lite-business-workflow-testing-20261211/zh/run-manifest.json` |
 
 此次增加 2 个目标 / 6 个 case 的一次观测，其中 5 PASS、1 FAIL；ZH 目标套件全 PASS。W3-Lite 完整运行观测现为 70/262 targets、224/806 cases；全 PASS 覆盖为 58/262 targets、188/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，22 targets / 68 cases已有一轮观测，192 targets / 582 cases暂无观测。下一 P0 目标为 `cross-system-e2e-testing`；运行前再次确认双语 W1 哈希与 Codex W3 证据。
+
+
+## W3-Lite Run 11: cross-system-e2e-testing（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致，完整 3-case Eval 各运行一轮；使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。两种语言均 3/3 PASS、0 ERROR。EN 用时 173.3 秒，ZH 用时 120.4 秒；不重跑已通过 case。Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `c023874c66b5726953b13041817daab0d0bee69f`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `478dae18a7a573fe464a9073a883dbdd5edba2ec887fffd2ea759ef33be17af8` | `e1cb616a84a5356d2f5ace0015e582002b937b3c0c1f9c713905a66484ca9f4c` | `e6d1604f62a252d7ad52483ce139a2a6116e4102d917316a2b0b9ff6abeb1618` | `skill-up-cross-system-e2e-testing-aa851f5fcbf7457fad47958e7b611dab` | `.skill-up-workspaces/v39-w3-lite-cross-system-e2e-testing-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `7c9340e8f5c8509a19c49917af4cba9ee80e98ff0fa39e422067ddb5b128184d` | `a128158149983d4f73d7a69e545ea1bc1367b293346d9418d6f34518318eb99f` | `1115c8d21e10651388c16fb188a8622892e65ff8213851451d0c2259f92a4368` | `skill-up-cross-system-e2e-testing-5da59d26d511484e88aefca11927f3ad` | `.skill-up-workspaces/v39-w3-lite-cross-system-e2e-testing-20261211/zh/run-manifest.json` |
+
+此次增加 2 个全 PASS 目标 / 6 个 PASS case。W3-Lite 完整运行观测现为 72/262 targets、230/806 cases；全 PASS 覆盖为 60/262 targets、194/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，24 targets / 74 cases已有一轮观测，190 targets / 576 cases暂无观测。下一 P0 目标为 `distributed-transaction-testing`；运行前再次确认双语 W1 哈希与 Codex W3 证据。

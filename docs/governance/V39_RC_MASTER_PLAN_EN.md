@@ -164,3 +164,6 @@ Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `ai-feedba
 
 
 Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `business-workflow-testing` each ran once with `--parallelism 2`; EN passed 2/3 and failed 1, while ZH passed 3/3, with 0 ERROR and no rerun. Observations cover 70/262 targets and 224/806 cases; all-PASS coverage is 58/262 targets and 188/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `cross-system-e2e-testing`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `cross-system-e2e-testing` both passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations cover 72/262 targets and 230/806 cases; all-PASS coverage is 60/262 targets and 194/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `distributed-transaction-testing`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
