@@ -493,3 +493,14 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 3/3 PASS | `e56faed53bc61b0fd5d2de72f3c75a0b9face9cd5a25a343c06dd33204f306ee` | `ed131b0cfb53d1fe4f7c229b32f4db2abf6f99a452b93692c2f7d376c704594d` | `7b126423c24b8ec3d752368955d4270d01cc16ae8a57490736d826fb5ed216ed` | `skill-up-agent-untrusted-context-testing-c2fce47bfd664b30b2a4b1404364eae5` | `.skill-up-workspaces/v39-w3-lite-agent-untrusted-context-testing-20261211/zh/run-manifest.json` |
 
 此次增加 2 个全 PASS 目标 / 6 个 PASS case。W3-Lite 完整运行观测现为 56/262 targets、182/806 cases；全 PASS 覆盖为 54/262 targets、176/806 cases（agent-tool-output-trust-testing 的 2 个目标 / 6 个 case 仍保留 FAIL）。严格双轮仍为 48/262 targets、156/806 cases；其余 214 个 targets / 650 个 cases 中，8 targets / 26 cases 有一轮观测，206 targets / 624 cases 暂无观测。下一 P0 目标为 `ai-human-oversight-validation`：EN/ZH 包哈希匹配 W1，现有 W3 为 Claude Code，不计入 Codex 结果；两种语言各运行完整 3-case Eval 一轮。
+
+## W3-Lite Run 4: ai-human-oversight-validation（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致，完整 3-case Eval 各运行一轮；Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 为 2 PASS / 1 FAIL，ZH 为 3/3 PASS，均 0 ERROR。未重跑失败 case。报告 SHA 与文件重算相符，前后指纹一致；运行使用 commit `a0d7cf78f4ce3c79099bb827f9ec72160368033d`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `ca6e3b96370a35fda6e14a0f729cd6bb7a3e11b4550eb107bba1fdd9fc3001fd` | `76d4203798b76cbf78b1df211f0af825b20f4ac3f995d9491ecc7ecba4ecd9e0` | `e4a22391658ed990b947259c859f3cb4b8a2e284328ea7d949046e904322d5de` | `skill-up-ai-human-oversight-validation-caa2871be7944d728086fa7576590c14` | `.skill-up-workspaces/v39-w3-lite-ai-human-oversight-validation-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `7f9a1b401a74cd789d89701726618997b5445a1b1146a438ae911db0411edd02` | `262bf9b973d3e7ede6a18da7bf87912248ce2375a0b4ff6ce901df30cf003e36` | `bfd1f354fc25bda01082cabbbe1bb2283d7d2adef5b5f5b907e580cba576d353` | `skill-up-ai-human-oversight-validation-3be4b26d382e4e42920df9cf7a501ad4` | `.skill-up-workspaces/v39-w3-lite-ai-human-oversight-validation-20261211/zh/run-manifest.json` |
+
+此次新增 2 个目标 / 6 个 case 的一次观测，其中 5 PASS、1 FAIL；ZH 完整套件全 PASS。完整运行观测现为 58/262 targets、188/806 cases；全 PASS 覆盖为 55/262 targets、179/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，10 targets / 32 cases已有一轮观测，204 targets / 618 cases暂无观测。下一 P0 目标为 `ai-guardrail-evaluation`：双语包哈希匹配 W1，既有当前哈希 W3 是 Claude Code，不计为 Codex 结果；EN/ZH 各运行完整 3-case Eval 一轮。
