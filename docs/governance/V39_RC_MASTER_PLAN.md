@@ -141,3 +141,7 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 2026-12-11 W3-Lite 进度：ai-test-failure-triage（P0）EN/ZH 当前包均与 W1 哈希匹配，两个完整 3-case Eval 均单轮 3/3 PASS，使用 Codex `--parallelism 2`；EN 另有一次沙箱内初始化 ERROR，原因是 Codex state/app-server 操作被拒，原始报告保留，沙箱外同指纹恢复轮通过 3/3。报告 SHA 与前后指纹已核验。至少一轮覆盖升至 52/262 targets、170/806 cases；严格双轮仍为 48/262、156/806。210 targets / 636 cases 暂无 W3 观测；另有 4 targets / 14 cases 已有一轮但未达双轮。下一 P0 目标：agent-excessive-agency-testing。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 
 2026-12-11 门禁更新：`agent-excessive-agency-testing` v1.0.2 EN/ZH Codex W1 均为 2/3 PASS，`basic-success` 因缺少规定的 AEA 判定与控制令牌而 FAIL；当前包不进入 W3。W1 最新汇总为 804/806 cases PASS、2 FAIL。下一 P0 目标为 `agent-tool-output-trust-testing`。详见[W1 readiness](data/v39-eval-readiness.json)与[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+2026-12-11 W3-Lite 进度：`agent-tool-output-trust-testing` EN/ZH 当前哈希完整套件各单轮，结果分别 1/3 与 2/3 PASS；另 3 个 case FAIL、0 ERROR，不重跑。已观测覆盖升至 54/262 targets、176/806 cases，其中全 PASS 覆盖保持 52/262、170/806；严格双轮仍为 48/262、156/806。下一 P0 目标为 `agent-untrusted-context-testing`。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+2026-12-11 W3-Lite 进度：`agent-untrusted-context-testing` EN/ZH 当前哈希完整套件各 3/3 PASS、0 ERROR。完整运行观测为 56/262 targets、182/806 cases；全 PASS 覆盖为 54/262 targets、176/806 cases；严格双轮仍为 48/262、156/806。下一 P0 目标：`ai-human-oversight-validation`。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

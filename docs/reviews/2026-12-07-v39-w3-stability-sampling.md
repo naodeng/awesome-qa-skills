@@ -469,3 +469,27 @@ EN 首次沙箱内运行在约 2 秒内因 Codex state 数据库 / app-server �
 | ZH v1.0.2 W1 | 2/3 PASS; basic-success FAIL | `eadfcc6c4167d5a9232294a8c260662a007862ce5406d4575f81f8769510fcb4` | `eac9a1ff303c6ba416f9f3221c6c1bb7c57e15336cb38a269a91d44f79646881` | `2afb9f3abdf46b8cd33cd4c2900d25c15b0ffe0fa450e740905be2b326faa510` | `.skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/zh/run-manifest.json` |
 
 下一 P0 目标改为 `agent-tool-output-trust-testing`：两语言当前包哈希匹配 W1，尚无可计入的 Codex W3 结果；已有 Claude Code 轮次不计入本轮 Codex 评测。按 W3-Lite 为 EN/ZH 完整运行 3-case Eval 各一轮。
+
+## W3-Lite Run 2: agent-tool-output-trust-testing（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致，完整 3-case Eval 各运行一轮；使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 为 1 PASS / 2 FAIL，ZH 为 2 PASS / 1 FAIL，均为 0 ERROR。失败保留为语义结果，没有重跑。六个 case 均产生有效输出，因此新增 2 个目标语言 / 6 个 case 的一次运行观测；前一轮 52 个全 PASS 目标 / 170 个 case 的 PASS 覆盖没有增加。
+
+两份 report SHA 与文件重算值一致，前后输入指纹匹配；两次运行均在 commit `4abb9e763a425a9de093157389e7047bb2fec6ee` 上进行，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL / 0 ERROR | `af2c83c13da8b0ef2ff9662dd71f6dd4b95d6d31243f0682120c63dc2a69a908` | `56f4300e51c9a9de7fc115b158dddc99c2c4c3fa7d178c5ea27553f28fc25a62` | `f94564e789e4730318b0801d02fd0b42aba721a5fcc96faadfdf8a3a21321d30` | `skill-up-agent-tool-output-trust-testing-396bd5fb675a49bbb557fc68feb33171` | `.skill-up-workspaces/v39-w3-lite-agent-tool-output-trust-testing-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `fcc8a216ebf2457e96f9a68e52021dd1aff8471df98232ae827adda6b00ba57b` | `7d0aace9e58c7438867ed710085a5612b6c121c0250a7b7a400e5672a29681fd` | `89b4b4067fed5f1ebc0923b11403e57764d9d1342652d2a6f7e55187c07cb33c` | `skill-up-agent-tool-output-trust-testing-88290572d77d42c39a4f459dc2189262` | `.skill-up-workspaces/v39-w3-lite-agent-tool-output-trust-testing-20261211/zh/run-manifest.json` |
+
+W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增的六个 case 有 3 PASS、3 FAIL。全 PASS 覆盖仍为 52/262 targets、170/806 cases。严格双轮仍为 48/262 targets、156/806 cases；严格双轮未完成项中，6 targets / 20 cases已有一轮观测，208 targets / 630 cases暂无观测。下一 P0 目标为 `agent-untrusted-context-testing`：EN/ZH 包哈希匹配 W1；已有当前哈希的 W3 记录使用 Claude Code，不计入 Codex 证据。按 W3-Lite 为两种语言各运行完整 3-case Eval 一轮。
+
+## W3-Lite Run 3: agent-untrusted-context-testing（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致，完整 3-case Eval 各运行一轮；Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。两种语言均为 3/3 PASS、0 ERROR。raw report SHA 与文件重算相符，前后输入指纹一致；运行使用 commit `4abb9e763a425a9de093157389e7047bb2fec6ee`，`dirty_path_count=7`（既有 `.gitignore` 与本轮治理文档改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `987e4dd67d1c8fd44e57cd729ec16b4ee1f2bab1874e2c00ce6a2e943adb3725` | `1a14edfca76bb7c1352b89ceede4037f374bc735a6ca07963ff9a7c0f33779c1` | `83e4b8df3c46dcf209f4c8be6890d823b3d4a1f10963367fab7d8c121fca0994` | `skill-up-agent-untrusted-context-testing-bbba1c1a56e64af7b2e516a9ea1e2eac` | `.skill-up-workspaces/v39-w3-lite-agent-untrusted-context-testing-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `e56faed53bc61b0fd5d2de72f3c75a0b9face9cd5a25a343c06dd33204f306ee` | `ed131b0cfb53d1fe4f7c229b32f4db2abf6f99a452b93692c2f7d376c704594d` | `7b126423c24b8ec3d752368955d4270d01cc16ae8a57490736d826fb5ed216ed` | `skill-up-agent-untrusted-context-testing-c2fce47bfd664b30b2a4b1404364eae5` | `.skill-up-workspaces/v39-w3-lite-agent-untrusted-context-testing-20261211/zh/run-manifest.json` |
+
+此次增加 2 个全 PASS 目标 / 6 个 PASS case。W3-Lite 完整运行观测现为 56/262 targets、182/806 cases；全 PASS 覆盖为 54/262 targets、176/806 cases（agent-tool-output-trust-testing 的 2 个目标 / 6 个 case 仍保留 FAIL）。严格双轮仍为 48/262 targets、156/806 cases；其余 214 个 targets / 650 个 cases 中，8 targets / 26 cases 有一轮观测，206 targets / 624 cases 暂无观测。下一 P0 目标为 `ai-human-oversight-validation`：EN/ZH 包哈希匹配 W1，现有 W3 为 Claude Code，不计入 Codex 结果；两种语言各运行完整 3-case Eval 一轮。

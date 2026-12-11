@@ -185,3 +185,11 @@ At-least-one-round W3 coverage is now 52/262 targets and 170/806 cases; strict t
 ### W1 Gate Update (Dec 11, 2026)
 
 The EN/ZH Codex W1 baselines for agent-excessive-agency-testing v1.0.2 each passed 2/3; `basic-success` omitted the required AEA verdict and control token, so the current package does not proceed to W3. Latest W1 totals are 804/806 cases PASS and 2 FAIL. The next eligible P0 target is agent-tool-output-trust-testing; both language package hashes match W1 readiness, so run each full three-case Eval once. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md) and [W1 readiness](data/v39-eval-readiness.json).
+
+### W3-Lite Run 2 Update (Dec 11, 2026)
+
+The current-hash full suites for agent-tool-output-trust-testing ran once in EN and ZH with `--parallelism 2`: EN passed 1/3 and failed 2; ZH passed 2/3 and failed 1; both had 0 ERROR and neither was rerun. Completed run observations now cover 54/262 targets and 176/806 cases; all-PASS coverage remains 52/262 targets and 170/806 cases. Strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 6 targets / 20 cases have one observation and 208 targets / 630 have none. Next P0 target: agent-untrusted-context-testing; both hashes match W1, existing Claude Code runs do not count as Codex W3, and each language should run the full three-case Eval once. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+### W3-Lite Run 3 Update (Dec 11, 2026)
+
+The current-hash full EN/ZH suites for agent-untrusted-context-testing each passed 3/3 once with 0 ERROR. Completed run observations now cover 56/262 targets and 182/806 cases; all-PASS coverage is 54/262 targets and 176/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 8 targets / 26 cases have one observation and 206 targets / 624 cases have none. Next P0 target: ai-human-oversight-validation. Both current package hashes match W1; existing Claude Code W3 runs are not Codex evidence. Run each full three-case language Eval once. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
