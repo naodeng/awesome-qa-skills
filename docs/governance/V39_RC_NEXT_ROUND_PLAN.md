@@ -354,7 +354,7 @@ QA-038 `agent-trajectory-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一�
 
 ### 并发策略更新（2026-12-11）
 
-skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已用于多个 3–4 case W3-Lite 套件。当前证据支持将 p2 作为默认配置，但不同目标的 case 耗时不具备同目标、同包的串行/并发对照，不能据此量化节省比例。暂不提高至 p4：早前 p4 运行出现过一次共享 system skills 目录安装竞争告警。EN 与 ZH 保持串行；如出现 429 或运行 ERROR，后续运行降为串行。
+skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已用于多个 3–4 case W3-Lite 套件。当前证据支持将 p2 作为默认配置，但不同目标的 case 耗时不具备同目标、同包的串行/并发对照，不能据此量化节省比例。暂不提高至 p4：早前 p4 运行出现过一次共享 system skills 目录安装竞争告警。EN 与 ZH 保持串行。QA-059 中文 `edge-scope-boundary` 仍在 p2 下触发 600 秒 case deadline，日志有 WebSocket/HTTP 超时；并发可减轻并行阶段耗时，不能缩短单个卡住 case 的长尾。ERROR 保留，不自动重跑。
 
 
 ### W3-Lite Run 36 更新（2026-12-11）
@@ -384,3 +384,7 @@ QA-048 `agent-reproducibility-evaluation` 当前 EN/ZH 包哈希与 W1 readiness
 ### W3-Lite Run 42 更新（2026-12-11）
 
 QA-053 `multi-agent-handoff-validation` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮均为每种语言 3 ERROR，不计有效语义结果。本轮完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR，`edge-incomplete-input` 未包含 `INCONCLUSIVE`；ZH 为 3/3 PASS、0 ERROR。失败保留、未重跑。EN 用时 168.7 秒，ZH 用时 144.5 秒。Raw report SHA 与文件重算一致，前后输入指纹匹配；两次运行使用 commit `6ede05fff5d678af6e8cb13db2522f1c9486fcba`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 覆盖为 138/262 targets、452/806 cases；全 PASS 保持 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，88 targets / 294 cases已有一轮观测，126 targets / 356 cases暂无观测。下一 P0 目标 QA-059 `multi-agent-workflow-evaluation`，当前双语包哈希与 W1 readiness 一致；此前同包 W3 两轮均 ERROR。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+### W3-Lite Run 43 更新（2026-12-11）
+
+QA-059 `multi-agent-workflow-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮均为每种语言 3 ERROR。本轮完整 3-case Eval 各单轮、`--parallelism 2`。EN 为 3/3 PASS、0 ERROR，用时 149.7 秒；ZH 为 2 PASS / 0 FAIL / 1 ERROR，`edge-scope-boundary` 在 600 秒 case deadline 后 ERROR，日志出现 Responses WebSocket 与 HTTP 请求超时，没有语义结论且未重跑。ZH wrapper manifest 总耗时 5886.4 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `7d946d9168618d228576e13fc55cecd369918b7e`，`dirty_path_count=1`（既有 `.gitignore` 改动）。本轮新增 2 个目标 / 6 个 case 尝试，其中 5 PASS、1 ERROR；W3-Lite 尝试覆盖升至 140/262 targets、458/806 cases（ERROR 不计 PASS）；全 PASS 仍为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，90 targets / 306 cases已有一次运行尝试，124 targets / 344 cases尚无尝试。下一 P0 QA-060 `evaluation-strategy-design` 当前 EN/ZH 包哈希与 W1 readiness 一致。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

@@ -958,3 +958,14 @@ QA-053 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | 3/3 PASS | `c6121329285e042a0cd517b8cb7848bf8118db93e1b1f04597a1f2db6ad38e94` | `d26dc72330cd52ea3574565d55e1d5424875093cb67f71e6ec70bd70b5c4c5a7` | `9f8b82ec147f0455812ebb9f4d882382b3947c9a8a1db9129d73f446a48e7a4f` | `skill-up-multi-agent-handoff-validation-90fd970535644a5e836de865b9b45221` | `.skill-up-workspaces/v39-w3-lite-multi-agent-handoff-validation-20261211/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 的一次观测，共 5 PASS、1 FAIL。W3-Lite 覆盖为 138/262 targets、452/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，88 targets / 294 cases已有一轮观测，126 targets / 356 cases暂无观测。下一 P0 目标 QA-059 `multi-agent-workflow-evaluation`，当前双语包哈希匹配 W1 readiness。
+
+## W3-Lite Run 43: multi-agent-workflow-evaluation（2026-12-11）
+
+QA-059 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮每种语言均为 3 ERROR。本轮完整 3-case Eval 按语言各单轮、`--parallelism 2`。EN 3/3 PASS、0 ERROR，用时 149.7 秒；ZH 2 PASS / 0 FAIL / 1 ERROR，`edge-scope-boundary` 到达 600 秒 case deadline 后 ERROR，日志显示 Responses WebSocket 与 HTTP 请求超时；该 case 没有语义结果，未重跑。ZH wrapper manifest 记录总耗时 5886.4 秒。Raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `7d946d9168618d228576e13fc55cecd369918b7e`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `5e852382a27cf7edb5b6b14980caa0630392dc928d0acea74f15e53f1a8e773b` | `6fac2e8071b0c6df62dc207985f27235db5f180479306d77e77152f51a44cec3` | `af0c1c045dd72ae0a415d5823dd88e1eec18f056f658f71fff51a2ad6c5a8478` | `skill-up-multi-agent-workflow-evaluation-8c0c130cfc734f4d98225ebd1db78148` | `.skill-up-workspaces/v39-w3-lite-multi-agent-workflow-evaluation-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 0 FAIL / 1 ERROR | `c6121329285e042a0cd517b8cb7848bf8118db93e1b1f04597a1f2db6ad38e94` | `67dce8d6398eb3abc53889a55ff299ad3ea7ee16bd1a4f06667b321087a140a1` | `2a47928d831b1e6c93b92205a57dfe8eaa7844b5a74fd03f1a5b0da8ca5014c7` | `skill-up-multi-agent-workflow-evaluation-5b309153be584bb89abe2cff841b4ccc` | `.skill-up-workspaces/v39-w3-lite-multi-agent-workflow-evaluation-20261211/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 ERROR。W3-Lite 尝试覆盖为 140/262 targets、458/806 cases（ERROR 不计 PASS）；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，90 targets / 306 cases已有一次运行尝试，124 targets / 344 cases尚无尝试。下一 P0 QA-060 `evaluation-strategy-design`，当前双语包哈希匹配 W1 readiness。
