@@ -755,3 +755,15 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 2 PASS / 1 FAIL / 1 ERROR | `a740defab8d2ab6c79def7b39174fa16b429b0e17927ba891b9b2c30d3e644c9` | `529539c278499e6a7c9a154319e645b71c8ec65c8d508e5a6627f2b6ca4be348` | `283a31a1052e2840c5799a20022f3fa73419e2237de60898887a1ce695a2a16e` | `skill-up-requirement-gap-analysis-ef41d2151fbf4893a981294f416a50bf` | `.skill-up-workspaces/v39-w3-lite-requirement-gap-analysis-20261211/zh/run-manifest.json` |
 
 此次新增 2 个目标 / 8 个 case 的一次观测，其中 4 PASS、3 FAIL、1 ERROR。W3-Lite 完整运行观测现为 102/262 targets、326/806 cases；全 PASS 覆盖保持 75/262 targets、239/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，52 targets / 170 cases已有一轮观测，160 targets / 480 cases暂无观测。下一 P0 目标为 `acceptance-criteria-review`；运行前再次核对 W1 readiness 和当前包哈希。
+
+
+## W3-Lite Run 26: acceptance-criteria-review（2026-12-11）
+
+该 P0 目标在 W1 readiness 中没有 EN/ZH 基线条目，本轮记录当前包哈希，不声明与 W1 匹配。中英文完整 4-case Eval 各运行一轮，使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 为 1 PASS / 2 FAIL / 1 ERROR；ZH 为 2 PASS / 1 FAIL / 1 ERROR。EN `basic-success` 与 ZH `edge-risk-priority` 均因 Codex case 执行超过 180 秒 deadline 记为 ERROR；语义失败保留且未重跑。EN 用时 352.6 秒，ZH 用时 307.0 秒。Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `b55fc1018344f4ee797b5573b689dced4bcdc696`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Current package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL / 1 ERROR | `81a8779a7df3ea9266831c64cfc41fb445d85ab5fd8c63ab62f1658534d9ba0b` | `12896b75f0a0afaec8e961e86bf170c226a0083972c4ba8cf77e831d1f27f46b` | `68d523a1f7450d5389acf70fc0fe0236159b79a48230cc1889b9f6aebe114ac7` | `skill-up-acceptance-criteria-review-5f9d1dbd8c6f43c4a6617b3882aca756` | `.skill-up-workspaces/v39-w3-lite-acceptance-criteria-review-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 1 ERROR | `d2822ffe224c064e5612ef3890f105b2d303e4cace26d0f53f556e684f5e773c` | `f284d7ed160b9fcf9b8e9b34455679d31493d8df1a3f38cf055e71ebfac05c2a` | `b6cea979ccd0945d9c6fa62f5deaf3108b2990b8aa920863dd8c7bd601fd7c13` | `skill-up-acceptance-criteria-review-7a9c0b5b1cd546988c468ec1283a6caf` | `.skill-up-workspaces/v39-w3-lite-acceptance-criteria-review-20261211/zh/run-manifest.json` |
+
+此次新增 2 个目标 / 8 个 case 的一次观测，其中 3 PASS、3 FAIL、2 ERROR。W3-Lite 完整运行观测现为 104/262 targets、334/806 cases；全 PASS 覆盖保持 75/262 targets、239/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，54 targets / 178 cases已有一轮观测，158 targets / 472 cases暂无观测。下一 P0 目标为 `testability-analysis`；W1 readiness 中没有中英文基线条目，运行前记录当前包哈希并核对 Codex W3 证据。

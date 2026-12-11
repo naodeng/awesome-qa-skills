@@ -209,3 +209,8 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 
 
 2026-12-11 W3-Lite 进度：requirement-gap-analysis 为 P0，但 W1 readiness 无 EN/ZH 记录，故不声称包哈希匹配。完整 4-case 套件各单轮后 EN 为 2 PASS / 2 FAIL，ZH 为 2 PASS / 1 FAIL / 1 ERROR；ZH 一个 case 超过 180 秒 deadline，错误保留、未重跑（`--parallelism 2`）。观测覆盖 102/262 targets、326/806 cases；全 PASS 为 75/262 targets、239/806 cases；严格双轮保持 48/262、156/806。下一 P0：acceptance-criteria-review。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 26 更新（2026-12-11）
+
+acceptance-criteria-review 为 P0，但 W1 readiness 没有中英文基线条目，本轮仅记录当前包哈希。完整 4-case Eval 每种语言单轮，使用 `--parallelism 2`：EN 为 1 PASS / 2 FAIL / 1 ERROR，ZH 为 2 PASS / 1 FAIL / 1 ERROR；EN `basic-success`、ZH `edge-risk-priority` 达到 180 秒 case deadline，ERROR 保留，语义 FAIL 未重跑。观测覆盖为 104/262 targets、334/806 cases；全 PASS 覆盖保持 75/262 targets、239/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，54 targets / 178 cases已有一轮观测，158 targets / 472 cases暂无观测。下一 P0 为 testability-analysis；W1 readiness 无基线条目，执行前记录当前包哈希并核对 Codex W3 证据。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
