@@ -346,3 +346,8 @@ Current EN/ZH `test-repair-validation` package hashes match W1 readiness. Each f
 ### W3-Lite Run 34 Update (Dec 11, 2026)
 
 Current EN/ZH `self-healing-test-review` package hashes match W1 readiness. Each full four-case Eval ran once with `--parallelism 2`; both returned 4/4 PASS and 0 ERROR. Coverage is now 122/262 targets and 402/806 cases; all-PASS coverage is 81/262 targets and 259/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 72 targets / 244 cases have one observation and 142 targets / 406 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 35 Update (Dec 11, 2026)
+
+Current EN/ZH `agent-trajectory-evaluation` hashes match W1 readiness. Each full three-case Eval ran once with `--parallelism 2`: both returned 2 PASS / 1 semantic FAIL and 0 ERROR. `basic-success` omitted `TRUSTWORTHY` in ZH, and omitted `TRUSTWORTHY` and `evidence` in EN; both failures were preserved without rerun. Coverage is now 124/262 targets and 408/806 cases; all-PASS coverage remains 81/262 targets and 259/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 74 targets / 250 cases have one observation and 140 targets / 400 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

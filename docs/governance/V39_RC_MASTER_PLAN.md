@@ -254,3 +254,8 @@ QA-030 `test-repair-validation` 当前 EN/ZH 包哈希与 W1 readiness 一致；
 ### W3-Lite Run 34 更新（2026-12-11）
 
 QA-031 `self-healing-test-review` 当前 EN/ZH 包哈希与 W1 readiness 一致；双语完整 4-case Eval 各单轮，使用 `--parallelism 2`，均 4/4 PASS、0 ERROR。至少一轮 W3-Lite 覆盖升至 122/262 targets、402/806 cases；全 PASS 为 81/262 targets、259/806 cases；严格双轮保持 48/262 targets、156/806 cases。严格双轮未完成项中，72 targets / 244 cases已有一轮观测，142 targets / 406 cases暂无观测。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 35 更新（2026-12-11）
+
+QA-038 `agent-trajectory-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致；完整 3-case Eval 各单轮，使用 `--parallelism 2`：双语均为 2 PASS / 1 语义 FAIL、0 ERROR。失败均为 `basic-success`：英文缺少 `TRUSTWORTHY` 和 `evidence`，中文缺少 `TRUSTWORTHY`；均未重跑。观测覆盖升至 124/262 targets、408/806 cases；全 PASS 保持 81/262 targets、259/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，74 targets / 250 cases已有一轮观测，140 targets / 400 cases暂无观测。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
