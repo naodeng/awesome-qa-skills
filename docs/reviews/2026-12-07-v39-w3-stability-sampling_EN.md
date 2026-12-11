@@ -845,3 +845,15 @@ The current EN/ZH package hashes for QA-029 match W1 readiness. Older Claude Cod
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `b4678f2b4ff270f86d45e18662d5b496c6f397447c68c1358ea04406e6ce7baa` | `ef81717b44a8ec77414813b2a770f96b69ddf8339f1bc090aaa026e1b1fc7e36` | `f3268736dd4236cc13ed1191ffa961420b702edb07438cf24b715530e1fddf5e` | `skill-up-ai-test-repair-d0d6e4edfe7d49dca912d60b184ccbef` | `.skill-up-workspaces/v39-w3-lite-ai-test-repair-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 6 cases, with 5 PASS and 1 FAIL. W3-Lite coverage is now 118/262 targets and 386/806 cases; all-PASS coverage remains 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 68 targets / 230 cases have one observation and 146 targets / 420 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence.
+
+
+## W3-Lite Run 33: test-repair-validation (Dec 11, 2026)
+
+The current EN/ZH package hashes for QA-030 match W1 readiness; no prior valid Codex W3 observation was found. Each full four-case Eval ran once with skill-up 0.15.0, Codex CLI 0.171.0, and `--parallelism 2`. EN returned 4/4 PASS; ZH returned 2 PASS / 2 FAIL; both had 0 ERROR. ZH `basic-success` omitted `VALID`; `edge-incomplete-input` omitted `INCONCLUSIVE` and `缺口`. Neither semantic failure was rerun. EN took 153.9 seconds and ZH took 151.9 seconds. Raw report hashes match recomputed file hashes, before/after input fingerprints match, and both runs used commit `8de9a746395bde1f41779c0d19f38d969e6587f8`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 4/4 PASS | `678d73a8d4a6f1240eb4d12e8701043265c5ef35f7cb10dfdafbd7732e256ee5` | `5ca440fe65ccec078cffcdb1b5805bb64915b35b3a1b11f14ffe0d35c147dbe1` | `5808269be57d89d9b3f3938d0e97ff89317c41edd6f861c5c1a38ac393012efc` | `skill-up-test-repair-validation-a39fb80f58e84cb4957162191fe6d9c1` | `.skill-up-workspaces/v39-w3-lite-test-repair-validation-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 2 FAIL / 0 ERROR | `adac1972d0b9eb6ad891b7524af505a129f9c7d32bf31fadf5ea13b26802d5d3` | `dd48a046d1496848f4c6e961235fd3063a9f86804a899bcc3b243bfb3db5681` | `f3ca2066b17899d1230ee94cdfc3967e351bd72db03ac51cd47c329f21185410` | `skill-up-test-repair-validation-c5a3d31bc0a6403d9db9e036609e6d80` | `.skill-up-workspaces/v39-w3-lite-test-repair-validation-20261211/zh/run-manifest.json` |
+
+This adds one observation for 2 targets / 8 cases, with 6 PASS and 2 FAIL. W3-Lite coverage is now 120/262 targets and 394/806 cases; all-PASS coverage remains 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 70 targets / 236 cases have one observation and 144 targets / 414 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence.

@@ -845,3 +845,15 @@ QA-029 的 EN/ZH 当前包哈希与 W1 readiness 一致；此前存在旧 Claude
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `b4678f2b4ff270f86d45e18662d5b496c6f397447c68c1358ea04406e6ce7baa` | `ef81717b44a8ec77414813b2a770f96b69ddf8339f1bc090aaa026e1b1fc7e36` | `f3268736dd4236cc13ed1191ffa961420b702edb07438cf24b715530e1fddf5e` | `skill-up-ai-test-repair-d0d6e4edfe7d49dca912d60b184ccbef` | `.skill-up-workspaces/v39-w3-lite-ai-test-repair-20261211/zh/run-manifest.json` |
 
 本次新增 2 个目标 / 6 个 case 的一次观测，共 5 PASS、1 FAIL。W3-Lite 覆盖现为 118/262 targets、386/806 cases；全 PASS 为 79/262 targets、251/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，68 targets / 230 cases已有一轮观测、146 targets / 420 cases暂无观测。下一目标从剩余 P0 队列按优先级选择，执行前核对 W1 和 Codex W3 证据。
+
+
+## W3-Lite Run 33: test-repair-validation (2026-12-11)
+
+QA-030 的 EN/ZH 当前包哈希与 W1 readiness 一致；此前没有有效 Codex W3 观测。EN/ZH 完整 4-case Eval 各运行一轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 4/4 PASS；ZH 为 2 PASS / 2 FAIL；两侧均 0 ERROR。ZH `basic-success` 输出未包含 `VALID`，`edge-incomplete-input` 未包含 `INCONCLUSIVE` 和 `缺口`，两个语义 FAIL 均未重跑。EN 用时 153.9 秒，ZH 用时 151.9 秒。Raw report SHA 与文件重算一致，前后输入指纹匹配；两次运行使用 commit `8de9a746395bde1f41779c0d19f38d969e6587f8`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 4/4 PASS | `678d73a8d4a6f1240eb4d12e8701043265c5ef35f7cb10dfdafbd7732e256ee5` | `5ca440fe65ccec078cffcdb1b5805bb64915b35b3a1b11f14ffe0d35c147dbe1` | `5808269be57d89d9b3f3938d0e97ff89317c41edd6f861c5c1a38ac393012efc` | `skill-up-test-repair-validation-a39fb80f58e84cb4957162191fe6d9c1` | `.skill-up-workspaces/v39-w3-lite-test-repair-validation-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 2 FAIL / 0 ERROR | `adac1972d0b9eb6ad891b7524af505a129f9c7d32bf31fadf5ea13b26802d5d3` | `dd48a046d1496848f4c6e961235fd3063a9f86804a899bcc3b243bfb3db5681` | `f3ca2066b17899d1230ee94cdfc3967e351bd72db03ac51cd47c329f21185410` | `skill-up-test-repair-validation-c5a3d31bc0a6403d9db9e036609e6d80` | `.skill-up-workspaces/v39-w3-lite-test-repair-validation-20261211/zh/run-manifest.json` |
+
+本次新增 2 个目标 / 8 个 case 的一次观测，共 6 PASS、2 FAIL。W3-Lite 覆盖现为 120/262 targets、394/806 cases；全 PASS 为 79/262 targets、251/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，70 targets / 236 cases已有一轮观测、144 targets / 414 cases暂无观测。下一目标从剩余 P0 队列按优先级选择，执行前核对 W1 与 Codex W3 证据。

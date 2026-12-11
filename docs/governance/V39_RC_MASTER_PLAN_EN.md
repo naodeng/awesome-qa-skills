@@ -244,3 +244,8 @@ QA-017 `test-implementation-coupling-review` current EN/ZH package hashes match 
 ### W3-Lite Run 32 Update (Dec 11, 2026)
 
 QA-029 `ai-test-repair` current EN/ZH package hashes match W1. Each full three-case Eval ran once with `--parallelism 2`: EN passed 3/3 and ZH passed 2 with 1 semantic FAIL; both had 0 ERROR. ZH `basic-success` omitted the required `WAIT` assertion token and was not rerun. Coverage is now 118/262 targets and 386/806 cases; all-PASS coverage remains 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Among the 214 strict-incomplete items, 68 targets / 230 cases have one observation and 146 targets / 420 cases have none. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 33 Update (Dec 11, 2026)
+
+QA-030 `test-repair-validation` current EN/ZH package hashes match W1 readiness. Each full four-case Eval ran once with `--parallelism 2`: EN returned 4/4 PASS; ZH returned 2 PASS / 2 semantic FAIL; both had 0 ERROR. ZH `basic-success` omitted `VALID`, and `edge-incomplete-input` omitted `INCONCLUSIVE` and `缺口`; neither was rerun. Coverage is now 120/262 targets and 394/806 cases; all-PASS coverage remains 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Among the 214 strict-incomplete items, 70 targets / 236 cases have one observation and 144 targets / 414 cases have none. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

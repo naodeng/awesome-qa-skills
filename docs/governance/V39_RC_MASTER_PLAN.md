@@ -244,3 +244,8 @@ QA-017 `test-implementation-coupling-review` EN/ZH 当前包哈希与 W1 readine
 ### W3-Lite Run 32 更新（2026-12-11）
 
 QA-029 `ai-test-repair` EN/ZH 当前包哈希均匹配 W1；完整 3-case Eval 各单轮，使用 `--parallelism 2`：EN 3/3 PASS，ZH 2 PASS / 1 语义 FAIL，0 ERROR。ZH `basic-success` 输出缺少 `WAIT` 断言 token，未重跑。观测覆盖为 118/262 targets、386/806 cases；全 PASS 保持 79/262 targets、251/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，68 targets / 230 cases已有一轮观测，146 targets / 420 cases暂无观测。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 33 更新（2026-12-11）
+
+QA-030 `test-repair-validation` 当前 EN/ZH 包哈希与 W1 readiness 一致；完整 4-case Eval 各单轮，使用 `--parallelism 2`：EN 4/4 PASS，ZH 2 PASS / 2 语义 FAIL，均 0 ERROR。ZH `basic-success` 未输出 `VALID`，`edge-incomplete-input` 未输出 `INCONCLUSIVE` 与 `缺口`；均保留且未重跑。观测覆盖为 120/262 targets、394/806 cases；全 PASS 保持 79/262 targets、251/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，70 targets / 236 cases已有一轮观测，144 targets / 414 cases暂无观测。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
