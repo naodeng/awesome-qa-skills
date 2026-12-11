@@ -200,3 +200,6 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 
 
 2026-12-11 W3-Lite 进度：ai-generated-code-verification EN/ZH 当前哈希完整套件均单轮 3/3 PASS、0 ERROR（`--parallelism 2`）。观测覆盖 96/262 targets、296/806 cases；全 PASS 为 75/262 targets、239/806 cases；严格双轮保持 48/262、156/806。下一 P0：requirements-analysis。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+2026-12-11 W3-Lite 进度：requirements-analysis 为 P0，但 W1 readiness 无 EN/ZH 记录，故不声称包哈希匹配。完整 6-case 套件各单轮后 EN 为 0 PASS / 4 FAIL / 2 ERROR，ZH 为 4 PASS / 1 FAIL / 1 ERROR；judge 配置/输出错误保留，未重跑（`--parallelism 2`）。观测覆盖 98/262 targets、308/806 cases；全 PASS 为 75/262 targets、239/806 cases；严格双轮保持 48/262、156/806。下一 P0：requirements-analysis-plus。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

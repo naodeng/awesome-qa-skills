@@ -200,3 +200,6 @@ Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `contract-
 
 
 Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `ai-generated-code-verification` both passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations cover 96/262 targets and 296/806 cases; all-PASS coverage is 75/262 targets and 239/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `requirements-analysis`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+Dec 11, 2026 W3-Lite progress: `requirements-analysis` is P0, but W1 readiness has no EN/ZH entries, so no package-hash match is claimed. The full six-case suites ran once: EN returned 0 PASS / 4 FAIL / 2 ERROR and ZH returned 4 PASS / 1 FAIL / 1 ERROR; judge configuration/output errors were preserved without reruns (`--parallelism 2`). Observations cover 98/262 targets and 308/806 cases; all-PASS coverage remains 75/262 targets and 239/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `requirements-analysis-plus`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

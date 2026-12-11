@@ -286,3 +286,8 @@ The current-hash full EN/ZH suites for contract-drift-analysis each ran once wit
 ### W3-Lite Run 22 Update (Dec 11, 2026)
 
 The current-hash full EN/ZH suites for ai-generated-code-verification each passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations now cover 96/262 targets and 296/806 cases; all-PASS coverage is 75/262 and 239/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 46 targets / 140 cases have one round and 166 targets / 510 cases have none. Next P0 target: requirements-analysis; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 23 Update (Dec 11, 2026)
+
+`requirements-analysis` is P0, but W1 readiness has no EN/ZH baseline entries, so this run records current package hashes without claiming a match. The full six-case EN/ZH suites ran once, returning 0 PASS / 4 FAIL / 2 ERROR and 4 PASS / 1 FAIL / 1 ERROR respectively; judge errors were preserved without reruns using `--parallelism 2`. Observations now cover 98/262 targets and 308/806 cases; all-PASS coverage remains 75/262 and 239/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 48 targets / 152 cases have one round and 164 targets / 498 cases have none. Next P0 target: requirements-analysis-plus; check W1 readiness and current package hashes before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

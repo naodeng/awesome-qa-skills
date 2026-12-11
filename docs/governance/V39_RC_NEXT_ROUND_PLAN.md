@@ -286,3 +286,8 @@ contract-drift-analysis EN/ZH 当前哈希完整套件各单轮：EN 3/3 PASS，
 ### W3-Lite Run 22 更新（2026-12-11）
 
 ai-generated-code-verification EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR，使用 `--parallelism 2`。观测覆盖为 96/262 targets、296/806 cases；全 PASS 覆盖为 75/262、239/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，46 targets / 140 cases有一轮，166 targets / 510 cases暂无观测。下一 P0 为 requirements-analysis；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 23 更新（2026-12-11）
+
+requirements-analysis 是 P0，但 W1 readiness 没有中英文基线记录，本轮只记录当前包哈希，不声明匹配。EN/ZH 完整 6-case 套件各单轮后分别为 0 PASS / 4 FAIL / 2 ERROR 和 4 PASS / 1 FAIL / 1 ERROR；judge 错误保留且没有重跑，使用 `--parallelism 2`。观测覆盖为 98/262 targets、308/806 cases；全 PASS 覆盖为 75/262、239/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，48 targets / 152 cases有一轮，164 targets / 498 cases暂无观测。下一 P0 为 requirements-analysis-plus；执行前核对 W1 readiness 和当前包哈希。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
