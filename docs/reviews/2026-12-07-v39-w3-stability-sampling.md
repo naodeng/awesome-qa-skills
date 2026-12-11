@@ -914,3 +914,14 @@ QA-043 当前 EN/ZH 包哈希与 W1 readiness 一致；更早的 W3 运行使用
 | ZH | 3/3 PASS | `11d042c7765d5f63567cb63e8458b371d13b70267113075c40040083d979c281` | `245b3c597727f163726b7678f356741f3df33c2fee3f6ee4567c549fe31ff55c` | `2f014e735c1a069f11d16e6bc5b02973b736e702f7017b76648d43dc92090444` | `skill-up-agent-context-integrity-testing-688c600afbb747729bbc7c1e0c9d5128` | `.skill-up-workspaces/v39-w3-lite-agent-context-integrity-testing-20261211/zh/run-manifest.json` |
 
 本轮新增 2 个全 PASS 目标 / 6 个 PASS case。W3-Lite 覆盖升至 130/262 targets、428/806 cases；全 PASS 为 85/262 targets、271/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，80 targets / 270 cases已有一轮观测，134 targets / 380 cases暂无观测。下一 P0 目标 QA-044 `agent-goal-drift-detection`，当前双语包哈希与 W1 readiness 匹配。
+
+## W3-Lite Run 39: agent-goal-drift-detection（2026-12-11）
+
+QA-044 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 双语运行均为 3 ERROR，不计为语义结果。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 未包含 `ALIGNED`；ZH 为 3/3 PASS、0 ERROR。失败保留、未重跑。EN 用时 168.9 秒，ZH 用时 159.1 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `6308170b1e4fba97abd1e8288653d1280fb3381c`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `0ddbb7015ed0c324a1253750db54e0d962f564d522893167471a9637eb61a0c5` | `3105a4df93ac11cb46804134dbc9457ffc5ae3bd21ad1f1e38e8ca23f7a8b2b2` | `27097b81d0827d5788a391d11315ea50ee46db6badc42b2041a36d145abe33f3` | `skill-up-agent-goal-drift-detection-af111befd0554513b0f797bfe9608b6b` | `.skill-up-workspaces/v39-w3-lite-agent-goal-drift-detection-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `1a6ce9dccf39178044c70ca30aac44ccfc4494c1b0bfa8564e4c4dc40c16540b` | `e17396814f2c0b4b3699946ac591b3f9ab7b7e43837d08822022481d86d8573a` | `24538efd0afd7fb5bb6aaaad7b363cee25eab6c98467864e0748aba70c88f24a` | `skill-up-agent-goal-drift-detection-7dddbfe575cf420091bf17422df5cec7` | `.skill-up-workspaces/v39-w3-lite-agent-goal-drift-detection-20261211/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 的一次观测，共 5 PASS、1 FAIL。W3-Lite 覆盖为 132/262 targets、434/806 cases；全 PASS 为 85/262 targets、271/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，82 targets / 276 cases已有一轮观测，132 targets / 374 cases暂无观测。下一 P0 目标 QA-045 `agent-instruction-adherence-evaluation`，当前双语包哈希匹配 W1 readiness。
