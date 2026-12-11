@@ -807,3 +807,17 @@ Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 c
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `b4e7fd80bd5277147d259a0ed7da03c50e5dbf7255e1540bf7c88c67829f9d5d` | `765d3b2f0f8e28b88579f375372b5b3badb69e5e4933f979a60e46c2a69f42db` | `7637ec7481fa83b31eb22f68c9ef9c66b49fecebdc40a87406400920723561aa` | `skill-up-test-generation-context-engineering-e712596bf3fd4eab93e8720c5f78bb3f` | `.skill-up-workspaces/v39-w3-lite-test-generation-context-engineering-20261211/zh/run-manifest.json` |
 
 此次新增 2 个目标 / 6 个 case 的一次观测，其中 4 PASS、2 FAIL。W3-Lite 完整运行观测现为 112/262 targets、368/806 cases；全 PASS 覆盖保持 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，62 targets / 212 cases已有一轮观测，150 targets / 438 cases暂无观测。下一 P0 候选为 `test-oracle-validation`（QA-015）；EN/ZH 当前包哈希与 W1 readiness 一致、各有 3 个 case，之前同包 W3 Round 1 为 3 ERROR，执行前继续核对相关证据。
+
+
+## W3-Lite Run 30: test-oracle-validation (2026-12-11)
+
+QA-015 的 EN/ZH 当前 Skill 包哈希均与 W1 readiness 一致；此前同包 W3 Round 1 的三项 case 在两种语言均为 ERROR，因此不构成有效 PASS 或稳定性轮次。本次每种语言对完整 3-case Eval 各运行一次，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。两侧均为 2 PASS / 1 FAIL / 0 ERROR，失败 case 均为 `basic-success`，其输出未包含预期的 `VALID`；该语义失败未重跑。EN 用时 116.5 秒，ZH 用时 108.1 秒。
+
+ZH 首次在沙箱内启动时，Codex app-server 初始化被系统拒绝，三项只产生执行 ERROR，未形成可用语义结果。保留该次原始材料于 `.skill-up-workspaces/v39-w3-lite-test-oracle-validation-20261211/zh/`；随后用已授权的沙箱外调用进行一次有效的中文单轮，材料位于 `.skill-up-workspaces/v39-w3-lite-test-oracle-validation-20261211/zh-authorized/`。仅将后者计入 W3-Lite 覆盖。两种语言的有效运行都使用 commit `ac122099ab8fedbd044ca63367c161d1adbd1c17`，`dirty_path_count=1`（既有 `.gitignore` 改动）；前后输入指纹相同，raw report SHA 与文件重算一致。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `0560b30f0bf173f34402d66b266f5ddff630d74c80409d493c452799bc57133f` | `ec2012e8505a040050e345f0aa62c17f5792706b5c18ed426c3240b8d388337e` | `005c9b083f270345ba22880f8b610bad7e6e233bd8344e736387cf4f80a31769` | `skill-up-test-oracle-validation-bf63ab56b1a241918577b1647d314bea` | `.skill-up-workspaces/v39-w3-lite-test-oracle-validation-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `d01639a405866481c27ad519aa9d609f864d351271b372d176aa224493a4bcd0` | `50c6bc7dbeae3608a715b76200f256e0530e7e5da3e954d019c53b781fb57e41` | `44eef80a2cdb24b0b6d63fde268768fbe7e75750c86e0c4388e52bdd2d268509` | `skill-up-test-oracle-validation-1e01ff9edaba4ec4b8b97bc7926a5dfe` | `.skill-up-workspaces/v39-w3-lite-test-oracle-validation-20261211/zh-authorized/run-manifest.json` |
+
+本次新增 2 个目标 / 6 个 case 的一次有效观测，共 4 PASS、2 FAIL。W3-Lite 至少一次有效观测覆盖现为 114/262 targets、374/806 cases；全 PASS 覆盖保持 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，64 targets / 218 cases已有一轮观测，148 targets / 432 cases暂无观测。并发观察：p4 在此前两个三 case 目标中部分总时长较短，但曾出现 Codex 共享 skills 目录安装竞争告警；本轮 p2 每语言约两分钟完成，且没有此类告警。由于目标任务不同，这不是受控性能对比；后续默认 p2，只有稳定性基准确认后再提高并发。下一轮从剩余 P0 队列按优先级选择，先核对 W1 与 Codex W3 证据。
