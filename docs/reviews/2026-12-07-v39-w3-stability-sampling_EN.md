@@ -647,3 +647,15 @@ The current EN/ZH package hashes for this P0 target match W1 readiness. Each ful
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `1e64af49ff3ba35ffe4975af74cab3a0856b378f49aadffe8d037d99e3f28838` | `8df295001a6be6f702b4722419daf22a21dd88ed8fe414523f91415950502afe` | `c350ab951eab5929aa70fb2d8920374d0b79cad581a259c7251dda786229a2be` | `skill-up-data-migration-validation-84e9d2fd56a04a73b5aec8b5eb6503c1` | `.skill-up-workspaces/v39-w3-lite-data-migration-validation-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 6 cases, with 4 PASS and 2 FAIL. Completed W3-Lite observations now cover 84/262 targets and 260/806 cases; all-PASS coverage remains 67/262 targets and 215/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 34 targets / 104 cases have one observation and 178 targets / 546 cases have none. Next P0 target: `data-quality-rule-design`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.
+
+
+## W3-Lite Run 17: data-quality-rule-design (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness. Each full three-case Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 2`. EN returned 2 PASS / 1 semantic FAIL / 0 ERROR (`basic-success`); ZH passed 3/3. The main-path case took a long time in both languages; EN took 464.6 seconds and ZH 429.9 seconds. Raw report SHA values match the files, before/after fingerprints match, and both runs used commit `7f6406d39fff0e5ae86be5737f4d8ad3c9dfb1ed`; `dirty_path_count=1` (the pre-existing `.gitignore` change). The failed case was not rerun.
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `3bae97348bdbbf9ed333350097030f33efb457ccb1030b46bd2c3c10162db8ea` | `917d9af02e89f5ba7355e34e505cc914bd863a311e46bfccf899468bf448f417` | `243c2dd69b38d9c41634043c7c2bd77e33d8d2909a4d27e55a95923aabfd9985` | `skill-up-data-quality-rule-design-f283d9d0bda241e6b220b29eae280ce7` | `.skill-up-workspaces/v39-w3-lite-data-quality-rule-design-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `cae5eb7a88743ae98386852e57becd274f07b85f01f4d2d610a85e678323ed13` | `98c7aa2af9e238f8c28e5cd71ab3d795ac2750669327f6740287cb84229d04d4` | `8fd78e38ba1f1924f48156c88c0a894c2e10862af2b3d049dde0ede0df68511a` | `skill-up-data-quality-rule-design-d5104be63e344fa386b4b8e5f4d23b46` | `.skill-up-workspaces/v39-w3-lite-data-quality-rule-design-20261211/zh/run-manifest.json` |
+
+This adds one observation for 2 targets / 6 cases, with 5 PASS and 1 FAIL. Completed W3-Lite observations now cover 86/262 targets and 266/806 cases; all-PASS coverage is 68/262 targets and 218/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 36 targets / 110 cases have one observation and 176 targets / 540 cases have none. Next P0 target: `cdc-consistency-testing`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.

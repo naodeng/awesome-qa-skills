@@ -182,3 +182,6 @@ Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `data-reco
 
 
 Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `data-migration-validation` each ran once with `--parallelism 2`, returning 2/3 PASS, 1 semantic FAIL, and 0 ERROR; `basic-success` was not rerun. Observations cover 84/262 targets and 260/806 cases; all-PASS coverage remains 67/262 targets and 215/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `data-quality-rule-design`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `data-quality-rule-design` each ran once with `--parallelism 2`; EN returned 2/3 PASS and 1 semantic FAIL, ZH passed 3/3, and both had 0 ERROR. Observations cover 86/262 targets and 266/806 cases; all-PASS coverage is 68/262 targets and 218/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `cdc-consistency-testing`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

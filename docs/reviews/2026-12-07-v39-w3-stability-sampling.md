@@ -647,3 +647,15 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `1e64af49ff3ba35ffe4975af74cab3a0856b378f49aadffe8d037d99e3f28838` | `8df295001a6be6f702b4722419daf22a21dd88ed8fe414523f91415950502afe` | `c350ab951eab5929aa70fb2d8920374d0b79cad581a259c7251dda786229a2be` | `skill-up-data-migration-validation-84e9d2fd56a04a73b5aec8b5eb6503c1` | `.skill-up-workspaces/v39-w3-lite-data-migration-validation-20261211/zh/run-manifest.json` |
 
 此次新增 2 个目标 / 6 个 case 的一次观测，其中 4 PASS、2 FAIL。W3-Lite 完整运行观测现为 84/262 targets、260/806 cases；全 PASS 覆盖保持 67/262 targets、215/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，34 targets / 104 cases已有一轮观测，178 targets / 546 cases暂无观测。下一 P0 目标为 `data-quality-rule-design`；运行前再次确认双语 W1 哈希与 Codex W3 证据。
+
+
+## W3-Lite Run 17: data-quality-rule-design（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致。完整 3-case Eval 各运行一轮，使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 为 2 PASS / 1 FAIL / 0 ERROR（`basic-success` 语义失败）；ZH 为 3/3 PASS。两语言主路径 case 均耗时较长；EN 用时 464.6 秒，ZH 用时 429.9 秒。Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `7f6406d39fff0e5ae86be5737f4d8ad3c9dfb1ed`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。失败 case 未重跑。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `3bae97348bdbbf9ed333350097030f33efb457ccb1030b46bd2c3c10162db8ea` | `917d9af02e89f5ba7355e34e505cc914bd863a311e46bfccf899468bf448f417` | `243c2dd69b38d9c41634043c7c2bd77e33d8d2909a4d27e55a95923aabfd9985` | `skill-up-data-quality-rule-design-f283d9d0bda241e6b220b29eae280ce7` | `.skill-up-workspaces/v39-w3-lite-data-quality-rule-design-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `cae5eb7a88743ae98386852e57becd274f07b85f01f4d2d610a85e678323ed13` | `98c7aa2af9e238f8c28e5cd71ab3d795ac2750669327f6740287cb84229d04d4` | `8fd78e38ba1f1924f48156c88c0a894c2e10862af2b3d049dde0ede0df68511a` | `skill-up-data-quality-rule-design-d5104be63e344fa386b4b8e5f4d23b46` | `.skill-up-workspaces/v39-w3-lite-data-quality-rule-design-20261211/zh/run-manifest.json` |
+
+此次新增 2 个目标 / 6 个 case 的一次观测，其中 5 PASS、1 FAIL。W3-Lite 完整运行观测现为 86/262 targets、266/806 cases；全 PASS 覆盖为 68/262 targets、218/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，36 targets / 110 cases已有一轮观测，176 targets / 540 cases暂无观测。下一 P0 目标为 `cdc-consistency-testing`；运行前再次确认双语 W1 哈希与 Codex W3 证据。

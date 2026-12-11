@@ -256,3 +256,8 @@ data-reconciliation-testing EN/ZH 当前哈希完整套件各单轮：EN 3/3 PAS
 ### W3-Lite Run 16 更新（2026-12-11）
 
 data-migration-validation EN/ZH 当前哈希完整套件各单轮 2/3 PASS、1 FAIL、0 ERROR；`basic-success` 语义失败未重跑，使用 `--parallelism 2`。观测覆盖为 84/262 targets、260/806 cases；全 PASS 覆盖为 67/262、215/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，34 targets / 104 cases有一轮，178 targets / 546 cases暂无观测。下一 P0 为 data-quality-rule-design；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 17 更新（2026-12-11）
+
+data-quality-rule-design EN/ZH 当前哈希完整套件各单轮：EN 2/3 PASS、1 FAIL，ZH 3/3 PASS，均 0 ERROR，使用 `--parallelism 2`；EN 的 `basic-success` 语义失败未重跑。观测覆盖为 86/262 targets、266/806 cases；全 PASS 覆盖为 68/262、218/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，36 targets / 110 cases有一轮，176 targets / 540 cases暂无观测。下一 P0 为 cdc-consistency-testing；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
