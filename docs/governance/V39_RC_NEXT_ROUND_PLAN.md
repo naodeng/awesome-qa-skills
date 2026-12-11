@@ -216,3 +216,8 @@ ai-quality-drift-detection EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 
 ### W3-Lite Run 8 更新（2026-12-11）
 
 ai-production-trace-analysis EN/ZH 当前哈希完整套件各一轮（`--parallelism 2`），均为 2/3 PASS、1 FAIL、0 ERROR，失败均是 basic-success，未重跑。观测覆盖达到 66/262 targets、212/806 cases；全 PASS 覆盖仍为 57/262、185/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，18 targets / 56 cases有一轮，196 targets / 594 cases暂无观测。下一 P0 为 ai-feedback-loop-design；执行前核对 W1 包哈希与 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 9 更新（2026-12-11）
+
+ai-feedback-loop-design EN/ZH 当前哈希完整套件各一轮：EN 0/3 PASS、ZH 1/3 PASS，合计 5 个语义 FAIL、0 ERROR，未重跑；均使用 `--parallelism 2`。观测覆盖为 68/262 targets、218/806 cases；全 PASS 覆盖为 57/262、185/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，20 targets / 62 cases有一轮，194 targets / 588 cases暂无观测。下一 P0 为 business-workflow-testing；执行前核对 W1 包哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

@@ -551,3 +551,15 @@ The current EN/ZH package hashes for this P0 target match W1 readiness. Each ful
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `6d7ecafaef95f8417b958a16a421d8ec6bbcac78d4e06030ebe5f03ac6899e47` | `2b4c9a8a99d341553f39ce0f6fdb1f1352d12e75653662ae038a0f8b22c067b0` | `4c35c133fcbf3a0cb84ce7795137e3f515ed9648521e5c453bae0819c88ef34b` | `skill-up-ai-production-trace-analysis-a5d411a203984a7fa62c721b385683d8` | `.skill-up-workspaces/v39-w3-lite-ai-production-trace-analysis-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 6 cases, with 4 PASS and 2 FAIL. Completed W3-Lite observations now cover 66/262 targets and 212/806 cases; all-PASS coverage remains 57/262 targets and 185/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 18 targets / 56 cases have one observation and 196 targets / 594 cases have none. Next P0 target: `ai-feedback-loop-design`; recheck its EN/ZH W1 hashes and qualifying Codex W3 evidence before execution.
+
+
+## W3-Lite Run 9: ai-feedback-loop-design (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness. Each full three-case Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 2`. EN returned 0 PASS / 3 FAIL; ZH returned 1 PASS / 2 FAIL; both had 0 ERROR. Failures were semantic and were not rerun. EN took 198.2 seconds and ZH 187.7 seconds. Raw report SHA values match the files, before/after fingerprints match, and both runs used commit `f9733cec6f1b6292ed4381bec9ec6e464e774678`; `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 0 PASS / 3 FAIL / 0 ERROR | `bc7e8d3f9bfb20e8951ff1bc31a14ef81ed3530e6b4fab1813161c29372c2a92` | `91b6b865eb88aff2b3f4f5648a0eb50646e9f5dc8e315fbaeb6724bae6cf2988` | `5727c056ca75faae28603ce3f0bb2d727e0bf9ec239770a0b90a166337a0cf4f` | `skill-up-ai-feedback-loop-design-e0041572b0294d728239b4053b19d9f2` | `.skill-up-workspaces/v39-w3-lite-ai-feedback-loop-design-20261211/en/run-manifest.json` |
+| ZH | 1 PASS / 2 FAIL / 0 ERROR | `0725cedb115bf1cf178c89130d4c2a803e90c3b000652be8aebf99bee2a9bbfb` | `39a037590ade7b93155ac1a10b3528bdaa37c3daf9cf5a861bc7cb22b93188d8` | `701abfcb3716e138b639bfd960777307ef7db8182e189359a2658303cf3f87ae` | `skill-up-ai-feedback-loop-design-d6e031dadf1a4d5b809eb15ec3883ff3` | `.skill-up-workspaces/v39-w3-lite-ai-feedback-loop-design-20261211/zh/run-manifest.json` |
+
+This adds one observation for 2 targets / 6 cases, with 1 PASS and 5 FAIL. Completed W3-Lite observations now cover 68/262 targets and 218/806 cases; all-PASS coverage remains 57/262 targets and 185/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 20 targets / 62 cases have one observation and 194 targets / 588 cases have none. Next P0 target: `business-workflow-testing`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.

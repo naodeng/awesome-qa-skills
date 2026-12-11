@@ -216,3 +216,8 @@ The current-hash full EN/ZH suites for ai-quality-drift-detection each passed 3/
 ### W3-Lite Run 8 Update (Dec 11, 2026)
 
 The current-hash full EN/ZH suites for ai-production-trace-analysis each ran once with `--parallelism 2`: both returned 2/3 PASS, 1 FAIL, and 0 ERROR. The failed case was `basic-success` in both languages and was not rerun. Observations now cover 66/262 targets and 212/806 cases; all-PASS coverage remains 57/262 and 185/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 18 targets / 56 cases have one round and 196 targets / 594 cases have none. Next P0 target: ai-feedback-loop-design; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 9 Update (Dec 11, 2026)
+
+The current-hash full EN/ZH suites for ai-feedback-loop-design each ran once with `--parallelism 2`: EN returned 0/3 PASS and ZH returned 1/3 PASS, for five semantic FAILs and 0 ERROR. No case was rerun. Observations cover 68/262 targets and 218/806 cases; all-PASS coverage remains 57/262 and 185/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 20 targets / 62 cases have one round and 194 targets / 588 cases have none. Next P0 target: business-workflow-testing; check W1 hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
