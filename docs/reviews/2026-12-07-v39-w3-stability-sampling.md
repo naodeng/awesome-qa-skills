@@ -821,3 +821,15 @@ ZH 首次在沙箱内启动时，Codex app-server 初始化被系统拒绝，三
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `d01639a405866481c27ad519aa9d609f864d351271b372d176aa224493a4bcd0` | `50c6bc7dbeae3608a715b76200f256e0530e7e5da3e954d019c53b781fb57e41` | `44eef80a2cdb24b0b6d63fde268768fbe7e75750c86e0c4388e52bdd2d268509` | `skill-up-test-oracle-validation-1e01ff9edaba4ec4b8b97bc7926a5dfe` | `.skill-up-workspaces/v39-w3-lite-test-oracle-validation-20261211/zh-authorized/run-manifest.json` |
 
 本次新增 2 个目标 / 6 个 case 的一次有效观测，共 4 PASS、2 FAIL。W3-Lite 至少一次有效观测覆盖现为 114/262 targets、374/806 cases；全 PASS 覆盖保持 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，64 targets / 218 cases已有一轮观测，148 targets / 432 cases暂无观测。并发观察：p4 在此前两个三 case 目标中部分总时长较短，但曾出现 Codex 共享 skills 目录安装竞争告警；本轮 p2 每语言约两分钟完成，且没有此类告警。由于目标任务不同，这不是受控性能对比；后续默认 p2，只有稳定性基准确认后再提高并发。下一轮从剩余 P0 队列按优先级选择，先核对 W1 与 Codex W3 证据。
+
+
+## W3-Lite Run 31: test-implementation-coupling-review (2026-12-11)
+
+QA-017 的 EN/ZH 当前 Skill 包哈希均与 W1 readiness 一致；未发现此前有效 Codex W3 观测。双语完整 3-case Eval 各运行一轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，均为 3/3 PASS、0 ERROR。EN 用时 91.7 秒，ZH 用时 135.9 秒。Raw report SHA 与文件重算一致，前后输入指纹匹配；两次运行使用 commit `542965954ad050d7a53f08c64c459cd0a3900363`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `e5066ae7192a235bcb713dcc027435e20bff9fef7acb786335eb80a0ab293919` | `f3c2ad3db1ab7485f1556c1ac74ffec609eb316d0eba189714126cb8d06efcb2` | `610600b245f70403de66c5f6c1770eb822fd62fb24ce25da34fefd5787fadaa8` | `skill-up-test-implementation-coupling-review-85c151bc2f5b4cd0bf23c5c921ea4b90` | `.skill-up-workspaces/v39-w3-lite-test-implementation-coupling-review-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `da8db37a9b6724b21d1a58ec899184bfebb7821ded92c2f343a67a42ae6e14c9` | `07ed8de48784d7d34e2bce717080363c4c19e31fb874356d1d3538931c2a1fdd` | `54672e96cc639591206c5c2c55283c97404942b054ce7d69f867533325a3a49f` | `skill-up-test-implementation-coupling-review-837687f269514236ae91b75204879453` | `.skill-up-workspaces/v39-w3-lite-test-implementation-coupling-review-20261211/zh/run-manifest.json` |
+
+本轮新增 2 个全 PASS 目标 / 6 个 PASS case 的一次观测。W3-Lite 至少一次观测覆盖为 116/262 targets、380/806 cases；全 PASS 覆盖为 79/262 targets、251/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，66 targets / 224 cases已有一轮观测、146 targets / 426 cases暂无观测。下一目标从剩余 P0 队列按优先级选择，先核对 W1 与 Codex W3 证据。

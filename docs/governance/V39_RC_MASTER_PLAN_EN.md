@@ -234,3 +234,8 @@ The current EN/ZH `test-generation-context-engineering` package hashes match W1 
 ### W3-Lite Run 30 Update (Dec 11, 2026)
 
 QA-015 `test-oracle-validation` has current EN/ZH package hashes matching W1; the earlier same-package W3 Round 1 returned three ERRORs per language and does not count as valid PASS evidence. Each full three-case Eval ran once with `--parallelism 2`; both returned 2 PASS / 1 semantic FAIL / 0 ERROR. `basic-success` failed its `VALID` output assertion and was not rerun. The first in-sandbox ZH launch was blocked during Codex app-server initialization and produced no valid evaluation; a single authorized out-of-sandbox run completed and is the counted observation. Coverage is now 114/262 targets and 374/806 cases; all-PASS coverage remains 77/262 targets and 245/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 64 targets / 218 cases have one observation and 148 targets / 432 cases have none. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 31 Update (Dec 11, 2026)
+
+QA-017 `test-implementation-coupling-review` current EN/ZH package hashes match W1 readiness. Each full three-case Eval ran once with `--parallelism 2`; both returned 3/3 PASS and 0 ERROR. Observations now cover 116/262 targets and 380/806 cases; all-PASS coverage is 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Among the 214 strict-incomplete items, 66 targets / 224 cases have one observation and 146 targets / 426 cases have none. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

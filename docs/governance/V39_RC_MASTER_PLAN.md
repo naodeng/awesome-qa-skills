@@ -234,3 +234,8 @@ test-generation-context-engineering EN/ZH 当前包哈希与 W1 readiness 一致
 ### W3-Lite Run 30 更新（2026-12-11）
 
 QA-015 `test-oracle-validation` 当前中英文包哈希均匹配 W1；此前同包 W3 Round 1 的中英文各 3 个 case 均 ERROR，不计有效 PASS。本轮完整 3-case Eval 各单轮，使用 `--parallelism 2`，EN/ZH 均为 2 PASS / 1 语义 FAIL / 0 ERROR；`basic-success` 未满足 `VALID` 断言，未重跑。中文首次沙箱内启动因 Codex app-server 初始化被拒，未形成有效评测；随后沙箱外有效单轮已完成，初次错误不计入观测。观测覆盖为 114/262 targets、374/806 cases；全 PASS 保持 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，64 targets / 218 cases有一轮观测，148 targets / 432 cases暂无观测。详情见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 31 更新（2026-12-11）
+
+QA-017 `test-implementation-coupling-review` EN/ZH 当前包哈希与 W1 readiness 一致；双语完整 3-case Eval 各单轮，使用 `--parallelism 2`，均 3/3 PASS、0 ERROR。观测覆盖升至 116/262 targets、380/806 cases；全 PASS 覆盖为 79/262 targets、251/806 cases；严格双轮保持 48/262 targets、156/806 cases。严格双轮未完成项中，66 targets / 224 cases已有一轮观测，146 targets / 426 cases暂无观测。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
