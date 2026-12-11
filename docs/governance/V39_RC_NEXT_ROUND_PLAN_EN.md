@@ -331,3 +331,8 @@ Current EN/ZH `test-oracle-validation` package hashes match W1 readiness; the ea
 ### W3-Lite Run 31 Update (Dec 11, 2026)
 
 Current EN/ZH `test-implementation-coupling-review` hashes match W1 readiness. Each full three-case Eval ran once with `--parallelism 2`, returning 3/3 PASS and 0 ERROR in both languages. Coverage is now 116/262 targets and 380/806 cases; all-PASS coverage is 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 66 targets / 224 cases have one observation and 146 targets / 426 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 32 Update (Dec 11, 2026)
+
+Current EN/ZH `ai-test-repair` package hashes match W1 readiness. Each full three-case Eval ran once with `--parallelism 2`: EN returned 3/3 PASS and ZH returned 2 PASS / 1 semantic FAIL; both had 0 ERROR. ZH `basic-success` omitted the required `WAIT` assertion token and was preserved without rerun. Coverage is now 118/262 targets and 386/806 cases; all-PASS coverage remains 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 68 targets / 230 cases have one observation and 146 targets / 420 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

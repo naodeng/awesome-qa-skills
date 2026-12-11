@@ -239,3 +239,8 @@ QA-015 `test-oracle-validation` 当前中英文包哈希均匹配 W1；此前同
 ### W3-Lite Run 31 更新（2026-12-11）
 
 QA-017 `test-implementation-coupling-review` EN/ZH 当前包哈希与 W1 readiness 一致；双语完整 3-case Eval 各单轮，使用 `--parallelism 2`，均 3/3 PASS、0 ERROR。观测覆盖升至 116/262 targets、380/806 cases；全 PASS 覆盖为 79/262 targets、251/806 cases；严格双轮保持 48/262 targets、156/806 cases。严格双轮未完成项中，66 targets / 224 cases已有一轮观测，146 targets / 426 cases暂无观测。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 32 更新（2026-12-11）
+
+QA-029 `ai-test-repair` EN/ZH 当前包哈希均匹配 W1；完整 3-case Eval 各单轮，使用 `--parallelism 2`：EN 3/3 PASS，ZH 2 PASS / 1 语义 FAIL，0 ERROR。ZH `basic-success` 输出缺少 `WAIT` 断言 token，未重跑。观测覆盖为 118/262 targets、386/806 cases；全 PASS 保持 79/262 targets、251/806 cases；严格双轮仍为 48/262 targets、156/806 cases。严格双轮未完成项中，68 targets / 230 cases已有一轮观测，146 targets / 420 cases暂无观测。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
