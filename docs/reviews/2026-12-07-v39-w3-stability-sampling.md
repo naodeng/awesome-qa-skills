@@ -683,3 +683,15 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 3/3 PASS | `15327da137ea02e41fc5e0a4a02c2052c2618e702e2364bccfb5133f16f282e4` | `e332d8ffeaf2867621ab54138cb8d15110b60a411b229092e812988f8499e7de` | `b77f6485b6c33ab12d5f9f517309d33690673b7e84aaa250cfd5ba5cf21e62b5` | `skill-up-test-evidence-traceability-71d4ce2d6e7a4a869058571c842123b0` | `.skill-up-workspaces/v39-w3-lite-test-evidence-traceability-20261211/zh/run-manifest.json` |
 
 此次新增 2 个全 PASS 目标 / 6 个 PASS case。W3-Lite 完整运行观测现为 90/262 targets、278/806 cases；全 PASS 覆盖为 71/262 targets、227/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，40 targets / 122 cases已有一轮观测，172 targets / 528 cases暂无观测。下一 P0 目标为 `quality-evidence-integrity-review`；运行前再次确认双语 W1 哈希与 Codex W3 证据。
+
+
+## W3-Lite Run 20: quality-evidence-integrity-review（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致。完整 3-case Eval 各运行一轮，使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 为 1 PASS / 2 FAIL / 0 ERROR；ZH 为 3/3 PASS。EN 用时 178.6 秒，ZH 用时 206.5 秒。Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `ded5ec201d5a01875bb5cedd99d60900fe845a7c`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。语义失败未重跑。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL / 0 ERROR | `36153f46fdb5e3975070e9088db05ce8706503edc9c420eaf0b34004cc5e8aac` | `d9891cbb1a3e020d5460adc34150ce93c2c7649bdab6612123013e37cd775c39` | `0350df3324ad16b50077ed1cef888d79089c961bc0fe9e98b85fef250567a022` | `skill-up-quality-evidence-integrity-review-d3558e921c034b5db5e3699f3da3bb21` | `.skill-up-workspaces/v39-w3-lite-quality-evidence-integrity-review-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `477fb11def95a7a345573d03b77e703e7b70298186bce082159f5db7250ca7a1` | `4f5861cd185c6eb19f0e7d34f1d07b5f0143a218d7b6df628a899a2ba8eb00dc` | `9964d7721d9699be407bf97e0a02511d810f5394caa0f3dcf40c8fe51bdd18ce` | `skill-up-quality-evidence-integrity-review-4176b98e59ba47ffa9410df4b9e27803` | `.skill-up-workspaces/v39-w3-lite-quality-evidence-integrity-review-20261211/zh/run-manifest.json` |
+
+此次新增 2 个目标 / 6 个 case 的一次观测，其中 4 PASS、2 FAIL。W3-Lite 完整运行观测现为 92/262 targets、284/806 cases；全 PASS 覆盖为 72/262 targets、230/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，42 targets / 128 cases已有一轮观测，170 targets / 522 cases暂无观测。下一 P0 目标为 `contract-drift-analysis`；运行前再次确认双语 W1 哈希与 Codex W3 证据。

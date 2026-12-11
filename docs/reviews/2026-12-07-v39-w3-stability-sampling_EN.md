@@ -683,3 +683,15 @@ The current EN/ZH package hashes for this P0 target match W1 readiness. Each ful
 | ZH | 3/3 PASS | `15327da137ea02e41fc5e0a4a02c2052c2618e702e2364bccfb5133f16f282e4` | `e332d8ffeaf2867621ab54138cb8d15110b60a411b229092e812988f8499e7de` | `b77f6485b6c33ab12d5f9f517309d33690673b7e84aaa250cfd5ba5cf21e62b5` | `skill-up-test-evidence-traceability-71d4ce2d6e7a4a869058571c842123b0` | `.skill-up-workspaces/v39-w3-lite-test-evidence-traceability-20261211/zh/run-manifest.json` |
 
 This adds 2 all-PASS targets / 6 PASS cases. Completed W3-Lite observations now cover 90/262 targets and 278/806 cases; all-PASS coverage is 71/262 targets and 227/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 40 targets / 122 cases have one observation and 172 targets / 528 cases have none. Next P0 target: `quality-evidence-integrity-review`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.
+
+
+## W3-Lite Run 20: quality-evidence-integrity-review (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness. Each full three-case Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 2`. EN returned 1 PASS / 2 FAIL / 0 ERROR; ZH passed 3/3. EN took 178.6 seconds and ZH 206.5 seconds. Raw report SHA values match the files, before/after fingerprints match, and both runs used commit `ded5ec201d5a01875bb5cedd99d60900fe845a7c`; `dirty_path_count=1` (the pre-existing `.gitignore` change). Semantic failures were not rerun.
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL / 0 ERROR | `36153f46fdb5e3975070e9088db05ce8706503edc9c420eaf0b34004cc5e8aac` | `d9891cbb1a3e020d5460adc34150ce93c2c7649bdab6612123013e37cd775c39` | `0350df3324ad16b50077ed1cef888d79089c961bc0fe9e98b85fef250567a022` | `skill-up-quality-evidence-integrity-review-d3558e921c034b5db5e3699f3da3bb21` | `.skill-up-workspaces/v39-w3-lite-quality-evidence-integrity-review-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `477fb11def95a7a345573d03b77e703e7b70298186bce082159f5db7250ca7a1` | `4f5861cd185c6eb19f0e7d34f1d07b5f0143a218d7b6df628a899a2ba8eb00dc` | `9964d7721d9699be407bf97e0a02511d810f5394caa0f3dcf40c8fe51bdd18ce` | `skill-up-quality-evidence-integrity-review-4176b98e59ba47ffa9410df4b9e27803` | `.skill-up-workspaces/v39-w3-lite-quality-evidence-integrity-review-20261211/zh/run-manifest.json` |
+
+This adds one observation for 2 targets / 6 cases, with 4 PASS and 2 FAIL. Completed W3-Lite observations now cover 92/262 targets and 284/806 cases; all-PASS coverage is 72/262 targets and 230/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 42 targets / 128 cases have one observation and 170 targets / 522 cases have none. Next P0 target: `contract-drift-analysis`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.

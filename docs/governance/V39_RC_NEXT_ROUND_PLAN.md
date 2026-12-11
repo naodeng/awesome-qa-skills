@@ -271,3 +271,8 @@ cdc-consistency-testing EN/ZH 当前哈希完整套件各单轮：EN 2/3 PASS、
 ### W3-Lite Run 19 更新（2026-12-11）
 
 test-evidence-traceability EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR，使用 `--parallelism 2`。观测覆盖为 90/262 targets、278/806 cases；全 PASS 覆盖为 71/262、227/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，40 targets / 122 cases有一轮，172 targets / 528 cases暂无观测。下一 P0 为 quality-evidence-integrity-review；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 20 更新（2026-12-11）
+
+quality-evidence-integrity-review EN/ZH 当前哈希完整套件各单轮：EN 1/3 PASS、2 FAIL，ZH 3/3 PASS，均 0 ERROR，使用 `--parallelism 2`；语义失败未重跑。观测覆盖为 92/262 targets、284/806 cases；全 PASS 覆盖为 72/262、230/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，42 targets / 128 cases有一轮，170 targets / 522 cases暂无观测。下一 P0 为 contract-drift-analysis；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
