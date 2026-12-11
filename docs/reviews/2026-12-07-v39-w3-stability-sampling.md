@@ -563,3 +563,15 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 1 PASS / 2 FAIL / 0 ERROR | `0725cedb115bf1cf178c89130d4c2a803e90c3b000652be8aebf99bee2a9bbfb` | `39a037590ade7b93155ac1a10b3528bdaa37c3daf9cf5a861bc7cb22b93188d8` | `701abfcb3716e138b639bfd960777307ef7db8182e189359a2658303cf3f87ae` | `skill-up-ai-feedback-loop-design-d6e031dadf1a4d5b809eb15ec3883ff3` | `.skill-up-workspaces/v39-w3-lite-ai-feedback-loop-design-20261211/zh/run-manifest.json` |
 
 此次新增 2 个目标 / 6 个 case 的一次观测，其中 1 PASS、5 FAIL。W3-Lite 完整运行观测现为 68/262 targets、218/806 cases；全 PASS 覆盖仍为 57/262 targets、185/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，20 targets / 62 cases已有一轮观测，194 targets / 588 cases暂无观测。下一 P0 目标为 `business-workflow-testing`；运行前再次确认双语 W1 哈希与 Codex W3 证据。
+
+
+## W3-Lite Run 10: business-workflow-testing（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致，完整 3-case Eval 各运行一轮；使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 为 2 PASS / 1 FAIL，ZH 为 3/3 PASS，均 0 ERROR；未重跑失败 case。EN 用时 148.6 秒，ZH 用时 128.0 秒。Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `0a90e8c70015288c3b84fe424531b96a252dffb9`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `7e98ea3b661e8e13269ddca0efd85b1afd28a28ca03baa0674247850f3c132af` | `b2387965b85550ae276e0d22f0ee442494ee4d0c93f66fff78c932248c57b33f` | `f28705e8302156b0dd880c23a64f0f628f8ae2a0775faa0b557277a759e00077` | `skill-up-business-workflow-testing-c7eb762511b4470899377b1908caf0b9` | `.skill-up-workspaces/v39-w3-lite-business-workflow-testing-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `c7ca045c1f37a09048a79f4ca54c3c7c25944c2528ce454de7fb7bf1ac3537b4` | `c7b94e9ee5ef494d3a40ecc6bdbb6e262d0a2d97961445b25e1d2f1dcd8cd17e` | `a814f77adf2afaa0c3393e7a374c65da161dd52868c084a6a664f34c2d296e63` | `skill-up-business-workflow-testing-f800e9b319004346a93a11bf4b88a0a3` | `.skill-up-workspaces/v39-w3-lite-business-workflow-testing-20261211/zh/run-manifest.json` |
+
+此次增加 2 个目标 / 6 个 case 的一次观测，其中 5 PASS、1 FAIL；ZH 目标套件全 PASS。W3-Lite 完整运行观测现为 70/262 targets、224/806 cases；全 PASS 覆盖为 58/262 targets、188/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，22 targets / 68 cases已有一轮观测，192 targets / 582 cases暂无观测。下一 P0 目标为 `cross-system-e2e-testing`；运行前再次确认双语 W1 哈希与 Codex W3 证据。
