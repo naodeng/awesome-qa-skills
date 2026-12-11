@@ -781,3 +781,15 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 3 PASS / 2 FAIL / 3 ERROR | `c6b82fa0269c692dda4b3938b6376949b9754998523ac7260868f8430551c15c` | `b0ef49489929773a98efd171b47d373b6a8f7e2daa266b2650a5af4b61efdeef` | `bcaca8a2e24c42adde6e280cb0d291937bd965e87da81b41964fba331222b798` | `skill-up-testability-analysis-posthoc-zh-bcaca8a2e24c` | `.skill-up-workspaces/v39-w3-lite-testability-analysis-20261211/zh/run-manifest.json` |
 
 此次新增 2 个目标 / 16 个 case 的一次观测，其中 6 PASS、5 FAIL、5 ERROR。W3-Lite 完整运行观测现为 106/262 targets、350/806 cases；全 PASS 覆盖保持 75/262 targets、239/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，56 targets / 194 cases已有一轮观测，156 targets / 456 cases暂无观测。下一 P0 目标将从未完成的 P0 队列中按优先级选取，并先核对 W1 readiness 与 Codex W3 证据。
+
+
+## W3-Lite Run 28: ai-test-generation-strategy（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致；W1 两侧完整 3-case Eval 均为 3/3 PASS。EN/ZH 完整套件各运行一轮，使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 4`，均为 3/3 PASS、0 ERROR。每种语言的三个 case 同时启动；EN 用时 221.8 秒，ZH 用时 303.0 秒。Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `aede8448d643268353cd2d962789af243aa3de68`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `fe141c2b3cfb562e3f312b53a564cb8dd3b46fe7220cf88929d1ca28acf75ba9` | `0455934bb9f7ec7371f793b4e8f2734aec11083b0d06af6f743d49977a640b21` | `11f5fdd6951795834b8a1237c91cf8159c1eae001c273a782e0fab50918c04bd` | `skill-up-ai-test-generation-strategy-982d81f8e02c48ae8590ffba298c4daa` | `.skill-up-workspaces/v39-w3-lite-ai-test-generation-strategy-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `cf6bb4343cf18bfa9e653ab9cf700a856a8caa385edee35db15949e378451ec2` | `555c9c31e8f999070f48da2f730a7fd840ebd3f17fe190b9ad29b7e0d7026757` | `3bef3ae049aa63605a8c0d6b8633d764152d7db32d750616f604b0afb10efdde` | `skill-up-ai-test-generation-strategy-d19d045f8e1e4e518c205bc8e552b5ed` | `.skill-up-workspaces/v39-w3-lite-ai-test-generation-strategy-20261211/zh/run-manifest.json` |
+
+此次新增 2 个全 PASS 目标 / 6 个 PASS case 的一次观测。W3-Lite 完整运行观测现为 108/262 targets、356/806 cases；全 PASS 覆盖为 77/262 targets、245/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，58 targets / 200 cases已有一轮观测，154 targets / 450 cases暂无观测。下一 P0 候选为 `test-generation-context-engineering`（QA-002）；EN/ZH 当前哈希与 W1 readiness 一致、各有 3 个 case，执行前复核是否已有 Codex W3 证据。

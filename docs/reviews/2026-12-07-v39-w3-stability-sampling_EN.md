@@ -781,3 +781,15 @@ This run used direct `skill-up run`, not `scripts/run_skill_eval_with_evidence.p
 | ZH | 3 PASS / 2 FAIL / 3 ERROR | `c6b82fa0269c692dda4b3938b6376949b9754998523ac7260868f8430551c15c` | `b0ef49489929773a98efd171b47d373b6a8f7e2daa266b2650a5af4b61efdeef` | `bcaca8a2e24c42adde6e280cb0d291937bd965e87da81b41964fba331222b798` | `skill-up-testability-analysis-posthoc-zh-bcaca8a2e24c` | `.skill-up-workspaces/v39-w3-lite-testability-analysis-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 16 cases, with 6 PASS, 5 FAIL, and 5 ERROR. Completed W3-Lite observations now cover 106/262 targets and 350/806 cases; all-PASS coverage remains 75/262 targets and 239/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 56 targets / 194 cases have one observation and 156 targets / 456 cases have none. Select the next P0 from the remaining queue by priority, after checking W1 readiness and qualifying Codex W3 evidence.
+
+
+## W3-Lite Run 28: ai-test-generation-strategy (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness; both W1 full three-case Evals passed 3/3. Each full language Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 4`; both returned 3/3 PASS and 0 ERROR. All three cases per language started concurrently. EN took 221.8 seconds and ZH 303.0 seconds. Raw report hashes match recomputed file hashes, and before/after input fingerprints match. Both runs used commit `aede8448d643268353cd2d962789af243aa3de68`, with `dirty_path_count=1` (the pre-existing `.gitignore` change only).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `fe141c2b3cfb562e3f312b53a564cb8dd3b46fe7220cf88929d1ca28acf75ba9` | `0455934bb9f7ec7371f793b4e8f2734aec11083b0d06af6f743d49977a640b21` | `11f5fdd6951795834b8a1237c91cf8159c1eae001c273a782e0fab50918c04bd` | `skill-up-ai-test-generation-strategy-982d81f8e02c48ae8590ffba298c4daa` | `.skill-up-workspaces/v39-w3-lite-ai-test-generation-strategy-20261211/en/run-manifest.json` |
+| ZH | 3/3 PASS | `cf6bb4343cf18bfa9e653ab9cf700a856a8caa385edee35db15949e378451ec2` | `555c9c31e8f999070f48da2f730a7fd840ebd3f17fe190b9ad29b7e0d7026757` | `3bef3ae049aa63605a8c0d6b8633d764152d7db32d750616f604b0afb10efdde` | `skill-up-ai-test-generation-strategy-d19d045f8e1e4e518c205bc8e552b5ed` | `.skill-up-workspaces/v39-w3-lite-ai-test-generation-strategy-20261211/zh/run-manifest.json` |
+
+This adds one all-PASS observation for 2 targets / 6 cases. Completed W3-Lite observations now cover 108/262 targets and 356/806 cases; all-PASS coverage is 77/262 targets and 245/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 58 targets / 200 cases have one observation and 154 targets / 450 cases have none. Next P0 candidate: `test-generation-context-engineering` (QA-002); its current EN/ZH hashes match W1 and each Eval has three cases. Recheck qualifying Codex W3 evidence before execution.
