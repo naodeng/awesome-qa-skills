@@ -201,3 +201,8 @@ The current-hash full EN/ZH suites for ai-human-oversight-validation ran once: E
 ### W3-Lite Run 5 Update (Dec 11, 2026)
 
 The current-hash full EN/ZH suites for ai-guardrail-evaluation each ran once with `--parallelism 2`: both returned 2/3 PASS, 1 FAIL, and 0 ERROR. `basic-success` semantically failed in both and was not rerun. W3-Lite observations now cover 60/262 targets and 194/806 cases; all-PASS coverage remains 55/262 and 179/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 12 targets / 38 cases have one round and 202 targets / 612 cases have none. Next P0 target: ai-production-monitoring-design; recheck W1 hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 6 Update (Dec 11, 2026)
+
+The current-hash full EN/ZH suites for ai-production-monitoring-design each ran once with `--parallelism 2`: both returned 1/3 PASS, 2 FAIL, and 0 ERROR; no semantic case was rerun. Observations now cover 62/262 targets and 200/806 cases; all-PASS coverage remains 55/262 and 179/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 14 targets / 44 cases have one round and 200 targets / 606 cases have none. Next P0 target: ai-quality-drift-detection; check its W1 package hashes and Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
