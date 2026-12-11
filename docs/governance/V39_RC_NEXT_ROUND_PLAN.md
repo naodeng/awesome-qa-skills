@@ -241,3 +241,8 @@ distributed-transaction-testing EN/ZH 当前哈希完整套件各单轮 3/3 PASS
 ### W3-Lite Run 13 更新（2026-12-11）
 
 business-state-consistency-testing EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR，使用 `--parallelism 2`。观测覆盖达到 76/262 targets、242/806 cases；全 PASS 覆盖为 64/262、206/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，28 targets / 86 cases有一轮，186 targets / 564 cases暂无观测。下一 P0 为 data-pipeline-testing；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 14 更新（2026-12-11）
+
+data-pipeline-testing EN/ZH 当前哈希完整套件各单轮 3/3 PASS、0 ERROR，使用 `--parallelism 2`。观测覆盖达到 78/262 targets、248/806 cases；全 PASS 覆盖为 66/262、212/806；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，30 targets / 92 cases有一轮，184 targets / 558 cases暂无观测。下一 P0 为 data-reconciliation-testing；执行前核对 W1 哈希和 Codex W3 记录。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
