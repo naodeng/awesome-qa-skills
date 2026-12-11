@@ -194,3 +194,6 @@ Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `test-evid
 
 
 Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `quality-evidence-integrity-review` each ran once with `--parallelism 2`; EN returned 1/3 PASS and 2 semantic FAILs, ZH passed 3/3, and both had 0 ERROR. Observations cover 92/262 targets and 284/806 cases; all-PASS coverage is 72/262 targets and 230/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `contract-drift-analysis`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `contract-drift-analysis` each ran once with `--parallelism 2`; EN passed 3/3, ZH passed 2/3 with one semantic `edge-scope-boundary` FAIL, and both had 0 ERROR. Observations cover 94/262 targets and 290/806 cases; all-PASS coverage is 73/262 targets and 233/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `ai-generated-code-verification`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

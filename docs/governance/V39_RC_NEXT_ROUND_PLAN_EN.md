@@ -276,3 +276,8 @@ The current-hash full EN/ZH suites for test-evidence-traceability each passed 3/
 ### W3-Lite Run 20 Update (Dec 11, 2026)
 
 The current-hash full EN/ZH suites for quality-evidence-integrity-review each ran once with `--parallelism 2`: EN passed 1/3 with 2 semantic FAILs, ZH passed 3/3, and both had 0 ERROR. Semantic failures were not rerun. Observations now cover 92/262 targets and 284/806 cases; all-PASS coverage is 72/262 and 230/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 42 targets / 128 cases have one round and 170 targets / 522 cases have none. Next P0 target: contract-drift-analysis; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 21 Update (Dec 11, 2026)
+
+The current-hash full EN/ZH suites for contract-drift-analysis each ran once with `--parallelism 2`: EN passed 3/3, ZH passed 2/3 with one semantic `edge-scope-boundary` FAIL, and both had 0 ERROR. The semantic failure was not rerun. Observations now cover 94/262 targets and 290/806 cases; all-PASS coverage is 73/262 and 233/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 44 targets / 134 cases have one round and 168 targets / 516 cases have none. Next P0 target: ai-generated-code-verification; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
