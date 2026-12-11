@@ -360,3 +360,7 @@ skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已�
 ### W3-Lite Run 36 更新（2026-12-11）
 
 QA-039 `agent-planning-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 4-case Eval 各单轮，使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`；两侧均为 3 PASS / 1 语义 FAIL / 0 ERROR。EN `basic-success` 缺少 `goal` 和 `Verification`，ZH `edge-incomplete-input` 缺少 `INCONCLUSIVE`；失败均保留、未重跑。EN 用时 202.3 秒，ZH 178.9 秒。Raw report SHA 已重算，前后输入指纹匹配。至少一轮覆盖升至 126/262 targets、416/806 cases；全 PASS 仍为 81/262 targets、259/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，76 targets / 258 cases已有一轮观测，138 targets / 392 cases暂无观测。下一 P0 目标 QA-042 `agent-side-effect-verification`；此前 W3 记录是全 ERROR，执行前复核当前包哈希与 W1 readiness。详情见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+### W3-Lite Run 37 更新（2026-12-11）
+
+QA-042 `agent-side-effect-verification` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 双语尝试均为 3 ERROR，不计有效语义结果。本轮完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，双语均 3/3 PASS、0 ERROR。EN 用时 176.2 秒，ZH 161.7 秒。Raw report SHA 与文件重算一致，前后输入指纹匹配；两次运行使用 commit `e2bd70a82d48594db87898d5cd379ae99f3ca38e`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 覆盖升至 128/262 targets、422/806 cases；全 PASS 为 83/262 targets、265/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，78 targets / 264 cases已有一轮观测，136 targets / 386 cases暂无观测。下一 P0 目标 QA-043 `agent-context-integrity-testing`；当前 EN/ZH 包哈希与 W1 readiness 匹配，完整 3-case Eval 各运行一轮。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
