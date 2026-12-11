@@ -261,3 +261,8 @@ The current-hash full EN/ZH suites for data-migration-validation each ran once w
 ### W3-Lite Run 17 Update (Dec 11, 2026)
 
 The current-hash full EN/ZH suites for data-quality-rule-design each ran once with `--parallelism 2`: EN passed 2/3 with 1 semantic FAIL, ZH passed 3/3, and both had 0 ERROR. The EN `basic-success` failure was not rerun. Observations now cover 86/262 targets and 266/806 cases; all-PASS coverage is 68/262 and 218/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 36 targets / 110 cases have one round and 176 targets / 540 cases have none. Next P0 target: cdc-consistency-testing; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 18 Update (Dec 11, 2026)
+
+The current-hash full EN/ZH suites for cdc-consistency-testing each ran once with `--parallelism 2`: EN passed 2/3 with 1 semantic FAIL, ZH passed 3/3, and both had 0 ERROR. The EN `basic-success` failure was not rerun. Observations now cover 88/262 targets and 272/806 cases; all-PASS coverage is 69/262 and 221/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 38 targets / 116 cases have one round and 174 targets / 534 cases have none. Next P0 target: test-evidence-traceability; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
