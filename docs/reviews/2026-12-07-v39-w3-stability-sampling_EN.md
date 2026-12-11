@@ -635,3 +635,15 @@ The current EN/ZH package hashes for this P0 target match W1 readiness. Each ful
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `3e1f46786cba930a5f7832741edce283d11f2215d9f260d31825752fa86c0d04` | `3a87c0f240244bad538a59a1fa22a0ff83c754203e313f9093a83cca4e5f56ad` | `c7257003ce9de4b6ec678275e321a8c9049b0d9ef094ba6749a226f7e6994c2c` | `skill-up-data-reconciliation-testing-c94058191b284edfaa75cfbb753d75ae` | `.skill-up-workspaces/v39-w3-lite-data-reconciliation-testing-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 6 cases, with 5 PASS and 1 FAIL. Completed W3-Lite observations now cover 80/262 targets and 254/806 cases; all-PASS coverage is 67/262 targets and 215/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 32 targets / 98 cases have one observation and 182 targets / 552 cases have none. Next P0 target: `data-migration-validation`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.
+
+
+## W3-Lite Run 16: data-migration-validation (Dec 11, 2026)
+
+The current EN/ZH package hashes for this P0 target match W1 readiness. Each full three-case Eval ran once with Codex CLI 0.171.0, skill-up 0.15.0, and `--parallelism 2`. Both EN and ZH returned 2 PASS / 1 FAIL / 0 ERROR; `basic-success` semantically failed in both and was not rerun. EN took 120.4 seconds and ZH 140.9 seconds. Raw report SHA values match the files, before/after fingerprints match, and both runs used commit `1c0124f32082ce41c62ee3be0c8540fd6ed7d46e`; `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `92379e2ecda29918f8a855ffe15b9abd6043d6d405815b1b322dd59e273cb1ac` | `2ec33cebb6c2da54c852572c4d3059b0f3ed6cf05223b25ae56bc0d228ebf1f3` | `eb461b0bc2ec3dc996e19308ba1dff8c7870b5664d0723087f7a010ebaf2b6ef` | `skill-up-data-migration-validation-400b5992b4ea47bcace276686fda4e97` | `.skill-up-workspaces/v39-w3-lite-data-migration-validation-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `1e64af49ff3ba35ffe4975af74cab3a0856b378f49aadffe8d037d99e3f28838` | `8df295001a6be6f702b4722419daf22a21dd88ed8fe414523f91415950502afe` | `c350ab951eab5929aa70fb2d8920374d0b79cad581a259c7251dda786229a2be` | `skill-up-data-migration-validation-84e9d2fd56a04a73b5aec8b5eb6503c1` | `.skill-up-workspaces/v39-w3-lite-data-migration-validation-20261211/zh/run-manifest.json` |
+
+This adds one observation for 2 targets / 6 cases, with 4 PASS and 2 FAIL. Completed W3-Lite observations now cover 84/262 targets and 260/806 cases; all-PASS coverage remains 67/262 targets and 215/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 34 targets / 104 cases have one observation and 178 targets / 546 cases have none. Next P0 target: `data-quality-rule-design`; recheck its EN/ZH W1 package hashes and qualifying Codex W3 evidence before execution.
