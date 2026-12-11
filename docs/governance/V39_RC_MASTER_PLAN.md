@@ -176,3 +176,6 @@ W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-
 
 
 2026-12-11 W3-Lite 进度：data-pipeline-testing EN/ZH 当前哈希完整套件均单轮 3/3 PASS、0 ERROR（`--parallelism 2`）。观测覆盖 78/262 targets、248/806 cases；全 PASS 为 66/262 targets、212/806 cases；严格双轮保持 48/262、156/806。下一 P0：data-reconciliation-testing。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+2026-12-11 W3-Lite 进度：data-reconciliation-testing EN/ZH 当前哈希完整套件各单轮后分别为 3/3 与 2/3 PASS，1 个语义 FAIL、0 ERROR、未重跑（`--parallelism 2`）。观测覆盖 80/262 targets、254/806 cases；全 PASS 为 67/262 targets、215/806 cases；严格双轮保持 48/262、156/806。下一 P0：data-migration-validation。详情见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

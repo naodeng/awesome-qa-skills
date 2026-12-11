@@ -246,3 +246,8 @@ The current-hash full EN/ZH suites for business-state-consistency-testing each p
 ### W3-Lite Run 14 Update (Dec 11, 2026)
 
 The current-hash full EN/ZH suites for data-pipeline-testing each passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations now cover 78/262 targets and 248/806 cases; all-PASS coverage is 66/262 and 212/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 30 targets / 92 cases have one round and 184 targets / 558 cases have none. Next P0 target: data-reconciliation-testing; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+### W3-Lite Run 15 Update (Dec 11, 2026)
+
+The current-hash full EN/ZH suites for data-reconciliation-testing each ran once with `--parallelism 2`: EN passed 3/3 and ZH passed 2/3 with 1 semantic FAIL; both had 0 ERROR and no rerun. Observations now cover 80/262 targets and 254/806 cases; all-PASS coverage is 67/262 and 215/806; strict two-round completion remains 48/262 targets and 156/806 cases. Among strict-incomplete items, 32 targets / 98 cases have one round and 182 targets / 552 cases have none. Next P0 target: data-migration-validation; check W1 package hashes and qualifying Codex W3 evidence before execution. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).

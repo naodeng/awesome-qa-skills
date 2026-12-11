@@ -623,3 +623,15 @@ W3-Lite 完成运行观测现为 54/262 targets、176/806 cases；其中新增�
 | ZH | 3/3 PASS | `00fa8844cc90b696b0a903b2465de02c701c31c6e4c482e471471d4e695e5c7f` | `61b7ed2104604fa3462e8f0b1eba3d6bc933e3870f2885743ff94b33acaeca75` | `8c5b81d7285f18f03ff1148f1f448be84ef05d6072fe2107d60693812a62196f` | `skill-up-data-pipeline-testing-90f7f23f161f429ab2df49146d8b83e3` | `.skill-up-workspaces/v39-w3-lite-data-pipeline-testing-20261211/zh/run-manifest.json` |
 
 此次增加 2 个全 PASS 目标 / 6 个 PASS case。W3-Lite 完整运行观测现为 78/262 targets、248/806 cases；全 PASS 覆盖为 66/262 targets、212/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，30 targets / 92 cases已有一轮观测，184 targets / 558 cases暂无观测。下一 P0 目标为 `data-reconciliation-testing`；运行前再次确认双语 W1 哈希与 Codex W3 证据。
+
+
+## W3-Lite Run 15: data-reconciliation-testing（2026-12-11）
+
+该 P0 目标 EN/ZH 当前包哈希与 W1 readiness 一致，完整 3-case Eval 各运行一轮；使用 Codex CLI 0.171.0、skill-up 0.15.0、`--parallelism 2`。EN 为 3/3 PASS，ZH 为 2 PASS / 1 FAIL，均 0 ERROR；ZH 的 `basic-success` 语义失败且未重跑。EN 用时 188.2 秒，ZH 用时 169.3 秒。Raw report SHA 与文件重算相符，前后输入指纹匹配；运行使用 commit `dcd400ba1669a5e3072ad34c6ff9bb1fe3153e5c`，`dirty_path_count=1`（仅既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `109a2147aef27ee840b39b5b2a2d698bc28130cb5fb6e0b154a8688e735e5d30` | `9df8f836347d5d8ed8d0b0c757cae35620d942dd2da3f2627f30a6dd755e9c73` | `7a4612d9125510f50786a4f0aeb189468768bbf61d3aed797d66de1c44341cc0` | `skill-up-data-reconciliation-testing-4023fd4d420d4522b2dd127ad8ca14f0` | `.skill-up-workspaces/v39-w3-lite-data-reconciliation-testing-20261211/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `3e1f46786cba930a5f7832741edce283d11f2215d9f260d31825752fa86c0d04` | `3a87c0f240244bad538a59a1fa22a0ff83c754203e313f9093a83cca4e5f56ad` | `c7257003ce9de4b6ec678275e321a8c9049b0d9ef094ba6749a226f7e6994c2c` | `skill-up-data-reconciliation-testing-c94058191b284edfaa75cfbb753d75ae` | `.skill-up-workspaces/v39-w3-lite-data-reconciliation-testing-20261211/zh/run-manifest.json` |
+
+此次新增 2 个目标 / 6 个 case 的一次观测，其中 5 PASS、1 FAIL。W3-Lite 完整运行观测现为 80/262 targets、254/806 cases；全 PASS 覆盖为 67/262 targets、215/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，32 targets / 98 cases已有一轮观测，182 targets / 552 cases暂无观测。下一 P0 目标为 `data-migration-validation`；运行前再次确认双语 W1 哈希与 Codex W3 证据。

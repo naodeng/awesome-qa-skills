@@ -176,3 +176,6 @@ Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `business-
 
 
 Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `data-pipeline-testing` both passed 3/3 once with 0 ERROR and `--parallelism 2`. Observations cover 78/262 targets and 248/806 cases; all-PASS coverage is 66/262 targets and 212/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `data-reconciliation-testing`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+
+Dec 11, 2026 W3-Lite progress: the current-hash full EN/ZH suites for `data-reconciliation-testing` ran once with `--parallelism 2`: EN passed 3/3 and ZH passed 2/3 with one semantic FAIL; both had 0 ERROR and no rerun. Observations cover 80/262 targets and 254/806 cases; all-PASS coverage is 67/262 targets and 215/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Next P0 target: `data-migration-validation`. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
