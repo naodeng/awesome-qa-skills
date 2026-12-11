@@ -341,3 +341,8 @@ QA-029 `ai-test-repair` 当前 EN/ZH 包哈希与 W1 readiness 一致；双语�
 ### W3-Lite Run 33 更新（2026-12-11）
 
 QA-030 `test-repair-validation` 当前 EN/ZH 包哈希与 W1 readiness 一致；完整 4-case Eval 各单轮，使用 `--parallelism 2`。EN 为 4/4 PASS，ZH 为 2 PASS / 2 语义 FAIL，两侧 0 ERROR；ZH `basic-success` 缺少 `VALID`，`edge-incomplete-input` 缺少 `INCONCLUSIVE` 和 `缺口`，保留结果、未重跑。观测覆盖为 120/262 targets、394/806 cases；全 PASS 为 79/262 targets、251/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，70 targets / 236 cases已有一轮观测、144 targets / 414 cases暂无观测。下一目标从剩余 P0 队列按优先级选择，并核对 W1 readiness 与 Codex W3 证据。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+
+### W3-Lite Run 34 更新（2026-12-11）
+
+QA-031 `self-healing-test-review` 当前 EN/ZH 包哈希与 W1 readiness 一致；完整 4-case Eval 各单轮，使用 `--parallelism 2`，双语均 4/4 PASS、0 ERROR。覆盖现为 122/262 targets、402/806 cases；全 PASS 为 81/262 targets、259/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，72 targets / 244 cases已有一轮观测、142 targets / 406 cases暂无观测。下一目标从剩余 P0 队列按优先级选择，并核对 W1 readiness 与 Codex W3 证据。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。

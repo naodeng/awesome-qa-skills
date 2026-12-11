@@ -857,3 +857,15 @@ The current EN/ZH package hashes for QA-030 match W1 readiness; no prior valid C
 | ZH | 2 PASS / 2 FAIL / 0 ERROR | `adac1972d0b9eb6ad891b7524af505a129f9c7d32bf31fadf5ea13b26802d5d3` | `dd48a046d1496848f4c6e961235fd3063a9f86804a899bcc3b243bfb3db5681` | `f3ca2066b17899d1230ee94cdfc3967e351bd72db03ac51cd47c329f21185410` | `skill-up-test-repair-validation-c5a3d31bc0a6403d9db9e036609e6d80` | `.skill-up-workspaces/v39-w3-lite-test-repair-validation-20261211/zh/run-manifest.json` |
 
 This adds one observation for 2 targets / 8 cases, with 6 PASS and 2 FAIL. W3-Lite coverage is now 120/262 targets and 394/806 cases; all-PASS coverage remains 79/262 targets and 251/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 70 targets / 236 cases have one observation and 144 targets / 414 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence.
+
+
+## W3-Lite Run 34: self-healing-test-review (Dec 11, 2026)
+
+Current EN/ZH package hashes for QA-031 match W1 readiness. Historical Codex PASS/ERROR runs used different, superseded package hashes and do not count as current-package evidence. Each full four-case Eval ran once with skill-up 0.15.0, Codex CLI 0.171.0, and `--parallelism 2`; both returned 4/4 PASS and 0 ERROR. EN took 165.3 seconds and ZH took 154.7 seconds. Raw report hashes match recomputed file hashes, before/after input fingerprints match, and both runs used commit `f8e94192c6d134a187fed1da942f82ec89d10a6a`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 4/4 PASS | `ad4924ffe5b04e624cead7e12ad010975e4885a9725b27f4f56c9ff9bd918ce5` | `869b6cb54902e38ced8d62c773a851adc38defd556b9382d931ddc5745c28fec` | `5b4e75d25d9e13a296d34da92150679ab705ab08881e1b28ff6e3e4747c7818e` | `skill-up-self-healing-test-review-e96a681f0cf449f094c88d6afdcce012` | `.skill-up-workspaces/v39-w3-lite-self-healing-test-review-20261211/en/run-manifest.json` |
+| ZH | 4/4 PASS | `6d9ae1a18b58d3466948abe4cd6c95741a629d8d5bc1d06abb18755dee553943` | `4ae252b0fb8b01ea6357b3ba5004f80aa2fb90d17349404cf9dbbe47f7ea7657` | `c26308034da500261bdf602fb004747be7b7a0ef66e1d9927ab2c6fd2f170973` | `skill-up-self-healing-test-review-6ddd7768c34646d3b7e099154f932ce7` | `.skill-up-workspaces/v39-w3-lite-self-healing-test-review-20261211/zh/run-manifest.json` |
+
+This adds one all-PASS observation for 2 targets / 8 cases. W3-Lite coverage is now 122/262 targets and 402/806 cases; all-PASS coverage is 81/262 targets and 259/806 cases; strict two-round completion remains 48/262 targets and 156/806 cases. Of the 214 strict-incomplete items, 72 targets / 244 cases have one observation and 142 targets / 406 cases have none. Choose the next target from the remaining P0 queue by priority after checking W1 readiness and qualifying Codex W3 evidence.
