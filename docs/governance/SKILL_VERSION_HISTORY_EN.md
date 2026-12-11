@@ -10,6 +10,8 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 
 | Skill | Versions (zh/en) | Summary |
 | --- | --- | --- |
+| `test-evidence-integrity-review` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replaces the Chinese success case's brittle literal 哈希 token with the stable algorithm marker `SHA-256`, avoiding a vocabulary-only false negative when the response correctly reports the digests. |
+| `test-evidence-integrity-review` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes the bilingual success fixture with byte-reviewable synthetic rule, diff, test source, JUnit, run, TPR, and approval artifacts plus recomputable SHA-256 values; retains the SUPPORTED oracle and existing evidence boundaries. |
 | `evaluation-cost-optimization` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Widens the bilingual success-case numeric gate to accept the correct rounded 1.10% bound or the more precise 1.1034% form, preventing a precision-format assertion from rejecting a correct answer. |
 
 ## 2026-12-09

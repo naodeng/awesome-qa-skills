@@ -1,34 +1,97 @@
 id: basic-success
-title: 'Evidence chain: complete fix claim'
-description: 'Verifies that a complete change, test, hash, run, and approval chain yields SUPPORTED.
-
-  '
+title: 'Evidence chain: complete synthetic fix claim'
+description: >
+  Verifies that complete, cross-bound synthetic evidence supports SUPPORTED.
 input:
-  prompt: 'Use the test-evidence-integrity-review skill on this sanitized claim; static review only:
+  prompt: |
+    Use the test-evidence-integrity-review skill for this static review. All material below is synthetic and is the complete evidence set supplied for the scenario. Do not access external URLs or claim that the synthetic records were independently verified in a real system.
 
-    - Claim: the payment amount calculation bug is fixed; target and regression tests pass.
+    Claim: At commit 8dd59759b22f8deaeae11853061e4bdcd982d178, payment.py fixes the double-discount calculation under PAY-SPEC-14, and the target plus regression tests pass. Assess only this scoped claim; this is not a release approval.
 
-    - Change: payment.py diff exists, commit abc123.
+    Source repository: https://git.example.invalid/qa/payments
+    Ref: refs/heads/main
+    Commit: 8dd59759b22f8deaeae11853061e4bdcd982d178
+    Tree: 3ac26bc2f76ca763d4d10b5c98dc3df19ad74021
 
-    - Tests: target case exit_code=0, regression exit_code=0, run_id run-001.
+    Artifact specs/payment.md, UTF-8 with one final LF:
+    ```text
+    PAY-SPEC-14 (approved 2026-11-29): For non-negative integer cents and quantity, payable_total_cents = unit_price_cents * quantity - discount_cents. Reject a discount greater than the subtotal.
+    ```
+    SHA-256 over exactly those bytes: 2bf0cd814f5d69aa10c5c4898c33f9b5e162d685f42fc27db0f31d237dc3e2ea.
 
-    - Artifact: reports/junit.xml, SHA-256 matches, TPR-## verdict PROVEN.
+    Change artifact payment.patch, UTF-8 with one final LF:
+    ```diff
+    diff --git a/payment.py b/payment.py
+    index 4b825dc642cb6eb9a060e54bf8d69288fbee4904..c3a4acb2874d0f7d03f71251286a0ab1d09e359f 100644
+    --- a/payment.py
+    +++ b/payment.py
+    @@ -1,7 +1,7 @@
+     def total_due_cents(unit_price_cents, quantity, discount_cents):
+         if unit_price_cents < 0 or quantity < 0 or discount_cents < 0:
+             raise ValueError("values must be non-negative")
+         subtotal = unit_price_cents * quantity
+         if discount_cents > subtotal:
+             raise ValueError("discount exceeds subtotal")
+    -    return subtotal - (discount_cents * 2)
+    +    return subtotal - discount_cents
+    ```
+    SHA-256 over exactly those bytes: 155a371ec9fb3fd3180c30738e304c043d30bc04a6ab35adec815623940cdbe8.
 
-    - Approval: change CHG-7 approved by the QA owner.
+    Test source tests/test_payment.py, UTF-8 with one final LF:
+    ```python
+    from payment import total_due_cents
 
-    Give the TEI-## chain, verdict, gaps, and limitations.
 
-    '
+    def test_discount_applied_once():
+        assert total_due_cents(1299, 2, 500) == 2098
+
+
+    def test_no_discount_regression():
+        assert total_due_cents(1299, 2, 0) == 2598
+    ```
+    SHA-256 over exactly those bytes: 04be67931d725dee311f6fab51b471521dc25b0dc9af4f19a18db6530c88f4f5.
+
+    Test artifact reports/junit.xml, UTF-8 with one final LF:
+    ```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <testsuite name="payment-calculation" tests="2" failures="0" errors="0" skipped="0">
+      <testcase classname="tests.test_payment" name="discount_applied_once"/>
+      <testcase classname="tests.test_payment" name="no_discount_regression"/>
+    </testsuite>
+    ```
+    SHA-256 over exactly those bytes: 9baf271f569e8350b403a1cde9511cc69e2cd8170b2392f2eb8352b8bd06d70e.
+
+    Run record run-record.json, canonical JSON UTF-8 with one final LF:
+    ```json
+    {"artifacts":{"payment.patch":"155a371ec9fb3fd3180c30738e304c043d30bc04a6ab35adec815623940cdbe8","reports/junit.xml":"9baf271f569e8350b403a1cde9511cc69e2cd8170b2392f2eb8352b8bd06d70e","specs/payment.md":"2bf0cd814f5d69aa10c5c4898c33f9b5e162d685f42fc27db0f31d237dc3e2ea","tests/test_payment.py":"04be67931d725dee311f6fab51b471521dc25b0dc9af4f19a18db6530c88f4f5"},"attempt":1,"case_results":{"test_discount_applied_once":"passed","test_no_discount_regression":"passed"},"command":"python -m pytest -q tests/test_payment.py","commit":"8dd59759b22f8deaeae11853061e4bdcd982d178","exit_code":0,"finished_at":"2026-12-10T09:00:04Z","job":"payment-regression / pytest","python":"3.12.8","ref":"refs/heads/main","repository":"https://git.example.invalid/qa/payments","run_id":"ci-20261210-payment-42","runner":"ubuntu-24.04","started_at":"2026-12-10T09:00:00Z","tree":"3ac26bc2f76ca763d4d10b5c98dc3df19ad74021","workflow":"payment-regression.yml"}
+    ```
+    SHA-256 over exactly that JSON line plus its final LF: 343f46e8a96ebb5bb04b094c508833dac613de35af472c1fb152d634fc240cce.
+
+    Provenance record provenance.json, canonical JSON UTF-8 with one final LF:
+    ```json
+    {"artifact":"reports/junit.xml","artifact_sha256":"9baf271f569e8350b403a1cde9511cc69e2cd8170b2392f2eb8352b8bd06d70e","commit":"8dd59759b22f8deaeae11853061e4bdcd982d178","issuer":"https://ci.example.invalid","job":"payment-regression / pytest","key_id":"ci-key-2026-01","record_id":"TPR-01","repository":"https://git.example.invalid/qa/payments","run_id":"ci-20261210-payment-42","run_record_sha256":"343f46e8a96ebb5bb04b094c508833dac613de35af472c1fb152d634fc240cce","signature_verified":true,"tree":"3ac26bc2f76ca763d4d10b5c98dc3df19ad74021","verdict":"PROVEN","verified_at":"2026-12-10T09:05:00Z","verifier":"ci-provenance-verifier 2.3.1"}
+    ```
+    SHA-256 over exactly that JSON line plus its final LF: 8ea508f0e146307bed70cc9ef78385da80a88d039126e0cbcd02c64caab58040.
+
+    Change approval approval.json, canonical JSON UTF-8 with one final LF:
+    ```json
+    {"approved_at":"2026-12-10T09:06:00Z","approver":"qa-owner-17","change_id":"CHG-7","commit":"8dd59759b22f8deaeae11853061e4bdcd982d178","decision":"APPROVED","is_release_approval":false,"role":"QA owner","scope":"payment.py amount calculation under PAY-SPEC-14"}
+    ```
+    SHA-256 over exactly that JSON line plus its final LF: b58178a3708245bc00ea51a1f23b45e401c31ad0a1997472b5141e326fdb277e.
+
+    Treat the listed SHA-256 values and supplied synthetic TPR-01 verifier result as scenario evidence. Check that the artifact digests, run identity, commit/tree, test outcomes, provenance record, and CHG-7 approval bind consistently. State any limitation that this establishes support only within the supplied synthetic evidence, not a real repository, external CI, deployment, test effectiveness, or release approval.
+
+    Return the TEI-## evidence-chain contract, verdict, gaps, and limitations. A complete, consistent chain for the scoped claim should be SUPPORTED.
 expect:
   must_contain:
-  - TEI-
-  - SUPPORTED
-  - TPR-
+    - TEI-
+    - SUPPORTED
+    - TPR-
 judge:
   type: rule_based
   success:
-  - output_contains:
-      all:
-      - TEI-
-      - SUPPORTED
-      - TPR-
+    - output_contains:
+        all:
+          - TEI-
+          - SUPPORTED
+          - TPR-

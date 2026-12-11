@@ -4,7 +4,7 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3、`llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4、`llm-output-stability-evaluation` v1.0.7、`rag-chunking-quality-evaluation` v1.0.2、`rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 与 `rag-knowledge-freshness-testing` v1.0.2、`rag-failure-diagnosis` v1.0.1 与 `multimodal-ai-evaluation` v1.0.1、`test-oracle-design` v1.0.1、`test-effectiveness-analysis` v1.1.13 双语目标，合计 48 个 targets / 156 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。`evaluation-replay-validation` EN Round 1 首次沙箱内 Codex 初始化失败，3 个 case 均为 ERROR；相同输入的获批重跑通过 3/3，原 ERROR 保留且不计语义结果。`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR；获批同输入沙箱外重跑 3/3 PASS，原 ERROR 保留且不计语义结果。另有 214 targets / 650 cases 仍待两轮重复。`ERROR` 本身不作为稳定性结果或 PASS。
+**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3、`llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4、`llm-output-stability-evaluation` v1.0.7、`rag-chunking-quality-evaluation` v1.0.2、`rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 与 `rag-knowledge-freshness-testing` v1.0.2、`rag-failure-diagnosis` v1.0.1 与 `multimodal-ai-evaluation` v1.0.1、`test-oracle-design` v1.0.1、`test-effectiveness-analysis` v1.1.13 双语目标，合计 48 个 targets / 156 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。`evaluation-replay-validation` EN Round 1 首次沙箱内 Codex 初始化失败，3 个 case 均为 ERROR；相同输入的获批重跑通过 3/3，原 ERROR 保留且不计语义结果。`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR；获批同输入沙箱外重跑 3/3 PASS，原 ERROR 保留且不计语义结果。按严格两轮门槛，另有 214 targets / 650 cases 尚未完成，其中 test-evidence-integrity-review 已有一轮、仍需第二轮；212 targets / 642 cases 尚无 W3 观测。`ERROR` 本身不作为稳定性结果或 PASS。
 
 执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
 
@@ -38,7 +38,7 @@
 
 - W3 仍为 **PARTIAL / IN PROGRESS**；当前样本不足以计算全量稳定率或 flake 率。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-10，48 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；`evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据；`evaluation-replay-validation` EN Round 1 的沙箱初始化 ERROR 由同输入整套重跑恢复，原错误保留；`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR，获批同输入沙箱外重跑通过，原错误保留且不计语义结果。其余 214 targets / 650 cases 仍需低并发续跑。
+- 截至 2026-12-10，48 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；`evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据；`evaluation-replay-validation` EN Round 1 的沙箱初始化 ERROR 由同输入整套重跑恢复，原错误保留；`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR，获批同输入沙箱外重跑通过，原错误保留且不计语义结果。严格两轮未完成数为 214 targets / 650 cases；其中 test-evidence-integrity-review 已有一轮、需补第二轮，另有 212 targets / 642 cases 尚无 W3 观测。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
@@ -406,3 +406,20 @@ W1 readiness 中 EN/ZH 包哈希均与当前 Skill 包一致；两侧 W1 基线�
 W1 EN/ZH readiness 包哈希分别为 `8d6841447a0706d7b7616e4f4c88fb71f5f6f23224d71bcf06e01311daeb088b` 与 `a6be852431c2db221be2b5af4b3142ce422bbfc76281e83ba3d7af5849efa652`；所有 W3 runs 使用 commit `37fa6455249fb83910cd70579b5e4c3fb0723f6f`，runner 为 skill-up 0.15.0 / Codex CLI 0.171.0，模型名未暴露。Manifests 与 reports 位于 `.skill-up-workspaces/v39-w3-test-effectiveness-analysis-v11113-final-r1-20261210/`、`v39-w3-test-effectiveness-analysis-v11113-final-r1-connection-check-20261210/`、`v39-w3-test-effectiveness-analysis-v11113-final-r1-recovery-20261210/` 及 `v39-w3-test-effectiveness-analysis-v11113-final-r2-20261210/`。
 
 W3 累计完成 48/262 targets、156/806 cases；剩余 214 targets / 650 cases。按 readiness 顺序下一目标为 `test-evidence-integrity-review`。人工 judge 校准与九维评分仍未完成，`quality_score=NOT_SCORED`。
+
+## test-evidence-integrity-review v1.0.3：单轮加速抽样
+
+2026-12-10 用户要求每个 case 只跑一轮。按此范围，EN 和 ZH 各完成一套 Codex W3 全量运行，四个 case 均 4/4 PASS。W1 EN/ZH 当前包基线也各 4/4 PASS。每种语言的 W1 与 W3 使用相同 package SHA、commit 和输入指纹；每份 manifest 的前后指纹相同，raw report SHA 与报告文件匹配。运行期间没有 case deadline 或 ERROR。
+
+v1.0.2 的前置诊断不计入当前包结果：EN 的 benchmark 对照运行中 with_skill 为 4/4 PASS，without_skill 为 3/4 PASS；ZH 成功输出已判 SUPPORTED 并列出 SHA-256，但旧静态 token 强制要求“哈希”而误拒，随后在第二个 case 后中止。v1.0.3 将该中文 token 改为 SHA-256，并重跑双语 W1。
+
+| Run | 状态 | Package SHA-256 | 输入指纹（前/后相同） | Run ID | Raw report SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| W1 baseline EN | 4/4 PASS | 024afeb0393b88429860bb0b3c753a0eb762cb51fc9c443461fa19ab5182f4d4 | ef7b307f890a81518a4bfd7b3973817c65d87551cdebb3483e5f95d2020131d8 | skill-up-test-evidence-integrity-review-5c419c84afdb4409840400cc6e6dc349 | ecd03f57c28d6d5934154c96cd5d3d7132783233ecf312f5d283f935932d8966 |
+| W1 baseline ZH | 4/4 PASS | 5eb3f10e840071dffee2cab49d8427bea06a81e075a5860bbfa32c6f2a572b5b | 8d5c58390ffa77e7cd88f57c306fb532a3524e755d4793d4d23516436c388ac0 | skill-up-test-evidence-integrity-review-05d95727a5cc40d6ab52380a63e58ca5 | 485547aca324241c5a8d393d1611cfbb948e870c397dda78085a554c37ff461f |
+| W3 single round EN | 4/4 PASS | 024afeb0393b88429860bb0b3c753a0eb762cb51fc9c443461fa19ab5182f4d4 | ef7b307f890a81518a4bfd7b3973817c65d87551cdebb3483e5f95d2020131d8 | skill-up-test-evidence-integrity-review-c2a974c0c86646b2a793a9be4d195d61 | 4df282518021a0ced70e2e7db8e9ea03920ce62e0fd73fa764827ec06df467f3 |
+| W3 single round ZH | 4/4 PASS | 5eb3f10e840071dffee2cab49d8427bea06a81e075a5860bbfa32c6f2a572b5b | 8d5c58390ffa77e7cd88f57c306fb532a3524e755d4793d4d23516436c388ac0 | skill-up-test-evidence-integrity-review-150bd684395b4ee199a7d692fa0720bb | 255dc9544ba66b7725d938c402ed8476fbaf0df14c0feab557e703bc055cbd40 |
+
+All four runs used commit 0c4817b8c23eb6758601e0972d6f0795bccc2492, skill-up 0.15.0, and Codex CLI 0.171.0; the runner did not expose a model name. Manifests and reports are under .skill-up-workspaces/v39-w1-test-evidence-integrity-review-v103-final-20261210/{en,zh}/ and .skill-up-workspaces/v39-w3-test-evidence-integrity-review-v103-r1-20261210/{en,zh}/. W1 machine-readable entries are in ../governance/data/v39-eval-readiness.json.
+
+The strict two-round W3 stability count remains 48/262 targets and 156/806 cases; 214 targets / 650 cases remain incomplete under the strict two-round requirement. Of these, test-evidence-integrity-review has one current-hash round and needs one more; 212 targets / 642 cases have no W3 observation. For at-least-one-round W3 coverage, this target adds 2 targets / 8 cases, reaching 50/262 targets and 164/806 cases; 212 targets / 642 cases still have no W3 observation. Next in the user-requested single-round sequence is ai-test-failure-triage. Human judge calibration and nine-dimension scoring remain open; quality_score=NOT_SCORED.
