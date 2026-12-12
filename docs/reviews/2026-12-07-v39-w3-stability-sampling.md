@@ -1134,3 +1134,14 @@ QA-078 `pairwise-response-evaluation`、QA-079 `evaluation-disagreement-analysis
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `84257fbf0e321599bf2ae3d1d6f2f4c50493ea147db695cea53c42b37e442169` | `6264d5dbff1eb38519ad835712689eba66101bbce74f578a6b6b8d360f0572d6` | `f041c26611780191679f38548753cc4f7c3ff62d2b4c88755d8df8dd87d6fb0d` | `skill-up-evaluation-harness-design-97cb08439b1a4f7fbc1826afafa90b3e` | `.skill-up-workspaces/v39-w3-lite-evaluation-harness-design-20261212-run58/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 3 PASS、3 FAIL、0 ERROR。W3-Lite 尝试覆盖为 170/262 targets、540/806 cases；抽样全 PASS 保持 95/262 targets、293/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，122 targets / 388 cases已有一次运行尝试，92 targets / 258 cases尚无尝试。下一 P0 QA-082 `evaluation-baseline-management`。
+
+## W3-Lite Run 59: evaluation-baseline-management（2026-12-12）
+
+QA-082 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮每种语言均 3 ERROR。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL，`basic-success` 缺少 `APPROVED`；ZH 为 3/3 PASS。共 5 PASS、1 FAIL、0 ERROR；未重跑 FAIL。EN/ZH 用时 149.9/195.0 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `37bbf5efc75751b7ce261201d9546b1e721f05cd`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `e9229a57970c6f26eff083aefc43312c2850ee1dd945f151a0f7f3315f2d2144` | `fb7c1e17f204a6cdb97702e535d8dfe4d904b5e5f765fecc62b1cf213ff23521` | `4affa8cc0e4cb711afe1e1c8ad3ffa3ded9b72b1ba46384b28971b791596c4a6` | `skill-up-evaluation-baseline-management-15805cad51a346aca3b62e1727bdee0f` | `.skill-up-workspaces/v39-w3-lite-evaluation-baseline-management-20261212-run59/en/run-manifest.json` |
+| ZH | 3/3 PASS | `82a11c39a2c996d25b02f8ca69b35f68ca654fac46a47fb64682ff8e28532a66` | `e36dd50de8f5508a5adba80d62d28c6d7ec4cc69a47ecba6991ff0b6464e0807` | `4ddc9ad6a3a3d3d8bc871c72488988dc7b7e2810571604b3964c79ca37d53508` | `skill-up-evaluation-baseline-management-c028a1153078417fa241f1cfa30fdeca` | `.skill-up-workspaces/v39-w3-lite-evaluation-baseline-management-20261212-run59/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。W3-Lite 尝试覆盖为 172/262 targets、546/806 cases；抽样全 PASS 保持 95/262 targets、293/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，124 targets / 394 cases已有一次运行尝试，90 targets / 252 cases尚无尝试。下一 P0 QA-083 `evaluation-regression-analysis`，执行前核对当前包哈希与 W1 readiness。
