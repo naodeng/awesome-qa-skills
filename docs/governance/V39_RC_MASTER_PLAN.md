@@ -361,3 +361,7 @@ QA-089 `evaluation-gate-design` 当前 EN/ZH 包哈希与 W1 readiness 一致。
 ### W3-Lite Run 65 更新（2026-12-12）
 
 QA-092 `evaluation-reproducibility-review` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`；EN/ZH 均 3/3 PASS、0 ERROR。EN/ZH 用时 207.3/147.1 秒。Raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `0b706409345c80de5089a21bf92f21639245a6bd`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 184/262 targets、582/806 cases；抽样全 PASS 升至 99/262 targets、305/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，136 targets / 430 cases已有一次运行尝试，78 targets / 216 cases尚无尝试。下一 P0 QA-093 `llm-groundedness-evaluation`，当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+### W3-Lite Run 66 更新（2026-12-12）
+
+QA-093 `llm-groundedness-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 3/3 PASS、0 ERROR；ZH 为 2 PASS / 1 语义 FAIL / 0 ERROR（`edge-scope-boundary` 缺少 `INCONCLUSIVE`）。FAIL 未重跑。EN/ZH 用时 136.3/115.7 秒。Raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `6871d598018f71002f64280206f22cc29afb5f6f`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 186/262 targets、588/806 cases；抽样全 PASS 保持 99/262 targets、305/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，138 targets / 436 cases已有一次运行尝试，76 targets / 210 cases尚无尝试。下一 P0 QA-094 `llm-faithfulness-evaluation`，当前 EN/ZH 包哈希与 W1 readiness 一致。

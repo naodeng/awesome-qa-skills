@@ -1211,3 +1211,14 @@ QA-092 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 
 | ZH | 3/3 PASS | `7922443f77a3c32025b7088258127e219d26c8a200691211bdc8d795d8505bf3` | `e100cbde062824d17316e42c262645bacef12c4aa7f05b12e93b2af998e7d077` | `debfedfa750a50db107ef118b9b5860a072d687c2fbd8769cae2133ada694a8b` | `skill-up-evaluation-reproducibility-review-155513d2d3c8494d88095ed0df4ab450` | `.skill-up-workspaces/v39-w3-lite-evaluation-reproducibility-review-20261212-run65/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 6 PASS、0 FAIL、0 ERROR。W3-Lite 尝试覆盖为 184/262 targets、582/806 cases；抽样全 PASS 升至 99/262 targets、305/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，136 targets / 430 cases已有一次运行尝试，78 targets / 216 cases尚无尝试。下一 P0 QA-093 `llm-groundedness-evaluation`；当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+## W3-Lite Run 66: llm-groundedness-evaluation（2026-12-12）
+
+QA-093 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 3/3 PASS、0 ERROR；ZH 为 2 PASS / 1 语义 FAIL / 0 ERROR（`edge-scope-boundary` 缺少 `INCONCLUSIVE`）。未重跑 FAIL。EN/ZH 用时 136.3/115.7 秒。Raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `6871d598018f71002f64280206f22cc29afb5f6f`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `693819002b25ecaffbf2e762f04b4edbdc9988089c3ae014d963f57ffdfba1fb` | `014bc54a2232323c7b03da3faad313547dba99375db39931a5a5f2cb9afa6157` | `56289fc6fa9c1d9ef0a4efe3fc7e2f2f355a1702b0da35b4916829c922f92c04` | `skill-up-llm-groundedness-evaluation-cf818e775f9d4812a5e3ba5a26c8979d` | `.skill-up-workspaces/v39-w3-lite-llm-groundedness-evaluation-20261212-run66/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `37f61f0776c124951af04268e2f772d54bca2a77209efa1d456de52ac826274b` | `45e792bf6eff338eafe06f438e7ade92a3eb05943e3327c376a43bc161d1b16a` | `cd09db8c58b18b0acf01f344e15047aa91899651ad2c07f1a04c155dd080bc66` | `skill-up-llm-groundedness-evaluation-3ffd0935864f4de89cc938331e85a15c` | `.skill-up-workspaces/v39-w3-lite-llm-groundedness-evaluation-20261212-run66/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。W3-Lite 尝试覆盖为 186/262 targets、588/806 cases；抽样全 PASS 保持 99/262 targets、305/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，138 targets / 436 cases已有一次运行尝试，76 targets / 210 cases尚无尝试。下一 P0 QA-094 `llm-faithfulness-evaluation`；当前 EN/ZH 包哈希与 W1 readiness 一致。
