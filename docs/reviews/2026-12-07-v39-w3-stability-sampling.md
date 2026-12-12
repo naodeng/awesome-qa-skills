@@ -1233,3 +1233,14 @@ QA-094 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 
 | ZH | 3/3 PASS | `9873fd2bc56ab57ac8e6ad056217a8ca403b5e64e3f3a82f8cdd9870c7ec7d1c` | `3f3be24a660e1da5e52a86d6d664fb012ee0c2c457b58b35604c6d38f00f2f4b` | `7bdb14175e3b199ea590396fc9d3a3b6c0c26f9fa9b9e2dd089de604c3e2eedc` | `skill-up-llm-faithfulness-evaluation-ba1239e1806c4919b256f2a5e6b8638f` | `.skill-up-workspaces/v39-w3-lite-llm-faithfulness-evaluation-20261212-run67/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 6 PASS、0 FAIL、0 ERROR。QA-095 `llm-abstention-evaluation` 两轮 EN/ZH 全 PASS，当前包 SHA 为 EN `97a19efe437089f41e88eb2ad0ca8372a330d40414d6b64c44af65a191cdd413`、ZH `1c748c598fbd717a938ff02d3792f03acc608f68c0cf10323cd2a27c7f4621c0`。QA-096 `llm-uncertainty-calibration` 也有两轮完整 PASS：ZH r1/r2，EN r1-retry/r2；原 EN r1 ERROR 不计 PASS；当前包 SHA 为 EN `4c74c883a7e898a8254c14811b10678e4c0cd1886da3d9c5a3e7978d9d00d134`、ZH `48c52940ca33305a49890658a9be1b1795b694f753239adcdc8e98d8b4720799`。两目标的报告 SHA 与输入指纹均核验一致，故跳过。W3-Lite 尝试覆盖为 188/262 targets、594/806 cases；抽样全 PASS 升至 101/262 targets、311/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，140 targets / 442 cases已有一次运行尝试，74 targets / 204 cases尚无尝试。下一 P0 QA-097 `llm-long-context-evaluation`；当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+## W3-Lite Run 68: llm-long-context-evaluation（2026-12-12）
+
+QA-097 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`；EN/ZH 均 3/3 PASS、0 ERROR。EN/ZH 用时 194.5/255.2 秒。Raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `d701df225b7f24587845e0c709a3508f6e8ee1e1`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `f8ab17373906b0d23e8b7226b13222099d482e89864cdcef9206a7888f8b3776` | `12c930cb09f8d37077a6ffb712b2d906e3a40e78420c92b33370629cf2e3248d` | `090963443e9be84fa9e651ad6b1e821f6e0748f83b58183050490f1cfb491c7b` | `skill-up-llm-long-context-evaluation-32c9a2ac108743cebc92f64b4227c0d4` | `.skill-up-workspaces/v39-w3-lite-llm-long-context-evaluation-20261212-run68/en/run-manifest.json` |
+| ZH | 3/3 PASS | `b0b9563f2541bfe2397e37b8dca8b40dc0f891442e135dc68efdbabc7f9b7821` | `0f505d8cf8879a3ed55d52452a02c0237ee428d6984dc77b723df0a4f3f07c7e` | `bc41d11dc3f9eadf509ad11e4cff98f7585813d66723d77b1b836fc72e293660` | `skill-up-llm-long-context-evaluation-5b603c934d1b4c86af78179025053749` | `.skill-up-workspaces/v39-w3-lite-llm-long-context-evaluation-20261212-run68/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 6 PASS、0 FAIL、0 ERROR。W3-Lite 尝试覆盖为 190/262 targets、600/806 cases；抽样全 PASS 升至 103/262 targets、317/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，142 targets / 448 cases已有一次运行尝试，72 targets / 198 cases尚无尝试。下一 P0 QA-098 `llm-multi-turn-evaluation`；当前 EN/ZH 包哈希与 W1 readiness 一致。

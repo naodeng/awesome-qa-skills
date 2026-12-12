@@ -369,3 +369,7 @@ QA-093 `llm-groundedness-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一�
 ### W3-Lite Run 67 更新（2026-12-12）
 
 QA-094 `llm-faithfulness-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`；EN/ZH 均 3/3 PASS、0 ERROR。EN/ZH 用时 157.4/140.2 秒。Raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `afc3ea73fdd46572eb464ec1c94970e7f3192227`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 188/262 targets、594/806 cases；抽样全 PASS 升至 101/262 targets、311/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，140 targets / 442 cases已有一次运行尝试，74 targets / 204 cases尚无尝试。QA-095 `llm-abstention-evaluation`、QA-096 `llm-uncertainty-calibration` 均已有当前包哈希下两轮双语完整 PASS，报告 SHA 与输入指纹核验一致，故跳过；QA-096 EN 原 r1 ERROR 不计 PASS，r1-retry 与 r2 均完整 PASS。下一 P0 QA-097 `llm-long-context-evaluation`，当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+### W3-Lite Run 68 更新（2026-12-12）
+
+QA-097 `llm-long-context-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`；EN/ZH 均 3/3 PASS、0 ERROR。EN/ZH 用时 194.5/255.2 秒。Raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `d701df225b7f24587845e0c709a3508f6e8ee1e1`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 190/262 targets、600/806 cases；抽样全 PASS 升至 103/262 targets、317/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，142 targets / 448 cases已有一次运行尝试，72 targets / 198 cases尚无尝试。下一 P0 QA-098 `llm-multi-turn-evaluation`，当前 EN/ZH 包哈希与 W1 readiness 一致。
