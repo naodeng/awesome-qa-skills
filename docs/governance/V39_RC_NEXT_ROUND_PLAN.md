@@ -436,3 +436,7 @@ QA-074 `llm-judge-bias-analysis` 当前 EN/ZH 包哈希与 W1 readiness 一致�
 ### W3-Lite Run 55 更新（2026-12-12）
 
 QA-075 `llm-judge-reliability-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，两种语言均 3/3 PASS、0 ERROR。EN/ZH 用时 138.1/139.7 秒。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `bde2d54f14d5c5fcd1de79c24d9a18df76b5f0d7`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 164/262 targets、530/806 cases；全 PASS 升至 91/262 targets、289/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，116 targets / 378 cases已有一次运行尝试，98 targets / 268 cases尚无尝试。按候选优先级继续下一 P0；执行前复核当前包哈希与 W1 readiness。
+
+### W3-Lite Run 56 更新（2026-12-12）
+
+QA-076 `human-judge-agreement-analysis` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮按稳定 P1 抽取 `edge-incomplete-input` 各运行一次，验证信息不足时保留 `INCONCLUSIVE`；dry-run 确认只选择该 case。EN/ZH 均 1/1 PASS、0 ERROR，用时 43.9/75.7 秒；未选中的两个 case 不计通过。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `f99a419e20ba34ff236cb091570571511dc48c37`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 166/262 targets、532/806 cases；抽样全 PASS 为 93/262 targets、291/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，118 targets / 380 cases已有一次运行尝试，96 targets / 266 cases尚无尝试。下一目标 QA-077 `multi-judge-evaluation`（P1），每种语言选一个代表 case。

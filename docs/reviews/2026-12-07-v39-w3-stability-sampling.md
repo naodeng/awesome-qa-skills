@@ -1101,3 +1101,14 @@ QA-075 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | 3/3 PASS | `dcf24d6c1e8b4ff3e0d05aef52d0db942b90db3b5427d6793186891871b6a16a` | `bdd3fea1333a9fb10be0294a2f8bcba359d6a0d8ab7d6157fe930e3168aae761` | `0b5857dffbbc7501c29b1536df18195739c3713f6cb9c0ffe3ccb66227e9e755` | `skill-up-llm-judge-reliability-evaluation-696758c07c33413e800e96530ec8ef5e` | `.skill-up-workspaces/v39-w3-lite-llm-judge-reliability-evaluation-20261212-run55/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 6 PASS、0 FAIL、0 ERROR。W3-Lite 尝试覆盖为 164/262 targets、530/806 cases；全 PASS 升至 91/262 targets、289/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，116 targets / 378 cases已有一次运行尝试，98 targets / 268 cases尚无尝试。按候选优先级继续下一 P0 目标。
+
+## W3-Lite Run 56: human-judge-agreement-analysis（2026-12-12）
+
+QA-076 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮每种语言均 3 ERROR。本轮按稳定 P1 抽取 `edge-incomplete-input`，EN/ZH 各运行一次，检查缺少 Rubric、标签定义、指标、阈值和裁决证据时是否保留 `INCONCLUSIVE`；dry-run 确认筛选后只含该 case。EN/ZH 均 1/1 PASS、0 ERROR，用时 43.9/75.7 秒。其余两个 case 未运行，不计通过。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `f99a419e20ba34ff236cb091570571511dc48c37`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | Sampled case | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EN | `edge-incomplete-input` | 1/1 PASS | `f567f23cf256b6d2d17af808004e7643c2e47575d2944d20bf94db9646dd5321` | `8cff1ed9113dd383215a56570db373f6d8e976c1d1f7cfa739edbae00498690a` | `74d006e45ffa976c00eb1a1ef5783459682cfec30614e4270c16d70a832c8a37` | `skill-up-human-judge-agreement-analysis-9fc08caf80cd45309355268a06e4f8cf` | `.skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-20261212-run56/en/run-manifest.json` |
+| ZH | `edge-incomplete-input` | 1/1 PASS | `23e7e10482210e195cd820d07501f5a568d213c020caf6dffe8bdb60be1585ce` | `3293a743c923856ba9a1de99a003a1841296798f89f5b535f0fb076adf6416d4` | `752093b0d4431a43ee6a09c6abf3a465c10230c5fde8620be98e1130dc150ff0` | `skill-up-human-judge-agreement-analysis-4e0ac2896c1c4ddea5efe919c1a1cbd9` | `.skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-20261212-run56/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 2 个 case 尝试，共 2 PASS、0 FAIL、0 ERROR；只代表选中的代表 case。W3-Lite 尝试覆盖为 166/262 targets、532/806 cases；抽样全 PASS 覆盖升至 93/262 targets、291/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，118 targets / 380 cases已有一次运行尝试，96 targets / 266 cases尚无尝试。下一目标 QA-077 `multi-judge-evaluation`（P1）。
