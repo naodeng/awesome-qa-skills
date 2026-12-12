@@ -345,3 +345,7 @@ QA-083 `evaluation-regression-analysis` 当前 EN/ZH 包哈希与 W1 readiness �
 ### W3-Lite Run 61 更新（2026-12-12）
 
 QA-084 `evaluation-failure-taxonomy` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN/ZH 均为 2 PASS / 1 语义 FAIL / 0 ERROR，失败均为 `basic-success` 未输出 `COMPLETE`；未重跑。EN/ZH 用时 180.5/147.6 秒。Raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `ddf77bfc58d5c83bf6b201b75f2ceb555eee6e87`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 176/262 targets、558/806 cases；抽样全 PASS 保持 97/262 targets、299/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，128 targets / 406 cases已有一次运行尝试，86 targets / 240 cases尚无尝试。QA-085 `evaluation-statistical-analysis` 已有 EN/ZH 当前包哈希下各两轮完整 PASS，故跳过；下一 P0 QA-086 `evaluation-result-variance-analysis`，执行前核对当前包哈希与 W1 readiness。
+
+### W3-Lite Run 62 更新（2026-12-12）
+
+QA-086 `evaluation-result-variance-analysis` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR（`basic-success` 缺少 `STABLE`）；ZH 为 3/3 PASS、0 ERROR。FAIL 未重跑。EN/ZH 用时 112.9/128.0 秒。Raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `e60da043149657fc143c63170142f177635a6410`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 178/262 targets、564/806 cases；抽样全 PASS 保持 97/262 targets、299/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，130 targets / 412 cases已有一次运行尝试，84 targets / 234 cases尚无尝试。下一 P0 QA-087 `cross-model-evaluation`，执行前核对当前包哈希与 W1 readiness。
