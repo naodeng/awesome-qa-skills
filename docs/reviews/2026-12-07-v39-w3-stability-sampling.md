@@ -1090,3 +1090,14 @@ QA-074 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | 3/3 PASS | `aa53f584d039ed3bb8672e991b6f40269cdec237ebbcbde125151de94f3bd244` | `11a2c76ad355aa462ad42a3f8198d1c45f2e0c36477db75de03287c9449e4b73` | `c923c435cf7ea9ceb06435998a78d676446f071803678c01debecd2902a7c437` | `skill-up-llm-judge-bias-analysis-c9ba2162339e4393be2226a28706c0c7` | `.skill-up-workspaces/v39-w3-lite-llm-judge-bias-analysis-20261212-run54/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。W3-Lite 尝试覆盖为 162/262 targets、524/806 cases；全 PASS 保持 89/262 targets、283/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，112 targets / 372 cases已有一次运行尝试，102 targets / 274 cases尚无尝试。下一 P0 QA-075 `llm-judge-reliability-evaluation`，执行前核对当前包哈希与 W1 readiness。
+
+## W3-Lite Run 55: llm-judge-reliability-evaluation（2026-12-12）
+
+QA-075 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮每种语言均 3 ERROR。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，EN/ZH 均 3/3 PASS、0 ERROR。EN/ZH 用时 138.1/139.7 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `bde2d54f14d5c5fcd1de79c24d9a18df76b5f0d7`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `9a70876e003a71b7898b78b1cbd756164e82d58170c4530efcb23c02e6823650` | `a8f6972f39718ad3f2dfba594bcef8bbc2a1eef0b20d51ae229ac4be9d45b19b` | `4907b536ad9d27248270ca426f6357adc9a25fbfc0a96614272b159c642b422f` | `skill-up-llm-judge-reliability-evaluation-38ad66e7672e46c38f4900f28020a8b8` | `.skill-up-workspaces/v39-w3-lite-llm-judge-reliability-evaluation-20261212-run55/en/run-manifest.json` |
+| ZH | 3/3 PASS | `dcf24d6c1e8b4ff3e0d05aef52d0db942b90db3b5427d6793186891871b6a16a` | `bdd3fea1333a9fb10be0294a2f8bcba359d6a0d8ab7d6157fe930e3168aae761` | `0b5857dffbbc7501c29b1536df18195739c3713f6cb9c0ffe3ccb66227e9e755` | `skill-up-llm-judge-reliability-evaluation-696758c07c33413e800e96530ec8ef5e` | `.skill-up-workspaces/v39-w3-lite-llm-judge-reliability-evaluation-20261212-run55/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 6 PASS、0 FAIL、0 ERROR。W3-Lite 尝试覆盖为 164/262 targets、530/806 cases；全 PASS 升至 91/262 targets、289/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，116 targets / 378 cases已有一次运行尝试，98 targets / 268 cases尚无尝试。按候选优先级继续下一 P0 目标。

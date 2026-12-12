@@ -432,3 +432,7 @@ QA-073 `llm-judge-calibration` 当前 EN/ZH 包哈希与 W1 readiness 一致；�
 ### W3-Lite Run 54 更新（2026-12-12）
 
 QA-074 `llm-judge-bias-analysis` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR（`edge-incomplete-input` 缺少 `LJB-`）；ZH 为 3/3 PASS、0 ERROR。失败保留、未重跑。EN/ZH 用时 124.6/165.5 秒。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `c9c74f1fb30b1b4b069679a379eafedf0a6e7dc0`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 162/262 targets、524/806 cases；ERROR 计入尝试、不计 PASS；全 PASS 为 89/262 targets、283/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，112 targets / 372 cases已有一次运行尝试，102 targets / 274 cases尚无尝试。下一 P0 QA-075 `llm-judge-reliability-evaluation`，执行前核对当前包哈希与 W1 readiness。
+
+### W3-Lite Run 55 更新（2026-12-12）
+
+QA-075 `llm-judge-reliability-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，两种语言均 3/3 PASS、0 ERROR。EN/ZH 用时 138.1/139.7 秒。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `bde2d54f14d5c5fcd1de79c24d9a18df76b5f0d7`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 164/262 targets、530/806 cases；全 PASS 升至 91/262 targets、289/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，116 targets / 378 cases已有一次运行尝试，98 targets / 268 cases尚无尝试。按候选优先级继续下一 P0；执行前复核当前包哈希与 W1 readiness。
