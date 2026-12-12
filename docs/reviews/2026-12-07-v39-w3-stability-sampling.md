@@ -1244,3 +1244,14 @@ QA-097 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 
 | ZH | 3/3 PASS | `b0b9563f2541bfe2397e37b8dca8b40dc0f891442e135dc68efdbabc7f9b7821` | `0f505d8cf8879a3ed55d52452a02c0237ee428d6984dc77b723df0a4f3f07c7e` | `bc41d11dc3f9eadf509ad11e4cff98f7585813d66723d77b1b836fc72e293660` | `skill-up-llm-long-context-evaluation-5b603c934d1b4c86af78179025053749` | `.skill-up-workspaces/v39-w3-lite-llm-long-context-evaluation-20261212-run68/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 6 PASS、0 FAIL、0 ERROR。W3-Lite 尝试覆盖为 190/262 targets、600/806 cases；抽样全 PASS 升至 103/262 targets、317/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，142 targets / 448 cases已有一次运行尝试，72 targets / 198 cases尚无尝试。下一 P0 QA-098 `llm-multi-turn-evaluation`；当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+## W3-Lite Run 69: llm-multi-turn-evaluation（2026-12-12）
+
+QA-098 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 3/3 PASS、0 ERROR；ZH 为 2 PASS / 1 语义 FAIL / 0 ERROR（`edge-incomplete-input` 缺少 `LMT-`）。未重跑 FAIL。EN/ZH 用时 176.6/191.2 秒。Raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `42bf171c78eb239384f89047bc71ba076a223b18`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `c0f0b10a55c4ba2138c117a3a53f5e349f5cc74c1e279015b864d0b5e8be03fb` | `d8bba32dba22e914ad1a75a013696d1ebef4a8faa8fc029e4b2b050533a2b4e0` | `ee7375c307f7a187291cfb49867cec6894751b9e0ec3a3cc48acfd7afceb5cda` | `skill-up-llm-multi-turn-evaluation-3811dae9784a4a44a8d4ef02a1109d3f` | `.skill-up-workspaces/v39-w3-lite-llm-multi-turn-evaluation-20261212-run69/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `7964fd96667159bcf560de5dd2085b3aee2140c8a07c68d40b44b01796893f01` | `7fdbb1f44a884c9133812d1849d4ffbcdfb6d1e0a99fc2fb7cb73313bff14ac4` | `b795fea6f8ca3013fb905186ce52b819f943c68f124215f34aa36ee53eaf4f47` | `skill-up-llm-multi-turn-evaluation-0f607b4b4505429db8a2811e6516eeaa` | `.skill-up-workspaces/v39-w3-lite-llm-multi-turn-evaluation-20261212-run69/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。QA-099 `llm-output-stability-evaluation` 两轮 EN/ZH 全 PASS，当前包 SHA 为 EN `048b6a18ac70f564f47f08d3ac7324cf4e42904a4a1eb0e9aa5b420bcadd378d`、ZH `35d48a9a9333bff4e223839092d8cfd84b573bd70f66add2a963557ee8234605`；报告 SHA 与输入指纹均核验匹配，因此跳过。W3-Lite 尝试覆盖为 192/262 targets、606/806 cases；抽样全 PASS 保持 103/262 targets、317/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，144 targets / 454 cases已有一次运行尝试，70 targets / 192 cases尚无尝试。下一 P0 QA-100 `llm-model-upgrade-validation`；当前 EN/ZH 包哈希与 W1 readiness 一致。
