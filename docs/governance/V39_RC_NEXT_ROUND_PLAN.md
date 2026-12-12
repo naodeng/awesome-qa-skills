@@ -354,7 +354,7 @@ QA-038 `agent-trajectory-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一�
 
 ### 并发策略更新（2026-12-11）
 
-skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已用于多个 3–4 case W3-Lite 套件。当前证据支持将 p2 作为默认配置，但不同目标的 case 耗时不具备同目标、同包的串行/并发对照，不能据此量化节省比例。暂不提高至 p4：早前 p4 运行出现过一次共享 system skills 目录安装竞争告警。EN 与 ZH 保持串行。QA-059 中文 `edge-scope-boundary` 仍在 p2 下触发 600 秒 case deadline，日志有 WebSocket/HTTP 超时；并发可减轻并行阶段耗时，不能缩短单个卡住 case 的长尾。ERROR 保留，不自动重跑。
+skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已用于多个 3–4 case W3-Lite 套件。当前证据支持将 p2 作为默认配置，但不同目标的 case 耗时不具备同目标、同包的串行/并发对照，不能据此量化节省比例。暂不提高至 p4：早前 p4 运行出现过一次共享 system skills 目录安装竞争告警。EN 与 ZH 保持串行。QA-059 中文 `edge-scope-boundary` 与 QA-061 英文 `basic-success` 均在 p2 下触发 600 秒 case deadline，日志/结果显示网络超时或 ERROR；QA-061 的 wrapper manifest 还记录 1996.7 秒总耗时。并发可减轻并行阶段耗时，不能缩短单个卡住 case 的长尾。ERROR 保留，不自动重跑。
 
 
 ### W3-Lite Run 36 更新（2026-12-11）
@@ -392,3 +392,7 @@ QA-059 `multi-agent-workflow-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 
 ### W3-Lite Run 44 更新（2026-12-11）
 
 QA-060 `evaluation-strategy-design` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前没有有效当前语义结果。本轮完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 未包含 `SOUND`；ZH 为 3/3 PASS、0 ERROR。失败保留、未重跑。EN 用时 216.8 秒，ZH 180.4 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `9d206dbb7e6a5db3833d4e042de1ae29cf0d3dcc`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖升至 142/262 targets、464/806 cases；全 PASS 保持 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，92 targets / 312 cases已有一次运行尝试，122 targets / 338 cases尚无尝试。下一 P0 QA-061 `evaluation-dataset-design` 当前双语包哈希与 W1 readiness 一致；此前同包 W3 两轮均 ERROR。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+### W3-Lite Run 45 更新（2026-12-11/12）
+
+QA-061 `evaluation-dataset-design` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮均为 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 0 语义 FAIL / 1 ERROR，`basic-success` 达到 600 秒 case deadline；ZH 为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 缺少 `REPRESENTATIVE`。未重跑。EN wrapper manifest 总耗时 1996.7 秒（约 33.3 分钟），ZH 用时 208.0 秒。Raw report SHA、前后输入指纹核验一致；两次运行使用 commit `958109d87d9a721c334e93289ff50df99f815512`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 144/262 targets、470/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，94 targets / 318 cases已有一次运行尝试，120 targets / 332 cases尚无尝试。下一 P0 QA-062 `golden-dataset-construction` 当前双语包哈希匹配 W1 readiness。详见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
