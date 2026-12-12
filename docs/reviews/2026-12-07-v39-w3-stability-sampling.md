@@ -1178,3 +1178,14 @@ QA-086 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 
 | ZH | 3/3 PASS | `1975a5b9d855e10e89795ffe5a800c62a67bb5ae48c5646b9452423e487c398c` | `d6cd7b06648be556b52b17d74d3e9354788d58983439f39ace117df0483a39cb` | `39c52e1130766a9ae708bb709d8ddb3e32648be20ed50716dc38fdd7f3f94cd2` | `skill-up-evaluation-result-variance-analysis-fe1fb597114a465cba693497436b9549` | `.skill-up-workspaces/v39-w3-lite-evaluation-result-variance-analysis-20261212-run62/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。W3-Lite 尝试覆盖为 178/262 targets、564/806 cases；抽样全 PASS 保持 97/262 targets、299/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，130 targets / 412 cases已有一次运行尝试，84 targets / 234 cases尚无尝试。下一 P0 QA-087 `cross-model-evaluation`，执行前复核当前包哈希与 W1 readiness。
+
+## W3-Lite Run 63: cross-model-evaluation（2026-12-12）
+
+QA-087 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR（`basic-success` 缺少 `COMPARABLE`）；ZH 为 3/3 PASS、0 ERROR。未重跑 FAIL。EN/ZH 用时 178.2/199.6 秒。Raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `bba5f9857f7fdbf16bc5c41b072d96b1a6f1ae7d`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `a77ed8b58a35da87ba2c0fbb75b5e9b8aefce60801926b278a8ac9051e064bdc` | `e849ecfce6146156caad898e6c2667daa410b3ba3db53a5ef25a870f1817461c` | `ca82f843b7cf6f1ee6a5cd3a024cd6328950dc1c21a2bcdd2005afb9af1ac9fe` | `skill-up-cross-model-evaluation-46d5fc2d258548abae1557f3d658401e` | `.skill-up-workspaces/v39-w3-lite-cross-model-evaluation-20261212-run63/en/run-manifest.json` |
+| ZH | 3/3 PASS | `5a4a616f67097143655ca55ebfe89dd07f7ac49cfc84448b7384cb120fe272a6` | `28b71199ef865f6eff46f8ca172d1d531a5933352f84e12a2e68fb0ab2ec5f21` | `90f094d9d90c804d2f77de9e03d6c3db896655e815c1a84dbfefade0d30ecaa3` | `skill-up-cross-model-evaluation-23f97eedba974d6f8a7f6a399225c5a4` | `.skill-up-workspaces/v39-w3-lite-cross-model-evaluation-20261212-run63/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。QA-088 `cross-provider-evaluation` 已有 EN/ZH 当前包哈希下两轮完整 PASS，report SHA 与前后输入指纹均匹配，故跳过（EN SHA `4c4c1c5474f096897b4eb65ad584975c11bc9bed7e88c286b26b412d9b379bc1`；ZH SHA `0bb93ab327bad4e78c6be78598d07063ac0fca1e2bdfc77cc8cb805c0ccef028`）。W3-Lite 尝试覆盖为 180/262 targets、570/806 cases；抽样全 PASS 保持 97/262 targets、299/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，132 targets / 418 cases已有一次运行尝试，82 targets / 228 cases尚无尝试。下一 P0 QA-089 `evaluation-gate-design`，执行前复核当前包哈希与 W1 readiness。
