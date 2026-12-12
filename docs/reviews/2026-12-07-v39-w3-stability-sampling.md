@@ -991,3 +991,14 @@ QA-061 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `c5ffd5588ce679e30af191852d9b6f44594c103a1a13044e053908a77b5bc542` | `19a0e89fec2a76f5cd0ecb05528911f7a5da0b3d4b6b47d24a6a2b0a5811615a` | `2f6a7149d1a250c3d7f0f3fd01661b5fa8d498d60d656748bb73e4c1264285a8` | `skill-up-evaluation-dataset-design-349e14ae0bcc4aab969eed4c37fec617` | `.skill-up-workspaces/v39-w3-lite-evaluation-dataset-design-20261211/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 4 PASS、1 FAIL、1 ERROR。W3-Lite 尝试覆盖为 144/262 targets、470/806 cases（ERROR 不计 PASS）；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，94 targets / 318 cases已有一次运行尝试，120 targets / 332 cases尚无尝试。p2 能并行推进单语言内的不同 case，但 QA-061 英文 case 仍到达 600 秒 deadline，wrapper 总耗时 1996.7 秒；并发不能消除单 case 长尾。下一 P0 QA-062 `golden-dataset-construction` 当前 EN/ZH 包哈希匹配 W1 readiness。
+
+## W3-Lite Run 46: golden-dataset-construction（2026-12-12）
+
+QA-062 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮均为每种语言 3 ERROR。首次英文沙箱内启动因 Codex App Server `Operation not permitted` 三例全 ERROR，未产出语义结果；依仓库指引通过沙箱外授权后，双语完整 3-case Eval 各实际运行一次，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 1 PASS / 2 语义 FAIL / 0 ERROR，`basic-success` 缺少 `Provenance`，`edge-incomplete-input` 缺少 `Gaps`；ZH 为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 缺少 `FROZEN`。未重跑语义 FAIL。EN/ZH 用时 101.9/127.4 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次有效运行使用 commit `1e13279be5f82611afbaeaed4e06dff19864269c`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL / 0 ERROR | `997f2709a269bc44e9468a35b856c1af134e793c863f11bcfdf95e3173554a90` | `2ffe9e86807315f205aafaa9ed587b777ed62fdc71a7d34b321acc9863ea0960` | `2791e22bfb9c4bf14503fd546f43fbda941437c9f94f6e49fcec79a0ffd5c8d9` | `skill-up-golden-dataset-construction-3a15efc6d3c44e9da452b504e3e93681` | `.skill-up-workspaces/v39-w3-lite-golden-dataset-construction-20261212-run46/en-authorized/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `cf1ce1eceeff7fa243d950cacbf2dd17ff23f658f5ce1f0fff4093720eda36df` | `f877f878fdf98030cc15868fec97a82781260741b4401b874f4fe25bed6a9dff` | `1976de6831bc76185d94595b83f6c7bf8e8b9306066d3b870359a9d749466a00` | `skill-up-golden-dataset-construction-b08d29cd5b1f4a66b4fc315756ea5c54` | `.skill-up-workspaces/v39-w3-lite-golden-dataset-construction-20261212-run46/zh-authorized/run-manifest.json` |
+
+本轮有效单轮新增 2 个目标 / 6 个 case 尝试，共 3 PASS、3 FAIL、0 ERROR。W3-Lite 尝试覆盖为 146/262 targets、476/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，96 targets / 324 cases已有一次有效运行，118 targets / 326 cases尚无有效运行。QA-063 `evaluation-rubric-design` 当前双语包哈希匹配 W1 readiness。
