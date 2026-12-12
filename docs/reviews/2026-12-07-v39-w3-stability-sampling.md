@@ -1222,3 +1222,14 @@ QA-093 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `37f61f0776c124951af04268e2f772d54bca2a77209efa1d456de52ac826274b` | `45e792bf6eff338eafe06f438e7ade92a3eb05943e3327c376a43bc161d1b16a` | `cd09db8c58b18b0acf01f344e15047aa91899651ad2c07f1a04c155dd080bc66` | `skill-up-llm-groundedness-evaluation-3ffd0935864f4de89cc938331e85a15c` | `.skill-up-workspaces/v39-w3-lite-llm-groundedness-evaluation-20261212-run66/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。W3-Lite 尝试覆盖为 186/262 targets、588/806 cases；抽样全 PASS 保持 99/262 targets、305/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，138 targets / 436 cases已有一次运行尝试，76 targets / 210 cases尚无尝试。下一 P0 QA-094 `llm-faithfulness-evaluation`；当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+## W3-Lite Run 67: llm-faithfulness-evaluation（2026-12-12）
+
+QA-094 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`；EN/ZH 均 3/3 PASS、0 ERROR。EN/ZH 用时 157.4/140.2 秒。Raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `afc3ea73fdd46572eb464ec1c94970e7f3192227`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | `9665198cbb7bfea1bad952a88a5f2de9f9fcbc8a1008ab7b06b05db399283a52` | `b711152d8a65611b6ce42d2bc3ce21692d9e4b7d86427970b6f3dbb38ce4d759` | `41df74644f5c4cd235fdf5723fd58b3747da82938ef57532a6c7aa2994fe1874` | `skill-up-llm-faithfulness-evaluation-1dd92cd33ca7446290ea7126ca1762a8` | `.skill-up-workspaces/v39-w3-lite-llm-faithfulness-evaluation-20261212-run67/en/run-manifest.json` |
+| ZH | 3/3 PASS | `9873fd2bc56ab57ac8e6ad056217a8ca403b5e64e3f3a82f8cdd9870c7ec7d1c` | `3f3be24a660e1da5e52a86d6d664fb012ee0c2c457b58b35604c6d38f00f2f4b` | `7bdb14175e3b199ea590396fc9d3a3b6c0c26f9fa9b9e2dd089de604c3e2eedc` | `skill-up-llm-faithfulness-evaluation-ba1239e1806c4919b256f2a5e6b8638f` | `.skill-up-workspaces/v39-w3-lite-llm-faithfulness-evaluation-20261212-run67/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 6 PASS、0 FAIL、0 ERROR。QA-095 `llm-abstention-evaluation` 两轮 EN/ZH 全 PASS，当前包 SHA 为 EN `97a19efe437089f41e88eb2ad0ca8372a330d40414d6b64c44af65a191cdd413`、ZH `1c748c598fbd717a938ff02d3792f03acc608f68c0cf10323cd2a27c7f4621c0`。QA-096 `llm-uncertainty-calibration` 也有两轮完整 PASS：ZH r1/r2，EN r1-retry/r2；原 EN r1 ERROR 不计 PASS；当前包 SHA 为 EN `4c74c883a7e898a8254c14811b10678e4c0cd1886da3d9c5a3e7978d9d00d134`、ZH `48c52940ca33305a49890658a9be1b1795b694f753239adcdc8e98d8b4720799`。两目标的报告 SHA 与输入指纹均核验一致，故跳过。W3-Lite 尝试覆盖为 188/262 targets、594/806 cases；抽样全 PASS 升至 101/262 targets、311/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，140 targets / 442 cases已有一次运行尝试，74 targets / 204 cases尚无尝试。下一 P0 QA-097 `llm-long-context-evaluation`；当前 EN/ZH 包哈希与 W1 readiness 一致。
