@@ -354,7 +354,7 @@ QA-038 `agent-trajectory-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一�
 
 ### 并发策略更新（2026-12-11）
 
-skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已用于多个 3–4 case W3-Lite 套件。当前证据支持将 p2 作为默认配置，但不同目标的 case 耗时不具备同目标、同包的串行/并发对照，不能据此量化节省比例。暂不提高至 p4：早前 p4 运行出现过一次共享 system skills 目录安装竞争告警。EN 与 ZH 保持串行。QA-059 中文 `edge-scope-boundary` 与 QA-061 英文 `basic-success` 均在 p2 下触发 600 秒 case deadline，日志/结果显示网络超时或 ERROR；QA-061 的 wrapper manifest 还记录 1996.7 秒总耗时。并发可减轻并行阶段耗时，不能缩短单个卡住 case 的长尾。ERROR 保留，不自动重跑。
+skill-up 的 `--parallelism 2` 可在单个语言 Eval 内并行跑 case，已用于多个 3–4 case W3-Lite 套件。当前证据支持将 p2 作为默认配置，但不同目标的 case 耗时不具备同目标、同包的串行/并发对照，不能据此量化节省比例。暂不提高至 p4：早前 p4 运行出现过一次共享 system skills 目录安装竞争告警。EN 与 ZH 保持串行。QA-059 中文 `edge-scope-boundary`、QA-061 英文 `basic-success` 与 QA-064 中文 `edge-scope-boundary` 均在 p2 下触发 600 秒 case deadline，日志显示网络/路由超时或 ERROR；QA-061/064 wrapper manifest 分别记录 1996.7/768.7 秒总耗时。并发可减轻并行阶段耗时，不能缩短单个卡住 case 的长尾。ERROR 保留，不自动重跑。
 
 
 ### W3-Lite Run 36 更新（2026-12-11）
@@ -404,3 +404,7 @@ QA-062 `golden-dataset-construction` 当前 EN/ZH 包哈希与 W1 readiness 一�
 ### W3-Lite Run 47 更新（2026-12-12）
 
 QA-063 `evaluation-rubric-design` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 1 PASS / 2 语义 FAIL / 0 ERROR（`basic-success` 缺少 `CALIBRATED`，`edge-scope-boundary` 缺少 `EVR-`）；ZH 为 2 PASS / 1 语义 FAIL / 0 ERROR（`basic-success` 缺少 `CALIBRATED`）。失败保留、未重跑。EN/ZH 用时 162.8/172.4 秒。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `ba07f13554bf03f8aa16545cec7f43102e2f3f76`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 148/262 targets、482/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，98 targets / 330 cases已有一次有效运行，116 targets / 320 cases尚无有效运行。下一 P0 QA-064 `evaluation-metric-design`，执行前核对当前包哈希与 W1 readiness。
+
+### W3-Lite Run 48 更新（2026-12-12）
+
+QA-064 `evaluation-metric-design` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR（`basic-success` 缺少 `VALID`）；ZH 为 1 PASS / 1 语义 FAIL / 1 ERROR（`basic-success` 缺少 `VALID`，`edge-scope-boundary` 到达 600 秒 deadline，日志有 Codex 路由/网络超时；未重跑）。EN/ZH wrapper manifest 用时 224.8/768.7 秒。Raw report SHA、前后输入指纹核验一致；两次运行使用 commit `92f3b37b16c01705103d56dfb705389f060857d8`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 150/262 targets、488/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，100 targets / 336 cases已有一次运行尝试，114 targets / 314 cases尚无尝试。下一 P0 QA-065 `evaluation-dataset-quality-review` 当前 EN/ZH 包哈希匹配 W1 readiness。
