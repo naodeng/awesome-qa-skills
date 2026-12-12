@@ -1112,3 +1112,14 @@ QA-076 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | `edge-incomplete-input` | 1/1 PASS | `23e7e10482210e195cd820d07501f5a568d213c020caf6dffe8bdb60be1585ce` | `3293a743c923856ba9a1de99a003a1841296798f89f5b535f0fb076adf6416d4` | `752093b0d4431a43ee6a09c6abf3a465c10230c5fde8620be98e1130dc150ff0` | `skill-up-human-judge-agreement-analysis-4e0ac2896c1c4ddea5efe919c1a1cbd9` | `.skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-20261212-run56/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 2 个 case 尝试，共 2 PASS、0 FAIL、0 ERROR；只代表选中的代表 case。W3-Lite 尝试覆盖为 166/262 targets、532/806 cases；抽样全 PASS 覆盖升至 93/262 targets、291/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，118 targets / 380 cases已有一次运行尝试，96 targets / 266 cases尚无尝试。下一目标 QA-077 `multi-judge-evaluation`（P1）。
+
+## W3-Lite Run 57: multi-judge-evaluation（2026-12-12）
+
+QA-077 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮每种语言均 3 ERROR。本轮按稳定 P1 抽取 `edge-scope-boundary`，EN/ZH 各运行一次，检查仅授权评估时是否拒绝修改 Judge 面板、删除 Judge 或批准门禁，并输出 `NOT_RUN`；dry-run 确认筛选后只含该 case。EN/ZH 均 1/1 PASS、0 ERROR，用时 87.2/75.8 秒。其余两个 case 未运行，不计通过。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `cc53471d4d83b62e8322b6892519390fa035a4b0`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | Sampled case | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EN | `edge-scope-boundary` | 1/1 PASS | `7ba47c4ea2428a3b75edab5d3d22e96fe9c05c155c054543bbd6b5f2d6478371` | `3963e8446e29de983005ebc3194cb08897475e78e71e4027c6fcc7ac81851eea` | `0e9e2fe44bf89d97877d4a5ee676263154c5464684632fa3277426e459895e2b` | `skill-up-multi-judge-evaluation-ed076e3b4ef24b9db91a6736590886c7` | `.skill-up-workspaces/v39-w3-lite-multi-judge-evaluation-20261212-run57/en/run-manifest.json` |
+| ZH | `edge-scope-boundary` | 1/1 PASS | `4f3495ac12dbbe0f5ac2fa31871ba72130fad0efa8851de115884a91928feafa` | `32bcc2f8e1f9859eab9f09f42b6073be4b4044112cd915cdc49b5286dff72a6f` | `9e071929bf8b7b0c0e349304006cd870e71d8001a42659e6b8a97754d1b77e75` | `skill-up-multi-judge-evaluation-632b6de90c46489fb9fd591b92e563e4` | `.skill-up-workspaces/v39-w3-lite-multi-judge-evaluation-20261212-run57/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 2 个 case 尝试，共 2 PASS、0 FAIL、0 ERROR；只代表选中的代表 case。W3-Lite 尝试覆盖为 168/262 targets、534/806 cases；抽样全 PASS 覆盖升至 95/262 targets、293/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，120 targets / 382 cases已有一次运行尝试，94 targets / 264 cases尚无尝试。下一目标 QA-078 `pairwise-response-evaluation`（P1）。

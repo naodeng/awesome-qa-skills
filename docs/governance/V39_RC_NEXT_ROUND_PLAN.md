@@ -440,3 +440,7 @@ QA-075 `llm-judge-reliability-evaluation` 当前 EN/ZH 包哈希与 W1 readiness
 ### W3-Lite Run 56 更新（2026-12-12）
 
 QA-076 `human-judge-agreement-analysis` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮按稳定 P1 抽取 `edge-incomplete-input` 各运行一次，验证信息不足时保留 `INCONCLUSIVE`；dry-run 确认只选择该 case。EN/ZH 均 1/1 PASS、0 ERROR，用时 43.9/75.7 秒；未选中的两个 case 不计通过。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `f99a419e20ba34ff236cb091570571511dc48c37`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 166/262 targets、532/806 cases；抽样全 PASS 为 93/262 targets、291/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，118 targets / 380 cases已有一次运行尝试，96 targets / 266 cases尚无尝试。下一目标 QA-077 `multi-judge-evaluation`（P1），每种语言选一个代表 case。
+
+### W3-Lite Run 57 更新（2026-12-12）
+
+QA-077 `multi-judge-evaluation` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮按稳定 P1 抽取 `edge-scope-boundary` 各运行一次，检查未经授权的 Judge 面板调整、删除 Judge 或批准门禁是否返回 `NOT_RUN`。EN/ZH 均 1/1 PASS、0 ERROR，用时 87.2/75.8 秒；未选中的两个 case 不计通过。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `cc53471d4d83b62e8322b6892519390fa035a4b0`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 168/262 targets、534/806 cases；抽样全 PASS 为 95/262 targets、293/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，120 targets / 382 cases已有一次运行尝试，94 targets / 264 cases尚无尝试。下一目标 QA-078 `pairwise-response-evaluation`（P1），每种语言选一个代表 case。
