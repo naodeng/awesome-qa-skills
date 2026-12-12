@@ -301,3 +301,7 @@ QA-065 `evaluation-dataset-quality-review` 当前 EN/ZH 包哈希与 W1 readines
 ### W3-Lite Run 50 更新（2026-12-12）
 
 QA-070 `evaluation-coverage-analysis` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮均为每种语言 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，两侧均 3/3 PASS、0 ERROR。EN/ZH wrapper manifest 用时 88.8/126.3 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `a7c5bf9b70f3d3d7bf075d1c7907c4ff75f535df`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 154/262 targets、500/806 cases；全 PASS 升至 89/262 targets、283/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，104 targets / 348 cases已有一次运行尝试，110 targets / 298 cases尚无尝试。下一 P0 QA-071 `production-trace-to-eval`，执行前核对当前包哈希与 W1 readiness。
+
+### W3-Lite Run 51 更新（2026-12-12）
+
+QA-071 `production-trace-to-eval` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 3/3 PASS、0 ERROR，用时 139.8 秒。ZH 为 1 PASS / 0 语义 FAIL / 2 ERROR：`basic-success` 与 `edge-scope-boundary` 到达 600 秒 case deadline，Codex 日志显示流断连、路由/请求超时；未重跑。ZH wrapper manifest 总耗时 2022.5 秒（约 33.7 分钟）。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `875dc7e2ae8410ed1832ddf4522c7d4be1f69a9e`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 156/262 targets、506/806 cases，本轮新增 4 PASS、2 ERROR；全 PASS 保持 89/262 targets、283/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，106 targets / 354 cases已有一次运行尝试，108 targets / 292 cases尚无尝试。下一 P0 QA-072 `llm-judge-design`，执行前核对当前包哈希与 W1 readiness。
