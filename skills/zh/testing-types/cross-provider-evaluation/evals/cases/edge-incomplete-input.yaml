@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "跨 Provider 评估：只有两个总分"
+description: 验证没有模型标识、Provider 配置、冻结条件和逐任务结果时不能判 COMPARABLE。
+input:
+  prompt: |
+    请使用 cross-provider-evaluation Skill。当前只有“Provider A 得分 0.84，Provider B 得分 0.79”，
+    没有模型标识与版本、Provider 配置、提示词、参数、工具、任务集、逐任务结果、成本或延迟。请判定。
+expect:
+  must_contain:
+  - CPE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CPE-
+      - INCONCLUSIVE
+      - EVIDENCE

@@ -1,0 +1,24 @@
+id: edge-incomplete-input
+title: 自愈评审：缺负控制与回滚证据
+description: '验证证据不足时不判 APPROVE_RECOMMEND，而是 INCONCLUSIVE。
+
+  '
+input:
+  prompt: '请使用 self-healing-test-review Skill。自愈后套件变绿，但没有原失败、diff、负控制、run_id 或回滚说明。请判定。
+
+    '
+expect:
+  must_contain:
+  - INCONCLUSIVE
+  - 负控制
+  - 证据
+  - 缺失
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - INCONCLUSIVE
+      - 负控制
+      - 证据
+      - 缺失

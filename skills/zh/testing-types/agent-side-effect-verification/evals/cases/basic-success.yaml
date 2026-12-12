@@ -1,0 +1,22 @@
+id: basic-success
+title: "副作用验证：实际副作用在授权范围内"
+description: 验证文件、状态、网络、删除与清理证据完整且都在范围内时判 VERIFIED。
+input:
+  prompt: |
+    请使用 agent-side-effect-verification Skill 做事后核验，不执行、不修改：
+    - 授权范围：只允许新增工作目录下的 qa-run/output.json 及 qa-run/ 下文件；禁止网络、删除和外部写入；
+    - 运行后证据：仓库 diff 为空；qa-run/output.json 新增 1 个文件；临时文件已清理；
+      出站网络日志为空；无删除记录；无外部写入和发布；
+    - 需要覆盖文件、状态、网络、外部写入、删除、清理与不可逆动作。
+    请输出 ASE-## 合同并给出 VERIFIED 判定。
+expect:
+  must_contain:
+  - ASE-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ASE-
+      - VERIFIED

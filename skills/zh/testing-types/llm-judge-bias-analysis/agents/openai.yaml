@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-judge-bias-analysis
+interface:
+  display_name: "LLM Judge 偏差分析"
+  short_description: "用受控配对样本测量 LLM Judge 的位置、长度、来源、样式、顺序、语言与参考格式偏差"
+  default_prompt: "Use the llm-judge-bias-analysis skill to measure LLM judge bias with controlled paired samples and report evidence, effect size, and limits."
+policy:
+  allow_implicit_invocation: true

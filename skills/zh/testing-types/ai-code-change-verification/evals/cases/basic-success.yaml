@@ -1,0 +1,23 @@
+id: basic-success
+title: "代码变更验证：意图、测试与行为证据一致"
+description: "验证逐义务映射、测试真实、范围受控、来源清楚且有回滚时判 VERIFIED。"
+input:
+  prompt: |
+    请使用 ai-code-change-verification Skill 做静态验证，不执行、不合并、不部署：
+    - 变更意图：修复优惠券过期判断；义务：过期后不可用、边界时间仍可用、回归不被破坏；
+    - 变更身份：base 4a1c9e / head 7d2f10，diff 只含 coupon/expiry.py 和 tests/test_expiry.py；
+    - 证据：pytest 命令、退出码 0、完整日志；新增 4 个边界测试；回归命令与退出码 0；
+    - 来源：Agent 生成，prompt 版本和人工复核记录已提供；无新增依赖、无配置变更、无生成物；
+    - 回滚：单文件 revert，无迁移、无数据回填。
+    请给出 ACV-## 判定、义务映射、范围、隐藏回归、来源与回滚结论。
+expect:
+  must_contain:
+  - ACV-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACV-
+      - VERIFIED

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-bugfix-verification"
+interface:
+  display_name: "AI Bugfix Verification"
+  short_description: "Verify pre-fix RED, post-fix GREEN, regression, root cause, scope, and no-masking evidence"
+  default_prompt: "Use the ai-bugfix-verification skill to verify an AI defect fix from pre-fix failing reproduction through post-fix pass evidence, regression, root cause, scope, and masking checks."
+policy:
+  allow_implicit_invocation: true

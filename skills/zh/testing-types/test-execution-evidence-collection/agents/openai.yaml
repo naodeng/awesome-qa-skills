@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-execution-evidence-collection
+interface:
+  display_name: "测试执行证据采集"
+  short_description: "定义并整理命令、退出码、产物哈希与运行身份的采集清单"
+  default_prompt: "Use the test-execution-evidence-collection skill to define a traceable evidence manifest for a test run."
+policy:
+  allow_implicit_invocation: true

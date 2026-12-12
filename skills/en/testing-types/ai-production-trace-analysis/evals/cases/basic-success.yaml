@@ -1,0 +1,23 @@
+id: basic-success
+title: "Production trace analysis: failing call links to the task outcome"
+description: Verifies SUPPORTED when run/trace identity, versions, sampling, and masking are complete and the event chain supports a scoped claim.
+input:
+  prompt: |
+    Use the ai-production-trace-analysis skill on masked traces; do not repair or replay:
+    - Incident INC-2041: run-7f3a (trace tr-91), model m-3.1, prompt v7, query-service tool v2; sampling is all failed tasks plus 5% of successful tasks.
+    - The trace contains the user request, retrieval span, tool-call span (start/end/12s timeout), error code TIMEOUT, one retry, and final task outcome failed.
+    - All 3 traces of the same run show the tool timeout before task failure; the successful control run-6b2 shows the tool call returning normally in 1.8s.
+    - Claim: the query-service timeout caused this failure, scoped to this run and not generalized to the population.
+    - Authorization and masking scope are explicit; personal fields are replaced with placeholders.
+    Give the PTA-## verdict, event chain, evidence map, completeness, causality boundary, and gaps.
+expect:
+  must_contain:
+  - PTA-
+  - SUPPORTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PTA-
+      - SUPPORTED

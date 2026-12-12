@@ -1,0 +1,25 @@
+id: basic-success
+title: "Harness design: isolated reset with complete contracts"
+description: Verifies SOUND when task interface, environment, budget, evaluator contract, isolated reset, timeout, logs, and error taxonomy are complete.
+input:
+  prompt: |
+    Use the evaluation-harness-design skill for a design review; do not execute evaluations:
+    - Task interface: input/output schema, invocation, failure semantics, and acceptance signal are defined.
+    - Environment: image img-3 with locked dependencies; resource quotas and network allowlist are fixed.
+    - Budget: 300 seconds and 200k tokens per task with a fixed cost ceiling; over-budget runs stop and are recorded.
+    - Evaluator contract: input/output schema, decision order, abstention, and error handling are defined.
+    - Runner: each task recreates the container, clears caches and databases, and resets tool sessions.
+    - Timeout, log fields, and error taxonomy (task/evaluator/data/environment/tool/unknown) cover success, failure, timeout, and interruption.
+    - A state baseline snapshot is taken before each task and diffed after it; any leakage blocks the run.
+    Give the EHD-## verdict, contract map, isolation evidence, error taxonomy, and gaps.
+expect:
+  must_contain:
+  - EHD-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EHD-
+      - SOUND

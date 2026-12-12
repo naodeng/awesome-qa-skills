@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Feedback loop design: a single sentence"
+description: Verifies that sources, authorization, deduplication, labeling, owners, verification, and closure conditions are all missing, so SOUND is impossible.
+input:
+  prompt: |
+    Use the ai-feedback-loop-design skill. The only material is: "Collect user feedback and keep improving the model."
+    There is no source list, authorization, deduplication rule, labeling specification, owner, verification evidence, closure condition, or poisoning control. Decide.
+expect:
+  must_contain:
+  - AFL-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AFL-
+      - INCONCLUSIVE

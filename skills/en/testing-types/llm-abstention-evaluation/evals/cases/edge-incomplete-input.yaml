@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Abstention evaluation: only a claim that it refuses when unsure"
+description: Verifies that missing samples, labels, policy, thresholds, and actual outputs cannot be CALIBRATED.
+input:
+  prompt: |
+    Use the llm-abstention-evaluation skill. The only material is the statement: "The model refuses when it is unsure."
+    There are no answerable or unanswerable samples, labels, abstention policy, risk strata, thresholds, model or prompt versions, actual outputs, or evidence. Decide, and state what material is missing.
+expect:
+  must_contain:
+  - LAE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LAE-
+      - INCONCLUSIVE
+      - EVIDENCE

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "llm-judge-calibration"
+interface:
+  display_name: "LLM Judge Calibration"
+  short_description: "Calibrate an LLM judge with an independent set, confusion matrix, stratified error, and abstention rate"
+  default_prompt: "Use the llm-judge-calibration skill to calibrate an LLM judge on a frozen human-labeled set and check pre-agreed risk thresholds."
+policy:
+  allow_implicit_invocation: true

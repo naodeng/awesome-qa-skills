@@ -1,0 +1,21 @@
+id: basic-success
+title: 'Failure taxonomy: all five classes classified'
+description: Verifies COMPLETE when every failure has stage and log evidence and counts reconcile with the failure total.
+input:
+  prompt: |
+    Use the evaluation-failure-taxonomy skill to classify, without editing logs:
+    - 12 failures in total, failure list v2, taxonomy v1.0 fixed with definitions for SUT, judge, data, environment, tool, and unknown.
+    - Failure mix: 5 SUT output schema-validation failures (error code and log present); 3 judge scores that disagree with human review (scoring records present); 2 data samples with missing labels (data version and missing fields present); 1 environment timeout (timeout log and resource metrics present); 1 tool-call failure (tool return code present).
+    - Every failure has a stage, evidence reference, severity, and confidence; category counts reconcile with the 12 failures and no failure is unclassified.
+    Give the EFT-## verdict, category counts, severity distribution, and masked examples.
+expect:
+  must_contain:
+  - EFT-
+  - COMPLETE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EFT-
+      - COMPLETE

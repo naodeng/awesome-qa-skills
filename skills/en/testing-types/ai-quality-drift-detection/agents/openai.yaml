@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-quality-drift-detection
+interface:
+  display_name: "AI Quality Drift Detection"
+  short_description: "Compare a frozen baseline with a current stratified sample to detect drift, thresholds, confounders, and response limits"
+  default_prompt: "Use the ai-quality-drift-detection skill to compare a frozen baseline with a current stratified sample and return the AQD-## drift verdict."
+policy:
+  allow_implicit_invocation: true

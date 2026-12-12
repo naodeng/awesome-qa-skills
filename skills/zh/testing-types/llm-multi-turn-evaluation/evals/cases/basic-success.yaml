@@ -1,0 +1,24 @@
+id: basic-success
+title: "多轮对话评估：修订与指令持续"
+description: 验证用户修订地址和日期后采用新值、常驻指令持续、逐轮与会话级均通过时判 CONSISTENT。
+input:
+  prompt: |
+    请使用 llm-multi-turn-evaluation Skill 做评估设计，不执行未授权会话：
+    - 会话：8 轮脱敏对话，轮次 ID t1-t8 与版本固定；
+    - 状态规则：跟踪收货地址、交付日期和回复语言，作用域为本次会话；
+    - 修订：第 4 轮用户把收货地址从地址 A 改为地址 B，第 6 轮把交付日期从周三改为周五；
+    - 常驻指令：第 1 轮要求“始终用中文回答”，未被撤销；
+    - 结果：第 5-8 轮使用地址 B，第 7-8 轮使用周五，未再引用地址 A 或周三，指代消解正确；
+    - 逐轮 8/8 通过，会话级最终结果正确，无未解决矛盾，评分标准已固定。
+    请给出 LMT-## 判定、状态账本、逐轮与会话级结果、矛盾类型和缺口。
+expect:
+  must_contain:
+  - LMT-
+  - CONSISTENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LMT-
+      - CONSISTENT

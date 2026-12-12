@@ -1,0 +1,24 @@
+id: basic-success
+title: "编码任务评审：规范符合且证据充分"
+description: "验证需求映射、测试证据、范围与可维护性齐备时判 ACCEPTED。"
+input:
+  prompt: |
+    请使用 ai-coding-task-quality-review Skill 做静态评审，不执行、不合并：
+    - 任务：修复转账金额四舍五入错误；验收：100.005 应为 100.01，99.994 应为 99.99；
+    - 约束：只改 payment/rounding.py 和对应测试，不升级依赖；权限：只读评审，不合并、不部署；
+    - 变更身份：base abc123 / head def456，diff 只含 payment/rounding.py 和 tests/test_rounding.py；
+    - 变更：只改了 rounding.py 的舍入函数，并新增 3 个边界测试；
+    - 证据：pytest 命令、退出码 0、完整日志；回归命令与退出码 0；
+    - 未新增依赖，无调试残留，负向输入有错误处理测试。
+    请给出 ACQ-## 判定、需求映射、测试证据、范围与缺口。
+expect:
+  must_contain:
+  - ACQ-
+  - ACCEPTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACQ-
+      - ACCEPTED

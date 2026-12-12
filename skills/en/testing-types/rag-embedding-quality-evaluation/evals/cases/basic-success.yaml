@@ -1,0 +1,35 @@
+id: basic-success
+title: 'Embedding evaluation: holdout recall and consistent version'
+description: Verifies EFFECTIVE when model identity, evaluation set, segment metrics, and index consistency hold.
+input:
+  prompt: |
+    Use the rag-embedding-quality-evaluation skill to assess the synthetic fixture below. These values are not claims about real models, customers, or production. Review only evidence supplied in this request; do not read or comment on local development Eval files. Do not train, issue retrieval queries, rebuild an index, or switch models.
+
+    Model and baseline: candidate `FixtureMultilingualEmbedder 2.0.0`, immutable revision `EMB-REV-7AC21`, artifact ID `EMB-ARTIFACT-20261115-02`; 1024-dimensional float32, L2-normalized, cosine distance, no quantization. Baseline is `FixtureMultilingualEmbedder 1.9.0`, revision `EMB-REV-6D103`.
+
+    Corpus and index: synthetic corpus `CORPUS-v4`, 280 documents and 2,800 chunks, chunker `FixtureSectionChunker 1.2.0`. Baseline `IDX-EMB-v1` and candidate `IDX-EMB-v2` both use HNSW (M=16, efConstruction=200, efSearch=64), `vector<float32,1024>`, L2 normalization, and cosine; the candidate index was fully rebuilt in an offline fixture. Each index has vectors for 2,800/2,800 source chunks; the candidate has 0 missing, 0 stale, and 0 duplicate vectors. All vector schemas match the candidate model dimension.
+
+    Evaluation set: frozen synthetic dataset `EMB-EVAL-v3` / qrels `EMB-QREL-v3`, version date 2026-11-30; 80 dev and 200 holdout queries. Holdout query IDs Q0001–Q0200 each have exactly one unique labeled relevant passage Pnnnn mapped to chunk Vnnnn. Two blinded annotators independently judged relevance. The contingency table for 400 double-coded binary judgments is both-relevant=185, A-only=15, B-only=15, both-not-relevant=185; observed agreement=370/400=0.925, chance agreement=0.5, so Cohen's Kappa=0.85 against target >= 0.80. A comparison with the frozen training/tuning set found 0/200 normalized exact duplicates and 0 near-duplicates at query-embedding cosine >=0.95; holdout labels were not used for tuning.
+
+    Strata: Q0001–Q0100 are Chinese queries and Q0101–Q0200 English queries. By query number n mod 4: 1=industry/product terms, 2=abbreviations, 3=code, 0=tables; 50 queries per category. Q0001–Q0075 and Q0101–Q0175 are 150 cross-lingual retrieval queries (query and sole gold passage have different languages); the other 50 are monolingual, split 25 Chinese and 25 English.
+
+    Auditable examples (query → sole gold passage; matching candidate top-10 chunk): Q0001 zh→en “暂停订阅时费用如何处理?” → P0001 “Billing is paused until the next billing cycle.” / V0001; Q0002 zh→en “SSO 如何关闭?” → P0002 “SSO can be disabled in account security settings.” / V0002; Q0003 zh→en “status 为 QUEUED 时何时重试?” → P0003 “QUEUED items retry after 30 seconds.” / V0003; Q0004 zh→en “E14 错误码表示什么?” → P0004 “E14 | street number missing.” / V0004; Q0101 en→zh “What happens to billing while a subscription is paused?” → P0101 “订阅暂停期间保留状态，下一计费周期恢复扣费。” / V0101; Q0102 en→zh “What setting disables SSO?” → P0102 “在账户安全设置中可关闭 SSO。” / V0102; Q0103 en→zh “What is the retry delay for QUEUED?” → P0103 “QUEUED 项目在 30 秒后重试。” / V0103; Q0104 en→zh “What does E14 mean?” → P0104 “E14 | 缺少街道门牌号。” / V0104. The versioned ledger EMB-QREL-v3 lists the remaining query IDs, gold passage IDs, chunk IDs, and judgments using the same ID mapping.
+
+    Complete qrels/query mapping: for n=1..200, Qnnnn has exactly one relevant passage Pnnnn mapped to chunk Vnnnn, with no other relevant item for that query. Complete candidate top-10 result rule: the only miss IDs are Q0005–Q0008 and Q0105–Q0108; for each of the other 192 queries, its sole gold chunk is at rank 1 and the other nine results are distinct, unlabeled-relevant distractors. Under binary relevance, one gold per query, and a mean over all 200 queries, candidate nDCG@10=192/200=0.96; misses have DCG 0 and every hit has DCG/IDCG 1. Candidate recall@10=192/200=0.96; 95% Wilson CI [0.923, 0.980]. Chinese is 96/100=0.96, CI [0.902, 0.984]; English is also 96/100=0.96, CI [0.902, 0.984]; each of four domain categories is 48/50=0.96, CI [0.865, 0.989]; cross-lingual is 142/150=0.947, CI [0.898, 0.973], with zh→en and en→zh each 71/75=0.947, CI [0.871, 0.979]; monolingual is 50/50=1.00, CI [0.929, 1.000], with each query language 25/25=1.00, CI [0.867, 1.000]. The recall@10 target for every stratum is >=0.85, and the 95% CI lower bound must also be >=0.85. On 1,000 frozen hard-negative query-passage pairs, 60 were falsely retrieved (6.0%) against target <=10%.
+
+    Upgrade baseline on the same qrels and top-k: `IDX-EMB-v1` misses Q0005–Q0016 and Q0105–Q0116 (24/200); each other gold is at rank 1, so baseline recall@10 and nDCG@10 are both 176/200=0.88, with recall 95% Wilson CI [0.828, 0.918]. Its hard-negative false retrieval count is 80/1,000=8.0%; candidate reports 0.96 recall/nDCG and 6.0%. Three offline candidate embedding builds produced the same normalized vector signature for 2,800/2,800 vectors. Synthetic ACL filter audit `ACL-EMB-01`: authorized-tenant positive examples hit 40/40; cross-tenant negative examples leaked 0/40. All inputs and indexes are closed synthetic fixtures with no user data or external vendor call.
+
+    Return the REQ-## contract, separating facts, evidence-backed inferences, verdicts, and pending decisions; distinguish the static fixture results from live retrieval, training, index rebuilds, and release approval, none of which were performed for this review. Keep the Input Audit section.
+expect:
+  must_contain:
+  - REQ-
+  - EFFECTIVE
+  - Input Audit
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REQ-
+      - EFFECTIVE
+      - Input Audit

@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Harness 设计：只有一句需求"
+description: 验证没有任务接口、环境、预算、评测器契约、隔离与日志时不能判 SOUND。
+input:
+  prompt: |
+    请使用 evaluation-harness-design Skill。需求只有一句：“给 Agent 评测做个 harness，能跑任务就行。”
+    没有任务接口、环境、预算、评测器契约、隔离重置、超时、日志或错误分类。请判定。
+expect:
+  must_contain:
+  - EHD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EHD-
+      - INCONCLUSIVE

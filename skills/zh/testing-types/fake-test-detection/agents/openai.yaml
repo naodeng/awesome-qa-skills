@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: fake-test-detection
+interface:
+  display_name: "无效测试检测"
+  short_description: "静态识别空测试、跳过、恒真断言与假绿模式"
+  default_prompt: "Use the fake-test-detection skill to find empty, skipped, always-true, or assertion-free tests with locatable evidence."
+policy:
+  allow_implicit_invocation: true

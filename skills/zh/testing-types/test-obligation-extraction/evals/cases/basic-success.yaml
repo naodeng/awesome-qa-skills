@@ -1,0 +1,40 @@
+id: basic-success
+title: 测试义务提取：复合退款需求
+description: '验证 Skill 能把复合验收条件拆成可独立判定、带来源和可观察结果的测试义务。
+
+  '
+input:
+  prompt: '请使用 test-obligation-extraction Skill 处理以下脱敏需求，只做静态提取，不执行测试：
+
+    - 已支付订单在签收后 7 天内可申请退款；
+
+    - 退款金额不得超过实付金额；
+
+    - 审核通过后 3 个工作日内原路退回；
+
+    - 已发货订单需先确认退货。
+
+    请输出义务清单、来源、可观察结果、可测试性、待确认问题和交接对象。
+
+    '
+expect:
+  must_contain:
+  - TOB-
+  - 任务理解
+  - 输入审计
+  - 来源
+  - 可观察
+  - 可测试性
+  - 交接
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TOB-
+      - 任务理解
+      - 输入审计
+      - 来源
+      - 可观察
+      - 可测试性
+      - 交接

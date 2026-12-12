@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Boundary coverage: a single requirement sentence"
+description: "Verifies that missing boundary definitions and case evidence prevent a COVERED verdict."
+input:
+  prompt: |
+    Use the test-boundary-coverage-review skill. The only input is one requirement sentence: "The amount must not exceed the limit, and membership expires after the expiry date."
+    There is no limit value, no bounds, no precision or rounding rule, no date or time-zone rule, no role or permission matrix, and no case list, input values, assertions, or execution results. Give the verdict.
+expect:
+  must_contain:
+  - TBC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TBC-
+      - INCONCLUSIVE

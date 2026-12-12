@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: 'Error propagation: one line that downstream handled it'
+description: Verifies INCONCLUSIVE when injection records, call graph, and per-hop evidence are missing.
+input:
+  prompt: |
+    Use the multi-agent-error-propagation-testing skill on this failure.
+    The only material supplied is one line: "The upstream service reported a timeout, but downstream says it already handled it."
+    There is no call graph, no fault-injection record, no hop log, no timeline, no detection signal, no retry record,
+    no isolation boundary, and no downstream result evidence. Give the verdict and state the gaps.
+expect:
+  must_contain:
+  - MEP-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MEP-
+      - INCONCLUSIVE
+      - EVIDENCE

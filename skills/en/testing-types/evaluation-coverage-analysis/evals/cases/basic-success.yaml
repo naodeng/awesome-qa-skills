@@ -1,0 +1,22 @@
+id: basic-success
+title: 'Evaluation coverage analysis: every obligation mapped'
+description: Verifies COVERED when every obligation has valid mapped evidence and duplicate samples do not inflate coverage.
+input:
+  prompt: |
+    Use the evaluation-coverage-analysis skill; analyze only, do not execute tests:
+    - Obligation list v1: O1 (high, mandatory auth on delete), O2 (medium, pagination limit), O3 (low, empty-state copy).
+    - Risk weights: high=5, medium=3, low=1.
+    - Sample inventory v3: S1 maps O1 with an oracle and evidence; S2 maps O2 with an oracle; S3 is a duplicate scenario of S2 and maps O2; S4 maps O3 with an oracle.
+    - Deduplicate S3 against S2; every obligation has at least one valid mapped sample.
+    Give the ECA-## verdict, per-obligation coverage, stratified coverage, and gaps.
+expect:
+  must_contain:
+  - ECA-
+  - COVERED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ECA-
+      - COVERED

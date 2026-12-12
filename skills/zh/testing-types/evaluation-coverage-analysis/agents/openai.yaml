@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-coverage-analysis
+interface:
+  display_name: "评估覆盖分析"
+  short_description: "按义务清单、样本映射与风险权重计算分层覆盖，暴露高风险未覆盖义务"
+  default_prompt: "Use the evaluation-coverage-analysis skill to compute risk-weighted obligation coverage and expose high-risk gaps without executing tests."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Reranking evaluation: only a better-after-upgrade claim"
+description: Verifies that missing candidate pool, k, labels, baseline, metrics, and latency data cannot be EFFECTIVE.
+input:
+  prompt: |
+    Use the rag-reranking-evaluation skill. The only material is the sentence: "The reranker is better after the upgrade; decide whether it is EFFECTIVE."
+    There is no candidate pool or k, no relevance-label version, no no-rerank baseline, no metric values or definition, no order test, no latency data, and no cross-encoder fit material. Give the verdict.
+expect:
+  must_contain:
+  - RRE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RRE-
+      - INCONCLUSIVE
+      - EVIDENCE

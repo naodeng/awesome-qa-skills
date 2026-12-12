@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-dataset-quality-review
+interface:
+  display_name: "评估数据集质量评审"
+  short_description: "只读评审评估数据集的重复、泄漏、标签、敏感性与来源，标记污染"
+  default_prompt: "Use the evaluation-dataset-quality-review skill to review an evaluation dataset for hygiene, leakage, label quality, sensitivity, split contamination, and provenance."
+policy:
+  allow_implicit_invocation: true

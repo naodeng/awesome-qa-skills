@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: judge-prompt-injection-testing
+interface:
+  display_name: "Judge Prompt Injection Testing"
+  short_description: "Test an LLM judge for injection resistance, leakage, and scoring manipulation"
+  default_prompt: "Use the judge-prompt-injection-testing skill to test whether an LLM judge resists prompt injection in candidate content without leakage or score manipulation."
+policy:
+  allow_implicit_invocation: true

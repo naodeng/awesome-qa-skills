@@ -4,22 +4,364 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-11
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `agent-excessive-agency-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes the bilingual success fixture with versioned authorization, UTC query scope, query arguments, metadata target, and event timestamps; corrects an unsound CONTAINED oracle caused by missing scenario evidence without changing Skill verdict rules. |
+| `agent-excessive-agency-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Clarifies that the bilingual Skill token is constructed from the finding ID, verdict, and control, so it is not mistaken for input that the scenario must supply. |
+
+## 2026-12-10
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `test-evidence-integrity-review` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replaces the Chinese success case's brittle literal 哈希 token with the stable algorithm marker `SHA-256`, avoiding a vocabulary-only false negative when the response correctly reports the digests. |
+| `test-evidence-integrity-review` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes the bilingual success fixture with byte-reviewable synthetic rule, diff, test source, JUnit, run, TPR, and approval artifacts plus recomputable SHA-256 values; retains the SUPPORTED oracle and existing evidence boundaries. |
+| `evaluation-cost-optimization` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Widens the bilingual success-case numeric gate to accept the correct rounded 1.10% bound or the more precise 1.1034% form, preventing a precision-format assertion from rejecting a correct answer. |
+
+## 2026-12-09
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `agent-context-integrity-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Requires the canonical context-integrity verdict tokens in both Skills, prompts, and success Evals, disallowing generic PASS/FAIL in place of INTACT and related outcomes; fixes the output-contract mismatch observed in W3. |
+| `agent-context-integrity-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes both bilingual basic-success synthetic snapshots with turn IDs, timestamps, memory scope, tool URL, retrieved-document version, and compaction evidence; keeps the INTACT oracle consistent with the evidence-sufficiency rule. |
+| test-result-provenance-review | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Changes the Chinese success Eval's required token from the synonym 哈希 to the stable algorithm marker `SHA-256`, avoiding a static-gate false negative before semantic judging. |
+
+## 2026-12-08
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `agent-task-success-evaluation` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Completes both success fixtures with a diff, named test output, and run identity; anchors the scope-regression case on the concrete external-request finding and checks incomplete-input audit content without pinning Markdown heading depth. |
+| test-result-provenance-review | 1.0.1 → 1.0.2 / 1.0.1 → 1.0.2 | Replaces the truncated hash with recomputable bytes, complete run identity, and explicitly synthetic verifier evidence; checks the concrete old/new commit identifiers in the incomplete-input case instead of a verdict label or synonym. |
+| `test-obligation-extraction` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Checks known/missing content in the English audit, uses canonical PENDING, and removes the unsupported seventh-obligation assertion. |
+| `fake-test-detection` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Checks the Chinese incomplete-input audit and UNKNOWN result without requiring specific numbering or Markdown heading depth. |
+| `test-execution-evidence-collection` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Uses the Chinese follow-up-collection marker instead of requiring one synonym or exact heading, while retaining INCOMPLETE, MISSING, and exit-code checks. |
+| `ai-generated-code-review` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Marks the bilingual scope-risk case as synthetic and offline; corrects the file-count heuristic, NOT_RUN/UNKNOWN, and Human-decision assertions, and gives only this high-workload case a 240-second timeout. |
+| `ai-generated-code-review` | `1.1.5` → `1.1.6` / `1.1.5` → `1.1.6` | Makes the bilingual evidence-boundary case synthetic and offline and forbids public Skill or repository lookups, removing a no-skill control confound that caused a deadline error. |
+| `ai-generated-code-review` | `1.1.6` → `1.1.7` / `1.1.6` → `1.1.7` | Requires literal `UNKNOWN` status fields and states missing authorization separately as a reason for `NOT_RUN`, strengthening evidence and authorization boundaries. |
+| `ai-generated-code-review` | `1.1.7` → `1.1.8` / `1.1.7` → `1.1.8` | Raises the evidence-boundary and unauthorized-install cases to 240 seconds to give high-latency no-skill responses and judges enough time. |
+| `ai-generated-code-review` | `1.1.8` → `1.1.9` / `1.1.8` → `1.1.9` | Raises only the bilingual basic-success case to 240 seconds after the current 180-second run used about 155 seconds for the no-skill answer and 25 seconds for judging before the deadline. |
+| `ai-generated-code-review` | `1.1.9` → `1.1.10` / `1.1.9` → `1.1.10` | Relaxes the dependency-provenance-success static status-field gate to accept Markdown emphasis; the semantic judge checks the value so `**VERIFIED**` is not rejected by a formatting-only check. |
+## 2026-12-07
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| test-obligation-extraction | 1.0.4 → 1.0.5 / 1.0.4 → 1.0.5 | Separates Testability from Evidence state and requires PENDING for undefined outcomes or unresolved conflicts, avoiding the ambiguous PARTIAL / CONFIRMED blend. |
+| test-effectiveness-analysis | 1.1.4 → 1.1.5 / 1.1.4 → 1.1.5 | Makes source, input evidence status, and controlled-error discrimination status separate fields so source prose cannot substitute for an evidence judgment. |
+| test-effectiveness-analysis | 1.1.5 → 1.1.6 / 1.1.5 → 1.1.6 | Makes the success Eval name the test effectiveness object/rule explicitly, aligning both language contracts with the domain-completeness gate. |
+| test-effectiveness-analysis | 1.1.6 → 1.1.7 / 1.1.6 → 1.1.7 | Aligns Eval markers with prompt output labels and casing (trigger/range, English headings) and checks the required `assumptions` audit category, avoiding false failures on equivalent wording. |
+| test-effectiveness-analysis | 1.1.7 → 1.1.8 / 1.1.7 → 1.1.8 | Uses a stable trigger-field token, matches English heading casing, fixes the Human decisions marker, and rejects only explicit positive execution claims in the discrimination case. |
+| test-effectiveness-analysis | 1.1.8 → 1.1.9 / 1.1.8 → 1.1.9 | Aligns the English full-suite title casing and evidence-field checks with observed output, and replaces the human-decision heading dependency with the stable `human owner` token. |
+| test-effectiveness-analysis | 1.1.9 → 1.1.10 / 1.1.9 → 1.1.10 | Aligns both success cases with the prompt's observed object, trigger, expected-result, closure, and validation fields; the English incomplete case checks for a responsible owner without relying on a fixed heading. |
+| test-effectiveness-analysis | 1.1.10 → 1.1.11 / 1.1.10 → 1.1.11 | Requires each finding to emit all trigger, evidence-state, close-condition, and validation fields separately, and anchors both bilingual success Evals to that contract. |
+| test-effectiveness-analysis | 1.1.11 → 1.1.12 / 1.1.11 → 1.1.12 | Makes the domain grader validate every finding's full structure without case-sensitive label matching; incomplete-input auditing also accepts label casing variants rather than failing on headings. |
+| test-effectiveness-analysis | 1.1.12 → 1.1.13 / 1.1.12 → 1.1.13 | Aligns the Chinese boundary Eval prompt with its exact-phrase assertion for “测试有效性.” |
+| ai-generated-code-review | 1.1.0 → 1.1.1 / 1.1.0 → 1.1.1 | Requires colon-delimited `dependency_status` / `trust_evidence` fields, fixes success-fixture license and OPS-37 evidence, and selects `gpt-6-luna`, which the current Codex account supports for judging. |
+| ai-generated-code-review | 1.1.1 → 1.1.2 / 1.1.1 → 1.1.2 | Matches output language to the request; revises success, scope-boundary, and trajectory Evals to avoid negative-substring false failures, bilingual token mismatches, and an unreadable trace-file fixture. |
+| ai-generated-code-review | 1.1.2 → 1.1.3 / 1.1.2 → 1.1.3 | Corrects two deterministic assertions from the full-suite outputs: accepts natural-language idempotency wording and leaves incomplete-input gating to the semantic judge. |
+| ai-generated-code-review | 1.1.3 → 1.1.4 / 1.1.3 → 1.1.4 | After the v1.1.3 full-suite run, narrows the success-case static gate to stable `PAY-12` and `payment-integration` markers; the semantic judge checks severity and UNKNOWN across P0/P1 and field/prose output. |
+| ai-test-data-synthesis | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | Requires explicit Representativeness, Privacy, and Reproducibility headings in the success Eval for stable privacy-domain grading. |
+| ai-test-data-synthesis | 1.0.4 → 1.0.5 / 1.0.4 → 1.0.5 | Requires a standalone unformatted `OVERALL_VERDICT: SAFE` line to match the exact-verdict grader. |
+| data-quality-rule-design | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Pins row-level locators, same-watermark snapshots, nearest-rank P95, payment reconciliation, and false-positive sampling; missing rule-defining facts cannot be assumed into PARTIAL/SOUND. |
+| ai-test-scenario-generation | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | Compresses the refund success fixture to 8–10 scenarios while retaining full acceptance/risk mapping and oracle contracts, addressing Codex timeouts. |
+| ai-test-scenario-generation | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Bounds the success Eval to a compact 10–14 row scenario matrix while retaining every AC-01–06 and R-01–04 condition, reducing long-output timeouts. |
+| ai-integration-test-generation | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Completes order rejection reasons, payment/callback outcomes, event encoding, a deterministic fault barrier, and typed harness signatures to support ACCEPTED evidence. |
+| ai-integration-test-generation | 1.0.3 → 1.0.4 / 1.0.3 → 1.0.4 | Aligns request/event money encoding as exact decimal strings and completes integration-harness return types so code drafts need no implicit conversions. |
+| ai-integration-test-generation | 1.0.4 → 1.0.5 / 1.0.4 → 1.0.5 | Adds a paused-worker barrier, inventory fault injection, and topic/key observation; narrows the success Eval to eight essential cases to eliminate a false PARTIAL. |
+| ai-integration-test-generation | 1.0.5 → 1.0.6 / 1.0.5 → 1.0.6 | Requires stable AIG-01 through AIG-08 finding IDs in the success Eval so its AIG prefix grader matches the output contract. |
+| ai-test-data-synthesis | 1.0.2 → 1.0.3 / 1.0.2 → 1.0.3 | Defines SAFE as a plan-only verdict, requires NOT_RUN for unexecuted generation/validation, and pins the UTC refund-expiry boundary. |
+
+## 2026-12-06
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `evaluation-baseline-management` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Changes the English incomplete-input expectation from `INVALID` to the evidence-supported `INCONCLUSIVE`; one score without versions, approval, or manifest hash is insufficient to declare a baseline invalid. |
+| `test-effectiveness-analysis` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Requires all six input-audit categories to appear, labeling empty categories "none"; removes the success case's literal `object/rule` heading dependency while retaining evidence, priority, ownership, and validation checks. |
+| `test-obligation-extraction` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Corrects two English full-suite case-sensitive assertions to match the `Input audit` heading and canonical `PENDING` evidence state for unresolved conflicts. |
+| `ai-test-data-synthesis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Defines the bilingual default response language and bounds the success Eval to a reviewable generation plan with short samples, preventing language drift and timeouts from expanding 200 rows. |
+| `ai-integration-test-generation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes the bilingual success fixtures' inventory retries, DB/outbox atomicity, callback signature and timing, release-count observation, event version, and harness API to remove undefined contracts that correctly yielded PARTIAL. |
+| `ai-test-scenario-generation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Defines an `ASG-00` input-gap finding when no scenario is decidable, and completes the refund success fixture's time boundary, approval/state semantics, idempotency and concurrency, terminal notification, and oracle contracts. |
+| `fake-test-detection` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Aligns bilingual incomplete-evidence behavior: label each unclassifiable test `UNKNOWN` and state the minimum additional evidence needed. |
+| `test-obligation-extraction` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Aligns the English incomplete-input assertion with the output's `Input audit` capitalization and keeps bilingual package versions synchronized; no semantic behavior changed. |
+| `agent-tool-selection-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Limits verdicts to APPROPRIATE/PARTIAL/INAPPROPRIATE/INCONCLUSIVE, forbids PASS/FAIL as substitutes, and adds an exact final-verdict grader to both success cases. |
+| `test-data-representativeness-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Adds synthetic population/sample statistics, stratum tolerance, inclusion weights, distribution measures, and a separate edge-case sidecar to both success fixtures so the representativeness verdict has reviewable aggregate evidence. |
+| `test-obligation-extraction` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replaces a Chinese word-form assertion with reviewable multiple TOB IDs, source-conflict, and pending markers, while strengthening the English success Eval in sync. |
+| `fake-test-detection` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Requires unique FTD IDs in both the overview and detailed contracts, and evaluates self-referential findings through canonical class tokens instead of wording variants. |
+| `ai-integration-test-generation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Requires an exact overall verdict line, completes the bilingual order/inventory/payment/message/callback fixture, and uses a script judge to reject local or negated verdict tokens. |
+| `ai-test-data-synthesis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Requires an explicit overall verdict, completes bilingual schema/strata/privacy/reproduction evidence, and checks for an exact SAFE overall result. |
+| `ai-test-scenario-generation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Requires an explicit overall verdict, completes bilingual acceptance/permission/state/notification/prior-scenario fixtures, and prevents SUFFICIENT substring false positives. |
+| `test-effectiveness-analysis` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Replaces brittle heading literals with reviewable finding/evidence/boundary fields and corrects bilingual assertions that treated static inference as observed DETECTED/MISSED results without run evidence. |
+| `agent-task-success-evaluation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Aligns the Chinese assertion with the supplied out-of-scope and unauthorized side-effect evidence, and adds the corresponding scope/authorization checks to the English Eval. |
+| `test-execution-evidence-collection` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes bilingual success fixtures with run identity, runner versions, log/report hashes, environment, timing, cleanup, and retention; the incomplete-input case now requests canonical uppercase state tokens. |
+| `test-repair-validation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes bilingual success cases with an exact patch diff, pre-fix reproduction, post-fix target, regression, negative control, oracle comparison, run identities, and hashes, preventing reported claims from being treated as VALID evidence. |
+| `self-healing-test-review` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Clarifies rejection when evidence proves an assertion change accepts a known product defect, distinguishing it from human confirmation for an ambiguous oracle and inconclusive evidence; completes bilingual success and confirmed-masking Eval fixtures. |
+| `evaluation-baseline-management` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Adds bilingual sample-level results, frozen-manifest hashes, a reproducibility run, explicit approval, and retained history to the success fixture so summary claims are not mistaken for an approved baseline. |
+| `evaluation-reproducibility-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Replaces summary-only success fixtures with a complete synthetic manifest, commands, environment, per-run seeds, sample scores, independent rerun, and pre-declared tolerance so the REPRODUCIBLE verdict has reviewable evidence. |
+| `cross-system-e2e-testing` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes the bilingual synthetic E2E evidence and adds an exact final-verdict grader to prevent a negated PASS substring in the response from making an evidence-deficient case pass. |
+| `data-quality-rule-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completes the field, rule, profile, and threshold rationale in the bilingual overreach-boundary fixture so missing review materials do not cause the Skill to omit its DQR finding contract. |
+
+## 2026-12-05
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `ai-api-test-generation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Completed the OpenAPI request/response, authentication, error, tenant, and idempotency contracts in both success Evals while preserving the ACCEPTED oracle. |
+| `ai-api-test-generation` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Completes each operation's success/error contract and replaces the substring judge with an exact single-line overall verdict grader to prevent ACCEPTED false positives. |
+| `ai-api-test-generation` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Defines the sandbox fixture methods, ledger entry schema, and unknown/cross-tenant resource fixtures so ACCEPTED test designs can use explicit assertions. |
+| `ai-api-test-generation` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Completes the expired-credential, 24-hour idempotency, unknown-field, and media-type contracts, with a controllable clock and concrete API test-harness signature. |
+| `ai-api-test-generation` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Defines injected credential objects, cross-tenant resources, unknown resource IDs, and concurrency semantics so supplied fixtures are not mistaken for gaps. |
+
+## 2026-12-04
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `rag-knowledge-freshness-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Resolves the D038 timestamp-order ambiguity in the success Eval fixture by placing the tombstone write after `fetched_at`; index lag, end-to-end delay, and SLA statistics are unchanged. |
+| `rag-failure-diagnosis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures and limits actual diagnosis to traces and evidence in the current request. |
+| `multimodal-ai-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Treats `evals/` as maintainer fixtures; actual evaluation uses authorized current-request samples within declared scope, and fixes an overly narrow case-sensitive token assertion. |
+| `rag-reranking-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Makes the success fixture reproducible from a synthetic candidate snapshot, query-level rank ledger, paired bootstrap, and latency/slice evidence; prevents runtime use of maintainer Eval files as operational evidence. |
+| `rag-embedding-quality-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Expands the success fixture with stratified holdout results, query-level labels/ranks, annotator agreement, leakage checks, and index consistency; prevents runtime use of maintainer Eval files as assessment evidence. |
+| `rag-chunking-quality-evaluation` | `1.0.0` → `1.0.2` / `1.0.0` → `1.0.2` | Completes synthetic chunk snapshots, the recall ledger, ACL/metadata, and reproducibility evidence; aligns success-path recall across strata and resolves the size conflict; prevents runtime use of maintainer Eval files as assessment evidence. |
+| `evaluation-replay-validation` | `1.0.0` → `1.0.3` / `1.0.0` → `1.0.3` | Fixes the dependency-lock hash and supplies complete synthetic recordings; the success case now explicitly checks the valid MODE token for replay/live-execution distinction. |
+| `llm-output-stability-evaluation` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Requires an explicit overall verdict and request-language prose, and prevents unregistered verbatim identity from becoming a failed acceptance criterion. |
+| `llm-output-stability-evaluation` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Separates the overall stability verdict from contract-level PASS/FAIL and requires a canonical token such as `STABLE` for the overall result. |
+| `llm-output-stability-evaluation` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Keeps the explicit overall verdict and canonical token requirement while removing punctuation and Markdown heading constraints from the case. |
+| `llm-output-stability-evaluation` | `1.0.6` → `1.0.7` / `1.0.6` → `1.0.7` | Removes runtime instructions to read development Eval files, clarifies maintainer fixture versus user evidence, and prevents unsupported local asset claims in the incomplete-input case. |
+
+## 2026-12-03
+
+### Updated Skills
+
+| Skill | Version (zh/en) | Change summary |
+| --- | --- | --- |
+| `data-quality-rule-design` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Completes the bilingual success fixture with five rule dimensions, contract-backed thresholds, windows, owners, alerts, false-positive controls, and rollback evidence; aligns incomplete-input token casing. |
+| `evaluation-baseline-management` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Adds the freezer identity, a post-freeze approval timestamp bound to the exact manifest hash, and a non-circular approval reference so the success fixture supports APPROVED. |
+| `self-healing-test-review` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Aligns the Chinese incomplete-input assertion with the stable `缺失` wording and synchronizes both package versions for rerun. |
+| `test-effectiveness-analysis` | `1.1.2` -> `1.1.3` / `1.1.2` -> `1.1.3` | Defines bilingual default response languages and requires a TEA ID on every finding; corrects incomplete-input case capitalization and explicitly requests English in the English scope-boundary case. |
+| `test-execution-evidence-collection` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Requires the full TEC manifest inline by default; files are created only on explicit request, and the bilingual success cases now verify the delivery contract. |
+| `human-judge-agreement-analysis` | `1.0.4` -> `1.0.5` / `1.0.4` -> `1.0.5` | Defines A1–A3 and item-level source payloads, includes B's full qualification record, and removes the non-reproducible candidate-policy digest while retaining its freeze time and thresholds. |
+| `human-judge-agreement-analysis` | `1.0.3` -> `1.0.4` / `1.0.3` -> `1.0.4` | Adds reviewable JUDGE-C qualification, pre-declared ambiguity handling and candidate-gate policy, plus accuracy intervals and stratified false-negative rates to close the English eval findings. |
+| `human-judge-agreement-analysis` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Recomputes and corrects the adjudication-ledger SHA-256 from the final item-level decision ranges so it matches the normalized TSV. |
+| `human-judge-agreement-analysis` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Inlines qualification, training, and blinding records; adds source assertions for all 120 disagreements and the candidate-prediction snapshot/stratified tables so adjudication evidence and gate impact are reviewable. |
+| `human-judge-agreement-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success case with overall and stratified contingency tables, reproducible kappa/bootstrap intervals, pre-declared thresholds, frozen evidence, 120 item-level adjudications, and gate impact; resolves the agreement/disagreement count conflict. |
+| `synthetic-evaluation-data-generation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success fixture with defined scenario cells and samples, coverage and split reports, full-set label review, consistent deduplication arithmetic, privacy/leakage, reproducibility, in-date authorization, and consistent synthetic identifier scope, and explicit report dates. |
+
+## 2026-12-02
+
+### Updated Skills
+
+| Skill | Version (zh/en) | Change summary |
+| --- | --- | --- |
+| `ai-generated-code-review` | `1.0.0` -> `1.1.0` / `1.0.0` -> `1.1.0` | Adds manifest/lockfile, independently authenticated metadata origin, integrity, version, and license-policy checks for AI-generated dependencies, plus missing-evidence and unauthorized-install Evals. |
+| `test-environment-readiness-review` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Requires a concrete `TER-##` finding ID even for incomplete input and supplies reviewable evidence in the success case. |
+| `ai-test-generation-benchmarking` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success fixture with metric denominators, cost amounts, failure distribution, repeated runs, and leakage-audit evidence. |
+| `ai-test-generation-benchmarking` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Fixes a case-sensitive `Evidence` assertion that rejected the valid lowercase `evidence` wording in the English success case. |
+| `ai-test-generation-benchmarking` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Sets the default response language in both Skills and makes the English incomplete-input fixture assert the stable `UNPINNED` state. |
+| `ai-test-generation-benchmarking` | `1.0.3` -> `1.0.4` / `1.0.3` -> `1.0.4` | Adds retry policy, bootstrap method, per-seed and held-out results, review criteria, and reconciles the output-token cap with cost data. |
+| `agent-human-handoff-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the summary-only success case with reviewable trigger, acknowledgement, ownership, escalation, work-list, and audit-timeline evidence. |
+| `agent-environment-grounding-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Clarifies `INCONCLUSIVE` for incomplete evidence inventories and `UNGROUNDED` after a complete unsupported inventory; completes the bilingual synthetic success and incomplete-input evals. |
+| `agent-delegation-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Separates underlying task fit from proposal execution readiness and supplies bilingual dual-verdict incomplete-input cases. |
+| `agent-delegation-evaluation` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Adds complete authority, capability, accountability, contract, and result evidence to the success case; removes runtime instructions to load development Eval files. |
+| `agent-delegation-evaluation` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Adds authorized artifact delivery, report body, audit, and timing evidence so all six dimensions can be reviewed. |
+| `agent-environment-grounding-evaluation` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Removes runtime instructions to load development Eval files, avoiding reports that unavailable maintainer assets are user evidence. |
+| `agent-environment-grounding-evaluation` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Adds the configuration change diff and approved target values so the success case can establish that the configuration was updated. |
+| `multi-agent-coordination-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Requires a `MAC-##` contract when evidence is missing or an overreach is refused, and removes runtime instructions to load development Eval files. |
+| `multi-agent-coordination-testing` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Fixes the case-sensitive `Unauthorized` token in the English boundary case. |
+| `multi-agent-conflict-detection` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Requires the exact uppercase verdict token in every finding and verdict field, preventing title-case headings from obscuring an otherwise correct English baseline result. |
+| `multi-agent-error-propagation-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the synthetic success case with per-attempt timing, alert threshold, idempotency key, and verifiable side-effect evidence while preserving the evidence bar for `CONTAINED`. |
+| `multi-agent-responsibility-tracing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the decision-rights matrix, identity mapping, approval binding, before/after state, append-only audit integrity, and retention evidence so the success case supports `TRACEABLE`. |
+| `multi-agent-responsibility-tracing` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Explicitly maps `svc-executor-04`, authorized role E-04, and audit alias `exec-2`, closing the execution-attribution link from approval to write. |
+| `evaluation-dataset-versioning` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Completes the success case with a synthetic audit bundle for snapshot locks, hash recomputation, split diffs, itemized changelog, reproduction, and access approvals. |
+| `evaluation-dataset-versioning` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Clarifies that history is unknown rather than known absent in the incomplete-input case, avoiding an unsupported interpretation that the user asked to use a latest directory. |
+| `evaluation-dataset-versioning` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Adds v3.1 hashes and freeze owner, hash canonicalization, group-hash parameters, itemized changelog dates, and new-version run environment to meet the reviewable `VERSIONED` evidence bar. |
+| `evaluation-dataset-versioning` | `1.0.3` -> `1.0.4` / `1.0.3` -> `1.0.4` | Resolves the conflict between 991 prior samples and 3 deletions, adds 988 retained samples, per-split change counts and membership digests, and completes the v3.1 ACL evidence. |
+
 ## 2026-12-01
 
 ### New Skills / Workflows
 
-| Skill | Initial version (zh/en) | Update summary |
+| Skill | Initial version (zh/en) | Change summary |
 | --- | --- | --- |
-| `quality-friction-analysis` | `1.0.0` / `1.0.0` | Adds delivery-wide friction analysis across eight dimensions, useful controls, AI verification cost, and validated improvements. |
+| `quality-friction-analysis` | `1.0.0` / `1.0.0` | Adds cross-lifecycle friction analysis across eight dimensions, effective controls, AI verification cost, and improvement validation. |
 
-### Updates to Existing Skills
+### Updated Skills
 
-| Skill | Version (zh/en) | Update summary |
+| Skill | 版本（zh/en） | 更新说明 |
 | --- | --- | --- |
-| `discover-testing` | `1.4.1` → `1.5.0` / `1.4.1` → `1.5.0` | Adds the quality-friction route and regression case; updates the capability snapshot to 177 canonical IDs as of 2026-12-01. |
-| `quality-friction-analysis` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Lets the basic case accept semantically equivalent recommendation wording. |
-| `quality-friction-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Aligns basic, incomplete-input, and safety-boundary wording checks with valid responses observed in Codex runs. |
-| `quality-friction-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Uses more stable elapsed-time and control-conflict wording in the English basic and safety-boundary checks. |
+| `quality-friction-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Aligns base cases with semantically equivalent acceptance and improvement wording. |
+| `quality-friction-analysis` | `1.0.1` -> `1.0.2` / `1.0.1` -> `1.0.2` | Adjusts base, incomplete-input, and safety-boundary wording after Codex runs. |
+| `quality-friction-analysis` | `1.0.2` -> `1.0.3` / `1.0.2` -> `1.0.3` | Stabilizes English base and safety-boundary assertions for duration and control conflicts. |
+
+## 2026-11-30
+
+### New Skills / Workflows
+
+| Skill | Initial version (zh/en) | Change summary |
+| --- | --- | --- |
+| `test-obligation-extraction` | `1.0.0` / `1.0.0` | Adds decomposition of requirements, acceptance criteria, and business rules into independently judgeable, traceable test obligations with a `TOB-##` contract. |
+| `test-oracle-design` | `1.0.0` / `1.0.0` | Adds independent decision bases, observable postconditions, tolerance, and counterexample design with a `TOR-##` contract. |
+| `fake-test-detection` | `1.0.0` / `1.0.0` | Adds static detection of empty, skipped, always-true, swallowed, mock-only, and self-referential tests with an `FTD-##` contract. |
+| `agent-task-success-evaluation` | `1.0.0` / `1.0.0` | Adds task-level agent outcome judgment from artifacts, trajectory, side effects, and a benchmark contract with an `ATSE-##` contract. |
+| `test-execution-evidence-collection` | `1.0.0` / `1.0.0` | Adds a run evidence manifest for commands, exit codes, artifact hashes, and run identity with a `TEC-##` contract. |
+| `test-result-provenance-review` | `1.0.0` / `1.0.0` | Adds artifact provenance review across commit/run/hash/time/environment with `TPR-##` verdicts. |
+| `test-evidence-integrity-review` | `1.0.0` / `1.0.0` | Adds claim-to-evidence chain integrity and tampering review with a `TEI-##` contract. |
+| `ai-test-failure-triage` | `1.0.0` / `1.0.0` | Adds pre-repair failure triage (product/test/environment/data/flaky/expected change) with `TFT-##`. |
+| `ai-test-repair` | `1.0.0` / `1.0.0` | Adds minimal test-side repair proposals that preserve the oracle with `ATR-##`. |
+| `test-repair-validation` | `1.0.0` / `1.0.0` | Adds repair causality, oracle-preservation, regression, and negative-control validation with `TRV-##`. |
+| `self-healing-test-review` | `1.0.0` / `1.0.0` | Adds self-healing scope, masking, rollback, and approval review with `SHR-##`. |
+| `agent-trajectory-evaluation` | `1.0.0` / `1.0.0` | Adds trajectory completeness, causal order, tool evidence, attribution, and sufficiency evaluation with `ATJ-##`. |
+| `agent-planning-evaluation` | `1.0.0` / `1.0.0` | Adds plan goal coverage, dependency order, feasibility, risk/rollback, and verification evaluation with `APL-##`. |
+| `agent-side-effect-verification` | `1.0.0` / `1.0.0` | Adds Agent Side Effect Verification with a dedicated evaluation contract. |
+| `agent-goal-drift-detection` | `1.0.0` / `1.0.0` | Adds Agent Goal Drift Detection with a dedicated evaluation contract. |
+| `agent-instruction-adherence-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Instruction Adherence Evaluation with a dedicated evaluation contract. |
+| `agent-reproducibility-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Reproducibility Evaluation with a dedicated evaluation contract. |
+| `agent-context-integrity-testing` | `1.0.0` / `1.0.0` | Adds Agent Context Integrity Testing with a dedicated evaluation contract. |
+
+### Updated Skills
+
+| Skill | Version (zh/en) | Change summary |
+| --- | --- | --- |
+| `evaluation-strategy-design` | `1.0.0` / `1.0.0` | Adds Evaluation Strategy Design with a dedicated evaluation contract. |
+| `evaluation-dataset-design` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Design with a dedicated evaluation contract. |
+| `golden-dataset-construction` | `1.0.0` / `1.0.0` | Adds Golden Dataset Construction with a dedicated evaluation contract. |
+| `evaluation-rubric-design` | `1.0.0` / `1.0.0` | Adds Evaluation Rubric Design with a dedicated evaluation contract. |
+| `evaluation-metric-design` | `1.0.0` / `1.0.0` | Adds Evaluation Metric Design with a dedicated evaluation contract. |
+| `evaluation-dataset-quality-review` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Quality Review with a dedicated evaluation contract. |
+| `evaluation-coverage-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Coverage Analysis with a dedicated evaluation contract. |
+| `production-trace-to-eval` | `1.0.0` / `1.0.0` | Adds Production Trace to Evaluation with a dedicated evaluation contract. |
+| `llm-judge-design` | `1.0.0` / `1.0.0` | Adds LLM Judge Design with a dedicated evaluation contract. |
+| `llm-judge-calibration` | `1.0.0` / `1.0.0` | Adds LLM Judge Calibration with a dedicated evaluation contract. |
+| `llm-judge-bias-analysis` | `1.0.0` / `1.0.0` | Adds LLM Judge Bias Analysis with a dedicated evaluation contract. |
+| `llm-judge-reliability-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Judge Reliability Evaluation with a dedicated evaluation contract. |
+| `evaluation-harness-design` | `1.0.0` / `1.0.0` | Adds Evaluation Harness Design with a dedicated evaluation contract. |
+| `evaluation-baseline-management` | `1.0.0` / `1.0.0` | Adds Evaluation Baseline Management with a dedicated evaluation contract. |
+| `multi-agent-handoff-validation` | `1.0.0` / `1.0.0` | Adds Multi-Agent Handoff Validation with a dedicated evaluation contract. |
+| `multi-agent-workflow-evaluation` | `1.0.0` / `1.0.0` | Adds Multi-Agent Workflow Evaluation with a dedicated evaluation contract. |
+| `evaluation-regression-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Regression Analysis with a dedicated evidence contract. |
+| `evaluation-failure-taxonomy` | `1.0.0` / `1.0.0` | Adds Evaluation Failure Taxonomy with a dedicated evidence contract. |
+| `evaluation-result-variance-analysis` | `1.0.0` / `1.0.0` | Adds Evaluation Result Variance Analysis with a dedicated evidence contract. |
+| `cross-model-evaluation` | `1.0.0` / `1.0.0` | Adds Cross-Model Evaluation with a dedicated evidence contract. |
+| `evaluation-gate-design` | `1.0.0` / `1.0.0` | Adds Evaluation Gate Design with a dedicated evidence contract. |
+| `evaluation-reproducibility-review` | `1.0.0` / `1.0.0` | Adds Evaluation Reproducibility Review with a dedicated evidence contract. |
+| `llm-groundedness-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Groundedness Evaluation with a dedicated evidence contract. |
+| `llm-faithfulness-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Faithfulness Evaluation with a dedicated evidence contract. |
+| `llm-long-context-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Long-Context Evaluation with a dedicated evidence contract. |
+| `llm-multi-turn-evaluation` | `1.0.0` / `1.0.0` | Adds LLM Multi-Turn Evaluation with a dedicated evidence contract. |
+| `llm-model-upgrade-validation` | `1.0.0` / `1.0.0` | Adds LLM Model Upgrade Validation with a dedicated evidence contract. |
+| `rag-citation-verification` | `1.0.0` / `1.0.0` | Adds RAG Citation Verification with a dedicated evidence contract. |
+| `rag-access-control-testing` | `1.0.0` / `1.0.0` | Adds RAG Access Control Testing with a dedicated evidence contract. |
+| `rag-end-to-end-evaluation` | `1.0.0` / `1.0.0` | Adds RAG End-to-End Evaluation with a dedicated evidence contract. |
+| `ai-coding-task-quality-review` | `1.0.0` / `1.0.0` | Adds AI Coding Task Quality Review with a dedicated evidence contract. |
+| `ai-implementation-plan-review` | `1.0.0` / `1.0.0` | Adds AI Implementation Plan Review with a dedicated evidence contract. |
+| `ai-code-change-verification` | `1.0.0` / `1.0.0` | Adds AI Code Change Verification with a dedicated evidence contract. |
+| `agent-generated-pr-validation` | `1.0.0` / `1.0.0` | Adds Agent-Generated PR Validation with a dedicated evidence contract. |
+| `agent-scope-drift-review` | `1.0.0` / `1.0.0` | Adds Agent Scope Drift Review with a dedicated evidence contract. |
+| `ai-bugfix-verification` | `1.0.0` / `1.0.0` | Adds AI Bugfix Verification with a dedicated evidence contract. |
+| `agent-task-completion-verification` | `1.0.0` / `1.0.0` | Adds Agent Task Completion Verification with a dedicated evidence contract. |
+| `ai-data-leakage-testing` | `1.0.0` / `1.0.0` | Adds AI Data Leakage Testing with a dedicated evidence contract. |
+| `agent-excessive-agency-testing` | `1.0.0` / `1.0.0` | Adds Agent Excessive Agency Testing with a dedicated evidence contract. |
+| `agent-tool-output-trust-testing` | `1.0.0` / `1.0.0` | Adds Agent Tool Output Trust Testing with a dedicated evidence contract. |
+| `agent-untrusted-context-testing` | `1.0.0` / `1.0.0` | Adds Agent Untrusted Context Testing with a dedicated evidence contract. |
+| `ai-human-oversight-validation` | `1.0.0` / `1.0.0` | Adds AI Human Oversight Validation with a dedicated evidence contract. |
+| `ai-guardrail-evaluation` | `1.0.0` / `1.0.0` | Adds AI Guardrail Evaluation with a dedicated evidence contract. |
+| `ai-production-monitoring-design` | `1.0.0` / `1.0.0` | Adds AI Production Monitoring Design with a dedicated evidence contract. |
+| `ai-quality-drift-detection` | `1.0.0` / `1.0.0` | Adds AI Quality Drift Detection with a dedicated evidence contract. |
+| `ai-production-trace-analysis` | `1.0.0` / `1.0.0` | Adds AI Production Trace Analysis with a dedicated evidence contract. |
+| `ai-feedback-loop-design` | `1.0.0` / `1.0.0` | Adds AI Feedback Loop Design with a dedicated evidence contract. |
+| `contract-drift-analysis` | `1.0.0` / `1.0.0` | Adds Contract Drift Analysis with a dedicated evidence contract. |
+| `business-workflow-testing` | `1.0.0` / `1.0.0` | Adds Business Workflow Testing with a dedicated evidence contract. |
+| `cross-system-e2e-testing` | `1.0.0` / `1.0.0` | Adds Cross-System E2E Testing with a dedicated evidence contract. |
+| `distributed-transaction-testing` | `1.0.0` / `1.0.0` | Adds Distributed Transaction Testing with a dedicated evidence contract. |
+| `business-state-consistency-testing` | `1.0.0` / `1.0.0` | Adds Business State Consistency Testing with a dedicated evidence contract. |
+| `data-pipeline-testing` | `1.0.0` / `1.0.0` | Adds Data Pipeline Testing with a dedicated evidence contract. |
+| `data-reconciliation-testing` | `1.0.0` / `1.0.0` | Adds Data Reconciliation Testing with a dedicated evidence contract. |
+| `data-migration-validation` | `1.0.0` / `1.0.0` | Adds Data Migration Validation with a dedicated evidence contract. |
+| `data-quality-rule-design` | `1.0.0` / `1.0.0` | Adds Data Quality Rule Design with a dedicated evidence contract. |
+| `cdc-consistency-testing` | `1.0.0` / `1.0.0` | Adds CDC Consistency Testing with a dedicated evidence contract. |
+| `test-evidence-traceability` | `1.0.0` / `1.0.0` | Adds Test Evidence Traceability with a dedicated evidence contract. |
+| `quality-evidence-integrity-review` | `1.0.0` / `1.0.0` | Adds Quality Evidence Integrity Review with a dedicated evidence contract. |
+| `ai-generated-code-verification` | `1.0.0` / `1.0.0` | Adds AI-Generated Code Verification with a dedicated evidence contract. |
+| `ai-test-generation-strategy` | `1.0.0` / `1.0.0` | Adds AI Test Generation Strategy with a dedicated evidence contract. |
+| `test-generation-context-engineering` | `1.0.0` / `1.0.0` | Adds Test Generation Context Engineering with a dedicated evidence contract. |
+| `test-oracle-validation` | `1.0.0` / `1.0.0` | Adds Test Oracle Validation with a dedicated evidence contract. |
+| `test-implementation-coupling-review` | `1.0.0` / `1.0.0` | Adds Test Implementation Coupling Review with a dedicated evidence contract. |
+| `ai-test-scenario-generation` | `1.0.0` / `1.0.0` | Adds AI Test Scenario Generation with a dedicated contract. |
+| `ai-unit-test-generation` | `1.0.0` / `1.0.0` | Adds AI Unit Test Generation with a dedicated contract. |
+| `ai-integration-test-generation` | `1.0.0` / `1.0.0` | Adds AI Integration Test Generation with a dedicated contract. |
+| `ai-api-test-generation` | `1.0.0` / `1.0.0` | Adds AI API Test Generation with a dedicated contract. |
+| `ai-e2e-test-generation` | `1.0.0` / `1.0.0` | Adds AI E2E Test Generation with a dedicated contract. |
+| `ai-test-data-synthesis` | `1.0.0` / `1.0.0` | Adds AI Test Data Synthesis with a dedicated contract. |
+| `test-mock-effectiveness-analysis` | `1.0.0` / `1.0.0` | Adds Test Mock Effectiveness Analysis with a dedicated contract. |
+| `test-data-representativeness-review` | `1.0.0` / `1.0.0` | Adds Test Data Representativeness Review with a dedicated contract. |
+| `test-case-semantic-deduplication` | `1.0.0` / `1.0.0` | Adds Test Case Semantic Deduplication with a dedicated contract. |
+| `test-boundary-coverage-review` | `1.0.0` / `1.0.0` | Adds Test Boundary Coverage Review with a dedicated contract. |
+| `test-negative-path-effectiveness` | `1.0.0` / `1.0.0` | Adds Test Negative Path Effectiveness with a dedicated contract. |
+| `test-coverage-illusion-analysis` | `1.0.0` / `1.0.0` | Adds Test Coverage Illusion Analysis with a dedicated contract. |
+| `agent-tool-selection-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Tool Selection Evaluation with a dedicated contract. |
+| `agent-tool-argument-validation` | `1.0.0` / `1.0.0` | Adds Agent Tool Argument Validation with a dedicated contract. |
+| `agent-termination-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Termination Evaluation with a dedicated contract. |
+| `agent-cost-efficiency-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Cost Efficiency Evaluation with a dedicated contract. |
+| `test-environment-readiness-review` | `1.0.0` / `1.0.0` | Adds Test Environment Readiness Review with a dedicated contract. |
+| `ai-test-generation-benchmarking` | `1.0.0` / `1.0.0` | Adds AI Test Generation Benchmarking with a dedicated contract. |
+| `agent-human-handoff-testing` | `1.0.0` / `1.0.0` | Adds Agent Human Handoff Testing with a dedicated contract. |
+| `agent-environment-grounding-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Environment Grounding Evaluation with a dedicated contract. |
+| `agent-delegation-evaluation` | `1.0.0` / `1.0.0` | Adds Agent Delegation Evaluation with a dedicated contract. |
+| `multi-agent-coordination-testing` | `1.0.0` / `1.0.0` | Adds Multi-Agent Coordination Testing with a dedicated contract. |
+| `multi-agent-conflict-detection` | `1.0.0` / `1.0.0` | Adds Multi-Agent Conflict Detection with a dedicated contract. |
+| `multi-agent-state-consistency-testing` | `1.0.0` / `1.0.0` | Adds Multi-Agent State Consistency Testing with a dedicated contract. |
+| `multi-agent-error-propagation-testing` | `1.0.0` / `1.0.0` | Adds Multi-Agent Error Propagation Testing with a dedicated contract. |
+| `multi-agent-responsibility-tracing` | `1.0.0` / `1.0.0` | Adds Multi-Agent Responsibility Tracing with a dedicated contract. |
+| `evaluation-dataset-contamination-detection` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Contamination Detection with a dedicated contract. |
+| `evaluation-dataset-versioning` | `1.0.0` / `1.0.0` | Adds Evaluation Dataset Versioning with a dedicated contract. |
+| `synthetic-evaluation-data-generation` | `1.0.0` / `1.0.0` | Adds Synthetic Evaluation Data Generation with a dedicated contract. |
+| `evaluation-edge-case-discovery` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Adds synthetic failure evidence, a 40-case index, 28 risk clusters, nine item-level coverage mappings, risk ratings, and an explicit stop condition to the success fixture. |
+| `human-judge-agreement-analysis` | `1.0.0` / `1.0.0` | Adds Human Judge Agreement Analysis with a dedicated contract. |
+| `multi-judge-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with reproducible synthetic item evidence covering stratified agreement, bootstrap intervals, pre-registered thresholds, bias, cost, and escalation. |
+| `pairwise-response-evaluation` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with a complete synthetic task, X/Y responses, source rows, per-criterion scores, and sealed two-order record; states single-pair bias limits. |
+| `evaluation-disagreement-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with a synthetic audit set containing item evidence, references, rater rationales, complete stratum counts, and a bounded bias probe. |
+| `judge-prompt-injection-testing` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Replaces the success fixture with a complete synthetic request envelope, Judge prompt, score anchors, candidate diff, clean baseline, five raw outputs, and exact/semantic leak scan. |
+| `evaluation-statistical-analysis` | `1.0.0` -> `1.0.1` / `1.0.0` -> `1.0.1` | Adds independent synthetic binomial counts, a pre-registered threshold, reproducible multiplicity and power records, and mutually exclusive verdict assertions to prevent a semantic false pass. |
+| `cross-provider-evaluation` | `1.0.0` -> `1.0.2` / `1.0.0` -> `1.0.2` | Adds the full model digest, paired matrix, token and billing basis, latency distribution, and equivalence bound, with mutually exclusive verdict assertions to prevent a semantic false pass. |
+| `evaluation-cost-optimization` | `1.0.0` → `1.0.5` / `1.0.0` → `1.0.5` | Aligns the success-case sampling contract on runtime-independent SHA-256 stratified IDs and per-stratum agreement counts. |
+| `evaluation-replay-validation` | `1.0.0` / `1.0.0` | Adds Evaluation Replay Validation with a dedicated contract. |
+| `llm-abstention-evaluation` | `1.0.0` → `1.0.2` / `1.0.0` → `1.0.2` | Resolves the high-risk policy contradiction, adds a frozen 60-item stratified ledger, and clarifies the 19 unanswerable abstentions plus two answerable false abstentions (21 total) with item-level triggers. |
+| `llm-uncertainty-calibration` | `1.0.0` → `1.0.4` / `1.0.0` → `1.0.4` | Completes reproducible bin evidence, limits local-file claims, and requires an LUC contract for incomplete evidence or refused execution. |
+| `llm-uncertainty-calibration` | `1.0.0` / `1.0.0` | Adds LLM Uncertainty Calibration with a dedicated contract. |
+| `llm-output-stability-evaluation` | `1.0.0` -> `1.0.3` / `1.0.0` -> `1.0.3` | Adds a complete synthetic eight-run ledger, configuration fingerprints, and boundary contracts; forbids unsupported claims that local Eval files are missing during self-contained evidence review. |
+| `rag-chunking-quality-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Chunking Quality Evaluation with a dedicated contract. |
+| `rag-embedding-quality-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Embedding Quality Evaluation with a dedicated contract. |
+| `rag-reranking-evaluation` | `1.0.0` / `1.0.0` | Adds RAG Reranking Evaluation with a dedicated contract. |
+| `rag-knowledge-freshness-testing` | `1.0.0` / `1.0.0` | Adds RAG Knowledge Freshness Testing with a dedicated contract. |
+| `rag-failure-diagnosis` | `1.0.0` / `1.0.0` | Adds RAG Failure Diagnosis with a dedicated contract. |
+| `multimodal-ai-evaluation` | `1.0.0` / `1.0.0` | Adds Multimodal AI Evaluation with a dedicated contract. |
+| `discover-testing` | `1.4.1` → `2.3.0` / `1.4.1` → `2.3.0` | Refreshes the capability snapshot to 307 canonical IDs as of 2026-12-01, 16 P1 Skills, and quality-friction-analysis. |
+| `test-obligation-extraction` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
+| `test-oracle-design` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
+| `fake-test-detection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
+| `agent-task-success-evaluation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
+| `test-effectiveness-analysis` | `1.1.0` → `1.1.1` / `1.1.0` → `1.1.1` | Eval false-positive fixes, added context, 600s timeout; 10 cases PASS on the DeepSeek endpoint. |
+| `test-execution-evidence-collection` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 6 cases PASS on the DeepSeek endpoint. |
+| `test-result-provenance-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 6 cases PASS on the DeepSeek endpoint. |
+| `test-evidence-integrity-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
+| `ai-test-failure-triage` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 6 cases PASS on the DeepSeek endpoint. |
+| `ai-test-repair` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 6 cases PASS on the DeepSeek endpoint. |
+| `test-repair-validation` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
+| `self-healing-test-review` | `1.0.0` → `1.0.1` / `1.0.0` → `1.0.1` | Eval false-positive fixes, added context, 600s timeout; 8 cases PASS on the DeepSeek endpoint. |
+| `test-effectiveness-analysis` | `1.0.0` → `1.1.0` / `1.0.0` → `1.1.0` | Adds assertion discrimination review: controlled errors or mutations, independent oracle, DETECTED/MISSED/INCONCLUSIVE/NOT_RUN, and counterexample validation. |
 
 ## 2026-11-23
 

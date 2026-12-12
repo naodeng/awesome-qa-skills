@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-cost-efficiency-evaluation
+interface:
+  display_name: "Agent 成本效率评估"
+  short_description: "评估 token、工具与时间成本相对结果价值、边际成本、缓存、重试和预算的合理性"
+  default_prompt: "Use the agent-cost-efficiency-evaluation skill to judge whether an agent run delivered verifiable outcome value within budget."
+policy:
+  allow_implicit_invocation: true

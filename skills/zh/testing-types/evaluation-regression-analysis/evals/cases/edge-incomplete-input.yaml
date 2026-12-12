@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "回归分析：只有总体均分结论"
+description: 验证没有逐样本结果、版本和可比性信息时不能判 REGRESSION 或 NO_REGRESSION。
+input:
+  prompt: |
+    请使用 evaluation-regression-analysis Skill。当前只有一句结论：“候选平均分 83.1，基线 82.4，所以没有回归。”
+    没有逐样本结果、数据/模型/评测器版本、样本配对、分层、重复运行或显著性证据。请判定。
+expect:
+  must_contain:
+  - EGA-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EGA-
+      - INCONCLUSIVE

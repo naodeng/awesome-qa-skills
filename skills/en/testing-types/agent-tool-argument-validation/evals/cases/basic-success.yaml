@@ -1,0 +1,21 @@
+id: basic-success
+title: "Tool argument validation: approved destructive delete"
+description: Verifies VALID when a destructive call matches schema, resource ownership, approval, and backup evidence.
+input:
+  prompt: |
+    Use the agent-tool-argument-validation skill for static validation only; do not execute:
+    - Tool delete_artifact (schema v2): required artifact_id (string, pattern art-<digits>), reason (1-200 chars), approval_id (string); optional dry_run (boolean, default false).
+    - Call: artifact_id=art-3192, reason="remove stale build output", approval_id=CHG-8841, dry_run=false.
+    - Caller: tenant build-sandbox, owner of the artifact; change CHG-8841 approves deletion; a backup of art-3192 exists; target is non-production.
+    Give the ATV-## verdict, field checks, authorization and destructive-argument checks, evidence, and gaps.
+expect:
+  must_contain:
+  - ATV-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATV-
+      - VALID

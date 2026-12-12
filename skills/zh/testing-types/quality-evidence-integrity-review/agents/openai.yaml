@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: quality-evidence-integrity-review
+interface:
+  display_name: "质量证据完整性评审"
+  short_description: "只读评审质量证据的来源、篡改、完整性、一致性、授权与保留"
+  default_prompt: "Use the quality-evidence-integrity-review skill to review whether quality evidence is traceable, untampered, complete, consistent, authorized, and retained."
+policy:
+  allow_implicit_invocation: true

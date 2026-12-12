@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-production-trace-analysis
+interface:
+  display_name: "AI 生产轨迹分析"
+  short_description: "从已脱敏生产轨迹重建事件链，判断结论证据、完整性、因果与归因限制"
+  default_prompt: "Use the ai-production-trace-analysis skill to reconstruct a masked production trace event chain and return the PTA-## evidence verdict."
+policy:
+  allow_implicit_invocation: true

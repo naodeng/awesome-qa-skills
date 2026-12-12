@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-metric-design
+interface:
+  display_name: "评估指标设计"
+  short_description: "设计可复核的评估指标：分子分母、方向、聚合、缺失处理与适用范围"
+  default_prompt: "Use the evaluation-metric-design skill to define defensible evaluation metrics with explicit numerators, denominators, missing-sample handling, and applicability."
+policy:
+  allow_implicit_invocation: true

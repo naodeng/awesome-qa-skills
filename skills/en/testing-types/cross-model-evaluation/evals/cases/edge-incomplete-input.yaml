@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Cross-model evaluation: only two overall scores"
+description: Verify that without model versions, pinned conditions, task set, or per-task results the verdict cannot be COMPARABLE.
+input:
+  prompt: |
+    Use the cross-model-evaluation skill. There are only "model A scored 0.81 and model B scored 0.79",
+    with no model versions, task set, prompts, tools, parameters, budget, evaluator, or per-task results. Return a verdict.
+expect:
+  must_contain:
+  - CME-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CME-
+      - INCONCLUSIVE

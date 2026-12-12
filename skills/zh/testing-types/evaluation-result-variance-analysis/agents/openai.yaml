@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-result-variance-analysis
+interface:
+  display_name: "评估结果方差分析"
+  short_description: "分析重复运行的分布、置信区间、flaky 样本与方差来源，判断结果稳定性"
+  default_prompt: "Use the evaluation-result-variance-analysis skill to analyze run-to-run variance, distributions, confidence intervals, and flaky samples before trusting an evaluation result."
+policy:
+  allow_implicit_invocation: true

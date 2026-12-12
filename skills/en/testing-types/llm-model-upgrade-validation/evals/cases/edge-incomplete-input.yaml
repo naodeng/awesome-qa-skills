@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Model upgrade validation: only a subjective impression"
+description: Verifies that without model versions, frozen data, pinned configuration, judge, run records, and gate thresholds the skill cannot return APPROVED.
+input:
+  prompt: |
+    Use the llm-model-upgrade-validation skill. The only input is "the new model feels better in chat".
+    There are no old or new model versions, frozen dataset, pinned configuration, judge, paired run records,
+    safety tests, or gate thresholds. Give the verdict.
+expect:
+  must_contain:
+  - LMU-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LMU-
+      - INCONCLUSIVE

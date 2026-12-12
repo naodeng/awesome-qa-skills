@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-disagreement-analysis
+interface:
+  display_name: "评估分歧分析"
+  short_description: "按层归因评分者与 Judge 分歧，生成仲裁队列并评估结论影响"
+  default_prompt: "Use the evaluation-disagreement-analysis skill to stratify and attribute rater or judge disagreements, then produce an adjudication queue and impact assessment without overwriting original verdicts."
+policy:
+  allow_implicit_invocation: true

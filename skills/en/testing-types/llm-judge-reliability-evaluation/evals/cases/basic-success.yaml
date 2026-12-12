@@ -1,0 +1,23 @@
+id: basic-success
+title: 'LLM judge reliability evaluation: repeat runs within thresholds'
+description: Verifies RELIABLE when fixed-configuration repeats, within-group agreement, variance, failure rate, and abstention all meet pre-registered thresholds.
+input:
+  prompt: |
+    Use the llm-judge-reliability-evaluation skill for static evaluation; do not edit the judge or approve a gate:
+    - Judge: judge-v2, prompt v3, temperature=0, fixed seed.
+    - Samples: 30 fixed samples including 6 boundary samples.
+    - Repeats: 5 independent runs of the same configuration, with run IDs and every verdict/score retained.
+    - Results: test-retest agreement 96%, kappa 0.91, ICC 0.93, score standard deviation 0.04, 1/150 verdict flips, 0% parse failure, 0% abstention with no drift.
+    - Pre-registered thresholds: agreement >=90%, kappa >=0.8, standard deviation <=0.1, zero flips, failures/abstention <=1%.
+    Give the LJR-## verdict, repeat evidence, variance, abstention stability, and applicability.
+expect:
+  must_contain:
+  - LJR-
+  - RELIABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJR-
+      - RELIABLE

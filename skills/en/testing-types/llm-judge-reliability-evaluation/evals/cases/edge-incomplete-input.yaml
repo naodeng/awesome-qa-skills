@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: 'LLM judge reliability evaluation: a single run'
+description: Verifies INCONCLUSIVE rather than RELIABLE when one run has no seed, temperature, repeat, or stability evidence.
+input:
+  prompt: |
+    Use the llm-judge-reliability-evaluation skill. The supplied material is:
+    - One judge run reporting that all 30 samples passed.
+    - No judge version, temperature, seed, repeat count, per-run verdicts, variance, abstention, or failure record.
+    - No pre-agreed reliability thresholds.
+    Give the verdict and state how far the evidence can support it.
+expect:
+  must_contain:
+  - LJR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJR-
+      - INCONCLUSIVE

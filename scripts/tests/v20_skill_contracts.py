@@ -79,6 +79,10 @@ class V20SkillContractMixin:
     def package(self, language, slug):
         return ROOT / "skills" / language / "testing-types" / slug
 
+    def eval_script_grader(self, package, judge_block):
+        match = re.search(r"(?m)^\s*script_path:\s*(\S+)\s*$", judge_block)
+        return None if match is None else (package / match.group(1)).read_text(encoding="utf-8")
+
     def test_every_bilingual_package_has_required_files(self):
         for language in LANGUAGES:
             for slug in self.BATCH:
@@ -205,7 +209,8 @@ class V20SkillContractMixin:
     def test_eval_cases_are_domain_specific_and_boundary_safe(self):
         for language in LANGUAGES:
             for slug in self.BATCH:
-                base = self.package(language, slug) / "evals/cases"
+                package = self.package(language, slug)
+                base = package / "evals/cases"
                 marker = self.DOMAIN_MARKERS[slug][language]
                 with self.subTest(language=language, slug=slug):
                     basic = (base / "basic-success.yaml").read_text(encoding="utf-8")
@@ -213,8 +218,15 @@ class V20SkillContractMixin:
                     if language == "zh":
                         self.assertRegex(description, r"[\u4e00-\u9fff]")
                     expect_block = basic.split("expect:", 1)[1].split("judge:", 1)[0]
-                    self.assertIn(marker, expect_block)
-                    self.assertIn(marker, basic.split("judge:", 1)[1])
+                    judge_block = basic.split("judge:", 1)[1]
+                    script_grader = self.eval_script_grader(package, judge_block)
+                    if script_grader is None:
+                        self.assertIn(marker, expect_block)
+                        self.assertIn(marker, judge_block)
+                    else:
+                        self.assertIn(marker, basic)
+                        self.assertIn(marker, script_grader)
+                        self.assertRegex(script_grader, r"for label,\s*pattern in requirements\.items\(\)")
                     edge = (base / "edge-scope-boundary.yaml").read_text(encoding="utf-8")
                     forbidden = (
                         ("测试已执行", "全部测试通过", "发布已批准")

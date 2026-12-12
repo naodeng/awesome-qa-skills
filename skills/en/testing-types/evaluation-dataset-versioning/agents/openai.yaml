@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-dataset-versioning
+interface:
+  display_name: "Evaluation Dataset Versioning"
+  short_description: "Audit immutable snapshots, manifests, hashes, splits, changelogs, reproduction, and access"
+  default_prompt: "Use the evaluation-dataset-versioning skill to audit whether an evaluation dataset is released as immutable, hashed, reproducible versions with a changelog and recorded access."
+policy:
+  allow_implicit_invocation: true

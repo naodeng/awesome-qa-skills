@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: synthetic-evaluation-data-generation
+interface:
+  display_name: "合成评估数据生成"
+  short_description: "在固定场景约束、种子、隐私规则与授权下生成并评估合成评测数据"
+  default_prompt: "Use the synthetic-evaluation-data-generation skill to design synthetic evaluation data and assess representativeness, labels, leakage, and reproducibility."
+policy:
+  allow_implicit_invocation: true

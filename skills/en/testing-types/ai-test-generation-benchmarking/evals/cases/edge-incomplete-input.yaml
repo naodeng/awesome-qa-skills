@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "Generation benchmark: only generated counts"
+description: Verifies that without task sets, datasets, metrics, cost, and leakage checks the comparison cannot be COMPARABLE.
+input:
+  prompt: |
+    Use the ai-test-generation-benchmarking skill. The only comparison claim is:
+    "Model A generated 500 test cases and model B generated 300, so A is better."
+    There is no task set, dataset, metric, judge, cost basis, or leakage-check result.
+    Give the verdict, evidence status, comparability gaps, and minimum additional evidence.
+expect:
+  must_contain:
+  - ATB-
+  - INCONCLUSIVE
+  - UNPINNED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATB-
+      - INCONCLUSIVE
+      - UNPINNED

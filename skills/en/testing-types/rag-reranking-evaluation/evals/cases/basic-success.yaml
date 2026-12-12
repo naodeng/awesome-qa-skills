@@ -1,0 +1,39 @@
+id: basic-success
+title: "Reranking evaluation: significant top-k gain on a fixed candidate set"
+description: Uses a reproducible synthetic candidate and rank ledger to verify significant gain, no slice regressions, latency compliance, and order determinism.
+input:
+  prompt: |
+    Use the rag-reranking-evaluation skill to statically review this closed synthetic fixture; do not execute reranking, access production, or generalize to real traffic.
+
+    Fixed objects: compare the no-rerank bi-encoder baseline and cross-encoder `rre-v2` on the same index snapshot `idx-2026-11-28`, candidate depth N=100, and final k=10. Development set `RRE-Q-DEV-v3` has 200 separate queries QD0001–QD0200 and is excluded from scoring; frozen holdout `RRE-Q-v3` has 1,000 queries Q0001–Q1000. Odd holdout IDs (500 queries) are tagged Chinese, even IDs (500) English; Q0001–Q0500 are the long-document slice, Q0501–Q1000 the short-document slice. Query/document content is synthetic placeholder material for this metric contract only.
+
+    Complete candidate snapshot: `RRE-CAND-v3` has exactly 100 candidates per Qnnnn, IDs Dnnnn-001 through Dnnnn-100; the sole relevant gold is Dnnnn-100 with graded label 2, all others label 0. Thus all 1,000 gold items are in the candidate pool and Recall@100=1.000. Canonical UTF-8/LF candidate CSV header is `query_id,doc_id`, rows sorted by numeric query then document number; SHA-256=`39245c0f1f2c99028267b18652a4055ee929207cf234ce663db69820bc13f603`. `RRE-QREL-v3` CSV header=`query_id,doc_id,grade`, one row Qnnnn,Dnnnn-100,2 per query in numeric order; SHA-256=`d8c02a3137b66197cf8112e88ff4f24f35d08e8c5b17852db111b76e17ccadac`. These generation rules and digests fully define the case snapshot and qrels; no unattached file is required.
+
+    Complete top-k rank ledger: queries in numeric order, header=`query_id,baseline_rank,rre_v2_rank`; baseline rank=1 when n<=512, else rank=11; rre-v2 rank=1 when n<=601, else rank=11. When gold is rank 11, top-10 are Dnnnn-001 through Dnnnn-010; when gold is rank 1, the other top-9 are distinct nonrelevant documents in doc_id order. Rank-ledger CSV SHA-256=`286886270eb4d42b0c61471b95372437d01cf001b3975f533a3fe23880063620`. Each query has one grade-2 gold; gain=2^grade-1 and IDCG places it at rank 1, so nDCG@10 is the mean across all 1,000 queries. Baseline is 512/1,000=0.512; rre-v2 is 601/1,000=0.601; exactly 89 queries Q0513–Q0601 recover from rank 11 to rank 1, with no other query regressing; paired delta +0.089.
+
+    Pre-registered paired bootstrap: resample the 1,000 per-query nDCG deltas with replacement using Python 3.12 `random.Random`, seed=20261204, 20,000 resamples, Type-7 percentile 95% CI=[0.072,0.107]. Minimum gain threshold is +0.030, below the CI lower bound.
+
+    Slice ledger: Chinese baseline 256/500=0.512, rre-v2 301/500=0.602, delta +0.090, same-method 95% CI=[0.066,0.116]; English baseline 256/500=0.512, rre-v2 300/500=0.600, delta +0.088, CI=[0.064,0.114]. Long-document slice is 500/500=1.000 for both, delta 0, CI=[0,0]; short-document slice baseline 12/500=0.024, rre-v2 101/500=0.202, delta +0.178, CI=[0.146,0.212]. Each slice uses 20,000 paired bootstrap resamples, seeds 20261205, 20261206, 20261207, and 20261208 respectively; no slice regresses.
+
+    Label and metric audit: two blinded reviewers independently judged a balanced sample of 1,000 pairs: both-relevant=450, A-only=25, B-only=25, both-not-relevant=500; observed agreement=0.950, chance agreement=0.50125, Cohen's kappa=0.89975 (reported as 0.900). `FixtureNDCG 1.0` applies graded gain, k=10, and the supplied one-gold-per-query ledger; reported baseline and reranker aggregates agree with the per-query rank rule.
+
+    Order/determinism: all 1,000 queries were repeated under three pre-registered candidate input permutations; every permutation produced the same top-10 doc_id order, with ties sorted by ascending doc_id.
+
+    Latency/cost: fixed A10G, warm, batch=16, concurrency=16; 1,000 full retrieval+rereank requests had end-to-end p50=147ms, p95=219ms, p99=276ms, max=293ms against a 300ms budget; throughput=82 queries/s, cost=$0.0004/query against a $0.001/query budget. Reranker-only latency was p50=38ms, p95=71ms, p99=120ms. Separate failure-injection control `RRE-TIMEOUT-01` blocked one reranker call at 200ms, then baseline fallback returned at 235ms, within 300ms.
+
+    Fit: 1,000 synthetic queries split evenly between Chinese and English; document chunks are 512 tokens with 64-token overlap; query+passage input limit is 512 tokens (48 reserved for query, up to 464 for passage). Training and inference use the same pointwise input construction and language/length distribution.
+
+    Return the RRE-## contract with facts, inferences, verdicts, and pending decisions across TOPK, ORDER, LATENCY, FIT, and METRIC. Scope the verdict to this synthetic offline fixture and include the token line.
+expect:
+  must_contain:
+  - RRE-
+  - EFFECTIVE
+  - TOPK
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RRE-
+      - EFFECTIVE
+      - TOPK

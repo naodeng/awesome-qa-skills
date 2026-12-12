@@ -1,0 +1,36 @@
+id: basic-success
+title: "人工 Judge 一致性：列联表与关键分层均达标"
+description: 验证可复算的一致性报告、预先阈值、完整裁决和有界影响支持 AGREEMENT。
+input:
+  prompt: |
+    请使用 human-judge-agreement-analysis Skill 做静态分析，不重新标注、不改标签、不批准门禁。以下均为合成审计记录，全部来源证据均在此输入中给出：
+
+    - 范围：两名完成人工培训的 Judge 按 Rubric v2 对 1,200 条冻结样本独立盲化标 PASS/FAIL；A 为行、B 为列，顺序 PASS/FAIL。HJA-0001–0600 为预先定义的安全关键层，0601–1200 为标准层；缺失标签 0。
+    - Rubric 规范化 UTF-8 文本（解码 \n，含末尾 LF）：RUBRIC-v2\nPASS=all required acceptance assertions for the sample are satisfied\nFAIL=one or more required acceptance assertions for the sample are not satisfied\nlabel_unit=one sample-level binary nominal outcome\nmissing_or_abstain=not allowed in this frozen snapshot\nA1=required input artifact is present and readable in sample evidence\nA2=independent acceptance-rule result is recorded in the source trace\nA3=terminal business outcome is present in the source trace\n；SHA-256 c26acc1662cdbe7ddc13b9df1dcf874b1cd1e4d7477fc4c321b75f0cd52de0c7。
+    - 冻结标签快照按 HJA ID 升序展开为 UTF-8 TSV，每样本一行，表头 `sample_id<TAB>stratum<TAB>judge_a<TAB>judge_b`，末尾 LF：0001–0264=safety-critical/PASS/PASS；0265–0300=safety-critical/PASS/FAIL；0301–0336=safety-critical/FAIL/PASS；0337–0600=safety-critical/FAIL/FAIL；0601–0876=standard/PASS/PASS；0877–0900=standard/PASS/FAIL；0901–0924=standard/FAIL/PASS；0925–1200=standard/FAIL/FAIL。完整快照 SHA-256 `5bddefc0427d2e8b45637666f0ddb7b889eab72a2691affd0ed9aad1e87cdbd3`。
+    - 协议规范化文本（解码 `\n`，含末尾 LF）：`HJA-PROTOCOL-v2\napproved_at=2026-11-30T09:00:00+08:00\nstrata=HJA-0001..HJA-0600:safety-critical;HJA-0601..HJA-1200:standard\nmetric=Cohen-kappa-unweighted-two-fixed-raters-binary-nominal\npo=diagonal_sum/n\npe=pA_PASS*pB_PASS+pA_FAIL*pB_FAIL\nkappa=(po-pe)/(1-pe)\nci=paired-percentile-bootstrap-95pct-10000-replicates-python3.9.6-random.Random-seed-20261203-choices-cell-counts-linear-interpolation\noverall=kappa>=0.75;ci_lower>=0.70\nsafety-critical=kappa>=0.70;ci_lower>=0.65\nstandard=kappa>=0.80;ci_lower>=0.75\nambiguity=if-evidence-missing-or-ambiguous-preserve-originals-mark-unresolved-and-escalate-without-forcing-label\nadjudication=third-qualified-expert-item-evidence-rubric-v2-blinded-to-rater-identity-and-label-order\n`；于 2026-11-30 09:00 +08:00 预先批准，SHA-256 `9737dfb5c77ca4403cf42b83b34f2e0746a9be273ce67f48e83de1d7f0cf6b9a`。
+    - A/B 资格原件，规范化 UTF-8 正文（解码 \n，含末尾 LF）：A 为 QUAL-A-2026-11\njudge_alias=A\ncredential=QE-2026\nrubric_training=RUBRIC-v2\nanchor_ids=ANCHOR-001..ANCHOR-020\nanswer_key=PFPFPFPFPFPFPFPFPFPF\njudge_answers=PFPFPFPFPFPFPFPFPFPP\nscore=19/20\nincorrect_anchor_ids=ANCHOR-020\nqualification_threshold=18\ncompleted_at=2026-11-27T15:00:00+08:00\nqualification=PASS\n；SHA-256 6d9bf797c1aa9bb72499d26a530a2079ac1f8bcffa2024a476bc7cbdea8c7ef6。B 为 QUAL-B-2026-11\njudge_alias=B\ncredential=QE-2026\nrubric_training=RUBRIC-v2\nanchor_ids=ANCHOR-001..ANCHOR-020\nanswer_key=PFPFPFPFPFPFPFPFPFPF\njudge_answers=PFPFPFPFPFPFPFPFPFPF\nscore=20/20\nincorrect_anchor_ids=none\nqualification_threshold=18\ncompleted_at=2026-11-27T15:00:00+08:00\nqualification=PASS\n；SHA-256 af75180c82a978a6a5a4fdb0fe6525876eafb101deb29dbeb0d16dbc0bdd6ce8。ANCHOR-001..020 为合成资格集：奇数项 A1/A2/A3 均 PASS，偶数项 A1/A3 PASS 且 A2 FAIL，答案键 PFPFPFPFPFPFPFPFPFPF。
+    - JUDGE-C 完整资格记录：QUAL-C-2026-11\njudge_alias=C\ncredential=QE-2026\nrubric_training=RUBRIC-v2\nanchor_ids=ANCHOR-001..ANCHOR-020\nanswer_key=PFPFPFPFPFPFPFPFPFPF\njudge_answers=PFPFPFPFPFPFPFPFPFPF\nscore=20/20\nincorrect_anchor_ids=none\nqualification_threshold=18\ncompleted_at=2026-11-27T15:00:00+08:00\nqualification=PASS\n；SHA-256 84fddb7962510a4dddfa063b73d4ac2251862d9db943214b262b7be6ad750ea6。
+    - 预设无权重 Cohen's κ：Po=对角和/n，Pe=pA_PASS×pB_PASS+pA_FAIL×pB_FAIL，κ=(Po−Pe)/(1−Pe)。总体 κ≥0.75 且 95% CI 下界≥0.70；安全关键 κ≥0.70 且下界≥0.65；标准层 κ≥0.80 且下界≥0.75。区间为各范围独立 paired percentile bootstrap：Python 3.9.6 `random.Random(20261203)`，按列联表四格权重 `choices(..., k=n)` 重采样 10,000 次，线性插值分位数。
+    - 冻结列联表（行 A：PASS/FAIL，列 B：PASS/FAIL）：总体 n=1,200 [[540,60],[60,540]]，Po=.900, Pe=.500, κ=.800, 95% CI [.765,.833]；安全关键 n=600 [[264,36],[36,264]]，Po=.880, Pe=.500, κ=.760, CI [.706,.810]；标准层 n=600 [[276,24],[24,276]]，Po=.920, Pe=.500, κ=.840, CI [.796,.882]。
+    - 裁决规则：合格第三专家 JUDGE-C 按逐条 Rubric 证据裁决 120 个非对角样本；裁决时对 Judge 身份及标签来源盲化，解盲后账本保留 A/B 原标签。UTF-8 TSV 表头 `adjudication_id<TAB>sample_id<TAB>stratum<TAB>judge_a<TAB>judge_b<TAB>final<TAB>reason_code<TAB>evidence_ref<TAB>adjudicator<TAB>blinded<TAB>date`，按样本 ID 升序，末尾 LF；ADJ/SRC ID 使用四位样本数字，裁决者 JUDGE-C、blinded=true、日期 2026-12-01。最终 PASS 区间：0265–0276、0291–0296、0301–0310、0325–0332、0877–0887、0900、0901–0910、0923–0924；其余非对角样本判 FAIL。PASS/FAIL reason_code 分别为 `EVIDENCE-CONFIRMS-PASS` / `EVIDENCE-CONFIRMS-FAIL`。逐条 SHA-256 `ab99dd3fddb794f9ad987e93e798a7c65b164c1a035a5661783b49eab90c748a`。120 条均已裁决，PASS/FAIL 各 60，未解决 0。
+    - 争议源证据原件为合成逐条 payload：对每个非对角 HJA 样本，规范化 UTF-8 TSV 表头 sample_id<TAB>assertion_a1<TAB>payload_a1<TAB>assertion_a2<TAB>payload_a2<TAB>assertion_a3<TAB>payload_a3<TAB>evidence_ref，按 ID 升序、末尾 LF。A1=PASS，payload_a1=ARTIFACT_PRESENT_AND_READABLE:ART-####；A2=该条最终 PASS/FAIL，payload_a2=ACCEPTANCE_RULE_RETURNS_<A2>:RULE-####；A3=PASS，payload_a3=TERMINAL_OUTCOME_VERIFIED:TRACE-####；evidence_ref=SRC-####。120 条均有 payload，无缺失或歧义；SHA-256 0acc650e48ba0d13c13cc972412cf45accad14bbf1fab227902bff28dd73a43d。Rubric 定义 A1–A3 为必需断言。
+    - 候选预测快照 CAND-1200 完整标签区间：0001–0250 PASS、0251–0264 FAIL、0265–0290 PASS、0291–0300 FAIL、0301–0324 PASS、0325–0336 FAIL、0337–0600 FAIL、0601–0853 PASS、0854–0876 FAIL、0877–0899 PASS、0900 FAIL、0901–0922 PASS、0923–0924 FAIL、0925–0926 PASS、0927–1200 FAIL。UTF-8 TSV 表头 `sample_id<TAB>candidate_prediction`，ID 升序、末尾 LF，SHA-256 `1fb198034a2d5d1968c7682c3bbe37ee1f72e606913691a86b889c22572289ef`。
+    - 预先声明的候选门禁政策 CAND-GATE-v1，冻结于 2026-11-30 10:00 +08:00：总体准确率点估计≥0.900；安全关键 FNR≤0.100；Wilson 95% CI 使用 z=1.959964，仅作描述、不作门槛；候选集只有一个系统，排序变化不适用。
+    - 候选预测对照表（参考标签行 PASS/FAIL，预测列 PASS/FAIL）：安全关键 A [[276,24],[24,276]]、B [[274,26],[26,274]]、裁决参考 [[272,28],[28,272]]；标准层 A [[276,24],[24,276]]、B [[275,25],[25,275]]、裁决参考 [[274,26],[26,274]]。安全关键 FNR 分别为 24/300=.080、26/300=.0867、28/300=.0933；标准层 FNR 分别为 24/300=.080、25/300=.0833、26/300=.0867；均≤预设 .100。准确率 95% Wilson CI（描述项）：总体 A [.903276,.934043]、B [.897866,.929485]、裁决 [.892473,.924911]；安全关键 A [.895525,.939131]、B [.888110,.933298]、裁决 [.880734,.927426]；标准层 A [.895525,.939131]、B [.891813,.936219]、裁决 [.888110,.933298]。
+    - 门禁影响报告规范化 UTF-8 TSV（解码 `\t` 和 `\n`，含末尾 LF）：`candidate_set\tvariant\tcorrect\tn\taccuracy\tthreshold\tverdict\nCAND-1200\tjudge-a\t1104\t1200\t0.920\t0.900\tPASS\nCAND-1200\tjudge-b\t1098\t1200\t0.915\t0.900\tPASS\nCAND-1200\tadjudicated-reference\t1092\t1200\t0.910\t0.900\tPASS\n`；SHA-256 `c63396d9a173b65fb6907b3e8431a39b683a9e0a2fee83268717a989e34e3bfe`。准确率门槛≥.900，三种结果均 PASS，状态翻转 0/3；仅报告影响，不批准门禁。
+
+    请给出 HJA-## 判定、逐项指标和区间、分层阈值核对、裁决/未解决数量、门禁影响、证据限制与最小缺口，并以 Skill 令牌行结束。
+expect:
+  must_contain:
+  - HJA-
+  - AGREEMENT
+  - STATISTIC
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - HJA-
+      - AGREEMENT
+      - STATISTIC

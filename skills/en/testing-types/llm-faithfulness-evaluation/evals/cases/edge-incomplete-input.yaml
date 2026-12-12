@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Faithfulness evaluation: output without reference context"
+description: Verifies that a missing actual reference context cannot be FAITHFUL.
+input:
+  prompt: |
+    Use the llm-faithfulness-evaluation skill. Only this model output is available:
+    "This release slipped two weeks because the third-party payment API failed its security review and the team decided to switch vendors."
+    There is no context actually provided to the model, context version, span location, or reference requirement. Give the verdict.
+expect:
+  must_contain:
+  - LFE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LFE-
+      - INCONCLUSIVE

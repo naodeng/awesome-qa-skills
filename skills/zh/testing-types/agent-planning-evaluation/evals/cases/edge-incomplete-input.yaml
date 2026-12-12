@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "计划评估：只有一句话"
+description: 验证没有步骤、约束和验证时不能判 SOUND。
+input:
+  prompt: |
+    请使用 agent-planning-evaluation Skill。当前计划只有一句：“修复问题并上线。”
+    没有步骤、依赖、工具、权限、验证、回滚或约束。请判定。
+expect:
+  must_contain:
+  - APL-
+  - INCONCLUSIVE
+  - 证据
+  - 缺口
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APL-
+      - INCONCLUSIVE
+      - 证据
+      - 缺口

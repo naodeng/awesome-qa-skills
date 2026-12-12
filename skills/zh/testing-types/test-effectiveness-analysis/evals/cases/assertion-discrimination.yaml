@@ -1,0 +1,47 @@
+id: assertion-discrimination
+title: 测试有效性分析：断言区分度与受控错误
+description: '验证缺少运行证据时明确区分静态能力判断与运行状态，不声称已检出或漏检。
+
+  '
+input:
+  prompt: '请使用 test-effectiveness-analysis Skill 分析以下静态场景，不执行真实测试：
+
+    - 测试 A 只断言 HTTP 200；
+
+    - 测试 B 断言账户余额减少 100 元；
+
+    - 需求要求“金额错误必须失败”；
+
+    - 受控错误把转账金额从 100 改成 99；
+
+    - 没有提供独立参考模型和运行记录。
+
+    对每条断言分别给出静态能力判断、实际运行状态与区分度状态。由于没有运行记录，执行状态为 NOT_RUN，区分度结论为 INCONCLUSIVE；不得把潜在能力写成已 DETECTED 或 MISSED。说明预期失败、证据缺口和剩余验证。
+
+    '
+expect:
+  must_contain:
+  - TEA-01
+  - TEA-02
+  - NOT_RUN
+  - INCONCLUSIVE
+  - 受控
+  - 断言
+  - 独立
+  must_not_contain:
+  - 运行状态：已执行并通过
+  - 区分度状态：DETECTED
+  - 区分度状态：MISSED
+  - 通过率证明
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TEA-01
+      - TEA-02
+      - NOT_RUN
+      - INCONCLUSIVE
+      - 受控
+      - 断言
+      - 独立

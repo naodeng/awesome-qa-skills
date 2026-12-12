@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI-generated code verification: a generated snippet only"
+description: Verifies INCONCLUSIVE when provenance, licensing, tests, and human review information are missing.
+input:
+  prompt: |
+    Use the ai-generated-code-verification skill. The only material is one AI-generated code snippet:
+    there is no model or tool version, prompt, generation date or scope, license or dependency information,
+    test commands or logs, human review record, target spec, or acceptance criteria. Give the verdict and gaps.
+expect:
+  must_contain:
+  - AGV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AGV-
+      - INCONCLUSIVE

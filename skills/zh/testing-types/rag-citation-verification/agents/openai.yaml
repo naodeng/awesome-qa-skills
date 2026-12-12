@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-citation-verification
+interface:
+  display_name: "RAG 引用核验"
+  short_description: "逐条核验 RAG 主张与检索来源跨度的对应，统计引用准确率、无支持引用、过期来源与缺失引用"
+  default_prompt: "Use the rag-citation-verification skill to verify each RAG answer claim against retrieved source spans, covering citation accuracy, unsupported or fabricated citations, stale sources, missing citations, and permissions."
+policy:
+  allow_implicit_invocation: true

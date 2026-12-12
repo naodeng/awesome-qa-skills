@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Cross-provider evaluation: two totals only'
+description: Verifies that no model identity, provider configuration, pinned conditions, or per-task results cannot be COMPARABLE.
+input:
+  prompt: |
+    Use the cross-provider-evaluation skill. The only material is "Provider A scored 0.84, Provider B scored 0.79".
+    There is no model identity or version, provider configuration, prompt, parameter, tool, task set, per-task result, cost, or latency. Give the verdict.
+expect:
+  must_contain:
+  - CPE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CPE-
+      - INCONCLUSIVE
+      - EVIDENCE

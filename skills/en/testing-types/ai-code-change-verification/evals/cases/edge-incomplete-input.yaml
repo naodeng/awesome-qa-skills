@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Code change verification: only a claim that tests pass"
+description: "Verifies that missing diff, obligations, and execution evidence yields INCONCLUSIVE instead of VERIFIED."
+input:
+  prompt: |
+    Use the ai-code-change-verification skill to verify an AI change. The only input is the claim: "The change is done and all tests pass."
+    There is no base commit, diff, change obligation, test command, exit code, log, environment, provenance, or rollback note. Return a verdict.
+expect:
+  must_contain:
+  - ACV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACV-
+      - INCONCLUSIVE

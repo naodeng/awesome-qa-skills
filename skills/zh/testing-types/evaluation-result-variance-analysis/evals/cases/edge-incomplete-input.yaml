@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "方差分析：只有一次运行"
+description: 验证没有任务分组、重复运行和配置时不能估计运行方差，只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 evaluation-result-variance-analysis Skill。当前只有一次运行的总分 0.84，
+    没有任务分组、重复运行、配置、种子、评测器版本或逐样本结果。请判定。
+expect:
+  must_contain:
+  - ERV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERV-
+      - INCONCLUSIVE

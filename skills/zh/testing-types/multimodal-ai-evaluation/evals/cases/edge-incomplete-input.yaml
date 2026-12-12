@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "多模态评估：只有一句支持图片和语音"
+description: 验证没有样本、标注、rubric 或授权时不能判 PASS。
+input:
+  prompt: |
+    请使用 multimodal-ai-evaluation Skill。当前只有一句“模型支持图片和语音，请评估”。
+    没有任务定义、授权样本、标注、rubric、人评方案或任何评估证据。请判定，
+    并明确写出缺失的评估证据。
+expect:
+  must_contain:
+  - MAE-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAE-
+      - INCONCLUSIVE
+      - 证据

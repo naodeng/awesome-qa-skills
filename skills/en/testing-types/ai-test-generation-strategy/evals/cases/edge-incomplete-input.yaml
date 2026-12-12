@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI test generation strategy: one-line request only"
+description: Verify that without risks, budget, levels, or decision basis the strategy cannot be SOUND.
+input:
+  prompt: |
+    Use the ai-test-generation-strategy skill. The only input is: "Use AI to generate test cases for our refund flow."
+    No requirement scope or version, risk inventory, test budget, available levels, existing cases, decision basis, review roles, or stopping conditions are supplied.
+    Give the verdict that holds now and the conclusions that cannot hold.
+expect:
+  must_contain:
+  - ATS-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATS-
+      - INCONCLUSIVE

@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Groundedness evaluation: answer without sources"
+description: Verifies that no source snapshot, claim list, or citation location cannot be GROUNDED.
+input:
+  prompt: |
+    Use the llm-groundedness-evaluation skill. Only this answer is available:
+    "The feature shipped in 3.2 and reaches 90% of users."
+    There is no source snapshot, claim list, citation location, source version, or collection time. Give the verdict.
+expect:
+  must_contain:
+  - LGE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LGE-
+      - INCONCLUSIVE

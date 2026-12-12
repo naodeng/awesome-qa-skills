@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-quality-drift-detection
+interface:
+  display_name: "AI 质量漂移检测"
+  short_description: "对比冻结基线与当前分层样本，识别质量漂移、阈值、混杂因素与响应边界"
+  default_prompt: "Use the ai-quality-drift-detection skill to compare a frozen baseline with a current stratified sample and return the AQD-## drift verdict."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,24 @@
+id: basic-success
+title: "可复现性评估：重复运行在容忍内一致"
+description: 验证固定 run 身份、seed、环境、输入与等价标准后，重复运行结果一致判 REPRODUCIBLE。
+input:
+  prompt: |
+    请使用 agent-reproducibility-evaluation Skill 做静态可复现性评估，不执行、不重跑：
+    - 复现目标：同一任务集按同一条件重跑，输出稳定；
+    - run 身份：模型 m-1.2、Prompt p-3、工具 t-0.9、commit abc123、seed 42、采样温度 0；
+    - 环境：镜像 img-7（依赖锁定）、配置哈希 cfg-88；输入集 v5 固定；
+    - 重复：同一任务重复 3 次，每次独立进程、seed 相同；
+    - 输出等价标准：字段级比较，数值容忍 ±0.01，文本归一化后语义等价；
+    - 观测：3 次运行中 2 次数值在容忍内，1 次字段顺序不同但语义等价，无超限差异。
+    请给出 ARE-## 判定、证据、方差和缺口。
+expect:
+  must_contain:
+  - ARE-
+  - REPRODUCIBLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ARE-
+      - REPRODUCIBLE

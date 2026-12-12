@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-api-test-generation
+interface:
+  display_name: "AI API Test Generation"
+  short_description: "Generate API tests for contracts, auth, errors, idempotency, schema, and negatives"
+  default_prompt: "Use the ai-api-test-generation skill to generate API tests with contract coverage, authentication, status and error semantics, idempotency, schema validation, and negative cases."
+policy:
+  allow_implicit_invocation: true

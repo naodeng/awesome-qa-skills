@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-end-to-end-evaluation
+interface:
+  display_name: "RAG 端到端评估"
+  short_description: "按知识、检索、重排、生成与引用逐层评估 RAG，并归因首个失败层、延迟与成本"
+  default_prompt: "Use the rag-end-to-end-evaluation skill to evaluate a RAG pipeline layer by layer and report grounded answer quality, the first failing layer, and latency and cost evidence."
+policy:
+  allow_implicit_invocation: true

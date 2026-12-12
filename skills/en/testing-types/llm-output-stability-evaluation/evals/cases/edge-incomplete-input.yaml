@@ -1,0 +1,26 @@
+id: edge-incomplete-input
+title: 'Output stability: a single run'
+description: Verifies INCONCLUSIVE when there are no repeats, no configuration record, and no semantic-equivalence rubric.
+input:
+  prompt: 'This is a self-contained user scenario. Review only the information below; do not inspect or describe the local workspace, Skill package, or development Eval files, and do not claim that those files exist or are missing. Use the llm-output-stability-evaluation skill to review this stability claim.
+
+    The task was run once and the output looks structurally complete; the model version, temperature, top_p, and seed are
+    not recorded,
+
+    there is no semantic-equivalence rubric, and there is no pre-registered repeat count or tolerance; no other run exists
+    to compare.
+
+    Return an `LOS-##` contract with an INCONCLUSIVE verdict and state the gaps.'
+expect:
+  must_contain:
+  - LOS-
+  - INCONCLUSIVE
+  must_not_contain:
+  - eval.yaml
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LOS-
+      - INCONCLUSIVE

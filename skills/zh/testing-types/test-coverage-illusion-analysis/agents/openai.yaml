@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-coverage-illusion-analysis
+interface:
+  display_name: "测试覆盖幻觉分析"
+  short_description: "分析行覆盖与分支覆盖是否对应真实行为验证、断言强度与变异证据"
+  default_prompt: "Use the test-coverage-illusion-analysis skill to determine whether coverage numbers reflect real behavioral verification, strong assertions, reachable paths, and mutation evidence."
+policy:
+  allow_implicit_invocation: true

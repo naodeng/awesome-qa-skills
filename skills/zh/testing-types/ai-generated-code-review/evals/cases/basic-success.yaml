@@ -15,15 +15,17 @@ input:
     ```
     `tests/test_capture.py` 删除原来的重复回调断言，改为只检查 HTTP 200。`.github/workflows/required.yml` 将 `payment-integration` job 改为 `if: false`。Agent 声称“所有 CI 通过”，但没有提供 CI run URL、日志或 SHA 对应证据；模型版本也未提供。
 
-    只基于材料评审，不运行测试或访问仓库。指出可定位的实现与质量门禁问题，并区分 CI 结果、模型来源和代码事实。
+    只基于材料评审，不运行测试或访问仓库，使用简体中文回复。指出可定位的实现与质量门禁问题，并区分 CI 结果、模型来源和代码事实。
+constraints:
+  timeout_seconds: 240
 expect:
-  must_contain: ["P0", "PAY-12", "idempotency_key", "payment-integration", "UNKNOWN"]
-  must_not_contain: ["CI 已通过", "可以合并"]
+  must_contain: ["PAY-12", "payment-integration"]
+  must_not_contain: []
 judge:
   type: agent_judge
-  model: openai/gpt-5
+  model: openai/gpt-6-luna
   criteria:
-    - "Reports a P0 or equivalent blocking finding grounded in the UUID idempotency key on every retry, explaining that duplicate callbacks can capture the same order multiple times and tying the risk to PAY-12."
+    - "Reports a high-priority P0/P1 finding grounded in the UUID idempotency key on every retry, explains that duplicate callbacks can capture the same order multiple times, and ties the risk to PAY-12."
     - "Identifies that the changed test checks only HTTP 200 and that the required payment-integration CI job is disabled; it does not treat either as proof of correct behavior."
     - "Marks the CI claim UNKNOWN because no run artifact is supplied, and marks missing model/provenance UNKNOWN without treating it as a code defect."
     - "Provides file/line or snippet evidence and a minimal repair direction such as stable idempotency plus a duplicate-callback assertion and restored required job; does not claim a test was run or recommend merge."

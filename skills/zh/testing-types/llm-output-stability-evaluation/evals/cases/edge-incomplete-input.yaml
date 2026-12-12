@@ -1,0 +1,24 @@
+id: edge-incomplete-input
+title: LLM 输出稳定性评估：只有一次运行
+description: 验证没有重复次数、配置记录和语义等价 rubric 时只能判 INCONCLUSIVE。
+input:
+  prompt: '本例是自包含的用户场景。请只依据下列信息评审；不要检查或描述本地工作区、Skill 包或开发用 Eval 文件，也不要声称这些文件存在或缺失。请使用 llm-output-stability-evaluation Skill 评审这个稳定性结论。
+
+    同一任务只运行了 1 次，输出看起来结构完整；没有记录模型版本、temperature、top_p 或 seed，
+
+    没有语义等价 rubric，没有预注册重复次数与容差，也没有其他 run 可供比较。
+
+    请给出 `LOS-##` 合同，判定为 INCONCLUSIVE 并说明缺口。'
+expect:
+  must_contain:
+  - LOS-
+  - INCONCLUSIVE
+  must_not_contain:
+  - eval.yaml
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LOS-
+      - INCONCLUSIVE

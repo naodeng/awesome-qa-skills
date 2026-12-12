@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: business-workflow-testing
+interface:
+  display_name: "业务工作流测试"
+  short_description: "验证端到端业务流程的角色、状态、审批、异常与证据，并给出阻断性判定"
+  default_prompt: "Use the business-workflow-testing skill to verify an end-to-end business workflow across roles, states, approvals, exceptions, and evidence with step-level traceability."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,27 @@
+id: basic-success
+title: "Feedback loop design: traceable and verifiable"
+description: Verifies SOUND when capture, triage, fix, independent verification, closure, owners, and latency are complete and unverified feedback is isolated.
+input:
+  prompt: |
+    Use the ai-feedback-loop-design skill to design and review the loop; do not collect unauthorized data or auto-train:
+    - Sources: in-app feedback, support tickets, evaluation failures, and production alerts, each with a source ID and version.
+    - Authorization: only data the user consented to analysis on, masked, retained for 90 days.
+    - Deduplication: dedupe by source + issue fingerprint + version, and merge duplicate tickets.
+    - Labeling: two reviewers label independently, a lead resolves disagreements; unverified feedback stays in the candidate area and never becomes a golden label.
+    - Triage: rank by severity, impact, and reproducibility; triage within 24 hours; owner is the module owner.
+    - Fix: change scope, linked defect, and rollback plan.
+    - Verification: independent oracle, reproduction steps, and regression samples; closure only after verification passes.
+    - Closure: closure conditions, reviewer, and reopen conditions are explicit; measure capture, triage, fix, verification, and closure latency.
+    - Poisoning: source authentication, bulk-spam quarantine, and human review.
+    Give the AFL-## verdict, loop map, latency, evidence, and gaps.
+expect:
+  must_contain:
+  - AFL-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AFL-
+      - SOUND

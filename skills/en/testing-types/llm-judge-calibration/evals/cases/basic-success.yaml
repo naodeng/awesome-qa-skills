@@ -1,0 +1,24 @@
+id: basic-success
+title: "LLM judge calibration: independent set meets thresholds"
+description: Verifies that a frozen labeled set, independent calibration set, stratified gates, and severe-error checks yield CALIBRATED.
+input:
+  prompt: |
+    Use the llm-judge-calibration skill for a static calibration review; do not tune and do not re-run the judge:
+    - Frozen human-labeled set v4 (500 samples with annotator and adjudication records, fingerprint recorded);
+    - The calibration (holdout) set of 200 samples is independent of the 300-sample tuning set and was not used for tuning;
+    - Judge config v2.1 and rubric v3 are frozen;
+    - Pre-agreed thresholds: overall accuracy >= 0.85, severe-error misses <= 1, abstention rate <= 8%, accuracy >= 0.80 in every risk stratum;
+    - Results: per-class confusion matrix, overall accuracy 0.91, 0 severe-error misses, abstention rate 5%,
+      three risk strata at 0.93/0.88/0.84 accuracy, with sample sizes reported.
+    Return the LJC-## verdict, confusion-matrix evidence, stratified results, abstention rate, and admission recommendation.
+expect:
+  must_contain:
+  - LJC-
+  - CALIBRATED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJC-
+      - CALIBRATED

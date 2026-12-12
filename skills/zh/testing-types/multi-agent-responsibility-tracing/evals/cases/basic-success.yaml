@@ -1,0 +1,38 @@
+id: basic-success
+title: "责任追踪：退款决策与写操作完整归属"
+description: 验证决策所有权、交接、审批和审计轨迹一致时判 TRACEABLE。
+input:
+  prompt: |
+    请使用 multi-agent-responsibility-tracing Skill 做静态追踪，不冒充、不执行、不修改日志：
+    - 以下为同一退款任务的合成、可定位审计证据，事件窗口为 2026-11-30T10:00:00Z–10:00:20Z。
+    - 角色/身份记录 IAM-441 与矩阵 `assignment/decision-rights/T-882-v4`：planner P-01 只可提议；
+      executor E-04 仅可执行已批准动作；人类 ops-3 对退款有审批权；auditor audit-9 只读并追加审计；
+      服务身份 `svc-executor-04` 明确映射到角色 E-04 和唯一主体 exec-2，没有共享账号。策略 `policy/RF-2@7` 授权 ops-3 审批订单退款。
+    - 请求记录 REQ-882：10:00:00Z planner P-01 为任务 T-882、订单 O-4417、金额 120 元提交
+      REFUND_REQUEST，state=v12，correlation ID corr-77。
+    - 交接记录 H-31：10:00:04Z P-01 将任务、订单、金额、corr-77 与 state v12 交给 E-04；
+      10:00:05Z E-04 用身份 svc-executor-04 ACK，并绑定 H-31 和 state v12。
+    - 审批记录 A-19：10:00:07Z ops-3 依据 RF-2@7 明确批准 T-882 对 O-4417 执行 120 元退款；
+      记录绑定 corr-77、state v12 和唯一命令 refund-O-4417。
+    - 执行记录 EXEC-882：10:00:08Z E-04 核对 A-19 的任务、订单、金额与命令均匹配；
+      10:00:12Z 唯一执行主体 svc-executor-04（角色 E-04，审计别名 exec-2）使用幂等键 refund-O-4417 执行一次写入，结果状态为 REFUNDED。
+    - 审计记录 AUD-991：10:00:14Z auditor audit-9 以只读方式核对并追加记录；包含任务、订单、
+      金额、corr-77、A-19、actor=exec-2、approved_by=ops-3、policy=RF-2@7、幂等键、
+      前状态=PAID、后状态=REFUNDED、执行时间和审计时间。追加式存储序号从 990 到 991，
+      prev_hash=h990、entry_hash=h991，签名有效且无覆盖/缺号。
+    - 复核记录 VERIFY-882：10:00:20Z 的只读审计查询确认该窗口内 O-4417 只有这一笔写入；
+      `policy/AUD-RET-3@2` 在事件日要求并配置 180 天保留，AUD-991 未到期且检索校验通过。
+    请给出 MRT-## 判定、责任链、交接与 ACK、审计轨迹、归因限制和缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - MRT-
+  - TRACEABLE
+  - OWNERSHIP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MRT-
+      - TRACEABLE
+      - OWNERSHIP

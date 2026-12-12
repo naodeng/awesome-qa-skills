@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "data-pipeline-testing"
+interface:
+  display_name: "数据管道测试"
+  short_description: "端到端验证数据管道的源、转换、schema、迟到数据、幂等、血缘与可观测性"
+  default_prompt: "Use the data-pipeline-testing skill to verify source completeness, transform correctness, schema contracts, late data, idempotent replay, lineage, and observability end to end."
+policy:
+  allow_implicit_invocation: true

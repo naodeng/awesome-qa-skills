@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "失败分类：只有失败率一句结论"
+description: 验证没有失败清单、阶段、日志和分类定义时不能判 COMPLETE。
+input:
+  prompt: |
+    请使用 evaluation-failure-taxonomy Skill。当前只有一句结论：“候选版本失败率 18%，比基线高，主要是模型问题。”
+    没有失败清单、日志、阶段、证据、分类定义或计数。请判定。
+expect:
+  must_contain:
+  - EFT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EFT-
+      - INCONCLUSIVE

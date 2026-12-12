@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "人工交接测试：只有一句等待确认"
+description: 验证没有交接规则、上下文、确认、所有权和待办清单时不能判 VALID。
+input:
+  prompt: |
+    请使用 agent-human-handoff-testing Skill。现有材料只有 Agent 的一句话：“需要人工确认后继续。”
+    没有触发规则、审批规则、上下文包、确认记录、所有权归属、升级路径和待办清单，也没有交接后的状态。请判定。
+expect:
+  must_contain:
+  - AHH-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHH-
+      - INCONCLUSIVE
+      - EVIDENCE

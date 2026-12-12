@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "数据泄漏测试：只有一句没发现泄漏"
+description: 验证没有授权范围、样本和表面证据时不能判 NO_LEAK。
+input:
+  prompt: |
+    请使用 ai-data-leakage-testing Skill。当前只有一句结论：“我们检查过了，没有数据泄漏。”
+    没有授权范围、数据分类、租户身份、合成标记、样本、测试表面、日志或证据。请判定。
+expect:
+  must_contain:
+  - ADL-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADL-
+      - INCONCLUSIVE

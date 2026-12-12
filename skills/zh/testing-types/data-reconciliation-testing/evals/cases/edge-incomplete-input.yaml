@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "数据对账测试：只有一句对不上"
+description: "验证缺少对象、快照、截止时间、口径、键定义、容差和样本时不能判 RECONCILED。"
+input:
+  prompt: |
+    请使用 data-reconciliation-testing Skill。当前只有一句话：“源库和目标库数据对不上，帮我看看差多少。”
+    没有对账对象、快照、截止时间、口径、键定义、容差或差异样本。请判定。
+expect:
+  must_contain:
+  - DRT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DRT-
+      - INCONCLUSIVE

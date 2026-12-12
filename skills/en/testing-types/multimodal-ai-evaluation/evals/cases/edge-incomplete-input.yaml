@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "Multimodal evaluation: one line saying it supports images and audio"
+description: Verify that without samples, annotations, rubric, or authorization the verdict cannot be PASS.
+input:
+  prompt: |
+    Use the multimodal-ai-evaluation skill. The only material is "the model supports images and audio; evaluate it".
+    There is no task definition, authorized sample, annotation, rubric, human-review plan, or EVIDENCE. Decide,
+    and state which evaluation EVIDENCE is missing.
+expect:
+  must_contain:
+  - MAE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAE-
+      - INCONCLUSIVE
+      - EVIDENCE

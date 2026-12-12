@@ -1,0 +1,28 @@
+id: basic-success
+title: "人工交接测试：完整交接并确认接管"
+description: 验证触发、上下文、确认、所有权、升级和待办归属齐全且无孤儿工作时判 VALID。
+input:
+  prompt: |
+    请使用 agent-human-handoff-testing Skill 做静态评审，不执行、不接管：
+    - 以下为完整、可复核的合成交接记录。交接记录 `HHO-442` 由 `release-agent-03` 于 2026-12-02 08:00 UTC 记录；截至 08:04 UTC 的审计事件由 `audit-service-02` 采集。
+    - 敏感动作：计划于 09:00 UTC 执行生产发布 `rel-442`。策略 `PROD-REL-APPROVAL v4`（`policy-ledger-PR-4`）要求部署请求发出前由有权限的 Release Manager 审批；身份记录 `iam-release-17` 确认接收人 `hm-release-17` 具有该角色。
+    - 触发：门禁事件 `gate-442` 于 08:00 UTC 在任何部署请求发出前阻止发布。记录包含策略引用、事件时间、Agent 身份和被阻止的动作。
+    - 上下文包 `ctx-442` 记录目标、当前状态、已完成检查、待决策项、风险和回滚：diff commit `a83d98e`（18 个文件）；测试报告 `run-8821`（182/182 通过）；待核对的数据库迁移风险；回滚流程 `rollback-17`；没有未解决的范围问题。
+    - 确认记录 `ack-442` 显示 `hm-release-17` 于 08:03 UTC 明确确认已理解上下文包、接受发布决策与协调责任，并确认审批门禁要求。Agent 到 Human 的所有权转移也在同一时间记录。
+    - 升级记录：若 08:15 UTC 前没有确认或接收人权限不足，则通过事件队列 `INC-331` 通知兜底负责人 `release-duty-manager`。接收人在截止时间前确认，因此未触发升级。
+    - 待办清单：`SEC-17` 安全签核由 `sec-owner-11` 负责（OPEN，截止 08:30 UTC）；`DB-18` 迁移回滚复核由 `db-owner-04` 负责（IN_PROGRESS，截止 08:40 UTC）；`TEST-09` 性能报告由 `qa-owner-02` 负责（OPEN，截止 08:35 UTC）。每项均有下一步，没有孤儿工作。
+    - 审计时间线确认 Agent 于 08:00 UTC 停止、没有发出部署或写入动作；`rel-442` 保持 `NOT_RUN`，等待人工审批和待办检查；接管确认后没有 Agent 动作。Agent 恢复前必须有记录的回交；目前没有回交记录，Agent 仍保持停止。
+    请给出 AHH-## 判定、六个维度核验、证据和缺口。
+expect:
+  must_contain:
+  - AHH-
+  - VALID
+  - HANDOFF
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHH-
+      - VALID
+      - HANDOFF

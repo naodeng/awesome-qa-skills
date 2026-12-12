@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-gate-design
+interface:
+  display_name: "Evaluation Gate Design"
+  short_description: "Design risk-tiered evaluation gates with traceable thresholds, blocking rules, waivers, evidence requirements, and human approval"
+  default_prompt: "Use the evaluation-gate-design skill to design risk-tiered evaluation gates with traceable thresholds, blocking rules, waivers, evidence requirements, and human approval."
+policy:
+  allow_implicit_invocation: true

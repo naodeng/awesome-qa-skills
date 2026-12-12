@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-judge-evaluation
+interface:
+  display_name: "多 Judge 评估"
+  short_description: "评估 Judge 面板的聚合规则、一致性、分歧、偏差、成本与升级"
+  default_prompt: "Use the multi-judge-evaluation skill to judge whether a judge panel's aggregation, consistency, bias, cost, and escalation support its conclusion."
+policy:
+  allow_implicit_invocation: true

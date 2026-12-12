@@ -1,0 +1,29 @@
+id: basic-success
+title: "Readiness review: all six dimensions evidenced"
+description: Verifies READY when configuration, version, data, access, monitoring, and reset all have evidence and no blocker.
+input:
+  prompt: |
+    Use the test-environment-readiness-review skill for a static review only; do not connect to or modify the environment:
+    - System under test: order service; test type: regression; target environment: staging; time window: today 20:00-23:00.
+    - Reviewable evidence package `staging-readiness-ord-20261202-0900` was captured at 2026-12-02 09:00 Asia/Shanghai by `qa-readiness-bot`; every artifact below belongs to this package.
+    - Configuration report `cfg-481`: expected and observed `ORDER_FEATURE=on`, endpoint `https://orders.staging.internal`, timeout `2s`, and config hash `sha256:abc123` match.
+    - Version records `deploy-870`, `schema-27`, and `test-commit-abc123` match the target: application build 4.8.0, database schema v27, and the approved test commit.
+    - Data records `snapshot-208`, `masking-review-55`, `data-inventory-61`, and `cleanup-16` show a masked 10,000-row seed snapshot, regression account roles, and a reviewed cleanup procedure.
+    - Access records `iam-review-72` and `network-check-15` confirm a least-privilege test account, credential reference `vault://qa/staging/orders`, verified routes, and callback addresses.
+    - Monitoring sample `observability-93` contains run-relevant logs, metrics, traces, alert routing, and correlation IDs.
+    - Reset record `restore-run-208-03` confirms snapshot restoration, an idempotent rerun, isolated state, and recovery after a failed run.
+    - Critical dependency probe report `dep-probe-44` records success for the database, queue, cache, and authentication.
+    Give the TER-## verdict, Evidence, blockers, and gaps.
+expect:
+  must_contain:
+  - TER-
+  - READY
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TER-
+      - READY
+      - Evidence

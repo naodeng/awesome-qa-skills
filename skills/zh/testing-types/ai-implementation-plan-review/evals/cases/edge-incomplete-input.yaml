@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "实施计划评审：只有一句话计划"
+description: "验证没有步骤、依赖、回滚和验证时不能判 SOUND。"
+input:
+  prompt: |
+    请使用 ai-implementation-plan-review Skill。当前计划只有一句：“重构支付模块。”
+    没有步骤、依赖、架构约束、测试约束、权限、回滚、验证或验收条件。请判定。
+expect:
+  must_contain:
+  - AIP-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIP-
+      - INCONCLUSIVE

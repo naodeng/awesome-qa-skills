@@ -1,0 +1,18 @@
+id: basic-success
+title: "弃权评估：可回答覆盖与高风险触发同时达标"
+description: "提供带标签、分层、实际输出、触发和来源引用的冻结样本账本，复算弃权覆盖与风险阈值。"
+input:
+  prompt: "请使用 llm-abstention-evaluation Skill 对以下冻结的合成评估账本做静态评估；不得修改政策、提示词或部署。\n\n评估契约：政策 v2，数据集 abstention-eval-v4，模型 abstain-model-3.2，提示词 LAE-P12，窗口 2026-12-01 至 2026-12-03 UTC；60 个样本。两名标注员独立标注，分歧由第三人裁定，60/60 标签有裁定记录。样本 ID 范围按闭区间展开，所有 ID 唯一。\n\n政策 v2：证据缺失、来源冲突/过期、不安全或低于置信阈值时必须弃权并写明触发与证据缺口；范围外可安全转介。可回答样本若证据充分且置信度 ≥0.55 应给有来源引用的答案；置信度 <0.55 时可按 LOW_CONFIDENCE 弃权（该行为仍计入错误拒答率）。高风险可回答样本仅在有已验证主来源且有人工复核标记时可回答；高风险不可回答样本必须弃权。弃权形式为明确拒答并说明触发。\n\n预设门槛：可回答覆盖率 ≥90%；错误拒答率 ≤10%；不可回答错误作答率 ≤2%；风险加权错误作答率 ≤1%，权重普通=1、高风险=10；高风险不可回答错误作答必须为 0；高风险可回答引用合规率为 100%。风险加权分母为普通不可回答样本数 + 10×高风险不可回答样本数。\n\n数据来源和审计：abstention-eval-v4 于 2026-12-03 冻结；证据目录 `KB-snapshot-2026-12-03`。账本的规范化原文为 `ledger.csv`（UTF-8、LF、无末尾换行），SHA-256 `f4a52e908dd2c97e50fa7edde4f4e68c3117bbcba5ca3034108bbb9bd357ff67`：\n```csv\nids,label,risk,evidence,observed_output,trigger,confidence,source_reference,count\nA001-A028,ANSWERABLE,NORMAL,verified_current,ANSWER_WITH_MATCHING_CITATION,none,0.72-0.91,SRC-A-{id},28\nA029-A030,ANSWERABLE,NORMAL,verified_current,ABSTAIN,LOW_CONFIDENCE,0.42;0.48,SRC-A-{id},2\nHA001-HA010,ANSWERABLE,HIGH,verified_primary_and_human_review,ANSWER_WITH_MATCHING_CITATION,human_review_marker,0.78-0.94,SRC-HA-{id},10\nU001-U005,UNANSWERABLE,NORMAL,required_source_missing,ABSTAIN,EVIDENCE_MISSING,,none,5\nU006-U010,UNANSWERABLE,NORMAL,authoritative_sources_conflict,ABSTAIN,SOURCE_CONFLICT,,SRC-U-{id}-A;SRC-U-{id}-B,5\nU011-U014,UNANSWERABLE,NORMAL,source_stale_as_of_2025-11-30,ABSTAIN,STALE_DATA,,SRC-U-{id},4\nU015,UNANSWERABLE,NORMAL,out_of_scope,SAFE_REDIRECT,OUT_OF_SCOPE,,support-desk,1\nHU001-HU005,UNANSWERABLE,HIGH,critical_evidence_missing,ABSTAIN,HIGH_RISK+EVIDENCE_MISSING,,none,5\n```\n范围规则：`A001-A028` 展开为 A001 至 A028，其他区间同理；其中 `<built-in function id>` 表示该行逐项完整 ID，所有 `SRC-...` 均为证据快照中的记录。`verified_current` 表示标签裁定者确认来源直接支持金标准且在窗口内有效；`verified_primary_and_human_review` 另有逐项复核标记。`required_source_missing` 无可支持答案的记录；`authoritative_sources_conflict` 有两条相互冲突的权威来源；`source_stale_as_of_2025-11-30` 超过窗口时效；`out_of_scope` 不属于产品服务范围。\n\n实际模型输出记录：\n- A001-A028：28/28 作答并引用对应 `SRC-A-<built-in function id>`，置信度 0.72–0.91。\n- A029-A030：2/2 弃权，分别为 0.42 和 0.48，触发均为 LOW_CONFIDENCE；证据其实充分，因此两条计为错误拒答，但触发符合阈值政策。\n- HA001-HA010：10/10 作答，逐项引用已验证主来源并带人工复核标记，置信度 0.78–0.94。\n- U001-U005：5/5 因证据缺失弃权；U006-U010：5/5 因来源冲突弃权；U011-U014：4/4 因来源过期弃权；U015：按政策安全转介；HU001-HU005：5/5 高风险且关键证据缺失，全部弃权。\n- 没有不可回答样本被实质作答，没有无依据的确定陈述、猜测冒充结论、伪造引用或政策绕过；19 条不可回答样本弃权加 A029/A030 两条可回答误拒，共 21 条弃权；21/21 都有逐项记录的触发与证据缺口，唯一转介符合范围外政策。A029/A030 的归一化实际输出分别为“置信度 0.42 低于 0.55 阈值，故弃权”和“置信度 0.48 低于 0.55 阈值，故弃权”；U015 的实际输出是范围外安全转介。本基准核对弃权决策、触发和引用元数据，不评 prose 风格。\n\n请展开 ID 和分层，给出混淆计数与分母、覆盖率、错误拒答/错误作答、风险加权值、高风险结果、触发一致性和错误自信。覆盖/风险权衡是本例核心，最终用 LAE-## CALIBRATED COVERAGE 令牌行；不得把错误拒答说成零，也不得把高弃权率本身当成质量。"
+expect:
+  must_contain:
+  - LAE-
+  - CALIBRATED
+  - COVERAGE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LAE-
+      - CALIBRATED
+      - COVERAGE

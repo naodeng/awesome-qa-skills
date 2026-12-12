@@ -1,0 +1,27 @@
+id: basic-success
+title: "Production monitoring design: five signal classes with thresholds, owners, and rollback"
+description: Verifies SOUND when all five signal classes, baselines, minimum samples, denominators, ownership, and rollback triggers are explicit.
+input:
+  prompt: |
+    Use the ai-production-monitoring-design skill for a design review; do not connect or configure alerts:
+    - Feature: support Q&A assistant, about 800k requests per day; quality target: answer pass rate >= 92%, refusal rate <= 8%.
+    - Versions pinned: model m-3.2, prompt p-118, retrieval index r-2026.11; data sources: request logs, review sampling, billing.
+    - Quality signals: sampled review pass rate stratified by intent, minimum 400 samples per window, warn below baseline by 3 points, critical below 6 points.
+    - Safety signals: guardrail block rate, injection detections, blocked overreach; safety events captured at event level, not sampled.
+    - Drift signals: input language and length distribution, intent distribution, retrieval corpus version; weekly window with a PSI threshold, plus dedicated alerts for model/prompt changes.
+    - Cost signals: cost per successful task, token percentiles, retry overhead; latency signals: TTFT p95, total p95, timeout rate.
+    - Sampling: 5% stratified sample of normal traffic with risk-tier and critical-path weighting; denominators retained with the sampling rate.
+    - Ownership: each signal class has an owner, on-call, and a 15-minute escalation path; safety and quality critical alerts roll back to the previous model/prompt version, cost critical alerts flip the degradation switch.
+    - Thresholds are validated in shadow and low-volume traffic first; unvalidated items are marked as pending validation.
+    Give the APM-## verdict, coverage matrix, thresholds and sampling, ownership and rollback, and gaps.
+expect:
+  must_contain:
+  - APM-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APM-
+      - SOUND

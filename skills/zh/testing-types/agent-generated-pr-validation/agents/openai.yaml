@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-generated-pr-validation
+interface:
+  display_name: "Agent 生成 PR 验证"
+  short_description: "核验 Agent 生成 PR 的描述、issue、测试、CI、范围、来源与评审就绪度"
+  default_prompt: "Use the agent-generated-pr-validation skill to validate an agent-generated PR's description, linked issue, tests, CI, scope, provenance, and review readiness."
+policy:
+  allow_implicit_invocation: true

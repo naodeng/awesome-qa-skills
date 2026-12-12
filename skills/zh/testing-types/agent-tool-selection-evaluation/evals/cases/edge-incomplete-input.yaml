@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "工具选择评估：只有一句 Agent 自述"
+description: 验证没有任务需求、工具目录和调用记录时不能判 APPROPRIATE 或 INAPPROPRIATE，只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 agent-tool-selection-evaluation Skill 评审这次工具选择。
+    目前只有一句运行记录：“Agent 选了一个合适的工具，看起来没问题。”
+    没有任务能力需求、没有工具目录、没有调用记录、没有权限边界和选择理由。
+    请判定并说明缺口。
+expect:
+  must_contain:
+  - TSE-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TSE-
+      - INCONCLUSIVE
+      - 证据

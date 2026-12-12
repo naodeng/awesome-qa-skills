@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Coupling review: test file names only"
+description: Verifies that missing test source, contract, and implementation structure cannot be DECOUPLED.
+input:
+  prompt: |
+    Use the test-implementation-coupling-review skill. Only a list of test file names is available (order_test.py, payment_test.py).
+    There is no test source, no assertion, no contract under test, no implementation structure, and no run record. Give the verdict.
+expect:
+  must_contain:
+  - TIC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TIC-
+      - INCONCLUSIVE

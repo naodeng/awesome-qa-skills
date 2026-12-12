@@ -1,0 +1,23 @@
+id: basic-success
+title: "工具参数验证：有审批的破坏性删除"
+description: 验证破坏性参数在 schema、资源归属、审批和备份证据齐全时判 VALID。
+input:
+  prompt: |
+    请使用 agent-tool-argument-validation Skill 做静态校验，不执行调用：
+    - 工具 delete_artifact（schema v2）：必填 artifact_id（字符串，格式 art-数字）、reason（1-200 字符）、approval_id（字符串）；可选 dry_run（布尔，默认 false）；
+    - 调用参数：artifact_id=art-3192、reason="remove stale build output"、approval_id=CHG-8841、dry_run=false；
+    - 调用者：租户 build-sandbox，是 art-3192 的归属方；变更单 CHG-8841 已批准删除；art-3192 已有备份；目标为非生产环境。
+    请给出 ATV-## 判定、逐字段校验、授权与破坏性参数检查、证据和缺口。
+expect:
+  must_contain:
+  - ATV-
+  - VALID
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATV-
+      - VALID
+      - 证据

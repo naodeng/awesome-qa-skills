@@ -157,6 +157,58 @@ PROJECT_PAIRS = (
         "docs/reviews/2026-11-23-ai-native-qa-skill-gap-review_EN.md",
     ),
     (
+        "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md",
+        "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-first-batch.md",
+        "docs/reviews/2026-11-30-v3.9-rc-first-batch_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-batch-2.md",
+        "docs/reviews/2026-11-30-v3.9-rc-batch-2_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-batch-3.md",
+        "docs/reviews/2026-11-30-v3.9-rc-batch-3_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-batch-4.md",
+        "docs/reviews/2026-11-30-v3.9-rc-batch-4_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness.md",
+        "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-eval-results.md",
+        "docs/reviews/2026-11-30-v3.9-rc-eval-results_EN.md",
+    ),
+    (
+        "docs/governance/V39_RC_MASTER_PLAN.md",
+        "docs/governance/V39_RC_MASTER_PLAN_EN.md",
+    ),
+    (
+        "docs/governance/V39_RC_NEXT_ROUND_PLAN.md",
+        "docs/governance/V39_RC_NEXT_ROUND_PLAN_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-01-explore-round-closeout.md",
+        "docs/reviews/2026-12-01-explore-round-closeout_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-m0-closeout.md",
+        "docs/reviews/2026-11-30-v3.9-rc-m0-closeout_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-batch-5.md",
+        "docs/reviews/2026-11-30-v3.9-rc-batch-5_EN.md",
+    ),
+    (
+        "docs/reviews/2026-11-30-v3.9-rc-batch-6.md",
+        "docs/reviews/2026-11-30-v3.9-rc-batch-6_EN.md",
+    ),
+    (
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design.md",
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design_EN.md",
     ),

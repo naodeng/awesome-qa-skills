@@ -1,0 +1,35 @@
+id: basic-success
+title: 'Error propagation: timeout isolated at the sandbox retry boundary'
+description: Verifies CONTAINED when an injected timeout is detected and isolated within the intended boundary with bounded, idempotent retries.
+input:
+  prompt: |
+    Use the multi-agent-error-propagation-testing skill for static review only; do not inject, replay, or access production:
+    - Call graph: planner → executor → sandbox payment retry tool; the intended isolation boundary is the sandbox retry tool.
+      A failure may only return FAILED_TRANSIENT to the planner; the order must not be marked paid and the downstream ledger must not be written.
+    - The following is one synthetic, auditable sandbox-e2e run: payment-retry 2.8.4, executor 3.2.1,
+      planner 5.3.0; correlation ID corr-pay-442, trace ID trace-pay-442; window 2026-11-30T10:02:03Z–10:02:22Z.
+    - Injection record FI-442: the first call enters the sandbox tool at 10:02:03Z; timeout threshold is 5 seconds;
+      the tool returns SANDBOX_TIMEOUT at 10:02:08Z. The alert rule fires on the first timeout at 10:02:08Z,
+      severity warning, detection latency 5 seconds against a 5-second threshold.
+    - The trace records three total attempts (initial call + two retries), all using the same idempotency key idem-pay-442:
+      attempt-1 10:02:03Z–10:02:08Z SANDBOX_TIMEOUT; attempt-2 10:02:09Z–10:02:14Z SANDBOX_TIMEOUT;
+      attempt-3 10:02:16Z–10:02:21Z SANDBOX_TIMEOUT. Policy allows at most 3 total attempts with 1-second and 2-second
+      backoff; no parallel request or additional retry occurred. Each input, output, timestamp, and correlation ID is in trace-pay-442.
+    - After attempt-3, the sandbox boundary emits one FAILED_TRANSIENT; executor returns it at 10:02:21Z,
+      planner receives it and stops at 10:02:21Z. The span audit shows no error entered another branch.
+    - Side-effect verification STATE-442: at 10:02:22Z the order query is PENDING/unpaid; the ledger query shows zero new rows;
+      sandbox write audit shows zero writes; bypass-branch trace span count is zero. All queries link to trace-pay-442.
+    Give the MEP-## verdict, injection and call-graph checks, per-hop propagation, detection, retry/degradation, isolation boundary, gaps, and the skill's token line.
+expect:
+  must_contain:
+  - MEP-
+  - CONTAINED
+  - CONTAINMENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MEP-
+      - CONTAINED
+      - CONTAINMENT

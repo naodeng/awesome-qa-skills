@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: 'Repair validation: missing pre-repair failure'
+description: 'Verifies that a post-repair green without pre-repair failure evidence is INCONCLUSIVE, not VALID.
+
+  '
+input:
+  prompt: 'Use the test-repair-validation skill. Only the post-repair green report is available; there is no pre-repair failure record, original assertion, or patch diff. The patch claims it "only changed the wait". Give the verdict.
+
+    '
+expect:
+  must_contain:
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - INCONCLUSIVE

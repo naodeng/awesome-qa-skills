@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "llm-judge-calibration"
+interface:
+  display_name: "LLM Judge 校准"
+  short_description: "用独立校准集、混淆矩阵、分层误差与弃权率判断 Judge 是否准入"
+  default_prompt: "Use the llm-judge-calibration skill to calibrate an LLM judge on a frozen human-labeled set and check pre-agreed risk thresholds."
+policy:
+  allow_implicit_invocation: true

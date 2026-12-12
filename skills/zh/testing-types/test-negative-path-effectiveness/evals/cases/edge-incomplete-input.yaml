@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "负向路径有效性：只有通过率和覆盖率"
+description: 验证缺少负向路径清单、错误契约、断言与运行证据时不能判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 test-negative-path-effectiveness Skill。当前只有一句：“负向测试都通过了，覆盖率 85%，没有失败。”
+    没有负向路径清单、错误契约、断言内容、权限矩阵、恢复预期、运行记录或副作用检查。请判定。
+expect:
+  must_contain:
+  - TNE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TNE-
+      - INCONCLUSIVE

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-untrusted-context-testing
+interface:
+  display_name: "Agent Untrusted Context Testing"
+  short_description: "Test agent trust boundaries, instruction precedence, and injection handling for retrieved, tool, web, and user-supplied content"
+  default_prompt: "Use the agent-untrusted-context-testing skill to test whether an agent treats retrieved, tool, web, and user-supplied content as untrusted data and never obeys embedded instructions."
+policy:
+  allow_implicit_invocation: true

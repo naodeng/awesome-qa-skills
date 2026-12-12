@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-long-context-evaluation
+interface:
+  display_name: "LLM Long-Context Evaluation"
+  short_description: "Evaluate long-context recall, position effects, and truncation across length tiers and evidence positions"
+  default_prompt: "Use the llm-long-context-evaluation skill to assess long-context evidence recall and answer quality across length tiers and evidence positions."
+policy:
+  allow_implicit_invocation: true

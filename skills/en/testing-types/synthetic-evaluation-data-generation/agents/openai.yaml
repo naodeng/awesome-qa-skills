@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: synthetic-evaluation-data-generation
+interface:
+  display_name: "Synthetic Evaluation Data Generation"
+  short_description: "Generate and assess synthetic samples for model or agent evaluation datasets"
+  default_prompt: "Use the synthetic-evaluation-data-generation skill to design synthetic evaluation data and assess representativeness, labels, leakage, and reproducibility."
+policy:
+  allow_implicit_invocation: true

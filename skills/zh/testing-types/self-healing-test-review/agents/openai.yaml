@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: self-healing-test-review
+interface:
+  display_name: "自愈测试评审"
+  short_description: "评审自动修复是否只修基础设施、未掩盖真实缺陷"
+  default_prompt: "Use the self-healing-test-review skill to review automated test-healing changes for masking and scope."
+policy:
+  allow_implicit_invocation: true

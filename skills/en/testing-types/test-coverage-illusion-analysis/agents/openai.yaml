@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-coverage-illusion-analysis
+interface:
+  display_name: "Test Coverage Illusion Analysis"
+  short_description: "Analyze whether line and branch coverage reflects behavioral verification, strong assertions, and mutation evidence"
+  default_prompt: "Use the test-coverage-illusion-analysis skill to determine whether coverage numbers reflect real behavioral verification, strong assertions, reachable paths, and mutation evidence."
+policy:
+  allow_implicit_invocation: true

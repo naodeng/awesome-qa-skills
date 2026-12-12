@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-scope-drift-review"
+interface:
+  display_name: "Agent Scope Drift Review"
+  short_description: "Review an agent change for scope drift across authorized files, systems, actions, and permissions"
+  default_prompt: "Use the agent-scope-drift-review skill to review an agent change for scope drift, necessary collateral changes, unauthorized expansion, and blast radius."
+policy:
+  allow_implicit_invocation: true

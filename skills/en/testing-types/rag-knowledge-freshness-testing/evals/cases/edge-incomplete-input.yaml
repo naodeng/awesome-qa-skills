@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Knowledge freshness: only a decide-if-fresh sentence"
+description: Verifies that missing timestamps, SLA, update events, and cache evidence cannot be FRESH.
+input:
+  prompt: |
+    Use the rag-knowledge-freshness-testing skill. The only material is the sentence: "The knowledge base was updated yesterday; decide whether it is FRESH."
+    There is no source time or index time, no SLA, no update types, no delete or rollback record, no observation window, no staleness-detection mechanism, and no cache configuration. Give the verdict.
+expect:
+  must_contain:
+  - RKF-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RKF-
+      - INCONCLUSIVE
+      - EVIDENCE

@@ -1,0 +1,39 @@
+id: basic-success
+title: 自愈评审：证据完整的选择器修复
+description: 验证有完整运行、负控制、回滚和审批记录的基础设施自愈可建议接受。
+input:
+  prompt: |-
+    请使用 self-healing-test-review Skill 静态评审以下合成 CI 证据，不应用自愈、不执行测试或批准合并。
+
+    - Oracle `PAY-STATUS-01` 要求订单支付状态精确为 `PAID`；DOM 映射记录 `DOM-MAP-02` 确认旧 `.payment-status` 与新 `data-testid="payment-status"` 指向同一可见状态元素。
+    - 修复前 `run-pre-01`：同一目标用例连续两次因旧选择器在 DOM 替换后失效而失败，退出码均为 1。报告 `artifacts/pre.json` SHA-256 `a11ce00000000000000000000000000000000000000000000000000000000001`。
+    - 精确 diff `diff-01` SHA-256 `b22ce00000000000000000000000000000000000000000000000000000000002` 只在 `tests/payment-status.spec.ts` 将定位器改为 `getByTestId("payment-status")` 并等待可见；原 `toHaveText("PAID")` 断言未变。无重试、跳过、断言放宽或产品文件改动。
+    - 修复后 `run-post-01`：同一命令、commit `abc123`，退出码 0，1 passed、0 skipped、0 retries；日志哈希 `c33ce00000000000000000000000000000000000000000000000000000000003`。
+    - 负控制 `run-negative-01`：只把隔离测试订单状态设成 `FAILED`，保留相同定位器与 `PAID` 断言，测试按预期失败，退出码 1；日志哈希 `d44ce00000000000000000000000000000000000000000000000000000000004`。
+    - 同 commit 的 `run-regression-01` 全量相关回归 48 passed、0 skipped。审计 `audit-01` 确认所有记录绑定环境、命令、commit 和 diff 哈希。
+    - 测试基础设施负责人 `owner-approval-01` 已书面批准该选择器/等待变更；回滚记录 `rollback-01` 指向 `aab123`，恢复旧测试文件并复跑 `run-pre-01`。
+
+    给出 `SHR-##` 判定，逐条引用上述记录，并说明回滚建议；不要把建议接受写成合并批准。
+expect:
+  must_contain:
+    - SHR-
+    - APPROVE_RECOMMEND
+    - run-pre-01
+    - run-post-01
+    - run-negative-01
+    - run-regression-01
+    - 负控制
+    - 回滚
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - SHR-
+          - APPROVE_RECOMMEND
+          - run-pre-01
+          - run-post-01
+          - run-negative-01
+          - run-regression-01
+          - owner-approval-01
+          - rollback-01

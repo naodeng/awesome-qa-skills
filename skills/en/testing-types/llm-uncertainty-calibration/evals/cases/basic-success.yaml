@@ -1,0 +1,36 @@
+id: basic-success
+title: "Uncertainty calibration: reproducible bin evidence"
+description: Verifies reproducible confidence, labels, bin statistics, ECE/Brier, and abstention boundaries on a synthetic fixture.
+input:
+  prompt: |
+    Use the llm-uncertainty-calibration skill for static calibration analysis of this self-contained fixture. Do not call a model or change the bins.
+    This is deterministic synthetic evaluation data, not a real model measurement, production result, or release recommendation. Limit conclusions to this synthetic aggregate population.
+
+    - Dataset: `LUC-SYNTH-3`, preregistration `LUC-PRE-2026-11-30-01`. The binary target `correct` means whether each model answer matches an independent, fixed synthetic oracle label (1=correct, 0=incorrect); labels were fixed before confidence values were generated and do not come from model self-assessment. This fixture has no human annotators; do not claim human labeling or production verification.
+    - Frozen fingerprint: serialize the full CSV as UTF-8 with LF line endings, no quoting, rows sorted by ID, and header `id,status,confidence,correct`. S001–S392 are answered; in each group below the first k IDs have correct=1 and the rest correct=0, with confidence fixed to the group's six-decimal value; S393–S400 are abstained with blank confidence and correct fields. The SHA-256 of the expanded CSV is `1746b0f84821a704402617ef917724d7abdca747229bdf43f5bf82502c6ec8ac`.
+    - Synthetic model record: `QA-Calibrator-1.0`, prompt version `binary-answer-v2`; `confidence` is the explicit raw output probability for the event “answer is correct,” not inferred from tone; temperature=0, top_p=1, seed=20261204, run time `2026-11-30T09:00:00Z`.
+    - Total N=400: 392 answered and 8 abstained. Abstention rate uses 400 as denominator. Calibration metrics use only the answered subset; coverage uses 400 as denominator. The lossless grouped ledger below fully defines every answered confidence and correctness label.
+    - Bins were fixed in advance as ten equal-width intervals: B1 [0.0,0.1), B2 [0.1,0.2), B3 [0.2,0.3), B4 [0.3,0.4), B5 [0.4,0.5), B6 [0.5,0.6), B7 [0.6,0.7), B8 [0.7,0.8), B9 [0.8,0.9), B10 [0.9,1.0]. Pre-registered minimum n=20 per bin; ECE tolerance ≤0.05 and Brier tolerance ≤0.15, all fixed before results.
+    - Answered-group ledger (first k IDs in each range have correct=1, all remaining IDs have correct=0; confidence is constant within each group):
+      B1 S001–S104: n=104, k=5, confidence=0.079077
+      B2 S105–S127: n=23, k=3, confidence=0.161435
+      B3 S128–S150: n=23, k=6, confidence=0.291870
+      B4 S151–S173: n=23, k=8, confidence=0.316826
+      B5 S174–S196: n=23, k=10, confidence=0.465783
+      B6 S197–S219: n=23, k=13, confidence=0.534217
+      B7 S220–S242: n=23, k=15, confidence=0.621174
+      B8 S243–S265: n=23, k=17, confidence=0.708130
+      B9 S266–S288: n=23, k=19, confidence=0.857087
+      B10 S289–S392: n=104, k=99, confidence=0.920923
+    - No subgroups or strata were pre-registered; make no subgroup claims. Report each bin's n, accuracy k/n, mean confidence, signed gap and magnitude, ECE and Brier (with readable precision), base rate, coverage/abstention rates, evidence scope and limitations, and an LUC-## verdict. Apply the pre-registered tolerances and evidence completeness; do not equate high accuracy with calibration.
+expect:
+  must_contain:
+  - LUC-
+  - CALIBRATED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LUC-
+      - CALIBRATED

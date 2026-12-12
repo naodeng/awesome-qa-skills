@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-strategy-design
+interface:
+  display_name: "Evaluation Strategy Design"
+  short_description: "Design risk-layered evaluation evidence, budget, and stop conditions"
+  default_prompt: "Use the evaluation-strategy-design skill to design a risk-proportionate evaluation strategy with evidence layers, budget, baseline, and stop conditions."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "Readiness review: one sentence only"
+description: Verifies that no configuration, version, data, access, monitoring, or reset evidence cannot be READY.
+input:
+  prompt: |
+    Use the test-environment-readiness-review skill. The only input is: "The test environment is ready."
+    There is no configuration, version, data, access, monitoring, or reset evidence, and no probe output, capture time, or capture identity.
+    Give the verdict, evidence status, and minimum additional evidence list.
+expect:
+  must_contain:
+  - TER-
+  - INCONCLUSIVE
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TER-
+      - INCONCLUSIVE
+      - Evidence

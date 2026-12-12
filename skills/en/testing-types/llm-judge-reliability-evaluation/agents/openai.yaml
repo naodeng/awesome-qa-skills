@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-judge-reliability-evaluation
+interface:
+  display_name: "LLM Judge Reliability Evaluation"
+  short_description: "Evaluate LLM judge stability, variance, failures, and abstention with repeat runs and agreement statistics"
+  default_prompt: "Use the llm-judge-reliability-evaluation skill to evaluate LLM judge reliability with repeat runs, agreement statistics, variance, and abstention stability."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,24 @@
+id: basic-success
+title: "覆盖幻觉：行为断言与变异证据"
+description: 验证覆盖率与当前版本一致、覆盖映射到义务、断言可判别且有变异证据时判 REAL。
+input:
+  prompt: |
+    请使用 test-coverage-illusion-analysis Skill 做只读分析，不执行测试或变异：
+    - 对象：支付与退款模块，提交 2b8d4e1，CI 覆盖率报告 run-8821：行 84%、分支 71%、函数 62%；
+    - 测试断言账本金额、余额变化、错误码、重复退款拒绝后的状态不变，以及无重复事件；
+    - mock 仅用于外部支付网关，网关契约另有契约测试；没有用 mock 替代账本或状态机；
+    - 两个不可达的防御分支已在报告中排除并说明原因，生成代码单独统计；
+    - 变异运行 10 个变异体，9 个被杀死，1 个为等价变异，0 个存活；高风险退款与账本行为均被覆盖；
+    - 未映射的覆盖只有 getter 和日志格式化代码，已单独列出。
+    请给出 TCI-## 判定、覆盖口径、行为映射、断言强度、不可达与被 mock 路径、变异证据、假绿风险和缺口。
+expect:
+  must_contain:
+  - TCI-
+  - REAL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TCI-
+      - REAL

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: self-healing-test-review
+interface:
+  display_name: "Self-Healing Test Review"
+  short_description: "Review automated test healing for masking and scope, not just green results"
+  default_prompt: "Use the self-healing-test-review skill to review automated test-healing changes for masking and scope."
+policy:
+  allow_implicit_invocation: true

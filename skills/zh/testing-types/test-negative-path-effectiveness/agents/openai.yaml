@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-negative-path-effectiveness
+interface:
+  display_name: "测试负向路径有效性"
+  short_description: "判断负向测试是否真实触发拒绝、无副作用、权限与恢复路径"
+  default_prompt: "Use the test-negative-path-effectiveness skill to judge negative-path tests for real rejection coverage, oracle strength, no side effects, permissions, recovery, and false-green risk."
+policy:
+  allow_implicit_invocation: true

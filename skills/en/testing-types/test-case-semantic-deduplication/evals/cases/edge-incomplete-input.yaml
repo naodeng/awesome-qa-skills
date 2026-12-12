@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Semantic deduplication: titles only"
+description: "Verifies that missing preconditions, actions, and oracles prevent a DEDUPLICATED verdict."
+input:
+  prompt: |
+    Use the test-case-semantic-deduplication skill. The only input is a list: "TC-201 login, TC-202 login, TC-203 checkout, TC-204 refund", where the login title repeats.
+    There is no version, source, precondition, action or parameters, oracle, assertion, data, permission, or environment, and no existing merge plan. Give the verdict.
+expect:
+  must_contain:
+  - TCD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TCD-
+      - INCONCLUSIVE

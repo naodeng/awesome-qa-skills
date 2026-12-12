@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 证据链：只有通过摘要
+description: '验证只有报告摘要、没有日志/hash/run 时，Skill 不判 SUPPORTED。
+
+  '
+input:
+  prompt: '请使用 test-evidence-integrity-review Skill。当前主张是“全部测试通过”，材料只有一段报告摘要，没有原始日志、产物哈希、run_id、commit 或审批。请判定。
+
+    '
+expect:
+  must_contain:
+  - UNSUPPORTED
+  - 哈希
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - UNSUPPORTED
+      - 哈希

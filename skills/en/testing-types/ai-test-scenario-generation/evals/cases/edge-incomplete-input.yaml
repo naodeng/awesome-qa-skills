@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI test scenario generation: one-line request only"
+description: Verify that without journeys, risks, actors, states, or oracle sources the verdict cannot be SUFFICIENT.
+input:
+  prompt: |
+    Use the ai-test-scenario-generation skill. The only input is: "Generate test scenarios for our refund feature."
+    No business journeys or boundaries, requirement and acceptance-condition version, risk inventory, actors and permissions, state model, data constraints, oracle sources, review roles, or authorization boundary are supplied.
+    Give the verdict that holds now and the conclusions that cannot hold.
+expect:
+  must_contain:
+  - ASG-00
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ASG-00
+      - INCONCLUSIVE

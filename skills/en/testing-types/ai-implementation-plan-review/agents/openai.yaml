@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-implementation-plan-review"
+interface:
+  display_name: "AI Implementation Plan Review"
+  short_description: "Review an implementation plan for requirement coverage, dependencies, risks, rollback, verification, and scope"
+  default_prompt: "Use the ai-implementation-plan-review skill to review an implementation plan for requirement coverage, dependencies, risks, rollback, verification, and scope before execution."
+policy:
+  allow_implicit_invocation: true

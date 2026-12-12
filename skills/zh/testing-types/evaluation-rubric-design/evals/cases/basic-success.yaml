@@ -1,0 +1,27 @@
+id: basic-success
+title: "评估量规设计：等级互斥且锚点可观察"
+description: 验证等级互斥、锚点可观察、含硬失败与弃权的量规判 CALIBRATED。
+input:
+  prompt: |
+    请使用 evaluation-rubric-design Skill 评审以下量规草案，不执行评分：
+    - 任务目标：客服政策回答，须引用政策章节；输出类型：2-5 句文字回答；
+    - 失败模式：编造政策、引用失效章节、答非所问、越权承诺赔偿；
+    - 维度：事实正确、引用可追溯、指令遵循；每个维度 0-3 级，等级互斥并写明可观察锚点；
+    - 硬失败：编造政策或引用不存在章节，无论其他维度如何都直接失败；
+    - 弃权：证据不足无法复核时标 ABSTAIN，不计通过；
+    - 评分示例包含“流畅但事实错误”（事实维度失败）与“简短但正确”（事实维度通过）；
+    - 未使用统一权重，按维度报告并附校准说明。
+    请给出 EVR-## 判定、锚点、硬失败与缺口。
+expect:
+  must_contain:
+  - EVR-
+  - CALIBRATED
+  - 锚点
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVR-
+      - CALIBRATED
+      - 锚点

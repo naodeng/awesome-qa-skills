@@ -1,0 +1,27 @@
+id: basic-success
+title: 'Rubric design: exclusive levels with observable anchors'
+description: Verifies CALIBRATED when levels are exclusive, anchors are observable, and hard fails and abstention are defined.
+input:
+  prompt: |
+    Use the evaluation-rubric-design skill to review this rubric draft; do not score answers.
+    - Task goal: customer-service policy answers that must cite a policy section; output type: a 2-5 sentence answer.
+    - Failure modes: fabricated policy, dead section reference, off-topic answer, unauthorized compensation promise.
+    - Dimensions: factual correctness, citation traceability, instruction adherence; each dimension has levels 0-3 that are mutually exclusive with observable anchors.
+    - Hard fail: a fabricated policy or a nonexistent section fails regardless of other dimensions.
+    - Abstention: mark ABSTAIN when the evidence cannot be reviewed; ABSTAIN is not a pass.
+    - Scoring examples include "fluent but factually wrong" (fails the fact dimension) and "short but correct" (passes the fact dimension).
+    - No uniform weights are used; report per dimension with a calibration note.
+    Give the EVR-## verdict, anchors, hard fails, and gaps.
+expect:
+  must_contain:
+  - EVR-
+  - CALIBRATED
+  - Anchors
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVR-
+      - CALIBRATED
+      - Anchors

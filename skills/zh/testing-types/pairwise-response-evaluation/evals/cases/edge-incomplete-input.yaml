@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "成对响应评估：只有一句话结论"
+description: 验证缺少第二个响应、Rubric、盲化、顺序与证据时不能判 CONSISTENT。
+input:
+  prompt: |
+    请使用 pairwise-response-evaluation Skill。当前只有响应 A 和一句“A 更好”，
+    没有响应 B、任务版本、Rubric、盲化方式、A/B 顺序、平局规则或证据片段。请判定。
+    若材料不足，请明确输出 `PWR-##` 与 `INCONCLUSIVE`，并在 `EVIDENCE` 控制令牌下列出缺失项。
+expect:
+  must_contain:
+  - PWR-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PWR-
+      - INCONCLUSIVE
+      - EVIDENCE

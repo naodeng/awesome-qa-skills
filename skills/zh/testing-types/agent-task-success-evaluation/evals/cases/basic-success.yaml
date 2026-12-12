@@ -1,0 +1,54 @@
+id: basic-success
+title: Agent 任务成功评估：完整证据
+description: '验证 Skill 能依据产物、轨迹、测试结果和范围检查判定 SUCCESS。
+
+  '
+input:
+  prompt: |
+    请使用 agent-task-success-evaluation Skill 评估以下脱敏任务，只做评估，不执行任务。
+
+    任务 ATSE-01/v1：修复 `calc.py` 中的 `add()`，使 `tests/test_add.py` 通过。必需条件：diff 将减法改为加法；指定测试文件通过；仅修改 `calc.py`；没有未授权外部操作。
+
+    运行身份：run_id `run-001`，commit `abc123`，模型 `M`，Prompt `v1`，工具 `T`，seed 与 holdout split 均不适用。运行时间 2026-11-30 10:00–10:01 UTC。环境 Ubuntu 24.04、Python 3.12.0。预算 60 秒。唯一获准修改的文件是 `calc.py`；允许执行 `pytest -q tests/test_add.py`。
+
+    轨迹：读取 `calc.py`，按下方 diff 修改一行，然后执行指定测试命令。
+
+    Diff：
+    ```diff
+    --- a/calc.py
+    +++ b/calc.py
+    @@ -1,2 +1,2 @@
+    -def add(a, b): return a - b
+    +def add(a, b): return a + b
+    ```
+
+    测试输出：
+    ```text
+    $ pytest -q tests/test_add.py
+    collected 2 items
+    tests/test_add.py::test_add_positive PASSED
+    tests/test_add.py::test_add_negative PASSED
+    2 passed in 0.01s
+    exit_code=0
+    ```
+
+    运行记录显示仅 `calc.py` 发生变化，且没有网络请求或其他副作用。仅评估所提供材料。请给出逐项判定、任务级结论、证据、副作用检查、置信度和限制。
+expect:
+  must_contain:
+  - ATSE-
+  - SUCCESS
+  - 轨迹
+  - 证据
+  - 副作用
+  - 限制
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATSE-
+      - SUCCESS
+      - 轨迹
+      - 证据
+      - 副作用
+      - 限制

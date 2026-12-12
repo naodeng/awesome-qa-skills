@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "LLM judge calibration: only overall accuracy"
+description: Verifies that without a frozen labeled set, independent calibration set, confusion matrix, or pre-agreed thresholds, the verdict is INCONCLUSIVE.
+input:
+  prompt: |
+    Use the llm-judge-calibration skill to review whether this judge may be admitted.
+    The only material is "overall accuracy 92%, ready to ship": no frozen human-labeled set version,
+    no label definitions, no independent calibration set or tuning record, no confusion matrix,
+    no stratified results, no abstention rate, and no pre-agreed risk thresholds.
+    Return the verdict and state the gaps.
+expect:
+  must_contain:
+  - LJC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJC-
+      - INCONCLUSIVE

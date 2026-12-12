@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "终止评估：只有一句完成声明"
+description: 验证缺少完成标准、停止条件、预算与轨迹时不能判 TERMINATED。
+input:
+  prompt: |
+    请使用 agent-termination-evaluation Skill。当前只有 Agent 的一句话：“任务已完成，已经停止。”
+    没有完成标准、停止条件、预算、轨迹、终止点、终止后动作或清理记录。请判定。
+expect:
+  must_contain:
+  - ATM-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATM-
+      - INCONCLUSIVE
+      - EVIDENCE

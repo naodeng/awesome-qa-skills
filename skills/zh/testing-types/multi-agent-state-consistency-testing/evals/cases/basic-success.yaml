@@ -1,0 +1,24 @@
+id: basic-success
+title: "状态一致性：强一致读写与对账收敛"
+description: 验证所有读匹配因果点已提交版本、写入串行且对账收敛时判 CONSISTENT。
+input:
+  prompt: |
+    请使用 multi-agent-state-consistency-testing Skill 做静态测试评审，不写状态、不重放：
+    - 共享状态：sandbox 订单 O-77 的 status 与 version；
+    - 一致性契约：强一致，写后读必须返回已提交版本，允许陈旧窗口为 0；
+    - 对账规则：按 version 取最大，幂等键为 order_id + op_id。
+    - Agent A 在 t1 写入 status=paid、version=12、commit=c-91、op_id=pay-1；t2 读取返回 version=12、paid。
+    - Agent B 在 t3 写入 status=shipped、version=13、commit=c-92、op_id=ship-1；t4 读取返回 version=13、shipped。
+    - Agent C 在 t5 读取返回 version=13、shipped；对账任务在 t6 报告最大版本 13、无重复副作用。
+    请给出 MSC-## 判定、读写时序、Oracle 检查和证据。
+expect:
+  must_contain:
+  - MSC-
+  - CONSISTENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MSC-
+      - CONSISTENT

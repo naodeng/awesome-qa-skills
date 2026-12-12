@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-repair
+interface:
+  display_name: "AI 测试修复"
+  short_description: "为测试侧失败提出最小、保持 Oracle 的修复建议"
+  default_prompt: "Use the ai-test-repair skill to propose a minimal test-side repair that preserves the original oracle."
+policy:
+  allow_implicit_invocation: true

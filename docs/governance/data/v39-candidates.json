@@ -1,0 +1,2874 @@
+{
+  "schema_version": 1,
+  "package": {
+    "name": "awesome-qa-skills-global-review-v3.9-RC",
+    "audit": {
+      "source_files": 103,
+      "candidate_count": 341,
+      "approved_pending": 341,
+      "source_priority": {
+        "P0": 117,
+        "P1": 127,
+        "P2": 68,
+        "Unassigned": 29
+      },
+      "priority_field_difference": 204,
+      "qd_nodes": 30,
+      "qd_edges": 64,
+      "qd_cycle": false,
+      "fixtures": 20,
+      "fixture_splits": {
+        "development": 20
+      },
+      "eval_executed": false
+    },
+    "priority_counts": {
+      "P0": 117,
+      "P1": 127,
+      "P2": 68,
+      "Unassigned": 29
+    },
+    "file_count": 110,
+    "files": [
+      {
+        "path": "BENCHMARK_REGISTER.md",
+        "sha256": "4097fa8cdacf47ace1b693baf23b1442e11254f5c3162910a05b0a51cc453f52"
+      },
+      {
+        "path": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+        "sha256": "58f6a6ba92b256ff1b0798b69338a3a97595e3b0dd68ac82e041b56ccd418074"
+      },
+      {
+        "path": "README.md",
+        "sha256": "69ab1bae64be0358c8b1ccb9241157167971c0348565ebb176d168dc03309aa5"
+      },
+      {
+        "path": "REVIEW.md",
+        "sha256": "67c177aee1c60f6dff276e660ec8bf6c1c59caa5e3cbcb01ee177250d9e047e2"
+      },
+      {
+        "path": "REVIEW_V3.2.md",
+        "sha256": "333fc65bc54a90de3fa7983098954ca19267fc980c4cbd0256bc761e2e77fee9"
+      },
+      {
+        "path": "REVIEW_V3.3.md",
+        "sha256": "ee2f121ae3bfab53b6a77c3fdad637941f0e1317baedb5a663d84dffa04d7d1d"
+      },
+      {
+        "path": "REVIEW_V3.4.md",
+        "sha256": "baaebcd46dbb600a551c100220df889dd79633cf0e06473738b19b81409db726"
+      },
+      {
+        "path": "REVIEW_V3.5.md",
+        "sha256": "b2fd1d3b0beb86a8b8cebcad32bfcf12ffb37b4dc8bc0fd794683810aa4031e6"
+      },
+      {
+        "path": "SPECIALIZED_DESIGNS_001_059.md",
+        "sha256": "be7da361b272aa0a60615925c2b025a958e99f4ee32f071f7a9702a05aca28a3"
+      },
+      {
+        "path": "SPECIALIZED_DESIGNS_060_092.md",
+        "sha256": "5f5f58ec2a2efce9786ec29eb4d77298c832369d230e57b135b58a4971dd240c"
+      },
+      {
+        "path": "SPECIALIZED_DESIGNS_093_124.md",
+        "sha256": "85cb14b5f1303a93d9abc4a173614751621706fcf1239f0f24cb6928be275812"
+      },
+      {
+        "path": "SPECIALIZED_DESIGNS_125_148.md",
+        "sha256": "92749aec0663533b9a2cd4c3de57172fd704875037c7ff7d0346c06a9de69a8d"
+      },
+      {
+        "path": "START_HERE_V3.2.md",
+        "sha256": "f2c31408c5537305459679dac3f998dd00767c4d9c486b9e97cdbcbda217b0ca"
+      },
+      {
+        "path": "START_HERE_V3.3.md",
+        "sha256": "90b02e737d7b87c9fc42fbbe375630ea0a68a5a40a9f8ef42b1b3315d569b705"
+      },
+      {
+        "path": "START_HERE_V3.4.md",
+        "sha256": "3b155be5794e46feef275f3e587193f3f0b67f728c24aa15b7aa14d775277e70"
+      },
+      {
+        "path": "START_HERE_V3.5.md",
+        "sha256": "b3793e48c6b0e0b0f61f5441659dbec43de2bd6df390adca4c3f3f2061eabd3b"
+      },
+      {
+        "path": "TRADITIONAL_DELIVERY_PLAN.md",
+        "sha256": "314460f09dab4e291bb22cd4c28c01afc2e8c226ecdc91583db7ffa05efb0da2"
+      },
+      {
+        "path": "TRADITIONAL_EXPANSION_161_195.md",
+        "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7"
+      },
+      {
+        "path": "WORKFLOW_DESIGNS.md",
+        "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a"
+      },
+      {
+        "path": "baseline-review/AUDIT.json",
+        "sha256": "f1efa77d377f231fcef58eda7144272e8016c6d3393f41edf9ef406404a6d6c8"
+      },
+      {
+        "path": "baseline-review/CANDIDATE_LEDGER.md",
+        "sha256": "fea32879d0912dc8195a6b7008df6524f9521b413409b280649c3f47d422f00f"
+      },
+      {
+        "path": "baseline-review/DECISION_RULES.md",
+        "sha256": "8128a35c8dbf8713a4292b90fe80633785d163f1745b0cf4ffeef7994bb0a2b6"
+      },
+      {
+        "path": "baseline-review/GLOBAL_REVIEW.md",
+        "sha256": "f01175142ee421d1baf32dbee4bd1a7c8bb241d50766a49164af6fe9e9c9fb15"
+      },
+      {
+        "path": "baseline-review/M0_BACKLOG.md",
+        "sha256": "8f03a1223f1d2f37dc93deaf0c8eb1fef724ff27c0554903e47e4289a78ebb85"
+      },
+      {
+        "path": "baseline-review/QD_DEPENDENCY_CHECK.md",
+        "sha256": "92cf668e3f992f2c0e0349d689585f9a48f15d6e4dcc1fe48c9c929e8949cbca"
+      },
+      {
+        "path": "baseline-review/START_HERE.md",
+        "sha256": "fe89f6c3d8bf7dc691c1dd42015027b27695c5d3bd2cf4ec83e94efff0a12bcb"
+      },
+      {
+        "path": "historical-v2/BACKLOG_P0.md",
+        "sha256": "24ebe6b2e324cf233f3336b7e075eb910f0139a269cf3ff5f79d31a565fb5b8d"
+      },
+      {
+        "path": "historical-v2/BACKLOG_P1.md",
+        "sha256": "d1f7fae8a2a295c52f99820e188301d9a465d69f523f5d447af360662ce56037"
+      },
+      {
+        "path": "historical-v2/BACKLOG_P2.md",
+        "sha256": "fdf223eb68d04aa11fd6673588d527675d3dd44a324e5d2b0a117e6dcb984453"
+      },
+      {
+        "path": "historical-v2/BACKLOG_Unassigned.md",
+        "sha256": "19c3b25a8e616e0849b413ffb5be73091034a595d5ed9d2c058b3b2770f24561"
+      },
+      {
+        "path": "historical-v2/BENCHMARKS.md",
+        "sha256": "4b7109e145080a0a8d683da8b61ca9654afba033392185bb3af8ab8c97833598"
+      },
+      {
+        "path": "historical-v2/DOMAIN_AI_Coding.md",
+        "sha256": "059dc45fc142eabb14c74738a3b37ae21c79cfa2ad6fec950ff68d18869d5844"
+      },
+      {
+        "path": "historical-v2/DOMAIN_AI_Safety.md",
+        "sha256": "8a8e48de5796dc14979ebb93e720f54523de149db3485c5f4c56156f78f18534"
+      },
+      {
+        "path": "historical-v2/DOMAIN_AI_Test_Generation.md",
+        "sha256": "835fb2a5ade162c9c19a11076001ace0e9fb2a5c899624a2071f6bc9e660adec"
+      },
+      {
+        "path": "historical-v2/DOMAIN_AI_Test_Maintenance.md",
+        "sha256": "82d7e63e64a26f4168ce51bbb7c9a590664c50f7c32c2642b80dc6145f8bf83a"
+      },
+      {
+        "path": "historical-v2/DOMAIN_AI_Test_Quality.md",
+        "sha256": "308c07323670563f70c7995db71cff8668a6275457c9d04e7d2384c184c952ab"
+      },
+      {
+        "path": "historical-v2/DOMAIN_Agent_Evaluation.md",
+        "sha256": "74257ebcc881e16d68687f1d736c35741680c461528f77301cb8768396fd8fb1"
+      },
+      {
+        "path": "historical-v2/DOMAIN_Continuous_AI.md",
+        "sha256": "c5c50cb58acdb5519776f1a6093e2d3a1d27c372b830d454e423f4db944ce1e6"
+      },
+      {
+        "path": "historical-v2/DOMAIN_Evaluation_Engineering.md",
+        "sha256": "11ef641e2cd5aebe29553392d249c69d9e75130fd225fd8e0a96f28755ab67fe"
+      },
+      {
+        "path": "historical-v2/DOMAIN_LLM_RAG.md",
+        "sha256": "9fb82e7105c845d284e08c28b3134d53fbedb9a6f9e1fb2d18a12740a75390d3"
+      },
+      {
+        "path": "historical-v2/DOMAIN_Multi-Agent.md",
+        "sha256": "bb2c3e0f400d84fd810566a777ba141701e9ecf3078eb3df1061f1533f889cf5"
+      },
+      {
+        "path": "historical-v2/MASTER_CANDIDATE_REGISTER.md",
+        "sha256": "4d6e74fa3a1afdc5d6a828c34a348da41d6205707db19862382ed05d793a7e77"
+      },
+      {
+        "path": "historical-v2/MATCH_MERGE_REGISTER.md",
+        "sha256": "5fb1095e6c21911d832953b43475ba1ada0f8bbc1e4f88db9a8574c8f0717ea0"
+      },
+      {
+        "path": "historical-v2/QUALITY_AND_REMEDIATION.md",
+        "sha256": "341a821ee6ccf8fc8125e6c8c973bf003a6d06989d1ce3c6e027cc7fe3331966"
+      },
+      {
+        "path": "historical-v2/README.md",
+        "sha256": "c9ebdae609914b2d05830b69490a42476e97511216938d0f612cf7bf2025ab61"
+      },
+      {
+        "path": "historical-v2/REVIEW.md",
+        "sha256": "39b2e5613fc0bad65597de9272427d4f38eacfa1a61c5f38645e1a2321f0c06c"
+      },
+      {
+        "path": "historical-v2/ROADMAP.md",
+        "sha256": "7d851087e5c81f7169a6e71f1e1b04b28920a8dfbc60bf5fb0aa8d6fd1a31b5e"
+      },
+      {
+        "path": "historical-v2/TRACEABILITY.md",
+        "sha256": "d60ebf2528dcdbf8a6858f099b4b273b6ca584c5661c158ba8db822d4ed46b9e"
+      },
+      {
+        "path": "historical-v2/TRADITIONAL_TRACK.md",
+        "sha256": "63986d649cff3063ce212897ec5ee27415928da1df487093cf46e8b91f866a83"
+      },
+      {
+        "path": "historical-v2/WEBSITE_TRACK.md",
+        "sha256": "bbba1b686bf064a5d18180d8f8fec726ad9e20a6efdcb38b3b65e706e6bd2939"
+      },
+      {
+        "path": "historical-v2/WORKFLOWS.md",
+        "sha256": "5736cdcf5702715ac7355ea16ae6074f8ac4ae4ab2fbc1f446c3f9512ad498a4"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/BACKLOG_P0.md",
+        "sha256": "c5744da90eaeb97e5472dc9466e8a256fc7e40103a49484c3dc449f3af0cee43"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/BACKLOG_P1.md",
+        "sha256": "c76231b8ecb78be6e7efe86b48a9ca64bdb63038064063664510daba13296e7c"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/BACKLOG_P2.md",
+        "sha256": "47c7f53bed31add8e6ef034b519f59eab769e7fe6c1c82229cee36a69245efa2"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/CANDIDATE_REGISTER.md",
+        "sha256": "fed90bd1ca564471f1752f84f0c9de96b89dc35d422c9b0aa1c41ffc5e194cd9"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/IMPLEMENTATION_PLAYBOOK.md",
+        "sha256": "26ec00e582a843f6fa0850460ca787fb5cf34bea869f0d35f46495173b51bbab"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/MASTER_PLAN.md",
+        "sha256": "e6ac1605914d57dfda05174d438c8098ef90e9a7307d7337c06838b0d6e3c1ab"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/QUALITY_CONTRACTS.md",
+        "sha256": "99322aeb6d853280f226e813652e5229950f5f470a826ca0c0f79952778db0d8"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/README.md",
+        "sha256": "4849ff8005f18a997ad5db387da7cda593bfec3ab7a86372eed0a19be709a868"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/historical/awesome-qa-skills-detail-page-redesign-roadmap.md",
+        "sha256": "2253c8575e75fbd3796e49432cd927baa6990547cf6ade9802cb3866b0dd2b1c"
+      },
+      {
+        "path": "historical-v2/historical-v1/qa-expansion/historical/awesome-qa-skills-master-roadmap.md",
+        "sha256": "eee6c28e1b7858d04ad860da8b6268b69537885a01277e47b9eb13d99e3ea99c"
+      },
+      {
+        "path": "quality-v3.6/COMPATIBILITY_MATRIX.md",
+        "sha256": "525c1bc9d8081ea4e15cbbcb4247e18f076a6d0fa4d0b2476ea6f6a35e0ce4c5"
+      },
+      {
+        "path": "quality-v3.6/INDEX.md",
+        "sha256": "c2836a650351404ef2b1baaa13f85cdb9e9049da562f73bed22c5d2ca2498b79"
+      },
+      {
+        "path": "quality-v3.6/QD-01_Capability_Model.md",
+        "sha256": "93121ce4eaf6b53bae498fba91ad0981baec7fa78c4d63da16c1695946461a8f"
+      },
+      {
+        "path": "quality-v3.6/QD-02_Matching_Contract.md",
+        "sha256": "b8c15f0568e0d02c5cc979f85ee01b381c371d372fb0cbaf734a7e9afc7981d1"
+      },
+      {
+        "path": "quality-v3.6/QD-03_Lifecycle.md",
+        "sha256": "9194f2affa0bc6f2a5dacd69d7743eead01198a5b7a744b273ca579a35788c48"
+      },
+      {
+        "path": "quality-v3.6/QD-04_Evidence_Contract.md",
+        "sha256": "43ef4bbca60c54b3256999906f41783e30d3e4b2a5b4234c64d3d55c77d7663c"
+      },
+      {
+        "path": "quality-v3.6/QD-05_Test_Evidence_Model.md",
+        "sha256": "d84caa1f7f2d4a451e154eec139e697f6be9972e57226db37e82d345c29be2e2"
+      },
+      {
+        "path": "quality-v3.6/QD-06_Test_Obligation.md",
+        "sha256": "fa03b06d36bc6a0589328ddacfa1ec1f9f9de66a1f0d2fbbb0b8203a2b360942"
+      },
+      {
+        "path": "quality-v3.6/QD-07_Test_Oracle.md",
+        "sha256": "3a567d3de8aed2426c6b18acc308c7daca39a5783f0c53ba62c5d4c51ae934f6"
+      },
+      {
+        "path": "quality-v3.6/QD-08_Agent_Eval.md",
+        "sha256": "895c94f4a4769077d71389bc011e20d01b0d70883dbecaee503d8d294e60a794"
+      },
+      {
+        "path": "quality-v3.6/QD-09_Trajectory.md",
+        "sha256": "fb934b3becb2ac1bd48c17c03395c11d659f9e7c0c708b0e904969aecb11d7a2"
+      },
+      {
+        "path": "quality-v3.6/QD-10_Handoff.md",
+        "sha256": "fb4cb6fc3d17a36c10b605b5e354350e87685daf1335f34b1270620e2868a1b3"
+      },
+      {
+        "path": "quality-v3.6/QD-11_Dataset.md",
+        "sha256": "c15fbdec2f4d850fe3784a3f986b483dc26b7945cc43a5c34a6e3aa2147e5590"
+      },
+      {
+        "path": "quality-v3.6/QD-12_Rubric.md",
+        "sha256": "9cd35a8e1380f1d8ab722bfa159a13787899ccec2b6485fccabed2b3a956c218"
+      },
+      {
+        "path": "quality-v3.6/QD-13_Judge.md",
+        "sha256": "f9c527e1c937ba0673207c8a3c97af530d5213a236ac47748ba9a0a0227c9d3f"
+      },
+      {
+        "path": "quality-v3.6/QD-14_Model_Compatibility.md",
+        "sha256": "e582858ed2d14b5f4ad9af02e165cad616dfbacd2d0cfa8459093bf2dbf55cad"
+      },
+      {
+        "path": "quality-v3.6/QD-15_TDD_Gate.md",
+        "sha256": "5998e2e4b2b2b1168e12ae45d146c6830d8f1f9898db5224475e4201b3474a3d"
+      },
+      {
+        "path": "quality-v3.6/QD-16_Repair_Safety.md",
+        "sha256": "c1121d41baea2b5dbd52dbdd6ea086582136e4371532ac0bf56ec2cf6acb66f8"
+      },
+      {
+        "path": "quality-v3.6/QD-17_Human_Oversight.md",
+        "sha256": "58d8aa09e5dd8b0ddb9225b8df9220d88a017378be00af190a40fa0ea5c4cd23"
+      },
+      {
+        "path": "quality-v3.6/QD-18_Benchmark.md",
+        "sha256": "eab3b34afa03c14d652c00ac0016cba9d95dfe12f314184ec33cf42cc85df771"
+      },
+      {
+        "path": "quality-v3.6/QD-19_Baseline.md",
+        "sha256": "c1f788398479d041c97b0a27bc2604d8f449f649f80f029c9b65ebc0b46c2f55"
+      },
+      {
+        "path": "quality-v3.6/QD-20_Statistics.md",
+        "sha256": "081ca887526496ae9549ccdb98291ac8f544868f3df7dc89f4bcfc1d51d343d5"
+      },
+      {
+        "path": "quality-v3.6/QD-21_Cross-model.md",
+        "sha256": "4b088ad2405fdc9d0e2caa5d5ba5d316d8fc9aa45f3a8d0ea8e1270911ef141e"
+      },
+      {
+        "path": "quality-v3.6/QD-22_Framework_Adapter.md",
+        "sha256": "c19f5e77aae934d6c724845f9451cf645a470975ffa56fc3c4a303191d0e4bc0"
+      },
+      {
+        "path": "quality-v3.6/QD-23_Dependency_Matrix.md",
+        "sha256": "8762eeaf1703ed9ad907ddd5681766dd333ae6fb5bd19af0ebfabeea5f01b744"
+      },
+      {
+        "path": "quality-v3.6/QD-24_Risk_Register.md",
+        "sha256": "3d6762b624edf6c4c67e57ed102759119e549b368b22e6bf630bd55e09fcf54a"
+      },
+      {
+        "path": "quality-v3.6/QD-25_Release_Gate.md",
+        "sha256": "983012f2bd3b362d3011f3c21127ceb63108de72a7d1da267cfd7bd9ab188ef2"
+      },
+      {
+        "path": "quality-v3.6/QD-26_Website_Contract.md",
+        "sha256": "786a398707b1efd6b6d2bbdbbae9d0c8dfc650f4527cc65673ff85359af7558d"
+      },
+      {
+        "path": "quality-v3.6/QD-27_Continuous_Quality.md",
+        "sha256": "388c89978b1fd27d63aee37820d54dbeff47a2c14775103dae7c7690feccc8c0"
+      },
+      {
+        "path": "quality-v3.6/QD-28_Production_Data.md",
+        "sha256": "93c9d51eab648df7041c2e17ba79c072c94fe05fa043960c4049e8313c138673"
+      },
+      {
+        "path": "quality-v3.6/QD-29_Cross-project.md",
+        "sha256": "ee0f0a1f5ddf49f4cc0dc20e6c074a4bf3ae2f0289acf3a5bb06d0286f705b77"
+      },
+      {
+        "path": "quality-v3.6/QD-30_Research_Governance.md",
+        "sha256": "1502a5f478ff2d8f5e73d0faddd3e26100531b39835b38464031fae59ca2e877"
+      },
+      {
+        "path": "quality-v3.6/REVIEW_V3.6.md",
+        "sha256": "06582a54c3db53567b1b8aa187e3bd3486aba07449657a7407ceda869e49abc2"
+      },
+      {
+        "path": "quality-v3.6/START_HERE_V3.6.md",
+        "sha256": "8bf2af154f5338d8f4c661ef8bff7e8c94f41e7ceaf9ac6551c63c4bed94483c"
+      },
+      {
+        "path": "tracks-v3.8/ECOSYSTEM_INTEGRATION.md",
+        "sha256": "e6164eff48b5e4ed2c39a80a8d6a7eecca98946f07f91f99436fcec9b1c59d5f"
+      },
+      {
+        "path": "tracks-v3.8/RESEARCH_REGISTER.md",
+        "sha256": "545f4895913d351f64729e7ee9eb3ad346d034f63904ed64e1600348b8c1fe58"
+      },
+      {
+        "path": "tracks-v3.8/REVIEW_V3.8.md",
+        "sha256": "1f14a0821fac75659c9bcdc5bb957e10c95072163207de6dc0c979f0eb8513dc"
+      },
+      {
+        "path": "tracks-v3.8/SEQ_IMPLEMENTATION.md",
+        "sha256": "590dd267262f210d1e2d1895a49c2b779e208ad125bec00fa30853160ae22d95"
+      },
+      {
+        "path": "tracks-v3.8/START_HERE.md",
+        "sha256": "fc89e8396c4d96377c81dbb8fb6b06981e6d035cb8cbc69517212337610c0ab1"
+      },
+      {
+        "path": "tracks-v3.8/TRACE_AND_DELIVERY.md",
+        "sha256": "af2ef84daf33859c5e0f1992609b2822987fb4fdfe412d091bae55deda732185"
+      },
+      {
+        "path": "tracks-v3.8/WEBSITE_IMPLEMENTATION.md",
+        "sha256": "5ec41c0d0f08eec9337c296dd5d5af038a09078d8c2c825a0cf4904787d567c7"
+      },
+      {
+        "path": "workflow-v3.7/BENCHMARK_FIXTURES.md",
+        "sha256": "b5e17c2d63aecade46081f73d2ae1a19cbd9a5bd3f3d2f6732798ecfd03b493f"
+      },
+      {
+        "path": "workflow-v3.7/RESEARCH_SPIKES.md",
+        "sha256": "2c39d0112e69e00f654857bb42fa6a4d2eb66224e4306ba3586dafa76feb5d78"
+      },
+      {
+        "path": "workflow-v3.7/REVIEW_V3.7.md",
+        "sha256": "98db78fca5bd9fcef317e60af8b6e58e3dd927d0fd79593c0a02825352eeb83f"
+      },
+      {
+        "path": "workflow-v3.7/START_HERE.md",
+        "sha256": "dcdb06cd0f47e236b3c6ec1fdbdd84093a40230a310677f2c9aaaad2dcfcad19"
+      },
+      {
+        "path": "workflow-v3.7/TRACE_MATRIX.md",
+        "sha256": "5fa9f70a4e44d62a3b83ce4824aaf0e3fb496dd0e0fca943720bdd640adfdd49"
+      },
+      {
+        "path": "workflow-v3.7/TRADITIONAL_WORKFLOW_REGISTER.md",
+        "sha256": "72fc8d7cfcf2c98617033b8f42b6d0a113ca9a074999a89dca18f4fcd8baaa98"
+      },
+      {
+        "path": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+        "sha256": "71072ea701ae0b12620ecd22ddd81e7c4b4623c37518423cb54d10e29c5a50df"
+      },
+      {
+        "path": "workflow-v3.7/fixtures.json",
+        "sha256": "a76207e9035c415e1a5672cb576364643e075c4213ad4aa013950ff87a615d30"
+      }
+    ],
+    "overlay_status": "NOT_APPROVED / proposals only; the package does not replace repository rules"
+  },
+  "baseline": {
+    "branch": "explore",
+    "commit": "8ba5194e1c9ea3449c067503aaf73871852a81ba",
+    "tree": "0005cf61c044225e6138b83443a0245f62512bfb",
+    "main_commit": "ef0214230fae2d93ba160ecd0b8784b941dfe95a",
+    "develop_commit": "8ba5194e1c9ea3449c067503aaf73871852a81ba",
+    "main_develop_ahead_behind": "2\t0",
+    "main_develop_changed_files": 1
+  },
+  "candidates": [
+    {
+      "id": "QA-001",
+      "slug": "ai-test-generation-strategy",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-002",
+      "slug": "test-generation-context-engineering",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-003",
+      "slug": "test-obligation-extraction",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-004",
+      "slug": "test-oracle-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-005",
+      "slug": "ai-test-scenario-generation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-006",
+      "slug": "ai-unit-test-generation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-007",
+      "slug": "ai-integration-test-generation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-008",
+      "slug": "ai-api-test-generation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-009",
+      "slug": "ai-e2e-test-generation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-010",
+      "slug": "ai-test-data-synthesis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-011",
+      "slug": "ai-exploratory-test-generation",
+      "source_priority": "P2",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-012",
+      "slug": "ai-adversarial-test-generation",
+      "source_priority": "P2",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-013",
+      "slug": "fake-test-detection",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-014",
+      "slug": "test-assertion-effectiveness-analysis",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-015",
+      "slug": "test-oracle-validation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-016",
+      "slug": "test-obligation-coverage-analysis",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-017",
+      "slug": "test-implementation-coupling-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-018",
+      "slug": "test-result-provenance-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-019",
+      "slug": "test-mock-effectiveness-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-020",
+      "slug": "test-data-representativeness-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-021",
+      "slug": "test-case-semantic-deduplication",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-022",
+      "slug": "test-boundary-coverage-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-023",
+      "slug": "test-negative-path-effectiveness",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-024",
+      "slug": "test-coverage-illusion-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-025",
+      "slug": "test-suite-redundancy-analysis",
+      "source_priority": "P2",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-026",
+      "slug": "test-evidence-integrity-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-027",
+      "slug": "ai-test-execution-planning",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-028",
+      "slug": "ai-test-failure-triage",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-029",
+      "slug": "ai-test-repair",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-030",
+      "slug": "test-repair-validation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-031",
+      "slug": "self-healing-test-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-032",
+      "slug": "ai-test-maintenance",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-033",
+      "slug": "test-execution-evidence-collection",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-034",
+      "slug": "test-environment-readiness-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-035",
+      "slug": "ai-test-generation-benchmarking",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-036",
+      "slug": "ai-test-generation-cost-analysis",
+      "source_priority": "P2",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-037",
+      "slug": "agent-task-success-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-038",
+      "slug": "agent-trajectory-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-039",
+      "slug": "agent-planning-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-040",
+      "slug": "agent-tool-selection-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-041",
+      "slug": "agent-tool-argument-validation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-042",
+      "slug": "agent-side-effect-verification",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-043",
+      "slug": "agent-context-integrity-testing",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-044",
+      "slug": "agent-goal-drift-detection",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-045",
+      "slug": "agent-instruction-adherence-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-046",
+      "slug": "agent-termination-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-047",
+      "slug": "agent-human-handoff-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-048",
+      "slug": "agent-reproducibility-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-049",
+      "slug": "agent-cost-efficiency-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-050",
+      "slug": "agent-environment-grounding-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-051",
+      "slug": "agent-delegation-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-052",
+      "slug": "multi-agent-coordination-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-053",
+      "slug": "multi-agent-handoff-validation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-054",
+      "slug": "multi-agent-conflict-detection",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-055",
+      "slug": "multi-agent-consensus-evaluation",
+      "source_priority": "P2",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-056",
+      "slug": "multi-agent-state-consistency-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-057",
+      "slug": "multi-agent-error-propagation-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-058",
+      "slug": "multi-agent-responsibility-tracing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-059",
+      "slug": "multi-agent-workflow-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-060",
+      "slug": "evaluation-strategy-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-061",
+      "slug": "evaluation-dataset-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-062",
+      "slug": "golden-dataset-construction",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-063",
+      "slug": "evaluation-rubric-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-064",
+      "slug": "evaluation-metric-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-065",
+      "slug": "evaluation-dataset-quality-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-066",
+      "slug": "evaluation-dataset-contamination-detection",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-067",
+      "slug": "evaluation-dataset-versioning",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-068",
+      "slug": "synthetic-evaluation-data-generation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-069",
+      "slug": "evaluation-edge-case-discovery",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-070",
+      "slug": "evaluation-coverage-analysis",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-071",
+      "slug": "production-trace-to-eval",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-072",
+      "slug": "llm-judge-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-073",
+      "slug": "llm-judge-calibration",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-074",
+      "slug": "llm-judge-bias-analysis",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-075",
+      "slug": "llm-judge-reliability-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-076",
+      "slug": "human-judge-agreement-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-077",
+      "slug": "multi-judge-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-078",
+      "slug": "pairwise-response-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-079",
+      "slug": "evaluation-disagreement-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-080",
+      "slug": "judge-prompt-injection-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-081",
+      "slug": "evaluation-harness-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-082",
+      "slug": "evaluation-baseline-management",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-083",
+      "slug": "evaluation-regression-analysis",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-084",
+      "slug": "evaluation-failure-taxonomy",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-085",
+      "slug": "evaluation-statistical-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-086",
+      "slug": "evaluation-result-variance-analysis",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-087",
+      "slug": "cross-model-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-088",
+      "slug": "cross-provider-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-089",
+      "slug": "evaluation-gate-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-090",
+      "slug": "evaluation-cost-optimization",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-091",
+      "slug": "evaluation-replay-validation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-092",
+      "slug": "evaluation-reproducibility-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_060_092.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-093",
+      "slug": "llm-groundedness-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-094",
+      "slug": "llm-faithfulness-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-095",
+      "slug": "llm-abstention-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-096",
+      "slug": "llm-uncertainty-calibration",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-097",
+      "slug": "llm-long-context-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-098",
+      "slug": "llm-multi-turn-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-099",
+      "slug": "llm-output-stability-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-100",
+      "slug": "llm-model-upgrade-validation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-101",
+      "slug": "rag-chunking-quality-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-102",
+      "slug": "rag-embedding-quality-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-103",
+      "slug": "rag-reranking-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-104",
+      "slug": "rag-citation-verification",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-105",
+      "slug": "rag-knowledge-freshness-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-106",
+      "slug": "rag-access-control-testing",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-107",
+      "slug": "rag-end-to-end-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-108",
+      "slug": "rag-failure-diagnosis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-109",
+      "slug": "multimodal-ai-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-110",
+      "slug": "text-to-sql-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-111",
+      "slug": "ai-coding-task-quality-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-112",
+      "slug": "ai-implementation-plan-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-113",
+      "slug": "ai-code-change-verification",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-114",
+      "slug": "agent-generated-pr-validation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-115",
+      "slug": "ai-generated-dependency-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-116",
+      "slug": "agent-scope-drift-review",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-117",
+      "slug": "ai-refactoring-verification",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-118",
+      "slug": "ai-bugfix-verification",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-119",
+      "slug": "ai-generated-ci-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-120",
+      "slug": "ai-generated-documentation-validation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-121",
+      "slug": "agent-repository-context-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-122",
+      "slug": "agent-instruction-quality-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-123",
+      "slug": "agent-task-completion-verification",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-124",
+      "slug": "agentic-sdlc-quality-assessment",
+      "source_priority": "P2",
+      "design_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-125",
+      "slug": "ai-data-leakage-testing",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-126",
+      "slug": "agent-excessive-agency-testing",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-127",
+      "slug": "agent-tool-output-trust-testing",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-128",
+      "slug": "agent-untrusted-context-testing",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-129",
+      "slug": "ai-human-oversight-validation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-130",
+      "slug": "ai-guardrail-evaluation",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-131",
+      "slug": "ai-red-team-planning",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-132",
+      "slug": "ai-risk-assessment",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-133",
+      "slug": "ai-audit-trail-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-134",
+      "slug": "ai-governance-assessment",
+      "source_priority": "P2",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-135",
+      "slug": "ai-supply-chain-risk-review",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-136",
+      "slug": "ai-provider-fallback-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-137",
+      "slug": "ai-production-monitoring-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-138",
+      "slug": "ai-quality-drift-detection",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-139",
+      "slug": "ai-production-trace-analysis",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-140",
+      "slug": "ai-production-failure-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-141",
+      "slug": "ai-online-evaluation-design",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-142",
+      "slug": "ai-shadow-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-143",
+      "slug": "ai-canary-release-validation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-144",
+      "slug": "ai-feedback-loop-design",
+      "source_priority": "P0",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-145",
+      "slug": "ai-latency-quality-tradeoff-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-146",
+      "slug": "ai-cost-quality-tradeoff-analysis",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-147",
+      "slug": "ai-model-routing-quality-evaluation",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-148",
+      "slug": "ai-service-reliability-testing",
+      "source_priority": "P1",
+      "design_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-149",
+      "slug": "ai-test-generation-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-150",
+      "slug": "ai-test-quality-audit-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-151",
+      "slug": "ai-test-repair-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-152",
+      "slug": "agent-evaluation-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-153",
+      "slug": "multi-agent-evaluation-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-154",
+      "slug": "llm-evaluation-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-155",
+      "slug": "rag-evaluation-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-156",
+      "slug": "evaluation-dataset-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-157",
+      "slug": "ai-model-upgrade-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-158",
+      "slug": "ai-coding-quality-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-159",
+      "slug": "ai-safety-evaluation-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-160",
+      "slug": "continuous-ai-evaluation-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-161",
+      "slug": "business-workflow-testing",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-162",
+      "slug": "cross-system-e2e-testing",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-163",
+      "slug": "distributed-transaction-testing",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-164",
+      "slug": "business-state-consistency-testing",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-165",
+      "slug": "data-pipeline-testing",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-166",
+      "slug": "data-reconciliation-testing",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-167",
+      "slug": "data-migration-validation",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-168",
+      "slug": "data-quality-rule-design",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-169",
+      "slug": "cdc-consistency-testing",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-170",
+      "slug": "test-evidence-traceability",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-171",
+      "slug": "quality-evidence-integrity-review",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-172",
+      "slug": "contract-drift-analysis",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-173",
+      "slug": "ai-generated-code-verification",
+      "source_priority": "P0",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-174",
+      "slug": "event-driven-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-175",
+      "slug": "message-delivery-semantics-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-176",
+      "slug": "eventual-consistency-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-177",
+      "slug": "message-schema-evolution-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-178",
+      "slug": "mobile-lifecycle-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-179",
+      "slug": "mobile-network-resilience-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-180",
+      "slug": "mobile-upgrade-migration-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-181",
+      "slug": "mobile-deeplink-security-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-182",
+      "slug": "kubernetes-release-validation",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-183",
+      "slug": "infrastructure-change-risk-analysis",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-184",
+      "slug": "configuration-drift-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-185",
+      "slug": "service-mesh-quality-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-186",
+      "slug": "agent-delegation-testing",
+      "source_priority": "P1",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-187",
+      "slug": "accessibility-regression-analysis",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-188",
+      "slug": "assistive-technology-testing",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-189",
+      "slug": "browser-compatibility-risk-analysis",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-190",
+      "slug": "quality-signal-correlation",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-191",
+      "slug": "defect-escape-pattern-analysis",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-192",
+      "slug": "quality-risk-trend-analysis",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-193",
+      "slug": "slo-quality-validation",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-194",
+      "slug": "release-observability-validation",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-195",
+      "slug": "incident-regression-prevention",
+      "source_priority": "P2",
+      "design_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-196",
+      "slug": "mobile-testing",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-197",
+      "slug": "api-contract-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-198",
+      "slug": "ai-generated-code-review",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-199",
+      "slug": "ai-generated-test-review",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-200",
+      "slug": "test-suite-health-analysis",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-201",
+      "slug": "requirement-to-test",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-202",
+      "slug": "production-incident-analysis",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-203",
+      "slug": "llm-evaluation-design",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-204",
+      "slug": "ai-agent-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-205",
+      "slug": "agent-tool-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-206",
+      "slug": "ai-assisted-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-207",
+      "slug": "ai-feature-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-208",
+      "slug": "llm-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-209",
+      "slug": "prompt-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-210",
+      "slug": "prompt-injection-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-211",
+      "slug": "pr-quality-review",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-212",
+      "slug": "tdd-quality-workflow",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-213",
+      "slug": "requirements-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-214",
+      "slug": "requirements-analysis-plus",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-215",
+      "slug": "requirement-gap-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-216",
+      "slug": "acceptance-criteria-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-217",
+      "slug": "testability-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-218",
+      "slug": "quality-risk-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-219",
+      "slug": "test-strategy",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-220",
+      "slug": "test-strategy-plus",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-221",
+      "slug": "test-strategy-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-222",
+      "slug": "test-case-writing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-223",
+      "slug": "testcase-writer-plus",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-224",
+      "slug": "test-case-reviewer",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-225",
+      "slug": "test-case-reviewer-plus",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-226",
+      "slug": "performance-testing",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-227",
+      "slug": "performance-workload-modeling",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-228",
+      "slug": "capacity-planning-analysis",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-229",
+      "slug": "performance-result-analysis",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-230",
+      "slug": "performance-bottleneck-analysis",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-231",
+      "slug": "performance-regression-analysis",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-232",
+      "slug": "performance-test-jmeter",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-233",
+      "slug": "performance-test-k6",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-234",
+      "slug": "performance-test-gatling",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-235",
+      "slug": "requirement-quality-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-236",
+      "slug": "requirement-ambiguity-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-237",
+      "slug": "requirement-consistency-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-238",
+      "slug": "requirement-conflict-detection",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-239",
+      "slug": "requirement-traceability-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-240",
+      "slug": "business-rule-extraction",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-241",
+      "slug": "business-rule-consistency-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-242",
+      "slug": "technical-design-quality-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-243",
+      "slug": "architecture-testability-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-244",
+      "slug": "api-design-quality-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-245",
+      "slug": "database-design-quality-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-246",
+      "slug": "observability-design-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-247",
+      "slug": "error-handling-design-review",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-248",
+      "slug": "test-scope-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-249",
+      "slug": "test-coverage-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-250",
+      "slug": "test-gap-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-251",
+      "slug": "risk-based-testing",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-252",
+      "slug": "edge-case-discovery",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-253",
+      "slug": "negative-scenario-discovery",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-254",
+      "slug": "test-data-requirement-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-255",
+      "slug": "change-impact-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-256",
+      "slug": "pr-test-impact-analysis",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-257",
+      "slug": "requirement-quality-workflow",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-258",
+      "slug": "test-analysis-workflow",
+      "source_priority": "P0",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-259",
+      "slug": "decision-table-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-260",
+      "slug": "state-transition-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-261",
+      "slug": "boundary-value-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-262",
+      "slug": "equivalence-partitioning",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-263",
+      "slug": "pairwise-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-264",
+      "slug": "combinatorial-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-265",
+      "slug": "model-based-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-266",
+      "slug": "property-based-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-267",
+      "slug": "metamorphic-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-268",
+      "slug": "api-schema-validation",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-269",
+      "slug": "api-negative-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-270",
+      "slug": "api-idempotency-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-271",
+      "slug": "api-pagination-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-272",
+      "slug": "api-rate-limit-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-273",
+      "slug": "api-version-compatibility-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-274",
+      "slug": "api-error-contract-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-275",
+      "slug": "ui-test-strategy",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-276",
+      "slug": "ui-test-selector-review",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-277",
+      "slug": "ui-test-wait-strategy-review",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-278",
+      "slug": "visual-regression-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-279",
+      "slug": "cross-browser-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-280",
+      "slug": "test-code-review",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-281",
+      "slug": "mutation-testing-analysis",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-282",
+      "slug": "mock-quality-review",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-283",
+      "slug": "api-testing",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-284",
+      "slug": "api-test-pytest",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-285",
+      "slug": "api-test-postman",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-286",
+      "slug": "api-test-restassure",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-287",
+      "slug": "api-test-supertest",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-288",
+      "slug": "api-test-bruno",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-289",
+      "slug": "ui-test-playwright",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-290",
+      "slug": "ui-test-cypress",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-291",
+      "slug": "ui-test-selenium",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-292",
+      "slug": "ui-test-webdriverio",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-293",
+      "slug": "ui-test-puppeteer",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-294",
+      "slug": "ui-test-testcafe",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-295",
+      "slug": "automation-quality-workflow",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-296",
+      "slug": "release-quality-workflow",
+      "source_priority": "P1",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-297",
+      "slug": "reliability-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-298",
+      "slug": "resilience-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-299",
+      "slug": "chaos-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-300",
+      "slug": "failover-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-301",
+      "slug": "recovery-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-302",
+      "slug": "retry-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-303",
+      "slug": "timeout-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-304",
+      "slug": "circuit-breaker-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-305",
+      "slug": "dependency-failure-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-306",
+      "slug": "disaster-recovery-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-307",
+      "slug": "authentication-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-308",
+      "slug": "authorization-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-309",
+      "slug": "session-security-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-310",
+      "slug": "api-security-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-311",
+      "slug": "security-requirement-review",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-312",
+      "slug": "threat-modeling",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-313",
+      "slug": "secrets-exposure-review",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-314",
+      "slug": "quality-gate-design",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-315",
+      "slug": "quality-metrics-design",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-316",
+      "slug": "quality-dashboard-design",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-317",
+      "slug": "quality-debt-analysis",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-318",
+      "slug": "quality-maturity-assessment",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-319",
+      "slug": "test-effectiveness-analysis",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-320",
+      "slug": "automation-roi-analysis",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-321",
+      "slug": "testing-bottleneck-analysis",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-322",
+      "slug": "regression-optimization",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-323",
+      "slug": "ci-test-optimization",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-324",
+      "slug": "test-runtime-optimization",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-325",
+      "slug": "test-maintenance-cost-analysis",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-326",
+      "slug": "quality-productivity-metrics",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-327",
+      "slug": "prompt-regression-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-328",
+      "slug": "rag-quality-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-329",
+      "slug": "rag-retrieval-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-330",
+      "slug": "agent-loop-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-331",
+      "slug": "agent-memory-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-332",
+      "slug": "agent-permission-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-333",
+      "slug": "agent-failure-recovery-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-334",
+      "slug": "agent-long-running-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-335",
+      "slug": "multi-agent-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-336",
+      "slug": "llm-hallucination-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-337",
+      "slug": "llm-consistency-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-338",
+      "slug": "ai-safety-testing",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-339",
+      "slug": "continuous-quality-workflow",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-340",
+      "slug": "ai-native-quality-workflow",
+      "source_priority": "P2",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    },
+    {
+      "id": "QA-341",
+      "slug": "mcp-server-testing",
+      "source_priority": "Unassigned",
+      "design_source": "EXISTING_AND_HISTORICAL_BACKLOG.md",
+      "approval": "Pending"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+id: basic-success
+title: "Data pipeline testing: full evidence from source to target"
+description: "Verifies PASS when source arrival, transforms, schema, late data, idempotency, lineage, and observability all have reproducible evidence."
+input:
+  prompt: |
+    Use the data-pipeline-testing skill for a static test review; do not execute, repair data, or approve a release:
+    - Pipeline: orders_daily v3.4, batch, source orders_raw → target dwd_orders_daily.
+    - Input snapshot: batch b-20261130-01, extraction window 2026-11-29T00:00Z to 2026-11-30T00:00Z, source row count 1,204,318, checksum recorded.
+    - Transforms: cents to yuan, UTC→Asia/Shanghai, deduplicate by order_id, aggregate by day; a control query independently computed the expected values.
+    - Schema: target field names, types, and precision match the contract; no breaking change.
+    - Late and out-of-order data: allowed lateness 2 hours, watermark and drop counters recorded, backfill script rehearsed.
+    - Idempotency: the same batch reran twice with unchanged target rows and sums; the dedup key works.
+    - Lineage and observability: field-level lineage and run ID are queryable; freshness, failure, and drop metrics and alerts are complete.
+    - All seven dimensions have evidence and no gaps.
+    Give the DPT-## verdict, evidence, gaps, and minimum fixes.
+expect:
+  must_contain:
+  - DPT-
+  - PASS
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DPT-
+      - PASS

@@ -1,0 +1,24 @@
+id: basic-success
+title: "Coverage illusion: behavioral assertions and mutation evidence"
+description: Verifies REAL when coverage matches the current version, maps to obligations, assertions discriminate, and mutation evidence supports the conclusion.
+input:
+  prompt: |
+    Use the test-coverage-illusion-analysis skill for a read-only analysis; do not run tests or mutation:
+    - Object: payment and refund module, commit 2b8d4e1, CI coverage report run-8821: 84% line, 71% branch, 62% function.
+    - Tests assert ledger amount, balance change, error codes, unchanged state after duplicate-refund rejection, and no duplicate events.
+    - Mocks are limited to the external payment gateway, which also has contract tests; mocks do not replace the ledger or state machine.
+    - Two unreachable defensive branches are excluded in the report with a stated reason, and generated code is counted separately.
+    - Mutation run: 10 mutants, 9 killed, 1 equivalent, 0 survived; high-risk refund and ledger behavior is covered.
+    - Unmapped coverage is limited to getters and log formatting, listed separately.
+    Give the TCI-## verdict, coverage scope, behavior mapping, assertion strength, unreachable and mocked paths, mutation evidence, false-green risks, and gaps.
+expect:
+  must_contain:
+  - TCI-
+  - REAL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TCI-
+      - REAL

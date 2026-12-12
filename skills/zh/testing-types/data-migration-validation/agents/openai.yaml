@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: data-migration-validation
+interface:
+  display_name: "数据迁移验证"
+  short_description: "核验迁移的源目标映射、完整性、转换、对账、回滚与切换证据"
+  default_prompt: "Use the data-migration-validation skill to validate a data migration for mapping, completeness, reconciliation, rollback, and cutover safety."
+policy:
+  allow_implicit_invocation: true

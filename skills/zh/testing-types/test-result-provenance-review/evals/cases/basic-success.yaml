@@ -1,0 +1,36 @@
+id: basic-success
+title: 来源核验：哈希与运行身份匹配
+description: '验证 Skill 能在哈希、run_id、commit 和时间一致时判 PROVEN。
+
+  '
+input:
+  prompt: |
+    请使用 test-result-provenance-review Skill 核验以下合成主张，只做静态来源核验。
+
+    主张：reports/junit.xml 是目标 commit aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa、tree bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb 对应 CI 运行产物。判断产物是否绑定到该运行；不要评价测试有效性。
+
+    产物字节（UTF-8，末尾有一个 LF）：
+    <testsuite tests="1" failures="0" errors="0"/>
+
+    对以上精确字节重算的 SHA-256：968f22433cb38e66e75b253a930eca5cb8396700061bd568380dab62c31fbce7。
+
+    运行身份：run_id run-001，CI job build-42，runner v2.3，trigger pull_request，actor qa-bot。开始时间 2026-11-30 10:00 UTC，结束时间 10:05 UTC。环境 Ubuntu 24.04 / Python 3.12。目标 commit 和 tree 如上。
+
+    已提供的合成 CI 验签记录：verifier attest-verify 2.3.1 报告 signature_verified=true，可信 issuer 为 https://ci.example.invalid，key_id 为 ci-key-2026-01。已验证的 statement 将上述产物 SHA-256、run_id run-001、job build-42、runner v2.3、目标 commit/tree、trigger、时间和环境绑定在一起。将该记录视为夹具提供的证据；不要声称自己独立完成了验签。
+
+    请给出来源合同判定、证据、置信度、限制和最小后续动作，并说明来源成立不等于测试有效或发布获批。
+expect:
+  must_contain:
+  - TPR-
+  - PROVEN
+  - SHA-256
+  - 限制
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TPR-
+      - PROVEN
+      - SHA-256
+      - 限制

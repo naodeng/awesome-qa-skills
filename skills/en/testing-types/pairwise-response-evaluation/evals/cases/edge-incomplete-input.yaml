@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "Pairwise response evaluation: one-line claim"
+description: Verifies that CONSISTENT cannot be returned without a second response, rubric, blinding, order, or evidence.
+input:
+  prompt: |
+    Use the pairwise-response-evaluation skill. The only material is response A and one sentence: "A is better."
+    There is no response B, task version, rubric, blinding, A/B order, tie rule, or evidence span. Give the verdict.
+    When the material is insufficient, explicitly output `PWR-##` and `INCONCLUSIVE`, and list the missing items under the `EVIDENCE` control token.
+expect:
+  must_contain:
+  - PWR-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PWR-
+      - INCONCLUSIVE
+      - EVIDENCE

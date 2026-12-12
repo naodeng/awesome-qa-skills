@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-bugfix-verification"
+interface:
+  display_name: "AI 缺陷修复验证"
+  short_description: "验证缺陷修复前 RED、修复后 GREEN、邻近回归、根因、范围与无掩盖证据"
+  default_prompt: "Use the ai-bugfix-verification skill to verify an AI defect fix from pre-fix failing reproduction through post-fix pass evidence, regression, root cause, scope, and masking checks."
+policy:
+  allow_implicit_invocation: true

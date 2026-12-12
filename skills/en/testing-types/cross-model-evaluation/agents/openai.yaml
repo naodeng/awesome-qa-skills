@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: cross-model-evaluation
+interface:
+  display_name: "Cross-Model Evaluation"
+  short_description: "Compare models under pinned prompts, tools, parameters, budgets, and evaluators; report quality, cost, latency, and fairness"
+  default_prompt: "Use the cross-model-evaluation skill to compare models under pinned prompts, tools, parameters, budgets, and evaluators, and to report quality, cost, latency, fairness, and incomparability."
+policy:
+  allow_implicit_invocation: true
