@@ -1024,3 +1024,14 @@ QA-064 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | 1 PASS / 1 FAIL / 1 ERROR | `d19fb39b895125edc90d4c0c0e0aa97568f647525a5006688c3f8544e4cb05c9` | `dd8b0311b98729a137f98598b72c62b9294f9e235770efda93f3d871a148805c` | `140cad27eb8eba1af6ac7ae3b2d4310fc4d7a27cd4173b6ab0af067d973e8036` | `skill-up-evaluation-metric-design-70f3cd0f2c1544019fa1294a4b5f7937` | `.skill-up-workspaces/v39-w3-lite-evaluation-metric-design-20261212-run48/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 3 PASS、2 FAIL、1 ERROR。W3-Lite 尝试覆盖为 150/262 targets、488/806 cases；ERROR 计入尝试、不计 PASS。全 PASS 保持 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，100 targets / 336 cases已有一次运行尝试，114 targets / 314 cases尚无尝试。QA-065 `evaluation-dataset-quality-review` 当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+## W3-Lite Run 49: evaluation-dataset-quality-review（2026-12-12）
+
+QA-065 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮均为每种语言 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 缺少 `CLEAN`；ZH 为 1 PASS / 2 语义 FAIL / 0 ERROR，`basic-success` 缺少 `CLEAN`，`edge-scope-boundary` 缺少 `EDQ-`。失败保留、未重跑。EN/ZH wrapper manifest 用时 149.4/99.9 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `2edfff39dd74372c702e901054561e6329f1e125`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `ff1bc170685fbeaf00a32fce351b32b761b659720b44c5ed67412063bebf1cce` | `0204b423c2d67ab0f03d037dc33b6245457154f46ed3ece05749f9cadc48f040` | `a6be6b56a8de3b44008b3bb2f9b6669ee4b091c3677416b739ca2e6653ae3077` | `skill-up-evaluation-dataset-quality-review-cfba5bb0ee4a42dc8ef28241f9654d4a` | `.skill-up-workspaces/v39-w3-lite-evaluation-dataset-quality-review-20261212-run49/en/run-manifest.json` |
+| ZH | 1 PASS / 2 FAIL / 0 ERROR | `2f9ef1c4f4c905908c847306fbdd2937c0242c4e149110de0d5785f102d92418` | `71a73bbed2441597779496f4f7ec4ec09e69df1b147f37a5f8f04437e2620fbc` | `97a5621df9a44b09e4dc63fe7cbae46eaea1a5df5d7784110e9651e66d8a9ad5` | `skill-up-evaluation-dataset-quality-review-8416a68ea46f463c835d861cf5b11906` | `.skill-up-workspaces/v39-w3-lite-evaluation-dataset-quality-review-20261212-run49/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 3 PASS、3 FAIL、0 ERROR。W3-Lite 尝试覆盖为 152/262 targets、494/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，102 targets / 342 cases已有一次运行尝试，112 targets / 308 cases尚无尝试。下一 P0 QA-070 `evaluation-coverage-analysis`，执行前核对当前包哈希与 W1 readiness。
