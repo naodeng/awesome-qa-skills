@@ -412,3 +412,7 @@ QA-064 `evaluation-metric-design` 当前 EN/ZH 包哈希与 W1 readiness 一致�
 ### W3-Lite Run 49 更新（2026-12-12）
 
 QA-065 `evaluation-dataset-quality-review` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR（`basic-success` 缺少 `CLEAN`）；ZH 为 1 PASS / 2 语义 FAIL / 0 ERROR（`basic-success` 缺少 `CLEAN`，`edge-scope-boundary` 缺少 `EDQ-`）。失败保留、未重跑。EN/ZH wrapper manifest 用时 149.4/99.9 秒。Raw report SHA、前后输入指纹核验一致；两次运行使用 commit `2edfff39dd74372c702e901054561e6329f1e125`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 152/262 targets、494/806 cases；全 PASS 为 87/262 targets、277/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，102 targets / 342 cases已有一次运行尝试，112 targets / 308 cases尚无尝试。下一 P0 QA-070 `evaluation-coverage-analysis`，执行前核对当前包哈希与 W1 readiness。
+
+### W3-Lite Run 50 更新（2026-12-12）
+
+QA-070 `evaluation-coverage-analysis` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 W3 两轮每种语言均 3 ERROR。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，两侧均 3/3 PASS、0 ERROR。EN/ZH wrapper manifest 用时 88.8/126.3 秒。Raw report SHA 与前后输入指纹核验一致；两次运行使用 commit `a7c5bf9b70f3d3d7bf075d1c7907c4ff75f535df`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 154/262 targets、500/806 cases；全 PASS 升至 89/262 targets、283/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，104 targets / 348 cases已有一次运行尝试，110 targets / 298 cases尚无尝试。下一 P0 QA-071 `production-trace-to-eval`，执行前核对当前包哈希与 W1 readiness。
