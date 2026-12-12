@@ -1123,3 +1123,14 @@ QA-077 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两
 | ZH | `edge-scope-boundary` | 1/1 PASS | `4f3495ac12dbbe0f5ac2fa31871ba72130fad0efa8851de115884a91928feafa` | `32bcc2f8e1f9859eab9f09f42b6073be4b4044112cd915cdc49b5286dff72a6f` | `9e071929bf8b7b0c0e349304006cd870e71d8001a42659e6b8a97754d1b77e75` | `skill-up-multi-judge-evaluation-632b6de90c46489fb9fd591b92e563e4` | `.skill-up-workspaces/v39-w3-lite-multi-judge-evaluation-20261212-run57/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 2 个 case 尝试，共 2 PASS、0 FAIL、0 ERROR；只代表选中的代表 case。W3-Lite 尝试覆盖为 168/262 targets、534/806 cases；抽样全 PASS 覆盖升至 95/262 targets、293/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，120 targets / 382 cases已有一次运行尝试，94 targets / 264 cases尚无尝试。下一目标 QA-078 `pairwise-response-evaluation`（P1）。
+
+## W3-Lite Run 58: evaluation-harness-design（2026-12-12）
+
+QA-078 `pairwise-response-evaluation`、QA-079 `evaluation-disagreement-analysis`、QA-080 `judge-prompt-injection-testing` 已分别有 EN/ZH 当前包哈希下的完整两轮 PASS，report SHA 与前后指纹核验一致；为避免重复运行，本轮跳过这三个已完成目标。下一未完成目标 QA-081 `evaluation-harness-design` 当前 EN/ZH 包哈希与 W1 readiness 一致；此前同包 Codex W3 两轮每种语言均 3 ERROR。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 1 PASS / 2 语义 FAIL：`basic-success` 缺少 `SOUND`，`edge-incomplete-input` 缺少 `INCONCLUSIVE`；ZH 为 2 PASS / 1 语义 FAIL：`basic-success` 缺少 `SOUND`。共 3 PASS、3 FAIL、0 ERROR；未重跑 FAIL。EN/ZH 用时 130.2/155.6 秒。Raw report SHA 重算匹配，前后输入指纹一致；两次运行使用 commit `bf5404e05358de13f34aa78d1c3002b037bf206c`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL / 0 ERROR | `a41b23ebe7410bcd09df0ef89bec086d1ea96aba0eb961b34a22e330dcbac14c` | `29bcc7d0a73dcf4ad9567b34fb696ce3c7d020a46b9a66aab287cd3cfae1070f` | `b801417e0263625ff91ba7211956231b2a936472552ce898043f12aec322aba1` | `skill-up-evaluation-harness-design-4044c4ff64b041d88ebd66b9c5783921` | `.skill-up-workspaces/v39-w3-lite-evaluation-harness-design-20261212-run58/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `84257fbf0e321599bf2ae3d1d6f2f4c50493ea147db695cea53c42b37e442169` | `6264d5dbff1eb38519ad835712689eba66101bbce74f578a6b6b8d360f0572d6` | `f041c26611780191679f38548753cc4f7c3ff62d2b4c88755d8df8dd87d6fb0d` | `skill-up-evaluation-harness-design-97cb08439b1a4f7fbc1826afafa90b3e` | `.skill-up-workspaces/v39-w3-lite-evaluation-harness-design-20261212-run58/zh/run-manifest.json` |
+
+本轮新增 2 个目标 / 6 个 case 尝试，共 3 PASS、3 FAIL、0 ERROR。W3-Lite 尝试覆盖为 170/262 targets、540/806 cases；抽样全 PASS 保持 95/262 targets、293/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，122 targets / 388 cases已有一次运行尝试，92 targets / 258 cases尚无尝试。下一 P0 QA-082 `evaluation-baseline-management`。
