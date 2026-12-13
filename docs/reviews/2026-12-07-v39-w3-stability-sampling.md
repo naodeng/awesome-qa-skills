@@ -1609,3 +1609,16 @@ QA-024 `test-coverage-illusion-analysis` 的 EN/ZH 三个队列 case 此前均�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 6dab4c40b99a1cda290027bc3287138b5ef21ef397f38cf9eabcef3b0d5c050d | 06c929f5c66533681c8ab6b8156dee7b98c9b5010f504def67ff49bb58d6089a | bb25501f40a3b3448a6bae7f4b347e2375b34613c258f6cba86839b585c69631 | skill-up-test-coverage-illusion-analysis-b0adaaf29ef64af7b22323cd4d25018d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run99-QA-024-test-coverage-illusion-analysis/en/run-manifest.json` |
 | ZH | 3/3 PASS | e20d831e990dc34f7b8fc7873c8bfcc69a4105c1ba132a5abd2574f43d619d11 | 4ca4bbc3728277822fd33e868b5fea928189fdb9b45958ec83898d02fa70ba68 | e069e0ffdb26f101d47f4007744c69eee0168e7fe7c3189c2bf970512c6b3341 | skill-up-test-coverage-illusion-analysis-78301de739c44faba194efefb44bbc4b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run99-QA-024-test-coverage-illusion-analysis/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 100 更新（2026-12-13）
+
+QA-034 `test-environment-readiness-review` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 3/3 PASS，用时 183.2 秒；ZH 为 2 PASS / 1 语义 FAIL，用时 256.5 秒，`basic-success` 输出缺少必需词 `READY`。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `2ea1d071`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 86/196 case attempts（70 PASS、16 FAIL），剩余 110 个队列 case；18/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 695/806 个 PASS/FAIL 结果；228/262 个语言目标至少有一个有效结果，34 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | da30c05fe337e10099a1e6eaa1d6cc3696bedb967b3cf2b4b36b364a612f4e19 | 94a64a320617714c5bb846dc79d79423967a11f6fefb932724472f5602628c19 | f0191a70c392d5899c9d751a32f3ec1453083c3b5e444869902205e5648ca331 | skill-up-test-environment-readiness-review-659373b84f4e45ad817365aa9b19393a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run100-QA-034-test-environment-readiness-review/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | 3219233b13dab4992f245551543e9875cd3b56be54aac3144b5d639db06e490a | 5aeda73105fa5e8132ef582929654e35ae277ac798db1bcc717c23d6db425bc4 | e42f054d3fe86f32e597404f6c3535696fbe8c66156dc22c84e025701e28cca2 | skill-up-test-environment-readiness-review-80b6aa78d0cb4b5485e3c557f499198f | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run100-QA-034-test-environment-readiness-review/zh/run-manifest.json` |
