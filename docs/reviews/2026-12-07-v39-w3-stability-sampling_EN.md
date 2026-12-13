@@ -1422,3 +1422,13 @@ The EN basic-success case for QA-061 evaluation-dataset-design previously return
 | EN | basic-success semantic FAIL | 55e0341b62813187dec9d00d642da80d097dc76bc8438a53ba561f36a6be434b | 17151ab16376590980152ecc06eed82646c0cfee71169c798c34650b3e825a05 | a0f09321b7f5bbbd1f9233be655499c1cb3cecc07dc4706f942b79839d4b81a7 | skill-up-evaluation-dataset-design-d5f184ca2b54460584c9fbac7810b3e4 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run84-QA-061-evaluation-dataset-design/en/run-manifest.json |
 
 ERROR recovery progress is 2/196 cases (1 PASS, 1 FAIL), with 194 ERROR-only cases remaining. The current-W1-package, case-level audit now has PASS/FAIL results for 612/806 cases; 201/262 language targets have at least one effective result, while 61 have none.
+
+### W3-Lite ERROR Recovery Run 85 Update (Dec 13, 2026)
+
+The ZH edge-scope-boundary case for QA-064 evaluation-metric-design previously returned ERROR. This recovery ran only that case and passed in 106.8 seconds. EN had no ERROR-only case to rerun. The run used skill-up 0.15.0, Codex CLI 0.171.0, gpt-6-luna at max reasoning effort, and parallelism 2; the rollout confirms the model and effort. The ZH package hash matches W1 readiness. Before/after input fingerprints both equal 6cdd27809da08e1345fc1e51a31669607adff8d60412ed9b6ea025c788bedfa8. The raw report SHA-256 is 6de654902f4c475e91357854deefa50b9f612c36aa175c858f25d52cbf3d055b and was recomputed successfully. The original ERROR is preserved; no effective case was rerun. The run used commit f79b82d88d0eda5ab3b062c96676b75b3339f553 with dirty_path_count=1 (the pre-existing .gitignore change).
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| ZH | edge-scope-boundary PASS (recovery) | d19fb39b895125edc90d4c0c0e0aa97568f647525a5006688c3f8544e4cb05c9 | 6cdd27809da08e1345fc1e51a31669607adff8d60412ed9b6ea025c788bedfa8 | 6de654902f4c475e91357854deefa50b9f612c36aa175c858f25d52cbf3d055b | skill-up-evaluation-metric-design-163336d90d2f4db995064fdd102b3820 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run85-QA-064-evaluation-metric-design/zh/run-manifest.json |
+
+Recovery progress is 3/196 cases (2 PASS, 1 FAIL), with 193 ERROR-only cases remaining. The current-W1-package, case-level audit has PASS/FAIL results for 613/806 cases; 201/262 language targets have at least one effective result, while 61 have none.

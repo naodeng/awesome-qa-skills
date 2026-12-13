@@ -560,3 +560,9 @@ QA-059 multi-agent-workflow-evaluation 的 ZH 仅有 edge-scope-boundary 曾为 
 QA-061 evaluation-dataset-design 的 EN basic-success 曾为 ERROR；本次只恢复该 case，结果为语义 FAIL，用时 225.8 秒，失败证据为输出未包含 REPRESENTATIVE。ZH 没有 ERROR-only case，无需重跑。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2；rollout 已核实模型和强度。EN 当前包哈希与 W1 readiness 一致，前后输入指纹均为 17151ab16376590980152ecc06eed82646c0cfee71169c798c34650b3e825a05，raw report SHA-256 为 a0f09321b7f5bbbd1f9233be655499c1cb3cecc07dc4706f942b79839d4b81a7，重算匹配。原 ERROR 保留；新语义 FAIL 不重跑。
 
 ERROR 恢复进度为 2/196 cases（1 PASS、1 FAIL），剩余 194 个 ERROR-only case。按当前 W1 包哈希逐 case 汇总，现有 612/806 个 case 已获得 PASS/FAIL 结果；201/262 个语言目标至少有一个有效结果，61 个目标仍无有效结果。
+
+### W3-Lite ERROR 恢复 Run 85 更新（2026-12-13）
+
+QA-064 evaluation-metric-design 的 ZH edge-scope-boundary 曾为 ERROR；本次只恢复该 case，结果 PASS，用时 106.8 秒。EN 没有 ERROR-only case，无需重跑。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2；rollout 已核实模型和强度。ZH 当前包哈希与 W1 readiness 一致，前后输入指纹均为 6cdd27809da08e1345fc1e51a31669607adff8d60412ed9b6ea025c788bedfa8，raw report SHA-256 为 6de654902f4c475e91357854deefa50b9f612c36aa175c858f25d52cbf3d055b，重算匹配。原 ERROR 保留，不重跑已有效 case。运行 commit 为 f79b82d88d0eda5ab3b062c96676b75b3339f553，dirty_path_count=1（既有 .gitignore 改动）。
+
+恢复进度为 3/196 cases（2 PASS、1 FAIL），剩余 193 个 ERROR-only case。当前 W1 包哈希 case 级审计为 613/806 个 PASS/FAIL 结果；201/262 个语言目标至少有一个有效结果，61 个目标仍无有效结果。
