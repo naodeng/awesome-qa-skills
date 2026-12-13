@@ -1443,3 +1443,13 @@ The ZH basic-success and edge-scope-boundary cases for QA-071 production-trace-t
 | ZH | basic-success + edge-scope-boundary PASS (recovery) | e5355484a9cd2db5c6d6125bb7c464519f9425e801c39fb33af3e5f31ad878b4 | b9960f3988270e4f83c3113be19e8c7448bb5a4fb0458aee2ec292ac74e5f044 | 01772d1128e78fad1eae87581dbee76d969688da33a580d3274e03dd24c51d8c | skill-up-production-trace-to-eval-27352889ce044f0bad1b5519ff17b8e0 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run86-QA-071-production-trace-to-eval/zh/run-manifest.json |
 
 Recovery-queue progress is 5/196 cases (4 PASS, 1 FAIL), with 191 ERROR-only cases remaining. The current-W1-package, case-level audit has PASS/FAIL results for 615/806 cases; 201/262 language targets have at least one effective result, while 61 have none. The out-of-queue EN duplicate FAIL is excluded from these totals.
+
+### W3-Lite ERROR Recovery Run 87 Update (Dec 13, 2026)
+
+All three ZH cases for QA-106 rag-access-control-testing previously returned ERROR. This recovery ran only those cases; all passed in 154.6 seconds. EN had no ERROR-only case to rerun. The run used skill-up 0.15.0, Codex CLI 0.171.0, gpt-6-luna at max reasoning effort, and parallelism 2; all three rollouts confirm the model and effort. The ZH package hash matches W1 readiness. Before/after input fingerprints both equal f2bda964df218d3eb1d1db9036a2cba3ea828346ad5c407260aaf6889b05f990. The raw report SHA-256 is 10f1efd9d88ab7d44ebb30c3a4b32072b6fec7a19a068bf53731c4b09ef57838 and was recomputed successfully. The original ERROR manifests are retained. The run used commit 1e9817947e0233bfa87ed7724657fca567753af7 with dirty_path_count=1 (the pre-existing .gitignore change).
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| ZH | basic-success + edge-incomplete-input + edge-scope-boundary PASS (recovery) | 1863b7f069eb953ca6e64504be97c173884287ccfca83c893769eb0639384ebb | f2bda964df218d3eb1d1db9036a2cba3ea828346ad5c407260aaf6889b05f990 | 10f1efd9d88ab7d44ebb30c3a4b32072b6fec7a19a068bf53731c4b09ef57838 | skill-up-rag-access-control-testing-e1650630112e4f07a489a4f4254e6357 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run87-QA-106-rag-access-control-testing/zh/run-manifest.json |
+
+Recovery-queue progress is 8/196 cases (7 PASS, 1 FAIL), with 188 ERROR-only cases remaining. The current-W1-package, case-level audit has PASS/FAIL results for 618/806 cases; 202/262 language targets have at least one effective result, while 60 have none.

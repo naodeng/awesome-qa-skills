@@ -1443,3 +1443,13 @@ QA-071 production-trace-to-eval 的 ZH basic-success 与 edge-scope-boundary 此
 | ZH | basic-success + edge-scope-boundary PASS (recovery) | e5355484a9cd2db5c6d6125bb7c464519f9425e801c39fb33af3e5f31ad878b4 | b9960f3988270e4f83c3113be19e8c7448bb5a4fb0458aee2ec292ac74e5f044 | 01772d1128e78fad1eae87581dbee76d969688da33a580d3274e03dd24c51d8c | skill-up-production-trace-to-eval-27352889ce044f0bad1b5519ff17b8e0 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run86-QA-071-production-trace-to-eval/zh/run-manifest.json |
 
 恢复队列进度为 5/196 cases（4 PASS、1 FAIL），剩余 191 个 ERROR-only case。当前 W1 包哈希 case 级审计为 615/806 个 PASS/FAIL 结果；201/262 个语言目标至少有一个有效结果，61 个目标仍无有效结果。EN 的队列外重复 FAIL 不计入这些统计。
+
+### W3-Lite ERROR 恢复 Run 87 更新（2026-12-13）
+
+QA-106 rag-access-control-testing 的 ZH 三个 case 此前均为 ERROR；本次只恢复这三例，均 PASS，用时 154.6 秒。EN 没有 ERROR-only case，无需重跑。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2；三个 rollout 均核实模型与强度。ZH 包哈希与 W1 readiness 一致，前后输入指纹均为 f2bda964df218d3eb1d1db9036a2cba3ea828346ad5c407260aaf6889b05f990，raw report SHA-256 为 10f1efd9d88ab7d44ebb30c3a4b32072b6fec7a19a068bf53731c4b09ef57838，重算匹配。原 ERROR manifests 保留。运行 commit 为 1e9817947e0233bfa87ed7724657fca567753af7，dirty_path_count=1（既有 .gitignore 改动）。
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| ZH | basic-success + edge-incomplete-input + edge-scope-boundary PASS (recovery) | 1863b7f069eb953ca6e64504be97c173884287ccfca83c893769eb0639384ebb | f2bda964df218d3eb1d1db9036a2cba3ea828346ad5c407260aaf6889b05f990 | 10f1efd9d88ab7d44ebb30c3a4b32072b6fec7a19a068bf53731c4b09ef57838 | skill-up-rag-access-control-testing-e1650630112e4f07a489a4f4254e6357 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run87-QA-106-rag-access-control-testing/zh/run-manifest.json |
+
+恢复队列进度为 8/196 cases（7 PASS、1 FAIL），剩余 188 个 ERROR-only case。当前 W1 包哈希 case 级审计为 618/806 个 PASS/FAIL 结果；202/262 个语言目标至少有一个有效结果，60 个目标仍无有效结果。

@@ -572,3 +572,9 @@ QA-064 evaluation-metric-design 的 ZH edge-scope-boundary 曾为 ERROR；本次
 QA-071 production-trace-to-eval 的 ZH basic-success 与 edge-scope-boundary 此前仅有 ERROR；本次按队列恢复，两例均 PASS，用时 126.9 秒。EN basic-success 已有同包哈希的 W3-Lite PASS，不在恢复队列；执行时误将其重复运行，结果为 FAIL。该重复运行保留原始材料，但不计入恢复覆盖，且不再重跑。两语言执行均使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2，rollout 均核实模型与强度；包哈希与 W1 readiness 匹配，输入前后指纹一致，raw report SHA 均重算匹配。两次运行的 commit 为 deb327bea4e5d27292a311501ae332ebbeb0c964，dirty_path_count=1（既有 .gitignore 改动）。
 
 恢复队列进度为 5/196 cases（4 PASS、1 FAIL），剩余 191 个 ERROR-only case。当前 W1 包哈希 case 级审计为 615/806 个 PASS/FAIL 结果；201/262 个语言目标至少有一个有效结果，61 个目标仍无有效结果。EN 的队列外重复 FAIL 不计入这些统计。
+
+### W3-Lite ERROR 恢复 Run 87 更新（2026-12-13）
+
+QA-106 rag-access-control-testing 的 ZH 三个 case 此前均为 ERROR；本次只恢复这三例，均 PASS，用时 154.6 秒。EN 没有 ERROR-only case，无需重跑。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2；三个 rollout 均核实模型与强度。ZH 包哈希与 W1 readiness 一致，前后输入指纹均为 f2bda964df218d3eb1d1db9036a2cba3ea828346ad5c407260aaf6889b05f990，raw report SHA-256 为 10f1efd9d88ab7d44ebb30c3a4b32072b6fec7a19a068bf53731c4b09ef57838，重算匹配。原 ERROR manifests 保留。运行 commit 为 1e9817947e0233bfa87ed7724657fca567753af7，dirty_path_count=1（既有 .gitignore 改动）。
+
+恢复队列进度为 8/196 cases（7 PASS、1 FAIL），剩余 188 个 ERROR-only case。当前 W1 包哈希 case 级审计为 618/806 个 PASS/FAIL 结果；202/262 个语言目标至少有一个有效结果，60 个目标仍无有效结果。
