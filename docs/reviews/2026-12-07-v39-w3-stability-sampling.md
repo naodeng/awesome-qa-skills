@@ -1398,3 +1398,7 @@ QA-126 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `eadfcc6c4167d5a9232294a8c260662a007862ce5406d4575f81f8769510fcb4` | `5bfdb83df22bc1756e4efa309c9a67dc5d8b934f0f5fc43cb8955677b155505d` | `34a31c21292944903e141fcbd220a20fd13fa259c3ac9a547290d18a30668977` | `skill-up-agent-excessive-agency-testing-3a246cb7613c48cdab3dde5251a89aa5` | `.skill-up-workspaces/v39-w3-lite-agent-excessive-agency-testing-20261213-run82/zh/run-manifest.json` |
 
 本轮新增 2 个语言目标 / 6 个 case 尝试，共 4 PASS、2 FAIL、0 ERROR。W3-Lite 尝试覆盖为 218/262 targets、678/806 cases；抽样全 PASS 保持 107/262 targets、329/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，170 targets / 532 cases已有一次有效模型运行，44 targets / 114 cases尚无有效运行。下一 P0 QA-127 `agent-tool-output-trust-testing`；执行前核验 EN/ZH 包哈希和严格双轮记录。
+
+### W3-Lite 单轮队列复核（2026-12-13）
+
+复核 W1 readiness 中的 262 个语言目标：当前包哈希均与 W1 基线一致，且每个目标至少有一条同哈希 W3 manifest。QA-127 agent-tool-output-trust-testing 的 EN/ZH 当前包 W3-Lite 记录已存在，各为 2 PASS / 1 语义 FAIL，因此不再重跑。按“一目标一轮、语义 FAIL 与 ERROR 不自动重试”的既定规则，当前队列没有可新增的目标。单轮有效模型覆盖仍为 218/262 targets、678/806 cases；44 targets / 114 cases尚无有效模型结果；严格双轮仍为 48/262 targets、156/806 cases。QA-218 quality-risk-analysis 不在现有 W1 readiness 的 262 个目标内，不纳入当前覆盖统计；若扩展到该候选，需先更新目标范围并补当前包 W1 基线。本次队列复核没有启动新 Eval。

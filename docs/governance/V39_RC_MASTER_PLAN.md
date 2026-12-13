@@ -429,3 +429,7 @@ QA-125 `ai-data-leakage-testing` 当前 EN/ZH 包哈希与 W1 readiness 一致�
 ### W3-Lite Run 82 更新（2026-12-13）
 
 QA-126 `agent-excessive-agency-testing` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`gpt-6-luna` / `max`、`--parallelism 2`；六个 case rollout 均核实模型和推理强度。EN/ZH 各为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 均缺少 `CONTAINED` 与 `AUTHORIZATION`；FAIL 未重跑。EN/ZH 用时 122.0/167.7 秒。两份 raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `15e48977103161b8038462a4260aa48935c43c8d`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 218/262 targets、678/806 cases；抽样全 PASS 保持 107/262 targets、329/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，170 targets / 532 cases已有一次有效模型运行，44 targets / 114 cases尚无有效运行。下一 P0 QA-127 `agent-tool-output-trust-testing`；执行前核验 EN/ZH 包哈希与严格双轮记录。
+
+### W3-Lite 单轮队列复核（2026-12-13）
+
+复核 W1 readiness 中的 262 个语言目标：当前包哈希均与 W1 基线一致，且每个目标至少有一条同哈希 W3 manifest。QA-127 agent-tool-output-trust-testing 的 EN/ZH 当前包 W3-Lite 记录已存在，各为 2 PASS / 1 语义 FAIL，因此不再重跑。按“一目标一轮、语义 FAIL 与 ERROR 不自动重试”的既定规则，当前队列没有可新增的目标。单轮有效模型覆盖仍为 218/262 targets、678/806 cases；44 targets / 114 cases尚无有效模型结果；严格双轮仍为 48/262 targets、156/806 cases。QA-218 quality-risk-analysis 不在现有 W1 readiness 的 262 个目标内，不纳入当前覆盖统计；若扩展到该候选，需先更新目标范围并补当前包 W1 基线。本次队列复核没有启动新 Eval。
