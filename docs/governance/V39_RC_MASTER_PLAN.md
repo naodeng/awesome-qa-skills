@@ -409,3 +409,7 @@ QA-113 `ai-code-change-verification` 当前 EN/ZH 包哈希与 W1 readiness 一�
 ### W3-Lite Run 77 更新（2026-12-13）
 
 QA-114 `agent-generated-pr-validation` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`gpt-6-luna` / `max`、`--parallelism 2`；六个 case rollout 均核实模型和推理强度。EN/ZH 各为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 均未包含要求的 `VALID`；FAIL 未重跑。EN/ZH 用时 238.1/150.8 秒。两份 raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `ce161836484a3c5e438bfc90b11a90efe7ce29ec`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 208/262 targets、648/806 cases；抽样全 PASS 保持 103/262 targets、317/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，160 targets / 502 cases已有一次有效模型运行，54 targets / 144 cases尚无有效运行。下一 P0 QA-116 `agent-scope-drift-review`；开跑前核验 EN/ZH 包哈希与严格双轮记录。
+
+### W3-Lite Run 78 更新（2026-12-13）
+
+QA-116 `agent-scope-drift-review` 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮双语完整 3-case Eval 各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`gpt-6-luna` / `max`、`--parallelism 2`；各 case rollout 均核实模型与推理强度。EN/ZH 均为 3/3 PASS、0 ERROR。EN/ZH 用时 153.4/157.5 秒。raw report SHA 重算匹配、前后输入指纹一致；两次运行使用 commit `431508a12c1753ab61393b2a1e5a8c27232857cb`，`dirty_path_count=1`（既有 `.gitignore` 改动）。W3-Lite 尝试覆盖为 210/262 targets、654/806 cases；抽样全 PASS 升至 105/262 targets、323/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，162 targets / 508 cases已有一次有效模型运行，52 targets / 138 cases尚无有效运行。下一 P0 QA-118 `ai-bugfix-verification`；执行前核验 EN/ZH 包哈希与严格双轮记录。
