@@ -1464,3 +1464,18 @@ QA-005 ai-test-scenario-generation 的 EN/ZH 三例此前均无有效模型结�
 | ZH | 2 PASS / 1 FAIL | 9e169379a65a25bffea2122365138126d4e4cfab2088e2767edaf1d518d10eff | 7d11907bb07bb5d91bd5e86f69f5c7f73c39c3895291d97d47b59d9d887c9909 | 76228a58b97cf1f42e98bac91245dfc4b1d139941681d3cea1cbf533265a97ff | skill-up-ai-test-scenario-generation-7e4220d768814644872c73a02789756a | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run88-QA-005-ai-test-scenario-generation/zh/run-manifest.json |
 
 恢复队列进度为 14/196 cases（12 PASS、2 FAIL），剩余 182 个 ERROR-only case。当前 W1 包哈希 case 级审计为 624/806 个 PASS/FAIL 结果；204/262 个语言目标至少有一个有效结果，58 个目标仍无有效结果。
+
+### W3-Lite ERROR 恢复 Run 89 更新（2026-12-13）
+
+QA-006 `ai-unit-test-generation` 的 EN/ZH 三个队列 case 此前均为 ERROR-only，本轮各尝试一次。EN 因之前一次执行在 `edge-incomplete-input` 输出后被中断，另两例在新子目录完成：`edge-scope-boundary` PASS，`basic-success` 语义 FAIL（缺少 `ACCEPTED`），用时 350.7 秒；中断前 `edge-incomplete-input` 的 skill-up 实时结果为 PASS，但该次没有最终 `report.json`，manifest 保持 RUNNING，因此保留原始输出、不重试，并排除在 manifest-backed 审计之外。ZH 为 2 PASS / 1 语义 FAIL（`basic-success` 缺少 `ACCEPTED`），用时 222.9 秒。两份完整报告的前后输入指纹一致、raw report SHA 重算匹配，包哈希符合 W1 readiness；完整与中断 rollout 均核实为 `gpt-6-luna` / `max`。完整运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `8baff3e207e0923e2f209354afd8bbecbecaefa4`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 20/196 case attempts（16 PASS、4 FAIL），剩余 176 个队列 case；7/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 629/806 个 PASS/FAIL 结果；206/262 个语言目标至少有一个有效结果，56 个仍没有。上述单例中断 PASS 作为一次已消费的恢复尝试记录，但不计入 629 个有效结果。
+
+
+证据索引（目录均为本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest / evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | basic-success FAIL；edge-scope-boundary PASS | bbe2505974d3aae7792ab1d0549fcc00177da57a399f8d07d140a0d9959fc5c4 | 46f118b5cbd2fad0b10994bf5d7b99b009ff28e71df2c55a916c5aeef30ff364 | fe310833ed950a2ab4a38afde1cf89f94b2155d9cec04d2cd9ab934b4dee5ced | skill-up-ai-unit-test-generation-1246f410bf5f40feb07a8032692d4d2b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run89-QA-006-ai-unit-test-generation/en-resume/run-manifest.json` |
+| EN partial | edge-incomplete-input PASS from skill-up output; not manifest-backed | bbe2505974d3aae7792ab1d0549fcc00177da57a399f8d07d140a0d9959fc5c4 | 48769dbbfda75d2e76a6fd340135811b217b5e083e7590a39dd937013579a893 | no report.json; `last-message.txt` SHA-256 `a8d1da5faa31b9d8830f47fe7ad33764da10618aa1241814119ca6708cdcc783`; rollout SHA-256 `ee8f47d487cb570856e3cc74b88ef7ef76bbf9a522904c9e5db79c987564371b` | skill-up-ai-unit-test-generation-b5c3c4aa39b64863beede0aa88145a5a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run89-QA-006-ai-unit-test-generation/en/run-manifest.json`; case output under `en/iteration-1/edge-incomplete-input/with_skill/outputs/agent/run/` |
+| ZH | basic-success FAIL；edge-incomplete-input + edge-scope-boundary PASS | caec3f3d21df0d277fee31efaab2181a16d29732a30c975167f1ee3f7e0e398c | fd453aa9c8a014b950bc8f938079d521e53efbcb6fea8bdc73a0d0cdc0d82c6f | cf90e653e7d4f389cb91b0752f9e58274565164f102e994d88592f8d94e3a9e7 | skill-up-ai-unit-test-generation-827d64b64b8a401b86054f2be05d8230 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run89-QA-006-ai-unit-test-generation/zh/run-manifest.json` |

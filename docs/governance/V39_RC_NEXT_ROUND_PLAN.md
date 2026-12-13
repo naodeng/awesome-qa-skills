@@ -584,3 +584,9 @@ QA-106 rag-access-control-testing 的 ZH 三个 case 此前均为 ERROR；本次
 QA-005 ai-test-scenario-generation 的 EN/ZH 三例此前均无有效模型结果；本次各恢复一次。EN 3/3 PASS，用时 205.8 秒；ZH 为 2 PASS / 1 语义 FAIL，用时 880.9 秒，basic-success 因缺少 ASG scenario ID 未通过。语义 FAIL 不重跑。六个 rollout 均核实使用 gpt-6-luna / max；双语包哈希与 W1 readiness 一致，前后指纹相同，raw report SHA 重算匹配。两次运行 commit 均为 edaa7ebf23540d54192b71618a6c8a81d542ad28，dirty_path_count=1（既有 .gitignore 改动）；原 ERROR manifests 保留。
 
 恢复队列进度为 14/196 cases（12 PASS、2 FAIL），剩余 182 个 ERROR-only case。当前 W1 包哈希 case 级审计为 624/806 个 PASS/FAIL 结果；204/262 个语言目标至少有一个有效结果，58 个目标仍无有效结果。
+
+### W3-Lite ERROR 恢复 Run 89 更新（2026-12-13）
+
+QA-006 `ai-unit-test-generation` 的 EN/ZH 三个队列 case 此前均为 ERROR-only，本轮各尝试一次。EN 因之前一次执行在 `edge-incomplete-input` 输出后被中断，另两例在新子目录完成：`edge-scope-boundary` PASS，`basic-success` 语义 FAIL（缺少 `ACCEPTED`），用时 350.7 秒；中断前 `edge-incomplete-input` 的 skill-up 实时结果为 PASS，但该次没有最终 `report.json`，manifest 保持 RUNNING，因此保留原始输出、不重试，并排除在 manifest-backed 审计之外。ZH 为 2 PASS / 1 语义 FAIL（`basic-success` 缺少 `ACCEPTED`），用时 222.9 秒。两份完整报告的前后输入指纹一致、raw report SHA 重算匹配，包哈希符合 W1 readiness；完整与中断 rollout 均核实为 `gpt-6-luna` / `max`。完整运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `8baff3e207e0923e2f209354afd8bbecbecaefa4`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 20/196 case attempts（16 PASS、4 FAIL），剩余 176 个队列 case；7/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 629/806 个 PASS/FAIL 结果；206/262 个语言目标至少有一个有效结果，56 个仍没有。上述单例中断 PASS 作为一次已消费的恢复尝试记录，但不计入 629 个有效结果。
