@@ -1648,3 +1648,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 1a6d98036ed0a6ff7241d51c7329bd3eb0296f8c0433891ef46962b01eb035d6 | 37da40498fb6e1489b363467c294c1c31f05ab54bf4f2399f06f9b18df006958 | 936e00783687f93ed4279d218578e617f7b8da1889ef117bb130c5d28dfb24cd | skill-up-agent-tool-selection-evaluation-de7ba1e67d19407fa4df5adf628d7ff2 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run102-QA-040-agent-tool-selection-evaluation/en/run-manifest.json` |
 | ZH | 3/3 PASS | 58805088d05c90177b1d721b28d48db63233a3907fd92f7dca099f9b1314ee22 | 0ae4a1b2d04ce71ab0ddc259720a4408d4fc88a5b62a1dd5c5c231efa56f0dea | 3447c944936ee77338f46b50317b18facc89bc9bc321c56642ccb38d16a43595 | skill-up-agent-tool-selection-evaluation-b8e4b2c8177d48079f221118bd2c4501 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run102-QA-040-agent-tool-selection-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 103 Update (Dec 13, 2026)
+
+All three queued cases for QA-041 `agent-tool-argument-validation` previously had only ERROR outcomes; each language was recovered once. EN returned 2 PASS / 1 semantic FAIL in 135.4 seconds because `basic-success` omitted the required `VALID` token. ZH returned 3/3 PASS in 152.4 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `7bc76292`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). The semantic FAIL is not rerun.
+
+Recovery-queue progress is 104/196 case attempts (87 PASS, 17 FAIL), with 92 queued cases remaining; 21/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 713/806 cases; 236/262 language targets have at least one effective result, while 26 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 4581d475fb178acda2b396756409eced61975afed3b886133201ae78afd30586 | c65658ce3678d23b6514f76c7c26edaca0c201904ecc47ff8c95eb22ddc19474 | 98caa96fa69f416778205243689df2d5b6dcdfcbca66223e9f08b47450a95fe6 | skill-up-agent-tool-argument-validation-93a01c3983c9408ab2386eda959d6054 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/en/run-manifest.json` |
+| ZH | 3/3 PASS | caaf1b066986e40e4776b2bb7016dba2139106907aac01b646160c712a68f3fe | 5b004c5c9b76bf52f6edddcf6f22d702c09092b6b6fe741ec52dc19b594cb883 | cd4c87327ea0dec2f53e4b07669e04f731b561ce8dbfaf17b5fef8aa0e2f687c | skill-up-agent-tool-argument-validation-508e6319706a42ffb4e1c84869417ffb | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/zh/run-manifest.json` |

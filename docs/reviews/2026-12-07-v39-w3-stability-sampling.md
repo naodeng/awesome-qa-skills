@@ -1648,3 +1648,16 @@ QA-040 `agent-tool-selection-evaluation` 的 EN/ZH 三个队列 case 此前均�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 1a6d98036ed0a6ff7241d51c7329bd3eb0296f8c0433891ef46962b01eb035d6 | 37da40498fb6e1489b363467c294c1c31f05ab54bf4f2399f06f9b18df006958 | 936e00783687f93ed4279d218578e617f7b8da1889ef117bb130c5d28dfb24cd | skill-up-agent-tool-selection-evaluation-de7ba1e67d19407fa4df5adf628d7ff2 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run102-QA-040-agent-tool-selection-evaluation/en/run-manifest.json` |
 | ZH | 3/3 PASS | 58805088d05c90177b1d721b28d48db63233a3907fd92f7dca099f9b1314ee22 | 0ae4a1b2d04ce71ab0ddc259720a4408d4fc88a5b62a1dd5c5c231efa56f0dea | 3447c944936ee77338f46b50317b18facc89bc9bc321c56642ccb38d16a43595 | skill-up-agent-tool-selection-evaluation-b8e4b2c8177d48079f221118bd2c4501 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run102-QA-040-agent-tool-selection-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 103 更新（2026-12-13）
+
+QA-041 `agent-tool-argument-validation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL，用时 135.4 秒，`basic-success` 输出缺少必需词 `VALID`；ZH 为 3/3 PASS，用时 152.4 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `7bc76292`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 104/196 case attempts（87 PASS、17 FAIL），剩余 92 个队列 case；21/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 713/806 个 PASS/FAIL 结果；236/262 个语言目标至少有一个有效结果，26 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 4581d475fb178acda2b396756409eced61975afed3b886133201ae78afd30586 | c65658ce3678d23b6514f76c7c26edaca0c201904ecc47ff8c95eb22ddc19474 | 98caa96fa69f416778205243689df2d5b6dcdfcbca66223e9f08b47450a95fe6 | skill-up-agent-tool-argument-validation-93a01c3983c9408ab2386eda959d6054 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/en/run-manifest.json` |
+| ZH | 3/3 PASS | caaf1b066986e40e4776b2bb7016dba2139106907aac01b646160c712a68f3fe | 5b004c5c9b76bf52f6edddcf6f22d702c09092b6b6fe741ec52dc19b594cb883 | cd4c87327ea0dec2f53e4b07669e04f731b561ce8dbfaf17b5fef8aa0e2f687c | skill-up-agent-tool-argument-validation-508e6319706a42ffb4e1c84869417ffb | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/zh/run-manifest.json` |
