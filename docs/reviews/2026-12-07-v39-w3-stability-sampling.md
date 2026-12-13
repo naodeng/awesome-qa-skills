@@ -1332,3 +1332,14 @@ QA-113 当前 EN/ZH 包哈希与 W1 readiness 一致。完整 3-case Eval 按语
 | ZH | 2 PASS / 1 FAIL / 0 ERROR | `44e33eb5c0f35fc7b2c07bb02185b97c8b3541977d614aaae785271199956664` | `db03cd262e6552a4ee80db58775eda944db9b78784857543292e05556e5c97e8` | `e0378be02cacd1bf902d396e3bb55796afbccc7538907cecbde7e4b44872bef7` | `skill-up-ai-code-change-verification-3dd0ec48acc349e78f60dcfb5b287659` | `.skill-up-workspaces/v39-w3-lite-ai-code-change-verification-20261213-run76/zh/run-manifest.json` |
 
 本轮新增 2 个语言目标 / 6 个有效模型 case 尝试，共 4 PASS、2 FAIL、0 ERROR；抽样全 PASS 覆盖不变。W3-Lite 尝试覆盖为 206/262 targets、648/806 cases；抽样全 PASS 为 103/262 targets、317/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，158 targets / 496 cases已有一次有效模型运行，56 targets / 150 cases尚无有效运行。下一 P0 QA-114 `agent-generated-pr-validation`；执行前检查其 EN/ZH 包哈希和严格双轮记录。
+
+## W3-Lite Run 77: agent-generated-pr-validation（2026-12-13）
+
+QA-114 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`gpt-6-luna` / 推理强度 `max`、`--parallelism 2`；六个 case rollout 均确认模型与强度。EN/ZH 各为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 均未包含 `VALID`；两边 FAIL 未重跑。ZH Codex 启动曾输出系统 skills 目录安装告警，但三个 case 均完成并通过/失败评判，manifest 无 ERROR。EN/ZH 用时 238.1/150.8 秒。两份 raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `ce161836484a3c5e438bfc90b11a90efe7ce29ec`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `2b4228c2128c77f412031b6a0aeb89f13bd79ba6c2fc1e4a052c74e7c7a0414f` | `77dd41b16ceab2ad11586bbec483e9530c0d9f87394e205ae0ffdd597d857eca` | `97ea4609dc5dcd9b5125c0e553ec75a89e3aa6cc83a34ee36304c2022b14eb82` | `skill-up-agent-generated-pr-validation-82ee6677062443f3a230a329ab36e5b7` | `.skill-up-workspaces/v39-w3-lite-agent-generated-pr-validation-20261213-run77/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `d0550e3d90cc2e77a9948291bf2efab9fc39d138b4d15bcde4d28d6f863b74da` | `54943bfd0837109b9357fc83522c678bb005d58485dcd54dab8db66ce32ceecb` | `6658ebb0925ad7b8569169ec167d8535b59336dac9e1920bea3ae74dcc8795a1` | `skill-up-agent-generated-pr-validation-ea08be2a50e947fd846bd3b61999a65b` | `.skill-up-workspaces/v39-w3-lite-agent-generated-pr-validation-20261213-run77/zh/run-manifest.json` |
+
+本轮新增 2 个语言目标 / 6 个 case 尝试，共 4 PASS、2 FAIL、0 ERROR。W3-Lite 尝试覆盖为 208/262 targets、648/806 cases；抽样全 PASS 保持 103/262 targets、317/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，160 targets / 502 cases已有一次有效模型运行，54 targets / 144 cases尚无有效运行。下一 P0 QA-116 `agent-scope-drift-review`；执行前核验 EN/ZH 包哈希和严格双轮记录。
