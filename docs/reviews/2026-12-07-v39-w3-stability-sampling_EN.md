@@ -1412,3 +1412,13 @@ Only the ZH edge-scope-boundary case for QA-059 multi-agent-workflow-evaluation 
 | ZH | edge-scope-boundary PASS (recovery) | c6121329285e042a0cd517b8cb7848bf8118db93e1b1f04597a1f2db6ad38e94 | 8c348817234da78da2e84d29edf143bcd59b50a2abef6393dec4e65f94774617 | 9489addf379cdf894fbc87556e7e1dea67736a2a7221b4203597f96bd58fa1ad | skill-up-multi-agent-workflow-evaluation-81a97c41040d4349bd5f3072a36a2b9f | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run83-QA-059-multi-agent-workflow-evaluation/zh/run-manifest.json |
 
 A case-level audit of W3 manifests at current W1 package hashes found 610/806 cases with PASS/FAIL results before recovery and 196 ERROR-only cases across 69 language targets. This recovery resolved one; 611/806 cases now have an effective model result, with 195 ERROR-only cases remaining. This case-level audit does not match the previously recorded 44 targets / 114 cases; subsequent progress will use the package-hash and case-ID deduplicated audit.
+
+### W3-Lite ERROR Recovery Run 84 Update (Dec 13, 2026)
+
+The EN basic-success case for QA-061 evaluation-dataset-design previously returned ERROR. This recovery ran only that case and returned a semantic FAIL in 225.8 seconds because the output omitted REPRESENTATIVE. ZH had no ERROR-only case and was not rerun. The run used skill-up 0.15.0, Codex CLI 0.171.0, gpt-6-luna at max reasoning effort, and parallelism 2; the rollout confirms the model and effort. The EN package hash matches W1 readiness. Before/after input fingerprints both equal 17151ab16376590980152ecc06eed82646c0cfee71169c798c34650b3e825a05. The raw report SHA-256 is a0f09321b7f5bbbd1f9233be655499c1cb3cecc07dc4706f942b79839d4b81a7 and was recomputed successfully. The original ERROR remains preserved; the semantic FAIL is not rerun. The run used commit 661c48455e0ceebcbb908d38a7b259a5622ab30f with dirty_path_count=1 (the pre-existing .gitignore change).
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | basic-success semantic FAIL | 55e0341b62813187dec9d00d642da80d097dc76bc8438a53ba561f36a6be434b | 17151ab16376590980152ecc06eed82646c0cfee71169c798c34650b3e825a05 | a0f09321b7f5bbbd1f9233be655499c1cb3cecc07dc4706f942b79839d4b81a7 | skill-up-evaluation-dataset-design-d5f184ca2b54460584c9fbac7810b3e4 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run84-QA-061-evaluation-dataset-design/en/run-manifest.json |
+
+ERROR recovery progress is 2/196 cases (1 PASS, 1 FAIL), with 194 ERROR-only cases remaining. The current-W1-package, case-level audit now has PASS/FAIL results for 612/806 cases; 201/262 language targets have at least one effective result, while 61 have none.

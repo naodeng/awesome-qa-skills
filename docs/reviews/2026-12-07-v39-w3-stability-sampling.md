@@ -1412,3 +1412,13 @@ QA-059 multi-agent-workflow-evaluation 的 ZH 仅有 edge-scope-boundary 曾为 
 | ZH | edge-scope-boundary PASS (recovery) | c6121329285e042a0cd517b8cb7848bf8118db93e1b1f04597a1f2db6ad38e94 | 8c348817234da78da2e84d29edf143bcd59b50a2abef6393dec4e65f94774617 | 9489addf379cdf894fbc87556e7e1dea67736a2a7221b4203597f96bd58fa1ad | skill-up-multi-agent-workflow-evaluation-81a97c41040d4349bd5f3072a36a2b9f | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run83-QA-059-multi-agent-workflow-evaluation/zh/run-manifest.json |
 
 按当前 W1 包哈希逐 case 汇总 W3 manifests，恢复前有 610/806 个 case 获得 PASS/FAIL 结果，196 个 case 仅有 ERROR，涉及 69 个语言目标；本次恢复 1 个，现有 611/806 个有效模型结果，剩余 195 个 ERROR-only case。此 case 级核对与此前记录的 44 targets / 114 cases 不一致；后续进度以该哈希与 case ID 去重审计为准。
+
+### W3-Lite ERROR 恢复 Run 84 更新（2026-12-13）
+
+QA-061 evaluation-dataset-design 的 EN basic-success 曾为 ERROR；本次只恢复该 case，结果为语义 FAIL，用时 225.8 秒，失败证据为输出未包含 REPRESENTATIVE。ZH 没有 ERROR-only case，无需重跑。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2；rollout 已核实模型和强度。EN 当前包哈希与 W1 readiness 一致，前后输入指纹均为 17151ab16376590980152ecc06eed82646c0cfee71169c798c34650b3e825a05，raw report SHA-256 为 a0f09321b7f5bbbd1f9233be655499c1cb3cecc07dc4706f942b79839d4b81a7，重算匹配。原 ERROR 保留；新语义 FAIL 不重跑。运行 commit 为 661c48455e0ceebcbb908d38a7b259a5622ab30f，dirty_path_count=1（既有 .gitignore 改动）。
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | basic-success semantic FAIL | 55e0341b62813187dec9d00d642da80d097dc76bc8438a53ba561f36a6be434b | 17151ab16376590980152ecc06eed82646c0cfee71169c798c34650b3e825a05 | a0f09321b7f5bbbd1f9233be655499c1cb3cecc07dc4706f942b79839d4b81a7 | skill-up-evaluation-dataset-design-d5f184ca2b54460584c9fbac7810b3e4 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run84-QA-061-evaluation-dataset-design/en/run-manifest.json |
+
+ERROR 恢复进度为 2/196 cases（1 PASS、1 FAIL），剩余 194 个 ERROR-only case。按当前 W1 包哈希逐 case 汇总，现有 612/806 个 case 已获得 PASS/FAIL 结果；201/262 个语言目标至少有一个有效结果，61 个目标仍无有效结果。
