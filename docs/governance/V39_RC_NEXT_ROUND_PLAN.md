@@ -638,3 +638,9 @@ QA-021 `test-case-semantic-deduplication` 的 EN/ZH 三个队列 case 此前均�
 QA-022 `test-boundary-coverage-review` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR，EN/ZH 用时 189.0/216.2 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `526cd5a8`，`dirty_path_count=1`（既有 `.gitignore` 改动）。本轮没有语义 FAIL。
 
 恢复队列进度为 68/196 case attempts（55 PASS、13 FAIL），剩余 128 个队列 case；15/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 677/806 个 PASS/FAIL 结果；222/262 个语言目标至少有一个有效结果，40 个仍没有。
+
+### W3-Lite ERROR 恢复 Run 98 更新（2026-12-13）
+
+QA-023 `test-negative-path-effectiveness` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL，用时 120.3 秒，`basic-success` 的输出缺少必需词 `EFFECTIVE`；ZH 为 3/3 PASS，用时 238.9 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `77155efb`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 74/196 case attempts（60 PASS、14 FAIL），剩余 122 个队列 case；16/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 683/806 个 PASS/FAIL 结果；224/262 个语言目标至少有一个有效结果，38 个仍没有。

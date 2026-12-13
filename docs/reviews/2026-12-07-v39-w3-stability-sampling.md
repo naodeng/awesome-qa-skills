@@ -1583,3 +1583,16 @@ QA-022 `test-boundary-coverage-review` 的 EN/ZH 三个队列 case 此前均只�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 83a1faded97d9501813fd06892ce19dd999679e746b3fba5ef8387d6be3e21a1 | 853b827b2937305da99169d9734ba65d634cc0b5b821d33d615288a715ab0a42 | 8bbab8977354c01c703f9c9b9070214a869002e3ad006f9aeb1e35bc146b098e | skill-up-test-boundary-coverage-review-ef04faa1bd4f458784990faf1d4410a7 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run97-QA-022-test-boundary-coverage-review/en/run-manifest.json` |
 | ZH | 3/3 PASS | 2313a581ca1e0941a638c2bec1588aaaba8627ac057c2fe94ca4b09b39db7dba | 127817b5fefd0ccd7e6038f2ec539d5fac77054fa4213ce93a20fb44c4078427 | 63f2479a324a340eb9a252e71d7920b8eea69c9805849601923f648773d90e4c | skill-up-test-boundary-coverage-review-d90f529c19a549d283d0ed89c1294e88 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run97-QA-022-test-boundary-coverage-review/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 98 更新（2026-12-13）
+
+QA-023 `test-negative-path-effectiveness` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL，用时 120.3 秒，`basic-success` 的输出缺少必需词 `EFFECTIVE`；ZH 为 3/3 PASS，用时 238.9 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `77155efb`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 74/196 case attempts（60 PASS、14 FAIL），剩余 122 个队列 case；16/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 683/806 个 PASS/FAIL 结果；224/262 个语言目标至少有一个有效结果，38 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 72d96ad9b0b8179927ab5b83f9a7ca490c523430ba50d9869b6fd67d4e12bbe4 | 376dbe57deb811ce942ed159acd67efb28145474e006bfafae63895916205f15 | 6f1d9e2e12b04e98542cb28ef6925c46df097a0b67330d861d55e0983014b8f2 | skill-up-test-negative-path-effectiveness-3313365a1f984f84982fb68473f8a780 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/en/run-manifest.json` |
+| ZH | 3/3 PASS | dde50be57654845f4b7dcffe40127794f7c62a00748f219a3e1e0213e3d42b36 | 6d1fb82e3ca78f9c4bddebbac8013937e337b28401e46184001395034d751e4c | 6453f3ceafbe6c5423b95f21ffcc84c3f07905bf1de7e7b44630a1520d8a8db8 | skill-up-test-negative-path-effectiveness-931ca1a03bf540b58c19eab1bf273a05 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/zh/run-manifest.json` |

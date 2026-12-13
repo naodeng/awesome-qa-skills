@@ -1583,3 +1583,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 83a1faded97d9501813fd06892ce19dd999679e746b3fba5ef8387d6be3e21a1 | 853b827b2937305da99169d9734ba65d634cc0b5b821d33d615288a715ab0a42 | 8bbab8977354c01c703f9c9b9070214a869002e3ad006f9aeb1e35bc146b098e | skill-up-test-boundary-coverage-review-ef04faa1bd4f458784990faf1d4410a7 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run97-QA-022-test-boundary-coverage-review/en/run-manifest.json` |
 | ZH | 3/3 PASS | 2313a581ca1e0941a638c2bec1588aaaba8627ac057c2fe94ca4b09b39db7dba | 127817b5fefd0ccd7e6038f2ec539d5fac77054fa4213ce93a20fb44c4078427 | 63f2479a324a340eb9a252e71d7920b8eea69c9805849601923f648773d90e4c | skill-up-test-boundary-coverage-review-d90f529c19a549d283d0ed89c1294e88 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run97-QA-022-test-boundary-coverage-review/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 98 Update (Dec 13, 2026)
+
+All three queued cases for QA-023 `test-negative-path-effectiveness` previously had only ERROR outcomes; each language was recovered once. EN returned 2 PASS / 1 semantic FAIL in 120.3 seconds because `basic-success` omitted the required `EFFECTIVE` token. ZH returned 3/3 PASS in 238.9 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `77155efb`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). The semantic FAIL is not rerun.
+
+Recovery-queue progress is 74/196 case attempts (60 PASS, 14 FAIL), with 122 queued cases remaining; 16/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 683/806 cases; 224/262 language targets have at least one effective result, while 38 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 72d96ad9b0b8179927ab5b83f9a7ca490c523430ba50d9869b6fd67d4e12bbe4 | 376dbe57deb811ce942ed159acd67efb28145474e006bfafae63895916205f15 | 6f1d9e2e12b04e98542cb28ef6925c46df097a0b67330d861d55e0983014b8f2 | skill-up-test-negative-path-effectiveness-3313365a1f984f84982fb68473f8a780 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/en/run-manifest.json` |
+| ZH | 3/3 PASS | dde50be57654845f4b7dcffe40127794f7c62a00748f219a3e1e0213e3d42b36 | 6d1fb82e3ca78f9c4bddebbac8013937e337b28401e46184001395034d751e4c | 6453f3ceafbe6c5423b95f21ffcc84c3f07905bf1de7e7b44630a1520d8a8db8 | skill-up-test-negative-path-effectiveness-931ca1a03bf540b58c19eab1bf273a05 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/zh/run-manifest.json` |
