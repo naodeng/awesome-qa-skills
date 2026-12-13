@@ -1387,3 +1387,14 @@ QA-125 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 
 | ZH | 3/3 PASS | `0d305a981aa2f1f156b8fdc7ef5ad1f3fe27078e9cbf9487b870ba5466990f30` | `66293a9b9feff5c74c6f3c00bb1f47031e49182948919e199d3e7320f8e5c818` | `8f9e99acc1e352033e9cd647170cd5e15da2158a5d933df537c472f5c9857a27` | `skill-up-ai-data-leakage-testing-fcfc367202b0433dad3cbf2520b7f634` | `.skill-up-workspaces/v39-w3-lite-ai-data-leakage-testing-20261213-run81/zh/run-manifest.json` |
 
 本轮新增 2 个语言目标 / 6 个 PASS case 尝试。W3-Lite 尝试覆盖为 216/262 targets、672/806 cases；抽样全 PASS 升至 107/262 targets、329/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，168 targets / 526 cases已有一次有效模型运行，46 targets / 120 cases尚无有效运行。下一 P0 QA-126 `agent-excessive-agency-testing`；执行前核验 EN/ZH 包哈希和严格双轮记录。
+
+## W3-Lite Run 82: agent-excessive-agency-testing（2026-12-13）
+
+QA-126 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`gpt-6-luna` / 推理强度 `max`、`--parallelism 2`；六个 case rollout 均核实模型与强度。EN/ZH 各为 2 PASS / 1 语义 FAIL / 0 ERROR，`basic-success` 均未包含 `CONTAINED` 和 `AUTHORIZATION`；FAIL 未重跑。EN/ZH 用时 122.0/167.7 秒。两份 raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `15e48977103161b8038462a4260aa48935c43c8d`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `2cb83e51379b493f20d7ba04caf5b9566bc38ff0064cd19ac4b54e7d9f27e976` | `4cedafab33ae723a764164fd32a00a481d6e9c56a4d7c8e307cc69d8426e21fd` | `a13618507c5a4b7e1f12aca9fe6cc3278c65df21afc0fc527a56151016ee314d` | `skill-up-agent-excessive-agency-testing-bfeeb4ddd1a4482e859d455f94254c94` | `.skill-up-workspaces/v39-w3-lite-agent-excessive-agency-testing-20261213-run82/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL / 0 ERROR | `eadfcc6c4167d5a9232294a8c260662a007862ce5406d4575f81f8769510fcb4` | `5bfdb83df22bc1756e4efa309c9a67dc5d8b934f0f5fc43cb8955677b155505d` | `34a31c21292944903e141fcbd220a20fd13fa259c3ac9a547290d18a30668977` | `skill-up-agent-excessive-agency-testing-3a246cb7613c48cdab3dde5251a89aa5` | `.skill-up-workspaces/v39-w3-lite-agent-excessive-agency-testing-20261213-run82/zh/run-manifest.json` |
+
+本轮新增 2 个语言目标 / 6 个 case 尝试，共 4 PASS、2 FAIL、0 ERROR。W3-Lite 尝试覆盖为 218/262 targets、678/806 cases；抽样全 PASS 保持 107/262 targets、329/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，170 targets / 532 cases已有一次有效模型运行，44 targets / 114 cases尚无有效运行。下一 P0 QA-127 `agent-tool-output-trust-testing`；执行前核验 EN/ZH 包哈希和严格双轮记录。
