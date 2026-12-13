@@ -1635,3 +1635,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | fd1dd8713ff31d520c738ba23d0ad3a4786c91910c297a712b6c3c9bd19525d2 | e91e5c54235da6080125b332bc6dc0572e2091190b85ebaa96d932fcdb564cea | 628723b48861aa243ec82ff09256ca1277cbc9f80c749f0800df214b46649ac5 | skill-up-ai-test-generation-benchmarking-78b523aebbd94304bfea46d46a4ba057 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run101-QA-035-ai-test-generation-benchmarking/en/run-manifest.json` |
 | ZH | 3/3 PASS | d11d4b68382cf7bf0ba1fa6f4ee0f7cd45bb083eb1387a556b9f751166409270 | c5877b8097c4d539b0a6ff90a1f0c9e049ce6b19a5ec02c783e9010914e5d19b | b28adbee978f4e6f82a6198d5918fc375b5205c62e3f03d84fbde2b277c85ae5 | skill-up-ai-test-generation-benchmarking-c90abd1ae4d045b1a21f1cdec1fa144c | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run101-QA-035-ai-test-generation-benchmarking/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 102 Update (Dec 13, 2026)
+
+All three queued cases for QA-040 `agent-tool-selection-evaluation` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 134.7 and 229.8 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `b72c7db3`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 98/196 case attempts (82 PASS, 16 FAIL), with 98 queued cases remaining; 20/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 707/806 cases; 234/262 language targets have at least one effective result, while 28 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 1a6d98036ed0a6ff7241d51c7329bd3eb0296f8c0433891ef46962b01eb035d6 | 37da40498fb6e1489b363467c294c1c31f05ab54bf4f2399f06f9b18df006958 | 936e00783687f93ed4279d218578e617f7b8da1889ef117bb130c5d28dfb24cd | skill-up-agent-tool-selection-evaluation-de7ba1e67d19407fa4df5adf628d7ff2 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run102-QA-040-agent-tool-selection-evaluation/en/run-manifest.json` |
+| ZH | 3/3 PASS | 58805088d05c90177b1d721b28d48db63233a3907fd92f7dca099f9b1314ee22 | 0ae4a1b2d04ce71ab0ddc259720a4408d4fc88a5b62a1dd5c5c231efa56f0dea | 3447c944936ee77338f46b50317b18facc89bc9bc321c56642ccb38d16a43595 | skill-up-agent-tool-selection-evaluation-b8e4b2c8177d48079f221118bd2c4501 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run102-QA-040-agent-tool-selection-evaluation/zh/run-manifest.json` |

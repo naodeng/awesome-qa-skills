@@ -662,3 +662,9 @@ Recovery-queue progress is 86/196 case attempts (70 PASS, 16 FAIL), with 110 que
 All three queued cases for QA-035 `ai-test-generation-benchmarking` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 215.1 and 249.0 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `2fb20e83`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
 
 Recovery-queue progress is 92/196 case attempts (76 PASS, 16 FAIL), with 104 queued cases remaining; 19/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 701/806 cases; 230/262 language targets have at least one effective result, while 32 have none.
+
+### W3-Lite ERROR Recovery Run 102 Update (Dec 13, 2026)
+
+All three queued cases for QA-040 `agent-tool-selection-evaluation` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 134.7 and 229.8 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `b72c7db3`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 98/196 case attempts (82 PASS, 16 FAIL), with 98 queued cases remaining; 20/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 707/806 cases; 234/262 language targets have at least one effective result, while 28 have none.
