@@ -1622,3 +1622,16 @@ QA-034 `test-environment-readiness-review` 的 EN/ZH 三个队列 case 此前均
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | da30c05fe337e10099a1e6eaa1d6cc3696bedb967b3cf2b4b36b364a612f4e19 | 94a64a320617714c5bb846dc79d79423967a11f6fefb932724472f5602628c19 | f0191a70c392d5899c9d751a32f3ec1453083c3b5e444869902205e5648ca331 | skill-up-test-environment-readiness-review-659373b84f4e45ad817365aa9b19393a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run100-QA-034-test-environment-readiness-review/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | 3219233b13dab4992f245551543e9875cd3b56be54aac3144b5d639db06e490a | 5aeda73105fa5e8132ef582929654e35ae277ac798db1bcc717c23d6db425bc4 | e42f054d3fe86f32e597404f6c3535696fbe8c66156dc22c84e025701e28cca2 | skill-up-test-environment-readiness-review-80b6aa78d0cb4b5485e3c557f499198f | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run100-QA-034-test-environment-readiness-review/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 101 更新（2026-12-13）
+
+QA-035 `ai-test-generation-benchmarking` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 215.1/249.0 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `2fb20e83`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 92/196 case attempts（76 PASS、16 FAIL），剩余 104 个队列 case；19/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 701/806 个 PASS/FAIL 结果；230/262 个语言目标至少有一个有效结果，32 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | fd1dd8713ff31d520c738ba23d0ad3a4786c91910c297a712b6c3c9bd19525d2 | e91e5c54235da6080125b332bc6dc0572e2091190b85ebaa96d932fcdb564cea | 628723b48861aa243ec82ff09256ca1277cbc9f80c749f0800df214b46649ac5 | skill-up-ai-test-generation-benchmarking-78b523aebbd94304bfea46d46a4ba057 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run101-QA-035-ai-test-generation-benchmarking/en/run-manifest.json` |
+| ZH | 3/3 PASS | d11d4b68382cf7bf0ba1fa6f4ee0f7cd45bb083eb1387a556b9f751166409270 | c5877b8097c4d539b0a6ff90a1f0c9e049ce6b19a5ec02c783e9010914e5d19b | b28adbee978f4e6f82a6198d5918fc375b5205c62e3f03d84fbde2b277c85ae5 | skill-up-ai-test-generation-benchmarking-c90abd1ae4d045b1a21f1cdec1fa144c | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run101-QA-035-ai-test-generation-benchmarking/zh/run-manifest.json` |
