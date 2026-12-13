@@ -1531,3 +1531,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 91c3b6389ad45f25c77a35a09d7b862f5ef571781f51c6219b95234395d6173c | 7a9e8da9c6a614fc84399bdf3395bb1e3c0801a67f633b5ec4c24ff5ae0434f8 | 6799c37a2e6c0cfd41fbe27e8f47a62a30f01cff211135395429c4350f1dfcb7 | skill-up-ai-test-data-synthesis-968f1f5141974963825e6e69a4fba4d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run93-QA-010-ai-test-data-synthesis/en/run-manifest.json` |
 | ZH | 3/3 PASS | 4e5742da1a17c0499e7562c05bbcc7155c731eaa94ebc22e2dd3de87aa53f9f4 | eea1938eba143ff2519a5049e9ce36e5284adad476edee006e28e0397e493e69 | e77fef59bbdf107248ed216335334bf5f40400da0b3ee62c4b3ec2e8cfc118ab | skill-up-ai-test-data-synthesis-af6f8a38c08244d08a6f022ed3eaa4b4 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run93-QA-010-ai-test-data-synthesis/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 94 Update (Dec 13, 2026)
+
+All three queued cases for QA-019 `test-mock-effectiveness-analysis` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 2 PASS / 1 semantic FAIL, with `basic-success` failing in each language. EN/ZH took 101.3/128.7 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and commit `53e087f4`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). Semantic FAILs are not rerun.
+
+Recovery-queue progress is 50/196 case attempts (40 PASS, 10 FAIL), with 146 queued cases remaining; 12/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 659/806 cases; 216/262 language targets have at least one effective result, while 46 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | b038f830ef0e32648fd05750e5e5472669ca9dcc2e06d6b694970be0c0311f95 | 34dad16b3084b3a1f2f30d243600529af21b5ed128a0defe7a96a20964d560fc | 7fa0432742d718e66615ce9bcb92d3a5aada2c525f36b32819150478f40ab79a | skill-up-test-mock-effectiveness-analysis-0c023d1befcc4097bf557f06b22e6cf2 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run94-QA-019-test-mock-effectiveness-analysis/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | 9519a928767d8673aa26227e01cc43554ad4fd62ff68c459ee822ebe7bfb179d | c1589f50eee3e29ea4e333b80d705980521f2fb07efb058341a5fe866e9c4b4e | ed713ed7b168a7a3a76bab84aa365e0e9d3823a961253576fe08536d95d4c830 | skill-up-test-mock-effectiveness-analysis-60212971c2fa469985848f745a10bc8f | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run94-QA-019-test-mock-effectiveness-analysis/zh/run-manifest.json` |
