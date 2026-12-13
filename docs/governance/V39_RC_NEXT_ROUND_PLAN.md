@@ -578,3 +578,9 @@ QA-071 production-trace-to-eval 的 ZH basic-success 与 edge-scope-boundary 此
 QA-106 rag-access-control-testing 的 ZH 三个 case 此前均为 ERROR；本次只恢复这三例，均 PASS，用时 154.6 秒。EN 没有 ERROR-only case，无需重跑。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2；三个 rollout 均核实模型与强度。ZH 包哈希与 W1 readiness 一致，前后输入指纹均为 f2bda964df218d3eb1d1db9036a2cba3ea828346ad5c407260aaf6889b05f990，raw report SHA-256 为 10f1efd9d88ab7d44ebb30c3a4b32072b6fec7a19a068bf53731c4b09ef57838，重算匹配。原 ERROR manifests 保留。运行 commit 为 1e9817947e0233bfa87ed7724657fca567753af7，dirty_path_count=1（既有 .gitignore 改动）。
 
 恢复队列进度为 8/196 cases（7 PASS、1 FAIL），剩余 188 个 ERROR-only case。当前 W1 包哈希 case 级审计为 618/806 个 PASS/FAIL 结果；202/262 个语言目标至少有一个有效结果，60 个目标仍无有效结果。
+
+### W3-Lite ERROR 恢复 Run 88 更新（2026-12-13）
+
+QA-005 ai-test-scenario-generation 的 EN/ZH 三例此前均无有效模型结果；本次各恢复一次。EN 3/3 PASS，用时 205.8 秒；ZH 为 2 PASS / 1 语义 FAIL，用时 880.9 秒，basic-success 因缺少 ASG scenario ID 未通过。语义 FAIL 不重跑。六个 rollout 均核实使用 gpt-6-luna / max；双语包哈希与 W1 readiness 一致，前后指纹相同，raw report SHA 重算匹配。两次运行 commit 均为 edaa7ebf23540d54192b71618a6c8a81d542ad28，dirty_path_count=1（既有 .gitignore 改动）；原 ERROR manifests 保留。
+
+恢复队列进度为 14/196 cases（12 PASS、2 FAIL），剩余 182 个 ERROR-only case。当前 W1 包哈希 case 级审计为 624/806 个 PASS/FAIL 结果；204/262 个语言目标至少有一个有效结果，58 个目标仍无有效结果。

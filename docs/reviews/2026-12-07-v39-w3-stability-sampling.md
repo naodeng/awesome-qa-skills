@@ -1453,3 +1453,14 @@ QA-106 rag-access-control-testing 的 ZH 三个 case 此前均为 ERROR；本次
 | ZH | basic-success + edge-incomplete-input + edge-scope-boundary PASS (recovery) | 1863b7f069eb953ca6e64504be97c173884287ccfca83c893769eb0639384ebb | f2bda964df218d3eb1d1db9036a2cba3ea828346ad5c407260aaf6889b05f990 | 10f1efd9d88ab7d44ebb30c3a4b32072b6fec7a19a068bf53731c4b09ef57838 | skill-up-rag-access-control-testing-e1650630112e4f07a489a4f4254e6357 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run87-QA-106-rag-access-control-testing/zh/run-manifest.json |
 
 恢复队列进度为 8/196 cases（7 PASS、1 FAIL），剩余 188 个 ERROR-only case。当前 W1 包哈希 case 级审计为 618/806 个 PASS/FAIL 结果；202/262 个语言目标至少有一个有效结果，60 个目标仍无有效结果。
+
+### W3-Lite ERROR 恢复 Run 88 更新（2026-12-13）
+
+QA-005 ai-test-scenario-generation 的 EN/ZH 三例此前均无有效模型结果；本次各恢复一次。EN 3/3 PASS，用时 205.8 秒；ZH 为 2 PASS / 1 语义 FAIL，用时 880.9 秒，basic-success 因缺少 ASG scenario ID 未通过。语义 FAIL 不重跑。六个 rollout 均核实使用 gpt-6-luna / max；双语包哈希与 W1 readiness 一致，前后指纹相同，raw report SHA 重算匹配。两次运行 commit 均为 edaa7ebf23540d54192b71618a6c8a81d542ad28，dirty_path_count=1（既有 .gitignore 改动）；原 ERROR manifests 保留。
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 1b691a51d94c463b0e781821468f025b6b852b4ae756c7a6ba1e33d0fee9691e | 7c12a664dccf816b39844a43da31fe78dfc28f3f3dad50657fcf1904362d9835 | 56bd7d46490bcf0ab802db69846f2c42a3093a6ce4fb04a2d5336e2199632330 | skill-up-ai-test-scenario-generation-f4497ce9696d439fb10a605e9634342c | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run88-QA-005-ai-test-scenario-generation/en/run-manifest.json |
+| ZH | 2 PASS / 1 FAIL | 9e169379a65a25bffea2122365138126d4e4cfab2088e2767edaf1d518d10eff | 7d11907bb07bb5d91bd5e86f69f5c7f73c39c3895291d97d47b59d9d887c9909 | 76228a58b97cf1f42e98bac91245dfc4b1d139941681d3cea1cbf533265a97ff | skill-up-ai-test-scenario-generation-7e4220d768814644872c73a02789756a | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run88-QA-005-ai-test-scenario-generation/zh/run-manifest.json |
+
+恢复队列进度为 14/196 cases（12 PASS、2 FAIL），剩余 182 个 ERROR-only case。当前 W1 包哈希 case 级审计为 624/806 个 PASS/FAIL 结果；204/262 个语言目标至少有一个有效结果，58 个目标仍无有效结果。
