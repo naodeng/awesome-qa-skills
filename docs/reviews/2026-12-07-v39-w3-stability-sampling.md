@@ -1288,3 +1288,14 @@ QA-106 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 
 | ZH | 0 PASS / 0 FAIL / 3 ERROR | `1863b7f069eb953ca6e64504be97c173884287ccfca83c893769eb0639384ebb` | `f05297eb44a1fc21d5c7f4c7b936c17183f445725739385f1234bd2c3a11b450` | `670b5214bc738c6de0189728002437dd3c31f531982da366807f533d2ec2c0cc` | `skill-up-rag-access-control-testing-80436645b20b4c6983eabd88f4c7b31a` | `.skill-up-workspaces/v39-w3-lite-rag-access-control-testing-20261213-run72/zh/run-manifest.json` |
 
 本轮新增 2 个语言目标 / 6 个 case 尝试，共 2 PASS、1 FAIL、3 ERROR。EN 的失败是 `basic-success` 未包含 `ENFORCED`；ZH 三个 case 均因 Codex 进程退出码 1 记为执行 ERROR。W3-Lite 尝试覆盖为 198/262 targets、624/806 cases；抽样全 PASS 保持 103/262 targets、317/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，150 targets / 472 cases已有一次尝试，64 targets / 174 cases尚无尝试。下一 P0 QA-107 `rag-end-to-end-evaluation`；恢复 CLI 可用模型配置后再继续 Codex 评测。
+
+## W3-Lite Run 73: rag-end-to-end-evaluation（2026-12-13）
+
+QA-107 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`gpt-6-luna`、推理强度 `max`、`--parallelism 2`。每个 case 的 Codex rollout 均确认模型与强度。EN 为 2 PASS / 1 语义 FAIL / 0 ERROR（`edge-incomplete-input` 缺少 `Snapshot`）；ZH 为 3/3 PASS、0 ERROR。未重跑 FAIL。EN/ZH 用时 167.3/174.1 秒。Raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `e51d4f58893d4e61cc7026a8420f0ab3df1089a8`，`dirty_path_count=1`（既有 `.gitignore` 改动）。过程级 max effort wrapper：`.skill-up-workspaces/v39-w3-lite-codex-gpt-6-luna-max-20261213/codex`。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `b5e261442f92b6dc26dc2df2d0fa6736e2533cfab11f56f0e4c2390f4ef76c5a` | `de1635b86d5a10b724d7d474e80f5a05472ac24b3c019a839c54db0de12304b4` | `b0b934d2b213d0de99ae00ca7de66a8a200ff47e457986d5c4c4ac4cc9e4666a` | `skill-up-rag-end-to-end-evaluation-3e5dac7466024148b790b3947718d370` | `.skill-up-workspaces/v39-w3-lite-rag-end-to-end-evaluation-20261213-run73/en/run-manifest.json` |
+| ZH | 3/3 PASS | `1e8f4ccf30003bff38a3809d09a8ead8c095f60894ae522036350e3fdbdfd831` | `2e41ecb145b024669f8bd74dba1d935b96de76ffd20535663cbf65642b9a4656` | `98c168afc1c0a393b0064b8955318c41d0a7eec97b18f54c1dad2cc21c489613` | `skill-up-rag-end-to-end-evaluation-77eaf7e3881c4a6992913b2549d9eb8a` | `.skill-up-workspaces/v39-w3-lite-rag-end-to-end-evaluation-20261213-run73/zh/run-manifest.json` |
+
+本轮新增 2 个语言目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。W3-Lite 尝试覆盖为 200/262 targets、630/806 cases；抽样全 PASS 保持 103/262 targets、317/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，152 targets / 478 cases已有一次尝试，62 targets / 168 cases尚无尝试。下一 P0 QA-111 `ai-coding-task-quality-review`；此前 full-W3 的 Codex ERROR 记录保留，继续时使用 `gpt-6-luna / max` 单轮执行。
