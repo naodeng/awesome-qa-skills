@@ -1492,3 +1492,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 453455028e499801374134a489324d9bc4a0bdef74fe390ca87f7da96472e3d2 | a796e3d8d697d2f5afdbf6260ac5bcc1c68f8ac2826f9e039279c054ccd51dce | 0f5a75ae8e6e7796c6f568b57aac2eea5c0e21f91387e90f03f1f4615716b878 | skill-up-ai-integration-test-generation-11dd211c1a13481aa77c6f51cf633731 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run90-QA-007-ai-integration-test-generation/en/run-manifest.json` |
 | ZH | 3/3 PASS | 5125435d7160ec49b33928df6ed8c236ec3323a0930a28d4dceb14edc851c5e2 | f8e561907c4ede9a70c1c830f28fbfd3296484352027dcfcd845832f3ca9bcdd | 19977dc0982d1b3dd7c265f6e9ce279d8978c51838ed175ebed34634fb36cb89 | skill-up-ai-integration-test-generation-08b0ad3664f74afd8a29d36125fa0579 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run90-QA-007-ai-integration-test-generation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 91 Update (Dec 13, 2026)
+
+All three queued cases for QA-008 `ai-api-test-generation` previously had only ERROR outcomes; each language was recovered once. EN returned 2 PASS / 1 semantic FAIL in 543.9 seconds because `basic-success` omitted a standalone `OVERALL_VERDICT: ACCEPTED` line. ZH returned 3/3 PASS in 430.3 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and commit `8907260b`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). The semantic FAIL is not rerun.
+
+Recovery-queue progress is 31/196 case attempts (27 PASS, 5 FAIL), with 165 queued cases remaining; 9/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 641/806 cases; 210/262 language targets have at least one effective result, while 52 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 2458e7ac99e567f52b3680e801c4912049ce09872a27d8685135b72a7d866015 | c07c21374a6b3fc26acc13542bc7783a05af4d367d13f1b03875265a3859f1be | b025d734409fd76d326b5ae702068ad749f894e14f4383cb36044679c6e5554b | skill-up-ai-api-test-generation-fa52ef118a41476e8db2269f29e0e0a5 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/en/run-manifest.json` |
+| ZH | 3/3 PASS | 34f8a1d8d38cc3bba6f514cc4a8a354d4dccaf337594521bf6820edd6f965b9c | 731ab9146f87d04f7c7e998d08213f4b85f1c2b6b125f238a292e3ea8f36f544 | 52966b4bea1678981e6963c2dfe54e95be4e57a051302daaa7f188efd5e1a7e0 | skill-up-ai-api-test-generation-0de0fc37007b40ccb2bf14b3468f1596 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/zh/run-manifest.json` |

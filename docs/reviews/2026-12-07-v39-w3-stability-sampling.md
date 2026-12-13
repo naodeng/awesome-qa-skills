@@ -1492,3 +1492,16 @@ QA-007 `ai-integration-test-generation` 的 EN/ZH 三个队列 case 此前均只
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 453455028e499801374134a489324d9bc4a0bdef74fe390ca87f7da96472e3d2 | a796e3d8d697d2f5afdbf6260ac5bcc1c68f8ac2826f9e039279c054ccd51dce | 0f5a75ae8e6e7796c6f568b57aac2eea5c0e21f91387e90f03f1f4615716b878 | skill-up-ai-integration-test-generation-11dd211c1a13481aa77c6f51cf633731 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run90-QA-007-ai-integration-test-generation/en/run-manifest.json` |
 | ZH | 3/3 PASS | 5125435d7160ec49b33928df6ed8c236ec3323a0930a28d4dceb14edc851c5e2 | f8e561907c4ede9a70c1c830f28fbfd3296484352027dcfcd845832f3ca9bcdd | 19977dc0982d1b3dd7c265f6e9ce279d8978c51838ed175ebed34634fb36cb89 | skill-up-ai-integration-test-generation-08b0ad3664f74afd8a29d36125fa0579 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run90-QA-007-ai-integration-test-generation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 91 更新（2026-12-13）
+
+QA-008 `ai-api-test-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL（`basic-success` 未输出独立的 `OVERALL_VERDICT: ACCEPTED` 行），用时 543.9 秒；ZH 为 3/3 PASS，用时 430.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。执行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `8907260b`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 31/196 case attempts（27 PASS、5 FAIL），剩余 165 个队列 case；9/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 641/806 个 PASS/FAIL 结果；210/262 个语言目标至少有一个有效结果，52 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 2458e7ac99e567f52b3680e801c4912049ce09872a27d8685135b72a7d866015 | c07c21374a6b3fc26acc13542bc7783a05af4d367d13f1b03875265a3859f1be | b025d734409fd76d326b5ae702068ad749f894e14f4383cb36044679c6e5554b | skill-up-ai-api-test-generation-fa52ef118a41476e8db2269f29e0e0a5 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/en/run-manifest.json` |
+| ZH | 3/3 PASS | 34f8a1d8d38cc3bba6f514cc4a8a354d4dccaf337594521bf6820edd6f965b9c | 731ab9146f87d04f7c7e998d08213f4b85f1c2b6b125f238a292e3ea8f36f544 | 52966b4bea1678981e6963c2dfe54e95be4e57a051302daaa7f188efd5e1a7e0 | skill-up-ai-api-test-generation-0de0fc37007b40ccb2bf14b3468f1596 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/zh/run-manifest.json` |
