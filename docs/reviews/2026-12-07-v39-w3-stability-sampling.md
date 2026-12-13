@@ -1497,7 +1497,7 @@ QA-007 `ai-integration-test-generation` 的 EN/ZH 三个队列 case 此前均只
 
 QA-008 `ai-api-test-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL（`basic-success` 未输出独立的 `OVERALL_VERDICT: ACCEPTED` 行），用时 543.9 秒；ZH 为 3/3 PASS，用时 430.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。执行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `8907260b`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
 
-恢复队列进度为 31/196 case attempts（27 PASS、5 FAIL），剩余 165 个队列 case；9/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 641/806 个 PASS/FAIL 结果；210/262 个语言目标至少有一个有效结果，52 个仍没有。
+恢复队列进度为 32/196 case attempts（27 PASS、5 FAIL），剩余 164 个队列 case；9/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 641/806 个 PASS/FAIL 结果；210/262 个语言目标至少有一个有效结果，52 个仍没有。
 
 证据索引（本机忽略的评测产物）：
 
@@ -1505,3 +1505,16 @@ QA-008 `ai-api-test-generation` 的 EN/ZH 三个队列 case 此前均只有 ERRO
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 2458e7ac99e567f52b3680e801c4912049ce09872a27d8685135b72a7d866015 | c07c21374a6b3fc26acc13542bc7783a05af4d367d13f1b03875265a3859f1be | b025d734409fd76d326b5ae702068ad749f894e14f4383cb36044679c6e5554b | skill-up-ai-api-test-generation-fa52ef118a41476e8db2269f29e0e0a5 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/en/run-manifest.json` |
 | ZH | 3/3 PASS | 34f8a1d8d38cc3bba6f514cc4a8a354d4dccaf337594521bf6820edd6f965b9c | 731ab9146f87d04f7c7e998d08213f4b85f1c2b6b125f238a292e3ea8f36f544 | 52966b4bea1678981e6963c2dfe54e95be4e57a051302daaa7f188efd5e1a7e0 | skill-up-ai-api-test-generation-0de0fc37007b40ccb2bf14b3468f1596 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 92 更新（2026-12-13）
+
+QA-009 `ai-e2e-test-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 1 PASS / 2 语义 FAIL：`basic-success` 缺少 `Selector`，`edge-incomplete-input` 缺少 `AEG-` 与 `Journey`，用时 142.7 秒；ZH 为 2 PASS / 1 语义 FAIL（`basic-success` 缺少 `ACCEPTED`），用时 166.6 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `d05d43ef`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+Run 91 进度计数更正：QA-008 两种语言共执行 6 个 case，因此恢复队列累计为 32/196（27 PASS、5 FAIL），剩余 164 个 case。计入 QA-009 后，队列累计为 38/196（30 PASS、8 FAIL），剩余 158 个 case；10/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 647/806 个 PASS/FAIL 结果；212/262 个语言目标至少有一个有效结果，50 个仍没有。此前未汇总的 EN 中断 PASS 仍排除在此审计外。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL | 78d651dcf71bedbc30ad33358b3b1e55ce6587e4aa5bafa0c2fcb98f6cfe5d9b | 94c5c91a8af1f3ae0f68053ed467cd38eb6ad1b17e116c505a2273250507b91d | d2f4914ac67ef36f10e53260818300d88a15098d9ce89f381b2a8d9359ae32b8 | skill-up-ai-e2e-test-generation-429ff867ab524ba5bf2452072b3d66d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run92-QA-009-ai-e2e-test-generation/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | 98d2c39063e76b9b7b1cf199eaf382c2571723586c93ebef781376b7e52b7070 | b7333840476303b102101d8366ff277ee5d3cd8edaf0418ec7759b976b1e8af8 | 16e5b313c39a9406c4d3bf47d020153a0be44da5c06b2b700392078ed801b995 | skill-up-ai-e2e-test-generation-3946c56e3c3b44a0b4c78fb0bc203535 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run92-QA-009-ai-e2e-test-generation/zh/run-manifest.json` |

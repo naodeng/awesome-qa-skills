@@ -601,4 +601,10 @@ QA-007 `ai-integration-test-generation` 的 EN/ZH 三个队列 case 此前均只
 
 QA-008 `ai-api-test-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL（`basic-success` 未输出独立的 `OVERALL_VERDICT: ACCEPTED` 行），用时 543.9 秒；ZH 为 3/3 PASS，用时 430.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。执行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `8907260b`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
 
-恢复队列进度为 31/196 case attempts（27 PASS、5 FAIL），剩余 165 个队列 case；9/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 641/806 个 PASS/FAIL 结果；210/262 个语言目标至少有一个有效结果，52 个仍没有。
+恢复队列进度为 32/196 case attempts（27 PASS、5 FAIL），剩余 164 个队列 case；9/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 641/806 个 PASS/FAIL 结果；210/262 个语言目标至少有一个有效结果，52 个仍没有。
+
+### W3-Lite ERROR 恢复 Run 92 更新（2026-12-13）
+
+QA-009 `ai-e2e-test-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 1 PASS / 2 语义 FAIL：`basic-success` 缺少 `Selector`，`edge-incomplete-input` 缺少 `AEG-` 与 `Journey`，用时 142.7 秒；ZH 为 2 PASS / 1 语义 FAIL（`basic-success` 缺少 `ACCEPTED`），用时 166.6 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `d05d43ef`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+Run 91 进度计数更正：QA-008 两种语言共执行 6 个 case，因此恢复队列累计为 32/196（27 PASS、5 FAIL），剩余 164 个 case。计入 QA-009 后，队列累计为 38/196（30 PASS、8 FAIL），剩余 158 个 case；10/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 647/806 个 PASS/FAIL 结果；212/262 个语言目标至少有一个有效结果，50 个仍没有。此前未汇总的 EN 中断 PASS 仍排除在此审计外。

@@ -1497,7 +1497,7 @@ Evidence index (local ignored evaluation artifacts):
 
 All three queued cases for QA-008 `ai-api-test-generation` previously had only ERROR outcomes; each language was recovered once. EN returned 2 PASS / 1 semantic FAIL in 543.9 seconds because `basic-success` omitted a standalone `OVERALL_VERDICT: ACCEPTED` line. ZH returned 3/3 PASS in 430.3 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and commit `8907260b`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). The semantic FAIL is not rerun.
 
-Recovery-queue progress is 31/196 case attempts (27 PASS, 5 FAIL), with 165 queued cases remaining; 9/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 641/806 cases; 210/262 language targets have at least one effective result, while 52 have none.
+Recovery-queue progress is 32/196 case attempts (27 PASS, 5 FAIL), with 164 queued cases remaining; 9/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 641/806 cases; 210/262 language targets have at least one effective result, while 52 have none.
 
 Evidence index (local ignored evaluation artifacts):
 
@@ -1505,3 +1505,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 2458e7ac99e567f52b3680e801c4912049ce09872a27d8685135b72a7d866015 | c07c21374a6b3fc26acc13542bc7783a05af4d367d13f1b03875265a3859f1be | b025d734409fd76d326b5ae702068ad749f894e14f4383cb36044679c6e5554b | skill-up-ai-api-test-generation-fa52ef118a41476e8db2269f29e0e0a5 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/en/run-manifest.json` |
 | ZH | 3/3 PASS | 34f8a1d8d38cc3bba6f514cc4a8a354d4dccaf337594521bf6820edd6f965b9c | 731ab9146f87d04f7c7e998d08213f4b85f1c2b6b125f238a292e3ea8f36f544 | 52966b4bea1678981e6963c2dfe54e95be4e57a051302daaa7f188efd5e1a7e0 | skill-up-ai-api-test-generation-0de0fc37007b40ccb2bf14b3468f1596 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run91-QA-008-ai-api-test-generation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 92 Update (Dec 13, 2026)
+
+All three queued cases for QA-009 `ai-e2e-test-generation` previously had only ERROR outcomes; each language was recovered once. EN returned 1 PASS / 2 semantic FAIL in 142.7 seconds: `basic-success` omitted `Selector`, and `edge-incomplete-input` omitted `AEG-` and `Journey`. ZH returned 2 PASS / 1 semantic FAIL in 166.6 seconds because `basic-success` omitted `ACCEPTED`. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and commit `d05d43ef`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). Semantic FAILs are not rerun.
+
+Correction to Run 91: QA-008 ran six cases across both languages, so recovery-queue progress was 32/196 (27 PASS, 5 FAIL), with 164 remaining. After QA-009, progress is 38/196 (30 PASS, 8 FAIL), with 158 queued cases remaining; 10/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 647/806 cases; 212/262 language targets have at least one effective result, while 50 have none. The earlier unaggregated EN interrupted PASS remains excluded from this audit.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL | 78d651dcf71bedbc30ad33358b3b1e55ce6587e4aa5bafa0c2fcb98f6cfe5d9b | 94c5c91a8af1f3ae0f68053ed467cd38eb6ad1b17e116c505a2273250507b91d | d2f4914ac67ef36f10e53260818300d88a15098d9ce89f381b2a8d9359ae32b8 | skill-up-ai-e2e-test-generation-429ff867ab524ba5bf2452072b3d66d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run92-QA-009-ai-e2e-test-generation/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | 98d2c39063e76b9b7b1cf199eaf382c2571723586c93ebef781376b7e52b7070 | b7333840476303b102101d8366ff277ee5d3cd8edaf0418ec7759b976b1e8af8 | 16e5b313c39a9406c4d3bf47d020153a0be44da5c06b2b700392078ed801b995 | skill-up-ai-e2e-test-generation-3946c56e3c3b44a0b4c78fb0bc203535 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run92-QA-009-ai-e2e-test-generation/zh/run-manifest.json` |
