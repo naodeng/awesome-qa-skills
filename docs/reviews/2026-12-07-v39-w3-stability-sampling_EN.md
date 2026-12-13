@@ -1596,3 +1596,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 72d96ad9b0b8179927ab5b83f9a7ca490c523430ba50d9869b6fd67d4e12bbe4 | 376dbe57deb811ce942ed159acd67efb28145474e006bfafae63895916205f15 | 6f1d9e2e12b04e98542cb28ef6925c46df097a0b67330d861d55e0983014b8f2 | skill-up-test-negative-path-effectiveness-3313365a1f984f84982fb68473f8a780 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/en/run-manifest.json` |
 | ZH | 3/3 PASS | dde50be57654845f4b7dcffe40127794f7c62a00748f219a3e1e0213e3d42b36 | 6d1fb82e3ca78f9c4bddebbac8013937e337b28401e46184001395034d751e4c | 6453f3ceafbe6c5423b95f21ffcc84c3f07905bf1de7e7b44630a1520d8a8db8 | skill-up-test-negative-path-effectiveness-931ca1a03bf540b58c19eab1bf273a05 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 99 Update (Dec 13, 2026)
+
+All three queued cases for QA-024 `test-coverage-illusion-analysis` previously had only ERROR outcomes; each language was recovered once. EN returned 2 PASS / 1 semantic FAIL in 141.4 seconds because `basic-success` omitted the required `REAL` token. ZH returned 3/3 PASS in 150.0 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `fad7b655`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). The semantic FAIL is not rerun.
+
+Recovery-queue progress is 80/196 case attempts (65 PASS, 15 FAIL), with 116 queued cases remaining; 17/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 689/806 cases; 226/262 language targets have at least one effective result, while 36 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 6dab4c40b99a1cda290027bc3287138b5ef21ef397f38cf9eabcef3b0d5c050d | 06c929f5c66533681c8ab6b8156dee7b98c9b5010f504def67ff49bb58d6089a | bb25501f40a3b3448a6bae7f4b347e2375b34613c258f6cba86839b585c69631 | skill-up-test-coverage-illusion-analysis-b0adaaf29ef64af7b22323cd4d25018d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run99-QA-024-test-coverage-illusion-analysis/en/run-manifest.json` |
+| ZH | 3/3 PASS | e20d831e990dc34f7b8fc7873c8bfcc69a4105c1ba132a5abd2574f43d619d11 | 4ca4bbc3728277822fd33e868b5fea928189fdb9b45958ec83898d02fa70ba68 | e069e0ffdb26f101d47f4007744c69eee0168e7fe7c3189c2bf970512c6b3341 | skill-up-test-coverage-illusion-analysis-78301de739c44faba194efefb44bbc4b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run99-QA-024-test-coverage-illusion-analysis/zh/run-manifest.json` |

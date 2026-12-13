@@ -1596,3 +1596,16 @@ QA-023 `test-negative-path-effectiveness` 的 EN/ZH 三个队列 case 此前均�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 72d96ad9b0b8179927ab5b83f9a7ca490c523430ba50d9869b6fd67d4e12bbe4 | 376dbe57deb811ce942ed159acd67efb28145474e006bfafae63895916205f15 | 6f1d9e2e12b04e98542cb28ef6925c46df097a0b67330d861d55e0983014b8f2 | skill-up-test-negative-path-effectiveness-3313365a1f984f84982fb68473f8a780 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/en/run-manifest.json` |
 | ZH | 3/3 PASS | dde50be57654845f4b7dcffe40127794f7c62a00748f219a3e1e0213e3d42b36 | 6d1fb82e3ca78f9c4bddebbac8013937e337b28401e46184001395034d751e4c | 6453f3ceafbe6c5423b95f21ffcc84c3f07905bf1de7e7b44630a1520d8a8db8 | skill-up-test-negative-path-effectiveness-931ca1a03bf540b58c19eab1bf273a05 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run98-QA-023-test-negative-path-effectiveness/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 99 更新（2026-12-13）
+
+QA-024 `test-coverage-illusion-analysis` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL，用时 141.4 秒，`basic-success` 输出缺少必需词 `REAL`；ZH 为 3/3 PASS，用时 150.0 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `fad7b655`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 80/196 case attempts（65 PASS、15 FAIL），剩余 116 个队列 case；17/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 689/806 个 PASS/FAIL 结果；226/262 个语言目标至少有一个有效结果，36 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 6dab4c40b99a1cda290027bc3287138b5ef21ef397f38cf9eabcef3b0d5c050d | 06c929f5c66533681c8ab6b8156dee7b98c9b5010f504def67ff49bb58d6089a | bb25501f40a3b3448a6bae7f4b347e2375b34613c258f6cba86839b585c69631 | skill-up-test-coverage-illusion-analysis-b0adaaf29ef64af7b22323cd4d25018d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run99-QA-024-test-coverage-illusion-analysis/en/run-manifest.json` |
+| ZH | 3/3 PASS | e20d831e990dc34f7b8fc7873c8bfcc69a4105c1ba132a5abd2574f43d619d11 | 4ca4bbc3728277822fd33e868b5fea928189fdb9b45958ec83898d02fa70ba68 | e069e0ffdb26f101d47f4007744c69eee0168e7fe7c3189c2bf970512c6b3341 | skill-up-test-coverage-illusion-analysis-78301de739c44faba194efefb44bbc4b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run99-QA-024-test-coverage-illusion-analysis/zh/run-manifest.json` |
