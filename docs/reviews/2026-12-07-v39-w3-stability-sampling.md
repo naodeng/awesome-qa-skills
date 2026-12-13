@@ -1432,3 +1432,14 @@ QA-064 evaluation-metric-design 的 ZH edge-scope-boundary 曾为 ERROR；本次
 | ZH | edge-scope-boundary PASS (recovery) | d19fb39b895125edc90d4c0c0e0aa97568f647525a5006688c3f8544e4cb05c9 | 6cdd27809da08e1345fc1e51a31669607adff8d60412ed9b6ea025c788bedfa8 | 6de654902f4c475e91357854deefa50b9f612c36aa175c858f25d52cbf3d055b | skill-up-evaluation-metric-design-163336d90d2f4db995064fdd102b3820 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run85-QA-064-evaluation-metric-design/zh/run-manifest.json |
 
 恢复进度为 3/196 cases（2 PASS、1 FAIL），剩余 193 个 ERROR-only case。当前 W1 包哈希 case 级审计为 613/806 个 PASS/FAIL 结果；201/262 个语言目标至少有一个有效结果，61 个目标仍无有效结果。
+
+### W3-Lite ERROR 恢复 Run 86 更新（2026-12-13）
+
+QA-071 production-trace-to-eval 的 ZH basic-success 与 edge-scope-boundary 此前仅有 ERROR；本次按队列恢复，两例均 PASS，用时 126.9 秒。EN basic-success 已有同包哈希的 W3-Lite PASS，不在恢复队列；执行时误将其重复运行，结果为 FAIL。该重复运行保留原始材料，但不计入恢复覆盖，且不再重跑。两语言执行均使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2，rollout 均核实模型与强度；包哈希与 W1 readiness 匹配，输入前后指纹一致，raw report SHA 均重算匹配。两次运行的 commit 为 deb327bea4e5d27292a311501ae332ebbeb0c964，dirty_path_count=1（既有 .gitignore 改动）。
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | basic-success FAIL (out-of-queue duplicate; excluded) | 1859af5032a6bd91310a3ad3c909e015f79d82131b34989826b79710dae6641b | a33eefec01f3bdb091d0a525e1b2ae40c4943305c7be83fe143ea07a13a8dad3 | 2f3c5ade4f8e2cf8469daed3790a49b677fb7136bbfe9b0f2d73db5f88804f0a | skill-up-production-trace-to-eval-9e1ed79c770a484db4949f47e59186dd | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run86-QA-071-production-trace-to-eval/en/run-manifest.json |
+| ZH | basic-success + edge-scope-boundary PASS (recovery) | e5355484a9cd2db5c6d6125bb7c464519f9425e801c39fb33af3e5f31ad878b4 | b9960f3988270e4f83c3113be19e8c7448bb5a4fb0458aee2ec292ac74e5f044 | 01772d1128e78fad1eae87581dbee76d969688da33a580d3274e03dd24c51d8c | skill-up-production-trace-to-eval-27352889ce044f0bad1b5519ff17b8e0 | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run86-QA-071-production-trace-to-eval/zh/run-manifest.json |
+
+恢复队列进度为 5/196 cases（4 PASS、1 FAIL），剩余 191 个 ERROR-only case。当前 W1 包哈希 case 级审计为 615/806 个 PASS/FAIL 结果；201/262 个语言目标至少有一个有效结果，61 个目标仍无有效结果。EN 的队列外重复 FAIL 不计入这些统计。
