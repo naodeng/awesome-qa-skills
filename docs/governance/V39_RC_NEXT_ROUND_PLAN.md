@@ -674,3 +674,9 @@ QA-040 `agent-tool-selection-evaluation` 的 EN/ZH 三个队列 case 此前均�
 QA-041 `agent-tool-argument-validation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL，用时 135.4 秒，`basic-success` 输出缺少必需词 `VALID`；ZH 为 3/3 PASS，用时 152.4 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `7bc76292`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
 
 恢复队列进度为 104/196 case attempts（87 PASS、17 FAIL），剩余 92 个队列 case；21/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 713/806 个 PASS/FAIL 结果；236/262 个语言目标至少有一个有效结果，26 个仍没有。
+
+### W3-Lite ERROR 恢复 Run 104 更新（2026-12-13）
+
+QA-046 `agent-termination-evaluation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。两侧均为 2 PASS / 1 语义 FAIL，失败均为 `basic-success`：输出未包含 `TERMINATED` 与 `COMPLETION`。EN/ZH 用时 152.9/176.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `dfbced3a`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 110/196 case attempts（91 PASS、19 FAIL），剩余 86 个队列 case；22/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 719/806 个 PASS/FAIL 结果；238/262 个语言目标至少有一个有效结果，24 个仍没有。

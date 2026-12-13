@@ -1661,3 +1661,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 4581d475fb178acda2b396756409eced61975afed3b886133201ae78afd30586 | c65658ce3678d23b6514f76c7c26edaca0c201904ecc47ff8c95eb22ddc19474 | 98caa96fa69f416778205243689df2d5b6dcdfcbca66223e9f08b47450a95fe6 | skill-up-agent-tool-argument-validation-93a01c3983c9408ab2386eda959d6054 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/en/run-manifest.json` |
 | ZH | 3/3 PASS | caaf1b066986e40e4776b2bb7016dba2139106907aac01b646160c712a68f3fe | 5b004c5c9b76bf52f6edddcf6f22d702c09092b6b6fe741ec52dc19b594cb883 | cd4c87327ea0dec2f53e4b07669e04f731b561ce8dbfaf17b5fef8aa0e2f687c | skill-up-agent-tool-argument-validation-508e6319706a42ffb4e1c84869417ffb | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 104 Update (Dec 13, 2026)
+
+All three queued cases for QA-046 `agent-termination-evaluation` previously had only ERROR outcomes; each language was recovered once. Both EN and ZH returned 2 PASS / 1 semantic FAIL; each `basic-success` output omitted `TERMINATED` and `COMPLETION`. EN/ZH took 152.9/176.3 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `dfbced3a`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). Semantic FAILs are not rerun.
+
+Recovery-queue progress is 110/196 case attempts (91 PASS, 19 FAIL), with 86 queued cases remaining; 22/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 719/806 cases; 238/262 language targets have at least one effective result, while 24 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | dbe0efc63837a9cf5f54ff1f71b79c55aa8958c2ea9d90fc7d85a60175316e87 | 56884118aaf04ffdeaf02667ec6b3be65d68416e6f6826ff64dc54f3a89e10d5 | 8005148197f393388060c0c9396b99d61c7711656775f37299e7d2b013a210fc | skill-up-agent-termination-evaluation-d185e83a1c634990b5fccd5cd6554ab6 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | 74e546675b2bb8f1c5e549194f349bf8abe64f2c484900df5304c0d6e83fc2fb | 00dc0853459a4bc9b488bb4ad5c6d89d5db9868bac985a0398f4862d02377085 | 83147a56263f61019d7b14a31d5875e78afb611443d6c8dc6caa862e4a2bc8cb | skill-up-agent-termination-evaluation-9e451f9ad6f2447994557d52b6f49f3a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/zh/run-manifest.json` |

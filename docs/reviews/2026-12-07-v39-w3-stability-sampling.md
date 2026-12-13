@@ -1661,3 +1661,16 @@ QA-041 `agent-tool-argument-validation` 的 EN/ZH 三个队列 case 此前均只
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 4581d475fb178acda2b396756409eced61975afed3b886133201ae78afd30586 | c65658ce3678d23b6514f76c7c26edaca0c201904ecc47ff8c95eb22ddc19474 | 98caa96fa69f416778205243689df2d5b6dcdfcbca66223e9f08b47450a95fe6 | skill-up-agent-tool-argument-validation-93a01c3983c9408ab2386eda959d6054 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/en/run-manifest.json` |
 | ZH | 3/3 PASS | caaf1b066986e40e4776b2bb7016dba2139106907aac01b646160c712a68f3fe | 5b004c5c9b76bf52f6edddcf6f22d702c09092b6b6fe741ec52dc19b594cb883 | cd4c87327ea0dec2f53e4b07669e04f731b561ce8dbfaf17b5fef8aa0e2f687c | skill-up-agent-tool-argument-validation-508e6319706a42ffb4e1c84869417ffb | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run103-QA-041-agent-tool-argument-validation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 104 更新（2026-12-13）
+
+QA-046 `agent-termination-evaluation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。两侧均为 2 PASS / 1 语义 FAIL，失败均为 `basic-success`：输出未包含 `TERMINATED` 与 `COMPLETION`。EN/ZH 用时 152.9/176.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `dfbced3a`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 110/196 case attempts（91 PASS、19 FAIL），剩余 86 个队列 case；22/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 719/806 个 PASS/FAIL 结果；238/262 个语言目标至少有一个有效结果，24 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | dbe0efc63837a9cf5f54ff1f71b79c55aa8958c2ea9d90fc7d85a60175316e87 | 56884118aaf04ffdeaf02667ec6b3be65d68416e6f6826ff64dc54f3a89e10d5 | 8005148197f393388060c0c9396b99d61c7711656775f37299e7d2b013a210fc | skill-up-agent-termination-evaluation-d185e83a1c634990b5fccd5cd6554ab6 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | 74e546675b2bb8f1c5e549194f349bf8abe64f2c484900df5304c0d6e83fc2fb | 00dc0853459a4bc9b488bb4ad5c6d89d5db9868bac985a0398f4862d02377085 | 83147a56263f61019d7b14a31d5875e78afb611443d6c8dc6caa862e4a2bc8cb | skill-up-agent-termination-evaluation-9e451f9ad6f2447994557d52b6f49f3a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/zh/run-manifest.json` |
