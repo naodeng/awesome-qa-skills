@@ -1277,3 +1277,14 @@ QA-104 当前 EN/ZH 包哈希与 W1 readiness 一致。本轮完整 3-case Eval 
 | ZH | 3/3 PASS | `19fd0ef9d27d25a6a8cdd516bb54fb1cbe878858554a08c723efd1c9776cae0d` | `0a23455800dbd0430e44ce5b71ab73e5d681d8d407c7522e0c6c7758ee951b9a` | `98a42238801cbaac508d593022706cd54badb79f033fdff8a6e2f2cdebe9f304` | `skill-up-rag-citation-verification-67e558c6c1cc45ccaa1c12053e86b26c` | `.skill-up-workspaces/v39-w3-lite-rag-citation-verification-20261212-run71/zh/run-manifest.json` |
 
 本轮新增 2 个目标 / 6 个 case 尝试，共 5 PASS、1 FAIL、0 ERROR。QA-105 `rag-knowledge-freshness-testing` 两轮 EN/ZH 全 PASS，当前包 SHA 为 EN `bdf2e1b3cfee28e9a492ad54bcddd4f8cb393704f5eb707c580ebe76e89f064e`、ZH `ace8322dd5e17e6df29517e57cb99ca682b5bb86ff7218deee848ecbe4838826`；report SHA 与前后输入指纹均核验匹配，因此跳过。W3-Lite 尝试覆盖为 196/262 targets、618/806 cases；抽样全 PASS 保持 103/262 targets、317/806 cases；严格双轮仍为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，148 targets / 466 cases已有一次运行尝试，66 targets / 180 cases尚无尝试。下一 P0 QA-106 `rag-access-control-testing`；当前 EN/ZH 包哈希与 W1 readiness 一致。
+
+## W3-Lite Run 72: rag-access-control-testing（2026-12-13）
+
+QA-106 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 按语言各单轮，skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。EN 为 2 PASS / 1 FAIL / 0 ERROR（`basic-success` 输出缺少 `ENFORCED`）；ZH 为 0 PASS / 0 FAIL / 3 ERROR，CLI 报告 `gpt-6.3-astra` 不支持当前 ChatGPT 账号，未产生语义评测结果。FAIL 与 ERROR 均未重跑。EN/ZH 用时 134.6/16.8 秒。Raw report SHA 重算匹配、前后输入指纹一致；运行 commit 为 `4830ff5f0969051f5c0b07872c46744cba9c0be6`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+| Language | State | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL / 0 ERROR | `a0e6fe09bf20f1ac785ac424a8c92eaa028c6a07d913ae0823e4461d0b5deb68` | `5ffbff5985bd5109f2a4805351e6f59df709d55d7067af5baeff2301604c179a` | `2271116860a092b93fd85472df64371c5ac2b2a3297545fe925a9f57f7f7d485` | `skill-up-rag-access-control-testing-9c2e2245853b48138c2053fbb285691a` | `.skill-up-workspaces/v39-w3-lite-rag-access-control-testing-20261213-run72/en/run-manifest.json` |
+| ZH | 0 PASS / 0 FAIL / 3 ERROR | `1863b7f069eb953ca6e64504be97c173884287ccfca83c893769eb0639384ebb` | `f05297eb44a1fc21d5c7f4c7b936c17183f445725739385f1234bd2c3a11b450` | `670b5214bc738c6de0189728002437dd3c31f531982da366807f533d2ec2c0cc` | `skill-up-rag-access-control-testing-80436645b20b4c6983eabd88f4c7b31a` | `.skill-up-workspaces/v39-w3-lite-rag-access-control-testing-20261213-run72/zh/run-manifest.json` |
+
+本轮新增 2 个语言目标 / 6 个 case 尝试，共 2 PASS、1 FAIL、3 ERROR。EN 的失败是 `basic-success` 未包含 `ENFORCED`；ZH 三个 case 均因 Codex 进程退出码 1 记为执行 ERROR。W3-Lite 尝试覆盖为 198/262 targets、624/806 cases；抽样全 PASS 保持 103/262 targets、317/806 cases；严格双轮为 48/262 targets、156/806 cases。214 个严格双轮未完成项中，150 targets / 472 cases已有一次尝试，64 targets / 174 cases尚无尝试。下一 P0 QA-107 `rag-end-to-end-evaluation`；恢复 CLI 可用模型配置后再继续 Codex 评测。
