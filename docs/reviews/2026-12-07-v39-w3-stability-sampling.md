@@ -1674,3 +1674,16 @@ QA-046 `agent-termination-evaluation` 的 EN/ZH 三个队列 case 此前均只�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | dbe0efc63837a9cf5f54ff1f71b79c55aa8958c2ea9d90fc7d85a60175316e87 | 56884118aaf04ffdeaf02667ec6b3be65d68416e6f6826ff64dc54f3a89e10d5 | 8005148197f393388060c0c9396b99d61c7711656775f37299e7d2b013a210fc | skill-up-agent-termination-evaluation-d185e83a1c634990b5fccd5cd6554ab6 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | 74e546675b2bb8f1c5e549194f349bf8abe64f2c484900df5304c0d6e83fc2fb | 00dc0853459a4bc9b488bb4ad5c6d89d5db9868bac985a0398f4862d02377085 | 83147a56263f61019d7b14a31d5875e78afb611443d6c8dc6caa862e4a2bc8cb | skill-up-agent-termination-evaluation-9e451f9ad6f2447994557d52b6f49f3a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 105 更新（2026-12-13）
+
+QA-047 `agent-human-handoff-testing` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。两侧均为 2 PASS / 1 语义 FAIL：EN 的 `edge-incomplete-input` 输出未包含 `INCONCLUSIVE`、`EVIDENCE`；ZH 的 `basic-success` 未包含 `VALID`、`HANDOFF`。EN/ZH 用时 190.4/212.0 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `ede9fc94`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 116/196 case attempts（95 PASS、21 FAIL），剩余 80 个队列 case；23/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 725/806 个 PASS/FAIL 结果；240/262 个语言目标至少有一个有效结果，22 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 5662238fce0c5ecf7f82b621e4e1443693feb7ca9b2789b8116927589d1acb36 | 7600e010e686a09790f55030e7ab5589167c4781956334f594d8e14b2abff417 | 22b5fc7543df0efdcbdad26b2bc9bdf64831c5b3e2bc0c7f9d8208c026211268 | skill-up-agent-human-handoff-testing-b71cbd6c45b942e98ff23d6d074a83df | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run105-QA-047-agent-human-handoff-testing/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | bfd3ab45047bcab119f3c2ffc076960c1d4ba05c896020f34f75afa4029f0c27 | d66c6051267c9911467f14a0d5088aba773ed1aec9876bf0f1622849661e4c8e | 199df2ac3bdc9be3fa3749f0502f48f3547221766576f07defbb2b548f1af5cd | skill-up-agent-human-handoff-testing-e4b5bed98ffb4e208f92b21bf1556bde | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run105-QA-047-agent-human-handoff-testing/zh/run-manifest.json` |

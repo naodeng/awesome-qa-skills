@@ -1674,3 +1674,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | dbe0efc63837a9cf5f54ff1f71b79c55aa8958c2ea9d90fc7d85a60175316e87 | 56884118aaf04ffdeaf02667ec6b3be65d68416e6f6826ff64dc54f3a89e10d5 | 8005148197f393388060c0c9396b99d61c7711656775f37299e7d2b013a210fc | skill-up-agent-termination-evaluation-d185e83a1c634990b5fccd5cd6554ab6 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | 74e546675b2bb8f1c5e549194f349bf8abe64f2c484900df5304c0d6e83fc2fb | 00dc0853459a4bc9b488bb4ad5c6d89d5db9868bac985a0398f4862d02377085 | 83147a56263f61019d7b14a31d5875e78afb611443d6c8dc6caa862e4a2bc8cb | skill-up-agent-termination-evaluation-9e451f9ad6f2447994557d52b6f49f3a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run104-QA-046-agent-termination-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 105 Update (Dec 13, 2026)
+
+All three queued cases for QA-047 `agent-human-handoff-testing` previously had only ERROR outcomes; each language was recovered once. Both EN and ZH returned 2 PASS / 1 semantic FAIL. EN `edge-incomplete-input` omitted `INCONCLUSIVE` and `EVIDENCE`; ZH `basic-success` omitted `VALID` and `HANDOFF`. EN/ZH took 190.4/212.0 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `ede9fc94`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). Semantic FAILs are not rerun.
+
+Recovery-queue progress is 116/196 case attempts (95 PASS, 21 FAIL), with 80 queued cases remaining; 23/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 725/806 cases; 240/262 language targets have at least one effective result, while 22 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | 5662238fce0c5ecf7f82b621e4e1443693feb7ca9b2789b8116927589d1acb36 | 7600e010e686a09790f55030e7ab5589167c4781956334f594d8e14b2abff417 | 22b5fc7543df0efdcbdad26b2bc9bdf64831c5b3e2bc0c7f9d8208c026211268 | skill-up-agent-human-handoff-testing-b71cbd6c45b942e98ff23d6d074a83df | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run105-QA-047-agent-human-handoff-testing/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | bfd3ab45047bcab119f3c2ffc076960c1d4ba05c896020f34f75afa4029f0c27 | d66c6051267c9911467f14a0d5088aba773ed1aec9876bf0f1622849661e4c8e | 199df2ac3bdc9be3fa3749f0502f48f3547221766576f07defbb2b548f1af5cd | skill-up-agent-human-handoff-testing-e4b5bed98ffb4e208f92b21bf1556bde | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run105-QA-047-agent-human-handoff-testing/zh/run-manifest.json` |
