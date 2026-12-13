@@ -1518,3 +1518,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 1 PASS / 2 FAIL | 78d651dcf71bedbc30ad33358b3b1e55ce6587e4aa5bafa0c2fcb98f6cfe5d9b | 94c5c91a8af1f3ae0f68053ed467cd38eb6ad1b17e116c505a2273250507b91d | d2f4914ac67ef36f10e53260818300d88a15098d9ce89f381b2a8d9359ae32b8 | skill-up-ai-e2e-test-generation-429ff867ab524ba5bf2452072b3d66d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run92-QA-009-ai-e2e-test-generation/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | 98d2c39063e76b9b7b1cf199eaf382c2571723586c93ebef781376b7e52b7070 | b7333840476303b102101d8366ff277ee5d3cd8edaf0418ec7759b976b1e8af8 | 16e5b313c39a9406c4d3bf47d020153a0be44da5c06b2b700392078ed801b995 | skill-up-ai-e2e-test-generation-3946c56e3c3b44a0b4c78fb0bc203535 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run92-QA-009-ai-e2e-test-generation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 93 Update (Dec 13, 2026)
+
+All three queued cases for QA-010 `ai-test-data-synthesis` previously had only ERROR outcomes. Each language was recovered once; EN and ZH both returned 3/3 PASS with 0 ERROR. EN/ZH took 306.1/123.4 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and commit `dcbe3cad`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 44/196 case attempts (36 PASS, 8 FAIL), with 152 queued cases remaining; 11/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 653/806 cases; 214/262 language targets have at least one effective result, while 48 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 91c3b6389ad45f25c77a35a09d7b862f5ef571781f51c6219b95234395d6173c | 7a9e8da9c6a614fc84399bdf3395bb1e3c0801a67f633b5ec4c24ff5ae0434f8 | 6799c37a2e6c0cfd41fbe27e8f47a62a30f01cff211135395429c4350f1dfcb7 | skill-up-ai-test-data-synthesis-968f1f5141974963825e6e69a4fba4d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run93-QA-010-ai-test-data-synthesis/en/run-manifest.json` |
+| ZH | 3/3 PASS | 4e5742da1a17c0499e7562c05bbcc7155c731eaa94ebc22e2dd3de87aa53f9f4 | eea1938eba143ff2519a5049e9ce36e5284adad476edee006e28e0397e493e69 | e77fef59bbdf107248ed216335334bf5f40400da0b3ee62c4b3ec2e8cfc118ab | skill-up-ai-test-data-synthesis-af6f8a38c08244d08a6f022ed3eaa4b4 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run93-QA-010-ai-test-data-synthesis/zh/run-manifest.json` |
