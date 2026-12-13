@@ -1402,3 +1402,13 @@ QA-126 当前 EN/ZH 包哈希与 W1 readiness 一致。双语完整 3-case Eval 
 ### W3-Lite 单轮队列复核（2026-12-13）
 
 复核 W1 readiness 中的 262 个语言目标：当前包哈希均与 W1 基线一致，且每个目标至少有一条同哈希 W3 manifest。QA-127 agent-tool-output-trust-testing 的 EN/ZH 当前包 W3-Lite 记录已存在，各为 2 PASS / 1 语义 FAIL，因此不再重跑。按“一目标一轮、语义 FAIL 与 ERROR 不自动重试”的既定规则，当前队列没有可新增的目标。单轮有效模型覆盖仍为 218/262 targets、678/806 cases；44 targets / 114 cases尚无有效模型结果；严格双轮仍为 48/262 targets、156/806 cases。QA-218 quality-risk-analysis 不在现有 W1 readiness 的 262 个目标内，不纳入当前覆盖统计；若扩展到该候选，需先更新目标范围并补当前包 W1 基线。本次队列复核没有启动新 Eval。
+
+### W3-Lite ERROR 恢复 Run 83 更新（2026-12-13）
+
+QA-059 multi-agent-workflow-evaluation 的 ZH 仅有 edge-scope-boundary 曾为 ERROR；本次在独立 recovery 目录单例恢复，PASS，用时 105.7 秒。EN 没有 ERROR-only case，无需重跑。使用 skill-up 0.15.0、Codex CLI 0.171.0、gpt-6-luna / max、parallelism 2；rollout 已核实模型与强度。包哈希与 W1 readiness 一致，前后输入指纹均为 8c348817234da78da2e84d29edf143bcd59b50a2abef6393dec4e65f94774617，raw report SHA-256 为 9489addf379cdf894fbc87556e7e1dea67736a2a7221b4203597f96bd58fa1ad，重算匹配。原 ERROR manifest 保留，未重跑任何已有 PASS/FAIL case。运行 commit 为 7531105764419b12fddf7f0804b44ac64b97775d，dirty_path_count=1（既有 .gitignore 改动）。
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| ZH | edge-scope-boundary PASS (recovery) | c6121329285e042a0cd517b8cb7848bf8118db93e1b1f04597a1f2db6ad38e94 | 8c348817234da78da2e84d29edf143bcd59b50a2abef6393dec4e65f94774617 | 9489addf379cdf894fbc87556e7e1dea67736a2a7221b4203597f96bd58fa1ad | skill-up-multi-agent-workflow-evaluation-81a97c41040d4349bd5f3072a36a2b9f | .skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run83-QA-059-multi-agent-workflow-evaluation/zh/run-manifest.json |
+
+按当前 W1 包哈希逐 case 汇总 W3 manifests，恢复前有 610/806 个 case 获得 PASS/FAIL 结果，196 个 case 仅有 ERROR，涉及 69 个语言目标；本次恢复 1 个，现有 611/806 个有效模型结果，剩余 195 个 ERROR-only case。此 case 级核对与此前记录的 44 targets / 114 cases 不一致；后续进度以该哈希与 case ID 去重审计为准。
