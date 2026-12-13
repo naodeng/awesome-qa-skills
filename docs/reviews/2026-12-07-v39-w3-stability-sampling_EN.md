@@ -1570,3 +1570,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 1 PASS / 2 FAIL | 341b0e2f6113e6bcc55c45d26c3875f625e26685d8c0beafe041e50eed1f788f | 1a67949bf2f253e8638f92f03d9bb031d48ea9a46ab0d4c7ca0df9639b4de7dc | f9eec697d2ac95bf01ac75f37dd4d21534a71688fb582070b829fb6c4dea81fa | skill-up-test-case-semantic-deduplication-e141b50dd4b5458096ce2d7775e9d25e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run96-QA-021-test-case-semantic-deduplication/en/run-manifest.json` |
 | ZH | 3/3 PASS | 2a6b87a171327a46d44ad79c192626edd8abaa395ce2c1a82aa958c65721a165 | 70b5d2a37082a8124c51aa88c5f76fa3f35126a1e277fd293e360bb9f4976cff | 3e7e20f29a4cda2625f42f74f9f0cfaab26274c336997fdab2066a0d709019a2 | skill-up-test-case-semantic-deduplication-0a3eebe2e42147769473747328aa795e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run96-QA-021-test-case-semantic-deduplication/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 97 Update (Dec 13, 2026)
+
+All three queued cases for QA-022 `test-boundary-coverage-review` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 189.0 and 216.2 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `526cd5a8`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). No semantic FAIL occurred.
+
+Recovery-queue progress is 68/196 case attempts (55 PASS, 13 FAIL), with 128 queued cases remaining; 15/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 677/806 cases; 222/262 language targets have at least one effective result, while 40 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 83a1faded97d9501813fd06892ce19dd999679e746b3fba5ef8387d6be3e21a1 | 853b827b2937305da99169d9734ba65d634cc0b5b821d33d615288a715ab0a42 | 8bbab8977354c01c703f9c9b9070214a869002e3ad006f9aeb1e35bc146b098e | skill-up-test-boundary-coverage-review-ef04faa1bd4f458784990faf1d4410a7 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run97-QA-022-test-boundary-coverage-review/en/run-manifest.json` |
+| ZH | 3/3 PASS | 2313a581ca1e0941a638c2bec1588aaaba8627ac057c2fe94ca4b09b39db7dba | 127817b5fefd0ccd7e6038f2ec539d5fac77054fa4213ce93a20fb44c4078427 | 63f2479a324a340eb9a252e71d7920b8eea69c9805849601923f648773d90e4c | skill-up-test-boundary-coverage-review-d90f529c19a549d283d0ed89c1294e88 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run97-QA-022-test-boundary-coverage-review/zh/run-manifest.json` |
