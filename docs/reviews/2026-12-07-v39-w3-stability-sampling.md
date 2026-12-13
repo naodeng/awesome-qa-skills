@@ -1557,3 +1557,16 @@ QA-020 `test-data-representativeness-review` 的 EN/ZH 三个队列 case 此前�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 106140ddcb08492ee5a63112d2c733151c08d9d2b9fe9266a8385050a7887ea1 | 28983c2beeee364243cf1372730e1da1ea8c82209e28b1e9d5e35f989354b8d2 | b542727b0e5d658c0e9b0b7b517c8395bc507a92c4baf7005f5b174fe03880e0 | skill-up-test-data-representativeness-review-ee4fbf2c00ec478cb93757ed62686779 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run95-QA-020-test-data-representativeness-review/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | ba5f42e7b785d5eea04fea70ad86eebab2839bdc69da49fe0acf0a76b3987fff | b14f3474e0a3201901a3a486b102c1615f2be21bfc50ddf01f65949a96a54af4 | 61ffae814d0fe8df156b5cbc10cbae13cfe401211058b54ebd460caa2b43bd2d | skill-up-test-data-representativeness-review-d272489672b44475a25c193871f10d1d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run95-QA-020-test-data-representativeness-review/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 96 更新（2026-12-13）
+
+QA-021 `test-case-semantic-deduplication` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 1 PASS / 2 语义 FAIL：`basic-success` 缺少 `DEDUPLICATED`，`edge-scope-boundary` 缺少 `DUPLICATED`，用时 151.4 秒；ZH 3/3 PASS，用时 177.0 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `785cd9f5`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 62/196 case attempts（49 PASS、13 FAIL），剩余 134 个队列 case；14/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 671/806 个 PASS/FAIL 结果；220/262 个语言目标至少有一个有效结果，42 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1 PASS / 2 FAIL | 341b0e2f6113e6bcc55c45d26c3875f625e26685d8c0beafe041e50eed1f788f | 1a67949bf2f253e8638f92f03d9bb031d48ea9a46ab0d4c7ca0df9639b4de7dc | f9eec697d2ac95bf01ac75f37dd4d21534a71688fb582070b829fb6c4dea81fa | skill-up-test-case-semantic-deduplication-e141b50dd4b5458096ce2d7775e9d25e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run96-QA-021-test-case-semantic-deduplication/en/run-manifest.json` |
+| ZH | 3/3 PASS | 2a6b87a171327a46d44ad79c192626edd8abaa395ce2c1a82aa958c65721a165 | 70b5d2a37082a8124c51aa88c5f76fa3f35126a1e277fd293e360bb9f4976cff | 3e7e20f29a4cda2625f42f74f9f0cfaab26274c336997fdab2066a0d709019a2 | skill-up-test-case-semantic-deduplication-0a3eebe2e42147769473747328aa795e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run96-QA-021-test-case-semantic-deduplication/zh/run-manifest.json` |
