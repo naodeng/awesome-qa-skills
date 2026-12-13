@@ -1544,3 +1544,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | b038f830ef0e32648fd05750e5e5472669ca9dcc2e06d6b694970be0c0311f95 | 34dad16b3084b3a1f2f30d243600529af21b5ed128a0defe7a96a20964d560fc | 7fa0432742d718e66615ce9bcb92d3a5aada2c525f36b32819150478f40ab79a | skill-up-test-mock-effectiveness-analysis-0c023d1befcc4097bf557f06b22e6cf2 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run94-QA-019-test-mock-effectiveness-analysis/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | 9519a928767d8673aa26227e01cc43554ad4fd62ff68c459ee822ebe7bfb179d | c1589f50eee3e29ea4e333b80d705980521f2fb07efb058341a5fe866e9c4b4e | ed713ed7b168a7a3a76bab84aa365e0e9d3823a961253576fe08536d95d4c830 | skill-up-test-mock-effectiveness-analysis-60212971c2fa469985848f745a10bc8f | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run94-QA-019-test-mock-effectiveness-analysis/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 95 Update (Dec 13, 2026)
+
+All three queued cases for QA-020 `test-data-representativeness-review` previously had only ERROR outcomes; each language was recovered once. EN returned 3/3 PASS in 150.1 seconds. ZH returned 2 PASS / 1 semantic FAIL in 125.3 seconds because `basic-success` omitted `REPRESENTATIVE`. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and commit `b41cc17e`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). The semantic FAIL is not rerun.
+
+Recovery-queue progress is 56/196 case attempts (45 PASS, 11 FAIL), with 140 queued cases remaining; 13/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 665/806 cases; 218/262 language targets have at least one effective result, while 44 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 106140ddcb08492ee5a63112d2c733151c08d9d2b9fe9266a8385050a7887ea1 | 28983c2beeee364243cf1372730e1da1ea8c82209e28b1e9d5e35f989354b8d2 | b542727b0e5d658c0e9b0b7b517c8395bc507a92c4baf7005f5b174fe03880e0 | skill-up-test-data-representativeness-review-ee4fbf2c00ec478cb93757ed62686779 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run95-QA-020-test-data-representativeness-review/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | ba5f42e7b785d5eea04fea70ad86eebab2839bdc69da49fe0acf0a76b3987fff | b14f3474e0a3201901a3a486b102c1615f2be21bfc50ddf01f65949a96a54af4 | 61ffae814d0fe8df156b5cbc10cbae13cfe401211058b54ebd460caa2b43bd2d | skill-up-test-data-representativeness-review-d272489672b44475a25c193871f10d1d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run95-QA-020-test-data-representativeness-review/zh/run-manifest.json` |

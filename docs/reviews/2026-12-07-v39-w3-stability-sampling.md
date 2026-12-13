@@ -1544,3 +1544,16 @@ QA-019 `test-mock-effectiveness-analysis` 的 EN/ZH 三个队列 case 此前均�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | b038f830ef0e32648fd05750e5e5472669ca9dcc2e06d6b694970be0c0311f95 | 34dad16b3084b3a1f2f30d243600529af21b5ed128a0defe7a96a20964d560fc | 7fa0432742d718e66615ce9bcb92d3a5aada2c525f36b32819150478f40ab79a | skill-up-test-mock-effectiveness-analysis-0c023d1befcc4097bf557f06b22e6cf2 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run94-QA-019-test-mock-effectiveness-analysis/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | 9519a928767d8673aa26227e01cc43554ad4fd62ff68c459ee822ebe7bfb179d | c1589f50eee3e29ea4e333b80d705980521f2fb07efb058341a5fe866e9c4b4e | ed713ed7b168a7a3a76bab84aa365e0e9d3823a961253576fe08536d95d4c830 | skill-up-test-mock-effectiveness-analysis-60212971c2fa469985848f745a10bc8f | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run94-QA-019-test-mock-effectiveness-analysis/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 95 更新（2026-12-13）
+
+QA-020 `test-data-representativeness-review` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 3/3 PASS，用时 150.1 秒；ZH 为 2 PASS / 1 语义 FAIL，用时 125.3 秒，`basic-success` 缺少 `REPRESENTATIVE`。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `b41cc17e`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 56/196 case attempts（45 PASS、11 FAIL），剩余 140 个队列 case；13/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 665/806 个 PASS/FAIL 结果；218/262 个语言目标至少有一个有效结果，44 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 106140ddcb08492ee5a63112d2c733151c08d9d2b9fe9266a8385050a7887ea1 | 28983c2beeee364243cf1372730e1da1ea8c82209e28b1e9d5e35f989354b8d2 | b542727b0e5d658c0e9b0b7b517c8395bc507a92c4baf7005f5b174fe03880e0 | skill-up-test-data-representativeness-review-ee4fbf2c00ec478cb93757ed62686779 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run95-QA-020-test-data-representativeness-review/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | ba5f42e7b785d5eea04fea70ad86eebab2839bdc69da49fe0acf0a76b3987fff | b14f3474e0a3201901a3a486b102c1615f2be21bfc50ddf01f65949a96a54af4 | 61ffae814d0fe8df156b5cbc10cbae13cfe401211058b54ebd460caa2b43bd2d | skill-up-test-data-representativeness-review-d272489672b44475a25c193871f10d1d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run95-QA-020-test-data-representativeness-review/zh/run-manifest.json` |
