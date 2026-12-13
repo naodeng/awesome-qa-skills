@@ -1479,3 +1479,16 @@ QA-006 `ai-unit-test-generation` 的 EN/ZH 三个队列 case 此前均为 ERROR-
 | EN | basic-success FAIL；edge-scope-boundary PASS | bbe2505974d3aae7792ab1d0549fcc00177da57a399f8d07d140a0d9959fc5c4 | 46f118b5cbd2fad0b10994bf5d7b99b009ff28e71df2c55a916c5aeef30ff364 | fe310833ed950a2ab4a38afde1cf89f94b2155d9cec04d2cd9ab934b4dee5ced | skill-up-ai-unit-test-generation-1246f410bf5f40feb07a8032692d4d2b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run89-QA-006-ai-unit-test-generation/en-resume/run-manifest.json` |
 | EN partial | edge-incomplete-input PASS from skill-up output; not manifest-backed | bbe2505974d3aae7792ab1d0549fcc00177da57a399f8d07d140a0d9959fc5c4 | 48769dbbfda75d2e76a6fd340135811b217b5e083e7590a39dd937013579a893 | no report.json; `last-message.txt` SHA-256 `a8d1da5faa31b9d8830f47fe7ad33764da10618aa1241814119ca6708cdcc783`; rollout SHA-256 `ee8f47d487cb570856e3cc74b88ef7ef76bbf9a522904c9e5db79c987564371b` | skill-up-ai-unit-test-generation-b5c3c4aa39b64863beede0aa88145a5a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run89-QA-006-ai-unit-test-generation/en/run-manifest.json`; case output under `en/iteration-1/edge-incomplete-input/with_skill/outputs/agent/run/` |
 | ZH | basic-success FAIL；edge-incomplete-input + edge-scope-boundary PASS | caec3f3d21df0d277fee31efaab2181a16d29732a30c975167f1ee3f7e0e398c | fd453aa9c8a014b950bc8f938079d521e53efbcb6fea8bdc73a0d0cdc0d82c6f | cf90e653e7d4f389cb91b0752f9e58274565164f102e994d88592f8d94e3a9e7 | skill-up-ai-unit-test-generation-827d64b64b8a401b86054f2be05d8230 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run89-QA-006-ai-unit-test-generation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 90 更新（2026-12-13）
+
+QA-007 `ai-integration-test-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；两种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 329.5/381.1 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，commit `eb1d8992`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 26/196 case attempts（22 PASS、4 FAIL），剩余 170 个队列 case；8/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 635/806 个 PASS/FAIL 结果；208/262 个语言目标至少有一个有效结果，54 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 453455028e499801374134a489324d9bc4a0bdef74fe390ca87f7da96472e3d2 | a796e3d8d697d2f5afdbf6260ac5bcc1c68f8ac2826f9e039279c054ccd51dce | 0f5a75ae8e6e7796c6f568b57aac2eea5c0e21f91387e90f03f1f4615716b878 | skill-up-ai-integration-test-generation-11dd211c1a13481aa77c6f51cf633731 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run90-QA-007-ai-integration-test-generation/en/run-manifest.json` |
+| ZH | 3/3 PASS | 5125435d7160ec49b33928df6ed8c236ec3323a0930a28d4dceb14edc851c5e2 | f8e561907c4ede9a70c1c830f28fbfd3296484352027dcfcd845832f3ca9bcdd | 19977dc0982d1b3dd7c265f6e9ce279d8978c51838ed175ebed34634fb36cb89 | skill-up-ai-integration-test-generation-08b0ad3664f74afd8a29d36125fa0579 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run90-QA-007-ai-integration-test-generation/zh/run-manifest.json` |
