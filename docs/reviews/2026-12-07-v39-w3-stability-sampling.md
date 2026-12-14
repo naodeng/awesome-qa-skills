@@ -1687,3 +1687,16 @@ QA-047 `agent-human-handoff-testing` 的 EN/ZH 三个队列 case 此前均只有
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | 5662238fce0c5ecf7f82b621e4e1443693feb7ca9b2789b8116927589d1acb36 | 7600e010e686a09790f55030e7ab5589167c4781956334f594d8e14b2abff417 | 22b5fc7543df0efdcbdad26b2bc9bdf64831c5b3e2bc0c7f9d8208c026211268 | skill-up-agent-human-handoff-testing-b71cbd6c45b942e98ff23d6d074a83df | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run105-QA-047-agent-human-handoff-testing/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | bfd3ab45047bcab119f3c2ffc076960c1d4ba05c896020f34f75afa4029f0c27 | d66c6051267c9911467f14a0d5088aba773ed1aec9876bf0f1622849661e4c8e | 199df2ac3bdc9be3fa3749f0502f48f3547221766576f07defbb2b548f1af5cd | skill-up-agent-human-handoff-testing-e4b5bed98ffb4e208f92b21bf1556bde | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run105-QA-047-agent-human-handoff-testing/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 106 更新（2026-12-13）
+
+QA-049 `agent-cost-efficiency-evaluation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。两侧均为 2 PASS / 1 语义 FAIL，失败均为 `basic-success`：输出未包含 `EFFICIENT` 与 `BUDGET`。EN/ZH 用时 121.3/187.0 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `2db4ed54`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 122/196 case attempts（99 PASS、23 FAIL），剩余 74 个队列 case；24/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 731/806 个 PASS/FAIL 结果；242/262 个语言目标至少有一个有效结果，20 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | f12f0cc874c12bb8669114d2c7dea7e837a7e2530e2de840f9d38a10662d8e6d | d9121ea61421bac1c8b5923bbc6ba8a0174da532f95b0a6feb4b60e37fa4434c | 8b50a454e51da146d80e8d5c01f850a7f19d252b7f51320c5cd20bc03bce5572 | skill-up-agent-cost-efficiency-evaluation-6252ab8e3a74455583f5c60dcdfb54b8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run106-QA-049-agent-cost-efficiency-evaluation/en/run-manifest.json` |
+| ZH | 2 PASS / 1 FAIL | df00c7c683736d7181c97efc76f9555fba3f91d5dd18cdebb4006fb10c5ba891 | e737f1e09673b634f86a7f7c49aeeae143ec1f8ffbcf5016a9cd96ce58f21322 | 0f32e0bf4681c88ca92562b7d77a18295faaa339f240d7a75c2fd5599965384f | skill-up-agent-cost-efficiency-evaluation-592a7fc473934663817d681397a9702c | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run106-QA-049-agent-cost-efficiency-evaluation/zh/run-manifest.json` |
