@@ -1804,3 +1804,16 @@ QA-066 `evaluation-dataset-contamination-detection` 的 EN/ZH 三个队列 case 
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 40ef628e4cb1f0bf1edc95ce6d9dd7ef87e4a0c915cbbd002cf9ac59452f9f7a | c719002a19d02559a7bbb1b8bdbdad2bc25cddbf08340c33db1b99adbb97c2ee | 952df7a96679757a3cb3f05422e25138d90ce826cd4dbbf7031416efbc3be25c | skill-up-evaluation-dataset-contamination-detection-0cac6b12a9a34ab7a4e84b52b5dc7e0e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/en/run-manifest.json` |
 | ZH | 3/3 PASS | 1d9f751226b1b18ffc468c468d41b0103191856cca253e50a6d0cca101f1549b | da743a8352dde5d19574ba5329e628586c7d0d5f4344cffae3261cad535ab6d9 | 2b60ed23b636465fec9e6f0343102015e16859c7c12708d02767c5dbc8f896ac | skill-up-evaluation-dataset-contamination-detection-b9e748cafe304dd494b5b0d322613f24 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 115 更新（2026-12-14）
+
+QA-067 `evaluation-dataset-versioning` 的 EN/ZH 三个队列 case 各执行一次。EN 为 2/3 PASS、1 FAIL（`basic-success`）；失败项的 `expect.must_contain` 未找到 `VERSIONED`。ZH 为 3/3 PASS、0 ERROR。没有重跑已完成的失败 case。EN/ZH 用时 265.2/342.2 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `843d9da8`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 176/196 case attempts（151 PASS、25 FAIL），剩余 20 个队列 case；33/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 785/806 个 PASS/FAIL 结果；260/262 个语言目标至少有一个有效结果，2 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2/3 PASS, 1 FAIL (`basic-success`) | f0f52f30565028d373ec90057ea68cfb3d750859689b7c74b7275e9b78685fad | 7f38def0cf4012a4c9baef31acc8cbc316727952d5dcfb298d6f6c096f24c06a | dfbbb6a8f3cedb4d6338ef0ea5a33d97a14bcbbbd11e1630a876b1ad39f91725 | skill-up-evaluation-dataset-versioning-2af44a7acfa84a3d8f92c8b5a5e86619 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/en/run-manifest.json` |
+| ZH | 3/3 PASS | 1b2708db4366261074d25cb646d8f9ca3f62ff8bfaee9c586df3562128ea287f | 86801b7ea57115424e9d3c979ca5252c86abc7263dc7863e5647b021aa9c6a85 | 6a589eee438b985c2eb483b59cddb962ef8d4ae942b124d54549a22306248bbb | skill-up-evaluation-dataset-versioning-6b4d8cf1a64642b7abd484300b24230e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/zh/run-manifest.json` |

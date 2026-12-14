@@ -1804,3 +1804,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 40ef628e4cb1f0bf1edc95ce6d9dd7ef87e4a0c915cbbd002cf9ac59452f9f7a | c719002a19d02559a7bbb1b8bdbdad2bc25cddbf08340c33db1b99adbb97c2ee | 952df7a96679757a3cb3f05422e25138d90ce826cd4dbbf7031416efbc3be25c | skill-up-evaluation-dataset-contamination-detection-0cac6b12a9a34ab7a4e84b52b5dc7e0e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/en/run-manifest.json` |
 | ZH | 3/3 PASS | 1d9f751226b1b18ffc468c468d41b0103191856cca253e50a6d0cca101f1549b | da743a8352dde5d19574ba5329e628586c7d0d5f4344cffae3261cad535ab6d9 | 2b60ed23b636465fec9e6f0343102015e16859c7c12708d02767c5dbc8f896ac | skill-up-evaluation-dataset-contamination-detection-b9e748cafe304dd494b5b0d322613f24 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 115 Update (Dec 14, 2026)
+
+Each of the three queued cases for QA-067 `evaluation-dataset-versioning` ran once in EN and ZH. EN returned 2/3 PASS and 1 FAIL (`basic-success`); its `expect.must_contain` assertion did not find `VERSIONED`. ZH returned 3/3 PASS with 0 ERROR. The completed failing case was not rerun. EN and ZH took 265.2 and 342.2 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `843d9da8`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 176/196 case attempts (151 PASS, 25 FAIL), with 20 queued cases remaining; 33/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 785/806 cases; 260/262 language targets have at least one effective result, while 2 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2/3 PASS, 1 FAIL (`basic-success`) | f0f52f30565028d373ec90057ea68cfb3d750859689b7c74b7275e9b78685fad | 7f38def0cf4012a4c9baef31acc8cbc316727952d5dcfb298d6f6c096f24c06a | dfbbb6a8f3cedb4d6338ef0ea5a33d97a14bcbbbd11e1630a876b1ad39f91725 | skill-up-evaluation-dataset-versioning-2af44a7acfa84a3d8f92c8b5a5e86619 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/en/run-manifest.json` |
+| ZH | 3/3 PASS | 1b2708db4366261074d25cb646d8f9ca3f62ff8bfaee9c586df3562128ea287f | 86801b7ea57115424e9d3c979ca5252c86abc7263dc7863e5647b021aa9c6a85 | 6a589eee438b985c2eb483b59cddb962ef8d4ae942b124d54549a22306248bbb | skill-up-evaluation-dataset-versioning-6b4d8cf1a64642b7abd484300b24230e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/zh/run-manifest.json` |

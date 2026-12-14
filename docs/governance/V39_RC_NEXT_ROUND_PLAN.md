@@ -740,3 +740,9 @@ QA-058 `multi-agent-responsibility-tracing` 的 EN/ZH 三个队列 case 此前�
 QA-066 `evaluation-dataset-contamination-detection` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 125.9/146.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `53248f96`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
 
 恢复队列进度为 170/196 case attempts（146 PASS、24 FAIL），剩余 26 个队列 case；32/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 779/806 个 PASS/FAIL 结果；258/262 个语言目标至少有一个有效结果，4 个仍没有。
+
+### W3-Lite ERROR 恢复 Run 115 更新（2026-12-14）
+
+QA-067 `evaluation-dataset-versioning` 的 EN/ZH 三个队列 case 各执行一次。EN 为 2/3 PASS、1 FAIL（`basic-success`）；失败项的 `expect.must_contain` 未找到 `VERSIONED`。ZH 为 3/3 PASS、0 ERROR。没有重跑已完成的失败 case。EN/ZH 用时 265.2/342.2 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `843d9da8`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 176/196 case attempts（151 PASS、25 FAIL），剩余 20 个队列 case；33/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 785/806 个 PASS/FAIL 结果；260/262 个语言目标至少有一个有效结果，2 个仍没有。
