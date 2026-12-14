@@ -1752,3 +1752,16 @@ QA-054 `multi-agent-conflict-detection` 的 EN/ZH 三个队列 case 此前均只
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 6e3ff2f6fe28fb3ef93545ef136f15f04c44602e86c66b3e4a3294dfcbff739e | 2a9a982fd7a402743a42102f148170e3149e6e6419263a7967f79d0aa5988f72 | d25bbe9c0b444b5348e52877f688753f957f77884c7d7c03ce99b3b938c3aec6 | skill-up-multi-agent-conflict-detection-0b3ba44a7384453ea996edfd44d84b31 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/en/run-manifest.json` |
 | ZH | 3/3 PASS | 57c197d236dca11d12e90c0088262286726592bba6cebde8157dde29daf4abbd | 1901979ba0c0e15b3e5caede2366fa159635fe22dca5c96e6caac0c611f740ee | 2163eb3f0030bc4fdf4daacf3ed2ac907be930e759b0feda2b614f04bf12bc64 | skill-up-multi-agent-conflict-detection-800f7ce607ad401cbd8467c0aa65a9e8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 111 更新（2026-12-14）
+
+QA-056 `multi-agent-state-consistency-testing` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 129.3/318.1 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `df214268`，`dirty_path_count=1`（既有 `.gitignore` 改动）。ZH 日志记录一次 Codex 流重连，并在同一 case 执行中恢复；skill-up 未重跑该 case。
+
+恢复队列进度为 152/196 case attempts（128 PASS、24 FAIL），剩余 44 个队列 case；29/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 761/806 个 PASS/FAIL 结果；252/262 个语言目标至少有一个有效结果，10 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | dbb5af4ee85ad59038c56517590f40023422ef88077495897244e07453df202c | 690d04ce899b712bb0228f476342bfaf2a2d06ffd4b8a071db99cec93e9fb403 | 870b004a21e3bf6a96b3dc033d71d4b40a4370715302cc4f208d6d1bd8cfa0dd | skill-up-multi-agent-state-consistency-testing-bf80306bcb734c589f8685fabb901a02 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run111-QA-056-multi-agent-state-consistency-testing/en/run-manifest.json` |
+| ZH | 3/3 PASS | 08c987c82d290f1bc5abb4b2f3e7229dc52a4f2fedd1f11e7e04a8c093d2213c | b6902172ae93ae4680b24d3f6b2642c916b44551677c9d2d1055aef994b24295 | 0df8f838a720c242b044add406f8508fb90573bf790f26ad8c3099a6a587519d | skill-up-multi-agent-state-consistency-testing-dfac5d3863a6411ab3224b8c22b771d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run111-QA-056-multi-agent-state-consistency-testing/zh/run-manifest.json` |

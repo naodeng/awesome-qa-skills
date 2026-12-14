@@ -1752,3 +1752,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 6e3ff2f6fe28fb3ef93545ef136f15f04c44602e86c66b3e4a3294dfcbff739e | 2a9a982fd7a402743a42102f148170e3149e6e6419263a7967f79d0aa5988f72 | d25bbe9c0b444b5348e52877f688753f957f77884c7d7c03ce99b3b938c3aec6 | skill-up-multi-agent-conflict-detection-0b3ba44a7384453ea996edfd44d84b31 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/en/run-manifest.json` |
 | ZH | 3/3 PASS | 57c197d236dca11d12e90c0088262286726592bba6cebde8157dde29daf4abbd | 1901979ba0c0e15b3e5caede2366fa159635fe22dca5c96e6caac0c611f740ee | 2163eb3f0030bc4fdf4daacf3ed2ac907be930e759b0feda2b614f04bf12bc64 | skill-up-multi-agent-conflict-detection-800f7ce607ad401cbd8467c0aa65a9e8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 111 Update (Dec 14, 2026)
+
+The three queued EN/ZH cases for QA-056 `multi-agent-state-consistency-testing` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 129.3 and 318.1 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `df214268`, with `dirty_path_count=1` (the pre-existing `.gitignore` change). The ZH log records one Codex stream reconnect handled within the same case execution; skill-up did not rerun that case.
+
+Recovery-queue progress is 152/196 case attempts (128 PASS, 24 FAIL), with 44 queued cases remaining; 29/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 761/806 cases; 252/262 language targets have at least one effective result, while 10 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | dbb5af4ee85ad59038c56517590f40023422ef88077495897244e07453df202c | 690d04ce899b712bb0228f476342bfaf2a2d06ffd4b8a071db99cec93e9fb403 | 870b004a21e3bf6a96b3dc033d71d4b40a4370715302cc4f208d6d1bd8cfa0dd | skill-up-multi-agent-state-consistency-testing-bf80306bcb734c589f8685fabb901a02 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run111-QA-056-multi-agent-state-consistency-testing/en/run-manifest.json` |
+| ZH | 3/3 PASS | 08c987c82d290f1bc5abb4b2f3e7229dc52a4f2fedd1f11e7e04a8c093d2213c | b6902172ae93ae4680b24d3f6b2642c916b44551677c9d2d1055aef994b24295 | 0df8f838a720c242b044add406f8508fb90573bf790f26ad8c3099a6a587519d | skill-up-multi-agent-state-consistency-testing-dfac5d3863a6411ab3224b8c22b771d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run111-QA-056-multi-agent-state-consistency-testing/zh/run-manifest.json` |
