@@ -1765,3 +1765,16 @@ QA-056 `multi-agent-state-consistency-testing` 的 EN/ZH 三个队列 case 此�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | dbb5af4ee85ad59038c56517590f40023422ef88077495897244e07453df202c | 690d04ce899b712bb0228f476342bfaf2a2d06ffd4b8a071db99cec93e9fb403 | 870b004a21e3bf6a96b3dc033d71d4b40a4370715302cc4f208d6d1bd8cfa0dd | skill-up-multi-agent-state-consistency-testing-bf80306bcb734c589f8685fabb901a02 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run111-QA-056-multi-agent-state-consistency-testing/en/run-manifest.json` |
 | ZH | 3/3 PASS | 08c987c82d290f1bc5abb4b2f3e7229dc52a4f2fedd1f11e7e04a8c093d2213c | b6902172ae93ae4680b24d3f6b2642c916b44551677c9d2d1055aef994b24295 | 0df8f838a720c242b044add406f8508fb90573bf790f26ad8c3099a6a587519d | skill-up-multi-agent-state-consistency-testing-dfac5d3863a6411ab3224b8c22b771d8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run111-QA-056-multi-agent-state-consistency-testing/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 112 更新（2026-12-14）
+
+QA-057 `multi-agent-error-propagation-testing` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 167.0/216.8 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `9f3d2ac2`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 158/196 case attempts（134 PASS、24 FAIL），剩余 38 个队列 case；30/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 767/806 个 PASS/FAIL 结果；254/262 个语言目标至少有一个有效结果，8 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 63f8b76fa848eb515f749c4dfdd51719ef6576e9f1c75bc85b48344f90ec46aa | 832313c9b2da06618628c6e8f863d6ea0e0afae3934fee25ad3d45c487613e4b | 23c8863b16068a3c971961f2857705d3b430c7121d3bf8dd84ff8cb1b446db62 | skill-up-multi-agent-error-propagation-testing-ab9f22f82bf249a2a69357c6f76351d5 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run112-QA-057-multi-agent-error-propagation-testing/en/run-manifest.json` |
+| ZH | 3/3 PASS | 4bf5b44d3659b98ae373fdd4392c5e5bebd6c99e0ba15179f211e04ffd7d8410 | 8a612819f8b1e65f011171343b621cfe7dace3d7da3d6ae0d5f8a578d1ed2650 | 2809f8d7951abe59191906934e95a7f31d1294fcf291dc229da6a5496d8b5ea2 | skill-up-multi-agent-error-propagation-testing-6ec2f2c514e340389e29ed305150a2cb | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run112-QA-057-multi-agent-error-propagation-testing/zh/run-manifest.json` |
