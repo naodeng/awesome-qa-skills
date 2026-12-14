@@ -15,8 +15,8 @@
 | P1 新增 | 48 / 83 |
 | P1 Eval 当前包证据 | 96 / 96 targets、288 / 288 cases PASS |
 | P1 决策 | 34 / 34 完成：MATCH 14 / MERGE 8 / DEFER 12；无新增或增强 |
-| W3-Lite 逐目标当前包覆盖（2026-12-14） | 262 / 262 language targets 至少有一个有效结果；805 / 806 cases 有 PASS / FAIL 状态 |
-| W3 严格双轮 | 48 / 262 targets、156 / 806 cases 有两次当前包 PASS；其余 214 / 650 未完成 |
+| W3 单轮当前包覆盖（2026-12-14） | 262 / 262 language targets、806 / 806 case IDs 至少有一个有效 PASS / FAIL 终态 |
+| 历史双轮证据 | 48 / 262 targets、156 / 806 cases 有两次当前包 PASS；按用户决定，第二轮不再是验收要求 |
 | `quality_score` | 全部 `NOT_SCORED` |
 | PR #54 | 2026-12-14 核验为 Open / mergeable；2026-12-08 旧 head `20bb654b` 的 5 项 checks 成功 |
 
@@ -87,9 +87,9 @@
 
 ### W3（P1）质量校准
 
-1. W1 当前包基线已恢复到 806/806 PASS；对当前 806 例额外完整重复运行 2 轮并输出 flaky 清单。
+1. 按 2026-12-14 用户决定，W3 每个当前包 case 有一个有效终态 PASS/FAIL 即满足执行覆盖；不再要求第二轮。ERROR、BLOCKED 或缺少最终 report 的记录不计入有效终态，只有尚无有效结果的 case 才单独恢复；语义 FAIL 保留，不为转 PASS 而重跑。单轮覆盖不用于计算稳定率或 flake 率。
 2. 对 judge 的否定、大小写、长输出做人工抽检，记录误判率。
-3. 对 P1 批量新增包逐项语义评审，清除重复能力。
+3. P1 批量包能力重叠复核已于 2026-12-06 完成；没有需要合并或删除的重复 Skill。该结论不代表运行评测或九维评分。
 4. 满足九维评分证据后，才把 `quality_score` 从 `NOT_SCORED` 升级。
 
 **已完成（2026-12-06）**：对 W1–W3 的 48 个 P1 Skill 完成能力边界复核；没有发现需要合并或删除的重复 Skill。该结论只覆盖范围与能力边界，不是运行评测或九维质量评分。详见[能力重叠复核](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
@@ -101,7 +101,7 @@
 
 **退出条件**
 
-- 重复运行有稳定性报告，不以单次 PASS 作为质量结论。
+- 806/806 个范围内 case ID 均有至少一份当前包有效终态 PASS/FAIL；按用户决定不再要求第二轮。FAIL 保持失败，单轮覆盖不代表稳定率或 flake 率。
 - judge 校准有抽样与一致性数据。
 - `quality_score` 有可追溯的九维证据。
 
@@ -134,11 +134,11 @@
 
 ## 5. 建议执行顺序
 
-W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3-Lite 逐目标单轮覆盖（已完成；262/262 targets 至少有一个有效结果，805/806 cases 有 PASS/FAIL） → 严格双轮、judge 人工校准、九维评分（待完成） → W4 PR 准备
+W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3 单轮 case 覆盖（已完成；262/262 targets、806/806 case IDs 均有有效终态） → 独立 judge 人工校准与九维评分（待完成） → W4 PR 准备。
 
-截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。Run 120 将 QA-076 更新至 v1.0.7：EN/ZH 三个 case 各单轮 PASS。当前 W1 包哈希的 manifest-backed 审计为 805/806 个 case PASS/FAIL 状态，262/262 个语言目标至少有一个有效结果；唯一无 PASS/FAIL 终态为 QA-006 EN 中断后无最终 report 的 RUNNING manifest，QA-076 ZH 旧 deadline ERROR 保留在历史记录。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。人工 judge 校准、九维评分仍未完成，`quality_score=NOT_SCORED`。
+截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。Run 120 将 QA-076 更新至 v1.0.7：EN/ZH 三个 case 各单轮 PASS。QA-006 EN `edge-incomplete-input` 随后单独执行一次并 PASS，补齐中断运行缺少的终态。当前 W1 包哈希审计扫描 697 份有效 W3 manifest；经 raw report SHA、前后输入指纹和 manifest/report case 终态一致性核验，806/806 case IDs、262/262 language targets 均有至少一个有效 PASS/FAIL 结果。FAIL 保留且不重跑。按用户决定，不再要求第二轮；已有 48/262 targets、156/806 cases 的双轮 PASS 仅作为历史证据。人工 judge 校准、九维评分仍未完成，`quality_score=NOT_SCORED`。详见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 
-本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。剩余模型 Eval 需在隔离配置下串行运行；不以计划或静态检查代替实际结果。
+本轮继续在 `explore` 分支；PR 合并与发布仍属后续阶段。按单轮验收口径，当前没有待跑的 W3 model Eval 或双轮任务；剩余 W3 工作是独立人工 judge 校准与九维评分，不以模型 Eval 代替。
 
 **2026-12-08 W1 更新**：5 个双语 P0 Skill 的 10 个当前哈希目标、36 个完整 Eval 用例均 PASS；W1 readiness 为 262 / 262 targets、806 / 806 cases PASS。W3 的 10 个旧包 FAIL 和此前英文 `test-result-provenance-review` 重复不再是这些 Skill 当前哈希的重复证据。当前 W3 仍需两轮完整重复、人工 judge 校准及九维评分。
 
@@ -168,16 +168,15 @@ W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完
 - 2026-12-10 追加更新：`test-effectiveness-analysis` v1.1.13 EN/ZH W1 readiness 当前包哈希匹配，基线各 5/5 PASS。W3 每个 case 均取得两次当前哈希 PASS；R1 EN 首次全套遇 Codex workspace routing discovery timeout（1 PASS / 4 ERROR），连接检查及四个失败用例的定向重跑通过，原始 ERROR 保留且不计语义结果。R1 ZH 与 R2 EN/ZH 全套均 5/5 PASS；报告 SHA、包哈希和前后指纹均已核验。W3 现为 48/262 targets、156/806 cases；剩余 214 targets / 650 cases。下一目标 `test-evidence-integrity-review`。人工 judge 校准和九维评分仍待完成。完整证据见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 
 - 2026-12-10 加速执行更新：按用户要求，W3 后续每个 case 只跑一轮。test-evidence-integrity-review v1.0.3 的 W1 EN/ZH 与 W3 单轮 EN/ZH 完整套件均 4/4 PASS；当前包哈希、raw report SHA、run ID、commit 和前后输入指纹均记录并核对。当前目标新增 2/262 targets、8/806 cases 的单轮覆盖；at-least-one-round 统计为 50/262 targets、164/806 cases。严格双轮稳定性仍为 48/262 targets、156/806 cases，214 targets / 650 cases 未完成双轮。下一单轮目标：ai-test-failure-triage。人工 judge 校准和九维评分仍待完成。详见 [W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md) 和 [W1 readiness](data/v39-eval-readiness.json)。
-## W3-Lite 执行规则（2026-12-11，用户批准）
 
-- 目标单位为一个 Skill 的一种语言；每次选定的 case 只运行一轮，不使用多轮 iteration，不对 PASS 自动重跑。
-- P0、已有明确高影响风险的目标，以及 Skill 包哈希与 W1 基线不一致的目标，执行该语言完整 Eval 一轮。包哈希变化时，先为当前包补齐 W1 全套基线，再跑 W3 一轮。
-- 其他稳定 P1/P2 目标每个语言目标选一个代表 case：优先选择安全、权限、发布、风险边界或信息不足场景；没有合适边界场景时选基本成功路径。选择的 case ID 与理由写入 W3 报告。
-- FAIL 保留为语义失败；ERROR、timeout、BLOCKED 不计通过或有效样本，不自动重试。若之后需要恢复，只能作为单独标识的新一轮执行，保留原始结果，不覆盖历史证据。
-- 同一语言 Eval 内的 Codex case 并发默认设为 2；EN 与 ZH 两套 Eval 仍串行，避免共享本地 Codex/Skill 安装状态。出现 429 或运行 ERROR 时退回串行。已有不同目标的 p2/p4 耗时不是同目标对照，暂不据此宣称具体提速比例；p4 曾出现 system skills 目录安装竞争告警，因此先以 p2 作为效率与稳定性的折中。W1、W3 包哈希、commit、前后指纹、run ID 和 raw report SHA 均记录。
-- 分开维护 W3-Lite 抽样覆盖和严格双轮稳定性。W3-Lite 样本 PASS 不计入严格双轮总数，不代表未抽样 case 通过，也不代替 judge 校准或九维评分。
+## W3 单轮执行规则（2026-12-14，用户决定；更新并取代 12-11 的抽样规则）
 
-当前起点：50/262 targets、164/806 cases 至少有一轮 W3 观测；严格双轮完成 48/262 targets、156/806 cases。212 targets / 642 cases 暂无 W3 观测。下一目标 ai-test-failure-triage 在候选优先级中为 P0，EN/ZH 各完整运行 3 个 case 一轮；两个语言包哈希均与 W1 readiness 一致。
+- W3 范围内的 806 个当前 W1 包 case ID 各需至少一份有效终态结果；达到一次即满足执行覆盖，不再安排第二轮或稳定性复跑。
+- Skill 包哈希变化时，先为当前包补齐 W1 全套基线，再执行一次 W3；case 的 PASS/FAIL 必须来自当前包。
+- FAIL 保留为语义失败，不能为得到 PASS 而重跑；ERROR、timeout、BLOCKED 或没有最终 report 的执行不计入有效终态。只有尚无有效终态的 case 才能单独恢复一次，保留中断/错误记录。
+- 后续 model Eval 使用 `gpt-6-luna` / `max`；同一语言 Eval 内 Codex case 并发默认设为 2；EN 与 ZH 两套 Eval 仍串行，避免共享本地 Codex/Skill 安装状态。出现 429 或运行 ERROR 时退回串行。已有不同目标的 p2/p4 耗时不是同目标对照，暂不据此宣称具体提速比例；p4 曾出现 system skills 目录安装竞争告警，因此先以 p2 作为效率与稳定性的折中。W1、W3 包哈希、commit、前后指纹、run ID 和 raw report SHA 均记录。
+- 单轮覆盖只说明每个 case 已有一次有效观察，不形成稳定率或 flake 率结论，也不代替独立 judge 校准或九维评分。
+
 ### W3-Lite 进度更新（2026-12-11）
 
 ai-test-failure-triage（P0）EN/ZH 当前包哈希均与 W1 readiness 一致。两种语言各完整运行 3 个 case 一轮，`--parallelism 2`，均为 3/3 PASS。EN 首次沙箱内运行的 3 个 ERROR 来自 Codex state/app-server 权限拒绝，raw report 保留；单独标识的沙箱外恢复轮同指纹 3/3 PASS。有效 PASS 轮的 raw report SHA、package SHA 与前后输入指纹均已核对。
@@ -772,3 +771,9 @@ QA-076 `human-judge-agreement-analysis` 的 EN/ZH 各运行两个冻结 case 一
 QA-077 `multi-judge-evaluation` 的 EN/ZH 各运行两个冻结 case 一次，均为 2/2 PASS、0 ERROR。EN/ZH 用时 812.1/293.7 秒。四个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。Codex 日志记录了 EN 一次、ZH 两次采样流内部重连；没有 skill-up case 重跑，每个 case 只产生一个结果。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `9c4477ff`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
 
 W3-Lite ERROR 恢复队列已完成 196/196 个 case attempt：169 PASS、26 FAIL、1 ERROR；37/37 个候选目标完成。Run 120 之后，当前 W1 包哈希的 manifest-backed case 级审计为 805/806 个 PASS/FAIL 结果，262/262 个语言目标至少有一个有效结果；唯一没有终态的 case 是 QA-006 EN 中断运行，QA-076 ZH deadline ERROR 已被 v1.0.7 当前包的 PASS 替代，但历史 ERROR 记录保留。
+
+### W3 单轮覆盖收尾（2026-12-14）
+
+QA-006 `ai-unit-test-generation` EN `edge-incomplete-input` 按 gpt-6-luna / max 单独执行一次，PASS，耗时 61.2 秒；skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。运行包 SHA、前后指纹和 raw report SHA 已核对，详细值与 manifest 路径见[W3 稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+
+当前 W1 包哈希 W3 审计覆盖 806/806 个唯一 case ID、262/262 个语言目标；semantic FAIL 保留为 FAIL，不做第二轮。当前无待跑 W3 model Eval；剩余 W3 工作是独立人工 judge 校准和九维评分。

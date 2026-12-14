@@ -4,9 +4,15 @@
 
 ## Status
 
-**Current status (Dec 14, 2026):** W3-Lite target-level single-round coverage is complete: all 262/262 language targets have at least one effective result, and the current-W1-package, manifest-backed audit has PASS/FAIL status for 804/806 cases. Two entries have no terminal PASS/FAIL: the QA-076 ZH deadline ERROR and the interrupted QA-006 EN run with no final report and a RUNNING manifest. Strict two-round evidence remains 48/262 targets and 156/806 cases; the other 214/650 have fewer than two PASS outcomes. ERROR does not count as PASS or stability evidence.
+**Current status (Dec 14, 2026):** The current-W1-package W3 manifest audit covers all 262/262 language targets and 806/806 case IDs, with at least one valid PASS/FAIL terminal result per case. The audit counts only cases whose raw-report hash matches, before/after fingerprints match, and manifest/report case IDs and statuses agree; cases are deduplicated by ID. QA-006 EN `edge-incomplete-input` now has one valid PASS. QA-076 ZH v1.0.7 PASS supersedes the old deadline ERROR as current evidence; the ERROR remains in history. By user decision, W3 no longer requires a second round; existing two-round PASS results are historical evidence. FAIL remains a failure and is not counted as PASS.
 
 The Dec 7 bulk-run detail below is historical; its runner did not expose a model name. The latest W3-Lite recovery run used skill-up 0.15.0 / Codex CLI 0.171.0, `gpt-6-luna` at reasoning effort `max`, and `--parallelism 2`; the model and reasoning effort were verified in the rollouts.
+
+## Single-Round Acceptance and Closeout (Dec 14, 2026)
+
+Per the user decision, W3 completion now requires at least one valid current-package terminal result per case; no second round is scheduled. The audit scans `.skill-up-workspaces/v39-w3*/**/run-manifest.json`, matches `skill_id` and package SHA to W1 readiness, and counts only case IDs with a valid raw-report SHA, matching before/after fingerprints, and matching PASS/FAIL statuses in both manifest and report. The 697 current-hash W3 manifests provide valid terminal evidence for 806/806 unique case IDs across 262/262 language targets. Duplicate runs are deduplicated by case ID. FAIL remains FAIL and is not converted to PASS; this coverage does not estimate stability or a flake rate.
+
+QA-006 `ai-unit-test-generation` EN `edge-incomplete-input` single-case recovery: skill-up 0.15.0, Codex CLI 0.171.0, `openai/gpt-6-luna`, max reasoning, and `--parallelism 2`; one run returned PASS (61.2 seconds). The current W1 package SHA is `bbe2505974d3aae7792ab1d0549fcc00177da57a399f8d07d140a0d9959fc5c4`; before/after input fingerprints both equal `d508e932c08719f7fc26a0a0af15528e02304be9857b845a0f78ba4f5b29523f`; raw report SHA-256 `2fece4846d2a49bce716190378c35ec1b86def1c13ad2ade681731c36fdc96d9` recomputes correctly. Commit `94088041dfd266aa6edbd2992bd1b54a1654d3ad`, `dirty_path_count=1` (the pre-existing local `.gitignore` change). Manifest and report: `.skill-up-workspaces/v39-w3-lite-qa006-en-single-20261214/ai-unit-test-generation/runs/20261214T070546Z-55798-18997/`. The prior interrupted QA-006 EN RUNNING manifest without a report remains an invalid historical attempt and is not counted.
 
 ## Dec 7 bulk-repeat results (historical)
 
@@ -36,9 +42,9 @@ These are observed model outputs that failed the current Eval. They do not by th
 
 ## Conclusion and follow-up
 
-- W3 remains **PARTIAL / IN PROGRESS**: W3-Lite target-level single-round coverage is complete, but it does not establish an overall stability or flake rate; strict two-round evidence covers 48/262 targets and 156/806 cases.
+- W3 remains **PARTIAL / IN PROGRESS**: single-round case coverage is complete; by user decision, strict two-round evidence is no longer an exit requirement. Single-round results do not establish an overall stability or flake rate; independent human judge calibration and nine-dimension scoring remain open.
 - Historical FAILs exposed casing, hyphenation, synonym, and heading dependencies; current-package assertions have since been revised. The W3 sample is still too small to calculate an overall stability or flake rate.
-- As of Dec 14, strict two-round evidence remains incomplete for 214 targets / 650 cases; W3-Lite covers all 262/262 targets and has PASS/FAIL status for 804/806 cases. The recovery queue recorded 196 case attempts: 169 PASS, 26 FAIL, and 1 ERROR; these are attempt counts.
+- As of Dec 14, valid current-package W3 terminal evidence covers 806/806 unique case IDs and all 262/262 language targets. The ERROR recovery queue recorded 196 case attempts: 169 PASS, 26 FAIL, and 1 ERROR; these are attempt counts, not replacements for original case outcomes.
 - `quality_score` remains `NOT_SCORED`. This record does not replace independent human semantic calibration or nine-dimension scoring.
 
 ## Update (2026-12-08)

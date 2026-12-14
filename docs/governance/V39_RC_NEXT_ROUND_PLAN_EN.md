@@ -15,8 +15,8 @@
 | P1 added | 48 / 83 |
 | P1 Eval evidence for current packages | 96 / 96 targets, 288 / 288 cases PASS |
 | P1 decisions | 34 / 34 complete: MATCH 14 / MERGE 8 / DEFER 12; no additions or enhancements |
-| W3-Lite target-level current-package coverage (Dec 14, 2026) | 262 / 262 language targets have at least one effective result; 805 / 806 cases have PASS / FAIL status |
-| W3 strict two-round evidence | 48 / 262 targets and 156 / 806 cases have two current-package PASS outcomes; 214 / 650 remain incomplete |
+| W3 single-round current-package coverage (Dec 14, 2026) | All 262 / 262 language targets and 806 / 806 case IDs have at least one effective PASS / FAIL terminal result |
+| Historical two-round evidence | 48 / 262 targets and 156 / 806 cases have two current-package PASS outcomes; by user decision, a second round is no longer an acceptance requirement |
 | `quality_score` | all `NOT_SCORED` |
 | PR #54 | Verified open / mergeable on Dec 14, 2026; five checks passed on the older `20bb654b` head on Dec 8 |
 
@@ -87,9 +87,9 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 ### W3 (P1) Quality Calibration
 
-1. After W1 restores 806/806 current-package PASS, repeat those cases twice and publish a flaky list.
+1. Per the user decision on Dec 14, 2026, W3 execution coverage requires one valid current-package PASS/FAIL terminal result for each case; no second round is required. ERROR, BLOCKED, or a run without a final report is not a valid terminal result; recover only cases still lacking one, and preserve semantic FAIL without rerunning it to obtain PASS. Single-round coverage does not calculate stability or a flake rate.
 2. Manually sample judge negations, casing, and long outputs; record misjudgment rates.
-3. Review batch-added P1 packages item by item for duplicate capabilities.
+3. The P1 capability-overlap review completed on Dec 6, 2026; no duplicate Skill requires merging or deletion. This is not runtime evaluation or nine-dimension scoring.
 4. Upgrade `quality_score` from `NOT_SCORED` only when nine-dimension evidence exists.
 
 **Completed (2026-12-06):** Scope-level capability review covers all 48 P1 Skills across waves 1–3; no duplicate Skill requires merging or deletion. This is a boundary review, not runtime evaluation or nine-dimension quality scoring. See the [capability overlap review](../reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md).
@@ -101,7 +101,7 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 **Exit criteria**
 
-- A repeat-run stability report exists; a single PASS is not a quality conclusion.
+- All 806/806 in-scope case IDs have at least one valid current-package PASS/FAIL terminal result; by user decision, a second round is not required. Preserve FAIL, and do not treat one-round coverage as a stability or flake-rate result.
 - Judge calibration has sampling and agreement data.
 - `quality_score` has traceable nine-dimension evidence.
 
@@ -134,11 +134,11 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 ## 5. Recommended Order
 
-W1 current-package evaluation evidence repair (complete) -> W2 34 semantic decisions (complete) -> QA-115 v1.1.10 bilingual full suites: 8/8 with-skill targets PASS per language, four no-skill static-gate FAILs per language, 0 ERROR -> W3-Lite target-level single-round coverage (complete; all 262/262 targets have at least one effective result, with PASS/FAIL outcomes for 805/806 cases) -> strict two-round stability, human judge calibration, and nine-dimension scoring (open) -> W4 PR readiness
+W1 current-package evaluation evidence repair (complete) -> W2 34 semantic decisions (complete) -> QA-115 v1.1.10 bilingual full suites: 8/8 with-skill targets PASS per language, four no-skill static-gate FAILs per language, 0 ERROR -> W3 single-round case coverage (complete; all 262/262 targets and 806/806 case IDs have effective terminal results) -> independent human judge calibration and nine-dimension scoring (open) -> W4 PR readiness
 
-As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; these are attempt counts, not unique-case totals) across all 37/37 candidates. Run 120 refreshed QA-076 to v1.0.7: all three cases passed once in EN and ZH. The current-W1-package, manifest-backed audit now has PASS/FAIL status for 805/806 cases, and all 262/262 language targets have at least one effective result. QA-006 EN is the only entry without PASS/FAIL: its interrupted run has no final report and its manifest remains RUNNING. The older QA-076 ZH deadline ERROR remains in the historical record. Strict two-round evidence remains 48/262 targets and 156/806 cases; the other 214/650 have fewer than two PASS outcomes. Human judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; attempt counts, not unique-case totals) across all 37/37 candidates. Run 120 refreshed QA-076 to v1.0.7: all three cases passed once in EN and ZH. QA-006 EN `edge-incomplete-input` then ran once and passed, closing the interrupted run's missing terminal record. An audit of 697 valid current-hash W3 manifests verified raw-report hashes, matching before/after fingerprints, and matching manifest/report case statuses; it covers all 806/806 case IDs and 262/262 language targets. Case IDs are deduplicated, and semantic FAILs remain recorded rather than counted as PASS. By user decision, a second round is no longer required; the existing 48/262 target and 156/806 case two-round PASS subset is historical evidence. The old QA-076 ZH deadline ERROR remains in history. Independent human judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
 
-This round continues on `explore`; PR merge, push, and release are outside this execution plan. Run remaining model Evals sequentially with isolated configuration; plans and static checks are not execution results.
+Work continues on `explore`; PR merge and release remain later stages. Under the single-round acceptance rule, no W3 model Eval or second-round run remains queued. The remaining W3 work is independent human judge calibration and nine-dimension scoring; model Evals do not substitute for either.
 
 **W1 and W3 update (2026-12-08):** All 10 current-hash targets / 36 full Eval cases across five bilingual P0 Skills passed; W1 readiness is 262 / 262 targets and 806 / 806 cases PASS. For W3, only English test-result-provenance-review completed two 3/3 PASS repeat rounds on its current hash. The other 261 targets / 803 cases still need two current-hash repeats; human judge calibration and nine-dimension scoring remain open.
 
@@ -168,16 +168,15 @@ This round continues on `explore`; PR merge, push, and release are outside this 
 - Dec 10 additional update: W1 readiness hashes for EN/ZH `test-effectiveness-analysis` v1.1.13 match the current packages, with both baselines passing 5/5. Every W3 case now has two current-hash PASS outcomes. The initial EN Round 1 full suite hit Codex workspace routing discovery timeouts (1 PASS / 4 ERROR); the subsequent connection check and targeted retries of all four failed cases passed, and the original infrastructure ERROR remains recorded without counting as a semantic result. The ZH Round 1 and EN/ZH Round 2 full suites each passed 5/5; report SHA values, package hashes, and before/after fingerprints were verified. W3 now stands at 48/262 targets and 156/806 cases; 214 targets / 650 cases remain. Next target: `test-evidence-integrity-review`. Human judge calibration and nine-dimension scoring remain open. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
 
 - Dec 10, 2026 accelerated-execution update: at the user's request, run each remaining W3 case once. The v1.0.3 W1 EN/ZH baselines and the single W3 full suite for each language of test-evidence-integrity-review passed 4/4; current package hashes, raw report SHA values, run IDs, commit, and before/after fingerprints were recorded and checked. This adds one-round coverage for 2/262 targets and 8/806 cases; at-least-one-round coverage is 50/262 targets and 164/806 cases. Strict two-round stability remains 48/262 targets and 156/806 cases, with 214 targets / 650 cases not complete under the two-round rule. Next single-round target: ai-test-failure-triage. Human judge calibration and nine-dimension scoring remain open. See the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md) and [W1 readiness](data/v39-eval-readiness.json).
-## W3-Lite execution rules (user-approved Dec 11, 2026)
 
-- A target is one Skill in one language. Each selected case runs once; do not use multi-iteration sampling or automatically rerun PASS cases.
-- Run the full Eval once for P0 targets, targets with explicitly recorded high-impact risk, and targets whose package hash differs from W1. When the package hash has changed, first refresh the full W1 baseline for the current package, then run one W3 round.
-- For other stable P1/P2 targets, select one representative case per language target. Prefer security, authorization, release, risk-boundary, or incomplete-information cases; fall back to the basic-success path when no suitable boundary case exists. Record the selected case ID and rationale in the W3 report.
-- Preserve FAIL as a semantic failure. ERROR, timeout, and BLOCKED are not passes or valid samples, and are not automatically retried. Any later recovery is a separately identified one-round run that preserves the original result.
-- Default to two concurrent Codex cases within one language Eval; keep EN and ZH Evals sequential to avoid contention in shared local Codex/Skill installation state. Return to serial execution if 429s or execution errors occur. Existing p2/p4 timings are from different targets, not a same-target comparison, so they do not support a quantified speedup claim. Do not raise to p4 yet: an earlier p4 run emitted a shared system-skills-directory installation contention warning. Record W1/W3 package hashes, commit, before/after fingerprints, run IDs, and raw report SHA values.
-- Track W3-Lite sample coverage separately from strict two-round stability. A W3-Lite sample PASS does not count toward strict two-round totals, does not pass unsampled cases, and does not replace judge calibration or nine-dimension scoring.
+## W3 single-round execution rules (Dec 14, 2026 user decision; supersedes the Dec 11 sampling policy)
 
-Starting point: 50/262 targets and 164/806 cases have at least one W3 observation; strict two-round evidence is 48/262 targets and 156/806 cases. 212 targets / 642 cases have no W3 observation. Next, ai-test-failure-triage is P0: run all three cases once for EN and once for ZH; both language package hashes match W1 readiness.
+- Each of the 806 in-scope current-W1-package case IDs needs at least one valid terminal result. One result completes execution coverage; do not schedule a second round or stability repeat.
+- If a Skill package hash changes, refresh the full W1 baseline first, then execute W3 once; PASS/FAIL must come from the current package.
+- Preserve semantic FAIL; do not rerun a FAIL to obtain PASS. ERROR, timeout, BLOCKED, or a run without a final report is not a valid terminal result. Recover only cases still lacking a valid terminal result, in a separately identified run that preserves the interrupted/error record.
+- Use `gpt-6-luna` at reasoning effort `max` for any subsequent model Eval. Default to two concurrent Codex cases within one language Eval; keep EN and ZH Evals sequential to avoid contention in shared local Codex/Skill installation state. Return to serial execution if 429s or execution errors occur. Existing p2/p4 timings are from different targets, not a same-target comparison, so they do not support a quantified speedup claim. Do not raise to p4 yet: an earlier p4 run emitted a shared system-skills-directory installation contention warning. Record W1/W3 package hashes, commit, before/after fingerprints, run IDs, and raw report SHA values.
+- Single-round coverage means every case has one valid observation; it does not establish a stability or flake rate and does not replace independent judge calibration or nine-dimension scoring.
+
 ### W3-Lite progress update (Dec 11, 2026)
 
 The current EN/ZH package hashes for ai-test-failure-triage (P0) match W1 readiness. Each language's full three-case Eval ran once with `--parallelism 2`; both passed 3/3. The first sandboxed EN attempt produced three ERRORs because Codex state/app-server access was denied; its raw report remains preserved. A separately identified out-of-sandbox recovery with the same fingerprint passed 3/3. Raw report SHAs, package SHAs, and before/after fingerprints for valid PASS runs were checked.
@@ -772,3 +771,9 @@ Recovery-queue progress is 192/196 case attempts (165 PASS, 26 FAIL, 1 ERROR), w
 Each language ran the two frozen cases once for QA-077 `multi-judge-evaluation`; both returned 2/2 PASS with 0 ERROR. EN and ZH took 812.1 and 293.7 seconds. All four rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Codex logs record internal sampling-stream reconnects (one in EN, two in ZH); skill-up did not rerun any case, and each case produced one result. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `9c4477ff`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
 
 The W3-Lite ERROR recovery queue is complete: 196/196 case attempts, with 169 PASS, 26 FAIL, and 1 ERROR; all 37/37 candidate targets are complete. After Run 120, the current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 805/806 cases; all 262/262 language targets have at least one effective result. QA-006 EN is the only case without a terminal result. QA-076's old ZH timeout ERROR remains in the history and is superseded by the v1.0.7 current-package PASS.
+
+### W3 Single-Round Coverage Closeout (Dec 14, 2026)
+
+QA-006 `ai-unit-test-generation` EN `edge-incomplete-input` ran once with gpt-6-luna at max reasoning and passed in 61.2 seconds; skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`. Package SHA, before/after fingerprint, and raw-report SHA were verified. Full values and manifest path are in the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+
+The current-W1-package W3 audit covers 806/806 unique case IDs and all 262/262 language targets. Preserve semantic FAIL; no second round is required. No W3 model Eval remains queued. Independent human judge calibration and nine-dimension scoring remain open.

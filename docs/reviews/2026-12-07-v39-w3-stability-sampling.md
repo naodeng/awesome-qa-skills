@@ -4,9 +4,15 @@
 
 ## 状态
 
-**当前状态（2026-12-14）：** W3-Lite 逐目标单轮覆盖已完成；262/262 个语言目标至少有一个有效结果，当前 W1 包哈希的 manifest-backed 审计有 804/806 个 case PASS/FAIL 状态。两个条目没有 PASS/FAIL 终态：QA-076 ZH 的 deadline ERROR，以及 QA-006 EN 中断后无最终 report、manifest 仍为 RUNNING 的部分运行。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。ERROR 不算 PASS 或稳定性结果。
+**当前状态（2026-12-14）：** 当前 W1 包哈希的 W3 manifest-backed 审计覆盖 262/262 个语言目标与 806/806 个 case ID；每个 case 至少有一个有效 PASS/FAIL 终态。审计只计入 raw report SHA 匹配、前后输入指纹一致、且 manifest 与 report 的 case ID/终态一致的结果；按 case ID 去重。QA-006 EN `edge-incomplete-input` 已补齐一次有效 PASS；QA-076 ZH v1.0.7 的 PASS 替代旧 deadline ERROR 作为当前有效结果，旧 ERROR 仍保留为历史。按用户决定，W3 不再要求第二轮；已有 48/262 targets、156/806 cases 的双轮 PASS 是历史证据。FAIL 仍是失败，不因覆盖完成而计为通过。
 
 2026-12-07 批量执行细节见下方历史记录，runner 当时未暴露模型名。最新 W3-Lite 恢复运行使用 skill-up 0.15.0 / Codex CLI 0.171.0、`gpt-6-luna` / `max`、`--parallelism 2`；模型与推理强度已从 rollout 核实。
+
+## 2026-12-14 单轮验收与收尾
+
+按用户决定，后续 W3 以每个 case 至少一个有效当前包终态为完成标准，不安排第二轮。扫描 `.skill-up-workspaces/v39-w3*/**/run-manifest.json`，按 `skill_id` 与 W1 readiness 的当前包 SHA 对齐；仅计 raw report SHA 有效、前后输入指纹一致、且 manifest 与 report 同时为 PASS/FAIL 的 case ID。697 份当前哈希 W3 manifest 提供 806/806 个唯一 case ID 的有效终态，覆盖 262/262 个语言目标；重复 run 按 case ID 去重。FAIL 保留，不改写为 PASS；该覆盖不用于计算稳定率或 flake 率。
+
+QA-006 `ai-unit-test-generation` EN `edge-incomplete-input` 单 case 恢复：skill-up 0.15.0、Codex CLI 0.171.0、`openai/gpt-6-luna`、max reasoning、`--parallelism 2`，一次运行 PASS（61.2 秒）。W1 当前包 SHA 为 `bbe2505974d3aae7792ab1d0549fcc00177da57a399f8d07d140a0d9959fc5c4`；前后输入指纹均为 `d508e932c08719f7fc26a0a0af15528e02304be9857b845a0f78ba4f5b29523f`；raw report SHA-256 `2fece4846d2a49bce716190378c35ec1b86def1c13ad2ade681731c36fdc96d9`，重算匹配。Commit `94088041dfd266aa6edbd2992bd1b54a1654d3ad`，`dirty_path_count=1`（既有 `.gitignore` 本地改动）。manifest 与报告位于 `.skill-up-workspaces/v39-w3-lite-qa006-en-single-20261214/ai-unit-test-generation/runs/20261214T070546Z-55798-18997/`。QA-006 EN 此前中断且没有 report 的 RUNNING manifest 保留为无效历史尝试，不计覆盖。
 
 ## 2026-12-07 批量重跑结果（历史）
 
@@ -36,9 +42,9 @@
 
 ## 结论与后续
 
-- W3 仍为 **PARTIAL / IN PROGRESS**：W3-Lite 逐目标单轮覆盖已完成，但该覆盖不形成全量稳定率或 flake 率；严格双轮只有 48/262 targets、156/806 cases 达标。
+- W3 仍为 **PARTIAL / IN PROGRESS**：单轮 case 覆盖已完成；按用户决定，严格双轮不再是退出门槛。单轮结果不形成全量稳定率或 flake 率；独立人工 judge 校准和九维评分仍待完成。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-14，严格双轮仍有 214 targets / 650 cases 未完成；W3-Lite 覆盖全部 262/262 targets，804/806 个 case 有 PASS/FAIL 状态。恢复队列共 196 次 case attempt：169 PASS、26 FAIL、1 ERROR；此为 attempt 计数。
+- 截至 2026-12-14，当前包的有效 W3 终态覆盖 806/806 case IDs、262/262 language targets。ERROR 恢复队列共 196 次 case attempt：169 PASS、26 FAIL、1 ERROR；此为 attempt 计数，不覆盖原始 case 终态。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
