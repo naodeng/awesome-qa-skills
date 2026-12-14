@@ -15,7 +15,7 @@
 | P1 新增 | 48 / 83 |
 | P1 Eval 当前包证据 | 96 / 96 targets、288 / 288 cases PASS |
 | P1 决策 | 34 / 34 完成：MATCH 14 / MERGE 8 / DEFER 12；无新增或增强 |
-| W3-Lite 逐目标当前包覆盖（2026-12-14） | 262 / 262 language targets 至少有一个有效结果；804 / 806 cases 有 PASS / FAIL 状态 |
+| W3-Lite 逐目标当前包覆盖（2026-12-14） | 262 / 262 language targets 至少有一个有效结果；805 / 806 cases 有 PASS / FAIL 状态 |
 | W3 严格双轮 | 48 / 262 targets、156 / 806 cases 有两次当前包 PASS；其余 214 / 650 未完成 |
 | `quality_score` | 全部 `NOT_SCORED` |
 | PR #54 | 2026-12-14 核验为 Open / mergeable；2026-12-08 旧 head `20bb654b` 的 5 项 checks 成功 |
@@ -134,9 +134,9 @@
 
 ## 5. 建议执行顺序
 
-W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3-Lite 逐目标单轮覆盖（已完成；262/262 targets 至少有一个有效结果，804/806 cases 有 PASS/FAIL） → 严格双轮、judge 人工校准、九维评分（待完成） → W4 PR 准备
+W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3-Lite 逐目标单轮覆盖（已完成；262/262 targets 至少有一个有效结果，805/806 cases 有 PASS/FAIL） → 严格双轮、judge 人工校准、九维评分（待完成） → W4 PR 准备
 
-截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。当前 W1 包哈希的 manifest-backed 审计有 804/806 个 case PASS/FAIL 状态，262/262 个语言目标至少有一个有效结果；两个无 PASS/FAIL 终态的条目为 QA-076 ZH deadline ERROR 和 QA-006 EN 中断后无最终 report 的 RUNNING manifest。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。人工 judge 校准、九维评分仍未完成，`quality_score=NOT_SCORED`。
+截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。Run 120 将 QA-076 更新至 v1.0.7：EN/ZH 三个 case 各单轮 PASS。当前 W1 包哈希的 manifest-backed 审计为 805/806 个 case PASS/FAIL 状态，262/262 个语言目标至少有一个有效结果；唯一无 PASS/FAIL 终态为 QA-006 EN 中断后无最终 report 的 RUNNING manifest，QA-076 ZH 旧 deadline ERROR 保留在历史记录。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。人工 judge 校准、九维评分仍未完成，`quality_score=NOT_SCORED`。
 
 本轮继续在 `explore` 分支；PR 合并、推送与发布不属于本执行计划。剩余模型 Eval 需在隔离配置下串行运行；不以计划或静态检查代替实际结果。
 
@@ -771,4 +771,4 @@ QA-076 `human-judge-agreement-analysis` 的 EN/ZH 各运行两个冻结 case 一
 
 QA-077 `multi-judge-evaluation` 的 EN/ZH 各运行两个冻结 case 一次，均为 2/2 PASS、0 ERROR。EN/ZH 用时 812.1/293.7 秒。四个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。Codex 日志记录了 EN 一次、ZH 两次采样流内部重连；没有 skill-up case 重跑，每个 case 只产生一个结果。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `9c4477ff`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
 
-W3-Lite ERROR 恢复队列已完成 196/196 个 case attempt：169 PASS、26 FAIL、1 ERROR；37/37 个候选目标完成。当前 W1 包哈希的 manifest-backed case 级审计为 804/806 个 PASS/FAIL 结果，262/262 个语言目标至少有一个有效结果；另有两个 case 条目没有 PASS/FAIL 结果，包含上文保留的超时 ERROR。
+W3-Lite ERROR 恢复队列已完成 196/196 个 case attempt：169 PASS、26 FAIL、1 ERROR；37/37 个候选目标完成。Run 120 之后，当前 W1 包哈希的 manifest-backed case 级审计为 805/806 个 PASS/FAIL 结果，262/262 个语言目标至少有一个有效结果；唯一没有终态的 case 是 QA-006 EN 中断运行，QA-076 ZH deadline ERROR 已被 v1.0.7 当前包的 PASS 替代，但历史 ERROR 记录保留。

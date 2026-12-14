@@ -4,6 +4,15 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-14
+
+### 更新既有 Skill
+
+| Skill | 版本（zh/en） | 更新说明 |
+| --- | --- | --- |
+| `human-judge-agreement-analysis` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | 将双语基础用例修正为识别 A2 裁决证据歧义；要求精确的 `HJA-01 DISAGREEMENT ADJUDICATION` 令牌，避免子串把 `DISAGREEMENT` 误收为 `AGREEMENT`。 |
+| `human-judge-agreement-analysis` | `1.0.6` → `1.0.7` / `1.0.6` → `1.0.7` | 重构双语基础用例，明确 A2 来源仅含最终 PASS/FAIL 标签而无独立规则执行证据；删除相矛盾的“零歧义”描述，并缩小输入以聚焦该歧义。 |
+
 ## 2026-12-11
 
 ### 更新既有 Skill

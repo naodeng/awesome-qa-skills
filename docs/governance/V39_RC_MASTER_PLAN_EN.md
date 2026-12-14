@@ -31,7 +31,7 @@ Definition of done:
 | P1 pending rerun | 0 targets / 0 cases |
 | P2 added | 0 |
 | P2 Eval evidence for current packages | 2 / 2 targets, 10 / 10 cases PASS |
-| W3-Lite target-level current-package coverage (Dec 14, 2026) | 262 / 262 language targets have at least one effective result; 804 / 806 cases have PASS / FAIL status |
+| W3-Lite target-level current-package coverage (Dec 14, 2026) | 262 / 262 language targets have at least one effective result; 805 / 806 cases have PASS / FAIL status |
 | W3 strict two-round evidence | 48 / 262 targets and 156 / 806 cases have two current-package PASS outcomes; 214 / 650 remain incomplete |
 | `quality_score` | all `NOT_SCORED` |
 | PR #54 | Verified open / mergeable on Dec 14, 2026; five checks passed on the older `20bb654b` head on Dec 8 |
@@ -69,7 +69,7 @@ Definition of done:
 
 ### W3 Quality calibration (P1)
 
-- As of Dec 14, 2026, W3-Lite target-level single-round coverage is complete: all 262/262 language targets have at least one effective result. The current-W1-package, manifest-backed audit has PASS/FAIL statuses for 804/806 cases. Two entries have no terminal PASS/FAIL: the retained QA-076 ZH deadline ERROR, and the interrupted QA-006 EN run with no final report and a still-RUNNING manifest. Strict two-round evidence remains 48/262 targets and 156/806 cases; the other 214/650 have fewer than two PASS outcomes. See the [stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling.md).
+- As of Dec 14, 2026, the W3-Lite current-package audit has at least one effective result for all 262/262 language targets and PASS/FAIL statuses for 805/806 cases. QA-006 EN is the only entry without a terminal result; its interrupted run has no final report and a still-RUNNING manifest. QA-076 is now v1.0.7: all three cases passed once in both languages, while the older ZH deadline ERROR remains in the historical record. Strict two-round evidence remains 48/262 targets and 156/806 cases; the other 214/650 have fewer than two PASS outcomes. See the [stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling.md).
 - Manually sample judge negations, casing, and long outputs.
 - Review batch-added P1 packages for duplicate capabilities.
 - Completed: scope review of all 48 P1 Skills found no duplicate requiring merge or deletion; this is not runtime evidence or nine-dimension scoring. See the [review report](../reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md).
@@ -116,9 +116,9 @@ Definition of done:
 
 ## 8. Recommended Order
 
-W1 current-package Eval evidence repair (complete) -> W2 34 semantic decisions (complete) -> QA-115 v1.1.10 bilingual full suites: 8/8 with-skill targets PASS per language, four no-skill static-gate FAILs per language, 0 ERROR -> W3-Lite target-level single-round coverage (complete; all 262/262 targets have at least one effective result, with PASS/FAIL outcomes for 804/806 cases) -> strict two-round stability, human judge calibration, and nine-dimension scoring (open) -> W4 PR readiness
+W1 current-package Eval evidence repair (complete) -> W2 34 semantic decisions (complete) -> QA-115 v1.1.10 bilingual full suites: 8/8 with-skill targets PASS per language, four no-skill static-gate FAILs per language, 0 ERROR -> W3-Lite target-level single-round coverage (complete; all 262/262 targets have at least one effective result, with PASS/FAIL outcomes for 805/806 cases) -> strict two-round stability, human judge calibration, and nine-dimension scoring (open) -> W4 PR readiness
 
-As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; these are attempt counts, not unique-case totals) across all 37/37 candidates. The current-W1-package, manifest-backed audit has PASS/FAIL status for 804/806 cases, and all 262/262 language targets have at least one effective result. The two entries without terminal PASS/FAIL are the QA-076 ZH deadline ERROR and QA-006 EN interrupted run with no final report and a RUNNING manifest. Strict two-round evidence remains 48/262 targets and 156/806 cases; the other 214/650 have fewer than two PASS outcomes. Human judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; these are attempt counts, not unique-case totals) across all 37/37 candidates. Run 120 refreshed QA-076 to v1.0.7: all three current-package cases passed once in EN and ZH. The current-W1-package, manifest-backed audit now has PASS/FAIL status for 805/806 cases, and all 262/262 language targets have at least one effective result. QA-006 EN is the only entry without PASS/FAIL: its interrupted run has no final report and its manifest remains RUNNING. The old QA-076 ZH deadline ERROR is retained as history. Strict two-round evidence remains 48/262 targets and 156/806 cases; the other 214/650 have fewer than two PASS outcomes. Human judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
 
 Recompute current match status from the repository root with `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json`. This output proves structural/name matches only; it does not make semantic decisions or approve candidates.
 

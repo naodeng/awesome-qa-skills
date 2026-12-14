@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "scope": "v3.9-RC W1 current-package audit: 262 bilingual targets across P0/P1/P2",
   "runner": {
     "name": "skill-up",
@@ -5470,19 +5470,58 @@
       "case_status": "PASS",
       "passed": 3,
       "total": 3,
-      "run": ".skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T074237Z-73054-10415",
-      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.5 passed 3/3; model name not exposed.",
-      "run_end": "2026-12-03T07:50:38.822402Z",
+      "run": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055239Z-37352-16892",
+      "note": "P1 W1 refresh on v1.0.7; all 3 cases passed once across two filtered runs using gpt-6-luna at max reasoning. Both runs share the current package SHA; see evidence_runs for per-run manifests, case IDs, fingerprints, and report hashes. skill-up 0.15.0, Codex CLI 0.171.0, parallelism 2; commit b17abbc87fdd9ff6dac6b51217998dcbc14f17de, dirty_path_count=7.",
+      "run_end": "2026-12-14T14:01:11.827347+08:00",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
         "PASS": 3
       },
-      "package_sha256": "23e7e10482210e195cd820d07501f5a568d213c020caf6dffe8bdb60be1585ce",
-      "run_manifest": ".skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T074237Z-73054-10415/run-manifest.json",
-      "raw_report_sha256": "7d11f6a9fc457a589ef82e17048a891e23bbdce2ebc37b55ea8380b3918fd6b6",
-      "input_fingerprint": "1248a2a4c7f42e7e0003eb3e71f5733e70c53c7cef3f77c63d15fcfa5d5dcd35",
+      "package_sha256": "d3ea89d87c50d75ac211e7113c15b13022dd5a91ce9987181d83c4eaf6bef5a4",
+      "run_manifest": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055239Z-37352-16892/run-manifest.json",
+      "raw_report_sha256": "58de044094165e55069561970058dab972c5dd80b5390e2a7e665c6b8db6a784",
+      "input_fingerprint": "874b63dacd4d4ea31f0abb96463ff67a8d46f7143b3e495d0e86020c7ecd1773",
       "latest_attempt_status": "PASS",
-      "invalid_attempts": 0
+      "invalid_attempts": 0,
+      "evidence_runs": [
+        {
+          "run": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055239Z-37352-16892",
+          "run_id": "skill-up-human-judge-agreement-analysis-f6d145bd5b94472a9fced4cf63cf10c4",
+          "run_manifest": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055239Z-37352-16892/run-manifest.json",
+          "raw_report": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055239Z-37352-16892/iteration-1/report.json",
+          "case_ids": [
+            "basic-success"
+          ],
+          "case_states": {
+            "PASS": 1
+          },
+          "package_sha256": "d3ea89d87c50d75ac211e7113c15b13022dd5a91ce9987181d83c4eaf6bef5a4",
+          "input_fingerprint": "874b63dacd4d4ea31f0abb96463ff67a8d46f7143b3e495d0e86020c7ecd1773",
+          "input_fingerprint_after": "874b63dacd4d4ea31f0abb96463ff67a8d46f7143b3e495d0e86020c7ecd1773",
+          "raw_report_sha256": "58de044094165e55069561970058dab972c5dd80b5390e2a7e665c6b8db6a784",
+          "run_end": "2026-12-14T13:54:56.992073+08:00",
+          "duration_ms": 136986
+        },
+        {
+          "run": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055945Z-39481-14380",
+          "run_id": "skill-up-human-judge-agreement-analysis-dbbf40c9d7564d4d8fa3c14fdfcbb8d1",
+          "run_manifest": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055945Z-39481-14380/run-manifest.json",
+          "raw_report": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055945Z-39481-14380/iteration-1/report.json",
+          "case_ids": [
+            "edge-incomplete-input",
+            "edge-scope-boundary"
+          ],
+          "case_states": {
+            "PASS": 2
+          },
+          "package_sha256": "d3ea89d87c50d75ac211e7113c15b13022dd5a91ce9987181d83c4eaf6bef5a4",
+          "input_fingerprint": "7c67d2955c1e704d37c4faaaee9a4fa530af2d120624b28b6cadcb06db3dc530",
+          "input_fingerprint_after": "7c67d2955c1e704d37c4faaaee9a4fa530af2d120624b28b6cadcb06db3dc530",
+          "raw_report_sha256": "7c8a2707d99b4270c1bde9cb9f047ffbbcabe53dc62e0bc288df6aa5e097aab0",
+          "run_end": "2026-12-14T14:01:11.827347+08:00",
+          "duration_ms": 149127
+        }
+      ]
     },
     {
       "skill": "human-judge-agreement-analysis",
@@ -5494,19 +5533,58 @@
       "case_status": "PASS",
       "passed": 3,
       "total": 3,
-      "run": ".skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T075049Z-76489-8620",
-      "note": "P1 wave 2; Codex CLI 0.171.0 v1.0.5 passed 3/3; model name not exposed.",
-      "run_end": "2026-12-03T08:01:50.002664Z",
+      "run": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T054950Z-36700-20738",
+      "note": "P1 W1 refresh on v1.0.7; all 3 cases passed once across two filtered runs using gpt-6-luna at max reasoning. Both runs share the current package SHA; see evidence_runs for per-run manifests, case IDs, fingerprints, and report hashes. skill-up 0.15.0, Codex CLI 0.171.0, parallelism 2; commit b17abbc87fdd9ff6dac6b51217998dcbc14f17de, dirty_path_count=7.",
+      "run_end": "2026-12-14T13:59:33.554018+08:00",
       "validate_summary": "✓ eval.yaml is valid (loaded 3 case(s))",
       "case_states": {
         "PASS": 3
       },
-      "package_sha256": "f567f23cf256b6d2d17af808004e7643c2e47575d2944d20bf94db9646dd5321",
-      "run_manifest": ".skill-up-workspaces/human-judge-agreement-analysis/runs/20261203T075049Z-76489-8620/run-manifest.json",
-      "raw_report_sha256": "38229d8479d58a7e68347f2c2d8a69d3fff8a4ee1c1cfe3fb651d716e7cf6a91",
-      "input_fingerprint": "5f3e0619b57e3cb1a5670d4cdbaed5d844d6cbec966947e43524c7b72e998a9e",
+      "package_sha256": "eee4636f4f37c589ba18b30d47a57b813a72687f9c79718630592d25b8c7d320",
+      "run_manifest": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T054950Z-36700-20738/run-manifest.json",
+      "raw_report_sha256": "f22b72ea05b3b663ed89356a7345d2807269dd185ade3d4770bd078574197231",
+      "input_fingerprint": "dd50d5c58129fcde69c2ef4258ddf5d30e430f2c2457d508ba753bebd2bdb479",
       "latest_attempt_status": "PASS",
-      "invalid_attempts": 0
+      "invalid_attempts": 0,
+      "evidence_runs": [
+        {
+          "run": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T054950Z-36700-20738",
+          "run_id": "skill-up-human-judge-agreement-analysis-6bff34205620466f9e93b380ede83397",
+          "run_manifest": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T054950Z-36700-20738/run-manifest.json",
+          "raw_report": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T054950Z-36700-20738/iteration-1/report.json",
+          "case_ids": [
+            "basic-success"
+          ],
+          "case_states": {
+            "PASS": 1
+          },
+          "package_sha256": "eee4636f4f37c589ba18b30d47a57b813a72687f9c79718630592d25b8c7d320",
+          "input_fingerprint": "dd50d5c58129fcde69c2ef4258ddf5d30e430f2c2457d508ba753bebd2bdb479",
+          "input_fingerprint_after": "dd50d5c58129fcde69c2ef4258ddf5d30e430f2c2457d508ba753bebd2bdb479",
+          "raw_report_sha256": "f22b72ea05b3b663ed89356a7345d2807269dd185ade3d4770bd078574197231",
+          "run_end": "2026-12-14T13:52:28.048406+08:00",
+          "duration_ms": 156732
+        },
+        {
+          "run": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055820Z-38822-4056",
+          "run_id": "skill-up-human-judge-agreement-analysis-6e19611c5e4043f499c6897cf31081c9",
+          "run_manifest": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055820Z-38822-4056/run-manifest.json",
+          "raw_report": ".skill-up-workspaces/v39-w3-lite-human-judge-agreement-analysis-v107-20261214/human-judge-agreement-analysis/runs/20261214T055820Z-38822-4056/iteration-1/report.json",
+          "case_ids": [
+            "edge-incomplete-input",
+            "edge-scope-boundary"
+          ],
+          "case_states": {
+            "PASS": 2
+          },
+          "package_sha256": "eee4636f4f37c589ba18b30d47a57b813a72687f9c79718630592d25b8c7d320",
+          "input_fingerprint": "1b6df55d57db3739d4880b81524348dce704ec566509ed60e63a66c9591e89cc",
+          "input_fingerprint_after": "1b6df55d57db3739d4880b81524348dce704ec566509ed60e63a66c9591e89cc",
+          "raw_report_sha256": "232a1f78ef7b2fabbba0fd9536339603159b77e64ce2cb2dc9dd911d9f515e17",
+          "run_end": "2026-12-14T13:59:33.554018+08:00",
+          "duration_ms": 126702
+        }
+      ]
     },
     {
       "skill": "multi-judge-evaluation",

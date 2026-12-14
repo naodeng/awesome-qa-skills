@@ -4,6 +4,15 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-14
+
+### Updated Skills
+
+| Skill | Versions (zh/en) | Summary |
+| --- | --- | --- |
+| `human-judge-agreement-analysis` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Corrects the bilingual basic case to recognize ambiguity in A2 adjudication evidence; requires the exact `HJA-01 DISAGREEMENT ADJUDICATION` token and avoids substring acceptance of `DISAGREEMENT` as `AGREEMENT`. |
+| `human-judge-agreement-analysis` | `1.0.6` → `1.0.7` / `1.0.6` → `1.0.7` | Rebuilds the bilingual basic case to show that A2 sources contain only final PASS/FAIL labels and no independent rule-execution evidence; removes the contradictory zero-ambiguity claim and trims input to focus on this ambiguity. |
+
 ## 2026-12-11
 
 ### Updated Skills

@@ -31,7 +31,7 @@
 | P1 待重跑 | 0 targets / 0 cases |
 | P2 | 0 新增 |
 | P2 Eval 当前包证据 | 2 / 2 targets、10 / 10 cases PASS |
-| W3-Lite 逐目标当前包覆盖（2026-12-14） | 262 / 262 language targets 至少有一个有效结果；804 / 806 cases 有 PASS / FAIL 状态 |
+| W3-Lite 逐目标当前包覆盖（2026-12-14） | 262 / 262 language targets 至少有一个有效结果；805 / 806 cases 有 PASS / FAIL 状态 |
 | W3 严格双轮 | 48 / 262 targets、156 / 806 cases 有两次当前包 PASS；其余 214 / 650 未完成 |
 | `quality_score` | 全部 `NOT_SCORED` |
 | PR #54 | 2026-12-14 核验为 Open / mergeable；2026-12-08 旧 head `20bb654b` 的 5 项 checks 成功 |
@@ -69,7 +69,7 @@
 
 ### W3 质量校准（P1）
 
-- 截至 2026-12-14，W3-Lite 逐目标单轮覆盖已完成：262/262 个语言目标至少有一个有效结果，当前 W1 包哈希的 manifest-backed 审计中，804/806 个 case 有 PASS/FAIL 状态；另两个条目没有 PASS/FAIL 终态，分别为 QA-076 ZH 保留的 deadline ERROR，以及 QA-006 EN 中断且无最终 report、manifest 仍为 RUNNING 的部分运行。严格双轮证据仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。详见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+- 截至 2026-12-14，W3-Lite 当前包审计为 262/262 个语言目标至少有一个有效结果、805/806 个 case 有 PASS/FAIL 状态；仅 QA-006 EN 中断后无最终 report、manifest 仍为 RUNNING。QA-076 已升至 v1.0.7，EN/ZH 当前包三个 case 均各运行一次并 PASS；旧版 ZH deadline ERROR 保留在历史记录中。严格双轮证据仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。详见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 - Judge 否定/大小写/长输出人工抽检。
 - P1 批量包逐项语义评审，清理重复能力。
 - 已完成：48 个 P1 Skill 能力边界复核，没有需要合并或删除的重复项；这不是运行效果或九维评分结论，详见[复核报告](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
@@ -116,9 +116,9 @@
 
 ## 8. 建议执行顺序
 
-W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3-Lite 逐目标单轮覆盖（已完成；262/262 targets 有至少一个有效结果，804/806 cases 有 PASS/FAIL） → 严格双轮、judge 人工校准与九维评分（待完成） → W4 PR 准备。
+W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3-Lite 逐目标单轮覆盖（已完成；262/262 targets 有至少一个有效结果，805/806 cases 有 PASS/FAIL） → 严格双轮、judge 人工校准与九维评分（待完成） → W4 PR 准备。
 
-截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。当前 W1 包哈希的 manifest-backed 审计有 804/806 个 case PASS/FAIL 状态，262/262 个语言目标至少有一个有效结果；两个无 PASS/FAIL 终态的条目为 QA-076 ZH deadline ERROR 和 QA-006 EN 中断后无最终 report 的 RUNNING manifest。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。人工 judge 校准与九维评分未完成，`quality_score=NOT_SCORED`。
+截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。Run 120 将 QA-076 更新为 v1.0.7 当前包：EN/ZH 三个 case 各有一次 PASS，因此当前 W1 包哈希的 manifest-backed 审计增至 805/806 个 case PASS/FAIL 状态，262/262 个语言目标至少有一个有效结果；唯一无终态项是 QA-006 EN 中断后无最终 report 的 RUNNING manifest。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。人工 judge 校准与九维评分未完成，`quality_score=NOT_SCORED`。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。
 
