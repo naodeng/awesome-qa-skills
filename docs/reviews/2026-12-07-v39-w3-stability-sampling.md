@@ -1791,3 +1791,16 @@ QA-058 `multi-agent-responsibility-tracing` 的 EN/ZH 三个队列 case 此前�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 877538bfe5fd9dd27317c2cf8df4eaea8554d021f59c9531f4ed36df2bdad039 | aedc1bd31cf137dc5f55d600f640f32dba936b2c6031ee84bafaf39367dba526 | 844cf32617b68ce6bb3fe0bd6833a25a270e0f6732ef2b51181fd65f8e310c9a | skill-up-multi-agent-responsibility-tracing-1fc6c771dff1400f83da59bc7138486b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run113-QA-058-multi-agent-responsibility-tracing/en/run-manifest.json` |
 | ZH | 3/3 PASS | c2c62367f8ef87881d5ded682707c4ad84105c81fa164aaf1e56e54146efe59a | 212ee638e2d5e94294b34847267cca4a03b858d0170bf55b83714d8374604ac1 | 9adb86663129cb72094d39f19f35e64098b7a28fad07f1ede56d67d7a91d5316 | skill-up-multi-agent-responsibility-tracing-5aa61e62a7df4e4eb2becefc49c26914 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run113-QA-058-multi-agent-responsibility-tracing/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 114 更新（2026-12-14）
+
+QA-066 `evaluation-dataset-contamination-detection` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 125.9/146.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `53248f96`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 170/196 case attempts（146 PASS、24 FAIL），剩余 26 个队列 case；32/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 779/806 个 PASS/FAIL 结果；258/262 个语言目标至少有一个有效结果，4 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 40ef628e4cb1f0bf1edc95ce6d9dd7ef87e4a0c915cbbd002cf9ac59452f9f7a | c719002a19d02559a7bbb1b8bdbdad2bc25cddbf08340c33db1b99adbb97c2ee | 952df7a96679757a3cb3f05422e25138d90ce826cd4dbbf7031416efbc3be25c | skill-up-evaluation-dataset-contamination-detection-0cac6b12a9a34ab7a4e84b52b5dc7e0e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/en/run-manifest.json` |
+| ZH | 3/3 PASS | 1d9f751226b1b18ffc468c468d41b0103191856cca253e50a6d0cca101f1549b | da743a8352dde5d19574ba5329e628586c7d0d5f4344cffae3261cad535ab6d9 | 2b60ed23b636465fec9e6f0343102015e16859c7c12708d02767c5dbc8f896ac | skill-up-evaluation-dataset-contamination-detection-b9e748cafe304dd494b5b0d322613f24 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/zh/run-manifest.json` |

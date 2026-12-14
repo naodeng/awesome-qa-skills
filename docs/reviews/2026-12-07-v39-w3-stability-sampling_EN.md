@@ -1791,3 +1791,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 877538bfe5fd9dd27317c2cf8df4eaea8554d021f59c9531f4ed36df2bdad039 | aedc1bd31cf137dc5f55d600f640f32dba936b2c6031ee84bafaf39367dba526 | 844cf32617b68ce6bb3fe0bd6833a25a270e0f6732ef2b51181fd65f8e310c9a | skill-up-multi-agent-responsibility-tracing-1fc6c771dff1400f83da59bc7138486b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run113-QA-058-multi-agent-responsibility-tracing/en/run-manifest.json` |
 | ZH | 3/3 PASS | c2c62367f8ef87881d5ded682707c4ad84105c81fa164aaf1e56e54146efe59a | 212ee638e2d5e94294b34847267cca4a03b858d0170bf55b83714d8374604ac1 | 9adb86663129cb72094d39f19f35e64098b7a28fad07f1ede56d67d7a91d5316 | skill-up-multi-agent-responsibility-tracing-5aa61e62a7df4e4eb2becefc49c26914 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run113-QA-058-multi-agent-responsibility-tracing/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 114 Update (Dec 14, 2026)
+
+The three queued EN/ZH cases for QA-066 `evaluation-dataset-contamination-detection` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 125.9 and 146.3 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `53248f96`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 170/196 case attempts (146 PASS, 24 FAIL), with 26 queued cases remaining; 32/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 779/806 cases; 258/262 language targets have at least one effective result, while 4 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 40ef628e4cb1f0bf1edc95ce6d9dd7ef87e4a0c915cbbd002cf9ac59452f9f7a | c719002a19d02559a7bbb1b8bdbdad2bc25cddbf08340c33db1b99adbb97c2ee | 952df7a96679757a3cb3f05422e25138d90ce826cd4dbbf7031416efbc3be25c | skill-up-evaluation-dataset-contamination-detection-0cac6b12a9a34ab7a4e84b52b5dc7e0e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/en/run-manifest.json` |
+| ZH | 3/3 PASS | 1d9f751226b1b18ffc468c468d41b0103191856cca253e50a6d0cca101f1549b | da743a8352dde5d19574ba5329e628586c7d0d5f4344cffae3261cad535ab6d9 | 2b60ed23b636465fec9e6f0343102015e16859c7c12708d02767c5dbc8f896ac | skill-up-evaluation-dataset-contamination-detection-b9e748cafe304dd494b5b0d322613f24 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run114-QA-066-evaluation-dataset-contamination-detection/zh/run-manifest.json` |
