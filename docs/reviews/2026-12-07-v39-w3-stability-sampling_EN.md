@@ -1700,3 +1700,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | f12f0cc874c12bb8669114d2c7dea7e837a7e2530e2de840f9d38a10662d8e6d | d9121ea61421bac1c8b5923bbc6ba8a0174da532f95b0a6feb4b60e37fa4434c | 8b50a454e51da146d80e8d5c01f850a7f19d252b7f51320c5cd20bc03bce5572 | skill-up-agent-cost-efficiency-evaluation-6252ab8e3a74455583f5c60dcdfb54b8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run106-QA-049-agent-cost-efficiency-evaluation/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | df00c7c683736d7181c97efc76f9555fba3f91d5dd18cdebb4006fb10c5ba891 | e737f1e09673b634f86a7f7c49aeeae143ec1f8ffbcf5016a9cd96ce58f21322 | 0f32e0bf4681c88ca92562b7d77a18295faaa339f240d7a75c2fd5599965384f | skill-up-agent-cost-efficiency-evaluation-592a7fc473934663817d681397a9702c | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run106-QA-049-agent-cost-efficiency-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 107 Update (Dec 14, 2026)
+
+All three queued cases for QA-050 `agent-environment-grounding-evaluation` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 247.7 and 197.6 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `24c4cfa9`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 128/196 case attempts (105 PASS, 23 FAIL), with 68 queued cases remaining; 25/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 737/806 cases; 244/262 language targets have at least one effective result, while 18 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | b2b8d355772945786a691fc9d9732076a0a10d9b0576e68ceaf5b59a01a8a9e0 | 0b19916d0b4b37def3df2b3e8ee4ae325c219d19ca84c6679bac62a4d8600358 | f1a1bc9a7b880ff818bcd0f0e425a76b1db2e33b8662e4b5f4e1bddb18b9e80b | skill-up-agent-environment-grounding-evaluation-acef5b36e0af4288bfc1123809c68930 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run107-QA-050-agent-environment-grounding-evaluation/en/run-manifest.json` |
+| ZH | 3/3 PASS | fc1bbee74ad5d2ff145c2005f50f1e08037813ccb6b8ebfe2ce75e62b3f6b020 | 9edea66c98f59ccf3001c94ff48bdc179a0fe5a2a9fc52e101b147da05919752 | da9a508422e90100d46f45893b4d7ec336774482c772143792049b68ff76768c | skill-up-agent-environment-grounding-evaluation-91ee6fe69bdc48ceb01fc4ec947a41d0 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run107-QA-050-agent-environment-grounding-evaluation/zh/run-manifest.json` |

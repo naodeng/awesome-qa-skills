@@ -1700,3 +1700,16 @@ QA-049 `agent-cost-efficiency-evaluation` 的 EN/ZH 三个队列 case 此前均�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | f12f0cc874c12bb8669114d2c7dea7e837a7e2530e2de840f9d38a10662d8e6d | d9121ea61421bac1c8b5923bbc6ba8a0174da532f95b0a6feb4b60e37fa4434c | 8b50a454e51da146d80e8d5c01f850a7f19d252b7f51320c5cd20bc03bce5572 | skill-up-agent-cost-efficiency-evaluation-6252ab8e3a74455583f5c60dcdfb54b8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run106-QA-049-agent-cost-efficiency-evaluation/en/run-manifest.json` |
 | ZH | 2 PASS / 1 FAIL | df00c7c683736d7181c97efc76f9555fba3f91d5dd18cdebb4006fb10c5ba891 | e737f1e09673b634f86a7f7c49aeeae143ec1f8ffbcf5016a9cd96ce58f21322 | 0f32e0bf4681c88ca92562b7d77a18295faaa339f240d7a75c2fd5599965384f | skill-up-agent-cost-efficiency-evaluation-592a7fc473934663817d681397a9702c | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run106-QA-049-agent-cost-efficiency-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 107 更新（2026-12-14）
+
+QA-050 `agent-environment-grounding-evaluation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 247.7/197.6 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `24c4cfa9`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 128/196 case attempts（105 PASS、23 FAIL），剩余 68 个队列 case；25/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 737/806 个 PASS/FAIL 结果；244/262 个语言目标至少有一个有效结果，18 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | b2b8d355772945786a691fc9d9732076a0a10d9b0576e68ceaf5b59a01a8a9e0 | 0b19916d0b4b37def3df2b3e8ee4ae325c219d19ca84c6679bac62a4d8600358 | f1a1bc9a7b880ff818bcd0f0e425a76b1db2e33b8662e4b5f4e1bddb18b9e80b | skill-up-agent-environment-grounding-evaluation-acef5b36e0af4288bfc1123809c68930 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run107-QA-050-agent-environment-grounding-evaluation/en/run-manifest.json` |
+| ZH | 3/3 PASS | fc1bbee74ad5d2ff145c2005f50f1e08037813ccb6b8ebfe2ce75e62b3f6b020 | 9edea66c98f59ccf3001c94ff48bdc179a0fe5a2a9fc52e101b147da05919752 | da9a508422e90100d46f45893b4d7ec336774482c772143792049b68ff76768c | skill-up-agent-environment-grounding-evaluation-91ee6fe69bdc48ceb01fc4ec947a41d0 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run107-QA-050-agent-environment-grounding-evaluation/zh/run-manifest.json` |
