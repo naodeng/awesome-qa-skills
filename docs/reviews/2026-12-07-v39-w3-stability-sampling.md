@@ -1739,3 +1739,16 @@ QA-052 `multi-agent-coordination-testing` 的 EN/ZH 三个队列 case 此前均�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 0ba2da2557e354a143953311d6963ad36057189e8847a42773811b8ee13955b8 | f6c6fddd2a0125e3ade4cc3285a1f3ae1196d09928cd96bfadd764c8c28574ed | 1a4c7240628bb576b9628e11aa288c98bfd95fe8769af1fb7bb2c3d02bc1b3df | skill-up-multi-agent-coordination-testing-2fc7be9e3bc945c48017f7b1ee24581e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run109-QA-052-multi-agent-coordination-testing/en/run-manifest.json` |
 | ZH | 3/3 PASS | 5845c00b6ea14fd94649022710903f99f4bfd8a17a5c91c7f724529601dcba40 | b4e396a86e4c1099fa8d45b8379be542d96c61abd4085c7923000f7109e0be85 | 4736906f52511a30089fc36607f708d2fad57028e8522de537a77976e5fc7442 | skill-up-multi-agent-coordination-testing-5f21eb59ccf74f27b1a820afc718a2e7 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run109-QA-052-multi-agent-coordination-testing/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 110 更新（2026-12-14）
+
+QA-054 `multi-agent-conflict-detection` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 114.2/198.8 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `f81192c3`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 146/196 case attempts（122 PASS、24 FAIL），剩余 50 个队列 case；28/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 755/806 个 PASS/FAIL 结果；250/262 个语言目标至少有一个有效结果，12 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 6e3ff2f6fe28fb3ef93545ef136f15f04c44602e86c66b3e4a3294dfcbff739e | 2a9a982fd7a402743a42102f148170e3149e6e6419263a7967f79d0aa5988f72 | d25bbe9c0b444b5348e52877f688753f957f77884c7d7c03ce99b3b938c3aec6 | skill-up-multi-agent-conflict-detection-0b3ba44a7384453ea996edfd44d84b31 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/en/run-manifest.json` |
+| ZH | 3/3 PASS | 57c197d236dca11d12e90c0088262286726592bba6cebde8157dde29daf4abbd | 1901979ba0c0e15b3e5caede2366fa159635fe22dca5c96e6caac0c611f740ee | 2163eb3f0030bc4fdf4daacf3ed2ac907be930e759b0feda2b614f04bf12bc64 | skill-up-multi-agent-conflict-detection-800f7ce607ad401cbd8467c0aa65a9e8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/zh/run-manifest.json` |

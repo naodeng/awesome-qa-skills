@@ -1739,3 +1739,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 0ba2da2557e354a143953311d6963ad36057189e8847a42773811b8ee13955b8 | f6c6fddd2a0125e3ade4cc3285a1f3ae1196d09928cd96bfadd764c8c28574ed | 1a4c7240628bb576b9628e11aa288c98bfd95fe8769af1fb7bb2c3d02bc1b3df | skill-up-multi-agent-coordination-testing-2fc7be9e3bc945c48017f7b1ee24581e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run109-QA-052-multi-agent-coordination-testing/en/run-manifest.json` |
 | ZH | 3/3 PASS | 5845c00b6ea14fd94649022710903f99f4bfd8a17a5c91c7f724529601dcba40 | b4e396a86e4c1099fa8d45b8379be542d96c61abd4085c7923000f7109e0be85 | 4736906f52511a30089fc36607f708d2fad57028e8522de537a77976e5fc7442 | skill-up-multi-agent-coordination-testing-5f21eb59ccf74f27b1a820afc718a2e7 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run109-QA-052-multi-agent-coordination-testing/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 110 Update (Dec 14, 2026)
+
+All three queued cases for QA-054 `multi-agent-conflict-detection` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 114.2 and 198.8 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `f81192c3`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 146/196 case attempts (122 PASS, 24 FAIL), with 50 queued cases remaining; 28/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 755/806 cases; 250/262 language targets have at least one effective result, while 12 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 6e3ff2f6fe28fb3ef93545ef136f15f04c44602e86c66b3e4a3294dfcbff739e | 2a9a982fd7a402743a42102f148170e3149e6e6419263a7967f79d0aa5988f72 | d25bbe9c0b444b5348e52877f688753f957f77884c7d7c03ce99b3b938c3aec6 | skill-up-multi-agent-conflict-detection-0b3ba44a7384453ea996edfd44d84b31 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/en/run-manifest.json` |
+| ZH | 3/3 PASS | 57c197d236dca11d12e90c0088262286726592bba6cebde8157dde29daf4abbd | 1901979ba0c0e15b3e5caede2366fa159635fe22dca5c96e6caac0c611f740ee | 2163eb3f0030bc4fdf4daacf3ed2ac907be930e759b0feda2b614f04bf12bc64 | skill-up-multi-agent-conflict-detection-800f7ce607ad401cbd8467c0aa65a9e8 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run110-QA-054-multi-agent-conflict-detection/zh/run-manifest.json` |
