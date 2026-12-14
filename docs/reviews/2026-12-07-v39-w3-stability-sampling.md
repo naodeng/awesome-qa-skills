@@ -1856,3 +1856,16 @@ QA-076 `human-judge-agreement-analysis` 的 EN/ZH 各运行两个冻结 case 一
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 1/2 PASS, 1 FAIL (`basic-success`) | f567f23cf256b6d2d17af808004e7643c2e47575d2944d20bf94db9646dd5321 | a99a73df26a40c5dc7c3691bbcb76854654b7f9496ed53d41e701b09e3395df7 | d86ad590ccb761c21285cc0a6ad28eb42b98767195cebb73670fd8b76d176387 | skill-up-human-judge-agreement-analysis-92682587f466436784de657f2b78e3fa | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run118-QA-076-human-judge-agreement-analysis/en/run-manifest.json` |
 | ZH | 1/2 PASS, 1 ERROR (`basic-success`) | 23e7e10482210e195cd820d07501f5a568d213c020caf6dffe8bdb60be1585ce | 0bdb4d4b7673d044204b40a63e270b207403d5d86af06fbf88c91e0129b24bcf | e59a6946d8ef6cf37235e89ba130f14f848011ff5b92bab9bc0cae50f297b6cd | skill-up-human-judge-agreement-analysis-186e5cb3f8f94f8fbd8e0ef9049db31e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run118-QA-076-human-judge-agreement-analysis/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 119 更新（2026-12-14）
+
+QA-077 `multi-judge-evaluation` 的 EN/ZH 各运行两个冻结 case 一次，均为 2/2 PASS、0 ERROR。EN/ZH 用时 812.1/293.7 秒。四个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。Codex 日志记录了 EN 一次、ZH 两次采样流内部重连；没有 skill-up case 重跑，每个 case 只产生一个结果。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `9c4477ff`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+W3-Lite ERROR 恢复队列已完成 196/196 个 case attempt：169 PASS、26 FAIL、1 ERROR；37/37 个候选目标完成。当前 W1 包哈希的 manifest-backed case 级审计为 804/806 个 PASS/FAIL 结果，262/262 个语言目标至少有一个有效结果；另有两个 case 条目没有 PASS/FAIL 结果，包含上文保留的超时 ERROR。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2/2 PASS | 7ba47c4ea2428a3b75edab5d3d22e96fe9c05c155c054543bbd6b5f2d6478371 | 5bb716475bb5623e64201ebffc0bbc72585b4e9eab47ab1daed9e837a55aa868 | a6dff77dfbd3cc70c439265446c597f92bebd28a9e6f16a8ff1acd0a7177a5bf | skill-up-multi-judge-evaluation-1f8572c6d0554969a08a417a6d1a8689 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run119-QA-077-multi-judge-evaluation/en/run-manifest.json` |
+| ZH | 2/2 PASS | 4f3495ac12dbbe0f5ac2fa31871ba72130fad0efa8851de115884a91928feafa | 8e2d12f722800cc2911bd9cbfd29441618b232cd50d0278a57693626208b271b | fd5639b542c51a43bc236c801ae0314befc909cb11e42b39b0e620e04b14c92c | skill-up-multi-judge-evaluation-34584779acb8481cb15a9ee84b9fc19c | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run119-QA-077-multi-judge-evaluation/zh/run-manifest.json` |

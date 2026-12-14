@@ -649,3 +649,9 @@ QA-069 `evaluation-edge-case-discovery` 的 EN/ZH 三个队列 case 此前均只
 QA-076 `human-judge-agreement-analysis` 的 EN/ZH 各运行两个冻结 case 一次。EN 为 1/2 PASS、1 FAIL（`basic-success` 未包含 `STATISTIC`）；ZH 为 1/2 PASS、1 ERROR（`basic-success` 达到 `cases.defaults.timeout_seconds: 600` 的 deadline）。这是断言 FAIL 与执行超时 ERROR 两种结果；都没有重跑。EN/ZH 用时 477.4/1113.4 秒。四个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `cf638757`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
 
 恢复队列进度为 192/196 case attempts（165 PASS、26 FAIL、1 ERROR），剩余 4 个队列 case；36/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 800/806 个 PASS/FAIL 结果；262/262 个语言目标至少有一个有效结果。
+
+### W3-Lite ERROR 恢复 Run 119 更新（2026-12-14）
+
+QA-077 `multi-judge-evaluation` 的 EN/ZH 各运行两个冻结 case 一次，均为 2/2 PASS、0 ERROR。EN/ZH 用时 812.1/293.7 秒。四个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。Codex 日志记录了 EN 一次、ZH 两次采样流内部重连；没有 skill-up case 重跑，每个 case 只产生一个结果。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `9c4477ff`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+W3-Lite ERROR 恢复队列已完成 196/196 个 case attempt：169 PASS、26 FAIL、1 ERROR；37/37 个候选目标完成。当前 W1 包哈希的 manifest-backed case 级审计为 804/806 个 PASS/FAIL 结果，262/262 个语言目标至少有一个有效结果；另有两个 case 条目没有 PASS/FAIL 结果，包含上文保留的超时 ERROR。
