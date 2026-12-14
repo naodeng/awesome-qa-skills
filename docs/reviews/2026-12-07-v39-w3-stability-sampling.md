@@ -1713,3 +1713,16 @@ QA-050 `agent-environment-grounding-evaluation` 的 EN/ZH 三个队列 case 此�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | b2b8d355772945786a691fc9d9732076a0a10d9b0576e68ceaf5b59a01a8a9e0 | 0b19916d0b4b37def3df2b3e8ee4ae325c219d19ca84c6679bac62a4d8600358 | f1a1bc9a7b880ff818bcd0f0e425a76b1db2e33b8662e4b5f4e1bddb18b9e80b | skill-up-agent-environment-grounding-evaluation-acef5b36e0af4288bfc1123809c68930 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run107-QA-050-agent-environment-grounding-evaluation/en/run-manifest.json` |
 | ZH | 3/3 PASS | fc1bbee74ad5d2ff145c2005f50f1e08037813ccb6b8ebfe2ce75e62b3f6b020 | 9edea66c98f59ccf3001c94ff48bdc179a0fe5a2a9fc52e101b147da05919752 | da9a508422e90100d46f45893b4d7ec336774482c772143792049b68ff76768c | skill-up-agent-environment-grounding-evaluation-91ee6fe69bdc48ceb01fc4ec947a41d0 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run107-QA-050-agent-environment-grounding-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 108 更新（2026-12-14）
+
+QA-051 `agent-delegation-evaluation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL，用时 247.0 秒，`basic-success` 输出缺少必需词 `APPROPRIATE`；ZH 为 3/3 PASS，用时 177.2 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `1632f1d3`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
+
+恢复队列进度为 134/196 case attempts（110 PASS、24 FAIL），剩余 62 个队列 case；26/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 743/806 个 PASS/FAIL 结果；246/262 个语言目标至少有一个有效结果，16 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 2 PASS / 1 FAIL | d3e30d2c041de1f303ed1a30ab987d0dcdcf68b39a9146d6ba298c9c172ab62a | 654f2729e8a6e6fcb2a55b09d77cb33d50c301fbd5117c5cca809132f8e1acb9 | 11e3f017aba2cace25998baa858e28c31a6876dd5a9757c8e0fa7f6997f95f7b | skill-up-agent-delegation-evaluation-e9f28800e4e342a49f95e94010bd6a51 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run108-QA-051-agent-delegation-evaluation/en/run-manifest.json` |
+| ZH | 3/3 PASS | ce967e3d01c1467c8740799274c2408cf2b35193d6a28546803f01609b617e54 | f270e840a9bcb4d6c2d5b2d022d47532c2c41e96aba3c9fb7ba77b1552aafbe3 | 3ba2b883f288a6655269c249714b218ef7dd6ecec6bff4fdf3464085745ba0d5 | skill-up-agent-delegation-evaluation-93246ada65e540db8b8caa26940dbafd | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run108-QA-051-agent-delegation-evaluation/zh/run-manifest.json` |
