@@ -1830,3 +1830,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 1649e6e7393c42047061de7fe6625d555e98966d80e0511171f1f7faf6993ac4 | 7cb7b5192eaaee79bc46f125bc7c780b854a8979509ae9c8a9b2c420440f4ec9 | 34621f45f55faa1c43dfaccd0c98f0fc8378a7c28f3eded5ccd3d77900cbb4cc | skill-up-synthetic-evaluation-data-generation-1823a811528c412a8ae975d02b7b7a55 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run116-QA-068-synthetic-evaluation-data-generation/en/run-manifest.json` |
 | ZH | 3/3 PASS | a83fac180e62283d1bcb085c8d41a59c0b8b0e36c432113261ef222eb6ed5c81 | 88a16ce975b7009c11ec931da589d5c7e6b0ace6755cc6c33a9d0fef543ec1e3 | b2e03216bd363bd3cf1da5c6d3b733f0f0e973c07a61af38521eaca6b788cf74 | skill-up-synthetic-evaluation-data-generation-873c6801c4564ce9b9aa759bc67cb71a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run116-QA-068-synthetic-evaluation-data-generation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 117 Update (Dec 14, 2026)
+
+The three queued EN/ZH cases for QA-069 `evaluation-edge-case-discovery` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 189.5 and 282.6 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `5ab2be9e`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 188/196 case attempts (163 PASS, 25 FAIL), with 8 queued cases remaining; 35/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 797/806 cases; all 262/262 language targets have at least one effective result.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 3fd229629f31c5438b53d3d88f04671c20154b076340ebb28d7ac3fe2fe64372 | 7cbb8abdbe4121fbb8e3581c1dc822d01b61172058de70a475a38de73af8394a | 60154eb3b2db68cac7c9137c1daf9d72ffdb8998c5907a120ace07df11a5160c | skill-up-evaluation-edge-case-discovery-b6766ed37c5449d49243b7e24420bdca | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run117-QA-069-evaluation-edge-case-discovery/en/run-manifest.json` |
+| ZH | 3/3 PASS | 38bf75e9cf38fd29f365eaa62e4ce3ebfc94b67bebff8be780d0a69b46e62348 | d8ca5652d0aa5382af74ca8bda1eba25c0653a347c2f174dd756755d51d73c41 | 623ba25faba1f413d85762fb7ce79918fee4bce8398cf2fb217b6a0b18b6bbd6 | skill-up-evaluation-edge-case-discovery-77ba80f5a0fd4a52a6634f882ab93e7d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run117-QA-069-evaluation-edge-case-discovery/zh/run-manifest.json` |

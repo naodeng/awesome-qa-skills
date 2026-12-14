@@ -752,3 +752,9 @@ QA-067 `evaluation-dataset-versioning` 的 EN/ZH 三个队列 case 各执行一�
 QA-068 `synthetic-evaluation-data-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 207.1/172.2 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `ce924a12`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
 
 恢复队列进度为 182/196 case attempts（157 PASS、25 FAIL），剩余 14 个队列 case；34/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 791/806 个 PASS/FAIL 结果；262/262 个语言目标至少有一个有效结果。
+
+### W3-Lite ERROR 恢复 Run 117 更新（2026-12-14）
+
+QA-069 `evaluation-edge-case-discovery` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 189.5/282.6 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `5ab2be9e`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 188/196 case attempts（163 PASS、25 FAIL），剩余 8 个队列 case；35/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 797/806 个 PASS/FAIL 结果；262/262 个语言目标至少有一个有效结果。
