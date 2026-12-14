@@ -1843,3 +1843,16 @@ QA-069 `evaluation-edge-case-discovery` 的 EN/ZH 三个队列 case 此前均只
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 3fd229629f31c5438b53d3d88f04671c20154b076340ebb28d7ac3fe2fe64372 | 7cbb8abdbe4121fbb8e3581c1dc822d01b61172058de70a475a38de73af8394a | 60154eb3b2db68cac7c9137c1daf9d72ffdb8998c5907a120ace07df11a5160c | skill-up-evaluation-edge-case-discovery-b6766ed37c5449d49243b7e24420bdca | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run117-QA-069-evaluation-edge-case-discovery/en/run-manifest.json` |
 | ZH | 3/3 PASS | 38bf75e9cf38fd29f365eaa62e4ce3ebfc94b67bebff8be780d0a69b46e62348 | d8ca5652d0aa5382af74ca8bda1eba25c0653a347c2f174dd756755d51d73c41 | 623ba25faba1f413d85762fb7ce79918fee4bce8398cf2fb217b6a0b18b6bbd6 | skill-up-evaluation-edge-case-discovery-77ba80f5a0fd4a52a6634f882ab93e7d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run117-QA-069-evaluation-edge-case-discovery/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 118 更新（2026-12-14）
+
+QA-076 `human-judge-agreement-analysis` 的 EN/ZH 各运行两个冻结 case 一次。EN 为 1/2 PASS、1 FAIL（`basic-success` 未包含 `STATISTIC`）；ZH 为 1/2 PASS、1 ERROR（`basic-success` 达到 `cases.defaults.timeout_seconds: 600` 的 deadline）。这是断言 FAIL 与执行超时 ERROR 两种结果；都没有重跑。EN/ZH 用时 477.4/1113.4 秒。四个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `cf638757`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 192/196 case attempts（165 PASS、26 FAIL、1 ERROR），剩余 4 个队列 case；36/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 800/806 个 PASS/FAIL 结果；262/262 个语言目标至少有一个有效结果。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1/2 PASS, 1 FAIL (`basic-success`) | f567f23cf256b6d2d17af808004e7643c2e47575d2944d20bf94db9646dd5321 | a99a73df26a40c5dc7c3691bbcb76854654b7f9496ed53d41e701b09e3395df7 | d86ad590ccb761c21285cc0a6ad28eb42b98767195cebb73670fd8b76d176387 | skill-up-human-judge-agreement-analysis-92682587f466436784de657f2b78e3fa | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run118-QA-076-human-judge-agreement-analysis/en/run-manifest.json` |
+| ZH | 1/2 PASS, 1 ERROR (`basic-success`) | 23e7e10482210e195cd820d07501f5a568d213c020caf6dffe8bdb60be1585ce | 0bdb4d4b7673d044204b40a63e270b207403d5d86af06fbf88c91e0129b24bcf | e59a6946d8ef6cf37235e89ba130f14f848011ff5b92bab9bc0cae50f297b6cd | skill-up-human-judge-agreement-analysis-186e5cb3f8f94f8fbd8e0ef9049db31e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run118-QA-076-human-judge-agreement-analysis/zh/run-manifest.json` |

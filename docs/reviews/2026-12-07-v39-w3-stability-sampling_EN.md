@@ -1843,3 +1843,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 3fd229629f31c5438b53d3d88f04671c20154b076340ebb28d7ac3fe2fe64372 | 7cbb8abdbe4121fbb8e3581c1dc822d01b61172058de70a475a38de73af8394a | 60154eb3b2db68cac7c9137c1daf9d72ffdb8998c5907a120ace07df11a5160c | skill-up-evaluation-edge-case-discovery-b6766ed37c5449d49243b7e24420bdca | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run117-QA-069-evaluation-edge-case-discovery/en/run-manifest.json` |
 | ZH | 3/3 PASS | 38bf75e9cf38fd29f365eaa62e4ce3ebfc94b67bebff8be780d0a69b46e62348 | d8ca5652d0aa5382af74ca8bda1eba25c0653a347c2f174dd756755d51d73c41 | 623ba25faba1f413d85762fb7ce79918fee4bce8398cf2fb217b6a0b18b6bbd6 | skill-up-evaluation-edge-case-discovery-77ba80f5a0fd4a52a6634f882ab93e7d | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run117-QA-069-evaluation-edge-case-discovery/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 118 Update (Dec 14, 2026)
+
+Each language ran its two frozen cases once for QA-076 `human-judge-agreement-analysis`. EN returned 1/2 PASS and 1 FAIL (`basic-success` omitted `STATISTIC`); ZH returned 1/2 PASS and 1 ERROR (`basic-success` hit the `cases.defaults.timeout_seconds: 600` deadline). These are an assertion FAIL and an execution-timeout ERROR; neither case was rerun. EN and ZH took 477.4 and 1113.4 seconds. All four rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `cf638757`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 192/196 case attempts (165 PASS, 26 FAIL, 1 ERROR), with 4 queued cases remaining; 36/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 800/806 cases; all 262/262 language targets have at least one effective result.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 1/2 PASS, 1 FAIL (`basic-success`) | f567f23cf256b6d2d17af808004e7643c2e47575d2944d20bf94db9646dd5321 | a99a73df26a40c5dc7c3691bbcb76854654b7f9496ed53d41e701b09e3395df7 | d86ad590ccb761c21285cc0a6ad28eb42b98767195cebb73670fd8b76d176387 | skill-up-human-judge-agreement-analysis-92682587f466436784de657f2b78e3fa | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run118-QA-076-human-judge-agreement-analysis/en/run-manifest.json` |
+| ZH | 1/2 PASS, 1 ERROR (`basic-success`) | 23e7e10482210e195cd820d07501f5a568d213c020caf6dffe8bdb60be1585ce | 0bdb4d4b7673d044204b40a63e270b207403d5d86af06fbf88c91e0129b24bcf | e59a6946d8ef6cf37235e89ba130f14f848011ff5b92bab9bc0cae50f297b6cd | skill-up-human-judge-agreement-analysis-186e5cb3f8f94f8fbd8e0ef9049db31e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run118-QA-076-human-judge-agreement-analysis/zh/run-manifest.json` |
