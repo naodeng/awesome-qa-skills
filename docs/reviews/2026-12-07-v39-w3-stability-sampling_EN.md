@@ -1817,3 +1817,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2/3 PASS, 1 FAIL (`basic-success`) | f0f52f30565028d373ec90057ea68cfb3d750859689b7c74b7275e9b78685fad | 7f38def0cf4012a4c9baef31acc8cbc316727952d5dcfb298d6f6c096f24c06a | dfbbb6a8f3cedb4d6338ef0ea5a33d97a14bcbbbd11e1630a876b1ad39f91725 | skill-up-evaluation-dataset-versioning-2af44a7acfa84a3d8f92c8b5a5e86619 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/en/run-manifest.json` |
 | ZH | 3/3 PASS | 1b2708db4366261074d25cb646d8f9ca3f62ff8bfaee9c586df3562128ea287f | 86801b7ea57115424e9d3c979ca5252c86abc7263dc7863e5647b021aa9c6a85 | 6a589eee438b985c2eb483b59cddb962ef8d4ae942b124d54549a22306248bbb | skill-up-evaluation-dataset-versioning-6b4d8cf1a64642b7abd484300b24230e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 116 Update (Dec 14, 2026)
+
+The three queued EN/ZH cases for QA-068 `synthetic-evaluation-data-generation` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 207.1 and 172.2 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `ce924a12`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 182/196 case attempts (157 PASS, 25 FAIL), with 14 queued cases remaining; 34/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 791/806 cases; all 262/262 language targets now have at least one effective result.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 1649e6e7393c42047061de7fe6625d555e98966d80e0511171f1f7faf6993ac4 | 7cb7b5192eaaee79bc46f125bc7c780b854a8979509ae9c8a9b2c420440f4ec9 | 34621f45f55faa1c43dfaccd0c98f0fc8378a7c28f3eded5ccd3d77900cbb4cc | skill-up-synthetic-evaluation-data-generation-1823a811528c412a8ae975d02b7b7a55 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run116-QA-068-synthetic-evaluation-data-generation/en/run-manifest.json` |
+| ZH | 3/3 PASS | a83fac180e62283d1bcb085c8d41a59c0b8b0e36c432113261ef222eb6ed5c81 | 88a16ce975b7009c11ec931da589d5c7e6b0ace6755cc6c33a9d0fef543ec1e3 | b2e03216bd363bd3cf1da5c6d3b733f0f0e973c07a61af38521eaca6b788cf74 | skill-up-synthetic-evaluation-data-generation-873c6801c4564ce9b9aa759bc67cb71a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run116-QA-068-synthetic-evaluation-data-generation/zh/run-manifest.json` |

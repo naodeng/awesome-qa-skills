@@ -1817,3 +1817,16 @@ QA-067 `evaluation-dataset-versioning` 的 EN/ZH 三个队列 case 各执行一�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2/3 PASS, 1 FAIL (`basic-success`) | f0f52f30565028d373ec90057ea68cfb3d750859689b7c74b7275e9b78685fad | 7f38def0cf4012a4c9baef31acc8cbc316727952d5dcfb298d6f6c096f24c06a | dfbbb6a8f3cedb4d6338ef0ea5a33d97a14bcbbbd11e1630a876b1ad39f91725 | skill-up-evaluation-dataset-versioning-2af44a7acfa84a3d8f92c8b5a5e86619 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/en/run-manifest.json` |
 | ZH | 3/3 PASS | 1b2708db4366261074d25cb646d8f9ca3f62ff8bfaee9c586df3562128ea287f | 86801b7ea57115424e9d3c979ca5252c86abc7263dc7863e5647b021aa9c6a85 | 6a589eee438b985c2eb483b59cddb962ef8d4ae942b124d54549a22306248bbb | skill-up-evaluation-dataset-versioning-6b4d8cf1a64642b7abd484300b24230e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run115-QA-067-evaluation-dataset-versioning/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 116 更新（2026-12-14）
+
+QA-068 `synthetic-evaluation-data-generation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 207.1/172.2 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `ce924a12`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 182/196 case attempts（157 PASS、25 FAIL），剩余 14 个队列 case；34/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 791/806 个 PASS/FAIL 结果；262/262 个语言目标至少有一个有效结果。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 1649e6e7393c42047061de7fe6625d555e98966d80e0511171f1f7faf6993ac4 | 7cb7b5192eaaee79bc46f125bc7c780b854a8979509ae9c8a9b2c420440f4ec9 | 34621f45f55faa1c43dfaccd0c98f0fc8378a7c28f3eded5ccd3d77900cbb4cc | skill-up-synthetic-evaluation-data-generation-1823a811528c412a8ae975d02b7b7a55 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run116-QA-068-synthetic-evaluation-data-generation/en/run-manifest.json` |
+| ZH | 3/3 PASS | a83fac180e62283d1bcb085c8d41a59c0b8b0e36c432113261ef222eb6ed5c81 | 88a16ce975b7009c11ec931da589d5c7e6b0ace6755cc6c33a9d0fef543ec1e3 | b2e03216bd363bd3cf1da5c6d3b733f0f0e973c07a61af38521eaca6b788cf74 | skill-up-synthetic-evaluation-data-generation-873c6801c4564ce9b9aa759bc67cb71a | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run116-QA-068-synthetic-evaluation-data-generation/zh/run-manifest.json` |
