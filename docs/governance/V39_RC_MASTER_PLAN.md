@@ -31,8 +31,10 @@
 | P1 待重跑 | 0 targets / 0 cases |
 | P2 | 0 新增 |
 | P2 Eval 当前包证据 | 2 / 2 targets、10 / 10 cases PASS |
+| W3-Lite 逐目标当前包覆盖（2026-12-14） | 262 / 262 language targets 至少有一个有效结果；804 / 806 cases 有 PASS / FAIL 状态 |
+| W3 严格双轮 | 48 / 262 targets、156 / 806 cases 有两次当前包 PASS；其余 214 / 650 未完成 |
 | `quality_score` | 全部 `NOT_SCORED` |
-| PR #54 | Open / mergeable；远端 head `20bb654b` 的 5 项 checks 均成功（2026-12-08）；本地仍有未推送提交，不在这些 checks 覆盖范围内 |
+| PR #54 | 2026-12-14 核验为 Open / mergeable；2026-12-08 旧 head `20bb654b` 的 5 项 checks 成功 |
 
 ## 3. 阶段计划
 
@@ -44,7 +46,7 @@
 | M3 评估工程 | 策略、数据集、Judge、Harness、基线 | 完成 | 14 个评估工程 Skill |
 | M4 Agent / LLM / RAG | Agent 评估、LLM 质量、RAG 评估 | 完成 | 对应 Skill 与 Eval |
 | M5 P1 候选收敛 | W1 当前包审计 262 / 262 targets PASS；W2 34 / 34 项决策完成；QA-115 v1.1.10 双语全套已运行，with-skill 各 8/8 PASS、控制臂各 4 个静态 gate FAIL、0 ERROR | 完成 | 保留目标臂、控制静态 gate 与运行 ERROR 的区分；不把 no-skill 静态 FAIL 计作目标 Skill 失败 |
-| M6 质量校准 | 重复运行、judge 校准、九维评分 | 进行中（W3 两轮重复未完成） | 完成两轮稳定性报告、人工 judge 校准 + 评分证据 |
+| M6 质量校准 | 重复运行、judge 校准、九维评分 | 进行中（W3-Lite 覆盖完成；严格双轮、judge 校准与评分未完成） | 完成稳定性报告、人工 judge 校准 + 评分证据 |
 | M7 发布 | 合并、release notes、回滚 | 未开始 | PR 合并 + 发布记录 |
 
 ## 4. 四条工作流
@@ -67,12 +69,12 @@
 
 ### W3 质量校准（P1）
 
-- W1 当前包审计仍为 262/262 targets、806/806 cases PASS；12-09 更新了 test-result-provenance-review v1.0.3 与 agent-context-integrity-testing v1.0.2 的双语基线。W3 全量两轮重复未完成；五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing`、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3 与 `llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4 与 `llm-output-stability-evaluation` v1.0.7 与 `rag-chunking-quality-evaluation` v1.0.2 与 `rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 与 `rag-knowledge-freshness-testing` v1.0.2、`rag-failure-diagnosis` v1.0.1 与 `multimodal-ai-evaluation` v1.0.1、`test-oracle-design` v1.0.1、`test-effectiveness-analysis` v1.1.13 双语目标，合计 48 个 targets / 156 个 cases，均已取得两次当前哈希 PASS case 证据，且每种语言的两轮包 SHA 与前后输入指纹匹配。`evaluation-cost-optimization` EN Round 2 全套有一个 600 秒 deadline ERROR；同包哈希 `basic-success` focused retry 为 1/1 PASS，原全套 ERROR 保留。`evaluation-replay-validation` EN Round 1 有一次沙箱内 Codex 初始化 ERROR（0/3 PASS），相同输入的获批重跑通过 3/3；初始化错误保留且不计作语义结果。`rag-failure-diagnosis` EN Round 1 有一次沙箱内 Codex 初始化 ERROR（3 个 case 均 ERROR）；获批的同输入沙箱外重跑通过 3/3，原始 ERROR 保留且不计语义结果。其余 214 个 targets / 650 个 cases 仍需两轮重复。旧包 FAIL 与无效尝试见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)，不作为更新包的当前重复证据。
+- 截至 2026-12-14，W3-Lite 逐目标单轮覆盖已完成：262/262 个语言目标至少有一个有效结果，当前 W1 包哈希的 manifest-backed 审计中，804/806 个 case 有 PASS/FAIL 状态；另两个条目没有 PASS/FAIL 终态，分别为 QA-076 ZH 保留的 deadline ERROR，以及 QA-006 EN 中断且无最终 report、manifest 仍为 RUNNING 的部分运行。严格双轮证据仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。详见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 - Judge 否定/大小写/长输出人工抽检。
 - P1 批量包逐项语义评审，清理重复能力。
 - 已完成：48 个 P1 Skill 能力边界复核，没有需要合并或删除的重复项；这不是运行效果或九维评分结论，详见[复核报告](../reviews/2026-12-06-v39-p1-capability-overlap-review.md)。
 - 已完成：三组双语总体判定脚本 grader 共 48 次确定性探针，0 次偏差；不代表模型语义误判率，详见[校准报告](../reviews/2026-12-06-v39-script-grader-calibration.md)。
-- W3 尚未退出：全量稳定性抽样、judge 人工一致性数据和九维评分证据仍缺。
+- W3 尚未退出：用户批准的 W3-Lite 逐目标单轮覆盖已完成；严格双轮稳定性、独立人工 judge 校准和九维评分证据仍待完成。W3-Lite 不计入严格双轮统计。
 - QA-115 的三例定向 Eval 与 W3 证据分开统计，不计入 W1 262 targets / 806 cases。
 
 ### W4 PR 与发布（P0）
@@ -114,9 +116,9 @@
 
 ## 8. 建议执行顺序
 
-W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3 质量校准（进行中；214 个 targets / 650 个 cases 需两轮重复，人工 judge 校准与九维评分待完成） → W4 PR 准备。
+W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3-Lite 逐目标单轮覆盖（已完成；262/262 targets 有至少一个有效结果，804/806 cases 有 PASS/FAIL） → 严格双轮、judge 人工校准与九维评分（待完成） → W4 PR 准备。
 
-W1 的 262 个 targets、806 个 cases 已通过严格当前包审计；2026-12-09 更新 test-result-provenance-review EN/ZH v1.0.3 与 agent-context-integrity-testing EN/ZH v1.0.2 当前包基线。W2 的 34 项语义决策已完成。QA-115 v1.1.10 双语全套各为 12 PASS / 4 FAIL / 0 ERROR；with-skill 目标各 8/8 PASS，控制静态 gate FAIL 不含语义 judge 结论。未观察到 case-level deadline，但英文 W1 运行有请求断流/超时并由 CLI 重试恢复。Registry 仍为 `INSUFFICIENT_EVIDENCE`，`quality_score` 为 `NOT_SCORED`。W3 当前哈希下五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing`、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3 与 `llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4 与 `llm-output-stability-evaluation` v1.0.7 与 `rag-chunking-quality-evaluation` v1.0.2 与 `rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 与 `rag-knowledge-freshness-testing` v1.0.2、`rag-failure-diagnosis` v1.0.1 与 `multimodal-ai-evaluation` v1.0.1、`test-oracle-design` v1.0.1、`test-effectiveness-analysis` v1.1.13 双语目标，共 48 个 targets / 156 个 cases，均有每个 case 两次 PASS；`evaluation-cost-optimization` EN Round 2 全套的 600 秒 deadline ERROR 由同包哈希 focused retry 补齐该 case 的第二次 PASS，原全套 ERROR 保留。`evaluation-replay-validation` EN Round 1 沙箱内初始化尝试为 3 ERROR，获批的同输入重跑 3/3 PASS；初始化错误仍保留且不算语义 FAIL。`rag-failure-diagnosis` EN Round 1 有一次沙箱内 Codex 初始化 ERROR（3 个 case 均 ERROR）；获批的同输入沙箱外重跑通过 3/3，原始 ERROR 保留且不计语义结果。其余 214 个 targets / 650 个 cases 仍需两轮，人工 judge 校准和九维评分也未完成。
+截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。当前 W1 包哈希的 manifest-backed 审计有 804/806 个 case PASS/FAIL 状态，262/262 个语言目标至少有一个有效结果；两个无 PASS/FAIL 终态的条目为 QA-076 ZH deadline ERROR 和 QA-006 EN 中断后无最终 report 的 RUNNING manifest。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。人工 judge 校准与九维评分未完成，`quality_score=NOT_SCORED`。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。
 

@@ -4,9 +4,9 @@
 
 ## 状态
 
-**未完成。** W1 当前包基线为 262/262 targets、806/806 cases PASS；W3 要求每个用例额外重复两次。截至 2026-12-10，五个更新后双语 P0 Skill、P1 `pairwise-response-evaluation`、`agent-context-integrity-testing` v1.0.2、`evaluation-disagreement-analysis`、`judge-prompt-injection-testing`、`evaluation-statistical-analysis`、`cross-provider-evaluation`、`evaluation-cost-optimization` v1.0.6 与 `evaluation-replay-validation` v1.0.3、`llm-abstention-evaluation` v1.0.2、`llm-uncertainty-calibration` v1.0.4、`llm-output-stability-evaluation` v1.0.7、`rag-chunking-quality-evaluation` v1.0.2、`rag-embedding-quality-evaluation` v1.0.1 与 `rag-reranking-evaluation` v1.0.1 与 `rag-knowledge-freshness-testing` v1.0.2、`rag-failure-diagnosis` v1.0.1 与 `multimodal-ai-evaluation` v1.0.1、`test-oracle-design` v1.0.1、`test-effectiveness-analysis` v1.1.13 双语目标，合计 48 个 targets / 156 个 cases，均已取得每个 case 两次当前哈希 PASS。`evaluation-cost-optimization` EN Round 2 全套保留一个 deadline ERROR；focused retry 补齐该 case 的第二次 PASS，不改写全套状态。`evaluation-replay-validation` EN Round 1 首次沙箱内 Codex 初始化失败，3 个 case 均为 ERROR；相同输入的获批重跑通过 3/3，原 ERROR 保留且不计语义结果。`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR；获批同输入沙箱外重跑 3/3 PASS，原 ERROR 保留且不计语义结果。按严格两轮门槛，另有 214 targets / 650 cases 尚未完成，其中 test-evidence-integrity-review 已有一轮、仍需第二轮；212 targets / 642 cases 尚无 W3 观测。`ERROR` 本身不作为稳定性结果或 PASS。
+**当前状态（2026-12-14）：** W3-Lite 逐目标单轮覆盖已完成；262/262 个语言目标至少有一个有效结果，当前 W1 包哈希的 manifest-backed 审计有 804/806 个 case PASS/FAIL 状态。两个条目没有 PASS/FAIL 终态：QA-076 ZH 的 deadline ERROR，以及 QA-006 EN 中断后无最终 report、manifest 仍为 RUNNING 的部分运行。严格双轮仍为 48/262 targets、156/806 cases；其余 214/650 未满足两次 PASS。ERROR 不算 PASS 或稳定性结果。
 
-执行器为 skill-up 0.15.0 / Codex CLI 0.171.0，使用现有 Codex 登录态，runner 未暴露模型名。
+2026-12-07 批量执行细节见下方历史记录，runner 当时未暴露模型名。最新 W3-Lite 恢复运行使用 skill-up 0.15.0 / Codex CLI 0.171.0、`gpt-6-luna` / `max`、`--parallelism 2`；模型与推理强度已从 rollout 核实。
 
 ## 2026-12-07 批量重跑结果（历史）
 
@@ -36,9 +36,9 @@
 
 ## 结论与后续
 
-- W3 仍为 **PARTIAL / IN PROGRESS**；当前样本不足以计算全量稳定率或 flake 率。
+- W3 仍为 **PARTIAL / IN PROGRESS**：W3-Lite 逐目标单轮覆盖已完成，但该覆盖不形成全量稳定率或 flake 率；严格双轮只有 48/262 targets、156/806 cases 达标。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
-- 截至 2026-12-10，48 个 EN/ZH 目标的每个 case 均已取得两次当前哈希 PASS 结果；`evaluation-cost-optimization` EN Round 2 全套的 deadline ERROR 保留，单项 retry 只补齐该 case 的 PASS 证据；`evaluation-replay-validation` EN Round 1 的沙箱初始化 ERROR 由同输入整套重跑恢复，原错误保留；`rag-failure-diagnosis` EN Round 1 的沙箱内 Codex 初始化尝试为 3 ERROR，获批同输入沙箱外重跑通过，原错误保留且不计语义结果。严格两轮未完成数为 214 targets / 650 cases；其中 test-evidence-integrity-review 已有一轮、需补第二轮，另有 212 targets / 642 cases 尚无 W3 观测。
+- 截至 2026-12-14，严格双轮仍有 214 targets / 650 cases 未完成；W3-Lite 覆盖全部 262/262 targets，804/806 个 case 有 PASS/FAIL 状态。恢复队列共 196 次 case attempt：169 PASS、26 FAIL、1 ERROR；此为 attempt 计数。
 - `quality_score` 继续为 `NOT_SCORED`。W3 记录不替代独立人工语义校准或九维评分。
 
 ## 2026-12-08 更新
