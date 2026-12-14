@@ -613,3 +613,9 @@ QA-056 `multi-agent-state-consistency-testing` 的 EN/ZH 三个队列 case 此�
 QA-057 `multi-agent-error-propagation-testing` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 167.0/216.8 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `9f3d2ac2`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
 
 恢复队列进度为 158/196 case attempts（134 PASS、24 FAIL），剩余 38 个队列 case；30/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 767/806 个 PASS/FAIL 结果；254/262 个语言目标至少有一个有效结果，8 个仍没有。
+
+### W3-Lite ERROR 恢复 Run 113 更新（2026-12-14）
+
+QA-058 `multi-agent-responsibility-tracing` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 223.2/206.5 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `78001d80`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 164/196 case attempts（140 PASS、24 FAIL），剩余 32 个队列 case；31/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 773/806 个 PASS/FAIL 结果；256/262 个语言目标至少有一个有效结果，6 个仍没有。

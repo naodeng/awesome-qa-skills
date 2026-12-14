@@ -1778,3 +1778,16 @@ QA-057 `multi-agent-error-propagation-testing` 的 EN/ZH 三个队列 case 此�
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 3/3 PASS | 63f8b76fa848eb515f749c4dfdd51719ef6576e9f1c75bc85b48344f90ec46aa | 832313c9b2da06618628c6e8f863d6ea0e0afae3934fee25ad3d45c487613e4b | 23c8863b16068a3c971961f2857705d3b430c7121d3bf8dd84ff8cb1b446db62 | skill-up-multi-agent-error-propagation-testing-ab9f22f82bf249a2a69357c6f76351d5 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run112-QA-057-multi-agent-error-propagation-testing/en/run-manifest.json` |
 | ZH | 3/3 PASS | 4bf5b44d3659b98ae373fdd4392c5e5bebd6c99e0ba15179f211e04ffd7d8410 | 8a612819f8b1e65f011171343b621cfe7dace3d7da3d6ae0d5f8a578d1ed2650 | 2809f8d7951abe59191906934e95a7f31d1294fcf291dc229da6a5496d8b5ea2 | skill-up-multi-agent-error-propagation-testing-6ec2f2c514e340389e29ed305150a2cb | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run112-QA-057-multi-agent-error-propagation-testing/zh/run-manifest.json` |
+
+### W3-Lite ERROR 恢复 Run 113 更新（2026-12-14）
+
+QA-058 `multi-agent-responsibility-tracing` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 223.2/206.5 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `78001d80`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 164/196 case attempts（140 PASS、24 FAIL），剩余 32 个队列 case；31/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 773/806 个 PASS/FAIL 结果；256/262 个语言目标至少有一个有效结果，6 个仍没有。
+
+证据索引（本机忽略的评测产物）：
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 877538bfe5fd9dd27317c2cf8df4eaea8554d021f59c9531f4ed36df2bdad039 | aedc1bd31cf137dc5f55d600f640f32dba936b2c6031ee84bafaf39367dba526 | 844cf32617b68ce6bb3fe0bd6833a25a270e0f6732ef2b51181fd65f8e310c9a | skill-up-multi-agent-responsibility-tracing-1fc6c771dff1400f83da59bc7138486b | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run113-QA-058-multi-agent-responsibility-tracing/en/run-manifest.json` |
+| ZH | 3/3 PASS | c2c62367f8ef87881d5ded682707c4ad84105c81fa164aaf1e56e54146efe59a | 212ee638e2d5e94294b34847267cca4a03b858d0170bf55b83714d8374604ac1 | 9adb86663129cb72094d39f19f35e64098b7a28fad07f1ede56d67d7a91d5316 | skill-up-multi-agent-responsibility-tracing-5aa61e62a7df4e4eb2becefc49c26914 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run113-QA-058-multi-agent-responsibility-tracing/zh/run-manifest.json` |
