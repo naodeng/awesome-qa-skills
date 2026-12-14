@@ -589,3 +589,9 @@ QA-050 `agent-environment-grounding-evaluation` 的 EN/ZH 三个队列 case 此�
 QA-051 `agent-delegation-evaluation` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次。EN 为 2 PASS / 1 语义 FAIL，用时 247.0 秒，`basic-success` 输出缺少必需词 `APPROPRIATE`；ZH 为 3/3 PASS，用时 177.2 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `1632f1d3`，`dirty_path_count=1`（既有 `.gitignore` 改动）。语义 FAIL 不重跑。
 
 恢复队列进度为 134/196 case attempts（110 PASS、24 FAIL），剩余 62 个队列 case；26/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 743/806 个 PASS/FAIL 结果；246/262 个语言目标至少有一个有效结果，16 个仍没有。
+
+### W3-Lite ERROR 恢复 Run 109 更新（2026-12-14）
+
+QA-052 `multi-agent-coordination-testing` 的 EN/ZH 三个队列 case 此前均只有 ERROR；每种语言各恢复一次，均为 3/3 PASS、0 ERROR。EN/ZH 用时 165.9/254.3 秒。六个 rollout 均核实为 `gpt-6-luna` / `max`；双语包哈希与 W1 readiness 一致，前后输入指纹一致，raw report SHA 重算匹配。运行使用 skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`，run commit `379fc9f9`，`dirty_path_count=1`（既有 `.gitignore` 改动）。
+
+恢复队列进度为 140/196 case attempts（116 PASS、24 FAIL），剩余 56 个队列 case；27/37 个候选目标已完成。当前 W1 包哈希的 manifest-backed case 级审计为 749/806 个 PASS/FAIL 结果；248/262 个语言目标至少有一个有效结果，14 个仍没有。

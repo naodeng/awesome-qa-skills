@@ -1726,3 +1726,16 @@ Evidence index (local ignored evaluation artifacts):
 | --- | --- | --- | --- | --- | --- | --- |
 | EN | 2 PASS / 1 FAIL | d3e30d2c041de1f303ed1a30ab987d0dcdcf68b39a9146d6ba298c9c172ab62a | 654f2729e8a6e6fcb2a55b09d77cb33d50c301fbd5117c5cca809132f8e1acb9 | 11e3f017aba2cace25998baa858e28c31a6876dd5a9757c8e0fa7f6997f95f7b | skill-up-agent-delegation-evaluation-e9f28800e4e342a49f95e94010bd6a51 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run108-QA-051-agent-delegation-evaluation/en/run-manifest.json` |
 | ZH | 3/3 PASS | ce967e3d01c1467c8740799274c2408cf2b35193d6a28546803f01609b617e54 | f270e840a9bcb4d6c2d5b2d022d47532c2c41e96aba3c9fb7ba77b1552aafbe3 | 3ba2b883f288a6655269c249714b218ef7dd6ecec6bff4fdf3464085745ba0d5 | skill-up-agent-delegation-evaluation-93246ada65e540db8b8caa26940dbafd | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run108-QA-051-agent-delegation-evaluation/zh/run-manifest.json` |
+
+### W3-Lite ERROR Recovery Run 109 Update (Dec 14, 2026)
+
+All three queued cases for QA-052 `multi-agent-coordination-testing` previously had only ERROR outcomes; each language was recovered once. EN and ZH both returned 3/3 PASS with 0 ERROR, in 165.9 and 254.3 seconds. All six rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after fingerprints match, and recomputed raw report SHA values are correct. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `379fc9f9`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
+
+Recovery-queue progress is 140/196 case attempts (116 PASS, 24 FAIL), with 56 queued cases remaining; 27/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 749/806 cases; 248/262 language targets have at least one effective result, while 14 have none.
+
+Evidence index (local ignored evaluation artifacts):
+
+| Language | Case result | Package SHA-256 | Input fingerprint | Raw report SHA-256 | Run ID | Manifest |
+| --- | --- | --- | --- | --- | --- | --- |
+| EN | 3/3 PASS | 0ba2da2557e354a143953311d6963ad36057189e8847a42773811b8ee13955b8 | f6c6fddd2a0125e3ade4cc3285a1f3ae1196d09928cd96bfadd764c8c28574ed | 1a4c7240628bb576b9628e11aa288c98bfd95fe8769af1fb7bb2c3d02bc1b3df | skill-up-multi-agent-coordination-testing-2fc7be9e3bc945c48017f7b1ee24581e | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run109-QA-052-multi-agent-coordination-testing/en/run-manifest.json` |
+| ZH | 3/3 PASS | 5845c00b6ea14fd94649022710903f99f4bfd8a17a5c91c7f724529601dcba40 | b4e396a86e4c1099fa8d45b8379be542d96c61abd4085c7923000f7109e0be85 | 4736906f52511a30089fc36607f708d2fad57028e8522de537a77976e5fc7442 | skill-up-multi-agent-coordination-testing-5f21eb59ccf74f27b1a820afc718a2e7 | `.skill-up-workspaces/v39-w3-lite-error-recovery-20261213/run109-QA-052-multi-agent-coordination-testing/zh/run-manifest.json` |
