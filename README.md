@@ -9,15 +9,17 @@
 ![Awesome QA Skills 社交媒体预览图](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-354%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
+[![Skills](https://img.shields.io/badge/skills-614%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
 [![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/zh/testing-workflows/)
-[![Testing types](https://img.shields.io/badge/testing%20types-156-informational)](./skills/zh/testing-types/)
+[![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/zh/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/zh/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
 
 **在线目录：** [中文 Skill 目录](https://inaodeng.com/zh-cn/qaskills/)
 
 **快速入口：** [按任务查找 Skill](#按任务查找-skill) · [完整技能目录](docs/catalog/skills-index.md) · [快速开始](#快速开始) · [社区推荐的外部 Skills](#社区推荐的外部-skills) · [安装说明](scripts/INSTALL_SKILLS.md) · [文档导航](docs/README.md)
+
+**最新发布：** [v2.1](https://github.com/naodeng/awesome-qa-skills/releases/tag/v2.1)
 
 [v3.9-RC 总体计划与审查证据](docs/governance/V39_RC_MASTER_PLAN.md)
 

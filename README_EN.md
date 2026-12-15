@@ -9,15 +9,17 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 ![Awesome QA Skills social preview](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-354%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
+[![Skills](https://img.shields.io/badge/skills-614%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
 [![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/en/testing-workflows/)
-[![Testing types](https://img.shields.io/badge/testing%20types-156-informational)](./skills/en/testing-types/)
+[![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/en/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/en/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
 
 **Online directory:** [https://inaodeng.com/qaskills/](https://inaodeng.com/qaskills/)
 
 **Quick links:** [Find a Skill by task](#find-a-skill-by-task) · [Complete Skill catalog](docs/catalog/skills-index_EN.md) · [Quick start](#quick-start) · [Community-recommended external Skills](#community-recommended-external-skills) · [Installation guide](scripts/INSTALL_SKILLS_EN.md) · [Documentation map](docs/README_EN.md)
+
+**Latest release:** [v2.1](https://github.com/naodeng/awesome-qa-skills/releases/tag/v2.1)
 
 [v3.9-RC plan and review evidence](docs/governance/V39_RC_MASTER_PLAN_EN.md)
 
