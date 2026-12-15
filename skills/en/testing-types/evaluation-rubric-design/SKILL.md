@@ -3,7 +3,7 @@ name: evaluation-rubric-design
 description: Use this skill when an evaluation rubric must be designed for a task from its goal, failure modes, and scoring examples, with mutually exclusive levels, observable anchors, hard fails, abstention, and calibrated weighting; triggers include evaluation rubric design, rubric calibration review, 评估量规设计, and 评估量规校准.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -76,3 +76,8 @@ metadata:
 - Start from failure modes, then dimensions, then exclusive levels and anchors.
 - Write the observable condition for each level and attach one example per level.
 - Decide hard fails before totals, and abstention before guessing.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-rubric-design.md](prompts/evaluation-rubric-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

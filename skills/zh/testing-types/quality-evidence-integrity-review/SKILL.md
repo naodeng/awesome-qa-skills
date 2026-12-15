@@ -3,7 +3,7 @@ name: quality-evidence-integrity-review
 description: Use this skill when quality evidence artifacts must be reviewed for provenance, tampering, completeness, consistency, authorization, and retention before audit, release, or acceptance decisions; triggers include 质量证据完整性评审, 证据防篡改复核, quality evidence integrity review, and evidence provenance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 用三角验证比对报告、原始日志、缺陷系统和覆盖率产物。
 - 对缺失、冲突和无法验证项分别记录，不用一个判定掩盖差异。
 - 把完整性结论与审计、法务、测试结论和发布决策分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/quality-evidence-integrity-review.md](prompts/quality-evidence-integrity-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

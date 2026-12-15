@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "评估回归分析"
   short_description: "对比候选与已批准基线，报告配对退化、分层回归、噪声、显著性与发布影响"
-  default_prompt: "Use the evaluation-regression-analysis skill to compare a candidate run with an approved baseline and report stratified regressions, noise, significance, and release impact."
+  default_prompt: "请使用 evaluation-regression-analysis 技能处理当前任务：对比候选与已批准基线，报告配对退化、分层回归、噪声、显著性与发布影响。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: ai-coding-task-quality-review
 description: Use this skill when an AI coding task's delivered changes must be reviewed against the task specification for requirement compliance, test adequacy, scope, maintainability, hidden regressions, and evidence; triggers include AI 编码任务质量评审, 编码任务验收, AI coding task quality review, and coding task acceptance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 为每个结论记录证据锚点（文件位置、命令、退出码、日志或产物）。
 - 同时检查负向路径、错误处理和回归套件，不只覆盖 happy path。
 - 把评审判定与合并、发布、需求批准等 Human 决策分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-coding-task-quality-review.md](prompts/ai-coding-task-quality-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

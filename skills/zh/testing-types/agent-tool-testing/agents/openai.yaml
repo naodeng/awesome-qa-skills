@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "Agent 工具调用测试"
   short_description: "验证 Agent 工具调用契约、授权和副作用边界"
-  default_prompt: "Use the agent-tool-testing skill to design agent tool-call tests."
+  default_prompt: "请使用 agent-tool-testing 技能处理当前任务：验证 Agent 工具调用契约、授权和副作用边界。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: llm-long-context-evaluation
 description: Use this skill when an LLM must be evaluated across context-length tiers and evidence positions to tell a nominal window from an effective one, including needle recall, lost-in-the-middle, truncation, and citation evidence; triggers include LLM 长上下文评估, 有效上下文窗口, 长文档召回, long-context evaluation, and lost-in-the-middle.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -88,3 +88,8 @@ metadata:
 - 记录证据的 token 偏移与是否完整进入上下文。
 - 单独保留 nominal window 与 effective window 的差异记录。
 - 把检索、回答、引用三层结论分开交付，便于定位失效环节。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-long-context-evaluation.md](prompts/llm-long-context-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

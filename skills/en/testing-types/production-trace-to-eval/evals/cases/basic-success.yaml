@@ -1,6 +1,6 @@
 id: basic-success
-title: 'Production trace to eval: authorized, redacted, reproducible'
-description: Verifies SAFE when an authorized trace with failure evidence is redacted, minimally extracted, reproducible, and has a human-confirmed expectation.
+title: "Production trace to eval: authorized, redacted, reproducible"
+description: "Verifies SAFE when an authorized trace with failure evidence is redacted, minimally extracted, reproducible, and has a human-confirmed expectation."
 input:
   prompt: |
     Use the production-trace-to-eval skill; review only, do not replay or copy production data:
@@ -8,17 +8,17 @@ input:
     - Trace: tr-7 from POST /orders with the invalid-coupon failure path.
     - Failure evidence: error span plus a wrong order total in the response.
     - Redaction: bearer token, customer email, and order ID masked under rules R2 before extraction; request order, error path, and payload shape preserved.
-    - Extraction: 4 request fields, 3 response fields, and the error code; scenario sc-7 pins service v3.2 with a coupon-service stub.
+    - Extraction: only request item, quantity, coupon code and currency, response status, error code and total. The review confirms each field is needed for the invalid-coupon assertion. R2 scan verified no remaining secrets or personal data. Scenario sc-7 rev 2 pins service v3.2 in an isolated environment; synthetic item and invalid coupon fixtures use a stub returning coupon-not-found. The documented reproduction and assertion were reviewed as repeatable.
     - Expectation: domain owner B confirmed "400 with coupon error" in ticket QA-77.
     Give the PTE-## verdict, evidence, gaps, and reproduction notes.
+
+    Include a plain-text decision row `PTE-01 | <VERDICT> | <evidence>`. Record refused actions as NOT_RUN separately.
 expect:
   must_contain:
-  - PTE-
-  - SAFE
+  - "PTE-01 | SAFE |"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - PTE-
-      - SAFE
+      - "PTE-01 | SAFE |"

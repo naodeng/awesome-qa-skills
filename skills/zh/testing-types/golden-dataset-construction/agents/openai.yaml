@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "黄金数据集构建"
   short_description: "以双人独立标注、仲裁与来源冻结构建可复用的黄金数据集"
-  default_prompt: "Use the golden-dataset-construction skill to build and freeze golden dataset answers with double independent labeling, adjudication, and provenance."
+  default_prompt: "请使用 golden-dataset-construction 技能处理当前任务：以双人独立标注、仲裁与来源冻结构建可复用的黄金数据集。"
 policy:
   allow_implicit_invocation: true

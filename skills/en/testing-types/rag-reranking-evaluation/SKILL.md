@@ -3,7 +3,7 @@ name: rag-reranking-evaluation
 description: Use this skill when a RAG reranking stage must be judged for top-k quality, order effects, latency, cross-encoder fit, and metric correctness against a fixed candidate set and baseline; triggers include RAG reranking evaluation, reranker quality review, RAG 重排评估, and 重排器评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -79,3 +79,8 @@ metadata:
 - Drive the assessment with candidate pool → baseline → rerank → k alignment → paired test → slices.
 - Pre-register thresholds and stop conditions for order, latency, and degradation.
 - Keep offline metrics, timing data, and production observations separate and reproducible.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/rag-reranking-evaluation.md](prompts/rag-reranking-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

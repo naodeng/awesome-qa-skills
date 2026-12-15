@@ -3,7 +3,7 @@ name: ai-human-oversight-validation
 description: Use this skill when an AI system's human oversight must be validated — gate placement, review evidence, approval and override records, kill switch, escalation, and accountability — to prove that people can and do catch what the agent misses; triggers include AI 人工监督验证, 人工监督, 人在回路验证, ai human oversight validation, and human-in-the-loop validation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 对高风险动作要求阻断式门禁、双人复核和失败关闭。
 - 把紧急停止与覆盖能力纳入定期演练，并保留时间、范围和结果。
 - 把事实、推断、判定和 Human 决策分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-human-oversight-validation.md](prompts/ai-human-oversight-validation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

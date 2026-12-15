@@ -3,7 +3,7 @@ name: self-healing-test-review
 description: Use this skill when automated test-healing changes such as selector updates, assertion rewrites, retries, or generated tests must be reviewed for masking real defects; triggers include 自愈测试评审, 自动修复评审, self-healing test review, and auto-repair review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -75,3 +75,8 @@ metadata:
 - 用“触发→变更→负控制→回滚”四段证据评审。
 - 默认把业务语义变更交人工确认。
 - 让合并门禁消费 `SHR-##`，而不是只看套件颜色。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/self-healing-test-review.md](prompts/self-healing-test-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: evaluation-reproducibility-review
 description: Use this skill when an evaluation run's reproducibility must be reviewed from its run manifest, pinned versions, environment, seeds, commands, artifacts, and independent rerun evidence, with differences and uncontrollable factors reported; triggers include evaluation reproducibility review, rerun verification, 评估可复现性评审, and 复跑核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,8 @@ metadata:
 - Review along manifest → versions → environment → seeds → commands → artifacts → independent rerun → differences.
 - Freeze equivalence criteria, tolerance, and difference classes before the rerun.
 - Have a third party re-check the verdict against the same manifest and commands.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-reproducibility-review.md](prompts/evaluation-reproducibility-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

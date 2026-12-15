@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "API Schema 校验"
   short_description: "依据已提供证据设计API Schema 校验，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the api-schema-validation skill to produce ASV-## findings without claiming execution."
+  default_prompt: "请使用 api-schema-validation 技能处理当前任务：依据已提供证据设计API Schema 校验，明确来源、缺口与尚未执行的验证；发现使用 ASV-## 编号。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: contract-drift-analysis
 description: Use this skill when producer and consumer contracts must be checked for schema, field, version, and semantic drift, covering breaking-change detection, compatibility classification, migration, evidence, and false-positive control; triggers include contract drift analysis, API schema compatibility review, 契约漂移分析, and 生产者消费者契约比对.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Drive the analysis with a field → producer version → consumer version → compatibility → detection evidence → verdict matrix.
 - For breaking changes, require consumer notice, a deprecation window, migration verification, and a rollback plan.
 - Keep diff, both-side samples, and detection run records as reproducible evidence.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/contract-drift-analysis.md](prompts/contract-drift-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

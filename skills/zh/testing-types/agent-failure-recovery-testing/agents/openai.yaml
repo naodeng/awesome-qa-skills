@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "Agent 故障恢复测试"
   short_description: "围绕Agent 故障恢复输出证据边界与可执行分析"
-  default_prompt: "Use the agent-failure-recovery-testing skill to perform Agent failure recovery analysis."
+  default_prompt: "请使用 agent-failure-recovery-testing 技能处理当前任务：围绕Agent 故障恢复输出证据边界与可执行分析。"
 policy:
   allow_implicit_invocation: true

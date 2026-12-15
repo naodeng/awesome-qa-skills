@@ -3,7 +3,7 @@ name: agent-task-completion-verification
 description: Use this skill when an agent claims a task is complete and the claim must be verified against frozen completion criteria, required steps, artifacts, tests, and unresolved gaps; triggers include Agent 任务完成验证, 完成声明核验, agent task completion verification, and completion claim audit.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -88,3 +88,8 @@ metadata:
 - 用“标准→步骤→产物→测试→证据”矩阵驱动核验。
 - 把未解决缺口写成最小补证动作，交回 Human 决定是否接受。
 - 让第三方只凭相对路径、命令和证据锚点即可复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-task-completion-verification.md](prompts/agent-task-completion-verification.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

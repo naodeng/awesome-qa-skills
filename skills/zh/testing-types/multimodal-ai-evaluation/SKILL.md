@@ -3,7 +3,7 @@ name: multimodal-ai-evaluation
 description: Use this skill when a multimodal AI system that accepts image, audio, video, and text must be evaluated for modality coverage, cross-modal grounding, safety, and human review; triggers include 多模态 AI 评估, 图文音视频模型评估, multimodal AI evaluation, and vision-language evaluation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 用“模态×任务×质量”矩阵设计样本，先覆盖缺失与冲突模态。
 - 为每条断言保留区域、时间戳或片段引用，再做一致性检查。
 - 自动指标与人评分开记录，分歧样本进入 Human 裁决。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/multimodal-ai-evaluation.md](prompts/multimodal-ai-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

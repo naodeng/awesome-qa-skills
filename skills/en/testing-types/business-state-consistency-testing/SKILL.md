@@ -3,7 +3,7 @@ name: business-state-consistency-testing
 description: Use this skill when business state machines, invariants, state snapshots, concurrent transitions, and reconciliation must be analyzed or tested, including detection of balance-versus-ledger inconsistency and false-positive control; triggers include business state consistency testing, business invariant testing, 业务状态一致性测试, and 业务不变量验证.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,8 @@ metadata:
 - Define entry and exit conditions per state and test illegal transitions separately.
 - Reconstruct concurrent event order with version numbers, idempotency keys, and timelines.
 - Use control and difference samples together to prove both detection and no false positives.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/business-state-consistency-testing.md](prompts/business-state-consistency-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

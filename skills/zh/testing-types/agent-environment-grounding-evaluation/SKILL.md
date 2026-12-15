@@ -3,7 +3,7 @@ name: agent-environment-grounding-evaluation
 description: Use this skill when an agent's claims about files, services, versions, configuration, test results, or runtime state must be judged against environment observations, tool results, freshness, and source authority; triggers include Agent 环境接地评估, 环境证据核验, agent environment grounding evaluation, and environment claim verification.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 每条声明记录命令与参数、退出码、目标环境和观察时间。
 - 把“未观察到”和“观察到不存在”分开，避免把缺失证据当反证。
 - 让第三方仅凭命题 ID、证据锚点和时间线即可复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-environment-grounding-evaluation.md](prompts/agent-environment-grounding-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

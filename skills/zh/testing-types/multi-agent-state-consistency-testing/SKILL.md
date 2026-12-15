@@ -3,7 +3,7 @@ name: multi-agent-state-consistency-testing
 description: Use this skill when multiple agents read and write shared state and you must test whether their observations, writes, and reconciliation converge under the declared consistency contract; triggers include 多 Agent 状态一致性测试, 共享状态一致性, multi-agent state consistency testing, and shared state divergence testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 为每次读写保留版本、提交 ID 和因果锚点，必要时用向量时钟或提交序。
 - 并发测试至少覆盖读己之写、并发写、重试、部分失败和对账。
 - 把暂时分歧、已收敛分歧和未收敛分歧分开记录，便于定位根因。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/multi-agent-state-consistency-testing.md](prompts/multi-agent-state-consistency-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

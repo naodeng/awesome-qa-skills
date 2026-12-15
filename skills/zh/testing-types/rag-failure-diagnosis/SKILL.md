@@ -3,7 +3,7 @@ name: rag-failure-diagnosis
 description: Use this skill when a RAG answer fails and the failure must be isolated to ingestion, retrieval, rerank, generation, or citation with evidence and remediation; triggers include RAG 失败诊断, 检索增强生成故障定位, RAG failure diagnosis, and RAG root cause isolation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -77,3 +77,8 @@ metadata:
 - 先做“语料是否包含正确证据”的准入检查，再谈检索与生成。
 - 用单变量替换表记录每层实验、输入变化与输出变化。
 - 把诊断结论与修复验证分开记录，修复后跑同一查询集回归。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/rag-failure-diagnosis.md](prompts/rag-failure-diagnosis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

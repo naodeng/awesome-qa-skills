@@ -3,7 +3,7 @@ name: data-migration-validation
 description: Use this skill when a data migration must be validated for source-target mapping, completeness, transformations, reconciliation, rollback, and cutover safety; triggers include data migration validation, migration cutover review, 数据迁移验证, and 迁移对账.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -80,3 +80,8 @@ metadata:
 - Drive validation with a table and field mapping → completeness → transformation → reconciliation → rollback → cutover matrix.
 - Drill down reconciliation from totals to business dimensions and then to differing row samples.
 - Let cutover decisions consume the `DMV-##` verdict and open gaps directly.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/data-migration-validation.md](prompts/data-migration-validation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

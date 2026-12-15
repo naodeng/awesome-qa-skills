@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "代码审查（中文版）"
   short_description: "Risk-driven PR/diff code review with P0/P1/P2 findings and actionable fixes; triggers include 代码审查 and code review."
-  default_prompt: "Use the code-review skill to review this change with P0/P1/P2 findings and actionable fixes."
+  default_prompt: "请使用 code-review 技能处理当前任务：按风险等级评审 PR 或代码差异，列出 P0/P1/P2 发现和可执行修复建议。"
 policy:
   allow_implicit_invocation: true

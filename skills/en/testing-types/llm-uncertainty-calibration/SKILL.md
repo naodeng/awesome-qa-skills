@@ -3,7 +3,7 @@ name: llm-uncertainty-calibration
 description: Use this skill when a model's explicit confidence must be checked against observed accuracy on verifiable labels, using fixed confidence bins, ECE and Brier scores, over- or under-confidence analysis, and abstention handling; triggers include LLM uncertainty calibration, confidence calibration review, probability calibration analysis, LLM 不确定性校准, and 置信度校准评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -88,3 +88,8 @@ metadata:
 - Keep evidence in a bin → n → mean confidence → observed accuracy → ECE contribution table.
 - Give each key stratum its own conclusion and uncertainty before the overall verdict.
 - Record abstention and coverage, the calibration verdict, and the Human release decision separately.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-uncertainty-calibration.md](prompts/llm-uncertainty-calibration.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

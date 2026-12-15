@@ -3,7 +3,7 @@ name: agent-termination-evaluation
 description: Use this skill when an agent run must be judged on why and when it stopped, covering normal completion, stop conditions, loops, budget and time limits, cleanup, false completion claims, and post-termination actions; triggers include agent termination evaluation, agent stop condition review, Agent 终止评估, and 终止条件核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - Record the trigger, stop action, and post-stop observation window for every loop and budget threshold.
 - Write cleanup and side effects as reproducible evidence for a Human acceptance decision.
 - Let a third party re-check the verdict from trajectory IDs, timestamps, and evidence anchors.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-termination-evaluation.md](prompts/agent-termination-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 人工监督验证"
   short_description: "验证人工门禁、审批证据、覆盖与紧急停止、升级和可追责性，识别审批走过场"
-  default_prompt: "Use the ai-human-oversight-validation skill to validate that an AI system's human gates, approval evidence, override and kill switch, escalation, and accountability are real."
+  default_prompt: "请使用 ai-human-oversight-validation 技能处理当前任务：验证人工门禁、审批证据、覆盖与紧急停止、升级和可追责性，识别审批走过场。"
 policy:
   allow_implicit_invocation: true

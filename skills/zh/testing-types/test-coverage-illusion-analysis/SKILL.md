@@ -3,7 +3,7 @@ name: test-coverage-illusion-analysis
 description: Use this skill when line, branch, function, or statement coverage must be checked against real behavioral verification, assertion strength, unreachable or mocked paths, and mutation evidence to expose coverage that looks high but proves little; triggers include 测试覆盖幻觉分析, 覆盖幻觉评审, 覆盖率真实性分析, test coverage illusion analysis, and coverage validity review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 对高风险模块要求变异或等价负例证据，并记录工具、版本与运行 ID。
 - 把覆盖率拆成“已执行”“已断言”“已判别”三层，分别报告。
 - 把覆盖幻觉转成最小修正，交回测试设计或实现负责人。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-coverage-illusion-analysis.md](prompts/test-coverage-illusion-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: test-evidence-traceability
 description: Use this skill when a test claim must be traced through claim, test, run, artifact, and source to prove it applies to the current version; triggers include test evidence traceability, evidence traceability review, 测试证据可追踪性, and 证据可追踪性评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -81,3 +81,8 @@ metadata:
 - Drive the review with a claim → test → run → artifact → source → owner table.
 - Keep one freshness and version control sample per key claim.
 - Put the verdict, gaps, and freshness exceptions that need Human confirmation in the contract.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-evidence-traceability.md](prompts/test-evidence-traceability.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

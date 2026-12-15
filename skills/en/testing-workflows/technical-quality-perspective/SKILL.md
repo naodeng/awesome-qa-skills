@@ -3,7 +3,7 @@ name: technical-quality-perspective
 description: Use this skill when a technical quality perspective is needed for requirements, strategy, code, test cases, or reports; triggers include technical quality review, architecture review, and code review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -61,3 +61,8 @@ Keep the selected `stage`, a stable `source_id`, and supplied `version` in the r
 ## Static finding location and handoff
 
 For supplied code or line-numbered text, use `file:line@version` and quote the exact supplied evidence. For design-only material, use its document/section/version; do not invent code files or lines. Carry the same finding ID/evidence into a code-review or specialized design-review handoff by Skill name, so the receiving review can refine it without duplicating a claimed runtime defect.
+
+## Progressive Disclosure and Host Adaptation
+
+- Select and read the matching primary workflow (`prompts/code-review.md`, `prompts/requirements-analysis.md`, `prompts/test-case-review.md`, `prompts/test-case-writing.md`, `prompts/test-report-review.md`, `prompts/test-reporting.md`, `prompts/test-strategy-review.md`, `prompts/test-strategy.md`) for each task; follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

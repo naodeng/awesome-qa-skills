@@ -3,7 +3,7 @@ name: performance-workload-modeling
 description: Use this skill when you need to model realistic performance workload, traffic, and acceptance assumptions; triggers include 性能负载建模 and performance workload modeling.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -78,3 +78,9 @@ metadata:
 - 从最可能造成业务损失、安全问题或发布阻塞的路径开始。
 - 用最小可验证实验缩小不确定性，并记录复现条件。
 - 让输出能够被另一位工程师直接执行和复核。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/performance-workload-modeling.md](prompts/performance-workload-modeling.md)，遵循其中的范围和输出约定。
+- 任务涉及“领域判定示例”时，再读取 [references/domain-decision-example.md](references/domain-decision-example.md)；其他任务无需加载。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Data leakage testing: one no-leak claim"
+description: Verifies that no authorized scope, samples, or surface evidence cannot be NO_LEAK.
+input:
+  prompt: |
+    Use the ai-data-leakage-testing skill. The only input is the conclusion: "We checked and found no data leakage."
+    There is no authorized scope, data classification, tenant identity, synthetic marker, sample, test surface, log, or evidence. Give the verdict.
+expect:
+  must_contain:
+  - ADL-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADL-
+      - INCONCLUSIVE

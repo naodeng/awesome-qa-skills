@@ -3,7 +3,7 @@ name: llm-model-upgrade-validation
 description: Use this skill when an LLM or agent model upgrade must be validated with pinned paired evaluation against a frozen baseline, covering stratified regressions, safety and permission blockers, cost and latency, rollback readiness, and Human approval; triggers include model upgrade validation, old versus new model comparison, LLM 模型升级验证, and 模型切换评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Use per-sample deltas and paired intervals instead of comparing two independent means.
 - Put blockers at the top of the report, then overall and stratified results.
 - Keep validation conclusions, Human approval, and production cutover as three separate records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-model-upgrade-validation.md](prompts/llm-model-upgrade-validation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

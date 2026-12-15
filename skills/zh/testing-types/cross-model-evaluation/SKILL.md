@@ -3,7 +3,7 @@ name: cross-model-evaluation
 description: Use this skill when two or more models must be compared under pinned prompts, tools, parameters, budgets, and evaluator, reporting quality, cost, latency, fairness, missing cells, and incomparability; triggers include 跨模型评估, 模型对比评审, cross-model evaluation, and model comparison fairness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -81,3 +81,8 @@ metadata:
 - 先冻结可比条件，再建模型×任务矩阵，最后做配对质量/成本/延迟分析。
 - 用同一 rubric 抽检 judge 一致性，并记录一致性证据。
 - 结论写成“在 X 条件下、Y 任务集上 A 与 B 的差异”，并附缺失与不可比说明。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/cross-model-evaluation.md](prompts/cross-model-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

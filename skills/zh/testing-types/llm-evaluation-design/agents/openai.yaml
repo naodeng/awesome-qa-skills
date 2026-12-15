@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "LLM Eval 设计"
   short_description: "设计 LLM 评测集、判定与人工复核边界"
-  default_prompt: "Use the llm-evaluation-design skill to design an LLM evaluation."
+  default_prompt: "请使用 llm-evaluation-design 技能处理当前任务：设计 LLM 评测集、判定与人工复核边界。"
 policy:
   allow_implicit_invocation: true

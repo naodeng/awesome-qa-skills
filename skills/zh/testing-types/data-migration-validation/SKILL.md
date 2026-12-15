@@ -3,7 +3,7 @@ name: data-migration-validation
 description: Use this skill when a data migration must be validated for source-target mapping, completeness, transformations, reconciliation, rollback, and cutover safety; triggers include 数据迁移验证, 迁移对账, data migration validation, and migration cutover review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -80,3 +80,8 @@ metadata:
 - 用“表/字段映射→完整性→转换→对账→回滚→切换”矩阵驱动验证。
 - 对账从总量下钻到业务维度，再到差异行样本。
 - 让切换决策直接消费 `DMV-##` 的判定与未决缺口。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/data-migration-validation.md](prompts/data-migration-validation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

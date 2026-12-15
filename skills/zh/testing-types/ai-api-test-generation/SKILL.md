@@ -3,7 +3,7 @@ name: ai-api-test-generation
 description: Use this skill when AI-generated API tests must cover contract coverage, authentication and authorization, status and error semantics, idempotency, schema validation, and negative cases with semantic assertions; triggers include AI API 测试生成, API 测试生成评审, AI API test generation, and API contract test generation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 用 schema 校验加业务不变量做双层断言。
 - 对写操作固定幂等键并验证重复与并发。
 - 把认证/授权矩阵和错误码表作为生成输入，而非事后补充。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-api-test-generation.md](prompts/ai-api-test-generation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

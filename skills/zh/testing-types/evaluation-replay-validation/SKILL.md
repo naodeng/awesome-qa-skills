@@ -3,7 +3,7 @@ name: evaluation-replay-validation
 description: Use this skill when a recorded agent or evaluation run must be replayed to check replay determinism, recorded inputs and outputs, environment pinning, drift, and whether a success claim is supported; triggers include 评估回放验证, 回放一致性核验, evaluation replay validation, and replay determinism review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 用“事件对照表 + 输入哈希 + 环境固定表 + 漂移日志”组成可复核证据包。
 - 为每个容差写明规则、理由、影响范围和批准人。
 - 把记录回放验证、真实重执行和线上监控分开记录，避免互相替代。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-replay-validation.md](prompts/evaluation-replay-validation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

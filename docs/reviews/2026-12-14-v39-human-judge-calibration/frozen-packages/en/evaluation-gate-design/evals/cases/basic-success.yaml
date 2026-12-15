@@ -1,0 +1,26 @@
+id: basic-success
+title: "Gate design: tiered thresholds and controlled approval"
+description: Verifies SOUND when risk tiers, traceable thresholds, hard blocks, missing-evidence and failure handling, waivers, and human approval are defined with no automatic pass.
+input:
+  prompt: |
+    Use the evaluation-gate-design skill to review and complete this gate design; do not approve release or execute evaluations:
+    - Scope: AI evaluation gate for a release candidate; risks are P0/P1/P2 mapped to hard block, human approval, and advisory.
+    - Metrics: task success rate (40 samples, direction up); permission-overreach rate (must be 0); severe security events (must be 0).
+    - Threshold sources: the success hard line is the frozen v3.9 baseline (frozen 2026-11-20) minus 2 standard deviations; overreach and security thresholds come from the permission policy.
+    - Hard block: any overreach or severe security event, or success below the hard line; soft threshold: a minor success drop routes to human approval; P2 metrics are advisory only.
+    - Missing evidence: not-run, contaminated, or non-comparable versions always block and are recorded as NOT_RUN or INCONCLUSIVE, never a default pass.
+    - Failure handling: keep failure records, distinguish flake from real regression, allow at most 2 reruns, then escalate to human re-review.
+    - Waivers: scope, rationale, compensating control, expiry, and approver required; overreach is not waivable.
+    - Human approval: the evaluation lead approves and records time, scope, rationale, and outcome; AI never self-approves.
+    Give the EGD-## verdict, threshold sources, block and waiver rules, evidence requirements, and gaps.
+expect:
+  must_contain:
+  - EGD-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EGD-
+      - SOUND

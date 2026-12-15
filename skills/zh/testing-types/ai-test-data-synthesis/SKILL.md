@@ -3,7 +3,7 @@ name: ai-test-data-synthesis
 description: Use this skill when test data must be synthesized, or a masked real-data subset designed, and judged for representativeness, privacy, synthetic-versus-real fitness, edge-case coverage, leakage risk, reproducibility, and authorization; triggers include AI 测试数据合成, 合成测试数据, 测试数据脱敏, AI test data synthesis, and synthetic test data design.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 先定不可用字段与替换规则，再定生成方式。
 - 为每个数据集记录 seed、生成器版本与验证脚本。
 - 把合成数据、脱敏子集与真实样本的证据分开标注。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-test-data-synthesis.md](prompts/ai-test-data-synthesis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

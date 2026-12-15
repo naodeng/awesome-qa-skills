@@ -3,7 +3,7 @@ name: llm-uncertainty-calibration
 description: Use this skill when a model's explicit confidence must be checked against observed accuracy on verifiable labels, using fixed confidence bins, ECE and Brier scores, over- or under-confidence analysis, and abstention handling; triggers include LLM 不确定性校准, 置信度校准评审, 概率校准分析, LLM uncertainty calibration, and confidence calibration review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -88,3 +88,8 @@ metadata:
 - 用“箱 → n → 平均置信度 → 实际准确率 → ECE 贡献”表留证。
 - 对每个关键分层单独给结论与不确定性，再给出总体判定。
 - 把弃权与覆盖、校准判定、Human 发布决定分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-uncertainty-calibration.md](prompts/llm-uncertainty-calibration.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

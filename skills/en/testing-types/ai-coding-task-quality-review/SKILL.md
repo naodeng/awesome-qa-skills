@@ -3,7 +3,7 @@ name: ai-coding-task-quality-review
 description: Use this skill when an AI coding task's delivered changes must be reviewed against the task specification for requirement compliance, test adequacy, scope, maintainability, hidden regressions, and evidence; triggers include AI coding task quality review, coding task acceptance review, AI 编码任务质量评审, and 编码任务验收.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -86,3 +86,8 @@ metadata:
 - Record evidence anchors (file location, command, exit code, log or artifact) for every conclusion.
 - Check negative paths, error handling, and the regression suite, not only the happy path.
 - Record the review verdict separately from merge, release, and requirement-approval decisions.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-coding-task-quality-review.md](prompts/ai-coding-task-quality-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

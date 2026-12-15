@@ -3,7 +3,7 @@ name: pairwise-response-evaluation
 description: Use this skill when two responses to the same task must be compared under blinded A/B ordering for rubric-based preference, tie handling, position bias, and evidence stability; triggers include 成对响应评估, A/B 响应对比, pairwise response evaluation, and response preference review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 用“任务快照 → 双顺序 → 逐条 Rubric → 证据片段 → 判定”表留证。
 - 在比较前冻结 Rubric、平局阈值和顺序随机化规则。
 - 对边缘差异和翻转结果标记 `BIAS` 或 `ORDER` 并交 Human 复核。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/pairwise-response-evaluation.md](prompts/pairwise-response-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

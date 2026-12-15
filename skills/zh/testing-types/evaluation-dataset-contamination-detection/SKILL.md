@@ -3,7 +3,7 @@ name: evaluation-dataset-contamination-detection
 description: Use this skill when an evaluation dataset must be checked for train/test leakage, benchmark overlap, exact or semantic duplicates, provenance gaps, and impact before its scores are trusted; triggers include 评估数据集污染检测, 训练集泄漏检测, 基准重叠检查, evaluation dataset contamination detection, and benchmark overlap review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -93,3 +93,8 @@ metadata:
 - 每个结论记录检测方法、阈值、模型版本、数据覆盖和证据等级，便于第三方复算。
 - 对候选重叠建立待确认队列，区分已确认污染与待 Human 裁决项。
 - 把检测、隔离处置和发布批准拆成不同角色与记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-dataset-contamination-detection.md](prompts/evaluation-dataset-contamination-detection.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

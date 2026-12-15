@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI Agent 测试"
   short_description: "测试 AI Agent 的目标、状态、恢复和安全边界"
-  default_prompt: "Use the ai-agent-testing skill to design AI agent tests."
+  default_prompt: "请使用 ai-agent-testing 技能处理当前任务：测试 AI Agent 的目标、状态、恢复和安全边界。"
 policy:
   allow_implicit_invocation: true

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 生产监控设计"
   short_description: "设计 AI 生产的质量、安全、漂移、成本、延迟信号，以及阈值、采样、归属与回滚"
-  default_prompt: "Use the ai-production-monitoring-design skill to design production monitoring for an AI feature, including signals, thresholds, sampling, ownership, and rollback paths."
+  default_prompt: "请使用 ai-production-monitoring-design 技能处理当前任务：设计 AI 生产的质量、安全、漂移、成本、延迟信号，以及阈值、采样、归属与回滚。"
 policy:
   allow_implicit_invocation: true

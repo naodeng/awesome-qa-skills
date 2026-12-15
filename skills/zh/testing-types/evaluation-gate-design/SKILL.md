@@ -3,7 +3,7 @@ name: evaluation-gate-design
 description: Use this skill when an evaluation gate must be designed for given risk levels, metrics, threshold sources, and evidence requirements, covering blocking versus advisory decisions, waiver rules, missing-evidence handling, failure handling, and human approval, without approving releases; triggers include 评估门禁设计, 门禁阈值设计, evaluation gate design, and release gate criteria design.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 用“风险等级→指标→阈值→阈值来源→阻断类型→证据→审批”矩阵驱动设计。
 - 对每个硬阻断写明触发条件、证据要求、失败后果和复评路径。
 - 让第三方按同一矩阵复核门禁设计与判定记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-gate-design.md](prompts/evaluation-gate-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

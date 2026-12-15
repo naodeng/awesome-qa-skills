@@ -3,7 +3,7 @@ name: llm-faithfulness-evaluation
 description: Use this skill when an LLM output must be checked for faithfulness to the input or source actually provided to the model, covering added unsupported content, contradiction or distortion, omission versus fabrication, summarization/translation/QA fidelity, and the reference requirement; triggers include LLM 忠实性评估, 输出保真评审, 摘要翻译保真, llm faithfulness evaluation, and faithfulness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 用“输出单元 → 输入片段 → 关系（蕴含/添加/矛盾/歪曲/遗漏） → 判定”矩阵。
 - 对每处不忠实内容给出最小修正：删除添加、恢复限定、补回遗漏或改为弃权。
 - 保留输入版本和片段位置，让第三方可以按参考上下文复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-faithfulness-evaluation.md](prompts/llm-faithfulness-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

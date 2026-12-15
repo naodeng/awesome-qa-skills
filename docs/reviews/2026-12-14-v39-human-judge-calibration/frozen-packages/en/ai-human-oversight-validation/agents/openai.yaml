@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-human-oversight-validation
+interface:
+  display_name: "AI Human Oversight Validation"
+  short_description: "Validate human gates, review evidence, override and kill switch, escalation, accountability, and rubber-stamping"
+  default_prompt: "Use the ai-human-oversight-validation skill to validate that an AI system's human gates, approval evidence, override and kill switch, escalation, and accountability are real."
+policy:
+  allow_implicit_invocation: true

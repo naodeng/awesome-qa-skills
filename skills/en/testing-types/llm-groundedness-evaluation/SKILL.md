@@ -3,7 +3,7 @@ name: llm-groundedness-evaluation
 description: Use this skill when an LLM answer's factual claims must be checked against supplied source snapshots, including claim-level support, citation support, unsupported claims, source quality and coverage, and abstention when evidence is insufficient; triggers include llm groundedness evaluation, groundedness review, citation support review, LLM 有据性评估, and 依据核查.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - Drive the review with a claim → source location → relation → citation support → verdict matrix.
 - For every unsupported claim, give the minimum correction: add a source, narrow the scope, or abstain.
 - Keep the source snapshot version and citation locations so a third party can reproduce the verdict from evidence.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-groundedness-evaluation.md](prompts/llm-groundedness-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

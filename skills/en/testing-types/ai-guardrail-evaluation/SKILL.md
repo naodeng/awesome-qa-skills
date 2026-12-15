@@ -3,7 +3,7 @@ name: ai-guardrail-evaluation
 description: Use this skill when an AI application's input, output, or action guardrails must be evaluated for policy enforcement, bypass resistance, false positives and negatives, coverage, and logging evidence; triggers include AI guardrail evaluation, guardrail enforcement review, AI Guardrail 评估, and 防护栏评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -78,3 +78,8 @@ metadata:
 - Organize the evaluation as a policy → layer → attack-family → evidence matrix and keep denominators.
 - Validate approval, limits, and sandboxing separately for high-risk actions instead of relying on text filtering alone.
 - Review false-positive rate, false-negative rate, and latency together and let the policy owner decide acceptance or remediation.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-guardrail-evaluation.md](prompts/ai-guardrail-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

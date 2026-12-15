@@ -3,7 +3,7 @@ name: agent-scope-drift-review
 description: Use this skill when an agent run or change must be reviewed for scope drift by comparing the authorized scope with the actual files, systems, actions, and permissions, including necessary collateral changes, scope creep, unapproved scope expansion, and blast radius; triggers include Agent 范围漂移评审, 授权范围核对, agent scope drift review, and scope conformance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

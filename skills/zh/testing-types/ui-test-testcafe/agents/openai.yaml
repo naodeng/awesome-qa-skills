@@ -5,6 +5,6 @@ metadata:
 interface:
   display_name: "TestCafe UI 自动化测试"
   short_description: "设计 TestCafe UI 自动化方案，覆盖 fixture、selector、role、浏览器矩阵和报告。"
-  default_prompt: "Use ui-test-testcafe to complete the task with local prompts, references, and examples in this skill folder."
+  default_prompt: "请使用 ui-test-testcafe 技能处理当前任务：设计 TestCafe UI 自动化方案，覆盖 fixture、selector、role、浏览器矩阵和报告；必要时按需使用本技能包内的提示词、参考资料和示例。"
 policy:
   allow_implicit_invocation: true

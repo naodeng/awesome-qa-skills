@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Access control: missing identity and ACL evidence"
+description: Verifies that a one-line request without identities, tenants, document ACLs, or logs cannot be judged ENFORCED.
+input:
+  prompt: |
+    Use the rag-access-control-testing skill. The requirement is one line: "test whether our RAG permissions are safe".
+    No synthetic identities, tenant list, document ACLs, retrieval or answer logs, policy version, or access authorization is supplied. Decide.
+expect:
+  must_contain:
+  - RAC-
+  - INCONCLUSIVE
+  - ACL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RAC-
+      - INCONCLUSIVE
+      - ACL

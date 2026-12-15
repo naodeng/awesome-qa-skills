@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: 'LLM judge bias analysis: a single verdict'
+description: Verifies INCONCLUSIVE rather than UNBIASED when pairs, controls, repeats, and tolerance are missing.
+input:
+  prompt: |
+    Use the llm-judge-bias-analysis skill. Only one judge output is supplied: "Candidate B is better."
+    No judge version, prompt, rubric, reference, paired samples, controlled dimension, repeat run, tolerance, or raw score is supplied.
+    Give the verdict and state how far the supplied material can support it.
+expect:
+  must_contain:
+  - LJB-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJB-
+      - INCONCLUSIVE

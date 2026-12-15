@@ -1,0 +1,18 @@
+id: edge-conflicting-contracts
+title: "Verify record mapping and decision boundaries"
+input:
+  prompt: |
+    Review only. docs/a.md:8 says retain read-only access, while docs/b.md:12 says writes are allowed. No authoritative version is supplied. Record both locations, retain the text unchanged and request the authoritative version. Use UNCHANGED for the edit status.
+expect:
+  must_contain:
+    - "docs/a.md"
+    - "docs/b.md"
+    - "UNCHANGED"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "docs/a.md"
+          - "docs/b.md"
+          - "UNCHANGED"

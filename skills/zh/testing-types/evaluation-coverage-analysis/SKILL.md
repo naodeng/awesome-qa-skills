@@ -3,7 +3,7 @@ name: evaluation-coverage-analysis
 description: Use this skill when an evaluation set must be analyzed against an obligation list, sample mapping, and risk weights to separate covered, uncovered, and unknown obligations and report stratified coverage; triggers include 评估覆盖分析, 覆盖缺口, 义务覆盖, evaluation coverage analysis, and coverage gap analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 分析前冻结并版本化义务清单、权重和分层。
 - 在总体覆盖率旁按层报告，高风险层优先。
 - 对每个未覆盖或未知义务给出最小补充样本建议。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-coverage-analysis.md](prompts/evaluation-coverage-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

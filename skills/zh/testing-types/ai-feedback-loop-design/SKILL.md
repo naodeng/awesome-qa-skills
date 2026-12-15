@@ -3,7 +3,7 @@ name: ai-feedback-loop-design
 description: Use this skill when an AI product feedback loop must be designed or reviewed, covering signal capture, triage, fix ownership, verification, closure, latency, and feedback poisoning; triggers include AI 反馈闭环设计, 反馈闭环评审, ai feedback loop design, and feedback triage design.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 用“来源→分诊→修复→验证→关闭”五段表和每段 owner/SLA 驱动设计。
 - 为每条反馈保留来源、版本、授权、去重键和证据引用。
 - 定期抽样复核关闭项，统计重开率与时延分布，发现闭环堵点。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-feedback-loop-design.md](prompts/ai-feedback-loop-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

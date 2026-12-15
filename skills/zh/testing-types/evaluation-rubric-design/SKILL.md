@@ -3,7 +3,7 @@ name: evaluation-rubric-design
 description: Use this skill when an evaluation rubric must be designed for a task from its goal, failure modes, and scoring examples, with mutually exclusive levels, observable anchors, hard fails, abstention, and calibrated weighting; triggers include 评估量规设计, 评估量规校准, evaluation rubric design, and rubric calibration review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -76,3 +76,8 @@ metadata:
 - 先定失败模式，再定维度，最后写互斥等级与锚点。
 - 为每个等级写清“满足什么可观察条件”，并各配一个样例。
 - 让硬失败先于总分，让弃权先于猜测。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-rubric-design.md](prompts/evaluation-rubric-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

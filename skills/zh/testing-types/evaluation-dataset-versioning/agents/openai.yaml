@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "评估数据集版本管理"
   short_description: "审计不可变快照、manifest 与哈希、split、changelog、复现和访问边界"
-  default_prompt: "Use the evaluation-dataset-versioning skill to audit whether an evaluation dataset is released as immutable, hashed, reproducible versions with a changelog and recorded access."
+  default_prompt: "请使用 evaluation-dataset-versioning 技能处理当前任务：审计不可变快照、manifest 与哈希、split、changelog、复现和访问边界。"
 policy:
   allow_implicit_invocation: true

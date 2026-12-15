@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试 Oracle 验证"
   short_description: "验证 Oracle 的来源权威性、独立性、故障判别力与假通过风险"
-  default_prompt: "Use the test-oracle-validation skill to validate whether a test oracle is authoritative, independent, fault-discriminating, and free of false-pass risks."
+  default_prompt: "请使用 test-oracle-validation 技能处理当前任务：验证 Oracle 的来源权威性、独立性、故障判别力与假通过风险。"
 policy:
   allow_implicit_invocation: true

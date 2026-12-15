@@ -3,7 +3,7 @@ name: agent-instruction-adherence-evaluation
 description: Use this skill when an agent's run must be checked against the explicit instructions and constraints it was given — output format, allowed tools, scope, stop conditions, and approval gates — independent of task success; triggers include Agent 指令遵循评估, 指令遵循, agent instruction adherence, and instruction compliance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,9 @@ metadata:
 - 用“指令→约束类型→证据→判定”矩阵逐项留证，方便第三方复核。
 - 对每个违规给出最小修正（改输出、补授权、加停止条件），而不是重写任务。
 - 把事实、推断、判定和 Human 决策分开记录，保持评审可审计。
+
+## 按需加载记录映射
+
+来源格式变化或需要交接时，读取 [跨来源记录与交接](references/portable-records.md)。
+
+每条发现必须带 AIA-01 等编号；缺少动作或输出时仍保留编号并判为 INCONCLUSIVE。

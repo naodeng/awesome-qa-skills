@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: contract-drift-analysis
+interface:
+  display_name: "契约漂移分析"
+  short_description: "识别生产者与消费者的破坏性契约漂移，兼容扩展不误报，并给出迁移与证据"
+  default_prompt: "Use the contract-drift-analysis skill to detect breaking producer-consumer contract drift, avoid false positives on compatible extensions, and record migration and evidence."
+policy:
+  allow_implicit_invocation: true

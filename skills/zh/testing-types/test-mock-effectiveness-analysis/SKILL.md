@@ -3,7 +3,7 @@ name: test-mock-effectiveness-analysis
 description: Use this skill when test doubles must be evaluated for whether they hide real failures, covering mock fidelity, contract drift, over-mocking, behavior versus implementation, and failure detection before tests are trusted as evidence; triggers include 测试 Mock 有效性分析, Mock 有效性评审, test mock effectiveness analysis, and mock fidelity review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 对每个关键 Mock 设计一个真实依赖失败的反向场景，验证测试会失败。
 - 把替身限制在真实外部边界，优先断言结果与副作用。
 - 把盲区转成最小修正建议，交回测试负责人决策。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-mock-effectiveness-analysis.md](prompts/test-mock-effectiveness-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

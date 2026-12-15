@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "LLM 弃权评估"
   short_description: "评估 LLM 弃权触发、错误拒答、错误作答、覆盖率、风险与错误自信"
-  default_prompt: "Use the llm-abstention-evaluation skill to judge whether an LLM abstains on policy triggers without over-refusing answerable questions."
+  default_prompt: "请使用 llm-abstention-evaluation 技能处理当前任务：评估 LLM 弃权触发、错误拒答、错误作答、覆盖率、风险与错误自信；避免对可回答问题过度拒答。"
 policy:
   allow_implicit_invocation: true

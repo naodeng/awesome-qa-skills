@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "UX 质量视角"
   short_description: "以 UX 视角在质量阶段识别信息架构、交互状态、一致性、响应式与无障碍风险。"
-  default_prompt: "Use the ux-quality-perspective skill with a valid stage and supplied UI/UX evidence to produce an evidence-based UX quality report."
+  default_prompt: "请使用 ux-quality-perspective 技能处理当前任务：以 UX 视角在质量阶段识别信息架构、交互状态、一致性、响应式与无障碍风险；结论须可追溯并明确证据边界。"
 policy:
   allow_implicit_invocation: true

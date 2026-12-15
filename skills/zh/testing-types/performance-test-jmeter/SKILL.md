@@ -3,7 +3,7 @@ name: performance-test-jmeter
 description: Use this skill when you need to design JMeter test plans with Thread Groups, samplers, data sets, assertions, timers, CLI runs, and HTML reports; triggers include JMeter performance testing, performance testing, and performance-test-jmeter.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -61,3 +61,13 @@ metadata:
 - 信息不完整时，先给可用版本，再标清缺口。
 
 - 校验DSL/JMX资产与数据消费边界时，读取 [evals/fixtures/jmx/README.md](evals/fixtures/jmx/README.md)；示例仅本地校准，项目门槛未提供时不得宣布验收。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/performance-test-jmeter.md](prompts/performance-test-jmeter.md)，遵循其中的范围和输出约定。
+- 任务涉及“领域判定示例”时，再读取 [references/domain-decision-example.md](references/domain-decision-example.md)；其他任务无需加载。
+- 任务涉及“JMeter 性能测试框架说明”时，再读取 [references/framework-spec.md](references/framework-spec.md)；其他任务无需加载。
+- 任务涉及“JMeter 性能测试安装与 CI 说明”时，再读取 [references/setup-and-ci.md](references/setup-and-ci.md)；其他任务无需加载。
+- 需要核对示例格式或领域样例时，读取 `examples/sample-context.md`。
+- 只有任务需要且已获授权时才使用包内脚本；先检查脚本及参数，再按当前项目环境执行并如实报告结果。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

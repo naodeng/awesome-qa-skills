@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-feedback-loop-design
+interface:
+  display_name: "AI 反馈闭环设计"
+  short_description: "设计反馈采集、分诊、修复、验证、关闭、责任人与投毒防护"
+  default_prompt: "Use the ai-feedback-loop-design skill to design a traceable AI feedback loop with owners, verification, closure, and poisoning controls."
+policy:
+  allow_implicit_invocation: true

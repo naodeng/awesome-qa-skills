@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "LLM 不确定性校准"
   short_description: "用显式置信度、可核验标签、分箱 ECE 与弃权率判断模型校准质量"
-  default_prompt: "Use the llm-uncertainty-calibration skill to check stated confidence against observed accuracy with fixed bins, ECE, Brier, and abstention."
+  default_prompt: "请使用 llm-uncertainty-calibration 技能处理当前任务：用显式置信度、可核验标签、分箱 ECE 与弃权率判断模型校准质量。"
 policy:
   allow_implicit_invocation: true

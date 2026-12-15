@@ -3,7 +3,7 @@ name: ai-unit-test-generation
 description: Use this skill when AI-assisted unit test generation must produce behavior-based, isolated tests with decisive assertions, edge and negative cases, honest coverage claims, and test authenticity review; triggers include AI unit test generation, unit test completion, AI 单元测试生成, and behavior-based unit tests.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Use mutation or fault injection drills to show that tests actually fail.
 - Review expected values case by case for high-risk units and sample lower-risk ones.
 - Route generated tests through review before deciding to merge or execute.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-unit-test-generation.md](prompts/ai-unit-test-generation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

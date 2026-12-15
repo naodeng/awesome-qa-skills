@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "评估数据集污染检测"
   short_description: "只读检测训练集泄漏、基准重叠、近重复与来源缺口并评估影响"
-  default_prompt: "Use the evaluation-dataset-contamination-detection skill to check an evaluation dataset for train/test leakage, benchmark overlap, duplicates, provenance gaps, and score impact."
+  default_prompt: "请使用 evaluation-dataset-contamination-detection 技能处理当前任务：只读检测训练集泄漏、基准重叠、近重复与来源缺口并评估影响。"
 policy:
   allow_implicit_invocation: true

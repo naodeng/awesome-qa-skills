@@ -3,7 +3,7 @@ name: llm-model-upgrade-validation
 description: Use this skill when an LLM or agent model upgrade must be validated with pinned paired evaluation against a frozen baseline, covering stratified regressions, safety and permission blockers, cost and latency, rollback readiness, and Human approval; triggers include LLM 模型升级验证, 模型切换评审, 新旧模型对比评测, and model upgrade validation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 用逐样本增量与配对区间，而不是比较两个独立均值。
 - 在报告顶部先给阻断项，再给总体与分层结果。
 - 把验证结论、Human 审批与生产切换分成三个独立记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-model-upgrade-validation.md](prompts/llm-model-upgrade-validation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

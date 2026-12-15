@@ -3,7 +3,7 @@ name: log-analysis
 description: Use this skill when you need to analyze logs into evidence, timelines, anomalies, and follow-up hypotheses; triggers include 日志分析 and log analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -69,3 +69,8 @@ metadata:
 - 从最可能造成业务损失、安全问题或发布阻塞的路径开始。
 - 用最小可验证实验缩小不确定性，并记录复现条件。
 - 让输出能够被另一位工程师直接执行和复核。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/log-analysis.md](prompts/log-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

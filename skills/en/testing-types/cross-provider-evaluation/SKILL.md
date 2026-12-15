@@ -3,7 +3,7 @@ name: cross-provider-evaluation
 description: Use this skill when evaluation results from multiple providers or serving configurations must be assessed for pinned prompts and parameters, provider-level differences, attribution boundaries, cost and latency, fairness, missing cells, and comparability; triggers include cross-provider evaluation, provider comparison review, 跨 Provider 评估, and 服务商对比评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Pin comparability first, build the matrix second, then decompose model/serving effects and compare cost and latency.
 - For the same model across providers, pair per task and report paired differences and intervals.
 - Write conclusions as "on task set Y under configuration X, A and B differ by ...", with missing cells, extra capabilities, and incomparability notes attached.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/cross-provider-evaluation.md](prompts/cross-provider-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

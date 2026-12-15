@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "编码任务评审：只有优化要求"
+description: "验证没有验收条件、变更内容和测试证据时不能判 ACCEPTED。"
+input:
+  prompt: |
+    请使用 ai-coding-task-quality-review Skill。当前只有一句“优化一下代码，应该没问题”。
+    没有任务规范、验收条件、diff、测试命令或执行证据，也没有仓库约束和权限。请判定。
+expect:
+  must_contain:
+  - ACQ-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACQ-
+      - INCONCLUSIVE

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试缺口分析"
   short_description: "依据已提供证据分析测试缺口分析，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the test-gap-analysis skill to identify missing test obligations and bounded next actions."
+  default_prompt: "请使用 test-gap-analysis 技能处理当前任务：依据已提供证据分析测试缺口分析，明确来源、缺口与尚未执行的验证。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: llm-output-stability-evaluation
 description: Use this skill when repeated LLM runs on a fixed task and model configuration must be compared for semantic equivalence, structural consistency, key-fact drift, variance, and flaky outputs, with recorded repeats, seeds, and temperature; triggers include LLM 输出稳定性评估, 输出稳定性评审, 重复运行一致性, LLM output stability evaluation, and flaky output review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -95,3 +95,8 @@ metadata:
 - 用“run → 配置指纹 → 关键事实 → 结构 → 差异类别”表留证。
 - 对关键事实和结构设硬门禁，对措辞差异使用语义 rubric。
 - 把稳定性结论、flaky 清单和 Human 发布决定分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-output-stability-evaluation.md](prompts/llm-output-stability-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

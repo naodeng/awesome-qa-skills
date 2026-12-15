@@ -3,7 +3,7 @@ name: llm-judge-calibration
 description: Use this skill when an LLM judge must be calibrated against a frozen human-labeled set and admitted through pre-agreed risk thresholds; triggers include LLM judge calibration, judge confusion matrix review, LLM Judge 校准, and Judge 准入校准.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -86,3 +86,8 @@ metadata:
 - Keep evidence in a stratum → sample count → severe-error misses → threshold → result table.
 - Set a separate ceiling for severe errors and judge misses against the pre-agreed tolerance.
 - Keep the calibration verdict and the Human admission decision as two separate records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-judge-calibration.md](prompts/llm-judge-calibration.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

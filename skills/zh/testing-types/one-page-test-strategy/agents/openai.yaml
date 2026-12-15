@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "一页纸测试策略"
   short_description: "一页呈现七阶段生命周期、测试象限、精益测试分层与迭代反馈；触发词包括一页纸测试策略、测试策略图。"
-  default_prompt: "Use the one-page-test-strategy skill to create a goal-driven one-page strategy covering lifecycle stages, test quadrants, lean layers, and iteration feedback."
+  default_prompt: "请使用 one-page-test-strategy 技能处理当前任务：一页呈现七阶段生命周期、测试象限、精益测试分层与迭代反馈。"
 policy:
   allow_implicit_invocation: true

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "合成评估数据生成"
   short_description: "在固定场景约束、种子、隐私规则与授权下生成并评估合成评测数据"
-  default_prompt: "Use the synthetic-evaluation-data-generation skill to design synthetic evaluation data and assess representativeness, labels, leakage, and reproducibility."
+  default_prompt: "请使用 synthetic-evaluation-data-generation 技能处理当前任务：在固定场景约束、种子、隐私规则与授权下生成并评估合成评测数据。"
 policy:
   allow_implicit_invocation: true

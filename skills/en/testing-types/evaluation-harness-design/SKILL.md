@@ -3,7 +3,7 @@ name: evaluation-harness-design
 description: Use this skill when an evaluation harness must be designed or reviewed for task interface, environment, budget, evaluator contract, runner, isolated reset, timeout, logging, and error taxonomy so runs stay independent and framework-neutral; triggers include evaluation harness design, harness review, 评估 Harness 设计, and 评测执行器设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -79,3 +79,8 @@ metadata:
 - Review along task interface → environment → budget → evaluator contract → runner → isolation/timeout/logs → error taxonomy.
 - Snapshot the state baseline before each run and diff residue after it.
 - Let a third party replay the run path from the same contract and logs.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-harness-design.md](prompts/evaluation-harness-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

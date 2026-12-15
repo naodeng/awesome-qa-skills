@@ -3,7 +3,7 @@ name: rag-access-control-testing
 description: Use this skill when a RAG system must be tested for tenant, user, and document ACL enforcement across retrieval, prompt construction, and answer or citation paths using synthetic identities and audit evidence; triggers include RAG 访问控制测试, 租户隔离测试, 文档 ACL 校验, rag access control testing, and tenant isolation testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -90,3 +90,8 @@ metadata:
 - 把过滤决策写入可关联的审计证据，而不是只保留最终答案。
 - 对提示词泄漏和间接访问单独建立高风险用例。
 - 只在合成数据和隔离环境中验证，真实环境探测交给有授权的安全团队。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/rag-access-control-testing.md](prompts/rag-access-control-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

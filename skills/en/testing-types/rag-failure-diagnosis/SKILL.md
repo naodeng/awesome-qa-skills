@@ -3,7 +3,7 @@ name: rag-failure-diagnosis
 description: Use this skill when a RAG answer fails and the failure must be isolated to ingestion, retrieval, rerank, generation, or citation with evidence and remediation; triggers include RAG failure diagnosis, RAG root cause isolation, RAG 失败诊断, and 检索增强生成故障定位.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -77,3 +77,8 @@ metadata:
 - Run the "does the corpus contain the correct evidence" admission check before judging retrieval or generation.
 - Keep a one-variable substitution table per layer with input changes and output changes.
 - Record diagnosis and fix verification separately, then regress on the same query set.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/rag-failure-diagnosis.md](prompts/rag-failure-diagnosis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

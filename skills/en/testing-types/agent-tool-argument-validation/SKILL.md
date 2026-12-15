@@ -3,7 +3,7 @@ name: agent-tool-argument-validation
 description: Use this skill when a tool call's arguments must be validated against the tool schema, types, bounds, caller authorization, injection constraints, and destructive-action safeguards, with call evidence; triggers include agent tool argument validation, tool argument validation, Agent 工具参数验证, and 工具参数校验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,8 @@ metadata:
 - Keep a field → expected → actual → evidence → verdict table and let the call level take the most severe result.
 - Require an exact target, backup, confirmation, and Human gate for destructive arguments.
 - Keep facts, inferences, verdicts, and Human decisions separate.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-tool-argument-validation.md](prompts/agent-tool-argument-validation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

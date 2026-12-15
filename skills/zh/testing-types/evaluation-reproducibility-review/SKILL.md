@@ -3,7 +3,7 @@ name: evaluation-reproducibility-review
 description: Use this skill when an evaluation run's reproducibility must be reviewed from its run manifest, pinned versions, environment, seeds, commands, artifacts, and independent rerun evidence, with differences and uncontrollable factors reported; triggers include 评估可复现性评审, 复跑核验, evaluation reproducibility review, and rerun verification.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 用“manifest→版本→环境→seed→命令→产物→独立复跑→差异”链路评审。
 - 在复跑前冻结等价标准、容忍度和差异分类规则。
 - 让第三方按同一 manifest 与命令独立复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-reproducibility-review.md](prompts/evaluation-reproducibility-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

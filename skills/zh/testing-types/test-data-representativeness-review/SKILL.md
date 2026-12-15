@@ -3,7 +3,7 @@ name: test-data-representativeness-review
 description: Use this skill when test data must be reviewed for whether it represents the production population and business strata, covering population and sample match, stratification, edge coverage, distribution, bias, and evidence before results are trusted; triggers include 测试数据代表性评审, 测试数据代表性分析, test data representativeness review, and test data bias review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 优先用总体统计与样本统计做同口径对比，缺总体时明确标不确定。
 - 对关键分层给出最小补充样本建议，而不是要求全量数据。
 - 把偏差方向与影响交回测试负责人和业务方决策。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-data-representativeness-review.md](prompts/test-data-representativeness-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

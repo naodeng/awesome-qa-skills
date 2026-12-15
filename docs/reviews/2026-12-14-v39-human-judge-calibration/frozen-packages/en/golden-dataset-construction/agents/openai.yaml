@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: golden-dataset-construction
+interface:
+  display_name: "Golden Dataset Construction"
+  short_description: "Build freezable golden datasets with blind double labeling, adjudication, and provenance"
+  default_prompt: "Use the golden-dataset-construction skill to build and freeze golden dataset answers with double independent labeling, adjudication, and provenance."
+policy:
+  allow_implicit_invocation: true

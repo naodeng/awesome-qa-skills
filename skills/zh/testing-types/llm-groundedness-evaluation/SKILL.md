@@ -3,7 +3,7 @@ name: llm-groundedness-evaluation
 description: Use this skill when an LLM answer's factual claims must be checked against supplied source snapshots, including claim-level support, citation support, unsupported claims, source quality and coverage, and abstention when evidence is insufficient; triggers include LLM 有据性评估, 依据核查, 引用支撑评审, llm groundedness evaluation, and groundedness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 用“主张 → 来源位置 → 关系 → 引用支撑 → 判定”矩阵驱动评估。
 - 对每条无依据主张给出最小修正：补来源、限定范围或改为弃权。
 - 保留来源快照版本和引用位置，让第三方可以按证据复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-groundedness-evaluation.md](prompts/llm-groundedness-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

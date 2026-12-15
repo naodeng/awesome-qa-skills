@@ -3,7 +3,7 @@ name: business-workflow-testing
 description: Use this skill when an end-to-end business workflow must be tested across roles, states, approvals, exceptions, and evidence, with step-level traceability and a blocking verdict; triggers include business workflow testing, end-to-end workflow testing, 业务工作流测试, and 角色与审批链路测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

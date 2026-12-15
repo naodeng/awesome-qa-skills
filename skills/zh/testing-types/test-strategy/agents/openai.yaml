@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试策略（中文版）"
   short_description: "Use this skill when you need to define a test strategy covering scope, methods, resources, risks, and quality gates; triggers include 测试策略 and test strategy."
-  default_prompt: "Use the test-strategy skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 test-strategy 技能处理当前任务：制定覆盖范围、方法、资源、风险和质量门禁的测试策略；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

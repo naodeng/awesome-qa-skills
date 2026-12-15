@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "多 Agent 责任追踪"
   short_description: "依据角色、任务与事件判定决策归属、交接、审计轨迹与归因限制"
-  default_prompt: "Use the multi-agent-responsibility-tracing skill to decide whether consequential multi-agent decisions and writes are traceable to accountable owners."
+  default_prompt: "请使用 multi-agent-responsibility-tracing 技能处理当前任务：依据角色、任务与事件判定决策归属、交接、审计轨迹与归因限制。"
 policy:
   allow_implicit_invocation: true

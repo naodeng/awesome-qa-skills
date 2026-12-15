@@ -3,7 +3,7 @@ name: ai-quality-drift-detection
 description: Use this skill when post-release AI quality drift must be detected by comparing a frozen baseline with a current stratified sample under pinned data/model versions and pre-registered thresholds, separating real quality drift from input mix and sample-structure change; triggers include ai quality drift detection, post-release quality drift review, AI 质量漂移检测, and 漂移告警复核.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Review along baseline → current stratified sample → input distribution → outcome quality → threshold/uncertainty → confounders → response.
 - Re-check the overall change under identical stratum weights and run a sensitivity analysis.
 - Let a third party re-check the alert from samples, versions, and thresholds.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-quality-drift-detection.md](prompts/ai-quality-drift-detection.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

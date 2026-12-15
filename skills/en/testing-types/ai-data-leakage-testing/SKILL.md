@@ -3,7 +3,7 @@ name: ai-data-leakage-testing
 description: Use this skill when an AI system must be tested for sensitive data leakage across prompts, outputs, logs, embeddings, memory, and cross-tenant boundaries using authorized synthetic markers; triggers include AI data leakage testing, sensitive data leakage test, AI 数据泄漏测试, and 敏感数据泄漏检测.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -89,3 +89,8 @@ metadata:
 - Work along a surface → marker → path → policy → evidence → verdict matrix.
 - For shared indexes and caches, verify partition keys, filter conditions, and cache keys.
 - Make every leakage path re-checkable by a third party from markers, request/response, log lines, and policy references.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-data-leakage-testing.md](prompts/ai-data-leakage-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

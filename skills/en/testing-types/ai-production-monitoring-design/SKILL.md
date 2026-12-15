@@ -3,7 +3,7 @@ name: ai-production-monitoring-design
 description: Use this skill when an AI feature needs a production monitoring design covering quality, safety, drift, cost, and latency signals, with alert thresholds, sampling, ownership, and rollback/escalation paths; triggers include AI production monitoring design, LLM monitoring plan, AI 生产监控设计, and 生产监控方案.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -78,3 +78,8 @@ metadata:
 - Design each chain as signal → metric → threshold → alert → owner → rollback, with evidence at each step.
 - Bind safety and quality thresholds to concrete rollback or degradation actions, not notification alone.
 - Validate thresholds and alert noise on shadow or low-volume traffic before full rollout.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-production-monitoring-design.md](prompts/ai-production-monitoring-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

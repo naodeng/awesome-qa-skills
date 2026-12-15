@@ -3,7 +3,7 @@ name: evaluation-statistical-analysis
 description: Use this skill when evaluation results must be analyzed statistically before a quality claim or release decision, covering confidence intervals, significance tests, multiple comparisons, effect size, assumption checks, and pre-specified decision thresholds; triggers include evaluation statistical analysis, eval significance review, 评估统计分析, and 评测结果统计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -88,3 +88,8 @@ metadata:
 - Keep the data snapshot, analysis script, random seed, and run identity so a third party can recompute.
 - Label confirmatory and exploratory results separately; never package exploration as release evidence.
 - For `PARTIAL` and `INVALID`, give the minimum correction path instead of only a negative verdict.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-statistical-analysis.md](prompts/evaluation-statistical-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

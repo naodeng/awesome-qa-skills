@@ -3,7 +3,7 @@ name: test-oracle-validation
 description: Use this skill when a test oracle must be validated for authoritative derivation, independence from the implementation under test, fault discrimination, and false-pass risk before its results are trusted; triggers include test oracle validation, oracle effectiveness review, 测试 Oracle 验证, and 判定依据有效性评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

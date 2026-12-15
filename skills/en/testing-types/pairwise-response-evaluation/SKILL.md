@@ -3,7 +3,7 @@ name: pairwise-response-evaluation
 description: Use this skill when two responses to the same task must be compared under blinded A/B ordering for rubric-based preference, tie handling, position bias, and evidence stability; triggers include pairwise response evaluation, response preference review, 成对响应评估, and A/B 响应对比.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Keep evidence in a task snapshot → both orders → rubric criteria → evidence spans → verdict table.
 - Freeze the rubric, tie threshold, and order randomization before comparing.
 - Tag marginal differences and flipped results as `BIAS` or `ORDER` and send them to a Human for review.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/pairwise-response-evaluation.md](prompts/pairwise-response-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

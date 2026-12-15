@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "PR 测试影响分析"
   short_description: "从 PR 或 Diff 分析测试影响"
-  default_prompt: "Use the pr-test-impact-analysis skill to assess PR impact and separate per-case predictions from run evidence."
+  default_prompt: "请使用 pr-test-impact-analysis 技能处理当前任务：从 PR 或 Diff 分析测试影响。"
 policy:
   allow_implicit_invocation: true

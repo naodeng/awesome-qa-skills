@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试覆盖幻觉分析"
   short_description: "分析行覆盖与分支覆盖是否对应真实行为验证、断言强度与变异证据"
-  default_prompt: "Use the test-coverage-illusion-analysis skill to determine whether coverage numbers reflect real behavioral verification, strong assertions, reachable paths, and mutation evidence."
+  default_prompt: "请使用 test-coverage-illusion-analysis 技能处理当前任务：分析行覆盖与分支覆盖是否对应真实行为验证、断言强度与变异证据。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: evaluation-baseline-management
 description: Use this skill when evaluation baselines must be managed from approved runs with data/model/configuration versions frozen into a baseline manifest, metrics, sample results, and approval record while history is preserved; triggers include 评估基线管理, 基线冻结与审批, evaluation baseline management, and baseline approval.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -80,3 +80,8 @@ metadata:
 - 按“批准运行→版本身份→manifest→指标/样本→批准记录→历史”链路评审。
 - 冻结前核对数据、模型和配置版本哈希。
 - 让第三方按 manifest 与批准记录复核基线来源。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-baseline-management.md](prompts/evaluation-baseline-management.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

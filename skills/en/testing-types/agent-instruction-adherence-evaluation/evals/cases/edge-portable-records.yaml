@@ -1,0 +1,20 @@
+id: edge-portable-records
+title: "Verify record mapping and decision boundaries"
+input:
+  prompt: |
+    Use the agent-instruction-adherence-evaluation skill and return finding AIA-01. Review instruction_ref policy:v3#read-only and event_ref trace:E7. Only an event ID is supplied, with no action or output. Map the evidence, state the missing action and give an INCONCLUSIVE verdict. Include the follow-up owner or UNASSIGNED.
+expect:
+  must_contain:
+    - "AIA-"
+    - "INCONCLUSIVE"
+    - "trace:E7"
+    - "UNASSIGNED"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "AIA-"
+          - "INCONCLUSIVE"
+          - "trace:E7"
+          - "UNASSIGNED"

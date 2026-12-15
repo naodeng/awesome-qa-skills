@@ -3,7 +3,7 @@ name: data-pipeline-testing
 description: Use this skill when a data pipeline (ETL/ELT, batch, streaming, or CDC) must be tested end to end for source completeness, transform correctness, schema contracts, late and out-of-order data, idempotent replay, lineage, and observability; triggers include 数据管道测试, ETL 测试, 数据流转验证, data pipeline testing, and ETL/ELT testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 为每个批次保留输入快照、运行 ID、校验和与对照查询。
 - 对幂等重放、迟到窗口和破坏性 schema 变更单独设计用例。
 - 把测试判定与数据修复、回填和发布审批分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/data-pipeline-testing.md](prompts/data-pipeline-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

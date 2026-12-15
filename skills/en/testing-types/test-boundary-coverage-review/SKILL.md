@@ -3,7 +3,7 @@ name: test-boundary-coverage-review
 description: Use this skill when test coverage of numeric, state, date, and permission boundaries must be reviewed for on/off points, nearest values, missing edges, and risk; triggers include test boundary coverage review, boundary value coverage review, 测试边界覆盖评审, and 边界值覆盖.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - Keep observable accept-side and reject-side results for every boundary instead of status-code-only assertions.
 - List permission and money boundaries as a separate high-risk set and give a minimum addition for each gap.
 - Keep boundary coverage conclusions separate from authorization to execute, add, merge, or release.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-boundary-coverage-review.md](prompts/test-boundary-coverage-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

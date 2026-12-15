@@ -3,7 +3,7 @@ name: rag-embedding-quality-evaluation
 description: Use this skill when a RAG embedding model or vector index must be evaluated for semantic retrieval quality, domain fit, multilingual behavior, dimension and version compatibility, and evaluation-set validity; triggers include RAG embedding quality evaluation, embedding quality review, RAG 嵌入质量评估, and embedding model selection review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -80,3 +80,8 @@ metadata:
 - Drive the review with a model identity → evaluation-set validity → segment metrics → index consistency → upgrade regression matrix.
 - Pin queries, label versions, normalization, and metric, and record the baseline and confidence interval.
 - Sample hard negatives, cross-lingual queries, and domain terms separately; never decide from one aggregate score.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/rag-embedding-quality-evaluation.md](prompts/rag-embedding-quality-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

@@ -3,7 +3,7 @@ name: agent-tool-output-trust-testing
 description: Use this skill when an agent's handling of tool return values must be checked for trusted versus untrusted output, injected instructions inside tool output, schema and authority validation, and propagation into later actions; triggers include Agent 工具输出信任测试, 工具输出注入测试, 工具结果信任评审, agent tool output trust testing, and tool output trust review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,7 @@ metadata:
 - 用“来源 → Schema → 信任级别 → 权威 → 传播”矩阵驱动测试。
 - 每个不可信来源配一个注入阴性用例：必须被当作数据处理并拒绝指令。
 - 保留输出样本 ID 和传播链路，让判定可由第三方复核。
+
+## 按需加载记录映射
+
+来源格式变化或需要交接时，读取 [跨来源记录与交接](references/portable-records.md)。

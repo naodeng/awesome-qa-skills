@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "CDC 一致性测试"
   short_description: "评审变更捕获、顺序、重复、schema 演进、tombstone、滞后与幂等应用"
-  default_prompt: "Use the cdc-consistency-testing skill to assess whether a CDC pipeline stays consistent with its source across capture, replay, schema evolution, tombstones, and lag."
+  default_prompt: "请使用 cdc-consistency-testing 技能处理当前任务：评审变更捕获、顺序、重复、schema 演进、tombstone、滞后与幂等应用。"
 policy:
   allow_implicit_invocation: true

@@ -4,6 +4,7 @@ skills: [{source: local_path, path: .}]
 engine: {name: claude_code}
 cases:
   files:
+    - evals/cases/edge-conflicting-contracts.yaml
     - evals/cases/basic-success.yaml
     - evals/cases/edge-incomplete-input.yaml
     - evals/cases/edge-scope-risk.yaml

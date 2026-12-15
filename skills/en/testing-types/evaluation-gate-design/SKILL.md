@@ -3,7 +3,7 @@ name: evaluation-gate-design
 description: Use this skill when an evaluation gate must be designed for given risk levels, metrics, threshold sources, and evidence requirements, covering blocking versus advisory decisions, waiver rules, missing-evidence handling, failure handling, and human approval, without approving releases; triggers include evaluation gate design, release gate criteria design, 评估门禁设计, and 门禁阈值设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Drive the design with a risk level → metric → threshold → threshold source → decision class → evidence → approval matrix.
 - For every hard block, state the trigger, evidence requirement, failure consequence, and re-review path.
 - Have a third party re-check the gate design and its records against the same matrix.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-gate-design.md](prompts/evaluation-gate-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

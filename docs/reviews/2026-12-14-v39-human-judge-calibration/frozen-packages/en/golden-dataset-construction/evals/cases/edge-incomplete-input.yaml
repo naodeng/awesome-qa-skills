@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Golden dataset construction: one-sentence request'
+description: Verifies that missing candidates, labeling rules, and an authoritative basis cannot be FROZEN.
+input:
+  prompt: |
+    Use the golden-dataset-construction skill. The request is only: "Turn these 20 Q&A pairs into a golden dataset."
+    There is no candidate list, no labeling rule, no authoritative basis, no labeler, and no source authorization. Give the verdict.
+expect:
+  must_contain:
+  - GDC-
+  - INCONCLUSIVE
+  - Gaps
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - GDC-
+      - INCONCLUSIVE
+      - Gaps

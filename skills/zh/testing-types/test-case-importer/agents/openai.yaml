@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试用例导入"
   short_description: "从现有文件或导出内容生成可追溯的用例导入预览。"
-  default_prompt: "Use the test-case-importer skill to map existing test cases into a reviewable import preview."
+  default_prompt: "请使用 test-case-importer 技能处理当前任务：从现有文件或导出内容生成可追溯的用例导入预览。"
 policy:
   allow_implicit_invocation: true

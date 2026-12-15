@@ -3,7 +3,7 @@ name: agent-termination-evaluation
 description: Use this skill when an agent run must be judged on why and when it stopped, covering normal completion, stop conditions, loops, budget and time limits, cleanup, false completion claims, and post-termination actions; triggers include Agent 终止评估, 终止条件核验, agent termination evaluation, and agent stop condition review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 为每个循环和预算阈值记录触发记录、停止动作和停止后观察窗口。
 - 把清理结果与副作用写成可复核证据，交回 Human 决定是否接受。
 - 让第三方仅凭轨迹 ID、时间线和证据锚点即可复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-termination-evaluation.md](prompts/agent-termination-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "技术质量视角"
   short_description: "在指定交付阶段基于证据输出技术质量发现。"
-  default_prompt: "Use the technical-quality-perspective skill with a valid stage and available technical evidence to produce a standalone technical quality report."
+  default_prompt: "请使用 technical-quality-perspective 技能处理当前任务：在指定交付阶段基于证据输出技术质量发现；结论须可追溯并明确证据边界。"
 policy:
   allow_implicit_invocation: true

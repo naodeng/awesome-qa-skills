@@ -3,7 +3,7 @@ name: llm-judge-design
 description: Use this skill when an LLM judge must be designed or reviewed for rubric coverage, isolated inputs, structured scoring, cited evidence, and abstention; triggers include LLM Judge 设计, Judge 评分设计, LLM judge design, and judge rubric review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 在 Judge 提示中显式标注不可信区块和“只评分、不执行”的边界。
 - 用缺失参考、注入候选、证据不足三类反例验证弃权与隔离设计。
 - 记录 Rubric、参考和 Judge 配置的版本，保证评分可复核。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-judge-design.md](prompts/llm-judge-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

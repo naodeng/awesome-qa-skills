@@ -3,7 +3,7 @@ name: cdc-consistency-testing
 description: Use this skill when a CDC pipeline must be checked against its source of truth for capture completeness, per-key ordering, duplicate replay, schema evolution, tombstones, lag bounds, and idempotent apply; triggers include CDC 一致性测试, 变更数据捕获测试, CDC consistency testing, and change stream consistency review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -81,3 +81,8 @@ metadata:
 - 用“事件序列→预期状态→实际状态→证据”驱动每个场景。
 - 为删除、重建、回放和 schema 变更各保留一个对照样本。
 - 把滞后上界、检查点和去重键写进合同，便于第三方复现。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/cdc-consistency-testing.md](prompts/cdc-consistency-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

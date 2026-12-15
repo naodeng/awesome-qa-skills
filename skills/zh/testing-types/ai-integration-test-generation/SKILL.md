@@ -3,7 +3,7 @@ name: ai-integration-test-generation
 description: Use this skill when AI-generated integration tests must exercise real component boundaries, contracts, data handoff, failure modes, stub fidelity, isolation, and semantic assertions instead of mocked happy paths; triggers include AI 集成测试生成, 集成测试生成评审, AI integration test generation, and boundary interaction testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 用契约测试或契约一致的 stub 校验替身保真。
 - 为每个测试固定数据与清理，做到可重复、可并行。
 - 让断言同时覆盖“发生了什么”和“没有发生什么”。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-integration-test-generation.md](prompts/ai-integration-test-generation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

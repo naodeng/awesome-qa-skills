@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "业务状态一致性测试"
   short_description: "用状态机、不变量、并发迁移与对账验证业务状态一致，检出余额与流水不一致且不误报"
-  default_prompt: "Use the business-state-consistency-testing skill to verify business state machines, invariants, concurrent transitions, and reconciliation, and detect balance-versus-ledger inconsistency with evidence."
+  default_prompt: "请使用 business-state-consistency-testing 技能处理当前任务：用状态机、不变量、并发迁移与对账验证业务状态一致，检出余额与流水不一致且不误报。"
 policy:
   allow_implicit_invocation: true

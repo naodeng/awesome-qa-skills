@@ -3,7 +3,7 @@ name: llm-judge-calibration
 description: Use this skill when an LLM judge must be calibrated against a frozen human-labeled set and admitted through pre-agreed risk thresholds; triggers include LLM Judge 校准, Judge 准入校准, LLM judge calibration, and judge confusion matrix review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 用“分层→样本数→严重错误漏判→阈值→结果”表留证。
 - 对严重错误单独设上限，并按预先约定的容忍值判定漏判。
 - 保留校准判定与 Human 准入决定两条独立记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-judge-calibration.md](prompts/llm-judge-calibration.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

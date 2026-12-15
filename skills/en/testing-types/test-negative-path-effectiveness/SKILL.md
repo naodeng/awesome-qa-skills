@@ -3,7 +3,7 @@ name: test-negative-path-effectiveness
 description: Use this skill when negative-path tests for invalid input, failure handling, permission denial, dependency failure, recovery, and no-side-effect behavior must be judged for real rejection coverage, oracle strength, and false-green risk; triggers include test negative path effectiveness, negative path test review, 测试负向路径有效性, and 负向路径有效性评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Require both an error-contract assertion and an unchanged-state assertion for every critical negative path.
 - Record the triggering request, response, logs, and data snapshot so a third party can confirm that rejection happened.
 - Turn gaps into minimum corrections and route them to the test design or implementation owner.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-negative-path-effectiveness.md](prompts/test-negative-path-effectiveness.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

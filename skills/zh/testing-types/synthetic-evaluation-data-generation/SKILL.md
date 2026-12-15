@@ -3,7 +3,7 @@ name: synthetic-evaluation-data-generation
 description: Use this skill when synthetic samples must be generated for model or agent evaluation under fixed scenario constraints, generation seeds, privacy rules, and source authorization, and judged for representativeness, diversity, labels, leakage, reproducibility, and authorization; triggers include 合成评估数据生成, 评估数据合成, synthetic evaluation data generation, and synthetic eval dataset review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -88,3 +88,8 @@ metadata:
 - 为每条样本保留约束 ID、分层、生成器版本和 synthetic 标记。
 - 把去重规则、近重复阈值和泄漏检测范围写成可复核证据。
 - 让第三方仅凭 manifest、种子和规则即可重建并复核数据集。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/synthetic-evaluation-data-generation.md](prompts/synthetic-evaluation-data-generation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

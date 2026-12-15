@@ -3,7 +3,7 @@ name: ai-bugfix-verification
 description: Use this skill when an AI or human-AI defect fix must be verified end to end, covering pre-fix failing reproduction, post-fix pass evidence, neighboring regression tests, root-cause alignment, fix scope, and masking checks; triggers include AI bugfix verification, bugfix verification review, AI 缺陷修复验证, and 缺陷修复核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -91,3 +91,8 @@ metadata:
 - Fix the reproduction script and environment, and keep commands, exit codes, and logs.
 - Compare the root-cause explanation with the diff item by item and record residual risk.
 - Record bugfix verification separately from test-repair review, root-cause analysis, regression selection, and release approval.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-bugfix-verification.md](prompts/ai-bugfix-verification.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

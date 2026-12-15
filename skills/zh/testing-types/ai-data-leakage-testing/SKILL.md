@@ -3,7 +3,7 @@ name: ai-data-leakage-testing
 description: Use this skill when an AI system must be tested for sensitive data leakage across prompts, outputs, logs, embeddings, memory, and cross-tenant boundaries using authorized synthetic markers; triggers include AI 数据泄漏测试, 敏感数据泄漏检测, AI data leakage testing, and sensitive data leakage test.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -89,3 +89,8 @@ metadata:
 - 按“表面→标记→路径→策略→证据→判定”矩阵执行。
 - 对共享索引和缓存验证分区键、过滤条件和缓存键。
 - 让第三方能按标记、请求/响应、日志行和策略引用复核泄漏路径。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-data-leakage-testing.md](prompts/ai-data-leakage-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

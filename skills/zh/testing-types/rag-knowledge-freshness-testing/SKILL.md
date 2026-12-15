@@ -3,7 +3,7 @@ name: rag-knowledge-freshness-testing
 description: Use this skill when a RAG knowledge base's freshness must be judged across timestamp semantics, index lag, source-update propagation, staleness detection, and cache invalidation; triggers include RAG 知识新鲜度测试, 知识新鲜度, knowledge freshness testing, and index freshness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -80,3 +80,8 @@ metadata:
 - 用“源事件→传播→索引→缓存→检索可见”的时间链驱动测试。
 - 为每类更新预注册 SLA、观测窗口和采样点。
 - 把时间戳语义、延迟分布和缓存失效证据一起记录，便于第三方复算。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/rag-knowledge-freshness-testing.md](prompts/rag-knowledge-freshness-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

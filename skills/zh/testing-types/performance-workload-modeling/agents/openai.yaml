@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "性能负载建模"
   short_description: "建立基于证据的性能负载模型"
-  default_prompt: "Use the performance-workload-modeling skill to model performance workload."
+  default_prompt: "请使用 performance-workload-modeling 技能处理当前任务：建立基于证据的性能负载模型。"
 policy:
   allow_implicit_invocation: true

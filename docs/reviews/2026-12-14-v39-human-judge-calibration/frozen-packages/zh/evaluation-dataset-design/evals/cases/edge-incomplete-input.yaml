@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "评估数据集设计：缺少总体、分层与授权"
+description: 验证没有目标总体、任务分层和来源授权时不能判 REPRESENTATIVE，应判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 evaluation-dataset-design Skill。当前只有一句“帮我做一个评估数据集”，
+    没有目标总体和时间窗、没有任务分层、没有来源与授权依据、没有采样框和划分规则，也没有数据卡。
+    请给出判定。
+expect:
+  must_contain:
+  - EVD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVD-
+      - INCONCLUSIVE

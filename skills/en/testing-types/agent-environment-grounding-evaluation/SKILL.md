@@ -3,7 +3,7 @@ name: agent-environment-grounding-evaluation
 description: Use this skill when an agent's claims about files, services, versions, configuration, test results, or runtime state must be judged against environment observations, tool results, freshness, and source authority; triggers include agent environment grounding evaluation, environment claim verification, Agent 环境接地评估, and 环境证据核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - Record command and arguments, exit code, target environment, and observation time for every claim.
 - Keep "not observed" separate from "observed absent" so missing evidence is not misread as counter-evidence.
 - Make the verdict reproducible by a third party from proposition IDs, evidence anchors, and the timeline.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-environment-grounding-evaluation.md](prompts/agent-environment-grounding-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

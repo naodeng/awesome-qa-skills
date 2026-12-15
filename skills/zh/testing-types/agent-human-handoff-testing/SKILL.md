@@ -3,7 +3,7 @@ name: agent-human-handoff-testing
 description: Use this skill when an agent-to-human handoff must be tested for trigger conditions, approval, context transfer, acknowledgement, ownership, escalation, and orphaned work; triggers include Agent 人工交接测试, 人工接管核验, agent human handoff testing, and human handoff acceptance.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 为每个待办记录所有者、状态和下一步，交接时逐项核对。
 - 把“已确认接管”与“消息已送达”分开记录。
 - 让第三方仅凭交接记录、时间线和证据锚点即可复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-human-handoff-testing.md](prompts/agent-human-handoff-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

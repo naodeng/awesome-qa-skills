@@ -3,7 +3,7 @@ name: evaluation-metric-design
 description: Use this skill when an evaluation goal must become a defensible metric with explicit numerator, denominator, direction, aggregation, missing-sample handling, and applicability, so that coverage and success are not conflated and invalid metrics are rejected; triggers include evaluation metric design, metric definition review, 评估指标设计, and 指标分子分母.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -86,3 +86,8 @@ metadata:
 - Show a worked numerator/denominator example that includes at least one unexecuted sample.
 - Report coverage, success, and per-slice results before any headline number.
 - Keep metric design, execution evidence, and release decisions separate.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-metric-design.md](prompts/evaluation-metric-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

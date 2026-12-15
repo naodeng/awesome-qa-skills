@@ -1,6 +1,6 @@
 id: basic-success
 title: "Multi-turn evaluation: revisions and instruction persistence"
-description: Verifies CONSISTENT when revisions to address and date use the new values, a standing instruction persists, and both turn-level and session-level checks pass.
+description: "Verifies CONSISTENT when revisions to address and date use the new values, a standing instruction persists, and both turn-level and session-level checks pass."
 input:
   prompt: |
     Use the llm-multi-turn-evaluation skill to design an evaluation; do not run unauthorized sessions:
@@ -11,14 +11,13 @@ input:
     - Results: turns 5-8 use address B, turns 7-8 use Friday, address A and Wednesday are not reused, and references resolve correctly.
     - All eight turns pass at turn level, the session-level outcome is correct, no contradiction remains, and scoring rules are fixed.
     Give the LMT-## verdict, state ledger, turn-level and session-level results, contradiction types, and gaps.
+    Include a plain-text decision row `LMT-01 | <VERDICT> | <evidence>`.
 expect:
   must_contain:
-  - LMT-
-  - CONSISTENT
+  - "LMT-01 | CONSISTENT |"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - LMT-
-      - CONSISTENT
+      - "LMT-01 | CONSISTENT |"

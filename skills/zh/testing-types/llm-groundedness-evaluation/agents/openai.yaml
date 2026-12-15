@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "LLM 有据性评估"
   short_description: "逐条核对回答主张是否有给定来源支撑、引用是否有效、来源质量与覆盖是否足够"
-  default_prompt: "Use the llm-groundedness-evaluation skill to judge whether each claim in an answer is grounded in the supplied sources."
+  default_prompt: "请使用 llm-groundedness-evaluation 技能处理当前任务：逐条核对回答主张是否有给定来源支撑、引用是否有效、来源质量与覆盖是否足够。"
 policy:
   allow_implicit_invocation: true

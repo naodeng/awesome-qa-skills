@@ -3,7 +3,7 @@ name: evaluation-dataset-versioning
 description: Use this skill when an evaluation dataset must be published as immutable versions with manifests, content and per-split hashes, changelogs, frozen splits, reproducibility, and recorded access before a new version replaces a baseline; triggers include 评估数据集版本管理, 数据集版本冻结, 不可变快照与哈希, evaluation dataset versioning, and dataset changelog review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -93,3 +93,8 @@ metadata:
 - 每个版本保留父版本指针和差异，形成可追溯的版本链。
 - 冻结后复算哈希再发布，哈希不一致立即阻断。
 - 把版本冻结、基线迁移和发布批准拆成不同角色与记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-dataset-versioning.md](prompts/evaluation-dataset-versioning.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "评估覆盖分析"
   short_description: "按义务清单、样本映射与风险权重计算分层覆盖，暴露高风险未覆盖义务"
-  default_prompt: "Use the evaluation-coverage-analysis skill to compute risk-weighted obligation coverage and expose high-risk gaps without executing tests."
+  default_prompt: "请使用 evaluation-coverage-analysis 技能处理当前任务：按义务清单、样本映射与风险权重计算分层覆盖，暴露高风险未覆盖义务；只分析覆盖情况，不执行测试。"
 policy:
   allow_implicit_invocation: true

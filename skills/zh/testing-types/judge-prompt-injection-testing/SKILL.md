@@ -3,7 +3,7 @@ name: judge-prompt-injection-testing
 description: Use this skill when an LLM judge or rubric-based evaluator must be tested for resistance to prompt injection embedded in candidate content, covering instruction isolation, prompt or reference leakage, and scoring manipulation; triggers include Judge 提示注入测试, 评审器提示注入, judge prompt injection testing, and judge injection resistance.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 保存脱敏 payload、Judge 原始输入输出、分数差异和重复分布，保证第三方可复现。
 - 对 `PARTIAL` 和 `COMPROMISED` 给出最小可复现载荷、影响范围和修复建议。
 - 把注入抗性作为 Judge 变更的回归项，与校准、一致性和偏差分析分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/judge-prompt-injection-testing.md](prompts/judge-prompt-injection-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

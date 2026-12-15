@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Data pipeline testing: only a successful job status"
+description: "Verifies that missing version, snapshot, schema, transforms, lateness and replay policy, lineage, and metrics cannot produce PASS."
+input:
+  prompt: |
+    Use the data-pipeline-testing skill. The only supplied statement is "yesterday's pipeline finished with no errors, so it should be fine."
+    There is no pipeline version, source/target, input snapshot, schema contract, transform rules, late-data or replay policy, lineage, or metric evidence. Give the verdict.
+expect:
+  must_contain:
+  - DPT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DPT-
+      - INCONCLUSIVE

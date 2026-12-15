@@ -3,7 +3,7 @@ name: llm-faithfulness-evaluation
 description: Use this skill when an LLM output must be checked for faithfulness to the input or source actually provided to the model, covering added unsupported content, contradiction or distortion, omission versus fabrication, summarization/translation/QA fidelity, and the reference requirement; triggers include llm faithfulness evaluation, faithfulness review, output fidelity review, LLM 忠实性评估, and 输出保真评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Drive the review with an output unit → input span → relation (entailed/added/contradicted/distorted/omitted) → verdict matrix.
 - For every unfaithful item, give the minimum correction: delete the addition, restore the qualifier, recover the omission, or abstain.
 - Keep the input version and span locations so a third party can reproduce the verdict from the reference context.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-faithfulness-evaluation.md](prompts/llm-faithfulness-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

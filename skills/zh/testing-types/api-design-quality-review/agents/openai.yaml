@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "API 设计质量评审"
   short_description: "依据已提供证据审查API 设计质量评审，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the api-design-quality-review skill to assess this API design before implementation or versioning."
+  default_prompt: "请使用 api-design-quality-review 技能处理当前任务：依据已提供证据审查API 设计质量评审，明确来源、缺口与尚未执行的验证；在实现或版本升级前完成评估。"
 policy:
   allow_implicit_invocation: true

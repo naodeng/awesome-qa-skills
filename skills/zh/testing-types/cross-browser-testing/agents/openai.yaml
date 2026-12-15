@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "跨浏览器测试"
   short_description: "依据已提供证据审查跨浏览器测试，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the cross-browser-testing skill to produce CBT-## findings without claiming execution."
+  default_prompt: "请使用 cross-browser-testing 技能处理当前任务：依据已提供证据审查跨浏览器测试，明确来源、缺口与尚未执行的验证；发现使用 CBT-## 编号。"
 policy:
   allow_implicit_invocation: true

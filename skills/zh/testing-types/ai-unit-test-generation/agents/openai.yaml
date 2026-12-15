@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 单元测试生成"
   short_description: "生成行为导向的隔离单元测试，含有效断言、边界负例、覆盖率诚实声明与真实性复核"
-  default_prompt: "Use the ai-unit-test-generation skill to generate behavior-based, isolated unit tests with decisive assertions, edge and negative cases, honest coverage claims, authenticity checks, and human review points."
+  default_prompt: "请使用 ai-unit-test-generation 技能处理当前任务：生成行为导向的隔离单元测试，含有效断言、边界负例、覆盖率诚实声明与真实性复核；保留人工复核点。"
 policy:
   allow_implicit_invocation: true

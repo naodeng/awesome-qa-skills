@@ -3,7 +3,7 @@ name: quality-evidence-integrity-review
 description: Use this skill when quality evidence artifacts must be reviewed for provenance, tampering, completeness, consistency, authorization, and retention before audit, release, or acceptance decisions; triggers include quality evidence integrity review, evidence provenance review, 质量证据完整性评审, and 证据防篡改复核.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Triangulate reports, raw logs, defect systems, and coverage artifacts.
 - Record missing, conflicting, and unverifiable items separately instead of hiding differences in one verdict.
 - Keep integrity conclusions separate from audit, legal, test, and release decisions.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/quality-evidence-integrity-review.md](prompts/quality-evidence-integrity-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

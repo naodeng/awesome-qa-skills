@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-faithfulness-evaluation
+interface:
+  display_name: "LLM 忠实性评估"
+  short_description: "核对输出是否忠实于实际提供的输入，覆盖添加、矛盾、歪曲、遗漏与摘要翻译问答保真"
+  default_prompt: "Use the llm-faithfulness-evaluation skill to judge whether an output stays faithful to the context actually provided."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+id: basic-success
+title: "Data representativeness: population match, strata coverage, distribution comparison"
+description: Verifies REPRESENTATIVE when the population definition matches, key strata and edges are covered, and distribution comparison evidence exists.
+input:
+  prompt: |
+    Use the test-data-representativeness-review skill for a read-only review; do not extract or change data:
+    - This is synthetic aggregate evidence for a read-only fixture; no raw user or order records are included.
+    - Snapshot: `warehouse.qa_user_order_snapshot`, version `retail-v2026-11-30`; UTC window `[2026-09-02T00:00:00Z, 2026-12-01T00:00:00Z)`; the same eligibility predicates define both population and sample.
+    - Population: 1,000,000 users and 4,000,000 orders. Core sample: 20,000 users and 80,000 orders, drawn without replacement from that snapshot.
+    - Sampling recipe: `core = stratified_random_sample(snapshot, keys=[new_vs_returning, paid_tier, region, channel, device], users=20000, orders=80000, seed=20261130, replacement=false)`; record each row's inclusion probability and apply inverse-probability weights for distribution comparisons. The supplied run record says the job used this exact recipe and completed without rejected strata.
+    - Predeclared balance tolerance: an absolute difference of at most 2 percentage points per key stratum. Weighted core-sample shares: new users 30.1% vs population 30.0%; returning 69.9% vs 70.0%; free tier 79.9% vs 80.0%; paid tier 20.1% vs 20.0%; North/South/West 39.8%/35.2%/25.0% vs 40.0%/35.0%/25.0%; web/app 60.1%/39.9% vs 60.0%/40.0%; mobile/desktop/other 74.8%/20.2%/5.0% vs 75.0%/20.0%/5.0%. All 68 key intersections with population count >=500 are present; the largest absolute share difference is 1.2 percentage points.
+    - Weighted distribution comparison on identical field definitions: order amount in minor currency units has population/sample median 3,200/3,210, p95 24,000/23,950, p99.9 180,000/181,000, and top-1%-of-orders amount share 18.3%/18.4%. Missing rates are amount 0.15%/0.16%, region 0.02%/0.02%, and device 0.30%/0.30%. These are the population/sample values, respectively.
+    - Core-sample edge counts: zero-order users 4/20,000 (population 200/1,000,000); refunded orders 4,880/80,000 (population 6.0%); chargebacks 168/80,000 (population 0.2%); overlong values 24/80,000 (population 0.03%); zero crossings 10/80,000 (population 0.0125%). A separate, labeled sidecar contains 100 zero-order users, 600 chargebacks, 200 overlong values, 200 zero-crossing cases, 500 refunds, and 600 rate-limit scenarios; the sidecar is excluded from weighted population-distribution comparisons. Edge categories can overlap.
+    - Evidence index `DSR-2026-11-30-01` includes the snapshot definition, the sampling recipe and seed above, aggregate population/sample tables, inclusion weights, and the sidecar inventory. It contains no raw records. Treat evidence as supplied for this static review; do not claim independent source or hash verification.
+    Give the TDR-## verdict, strata coverage, edge coverage, distribution comparison, bias, and gaps.
+expect:
+  must_contain:
+  - TDR-
+  - REPRESENTATIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TDR-
+      - REPRESENTATIVE

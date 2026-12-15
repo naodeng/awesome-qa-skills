@@ -3,7 +3,7 @@ name: ai-test-generation-strategy
 description: Use this skill when AI-assisted test generation must be planned before any case is produced, covering risk-based generation scope, oracle strategy, diversity, human review points, cost, and stopping conditions; triggers include AI 测试生成策略, 生成范围规划, AI test generation strategy, and test generation scope planning.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 为每个批次固定 Oracle 来源与容差，避免生成后才补判定依据。
 - 用风险覆盖率、重复率、缺陷检出和复核返工率四个指标决定下一批。
 - 把停止条件写成可观测阈值，便于第三方复核。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-test-generation-strategy.md](prompts/ai-test-generation-strategy.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

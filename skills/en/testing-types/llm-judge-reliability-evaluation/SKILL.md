@@ -3,7 +3,7 @@ name: llm-judge-reliability-evaluation
 description: Use this skill when an LLM judge's reliability must be evaluated from repeat runs, seed and temperature controls, intra- and inter-rater agreement, score variance, failure rate, and abstention stability; triggers include llm judge reliability evaluation, judge repeatability review, LLM Judge 可靠性评估, and Judge 稳定性评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -81,3 +81,8 @@ metadata:
 - Pre-register repeat count, seed, temperature, statistics, thresholds, and stop conditions before running.
 - Keep each run's raw output and run ID, and analyze boundary samples separately.
 - Report effect sizes, intervals, and sample size together so a third party can recompute the agreement verdict.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-judge-reliability-evaluation.md](prompts/llm-judge-reliability-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

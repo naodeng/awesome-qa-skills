@@ -3,7 +3,7 @@ name: agent-tool-selection-evaluation
 description: Use this skill when an agent run must be judged on whether it chose the right tools for the task — capability fit, least privilege, available alternatives, unnecessary calls, and cost or risk — with trace evidence; triggers include Agent 工具选择评估, 工具选择评审, agent tool selection evaluation, and tool choice review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 用“需求→候选→选择→证据→判定”表逐行留证。
 - 对每个高危或过权选择给出更窄替代与最小修正。
 - 把事实、推断、判定和 Human 决策分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-tool-selection-evaluation.md](prompts/agent-tool-selection-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

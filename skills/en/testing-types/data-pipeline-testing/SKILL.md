@@ -3,7 +3,7 @@ name: data-pipeline-testing
 description: Use this skill when a data pipeline (ETL/ELT, batch, streaming, or CDC) must be tested end to end for source completeness, transform correctness, schema contracts, late and out-of-order data, idempotent replay, lineage, and observability; triggers include data pipeline testing, ETL/ELT testing, data flow validation, 数据管道测试, and ETL 测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Keep the input snapshot, run ID, checksum, and control query for every batch.
 - Design dedicated cases for idempotent replay, lateness windows, and breaking schema changes.
 - Record test verdicts separately from data repair, backfill, and release approval.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/data-pipeline-testing.md](prompts/data-pipeline-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

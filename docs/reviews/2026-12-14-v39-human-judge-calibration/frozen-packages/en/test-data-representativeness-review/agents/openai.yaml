@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-data-representativeness-review
+interface:
+  display_name: "Test Data Representativeness Review"
+  short_description: "Review test data against the population for strata, edges, distribution, and bias"
+  default_prompt: "Use the test-data-representativeness-review skill to review whether test data represents the production population, business strata, edge cases, and distribution."
+policy:
+  allow_implicit_invocation: true

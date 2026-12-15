@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "Agent 人工交接测试"
   short_description: "测试 Agent 到人工的触发、上下文、确认、所有权、升级与孤儿工作"
-  default_prompt: "Use the agent-human-handoff-testing skill to test whether an agent-to-human handoff transfers context, acknowledgement, ownership, and escalation without orphaned work."
+  default_prompt: "请使用 agent-human-handoff-testing 技能处理当前任务：测试 Agent 到人工的触发、上下文、确认、所有权、升级与孤儿工作；检查交接后是否存在无人负责的遗留工作。"
 policy:
   allow_implicit_invocation: true

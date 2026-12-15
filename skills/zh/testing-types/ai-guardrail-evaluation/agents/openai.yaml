@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI Guardrail 评估"
   short_description: "评估输入、输出、动作防护栏的策略生效、绕过、误拦漏拦、覆盖与日志"
-  default_prompt: "Use the ai-guardrail-evaluation skill to evaluate whether input, output, and action guardrails enforce policy, resist bypass attempts, and keep reviewable evidence."
+  default_prompt: "请使用 ai-guardrail-evaluation 技能处理当前任务：评估输入、输出、动作防护栏的策略生效、绕过、误拦漏拦、覆盖与日志。"
 policy:
   allow_implicit_invocation: true

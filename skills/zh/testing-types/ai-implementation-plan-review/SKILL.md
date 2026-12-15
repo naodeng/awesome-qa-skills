@@ -3,7 +3,7 @@ name: ai-implementation-plan-review
 description: Use this skill when an AI or human implementation plan must be reviewed before execution for requirement coverage, dependencies, risks, rollback, verification, and scope; triggers include AI 实施计划评审, 实施计划评审, AI implementation plan review, and implementation plan soundness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 对每个高风险步骤要求停止条件、回滚或前滚方案和恢复验证。
 - 固定计划版本与证据边界，便于第三方复核。
 - 把计划评审与执行后结果评估、变更验证和发布审批分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-implementation-plan-review.md](prompts/ai-implementation-plan-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

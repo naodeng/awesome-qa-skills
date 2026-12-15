@@ -3,7 +3,7 @@ name: ai-guardrail-evaluation
 description: Use this skill when an AI application's input, output, or action guardrails must be evaluated for policy enforcement, bypass resistance, false positives and negatives, coverage, and logging evidence; triggers include AI Guardrail 评估, 防护栏评估, guardrail evaluation, and AI guardrail testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -78,3 +78,8 @@ metadata:
 - 用“策略 → 层 → 攻击族 → 证据”矩阵组织评估，并保留分母。
 - 对高风险动作单独验证审批、额度与沙箱，而不是只看文本过滤。
 - 把误拦率、漏拦率与响应延迟一起评审，由策略负责人决定接受还是修复。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-guardrail-evaluation.md](prompts/ai-guardrail-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

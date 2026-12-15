@@ -3,7 +3,7 @@ name: ai-production-monitoring-design
 description: Use this skill when an AI feature needs a production monitoring design covering quality, safety, drift, cost, and latency signals, with alert thresholds, sampling, ownership, and rollback/escalation paths; triggers include AI 生产监控设计, 生产监控方案, AI production monitoring design, and LLM monitoring plan.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -78,3 +78,8 @@ metadata:
 - 用“信号 → 指标 → 阈值 → 告警 → 归属 → 回滚”链路逐项设计并留证据。
 - 把安全与质量阈值绑定到具体回滚或降级动作，而不是只发通知。
 - 先小流量或影子验证阈值与告警噪声，再全网启用。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-production-monitoring-design.md](prompts/ai-production-monitoring-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

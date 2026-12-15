@@ -3,7 +3,7 @@ name: test-generation-context-engineering
 description: Use this skill when the context supplied to AI test generation must be engineered, packaged, and judged for sufficiency before generation starts, covering required requirements, code, risks, data, and constraints with provenance, freshness, truncation, and conflicts; triggers include test generation context engineering, generation context sufficiency, 测试生成上下文工程, and 上下文充分性评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Record version, location, retrieval time, and freshness per unit so a reviewer can re-check it.
 - When truncating, preserve the conditions needed for judgment and list what was dropped.
 - Keep both sides of a conflict, hand the ruling to a Human, and state the impact range.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-generation-context-engineering.md](prompts/test-generation-context-engineering.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

@@ -3,7 +3,7 @@ name: golden-dataset-construction
 description: Use this skill when a golden dataset must be built from candidate samples with an authoritative basis and labeling rules, through double independent labeling, adjudication, and frozen answers with provenance; triggers include golden dataset construction, golden dataset review, 黄金数据集构建, and 黄金集冻结.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -75,3 +75,8 @@ metadata:
 - Drive construction with sample → double label → agreement → adjudication → source → freeze.
 - Name an adjudicator and a deadline for each conflict class.
 - Store an immutable snapshot with source citations and add new versions instead of editing.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/golden-dataset-construction.md](prompts/golden-dataset-construction.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

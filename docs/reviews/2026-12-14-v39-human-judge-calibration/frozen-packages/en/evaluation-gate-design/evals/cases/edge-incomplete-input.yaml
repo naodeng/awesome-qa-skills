@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Gate design: one overall score line only"
+description: Verifies that a single score line without risk tiers, metric definitions, threshold sources, evidence requirements, failure handling, waivers, or an approver is not SOUND.
+input:
+  prompt: |
+    Use the evaluation-gate-design skill. Only this line is available: "an average evaluation score of 0.9 or above passes."
+    There is no risk tier, metric definition, threshold source, evidence requirement, failure handling, waiver rule, or approver. Give the verdict.
+expect:
+  must_contain:
+  - EGD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EGD-
+      - INCONCLUSIVE

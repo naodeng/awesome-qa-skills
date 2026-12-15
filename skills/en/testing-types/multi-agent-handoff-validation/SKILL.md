@@ -3,7 +3,7 @@ name: multi-agent-handoff-validation
 description: Use this skill when a handoff between agents must be validated against its schema, versions, critical constraints, and acknowledgement before the downstream agent proceeds; triggers include multi-agent handoff validation, handoff schema validation, 多 Agent 交接验证, and 交接合同校验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -79,3 +79,8 @@ metadata:
 - Drive validation with a schema field × criticality × evidence × version × ACK matrix.
 - Keep a source for every critical constraint and evidence that the downstream accepted it.
 - Record the handoff gate separately from later workflow evaluation so a passed handoff is not mistaken for task success.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/multi-agent-handoff-validation.md](prompts/multi-agent-handoff-validation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

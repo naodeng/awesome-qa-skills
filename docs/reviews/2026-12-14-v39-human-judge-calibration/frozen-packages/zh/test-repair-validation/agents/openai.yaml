@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-repair-validation
+interface:
+  display_name: "测试修复验证"
+  short_description: "独立核验修复是否解决根因、保持 Oracle 且未削弱测试"
+  default_prompt: "Use the test-repair-validation skill to validate a test repair for root cause, oracle preservation, and regression."
+policy:
+  allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: ai-quality-drift-detection
 description: Use this skill when post-release AI quality drift must be detected by comparing a frozen baseline with a current stratified sample under pinned data/model versions and pre-registered thresholds, separating real quality drift from input mix and sample-structure change; triggers include AI 质量漂移检测, 漂移告警复核, ai quality drift detection, and post-release quality drift review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 按“基线→当前分层样本→输入分布→结果质量→阈值/不确定性→混杂因素→响应”链路评审。
 - 用同一分层权重复核总体变化，并做敏感性分析。
 - 让第三方按样本、版本和阈值复核告警结论。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-quality-drift-detection.md](prompts/ai-quality-drift-detection.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: fake-test-detection
+interface:
+  display_name: "Fake Test Detection"
+  short_description: "Detect empty, skipped, always-true, and assertion-free tests with locatable evidence"
+  default_prompt: "Use the fake-test-detection skill to find empty, skipped, always-true, or assertion-free tests with locatable evidence."
+policy:
+  allow_implicit_invocation: true

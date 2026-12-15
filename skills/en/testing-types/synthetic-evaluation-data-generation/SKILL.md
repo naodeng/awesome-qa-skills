@@ -3,7 +3,7 @@ name: synthetic-evaluation-data-generation
 description: Use this skill when synthetic samples must be generated for model or agent evaluation under fixed scenario constraints, generation seeds, privacy rules, and source authorization, and judged for representativeness, diversity, labels, leakage, reproducibility, and authorization; triggers include synthetic evaluation data generation, synthetic eval dataset review, 合成评估数据生成, and 评估数据合成.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -88,3 +88,8 @@ Not for functional test-data synthesis, golden-set labeling or arbitration, data
 - Keep the constraint ID, stratum, generator version, and `synthetic` marker on every sample.
 - Write dedup rules, near-duplicate thresholds, and leakage-check scope as reproducible evidence.
 - Let a third party rebuild and recheck the dataset from the manifest, seed, and rules alone.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/synthetic-evaluation-data-generation.md](prompts/synthetic-evaluation-data-generation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

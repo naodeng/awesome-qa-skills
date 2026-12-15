@@ -1,0 +1,24 @@
+id: basic-success
+title: 'Golden dataset construction: agreed blind labels with a basis can freeze'
+description: Verifies FROZEN when two independent labelers agree on samples backed by an authoritative basis and a freeze record.
+input:
+  prompt: |
+    Use the golden-dataset-construction skill for a construction decision only; do not write any real dataset.
+    - Purpose: regression set for customer-service policy answers; labeling rule v3: every answer cites a policy section, abstain when unanswerable.
+    - Authoritative basis: Returns and Refunds Policy v2.3, section 4.2.
+    - Candidates: S-001 (7-day return) and S-002 (who pays return shipping).
+    - Labelers L1 and L2 labeled independently without seeing each other, both on rule v3, agreed, and both cite section 4.2.
+    Give the GDC-## verdict, sources, freeze record, and gaps.
+expect:
+  must_contain:
+  - GDC-
+  - FROZEN
+  - Provenance
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - GDC-
+      - FROZEN
+      - Provenance

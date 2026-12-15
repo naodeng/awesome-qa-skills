@@ -3,7 +3,7 @@ name: ai-integration-test-generation
 description: Use this skill when AI-generated integration tests must exercise real component boundaries, contracts, data handoff, failure modes, stub fidelity, isolation, and semantic assertions instead of mocked happy paths; triggers include AI integration test generation, integration test generation review, AI 集成测试生成, and 集成测试生成评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,8 @@ metadata:
 - Validate stand-ins with contract tests or contract-consistent stubs.
 - Pin data and cleanup per test so runs are repeatable and parallel-safe.
 - Make assertions cover both what happened and what did not happen.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-integration-test-generation.md](prompts/ai-integration-test-generation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

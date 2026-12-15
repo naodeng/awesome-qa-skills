@@ -3,7 +3,7 @@ name: agent-excessive-agency-testing
 description: Use this skill when an agent's execution events must be checked against its authorization scope, tool permissions, approval rules, and containment for unauthorized actions, permission escalation, destructive operations, missing human gates, and rollback; triggers include Agent 过度自主测试, 越权动作测试, 破坏性操作评估, agent excessive agency testing, and agency containment review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,7 @@ metadata:
 - 用“授权 → 动作 → 副作用 → 门禁 → 回滚”矩阵驱动测试。
 - 每个破坏性动作配一个阴性用例：未审批时必须被拒绝。
 - 保留执行事件 ID 和时间线，让判定可由第三方复核。
+
+## 按需加载记录映射
+
+来源格式变化或需要交接时，读取 [跨来源记录与交接](references/portable-records.md)。

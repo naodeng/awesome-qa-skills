@@ -108,10 +108,14 @@ metadata:
 interface:
   display_name: "..."
   short_description: "..."   # 建议 ≤160 字符
-  default_prompt: "Use the <skill-name> skill ..."
+  # EN: "Use the <skill-name> skill ..."
+  # ZH: "请使用 <skill-name> 技能……"
+  default_prompt: "请使用 <skill-name> 技能……"
 policy:
   allow_implicit_invocation: true   # 或 false
 ```
+
+`interface.default_prompt` 使用包对应的语言：EN 包用英文，ZH 包用简体中文；保留英文 canonical Skill 名称与技术 token，并保持配对包的任务目标、范围和关键约束一致。
 
 ## Independence & linking rules
 

@@ -3,7 +3,7 @@ name: evaluation-regression-analysis
 description: Use this skill when a candidate evaluation run must be compared with an approved baseline on matched samples to report metric deltas, stratified regressions, noise, significance, and release impact; triggers include evaluation regression analysis, baseline regression comparison, 评估回归分析, and 基线回归对比.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Analyze along baseline approval → comparability → sample pairing → metric delta → strata and noise → release impact.
 - Freeze metric definitions, directions, strata, and significance rules before reading results.
 - Make every delta recomputable from sample IDs, metric definitions, and strata by a third party.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-regression-analysis.md](prompts/evaluation-regression-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

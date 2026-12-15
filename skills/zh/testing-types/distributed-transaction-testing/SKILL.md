@@ -3,7 +3,7 @@ name: distributed-transaction-testing
 description: Use this skill when a distributed transaction's boundaries, saga/2PC/outbox flow, retries, idempotency, compensation, and partial-failure recovery must be analyzed or tested, including detection of compensation failure and false-positive control; triggers include 分布式事务测试, 补偿事务验证, distributed transaction testing, and saga compensation testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 为每个 saga 步骤配对补偿，并单独验证补偿失败与人工接管。
 - 对 2PC 和 outbox 分别记录协调者失败、消息重复与发布延迟。
 - 用对照样本和负向样本一起证明“检出”与“不误报”。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/distributed-transaction-testing.md](prompts/distributed-transaction-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

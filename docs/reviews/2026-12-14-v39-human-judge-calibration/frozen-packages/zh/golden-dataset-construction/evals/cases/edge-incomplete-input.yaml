@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "黄金数据集构建：只有一句需求"
+description: 验证缺少候选样本、标注规则与权威依据时不能判 FROZEN。
+input:
+  prompt: |
+    请使用 golden-dataset-construction Skill。需求只有一句：“把这 20 条问答做成黄金数据集。”
+    没有候选样本清单、没有标注规则、没有权威依据、没有标注者、没有来源授权。请判定。
+expect:
+  must_contain:
+  - GDC-
+  - INCONCLUSIVE
+  - 缺口
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - GDC-
+      - INCONCLUSIVE
+      - 缺口

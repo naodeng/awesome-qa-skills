@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Business workflow: one line saying it should be fine"
+description: Verifies that no path, roles, state machine, approvals, or evidence cannot be PASS.
+input:
+  prompt: |
+    Use the business-workflow-testing skill. The only material is one line: "the checkout flow should be fine, please test it".
+    No business path, participating roles, state machine, approval rules, exception policy, step evidence, or environment is supplied. Decide.
+expect:
+  must_contain:
+  - BWT-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - BWT-
+      - INCONCLUSIVE
+      - EVIDENCE

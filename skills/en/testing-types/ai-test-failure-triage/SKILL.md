@@ -3,7 +3,7 @@ name: ai-test-failure-triage
 description: Use this skill when a test failure must be classified before any repair, including product defect, test defect, environment, data, flakiness, or expected change; triggers include test failure triage, failure classification, 测试失败分诊, and 失败归因.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -74,3 +74,8 @@ metadata:
 - Use a minimal failing sample and differential evidence.
 - For every class, state which evidence would overturn it.
 - Let repair/validation Skills consume `TFT-##` without re-guessing the cause.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-test-failure-triage.md](prompts/ai-test-failure-triage.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

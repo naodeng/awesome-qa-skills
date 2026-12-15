@@ -3,7 +3,7 @@ name: ai-test-repair
 description: Use this skill when a triaged test failure needs a minimal, test-side repair proposal that preserves the original oracle; triggers include AI test repair, test patch proposal, 测试修复, and 断言修复建议.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -74,3 +74,8 @@ metadata:
 - Write "what must not change" before the minimal change.
 - Use a draft diff and validation plan so reviewers can judge risk.
 - Let `test-repair-validation` consume `ATR-##` for independent validation.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-test-repair.md](prompts/ai-test-repair.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

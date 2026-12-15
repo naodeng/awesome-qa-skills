@@ -3,7 +3,7 @@ name: evaluation-regression-analysis
 description: Use this skill when a candidate evaluation run must be compared with an approved baseline on matched samples to report metric deltas, stratified regressions, noise, significance, and release impact; triggers include 评估回归分析, 基线回归对比, evaluation regression analysis, and baseline regression comparison.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 按“基线审批→可比性→样本配对→指标增量→分层与噪声→发布影响”链路分析。
 - 先冻结指标定义、方向、分层规则和显著性阈值，再读取结果。
 - 让第三方可以按样本 ID、指标定义和分层规则复算每个增量。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-regression-analysis.md](prompts/evaluation-regression-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

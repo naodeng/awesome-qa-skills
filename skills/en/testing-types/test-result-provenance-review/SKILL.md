@@ -3,7 +3,7 @@ name: test-result-provenance-review
 description: Use this skill when test results, logs, or artifacts must be checked against the claimed commit, run, environment, time, and hash; triggers include test result provenance review, artifact provenance check, 测试结果来源核验, and 执行证据溯源.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -74,3 +74,8 @@ metadata:
 - Bind evidence with commit + run_id + hash + time window.
 - Judge each claim separately; do not collapse everything into "trustworthy".
 - Let integrity review consume `TPR-##` without re-verifying provenance.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-result-provenance-review.md](prompts/test-result-provenance-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

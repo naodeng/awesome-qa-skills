@@ -3,7 +3,7 @@ name: multi-agent-workflow-evaluation
 description: Use this skill when a multi-agent workflow must be judged against its overall goal, final state, and handoff gates rather than by counting successful subtasks; triggers include 多 Agent 工作流评估, 整体结果评估, multi-agent workflow evaluation, and multi-agent overall success evaluation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 用“目标 → 验收标准 → 最终状态证据 → 交接门禁 → 整体判定”矩阵驱动评估。
 - 把子任务结果当作输入证据，把整体 oracle 当作唯一通过依据。
 - 记录失败发生在集成、门禁还是目标层，方便定位责任与最小修正。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/multi-agent-workflow-evaluation.md](prompts/multi-agent-workflow-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

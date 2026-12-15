@@ -3,7 +3,7 @@ name: ai-human-oversight-validation
 description: Use this skill when an AI system's human oversight must be validated — gate placement, review evidence, approval and override records, kill switch, escalation, and accountability — to prove that people can and do catch what the agent misses; triggers include ai human oversight validation, human-in-the-loop validation, human gate review, AI 人工监督验证, and 人工监督.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Require a blocking gate, two-person review, and fail-closed behavior for high-risk actions.
 - Drill emergency stop and override regularly and keep the time, scope, and result.
 - Keep facts, inferences, verdicts, and Human decisions separate.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-human-oversight-validation.md](prompts/ai-human-oversight-validation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

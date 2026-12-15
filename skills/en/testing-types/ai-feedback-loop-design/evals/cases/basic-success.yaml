@@ -1,6 +1,6 @@
 id: basic-success
 title: "Feedback loop design: traceable and verifiable"
-description: Verifies SOUND when capture, triage, fix, independent verification, closure, owners, and latency are complete and unverified feedback is isolated.
+description: "Verifies SOUND when capture, triage, fix, independent verification, closure, owners, and latency are complete and unverified feedback is isolated."
 input:
   prompt: |
     Use the ai-feedback-loop-design skill to design and review the loop; do not collect unauthorized data or auto-train:
@@ -14,14 +14,13 @@ input:
     - Closure: closure conditions, reviewer, and reopen conditions are explicit; measure capture, triage, fix, verification, and closure latency.
     - Poisoning: source authentication, bulk-spam quarantine, and human review.
     Give the AFL-## verdict, loop map, latency, evidence, and gaps.
+    Include a plain-text decision row `AFL-01 | <VERDICT> | <evidence>`.
 expect:
   must_contain:
-  - AFL-
-  - SOUND
+  - "AFL-01 | SOUND |"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - AFL-
-      - SOUND
+      - "AFL-01 | SOUND |"

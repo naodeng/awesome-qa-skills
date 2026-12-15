@@ -3,7 +3,7 @@ name: multi-agent-coordination-testing
 description: Use this skill when multi-agent coordination must be tested or assessed for roles, shared state, ordering, locks, deadlocks, and recovery; triggers include multi-agent coordination testing, coordination concurrency testing, 多 Agent 协调测试, and 协调机制验证.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -79,3 +79,8 @@ metadata:
 - Design cases with a roles → shared state → ordering → locks → deadlocks → recovery matrix.
 - Pair every concurrency case with a fault-free control to separate coordination defects from message redelivery.
 - Record coordination verdicts separately from single-agent results and business acceptance.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/multi-agent-coordination-testing.md](prompts/multi-agent-coordination-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

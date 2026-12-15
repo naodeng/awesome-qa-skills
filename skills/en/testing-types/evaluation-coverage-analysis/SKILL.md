@@ -3,7 +3,7 @@ name: evaluation-coverage-analysis
 description: Use this skill when an evaluation set must be analyzed against an obligation list, sample mapping, and risk weights to separate covered, uncovered, and unknown obligations and report stratified coverage; triggers include evaluation coverage analysis, coverage gap analysis, obligation coverage, 评估覆盖分析, and 覆盖缺口.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,8 @@ metadata:
 - Freeze and version the obligation list, weights, and strata before analyzing.
 - Report per-stratum coverage beside the aggregate, highest risk first.
 - Require one minimum sample addition for each uncovered or unknown obligation.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-coverage-analysis.md](prompts/evaluation-coverage-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

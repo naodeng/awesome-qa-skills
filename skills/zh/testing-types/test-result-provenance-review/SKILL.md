@@ -3,7 +3,7 @@ name: test-result-provenance-review
 description: Use this skill when test results, logs, or artifacts must be checked against the claimed commit, run, environment, time, and hash; triggers include 测试结果来源核验, 执行证据溯源, test result provenance review, and artifact provenance check.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -74,3 +74,8 @@ metadata:
 - 用 commit + run_id + 哈希 + 时间窗口四元组绑定证据。
 - 对每条主张单独给出判定，不合并成“整体可信”。
 - 让完整性评审直接消费 `TPR-##`，不再重复核验来源。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-result-provenance-review.md](prompts/test-result-provenance-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

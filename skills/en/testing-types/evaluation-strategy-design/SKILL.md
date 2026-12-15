@@ -3,7 +3,7 @@ name: evaluation-strategy-design
 description: Use this skill when you must design a risk-proportionate evaluation strategy that selects deterministic assertions, model evaluation, and human review under a fixed budget and baseline; triggers include evaluation strategy design, risk-based evaluation layering, 评估策略设计, and 分层评估设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Use deterministic assertions plus a second reviewer or reviewable evidence for high-risk actions; subjective scores are supplementary only.
 - Sample low-risk summaries by strata and record the sampling frame, review ratio, and disagreement arbitration.
 - Record strategy version, input versions, and baseline version in the contract for replay and audit.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-strategy-design.md](prompts/evaluation-strategy-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

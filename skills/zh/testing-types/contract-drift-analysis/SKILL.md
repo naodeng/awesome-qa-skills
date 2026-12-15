@@ -3,7 +3,7 @@ name: contract-drift-analysis
 description: Use this skill when producer and consumer contracts must be checked for schema, field, version, and semantic drift, covering breaking-change detection, compatibility classification, migration, evidence, and false-positive control; triggers include 契约漂移分析, 生产者消费者契约比对, contract drift analysis, and API schema compatibility review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 用“字段→生产者版本→消费者版本→兼容性→检测证据→判定”矩阵驱动分析。
 - 对破坏性变更要求消费者通知、弃用窗口、迁移验证和回滚方案。
 - 保留 diff、双端样本与检测运行记录，作为可复核证据。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/contract-drift-analysis.md](prompts/contract-drift-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: agent-generated-pr-validation
 description: Use this skill when an agent-generated pull request must be validated for description-to-diff consistency, linked issue fidelity, tests, scope, generated-code provenance, and review readiness before human review or merge; triggers include Agent 生成 PR 验证, PR 评审就绪度, agent-generated PR validation, and PR review readiness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -90,3 +90,8 @@ metadata:
 - 单独记录 Agent/模型、prompt 版本、人工编辑和生成物。
 - 检查负向路径和回归面，不只覆盖 PR 描述的 happy path。
 - 把验证判定与维护者审批、合并和发布决策分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-generated-pr-validation.md](prompts/agent-generated-pr-validation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -19,6 +19,8 @@
 
 **快速入口：** [按任务查找 Skill](#按任务查找-skill) · [完整技能目录](docs/catalog/skills-index.md) · [快速开始](#快速开始) · [社区推荐的外部 Skills](#社区推荐的外部-skills) · [安装说明](scripts/INSTALL_SKILLS.md) · [文档导航](docs/README.md)
 
+[v3.9-RC 独立盲审工具与使用说明](docs/reviews/2026-12-15-v39-independent-review-preparation.md)
+
 ---
 
 ## **Website & Autofill Extension (Sponsored)**

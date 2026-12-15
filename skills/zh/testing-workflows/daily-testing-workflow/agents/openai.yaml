@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "日常测试工作流程（中文版）"
   short_description: "Use this skill when you need a day-by-day QA routine including planning, execution, bug reporting, and end-of-day wrap-up; triggers include 日常测试工作流程 and daily…"
-  default_prompt: "Use the daily-testing-workflow skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 daily-testing-workflow 技能处理当前任务：组织按日执行的 QA 工作流，覆盖计划、执行、缺陷报告和日终总结；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

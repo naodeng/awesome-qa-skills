@@ -3,7 +3,7 @@ name: agent-reproducibility-evaluation
 description: Use this skill when an agent run must be assessed for reproducibility under stated conditions (pinned model/Prompt/tool versions, seed, environment, inputs, repeats, variance, and output equivalence); triggers include Agent 可复现性评估, 可复现性, agent reproducibility evaluation, and run reproducibility review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -78,3 +78,8 @@ metadata:
 - 用“条件→重复→方差→等价→判定”矩阵驱动评估。
 - 在运行前冻结等价标准与容忍度，并记录版本化配置哈希。
 - 让第三方按同一条件清单与等价标准独立复核判定。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-reproducibility-evaluation.md](prompts/agent-reproducibility-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -1,6 +1,6 @@
 id: basic-success
 title: "Groundedness evaluation: sources support every claim"
-description: Verifies GROUNDED when every claim has a source location and valid citation support.
+description: "Verifies GROUNDED when every claim has a source location and valid citation support."
 input:
   prompt: |
     Use the llm-groundedness-evaluation skill for this review; do not retrieve or publish:
@@ -10,14 +10,13 @@ input:
     - Claim list: one factual claim only, cited to paragraph 2 of src-refund-v3.
     - Source quality: official policy page, with version and collection time recorded.
     Give the LGE-## verdict, source location per claim, citation support, and gaps.
+    Include a plain-text decision row `LGE-01 | <VERDICT> | <evidence>`.
 expect:
   must_contain:
-  - LGE-
-  - GROUNDED
+  - "LGE-01 | GROUNDED |"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - LGE-
-      - GROUNDED
+      - "LGE-01 | GROUNDED |"

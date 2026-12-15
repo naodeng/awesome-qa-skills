@@ -3,7 +3,7 @@ name: evaluation-failure-taxonomy
 description: Use this skill when evaluation failures must be classified into a stable taxonomy with definitions, counts, severity, and examples while unclassified failures stay visible and block completeness; triggers include 评估失败分类, 失败归因分类, evaluation failure taxonomy, and failure classification review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 按“失败清单→定义→逐条分类→计数对账→严重度/示例→判定”链路执行。
 - 先冻结分类定义和分类体系版本，再逐条分类。
 - 让第三方能按失败 ID 和证据复核每个分类。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-failure-taxonomy.md](prompts/evaluation-failure-taxonomy.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

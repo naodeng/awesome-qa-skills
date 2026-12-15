@@ -3,7 +3,7 @@ name: cdc-consistency-testing
 description: Use this skill when a CDC pipeline must be checked against its source of truth for capture completeness, per-key ordering, duplicate replay, schema evolution, tombstones, lag bounds, and idempotent apply; triggers include CDC consistency testing, change data capture testing, CDC 一致性测试, and change stream consistency review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -81,3 +81,8 @@ metadata:
 - Drive each scenario with event sequence → expected state → observed state → evidence.
 - Keep one control sample each for delete, recreate, replay, and schema change.
 - Put the lag bound, checkpoint, and deduplication key in the contract so a third party can reproduce it.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/cdc-consistency-testing.md](prompts/cdc-consistency-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

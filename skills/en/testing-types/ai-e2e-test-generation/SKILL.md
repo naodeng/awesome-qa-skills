@@ -3,7 +3,7 @@ name: ai-e2e-test-generation
 description: Use this skill when end-to-end test cases must be generated from a user journey and self-assessed for journey scope, preconditions and state, selector strategy, wait strategy, flake control, assertions, and evidence; triggers include AI E2E test generation, end-to-end test case generation, AI 端到端测试生成, and 用户旅程测试生成.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -80,3 +80,8 @@ metadata:
 - Declare seed data and cleanup per case so it repeats safely.
 - Review selector and wait strategy before judging assertion strength.
 - Record generation, static review, and real execution as separate evidence.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-e2e-test-generation.md](prompts/ai-e2e-test-generation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

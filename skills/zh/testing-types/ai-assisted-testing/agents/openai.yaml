@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 辅助测试（中文版）"
   short_description: "Use AI to draft QA work with human review, provenance, evidence, and cost tracking."
-  default_prompt: "Use ai-assisted-testing to draft this QA work, preserve provenance, keep unreviewed work as DRAFT, and identify the human gates and evidence required."
+  default_prompt: "请使用 ai-assisted-testing 技能处理当前任务：起草 QA 工作，保留来源记录，将未评审内容标为 DRAFT，并指出人工把关点和所需证据。"
 policy:
   allow_implicit_invocation: true

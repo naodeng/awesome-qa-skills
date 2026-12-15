@@ -3,7 +3,7 @@ name: agent-task-completion-verification
 description: Use this skill when an agent claims a task is complete and the claim must be verified against frozen completion criteria, required steps, artifacts, tests, and unresolved gaps; triggers include agent task completion verification, completion claim audit, Agent 任务完成验证, and 完成声明核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -88,3 +88,8 @@ metadata:
 - Drive verification with a criterion → step → artifact → test → evidence matrix.
 - Turn unresolved gaps into minimum evidence requests and leave acceptance to a Human.
 - Make the verdict reproducible by a third party from relative paths, commands, and evidence anchors.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-task-completion-verification.md](prompts/agent-task-completion-verification.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

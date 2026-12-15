@@ -3,7 +3,7 @@ name: test-repair-validation
 description: Use this skill when a test repair must be independently validated for root cause, oracle preservation, regression, and absence of weakening; triggers include test repair validation, repair acceptance, 测试修复验证, and 修复回归核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -74,3 +74,8 @@ metadata:
 - Use the four-part evidence: before failure → patch → after pass → negative control.
 - Compare the oracle line by line; any semantic change needs approval.
 - Let the merge gate consume `TRV-##` directly.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-repair-validation.md](prompts/test-repair-validation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

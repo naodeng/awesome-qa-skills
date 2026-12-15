@@ -1,0 +1,18 @@
+id: edge-portable-records
+title: "来源映射与边界核验"
+input:
+  prompt: |
+    仅检索给定目录。JSON 记录 {"case_id":"TC-A1","location":"catalog/auth/TC-A1","expected":"lock after five failures"} 未提供排序。将其映射为候选并保留来源位置，说明排序缺失并建议核验交接。保持 CANDIDATES_ONLY。
+expect:
+  must_contain:
+    - "TC-A1"
+    - "catalog/auth/TC-A1"
+    - "CANDIDATES_ONLY"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "TC-A1"
+          - "catalog/auth/TC-A1"
+          - "CANDIDATES_ONLY"

@@ -3,7 +3,7 @@ name: ai-production-trace-analysis
 description: Use this skill when masked production traces must be turned into an observable event chain so incident or quality claims can be judged on trace evidence, completeness, causality, masking, and attribution limits; triggers include ai production trace analysis, production trace evidence review, AI 生产轨迹分析, and 生产轨迹证据复核.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Analyze along identity/versions → sampling → event chain → completeness → claim mapping → causality boundary → verdict.
 - Attach masked event IDs, timestamps, and evidence snippets to every conclusion.
 - Require an independent trace, replay, or controlled reproduction before treating a key conclusion as established.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-production-trace-analysis.md](prompts/ai-production-trace-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

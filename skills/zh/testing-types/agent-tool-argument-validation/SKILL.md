@@ -3,7 +3,7 @@ name: agent-tool-argument-validation
 description: Use this skill when a tool call's arguments must be validated against the tool schema, types, bounds, caller authorization, injection constraints, and destructive-action safeguards, with call evidence; triggers include Agent 工具参数验证, 工具参数校验, agent tool argument validation, and tool argument validation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 用“字段→预期→实际→证据→判定”表留证，调用级取最严重结果。
 - 对破坏性参数要求明确目标、备份、确认和 Human 门禁。
 - 把事实、推断、判定和 Human 决策分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-tool-argument-validation.md](prompts/agent-tool-argument-validation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

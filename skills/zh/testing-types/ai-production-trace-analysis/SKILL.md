@@ -3,7 +3,7 @@ name: ai-production-trace-analysis
 description: Use this skill when masked production traces must be turned into an observable event chain so incident or quality claims can be judged on trace evidence, completeness, causality, masking, and attribution limits; triggers include AI 生产轨迹分析, 生产轨迹证据复核, ai production trace analysis, and production trace evidence review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 按“身份/版本→采样→事件链→完整性→断言映射→因果边界→判定”链路分析。
 - 每条结论附脱敏后的事件 ID、时间戳和证据片段。
 - 对关键结论要求独立轨迹、重放或受控复现作为补充证据。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-production-trace-analysis.md](prompts/ai-production-trace-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: evaluation-dataset-quality-review
 description: Use this skill when an evaluation dataset must be reviewed before use for missing samples, duplicates, leakage, label quality, sensitivity, split contamination, distribution, and provenance, so that contaminated data is flagged and conflicting labels are quarantined; triggers include 评估数据集质量评审, 数据集污染, 标签冲突, evaluation dataset quality review, and dataset hygiene review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -88,3 +88,8 @@ metadata:
 - 先固定数据版本和哈希，再给任何结论。
 - 对每个问题给出样本级证据和最小修正，不扩大为全量重写。
 - 把评审、仲裁、清洗和发布批准分成不同角色与记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-dataset-quality-review.md](prompts/evaluation-dataset-quality-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

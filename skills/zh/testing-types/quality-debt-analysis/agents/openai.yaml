@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "质量债务分析"
   short_description: "围绕质量债务输出证据边界与可执行分析"
-  default_prompt: "Use the quality-debt-analysis skill to perform quality debt analysis."
+  default_prompt: "请使用 quality-debt-analysis 技能处理当前任务：围绕质量债务输出证据边界与可执行分析。"
 policy:
   allow_implicit_invocation: true

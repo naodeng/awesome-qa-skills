@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "RAG 失败诊断"
   short_description: "定位 RAG 失败发生在入库、检索、重排、生成还是引用层"
-  default_prompt: "Use the rag-failure-diagnosis skill to isolate the failed RAG layer with evidence and remediation."
+  default_prompt: "请使用 rag-failure-diagnosis 技能处理当前任务：定位 RAG 失败发生在入库、检索、重排、生成还是引用层。"
 policy:
   allow_implicit_invocation: true

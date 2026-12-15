@@ -10,6 +10,7 @@ from typing import List
 
 ROOT = Path(__file__).resolve().parents[1]
 SECTIONS = ("testing-types", "testing-workflows", "skill-engineering")
+ZH_PROMPT_RE = re.compile(r"[\u3400-\u9fff]")
 SKILL_DIRS = sorted(
     [
         p
@@ -98,6 +99,8 @@ def validate() -> List[Finding]:
             findings.append(Finding("high", d.name, agent_yaml, "interface.default_prompt is empty"))
         elif sm.get("name") and sm["name"] not in dp:
             findings.append(Finding("low", d.name, agent_yaml, "default_prompt does not mention skill name"))
+        if d.parent.parent.name == "zh" and dp and not ZH_PROMPT_RE.match(dp.lstrip()):
+            findings.append(Finding("high", d.name, agent_yaml, "zh default_prompt must start in Simplified Chinese"))
 
         if ay.get("allow_implicit_invocation") not in {"true", "false"}:
             findings.append(Finding("medium", d.name, agent_yaml, "policy.allow_implicit_invocation should be true/false"))

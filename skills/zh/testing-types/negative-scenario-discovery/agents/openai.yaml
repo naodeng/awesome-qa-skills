@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "负向场景发现"
   short_description: "依据已提供证据分析负向场景发现，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the negative-scenario-discovery skill to identify failure paths and evidence needs without fault injection."
+  default_prompt: "请使用 negative-scenario-discovery 技能处理当前任务：依据已提供证据分析负向场景发现，明确来源、缺口与尚未执行的验证；不实施故障注入。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: ai-code-change-verification
 description: Use this skill when an AI-produced code change must be verified against its stated intent, diff scope, tests, behavior evidence, hidden regressions, provenance, and rollback before merge or handoff; triggers include AI 代码变更验证, 变更真实性核验, AI code change verification, and code change evidence verification.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

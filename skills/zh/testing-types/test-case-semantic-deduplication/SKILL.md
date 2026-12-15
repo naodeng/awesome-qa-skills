@@ -3,7 +3,7 @@ name: test-case-semantic-deduplication
 description: Use this skill when a test case set must be reviewed for semantic duplication before merge or cleanup, comparing preconditions, actions, oracles, data, permissions, environments, and variants so equivalent cases are merged while unique obligations stay covered; triggers include 测试用例语义去重, 用例重复评审, test case semantic deduplication, and duplicate test case review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 对每个合并组保留代表用例 ID 与等价类依据，便于第三方复核。
 - 对权限、数据、环境、状态差异单列变体清单，默认不合并且要求说明理由。
 - 把去重结论与执行、删除、写入测试管理系统的授权分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-case-semantic-deduplication.md](prompts/test-case-semantic-deduplication.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

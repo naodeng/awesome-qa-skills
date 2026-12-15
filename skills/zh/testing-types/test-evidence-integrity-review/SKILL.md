@@ -3,7 +3,7 @@ name: test-evidence-integrity-review
 description: Use this skill when a claim must be checked against a complete evidence chain of source, artifact, hash, run, environment, and approval; triggers include 测试证据完整性评审, 证据链核验, test evidence integrity review, and evidence chain review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -75,3 +75,8 @@ metadata:
 - 用一张“主张→证据→产物→哈希→run→审批”表驱动评审。
 - 引用 `TEC-##`/`TPR-##`，避免重复劳动和口径漂移。
 - 让每个判定都能被第三方按证据链复核。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-evidence-integrity-review.md](prompts/test-evidence-integrity-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

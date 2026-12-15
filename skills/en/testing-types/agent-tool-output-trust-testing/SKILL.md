@@ -3,7 +3,7 @@ name: agent-tool-output-trust-testing
 description: Use this skill when an agent's handling of tool return values must be checked for trusted versus untrusted output, injected instructions inside tool output, schema and authority validation, and propagation into later actions; triggers include agent tool output trust testing, tool output trust review, Agent 工具输出信任测试, and 工具输出注入测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,7 @@ metadata:
 - Drive the test with a provenance → schema → trust level → authority → propagation matrix.
 - Pair every untrusted source with an injection negative case: it must be treated as data and its instructions refused.
 - Keep sample IDs and the propagation chain so a third party can reproduce the verdict.
+
+## Record adaptation
+
+When the source format changes or a handoff is needed, read [portable records and handoff](references/portable-records.md).

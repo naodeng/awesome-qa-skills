@@ -3,7 +3,7 @@ name: evaluation-dataset-versioning
 description: Use this skill when an evaluation dataset must be published as immutable versions with manifests, content and per-split hashes, changelogs, frozen splits, reproducibility, and recorded access before a new version replaces a baseline; triggers include evaluation dataset versioning, dataset changelog review, immutable dataset snapshot, 评估数据集版本管理, and 数据集版本冻结.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -93,3 +93,8 @@ metadata:
 - Keep a parent pointer and diff per version to form a traceable version chain.
 - Recompute hashes after freezing and block release on a mismatch.
 - Keep version freezing, baseline migration, and release approval in separate roles and records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-dataset-versioning.md](prompts/evaluation-dataset-versioning.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

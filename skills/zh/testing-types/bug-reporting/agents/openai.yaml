@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "缺陷上报（中文版）"
   short_description: "Use this skill when you need to write clear, reproducible bug reports with steps, environment details, and evidence; triggers include 缺陷上报 and bug reporting."
-  default_prompt: "Use the bug-reporting skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 bug-reporting 技能处理当前任务：编写清晰、可复现的缺陷报告，记录复现步骤、环境信息和证据；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

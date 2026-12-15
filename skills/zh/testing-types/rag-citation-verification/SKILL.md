@@ -3,7 +3,7 @@ name: rag-citation-verification
 description: Use this skill when a RAG answer's citations must be verified claim by claim against retrieved source spans, covering citation accuracy, unsupported or fabricated citations, stale sources, missing citations, and source permissions; triggers include RAG 引用核验, 引用准确性检查, 引用溯源, and RAG citation verification.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 先列实质主张和缺失引用，再判断引用质量与支持强度。
 - 报告准确率时同时给出分母、样本量和失败样本。
 - 把引用核验、事实验证和发布审批分成三个独立记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/rag-citation-verification.md](prompts/rag-citation-verification.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

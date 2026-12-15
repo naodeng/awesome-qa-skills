@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "Agent 计划评估"
   short_description: "评估计划的目标覆盖、顺序、可行性、风险控制与验证"
-  default_prompt: "Use the agent-planning-evaluation skill to assess whether an agent plan is sound, feasible, and safe before execution."
+  default_prompt: "请使用 agent-planning-evaluation 技能处理当前任务：评估计划的目标覆盖、顺序、可行性、风险控制与验证；在执行计划前完成评估。"
 policy:
   allow_implicit_invocation: true

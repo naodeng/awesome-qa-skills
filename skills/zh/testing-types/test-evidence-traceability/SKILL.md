@@ -3,7 +3,7 @@ name: test-evidence-traceability
 description: Use this skill when a test claim must be traced through claim, test, run, artifact, and source to prove it applies to the current version; triggers include 测试证据可追踪性, 证据可追踪性评审, test evidence traceability, and evidence traceability review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -81,3 +81,8 @@ metadata:
 - 用“主张→测试→run→产物→来源→归属”六列表驱动核查。
 - 为每条关键主张保留一个时效与版本对照样本。
 - 把判定、缺口和需要 Human 确认的时效例外写进合同。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-evidence-traceability.md](prompts/test-evidence-traceability.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

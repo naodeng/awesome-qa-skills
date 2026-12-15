@@ -3,7 +3,7 @@ name: production-trace-to-eval
 description: Use this skill when an authorized production trace must become a minimal, redacted, reproducible eval scenario with a human-confirmed expectation; triggers include production trace to eval, trace-to-eval conversion, trace-based test case, 生产轨迹转评测, and 轨迹转评测用例.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - Freeze redaction rules before extraction and keep the mapping outside the eval case.
 - Keep an authorization reference and provenance hash per scenario.
 - Require a named human confirmation for the expectation, not a model guess.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/production-trace-to-eval.md](prompts/production-trace-to-eval.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

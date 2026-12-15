@@ -3,7 +3,7 @@ name: rag-citation-verification
 description: Use this skill when a RAG answer's citations must be verified claim by claim against retrieved source spans, covering citation accuracy, unsupported or fabricated citations, stale sources, missing citations, and source permissions; triggers include RAG citation verification, citation accuracy review, claim-source traceability, RAG 引用核验, and 引用准确性检查.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -86,3 +86,8 @@ metadata:
 - List material claims and missing citations first, then judge citation quality and support strength.
 - Report accuracy with its denominator, sample size, and failing samples.
 - Keep citation verification, fact verification, and publication approval as three separate records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/rag-citation-verification.md](prompts/rag-citation-verification.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

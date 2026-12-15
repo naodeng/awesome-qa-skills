@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 测试生成基准评估"
   short_description: "比较 AI 测试生成的钉住任务、质量、成本、可比性与泄漏风险"
-  default_prompt: "Use the ai-test-generation-benchmarking skill to assess whether AI test generation results are comparable and trustworthy."
+  default_prompt: "请使用 ai-test-generation-benchmarking 技能处理当前任务：比较 AI 测试生成的钉住任务、质量、成本、可比性与泄漏风险。"
 policy:
   allow_implicit_invocation: true

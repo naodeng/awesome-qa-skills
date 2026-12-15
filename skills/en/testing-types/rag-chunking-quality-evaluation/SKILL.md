@@ -3,7 +3,7 @@ name: rag-chunking-quality-evaluation
 description: Use this skill when a RAG chunking pipeline must be evaluated for chunk boundary integrity, context preservation, retrieval recall, overlap control, and metadata completeness; triggers include RAG chunking quality evaluation, chunking quality review, RAG 分块质量评估, and chunk boundary review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -79,3 +79,8 @@ metadata:
 - Drive the review with a document type → boundary rule → context retention → metadata → recall evidence matrix.
 - Sample tables, code, lists, and multilingual documents separately and record the sampling rule.
 - Bind chunker version to index version and compare upgrades under identical queries, labels, and filters.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/rag-chunking-quality-evaluation.md](prompts/rag-chunking-quality-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

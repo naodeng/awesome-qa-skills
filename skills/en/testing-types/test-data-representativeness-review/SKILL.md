@@ -3,7 +3,7 @@ name: test-data-representativeness-review
 description: Use this skill when test data must be reviewed for whether it represents the production population and business strata, covering population and sample match, stratification, edge coverage, distribution, bias, and evidence before results are trusted; triggers include test data representativeness review, test data bias review, 测试数据代表性评审, and 测试数据代表性分析.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Compare population and sample statistics on the same definition; state uncertainty when the population is missing.
 - Give minimum supplement advice per key stratum instead of demanding full data.
 - Route bias direction and impact to the test owner and business stakeholders for a decision.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-data-representativeness-review.md](prompts/test-data-representativeness-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

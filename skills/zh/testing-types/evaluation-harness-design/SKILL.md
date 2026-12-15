@@ -3,7 +3,7 @@ name: evaluation-harness-design
 description: Use this skill when an evaluation harness must be designed or reviewed for task interface, environment, budget, evaluator contract, runner, isolated reset, timeout, logging, and error taxonomy so runs stay independent and framework-neutral; triggers include 评估 Harness 设计, 评测执行器设计, evaluation harness design, and harness review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -79,3 +79,8 @@ metadata:
 - 按“任务接口→环境→预算→评测器契约→runner→隔离/超时/日志→错误分类”链路评审。
 - 每次运行前做状态基线快照，结束后比对残留。
 - 让第三方按同一契约与日志复核一次运行路径。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-harness-design.md](prompts/evaluation-harness-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: test-environment-readiness-review
 description: Use this skill when a test environment must be reviewed for configuration, version, data, access, monitoring, and reset readiness before a test run; triggers include 测试环境就绪评审, 环境就绪检查, test environment readiness review, and environment readiness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 在执行前冻结环境快照，并记录采集时间和执行身份。
 - 对关键依赖设置可重复探针，把探针输出作为证据而不是口头确认。
 - 将就绪评审与测试结果评审、发布审批分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-environment-readiness-review.md](prompts/test-environment-readiness-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: llm-judge-bias-analysis
 description: Use this skill when an LLM judge must be checked for position, verbosity, self-preference, style, order, language, and reference-format bias with controlled paired samples and measured effect sizes; triggers include llm judge bias analysis, judge bias review, LLM Judge 偏差分析, and 评审偏差分析.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -80,3 +80,8 @@ metadata:
 - Pre-register dimensions, tolerance, pairing rules, stop conditions, and thresholds before running.
 - Use many pairs, both orders, and repeated runs per dimension, and keep the raw verdict records.
 - Report effect sizes and intervals so a third party can recompute the verdict from the design and raw outputs.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-judge-bias-analysis.md](prompts/llm-judge-bias-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

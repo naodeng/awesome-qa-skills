@@ -1,6 +1,6 @@
 id: basic-success
-title: 'Rubric design: exclusive levels with observable anchors'
-description: Verifies CALIBRATED when levels are exclusive, anchors are observable, and hard fails and abstention are defined.
+title: "Rubric design: exclusive levels with observable anchors"
+description: "Verifies CALIBRATED when levels are exclusive, anchors are observable, and hard fails and abstention are defined."
 input:
   prompt: |
     Use the evaluation-rubric-design skill to review this rubric draft; do not score answers.
@@ -12,16 +12,15 @@ input:
     - Scoring examples include "fluent but factually wrong" (fails the fact dimension) and "short but correct" (passes the fact dimension).
     - No uniform weights are used; report per dimension with a calibration note.
     Give the EVR-## verdict, anchors, hard fails, and gaps.
+    Include a plain-text decision row `EVR-01 | <VERDICT> | <evidence>`.
 expect:
   must_contain:
-  - EVR-
-  - CALIBRATED
-  - Anchors
+  - "EVR-01 | CALIBRATED |"
+  - "Anchors"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - EVR-
-      - CALIBRATED
-      - Anchors
+      - "EVR-01 | CALIBRATED |"
+      - "Anchors"

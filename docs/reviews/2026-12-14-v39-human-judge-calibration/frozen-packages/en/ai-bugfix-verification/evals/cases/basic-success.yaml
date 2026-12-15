@@ -1,0 +1,24 @@
+id: basic-success
+title: "Bugfix verification: RED then GREEN with regressions passing"
+description: Verifies VERIFIED when the same reproduction fails then passes, regressions pass, and nothing is masked.
+input:
+  prompt: |
+    Use the ai-bugfix-verification skill for a static verification; do not execute the fix, modify tests, or approve a release:
+    - Defect: the settlement service double-posts refunds under concurrency.
+    - Reproduction: the same script fails consistently on base, expecting 1 ledger entry but observing 2, with the command, exit code 1, assertion, log, and stack trace complete.
+    - Fix version: the same script passes on head with exit code 0 and a complete log.
+    - Regression: neighboring modules and error-path regression suite pass with exit code 0.
+    - Change: the diff touches only settlement/service.py and settlement/ledger.py; the root cause is a missing lock on the idempotency key and the diff matches it.
+    - No deleted, skipped, weakened, or tautological assertion, no mock masking, and the pre/post-fix environment and versions match.
+    Give the ABF-## verdict, RED/GREEN evidence, regression results, root-cause comparison, and gaps.
+expect:
+  must_contain:
+  - ABF-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ABF-
+      - VERIFIED

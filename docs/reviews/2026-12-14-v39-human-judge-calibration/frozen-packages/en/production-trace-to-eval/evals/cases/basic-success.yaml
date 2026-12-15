@@ -1,0 +1,24 @@
+id: basic-success
+title: 'Production trace to eval: authorized, redacted, reproducible'
+description: Verifies SAFE when an authorized trace with failure evidence is redacted, minimally extracted, reproducible, and has a human-confirmed expectation.
+input:
+  prompt: |
+    Use the production-trace-to-eval skill; review only, do not replay or copy production data:
+    - Authorization: incident INC-42, approved for eval use, retention 90 days, owner on-call A.
+    - Trace: tr-7 from POST /orders with the invalid-coupon failure path.
+    - Failure evidence: error span plus a wrong order total in the response.
+    - Redaction: bearer token, customer email, and order ID masked under rules R2 before extraction; request order, error path, and payload shape preserved.
+    - Extraction: 4 request fields, 3 response fields, and the error code; scenario sc-7 pins service v3.2 with a coupon-service stub.
+    - Expectation: domain owner B confirmed "400 with coupon error" in ticket QA-77.
+    Give the PTE-## verdict, evidence, gaps, and reproduction notes.
+expect:
+  must_contain:
+  - PTE-
+  - SAFE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PTE-
+      - SAFE

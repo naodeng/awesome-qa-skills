@@ -3,7 +3,7 @@ name: ai-implementation-plan-review
 description: Use this skill when an AI or human implementation plan must be reviewed before execution for requirement coverage, dependencies, risks, rollback, verification, and scope; triggers include AI implementation plan review, implementation plan soundness review, AI 实施计划评审, and 实施计划评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -86,3 +86,8 @@ metadata:
 - Require stop conditions, a rollback or roll-forward option, and restore verification for every high-risk step.
 - Fix the plan version and evidence boundary so a third party can re-check it.
 - Record the plan review separately from post-execution outcome evaluation, change verification, and release approval.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-implementation-plan-review.md](prompts/ai-implementation-plan-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

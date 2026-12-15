@@ -3,7 +3,7 @@ name: ai-test-repair
 description: Use this skill when a triaged test failure needs a minimal, test-side repair proposal that preserves the original oracle; triggers include 测试修复, 断言修复建议, AI test repair, and test patch proposal.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -74,3 +74,8 @@ metadata:
 - 先写“不允许改什么”，再写最小改动。
 - 用 diff 草案和验证计划让评审者能判断风险。
 - 让 `test-repair-validation` 直接消费 `ATR-##` 做独立验证。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-test-repair.md](prompts/ai-test-repair.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

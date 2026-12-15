@@ -3,7 +3,7 @@ name: evaluation-replay-validation
 description: Use this skill when a recorded agent or evaluation run must be replayed to check replay determinism, recorded inputs and outputs, environment pinning, drift, and whether a success claim is supported; triggers include evaluation replay validation, replay determinism review, 评估回放验证, and 回放一致性核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Build a reviewable evidence pack from an event comparison table, input hashes, a pinning table, and a drift log.
 - For every tolerance, write the rule, rationale, impact, and approver.
 - Record replay validation, live re-execution, and production monitoring separately so none substitutes for another.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-replay-validation.md](prompts/evaluation-replay-validation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

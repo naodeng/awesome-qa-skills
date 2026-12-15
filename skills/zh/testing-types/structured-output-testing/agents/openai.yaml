@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "结构化输出测试"
   short_description: "区分 JSON 解析、Schema 与语义结果并追踪证据"
-  default_prompt: "Use the structured-output-testing skill to verify structured model output."
+  default_prompt: "请使用 structured-output-testing 技能处理当前任务：区分 JSON 解析、Schema 与语义结果并追踪证据。"
 policy:
   allow_implicit_invocation: true

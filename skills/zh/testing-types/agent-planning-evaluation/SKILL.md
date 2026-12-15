@@ -3,7 +3,7 @@ name: agent-planning-evaluation
 description: Use this skill when an agent's plan must be assessed for goal coverage, decomposition, dependencies, feasibility, risk controls, verification, and safe execution order; triggers include Agent 计划评估, 规划质量评审, agent planning evaluation, and plan quality review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -75,3 +75,8 @@ metadata:
 - 用“目标→步骤→验证→风险”矩阵驱动评审。
 - 对每个高风险步骤要求停止条件和回滚。
 - 让执行前评审与执行后结果评估分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/agent-planning-evaluation.md](prompts/agent-planning-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

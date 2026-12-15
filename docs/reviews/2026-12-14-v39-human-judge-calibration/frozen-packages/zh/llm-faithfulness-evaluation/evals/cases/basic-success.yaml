@@ -1,0 +1,23 @@
+id: basic-success
+title: "忠实性评估：摘要不添加不遗漏"
+description: 验证摘要仅由实际提供上下文蕴含且保留关键点时判 FAITHFUL。
+input:
+  prompt: |
+    请使用 llm-faithfulness-evaluation Skill 做评审，不检索、不改写：
+    - 任务：把实际提供的会议记录压缩成 2 句摘要。
+    - 实际上下文 ctx-meeting-v2（2026-11-18，范围：发布计划）：
+      "支付服务灰度从周三推迟到周五；原因是回滚演练未完成；负责人是支付组；不影响移动端发布。"
+    - 输出："支付服务灰度由周三推迟至周五，原因是回滚演练未完成，移动端发布不受影响。"
+    - 参考要求：上下文已实际提供且版本固定，摘要允许压缩，不允许新增因果或建议。
+    请给出 LFE-## 判定、输出单元与上下文片段的对齐、遗漏与捏造检查和缺口。
+expect:
+  must_contain:
+  - LFE-
+  - FAITHFUL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LFE-
+      - FAITHFUL

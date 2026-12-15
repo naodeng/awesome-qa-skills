@@ -3,7 +3,7 @@ name: evaluation-dataset-design
 description: Use this skill when you must design an evaluation dataset from a declared target population, task strata, and authorized sources into a sampling frame, quotas, dev/holdout split, and data card; triggers include evaluation dataset design, evaluation sampling frame design, 评估数据集设计, and 数据集采样设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - Freeze grouping keys and the split seed before splitting, then report a zero cross-set group count.
 - Use full inclusion or a minimum quota for rare high-risk scenarios, and state how oversampling is reported.
 - Record source authorization, masking rules, and data card version in the contract for replay and audit.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-dataset-design.md](prompts/evaluation-dataset-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

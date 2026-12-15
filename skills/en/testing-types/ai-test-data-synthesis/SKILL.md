@@ -3,7 +3,7 @@ name: ai-test-data-synthesis
 description: Use this skill when test data must be synthesized, or a masked real-data subset designed, and judged for representativeness, privacy, synthetic-versus-real fitness, edge-case coverage, leakage risk, reproducibility, and authorization; triggers include AI test data synthesis, synthetic test data design, test data masking, AI 测试数据合成, and 合成测试数据.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ State artifact_status separately; when this Skill only returns a plan and no dat
 - Fix forbidden fields and replacement rules before choosing a generation method.
 - Record seed, generator version, and validation script per dataset.
 - Label synthetic data, masked subsets, and real samples as separate evidence.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-test-data-synthesis.md](prompts/ai-test-data-synthesis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

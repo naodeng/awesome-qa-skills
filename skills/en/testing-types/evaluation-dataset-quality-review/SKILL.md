@@ -3,7 +3,7 @@ name: evaluation-dataset-quality-review
 description: Use this skill when an evaluation dataset must be reviewed before use for missing samples, duplicates, leakage, label quality, sensitivity, split contamination, distribution, and provenance, so that contaminated data is flagged and conflicting labels are quarantined; triggers include evaluation dataset quality review, dataset hygiene review, 评估数据集质量评审, and 数据集污染.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -88,3 +88,8 @@ metadata:
 - Fix the dataset version and hash before making any claim.
 - Give sample-level evidence and a minimum correction per issue rather than proposing a full rewrite.
 - Keep review, arbitration, cleaning, and release approval in separate roles and records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-dataset-quality-review.md](prompts/evaluation-dataset-quality-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

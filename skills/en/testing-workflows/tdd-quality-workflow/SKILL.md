@@ -3,7 +3,7 @@ name: tdd-quality-workflow
 description: Use this skill when guiding or reviewing test-driven development with evidence for Red, Green, Refactor and test effectiveness; triggers include TDD quality workflow, test-driven development and TDD 质量工作流.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

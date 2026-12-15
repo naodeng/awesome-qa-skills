@@ -3,7 +3,7 @@ name: skill-security-review
 description: Use this skill for static security review of Skill package instructions, tools, scripts, dependencies, data handling, and trust boundaries; triggers include Skill security review and Skill 安全审查.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

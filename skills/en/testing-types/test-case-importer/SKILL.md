@@ -3,7 +3,7 @@ name: test-case-importer
 description: Use this skill when you need to transform existing test cases from spreadsheets, documents, or tool exports into a target case schema; triggers include test case import, case migration, 用例导入, and 测试用例迁移.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

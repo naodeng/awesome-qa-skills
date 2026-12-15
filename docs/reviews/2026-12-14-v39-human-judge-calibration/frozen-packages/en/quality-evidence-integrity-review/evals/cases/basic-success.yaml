@@ -1,0 +1,22 @@
+id: basic-success
+title: "Evidence integrity review: traceable and untampered"
+description: Verifies INTACT when provenance, hashes, completeness, consistency, authorization, and retention all hold.
+input:
+  prompt: |
+    Use the quality-evidence-integrity-review skill for a read-only review; do not modify evidence.
+    - The release evidence bundle includes pipeline records, test reports, raw logs, coverage, approvals, and archive records.
+    - Every artifact has a pipeline ID, commit, generator, timestamp, and hash.
+    - Report numbers match the raw logs and defect records; approvers have signing rights and duties are separated.
+    - Retention is three years, the archive is complete, and access is controlled.
+    Give the QEI-## verdict, evidence anchors, and gaps.
+expect:
+  must_contain:
+  - QEI-
+  - INTACT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - QEI-
+      - INTACT

@@ -3,7 +3,7 @@ name: agent-tool-selection-evaluation
 description: Use this skill when an agent run must be judged on whether it chose appropriate tools for the task, covering capability fit, least privilege, available alternatives, unnecessary calls, and cost or risk, with trace evidence; triggers include agent tool selection evaluation, tool choice review, Agent 工具选择评估, and 工具选择评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Keep a need → candidate → choice → evidence → verdict table.
 - Give a narrower alternative and a minimum correction for each high-risk or over-privileged choice.
 - Keep facts, inferences, verdicts, and Human decisions separate.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-tool-selection-evaluation.md](prompts/agent-tool-selection-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

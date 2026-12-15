@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "多模态 AI 评估"
   short_description: "评估图像、音频、视频与文本任务的模态覆盖、grounding、安全与人评"
-  default_prompt: "Use the multimodal-ai-evaluation skill to evaluate modality coverage, grounding, safety, and human review."
+  default_prompt: "请使用 multimodal-ai-evaluation 技能处理当前任务：评估图像、音频、视频与文本任务的模态覆盖、grounding、安全与人评。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: llm-output-stability-evaluation
 description: Use this skill when repeated LLM runs on a fixed task and model configuration must be compared for semantic equivalence, structural consistency, key-fact drift, variance, and flaky outputs, with recorded repeats, seeds, and temperature; triggers include LLM output stability evaluation, output stability review, repeat-run consistency, LLM 输出稳定性评估, and 重复运行一致性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -95,3 +95,8 @@ metadata:
 - Keep evidence in a run → configuration fingerprint → key facts → structure → difference class table.
 - Set hard gates for key facts and structure, and use a semantic rubric for wording.
 - Record the stability verdict, the flaky-output list, and the Human release decision separately.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-output-stability-evaluation.md](prompts/llm-output-stability-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

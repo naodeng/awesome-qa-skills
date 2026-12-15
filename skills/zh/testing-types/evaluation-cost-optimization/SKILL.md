@@ -3,7 +3,7 @@ name: evaluation-cost-optimization
 description: Use this skill when an evaluation cost plan must be assessed for baseline cost, budget, risk-tiered sampling, caching, judge cost, coverage tradeoffs, and miss risk; triggers include 评估成本优化, 评测降本评审, evaluation cost optimization, and eval budget review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -81,3 +81,8 @@ metadata:
 - 先建基线成本与覆盖表，再做分层抽样、缓存和级联 Judge 的成本-风险对照。
 - 为高风险层设定全量或漏判上界，并保留 Human 例外。
 - 结论写成“相对基线节省 X，覆盖变化 Y，漏判风险上界 Z”，并附停止条件。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-cost-optimization.md](prompts/evaluation-cost-optimization.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

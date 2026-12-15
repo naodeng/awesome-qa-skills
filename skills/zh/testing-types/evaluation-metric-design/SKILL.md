@@ -3,7 +3,7 @@ name: evaluation-metric-design
 description: Use this skill when an evaluation goal must become a defensible metric with explicit numerator, denominator, direction, aggregation, missing-sample handling, and applicability, so that coverage and success are not conflated and invalid metrics are rejected; triggers include 评估指标设计, 指标分子分母, 评估集未执行样本, evaluation metric design, and metric definition review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -86,3 +86,8 @@ metadata:
 - 给出至少包含一个未执行样本的分子/分母算例。
 - 先报覆盖率、成功率和分层结果，再给头条数字。
 - 让指标设计、执行证据和发布决策分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-metric-design.md](prompts/evaluation-metric-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

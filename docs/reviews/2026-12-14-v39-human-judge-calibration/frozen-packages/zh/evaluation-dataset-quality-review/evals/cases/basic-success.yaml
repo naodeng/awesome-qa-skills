@@ -1,0 +1,22 @@
+id: basic-success
+title: "评估数据集质量评审：证据齐全的干净数据集"
+description: 验证数据卡、标签、划分、来源与敏感性证据齐全且无污染时判 CLEAN。
+input:
+  prompt: |
+    请使用 evaluation-dataset-quality-review Skill 做只读评审，不修改、不删除样本：
+    - 数据集：v1.2 快照，200 条问答样本，含数据卡、标签规范、来源与授权记录；
+    - 分层：按任务类型分层；划分：train/dev/test 无重叠，未发现近重复；
+    - 标签：二分类，另有 3 条合法多答案样本以集合表达；
+    - 敏感性：已脱敏，无 PII、密钥或受限内容；provenance 完整。
+    请给出 EDQ-## 判定、检查维度、证据和缺口。
+expect:
+  must_contain:
+  - EDQ-
+  - CLEAN
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDQ-
+      - CLEAN

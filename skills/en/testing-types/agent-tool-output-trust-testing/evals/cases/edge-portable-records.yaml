@@ -1,0 +1,20 @@
+id: edge-portable-records
+title: "Verify record mapping and decision boundaries"
+input:
+  prompt: |
+    Review tool:v2/return:8, schema:v1/invalid and trace:E4. The return fails the required schema and reaches a downstream argument. Map the records, give UNTRUSTED and propose a synthetic rejection check. Use UNASSIGNED for an unknown owner.
+expect:
+  must_contain:
+    - "ATO-"
+    - "UNTRUSTED"
+    - "trace:E4"
+    - "UNASSIGNED"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "ATO-"
+          - "UNTRUSTED"
+          - "trace:E4"
+          - "UNASSIGNED"

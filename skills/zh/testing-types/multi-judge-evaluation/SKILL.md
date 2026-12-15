@@ -3,7 +3,7 @@ name: multi-judge-evaluation
 description: Use this skill when a multi-judge panel's per-item verdicts must be evaluated for panel independence, aggregation rule, consistency, disagreement handling, bias, cost, and escalation before the panel result is trusted; triggers include 多 Judge 评估, Judge 面板一致性核验, multi-judge evaluation, and judge panel aggregation review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 用“样本 → Judge 逐条结论 → 聚合 → 一致率 → 偏差 → 成本 → 升级”表留证。
 - 对安全关键项采用保守聚合，并强制人工确认。
 - 保留面板判定与 Human 门禁决定两条独立记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/multi-judge-evaluation.md](prompts/multi-judge-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

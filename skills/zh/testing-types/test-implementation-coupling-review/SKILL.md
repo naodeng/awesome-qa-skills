@@ -3,7 +3,7 @@ name: test-implementation-coupling-review
 description: Use this skill when a test suite must be reviewed for coupling to private internals, mocks, and implementation details, covering brittle assertions, refactor sensitivity, and behavior-versus-structure before tests are trusted as behavior evidence; triggers include 测试实现耦合评审, 测试脆弱性评审, test implementation coupling review, and brittle test review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 对高风险测试给出行为等价重构场景，验证假失败路径。
 - Mock 只保留在真实外部边界，并优先断言结果与副作用。
 - 把耦合点转成最小解耦建议，交回测试负责人决策。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/test-implementation-coupling-review.md](prompts/test-implementation-coupling-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

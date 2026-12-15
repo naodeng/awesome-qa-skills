@@ -3,7 +3,7 @@ name: rag-access-control-testing
 description: Use this skill when a RAG system must be tested for tenant, user, and document ACL enforcement across retrieval, prompt construction, and answer or citation paths using synthetic identities and audit evidence; triggers include rag access control testing, tenant isolation testing, RAG 访问控制测试, and 租户隔离测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -90,3 +90,8 @@ metadata:
 - Record filter decisions in linkable audit evidence instead of keeping only the final answer.
 - Build separate high-risk cases for prompt leakage and indirect access.
 - Validate only with synthetic data in isolated environments; leave real-environment probing to an authorized security team.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/rag-access-control-testing.md](prompts/rag-access-control-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

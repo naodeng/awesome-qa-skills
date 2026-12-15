@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: cross-provider-evaluation
+interface:
+  display_name: "跨 Provider 评估"
+  short_description: "评估跨服务商比较的冻结条件、归属边界、成本延迟、公平性与缺失单元"
+  default_prompt: "Use the cross-provider-evaluation skill to assess whether a cross-provider comparison is matched, attributable, and comparable."
+policy:
+  allow_implicit_invocation: true

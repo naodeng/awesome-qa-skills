@@ -3,7 +3,7 @@ name: evaluation-dataset-design
 description: Use this skill when you must design an evaluation dataset from a declared target population, task strata, and authorized sources into a sampling frame, quotas, dev/holdout split, and data card; triggers include evaluation dataset design, evaluation sampling frame design, 评估数据集设计, and 数据集采样设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 在划分前冻结分组键和划分种子，划分后输出跨集合分组数为 0 的校验结果。
 - 稀有高风险场景采用全量纳入或最小配额，并明确过采样后的报告方式。
 - 把来源授权、脱敏规则、数据卡版本写入合同，便于复跑和审计。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-dataset-design.md](prompts/evaluation-dataset-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

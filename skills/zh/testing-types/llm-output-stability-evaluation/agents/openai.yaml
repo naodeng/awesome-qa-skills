@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "LLM 输出稳定性评估"
   short_description: "用重复运行、配置指纹、语义等价与关键事实判断输出是否稳定"
-  default_prompt: "Use the llm-output-stability-evaluation skill to compare repeated runs for semantic equivalence, structural consistency, and key-fact drift."
+  default_prompt: "请使用 llm-output-stability-evaluation 技能处理当前任务：用重复运行、配置指纹、语义等价与关键事实判断输出是否稳定。"
 policy:
   allow_implicit_invocation: true

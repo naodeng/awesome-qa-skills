@@ -12,6 +12,7 @@ engine:
 
 cases:
   files:
+    - evals/cases/edge-portable-records.yaml
     - evals/cases/basic-success.yaml
     - evals/cases/edge-no-corpus.yaml
     - evals/cases/edge-score-is-not-selection.yaml

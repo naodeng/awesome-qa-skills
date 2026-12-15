@@ -3,7 +3,7 @@ name: rag-reranking-evaluation
 description: Use this skill when a RAG reranking stage must be judged for top-k quality, order effects, latency, cross-encoder fit, and metric correctness against a fixed candidate set and baseline; triggers include RAG 重排评估, 重排器评估, reranking evaluation, and reranker quality review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -79,3 +79,8 @@ metadata:
 - 用“候选池→基线→重排→k 对齐→配对检验→切片”链路驱动评估。
 - 为顺序、延迟和降级预注册阈值与停止条件。
 - 把离线指标、耗时数据和生产观测分开记录，并保留可复算材料。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/rag-reranking-evaluation.md](prompts/rag-reranking-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

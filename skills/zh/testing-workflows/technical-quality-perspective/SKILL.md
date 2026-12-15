@@ -3,7 +3,7 @@ name: technical-quality-perspective
 description: Use this skill when technical quality perspective is needed for requirements, strategy, code, test cases, or reports; triggers include 技术质量视角、技术评审、架构评审 and code review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -61,3 +61,8 @@ metadata:
 ## 静态发现定位与交接
 
 已提供代码或可编号文字使用 `file:line@version` 并引用原始证据。只有设计材料时使用文档/章节/版本，不编造代码文件或行号。向 code-review 或专项设计审查按 Skill 名交接同一发现 ID/证据，便于继续核实，避免重复宣称运行缺陷。
+
+## 按需加载与环境适配
+
+- 每次执行时先根据任务选择并阅读对应主流程（`prompts/code-review.md`, `prompts/requirements-analysis.md`, `prompts/test-case-review.md`, `prompts/test-case-writing.md`, `prompts/test-report-review.md`, `prompts/test-reporting.md`, `prompts/test-strategy-review.md`, `prompts/test-strategy.md`）；遵循该流程的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

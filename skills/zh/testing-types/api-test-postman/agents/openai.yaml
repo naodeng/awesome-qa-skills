@@ -5,6 +5,6 @@ metadata:
 interface:
   display_name: "Postman API 测试"
   short_description: "设计 Postman 集合、环境、脚本和可用 Newman 执行的 API 回归方案。"
-  default_prompt: "Use api-test-postman to complete the task with local prompts, references, and examples in this skill folder."
+  default_prompt: "请使用 api-test-postman 技能处理当前任务：设计 Postman 集合、环境、脚本和可用 Newman 执行的 API 回归方案；必要时按需使用本技能包内的提示词、参考资料和示例。"
 policy:
   allow_implicit_invocation: true

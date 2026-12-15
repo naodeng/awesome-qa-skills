@@ -3,7 +3,7 @@ name: ai-bugfix-verification
 description: Use this skill when an AI or human-AI defect fix must be verified end to end, covering pre-fix failing reproduction, post-fix pass evidence, neighboring regression tests, root-cause alignment, fix scope, and masking checks; triggers include AI 缺陷修复验证, 缺陷修复核验, AI bugfix verification, and bugfix verification review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -91,3 +91,8 @@ metadata:
 - 固定复现脚本与执行环境，保留命令、退出码和日志。
 - 对根因解释与 diff 做逐项对照，并记录残余风险。
 - 把缺陷修复验证与测试修复审查、根因分析、回归选择和发布审批分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-bugfix-verification.md](prompts/ai-bugfix-verification.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

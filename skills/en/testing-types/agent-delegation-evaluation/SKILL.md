@@ -3,7 +3,7 @@ name: agent-delegation-evaluation
 description: Use this skill when a delegation from one agent to a subagent or downstream agent must be assessed for task fit, authority, context, accountability, subagent contract, and result acceptance; triggers include agent delegation evaluation, delegation quality review, Agent 委派评估, and 子任务委派评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -77,3 +77,8 @@ metadata:
 - Drive the evaluation with a task → receiver → authority → contract → result matrix.
 - Fix rollback, stop conditions, and a Human gate for every high-risk delegation.
 - Record delegation evaluation separately from post-execution result acceptance.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-delegation-evaluation.md](prompts/agent-delegation-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

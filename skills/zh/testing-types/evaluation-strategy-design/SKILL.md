@@ -3,7 +3,7 @@ name: evaluation-strategy-design
 description: Use this skill when you must design a risk-proportionate evaluation strategy that selects deterministic assertions, model evaluation, and human review under a fixed budget and baseline; triggers include evaluation strategy design, risk-based evaluation layering, 评估策略设计, and 分层评估设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -83,3 +83,8 @@ metadata:
 - 高风险动作使用确定性断言加双人或可复核证据；主观评分只做补充。
 - 低风险摘要采用分层抽样人工复核，记录抽样框、复核比例和分歧仲裁。
 - 把策略版本、输入版本和基线版本写入合同，便于复跑和审计。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-strategy-design.md](prompts/evaluation-strategy-design.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

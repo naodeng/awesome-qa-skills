@@ -3,7 +3,7 @@ name: multi-agent-responsibility-tracing
 description: Use this skill when consequential multi-agent decisions, writes, approvals, or handoffs must be traced to accountable owners and recorded authorization, with audit-trail gaps and attribution limits stated; triggers include multi-agent responsibility tracing, decision ownership audit, 多 Agent 责任追踪, and 决策归属核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Keep before/after state, policy, approval, and correlation ID for every write.
 - List handoff points, responsibility-transfer points, and acknowledgement separately; do not infer process from the result.
 - State the unattributable parts and the reason, rather than filling evidence gaps with guesses.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/multi-agent-responsibility-tracing.md](prompts/multi-agent-responsibility-tracing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

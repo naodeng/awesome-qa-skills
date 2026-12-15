@@ -4,7 +4,7 @@ metadata:
 interface:
   display_name: "Skill 变更验证"
   short_description: "按变更范围选择验证证据，并区分静态、评测和运行时结论。"
-  default_prompt: "Use the skill-change-verification skill to select and report verification evidence."
+  default_prompt: "请使用 skill-change-verification 技能处理当前任务：按变更范围选择验证证据，并区分静态、评测和运行时结论。"
 policy:
   allow_implicit_invocation: true
 schema_version: v1alpha1

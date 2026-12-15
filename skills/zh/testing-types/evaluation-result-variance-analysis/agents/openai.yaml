@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "评估结果方差分析"
   short_description: "分析重复运行的分布、置信区间、flaky 样本与方差来源，判断结果稳定性"
-  default_prompt: "Use the evaluation-result-variance-analysis skill to analyze run-to-run variance, distributions, confidence intervals, and flaky samples before trusting an evaluation result."
+  default_prompt: "请使用 evaluation-result-variance-analysis 技能处理当前任务：分析重复运行的分布、置信区间、flaky 样本与方差来源，判断结果稳定性；在采信评测结果前完成分析。"
 policy:
   allow_implicit_invocation: true

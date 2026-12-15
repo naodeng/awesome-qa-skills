@@ -3,7 +3,7 @@ name: evaluation-statistical-analysis
 description: Use this skill when evaluation results must be analyzed statistically before a quality claim or release decision, covering confidence intervals, significance tests, multiple comparisons, effect size, assumption checks, and pre-specified decision thresholds; triggers include 评估统计分析, 评测结果统计, evaluation statistical analysis, and eval significance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -88,3 +88,8 @@ metadata:
 - 保存数据快照、分析脚本、随机种子和运行身份，保证第三方可复算。
 - 把确认性结果和探索性结果分开标注，避免把探索性发现包装成发布证据。
 - 对 `PARTIAL` 和 `INVALID` 给出最小修正建议，而不是只给结论。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-statistical-analysis.md](prompts/evaluation-statistical-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

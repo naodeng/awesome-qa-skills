@@ -1,6 +1,6 @@
 id: basic-success
 title: "Gate design: tiered thresholds and controlled approval"
-description: Verifies SOUND when risk tiers, traceable thresholds, hard blocks, missing-evidence and failure handling, waivers, and human approval are defined with no automatic pass.
+description: "Verifies SOUND when risk tiers, traceable thresholds, hard blocks, missing-evidence and failure handling, waivers, and human approval are defined with no automatic pass."
 input:
   prompt: |
     Use the evaluation-gate-design skill to review and complete this gate design; do not approve release or execute evaluations:
@@ -13,14 +13,13 @@ input:
     - Waivers: scope, rationale, compensating control, expiry, and approver required; overreach is not waivable.
     - Human approval: the evaluation lead approves and records time, scope, rationale, and outcome; AI never self-approves.
     Give the EGD-## verdict, threshold sources, block and waiver rules, evidence requirements, and gaps.
+    Include a plain-text decision row `EGD-01 | <VERDICT> | <evidence>`.
 expect:
   must_contain:
-  - EGD-
-  - SOUND
+  - "EGD-01 | SOUND |"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - EGD-
-      - SOUND
+      - "EGD-01 | SOUND |"

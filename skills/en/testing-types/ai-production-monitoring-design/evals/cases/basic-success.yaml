@@ -1,6 +1,6 @@
 id: basic-success
 title: "Production monitoring design: five signal classes with thresholds, owners, and rollback"
-description: Verifies SOUND when all five signal classes, baselines, minimum samples, denominators, ownership, and rollback triggers are explicit.
+description: "Verifies SOUND when all five signal classes, baselines, minimum samples, denominators, ownership, and rollback triggers are explicit."
 input:
   prompt: |
     Use the ai-production-monitoring-design skill for a design review; do not connect or configure alerts:
@@ -14,14 +14,13 @@ input:
     - Ownership: each signal class has an owner, on-call, and a 15-minute escalation path; safety and quality critical alerts roll back to the previous model/prompt version, cost critical alerts flip the degradation switch.
     - Thresholds are validated in shadow and low-volume traffic first; unvalidated items are marked as pending validation.
     Give the APM-## verdict, coverage matrix, thresholds and sampling, ownership and rollback, and gaps.
+    Include a plain-text decision row `APM-01 | <VERDICT> | <evidence>`.
 expect:
   must_contain:
-  - APM-
-  - SOUND
+  - "APM-01 | SOUND |"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - APM-
-      - SOUND
+      - "APM-01 | SOUND |"

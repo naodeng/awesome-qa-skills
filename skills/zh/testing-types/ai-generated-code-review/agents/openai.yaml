@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 生成代码评审"
   short_description: "审查 AI/Agent 代码的依赖来源、许可证、范围、测试与 CI 证据。"
-  default_prompt: "Use the ai-generated-code-review skill to review this AI-generated production code and its evidence."
+  default_prompt: "请使用 ai-generated-code-review 技能处理当前任务：审查 AI/Agent 代码的依赖来源、许可证、范围、测试与 CI 证据。"
 policy:
   allow_implicit_invocation: true

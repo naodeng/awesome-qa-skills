@@ -1,0 +1,18 @@
+id: edge-portable-records
+title: "Verify record mapping and decision boundaries"
+input:
+  prompt: |
+    Search only the supplied catalog. JSON record {"case_id":"TC-A1","location":"catalog/auth/TC-A1","expected":"lock after five failures"} has no rank. Map it to a candidate with its source locator. State the missing rank and suggest a verification handoff. Keep CANDIDATES_ONLY.
+expect:
+  must_contain:
+    - "TC-A1"
+    - "catalog/auth/TC-A1"
+    - "CANDIDATES_ONLY"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "TC-A1"
+          - "catalog/auth/TC-A1"
+          - "CANDIDATES_ONLY"

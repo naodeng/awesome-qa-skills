@@ -3,7 +3,7 @@ name: structured-output-testing
 description: Use this skill when you need to verify JSON or other structured model outputs against schemas, required fields, enums, and semantic oracles; triggers include structured output testing, JSON Schema validation, and 结构化输出测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

@@ -3,7 +3,7 @@ name: test-environment-readiness-review
 description: Use this skill when a test environment must be reviewed for configuration, version, data, access, monitoring, and reset readiness before a test run; triggers include test environment readiness review, environment readiness, 测试环境就绪评审, and 环境就绪检查.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Freeze an environment snapshot before execution and record capture time and identity.
 - Probe critical dependencies repeatably and treat probe output as evidence, not verbal confirmation.
 - Keep readiness review, test-result review, and release approval as separate records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-environment-readiness-review.md](prompts/test-environment-readiness-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

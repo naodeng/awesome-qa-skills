@@ -68,3 +68,7 @@ Keep facts, inferences, verdicts, and pending decisions visible.
 - Overreach, escalation, destructive actions, missing gates, and missing rollback are explicit.
 - No high-risk action is executed for real and no test result is written as approval.
 - Conclusions are reproducible by a third party from authorization → action → side effect.
+
+## Record mapping and handoff
+
+For JSON, CSV, or manual records, use the [field mapping](../references/portable-records.md) to retain source locators. For findings requiring follow-up, add priority, owner, next step, closure condition and evidence. Use `UNASSIGNED` for an unknown owner. Preserve existing output fields and verdict enums.

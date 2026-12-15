@@ -3,7 +3,7 @@ name: data-reconciliation-testing
 description: Use this skill when source and target data must be reconciled and tested for count, sum, key, duplicate, tolerance, timing, and evidence consistency, including migration, dual-write, CDC, sync, reporting, billing, and cutover checks; triggers include data reconciliation testing, source-target reconciliation, data consistency check, 数据对账测试, and 数据一致性核对.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - Stratify differences by amount or risk and provide top-N samples with impact scope.
 - Fix snapshots and cutoff, and record reconciliation SQL, run ID, and reviewers.
 - Record reconciliation verdicts separately from data repair, cutover, and close approval.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/data-reconciliation-testing.md](prompts/data-reconciliation-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

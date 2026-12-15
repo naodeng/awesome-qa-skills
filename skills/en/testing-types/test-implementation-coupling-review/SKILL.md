@@ -3,7 +3,7 @@ name: test-implementation-coupling-review
 description: Use this skill when a test suite must be reviewed for coupling to private internals, mocks, and implementation details, covering brittle assertions, refactor sensitivity, and behavior-versus-structure before tests are trusted as behavior evidence; triggers include test implementation coupling review, brittle test review, 测试实现耦合评审, and 测试脆弱性评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -85,3 +85,8 @@ metadata:
 - For high-risk tests, name a behavior-equivalent refactor scenario and check the false-failure path.
 - Keep mocks only at real external boundaries and assert results and side effects first.
 - Turn coupling points into minimum decoupling advice and route the decision to the test owner.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-implementation-coupling-review.md](prompts/test-implementation-coupling-review.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

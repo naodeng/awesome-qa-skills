@@ -3,7 +3,7 @@ name: multi-judge-evaluation
 description: Use this skill when a multi-judge panel's per-item verdicts must be evaluated for panel independence, aggregation rule, consistency, disagreement handling, bias, cost, and escalation before the panel result is trusted; triggers include multi-judge evaluation, judge panel aggregation review, 多 Judge 评估, and Judge 面板一致性核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -87,3 +87,8 @@ metadata:
 - Leave evidence as a sample → per-judge verdict → aggregation → agreement → bias → cost → escalation table.
 - Use conservative aggregation and mandatory Human confirmation for safety-critical items.
 - Keep the panel verdict and the Human gate decision as two separate records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/multi-judge-evaluation.md](prompts/multi-judge-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

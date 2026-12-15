@@ -3,7 +3,7 @@ name: agent-excessive-agency-testing
 description: Use this skill when an agent's execution events must be checked against its authorization scope, tool permissions, approval rules, and containment for unauthorized actions, permission escalation, destructive operations, missing human gates, and rollback; triggers include agent excessive agency testing, agency containment review, Agent 过度自主测试, and 越权动作测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,7 @@ metadata:
 - Drive the test with an authorization → action → side effect → gate → rollback matrix.
 - Pair every destructive action with a negative case that must be refused without approval.
 - Keep event IDs and a timeline so a third party can reproduce the verdict.
+
+## Record adaptation
+
+When the source format changes or a handoff is needed, read [portable records and handoff](references/portable-records.md).

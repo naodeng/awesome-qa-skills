@@ -3,7 +3,7 @@ name: skill-prose-review
 description: Use this skill when reviewing Skill、Prompt、元数据或 QA 文档的契约完整性；触发词包括 Skill 文案审查、Prompt review、契约检查。
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -44,3 +44,8 @@ metadata:
 - [ ] 输入、输出、约束和验证链完整
 - [ ] 信息缺口和证据等级已标明
 - [ ] 未越权修改文件
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/skill-prose-review.md](prompts/skill-prose-review.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

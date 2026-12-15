@@ -3,7 +3,7 @@ name: llm-long-context-evaluation
 description: Use this skill when an LLM must be evaluated across context-length tiers and evidence positions to tell a nominal window from an effective one, including needle recall, lost-in-the-middle, truncation, and citation evidence; triggers include long-context evaluation, lost-in-the-middle, effective context window, LLM 长上下文评估, and 有效上下文窗口.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -88,3 +88,8 @@ metadata:
 - Record each evidence token offset and whether it fully entered the context.
 - Keep a separate record of the nominal-window versus effective-window difference.
 - Deliver retrieval, answer, and citation conclusions separately so the failing stage is locatable.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-long-context-evaluation.md](prompts/llm-long-context-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

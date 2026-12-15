@@ -3,7 +3,7 @@ name: agent-trajectory-evaluation
 description: Use this skill when an agent trajectory must be assessed for completeness, ordering, attribution, tool-call evidence, and sufficiency before it supports a task or quality claim; triggers include agent trajectory evaluation, trajectory evidence review, Agent 轨迹评估, and 轨迹证据评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -74,3 +74,8 @@ metadata:
 - Drive the review with step/tool/observation/authorization columns.
 - Bind every conclusion to a step ID and source.
 - Keep task-outcome evaluation and trajectory evaluation independent, then report them side by side.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-trajectory-evaluation.md](prompts/agent-trajectory-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

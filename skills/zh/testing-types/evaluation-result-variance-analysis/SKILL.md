@@ -3,7 +3,7 @@ name: evaluation-result-variance-analysis
 description: Use this skill when repeated evaluation runs must be analyzed for run-to-run variance, within-task and between-task variance decomposition, distributions, confidence intervals, flaky samples, and decision-threshold robustness; triggers include 评估结果方差分析, 重复运行波动分析, evaluation result variance analysis, and run variance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -81,3 +81,8 @@ metadata:
 - 按“运行集合→任务分组→重复次数→分布/区间→flaky→方差来源→阈值”链路评审。
 - 用任务级配对 bootstrap 估计区间，并报告重采样单位与随机种子。
 - 预先登记决策阈值，并把跨阈值概率作为门禁输入。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/evaluation-result-variance-analysis.md](prompts/evaluation-result-variance-analysis.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: rag-embedding-quality-evaluation
 description: Use this skill when a RAG embedding model or vector index must be evaluated for semantic retrieval quality, domain fit, multilingual behavior, dimension and version compatibility, and evaluation-set validity; triggers include RAG 嵌入质量评估, 嵌入质量评审, embedding quality evaluation, and embedding model selection review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -80,3 +80,8 @@ metadata:
 - 用“模型身份 → 评测集有效性 → 分段指标 → 索引一致性 → 升级回归”矩阵驱动评估。
 - 固定查询集、标注版本、归一化和度量，并记录 baseline 与置信区间。
 - 对硬负例、跨语言和领域术语单独抽样，不以单一总分下结论。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/rag-embedding-quality-evaluation.md](prompts/rag-embedding-quality-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: business-state-consistency-testing
 description: Use this skill when business state machines, invariants, state snapshots, concurrent transitions, and reconciliation must be analyzed or tested, including detection of balance-versus-ledger inconsistency and false-positive control; triggers include 业务状态一致性测试, 业务不变量验证, business state consistency testing, and business invariant testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -84,3 +84,8 @@ metadata:
 - 为每个状态定义进入条件和退出条件，并单独验证非法迁移。
 - 用版本号、幂等键和时间线还原并发事件顺序。
 - 用对照样本和差异样本一起证明“检出”与“不误报”。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/business-state-consistency-testing.md](prompts/business-state-consistency-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

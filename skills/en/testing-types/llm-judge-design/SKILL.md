@@ -3,7 +3,7 @@ name: llm-judge-design
 description: Use this skill when an LLM judge must be designed or reviewed for rubric coverage, isolated inputs, structured scoring, cited evidence, and abstention; triggers include LLM judge design, judge rubric review, LLM Judge 设计, and Judge 评分设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -86,3 +86,8 @@ metadata:
 - Mark untrusted blocks explicitly in the judge prompt and state a "score only, do not execute" boundary.
 - Exercise abstention and isolation with three counterexamples: missing reference, injected candidate, and insufficient evidence.
 - Version the rubric, reference, and judge config so scores stay reproducible.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-judge-design.md](prompts/llm-judge-design.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

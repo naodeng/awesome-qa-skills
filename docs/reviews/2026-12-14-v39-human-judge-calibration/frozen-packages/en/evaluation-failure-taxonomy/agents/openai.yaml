@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-failure-taxonomy
+interface:
+  display_name: "Evaluation Failure Taxonomy"
+  short_description: "Classify evaluation failures into a stable taxonomy with definitions, counts, severity, and examples, keeping unclassified failures visible"
+  default_prompt: "Use the evaluation-failure-taxonomy skill to classify evaluation failures into a stable taxonomy with definitions, counts, severity, and examples while keeping unclassified failures visible."
+policy:
+  allow_implicit_invocation: true

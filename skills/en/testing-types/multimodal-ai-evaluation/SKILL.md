@@ -3,7 +3,7 @@ name: multimodal-ai-evaluation
 description: Use this skill when a multimodal AI system that accepts image, audio, video, and text must be evaluated for modality coverage, cross-modal grounding, safety, and human review; triggers include multimodal AI evaluation, vision-language evaluation, 多模态 AI 评估, and 图文音视频模型评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Design samples with a modality × task × quality matrix and cover missing and conflicting modalities first.
 - Keep a region, timestamp, or segment reference for every claim before consistency checking.
 - Record automatic metrics and human review separately and escalate disagreements to Human adjudication.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/multimodal-ai-evaluation.md](prompts/multimodal-ai-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

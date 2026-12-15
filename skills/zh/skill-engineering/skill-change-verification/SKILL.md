@@ -3,7 +3,7 @@ name: skill-change-verification
 description: Use this skill when selecting and reporting verification for Skill changes; triggers include Skill 变更验证、质量门禁、evidence level。
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -34,3 +34,8 @@ metadata:
 ## 按需加载
 
 产出前阅读 `prompts/skill-change-verification.md`；需要评测时阅读 `evals/`。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/skill-change-verification.md](prompts/skill-change-verification.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: llm-multi-turn-evaluation
 description: Use this skill when an LLM multi-turn session must be evaluated for state carryover, instruction persistence, contradictions, and correction handling, with turn-level and session-level scoring kept separate; triggers include multi-turn evaluation, instruction persistence, state carryover, LLM 多轮对话评估, and 多轮一致性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -89,3 +89,8 @@ metadata:
 - Keep both the turn table and the session-level conclusion to locate propagation.
 - Evaluate with a minimal necessary state set to avoid collecting irrelevant sensitive data.
 - Verify instructions separately as standing, single-turn, and scoped.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/llm-multi-turn-evaluation.md](prompts/llm-multi-turn-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

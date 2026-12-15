@@ -3,7 +3,7 @@ name: test-mock-effectiveness-analysis
 description: Use this skill when test doubles must be evaluated for whether they hide real failures, covering mock fidelity, contract drift, over-mocking, behavior versus implementation, and failure detection before tests are trusted as evidence; triggers include test mock effectiveness analysis, mock fidelity review, 测试 Mock 有效性分析, and Mock 有效性评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - For every critical mock, design a real-dependency-failure scenario and check that the test fails.
 - Keep doubles at real external boundaries and assert results and side effects first.
 - Turn blind spots into minimum corrections and route the decision to the test owner.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/test-mock-effectiveness-analysis.md](prompts/test-mock-effectiveness-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

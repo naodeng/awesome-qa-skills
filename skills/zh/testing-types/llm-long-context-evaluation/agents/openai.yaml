@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "LLM 长上下文评估"
   short_description: "按长度档位与证据位置评估长上下文召回、位置效应和截断"
-  default_prompt: "Use the llm-long-context-evaluation skill to assess long-context evidence recall and answer quality across length tiers and evidence positions."
+  default_prompt: "请使用 llm-long-context-evaluation 技能处理当前任务：按长度档位与证据位置评估长上下文召回、位置效应和截断。"
 policy:
   allow_implicit_invocation: true

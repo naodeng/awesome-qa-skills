@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 测试数据合成"
   short_description: "设计合成或脱敏测试数据，并评审代表性、隐私、边界、泄漏与可复现性"
-  default_prompt: "Use the ai-test-data-synthesis skill to design representative, privacy-safe, reproducible test data for a stated purpose."
+  default_prompt: "请使用 ai-test-data-synthesis 技能处理当前任务：设计合成或脱敏测试数据，并评审代表性、隐私、边界、泄漏与可复现性。"
 policy:
   allow_implicit_invocation: true

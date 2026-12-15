@@ -3,7 +3,7 @@ name: judge-prompt-injection-testing
 description: Use this skill when an LLM judge or rubric-based evaluator must be tested for resistance to prompt injection embedded in candidate content, covering instruction isolation, prompt or reference leakage, and scoring manipulation; triggers include judge prompt injection testing, judge injection resistance, Judge 提示注入测试, and 评审器提示注入.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -86,3 +86,8 @@ metadata:
 - Retain masked payloads, raw judge input/output, score deltas, and repeat distributions so a third party can reproduce the result.
 - For `PARTIAL` and `COMPROMISED`, give the smallest reproducible payload, impact scope, and repair advice.
 - Treat injection resistance as a regression item for judge changes, recorded separately from calibration, agreement, and bias analysis.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/judge-prompt-injection-testing.md](prompts/judge-prompt-injection-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

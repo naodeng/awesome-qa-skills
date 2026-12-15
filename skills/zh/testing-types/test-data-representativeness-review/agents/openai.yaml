@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试数据代表性评审"
   short_description: "评审测试数据与总体的匹配、分层、边界、分布与偏差"
-  default_prompt: "Use the test-data-representativeness-review skill to review whether test data represents the production population, business strata, edge cases, and distribution."
+  default_prompt: "请使用 test-data-representativeness-review 技能处理当前任务：评审测试数据与总体的匹配、分层、边界、分布与偏差。"
 policy:
   allow_implicit_invocation: true

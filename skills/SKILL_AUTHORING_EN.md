@@ -43,6 +43,11 @@ metadata:
 - Write for user intent rather than internal implementation.
 - Test neighboring negative intents so descriptions do not over-trigger.
 
+### `agents/openai.yaml`
+
+- `interface.default_prompt` follows the package language: English for `skills/en/` and Simplified Chinese for `skills/zh/`. Preserve the English canonical Skill name and necessary technical tokens.
+- Keep EN/ZH default prompts aligned in task goal, scope, and key constraints. Localize against the paired Skill's capability description; do not mechanically replace the opening phrase or copy the English short description.
+
 Recommended body:
 
 1. When to use

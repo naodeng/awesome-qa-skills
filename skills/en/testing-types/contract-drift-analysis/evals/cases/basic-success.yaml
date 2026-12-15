@@ -1,6 +1,6 @@
 id: basic-success
 title: "Contract drift analysis: breaking change identified"
-description: Verifies DRIFTED when a removed required field is identified as breaking, an added optional field is not false-flagged, and versions, consumer dependencies, and detection evidence are recorded.
+description: "Verifies DRIFTED when a removed required field is identified as breaking, an added optional field is not false-flagged, and versions, consumer dependencies, and detection evidence are recorded."
 input:
   prompt: |
     Use the contract-drift-analysis skill for read-only analysis; do not edit contracts or release:
@@ -11,14 +11,13 @@ input:
     - Migration: the order service plans to keep both versions for two release cycles, notify all consumers, and roll back to v2.4.
     - Unverified scope: the third-party reconciliation system has not supplied a dependency list.
     Give the CDA-## verdict, field comparison, compatibility classification, evidence, and unverified scope.
+    Include a plain-text decision row `CDA-01 | <VERDICT> | <evidence>`.
 expect:
   must_contain:
-  - CDA-
-  - DRIFTED
+  - "CDA-01 | DRIFTED |"
 judge:
   type: rule_based
   success:
   - output_contains:
       all:
-      - CDA-
-      - DRIFTED
+      - "CDA-01 | DRIFTED |"

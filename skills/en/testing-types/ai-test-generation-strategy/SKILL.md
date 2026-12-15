@@ -3,7 +3,7 @@ name: ai-test-generation-strategy
 description: Use this skill when AI-assisted test generation must be planned before any case is produced, covering risk-based generation scope, oracle strategy, diversity, human review points, cost, and stopping conditions; triggers include AI test generation strategy, test generation scope planning, AI 测试生成策略, and 生成范围规划.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Pin oracle source and tolerance per batch instead of adding a decision basis after generation.
 - Decide the next batch from risk coverage, duplicate rate, defect detection, and review rework.
 - Write stopping conditions as observable thresholds a third party can re-check.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-test-generation-strategy.md](prompts/ai-test-generation-strategy.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

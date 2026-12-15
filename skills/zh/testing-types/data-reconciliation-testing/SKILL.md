@@ -3,7 +3,7 @@ name: data-reconciliation-testing
 description: Use this skill when source and target data must be reconciled and tested for count, sum, key, duplicate, tolerance, timing, and evidence consistency, including migration, dual-write, CDC, sync, reporting, billing, and cutover checks; triggers include 数据对账测试, 数据一致性核对, 源目标对账, data reconciliation testing, and source-target reconciliation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 差异按金额或风险分层，给出 Top-N 样本和影响范围。
 - 固定快照与截止时间，记录对账 SQL、运行 ID 和复核人。
 - 把对账结论与数据修复、切换和关账审批分开记录。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/data-reconciliation-testing.md](prompts/data-reconciliation-testing.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: test-case-retrieval
 description: Use this skill when you need to find existing test cases in a supplied or connected test repository by feature, behavior, error, platform, or requirement; triggers include 测试用例检索、测试资产检索、find relevant test cases, and test case search.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -61,3 +61,7 @@ metadata:
 - 没有接入测试仓库时，根据主题猜出看似合理的用例 ID。
 - 用标题关键词完全相同作为唯一检索方式，漏掉语义相近或错误码精确匹配的场景。
 - 把高分视为“更可能发现缺陷”，或把排名第一直接标为“必须执行”。
+
+## 按需加载记录映射
+
+来源格式变化或需要交接时，读取 [跨来源记录与交接](references/portable-records.md)。

@@ -3,7 +3,7 @@ name: ai-generated-code-verification
 description: Use this skill when AI-generated code must be verified for generation provenance, licensing, security, tests, correctness, scope, and human review before adoption, merge, or release; triggers include AI-generated code verification, generated code provenance review, AI 生成代码验证, and AI 代码可信性核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -89,3 +89,8 @@ metadata:
 - Rerun critical tests in an isolated environment and keep the raw logs.
 - Review generated code as untrusted by default, with named and traceable human review.
 - Keep verification verdicts separate from merge, deploy, release, and exception decisions.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ai-generated-code-verification.md](prompts/ai-generated-code-verification.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

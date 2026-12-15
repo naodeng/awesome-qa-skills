@@ -3,7 +3,7 @@ name: requirement-to-test
 description: Use this skill when you need to turn requirements into testable, risk-driven, traceable test design; triggers include requirement-to-test and 需求到测试工作流.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

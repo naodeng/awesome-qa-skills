@@ -3,7 +3,7 @@ name: evaluation-dataset-contamination-detection
 description: Use this skill when an evaluation dataset must be checked for train/test leakage, benchmark overlap, exact or semantic duplicates, provenance gaps, and impact before its scores are trusted; triggers include evaluation dataset contamination detection, benchmark overlap review, train-test leakage detection, 评估数据集污染检测, and 训练集泄漏检测.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -93,3 +93,8 @@ metadata:
 - Record method, threshold, model version, data coverage, and evidence level so a third party can recompute each conclusion.
 - Keep a confirmation queue that separates confirmed contamination from items awaiting Human arbitration.
 - Keep detection, quarantine handling, and release approval in separate roles and records.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-dataset-contamination-detection.md](prompts/evaluation-dataset-contamination-detection.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

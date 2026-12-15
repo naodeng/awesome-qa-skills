@@ -3,7 +3,7 @@ name: production-trace-to-eval
 description: Use this skill when an authorized production trace must become a minimal, redacted, reproducible eval scenario with a human-confirmed expectation; triggers include 生产轨迹转评测, 轨迹转评测用例, 生产轨迹转测试用例, production trace to eval, and trace-to-eval conversion.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -85,3 +85,8 @@ metadata:
 - 提取前冻结脱敏规则，并把映射关系放在评测用例之外。
 - 每个场景保留授权引用和 provenance 哈希。
 - 预期必须由具名 Human 确认，不能使用模型猜测。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/production-trace-to-eval.md](prompts/production-trace-to-eval.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

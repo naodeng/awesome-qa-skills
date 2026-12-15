@@ -3,7 +3,7 @@ name: rag-end-to-end-evaluation
 description: Use this skill when a RAG pipeline must be evaluated end to end across ingestion, retrieval, reranking, generation, and citation with grounded answer quality, first-failure attribution, and latency and cost evidence; triggers include RAG 端到端评估, RAG 全链路评测, 分层门禁, rag end-to-end evaluation, and RAG pipeline evaluation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

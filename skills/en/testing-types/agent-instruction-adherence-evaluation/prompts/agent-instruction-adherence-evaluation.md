@@ -71,3 +71,11 @@ Keep facts, inferences, verdicts, and pending decisions visible; tables/JSON/CSV
 - Violations, partial compliance, and evidence gaps are explicit and not hidden by an overall impression.
 - Conflicting and ambiguous instructions are handled without manufacturing violations.
 - Nothing is executed, edited, or approved; overreach requests are refused with `NOT_RUN` and the missing authorization.
+
+## Record mapping and handoff
+
+For JSON, CSV, or manual records, use the [field mapping](../references/portable-records.md) to retain source locators. For findings requiring follow-up, add priority, owner, next step, closure condition and evidence. Use `UNASSIGNED` for an unknown owner. Preserve existing output fields and verdict enums.
+
+## Finding IDs with missing evidence
+
+Even when action or output evidence is missing, assign each finding an ID such as `AIA-01`. Retain instruction and event locators, return `INCONCLUSIVE` and state the evidence needed. Use `UNASSIGNED` for an unknown follow-up owner.

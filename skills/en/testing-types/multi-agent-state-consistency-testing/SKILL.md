@@ -3,7 +3,7 @@ name: multi-agent-state-consistency-testing
 description: Use this skill when multiple agents read and write shared state and you must test whether their observations, writes, and reconciliation converge under the declared consistency contract; triggers include multi-agent state consistency testing, shared state divergence testing, 多 Agent 状态一致性测试, and 共享状态一致性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Keep version, commit ID, and causal anchors for every read and write; use a vector clock or commit order when needed.
 - Cover read-your-writes, concurrent writes, retries, partial failure, and reconciliation in concurrency testing.
 - Record transient, converged, and non-converged divergence separately to speed up root-cause analysis.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/multi-agent-state-consistency-testing.md](prompts/multi-agent-state-consistency-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

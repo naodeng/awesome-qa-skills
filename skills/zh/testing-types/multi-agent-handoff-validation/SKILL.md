@@ -3,7 +3,7 @@ name: multi-agent-handoff-validation
 description: Use this skill when a handoff between agents must be validated against its schema, versions, critical constraints, and acknowledgement before the downstream agent proceeds; triggers include 多 Agent 交接验证, 交接合同校验, multi-agent handoff validation, and handoff schema validation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -79,3 +79,8 @@ metadata:
 - 用“schema 字段 × 关键性 × 证据 × 版本 × ACK”矩阵驱动验证。
 - 为每条关键约束保留来源和下游接收证据。
 - 把交接门禁与后续工作流评估分开记录，避免交接通过被当成任务成功。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/multi-agent-handoff-validation.md](prompts/multi-agent-handoff-validation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "需求一致性分析"
   short_description: "依据已提供证据分析需求一致性分析，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the requirement-consistency-analysis skill to compare these requirement artifacts and preserve source and scope evidence."
+  default_prompt: "请使用 requirement-consistency-analysis 技能处理当前任务：依据已提供证据分析需求一致性分析，明确来源、缺口与尚未执行的验证；保留来源与范围证据。"
 policy:
   allow_implicit_invocation: true

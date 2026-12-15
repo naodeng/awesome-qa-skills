@@ -3,7 +3,7 @@ name: agent-human-handoff-testing
 description: Use this skill when an agent-to-human handoff must be tested for trigger conditions, approval, context transfer, acknowledgement, ownership, escalation, and orphaned work; triggers include agent human handoff testing, human handoff acceptance, Agent 人工交接测试, and 人工接管核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -84,3 +84,8 @@ metadata:
 - Record an owner, state, and next step for every pending item and verify them at handoff.
 - Record "acknowledged takeover" separately from "message delivered".
 - Make the verdict reproducible by a third party from the handoff record, timeline, and evidence anchors.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-human-handoff-testing.md](prompts/agent-human-handoff-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

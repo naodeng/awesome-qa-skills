@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "业务规则提取"
   short_description: "依据已提供证据分析业务规则提取，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the business-rule-extraction skill to extract evidence-bounded business rules from these materials."
+  default_prompt: "请使用 business-rule-extraction 技能处理当前任务：依据已提供证据分析业务规则提取，明确来源、缺口与尚未执行的验证。"
 policy:
   allow_implicit_invocation: true

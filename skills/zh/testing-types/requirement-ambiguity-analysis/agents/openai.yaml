@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "需求歧义分析"
   short_description: "依据已提供证据分析需求歧义分析，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the requirement-ambiguity-analysis skill to identify evidence-backed ambiguity and closeable clarification questions."
+  default_prompt: "请使用 requirement-ambiguity-analysis 技能处理当前任务：依据已提供证据分析需求歧义分析，明确来源、缺口与尚未执行的验证。"
 policy:
   allow_implicit_invocation: true

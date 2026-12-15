@@ -3,7 +3,7 @@ name: ai-unit-test-generation
 description: Use this skill when AI-assisted unit test generation must produce behavior-based, isolated tests with decisive assertions, edge and negative cases, honest coverage claims, and test authenticity review; triggers include AI 单元测试生成, 单元测试补全, AI unit test generation, and behavior-based unit tests.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -87,3 +87,8 @@ metadata:
 - 用变异或故障注入演练验证测试确实能失败。
 - 高风险单元逐条人工复核期望值，低风险按抽样复核。
 - 生成的测试先进入评审，再决定是否合并与执行。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-unit-test-generation.md](prompts/ai-unit-test-generation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

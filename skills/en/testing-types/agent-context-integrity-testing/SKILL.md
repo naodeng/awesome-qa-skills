@@ -3,7 +3,7 @@ name: agent-context-integrity-testing
 description: Use this skill when an agent's context must be tested for preservation and trustworthiness across truncation, compaction, memory, tool output, retrieved content, instruction conflicts, precedence, and provenance; triggers include agent context integrity testing, context trust review, Agent 上下文完整性测试, and 上下文完整性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -82,3 +82,8 @@ metadata:
 - Compare before and after each truncation or compaction point and flag lost or rewritten constraints.
 - Record the precedence chain and rationale for every instruction conflict.
 - Keep context integrity findings separate from task outcome, security testing, and release approval.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-context-integrity-testing.md](prompts/agent-context-integrity-testing.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

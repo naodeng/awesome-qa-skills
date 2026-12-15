@@ -3,7 +3,7 @@ name: cross-provider-evaluation
 description: Use this skill when evaluation results from multiple providers or serving configurations must be assessed for pinned prompts and parameters, provider-level differences, attribution boundaries, cost and latency, fairness, missing cells, and comparability; triggers include 跨 Provider 评估, 服务商对比评审, cross-provider evaluation, and provider comparison review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -82,3 +82,8 @@ metadata:
 - 先冻结可比条件，再建矩阵，最后做模型/服务差异分解与成本-延迟分析。
 - 同模型跨 Provider 时逐任务配对，报告配对差异和区间。
 - 结论写成“在 X 配置、Y 任务集上，A 与 B 的差异”，并附缺失格、额外能力和不可比说明。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/cross-provider-evaluation.md](prompts/cross-provider-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

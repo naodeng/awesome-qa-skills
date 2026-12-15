@@ -3,7 +3,7 @@ name: multi-agent-conflict-detection
 description: Use this skill when facts, actions, or plans produced by multiple agents may conflict and the team needs a defensible detection and resolution recommendation before continuing; triggers include multi-agent conflict detection, conflict resolution review, 多 Agent 冲突检测, and 冲突裁决评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

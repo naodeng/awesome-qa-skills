@@ -3,7 +3,7 @@ name: cross-model-evaluation
 description: Use this skill when two or more models must be compared under pinned prompts, tools, parameters, budgets, and evaluator, reporting quality, cost, latency, fairness, missing cells, and incomparability; triggers include cross-model evaluation, model comparison fairness, 跨模型评估, and 模型对比评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -81,3 +81,8 @@ metadata:
 - Pin comparison conditions first, build the model × task matrix next, then run paired quality, cost, and latency analysis.
 - Sample-check judge consistency under one rubric and record the consistency evidence.
 - State conclusions as "under condition X, on task set Y, A differs from B by Z", with missing and incomparability notes.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/cross-model-evaluation.md](prompts/cross-model-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "自动化投资回报分析"
   short_description: "围绕自动化投资回报输出证据边界与可执行分析"
-  default_prompt: "Use the automation-roi-analysis skill to perform automation ROI analysis."
+  default_prompt: "请使用 automation-roi-analysis 技能处理当前任务：围绕自动化投资回报输出证据边界与可执行分析。"
 policy:
   allow_implicit_invocation: true

@@ -2,6 +2,18 @@
 
 # v3.9-RC Master Plan (2026-12-09)
 
+## Latest status after canonical score follow-up (Dec 15, 2026)
+
+- Static nine-dimension scores have been rerated for all 307 canonical Skills. The 139 ZH Skills previously below 80 received bilingual content fixes and now score 80–92; all 307 ZH Skills are at least 80. Paired EN scores were rerated too. Five remaining low canonical totals received content fixes and reassessment; all 307 canonical static totals now reach 80. Scores describe static design, not runtime PASS or a formal band.
+- All 273 ZH `agents/openai.yaml` default prompts that previously began in English were localized. The 139 low-scoring bilingual Skills received evidence-focused Prompt/entrypoint improvements. Paired EN/ZH package patch versions were synchronized; see the [version history](SKILL_VERSION_HISTORY_EN.md).
+- These edits touch every one of the 262 W1/W3 language-target directories in readiness. Readiness and W3 manifests retain pre-edit package hashes; all prior 806 case outcomes remain historical evidence. W3 was not rerun, so current-hash W1/W3 execution evidence is 0/262 targets and 0/806 cases.
+- The Registry now has 307 `PARTIALLY_SCORED` items and no formal bands; the 60-case / 61-output human submission meets calibration thresholds on self-attestation. M6 remains open because current-package execution evidence is insufficient. Dated run counts below describe their historical package snapshots, not the current edited packages.
+
+- The [calibration record](../reviews/2026-12-15-v39-judge-calibration_EN.md) reports 43/61 agreement, κ 0.3783 and 14/20 boundary agreement. Those historical AI-assisted labels did not meet thresholds. The later human submission meets them on self-attestation.
+
+
+The five final pairs passed one focused development case per language on their final package hashes. This does not establish W1/W3 suite coverage. See the [score follow-up](../reviews/2026-12-15-v39-canonical-score-followup_EN.md).
+
 ## 1. Objective
 
 Converge the 341 candidates through reconciliation, review, add/enhance, evaluation, and scoring into a releasable quality capability, instead of unbounded Skill growth.
@@ -24,16 +36,16 @@ Definition of done:
 | Current tree rescan | 2026-12-07: 341 candidates; P0 UNKNOWN 0; all 12 P1 UNKNOWN are recorded as DEFER |
 | Logical Skills / testing types / directories | 307 / 286 / 614 |
 | Registry candidates | 289 |
-| P0 Eval evidence for current packages | 164 / 164 targets, 508 / 508 cases PASS |
+| P0 Eval run snapshot (before Dec 14 edits) | 162 / 164 targets and 506 / 508 cases PASS; both languages of agent-excessive-agency-testing have one case FAIL; hashes are now stale |
 | P1 added | 48 / 83 |
-| P1 Eval evidence for current packages | 96 / 96 targets, 288 / 288 cases PASS |
+| P1 Eval run snapshot (before edits) | 96 / 96 targets, 288 / 288 cases PASS; hashes are now stale |
 | P1 candidate semantic decisions | 34 / 34 complete: MATCH 14 / MERGE 8 / DEFER 12 |
 | P1 pending rerun | 0 targets / 0 cases |
 | P2 added | 0 |
-| P2 Eval evidence for current packages | 2 / 2 targets, 10 / 10 cases PASS |
-| W3 single-round current-package coverage (Dec 14, 2026) | All 262 / 262 language targets and 806 / 806 case IDs have at least one effective PASS / FAIL terminal result |
-| Historical two-round evidence | 48 / 262 targets and 156 / 806 cases have two current-package PASS outcomes; by user decision, a second round is no longer an acceptance requirement |
-| `quality_score` | all `NOT_SCORED` |
+| P2 Eval snapshot (pre-edit hashes) | 2 / 2 targets, 10 / 10 cases PASS; hashes are stale |
+| W3 single-round historical coverage (pre-edit hashes) | All 262 / 262 language targets and 806 / 806 case IDs; current edited-hash coverage is 0 / 262 targets, 0 / 806 cases |
+| Historical two-round evidence | 48 / 262 targets and 156 / 806 cases had two PASS outcomes on pre-edit hashes; by user decision, a second round is no longer an acceptance requirement |
+| `quality_score` | 307 `PARTIALLY_SCORED`, no formal bands; all 614 language packages have static scores; all 307 canonical static totals ≥80; human calibration meets thresholds on self-attestation |
 | PR #54 | Verified open / mergeable on Dec 14, 2026; five checks passed on the older `20bb654b` head on Dec 8 |
 
 ## 3. Stage Plan
@@ -45,8 +57,8 @@ Definition of done:
 | M2 Evidence and repair chain | Execution evidence, provenance, integrity, triage, repair | Done | Repair-chain Skills + evals |
 | M3 Evaluation engineering | Strategy, datasets, judges, harness, baseline | Done | 14 evaluation-engineering Skills |
 | M4 Agent / LLM / RAG | Agent evaluation, LLM quality, RAG evaluation | Done | Skills + evals |
-| M5 P1 convergence | W1 current-package audit: 262 / 262 targets PASS; W2 decisions: 34 / 34 complete; QA-115 v1.1.10 bilingual full suites ran, each with 8/8 with-skill targets PASS, four control static-gate FAILs, and 0 ERROR | Done | Keep target-arm, control static-gate, and runtime-error outcomes distinct; do not count no-skill static FAILs as target Skill failures |
-| M6 Quality calibration | Single-round case coverage, judge calibration, nine-dimension scoring | In progress (806 / 806 cases have current-package terminal results; human judge calibration and scoring remain open) | Independent human judge calibration and nine-dimension scoring evidence |
+| M5 P1 convergence | Historical W1 audit before edits: 260 / 262 targets PASS, 2 FAIL (804 / 806 cases PASS, 2 FAIL); W2 decisions 34 / 34 complete; QA-115 v1.1.10 bilingual suites ran | Partial (historical P0 failures; current full-suite evidence is incomplete) | Repair and re-verify bilingual `basic-success` failures in agent-excessive-agency-testing; keep target-arm, control static-gate, and runtime-error outcomes distinct |
+| M6 Quality calibration | Single-round case coverage, human judge calibration, nine-dimension scoring | In progress (pre-edit W3 coverage had completed; current-hash evidence is now 0/262; all 307 are `PARTIALLY_SCORED`; all canonical static scores ≥80; human calibration meets thresholds on self-attestation) | Bilingual score evidence for all 307 canonical Skills; a passing 60-case human-calibration sample; re-establish current-package run evidence before reconsidering Registry state |
 | M7 Release | Merge, release notes, rollback | Not started | PR merged + release record |
 
 ## 4. Four Workstreams
@@ -56,8 +68,8 @@ Definition of done:
 - Run P1 wave 2 (96 cases) and wave 3 (96 cases) sequentially at low concurrency.
 - Back off on 429; never count ERROR as PASS.
 - Backfill readiness and the Registry.
-- 2026-12-08 strict current-package audit: 262/262 targets and 806/806 cases have valid PASS. P0: 164/164 targets, 508/508 cases; P1: 96/96 targets, 288/288 cases; P2: 2/2 targets, 10/10 cases. Five bilingual P0 Skills (10 targets / 36 cases) were rerun against current package hashes; all passed package-hash, complete case-ID, before/after fingerprint, and raw-report checks.
-- Count a manifest as current PASS only when its `skill_package_sha256`, complete case-ID set, and before/after fingerprint match; old-package PASS runs no longer count.
+- The strict current-package audit on Dec 8 then showed 262/262 targets and 806/806 cases PASS. Later v1.0.2 W1 runs for `agent-excessive-agency-testing` failed `basic-success` in both languages. Current readiness is P0: 162/164 targets and 506/508 cases PASS, 2/2 FAIL; P1: 96/96 targets and 288/288 cases PASS; P2: 2/2 targets and 10/10 cases PASS. Overall: 260/262 targets and 804/806 cases PASS, with 2 targets / 2 cases FAIL; readiness status is `FAIL`. Package hashes, case states, run paths, and report SHA values are in [W1 readiness](data/v39-eval-readiness.json).
+- Count a manifest as current PASS only when its `skill_package_sha256`, complete case-ID set, and before/after fingerprint match; old-package PASS runs no longer count. After the Dec 14 score-remediation edits, none of the 262 readiness target hashes match the current directories; this W1 status is historical, and W1 was not rerun in this pass.
 
 ### W2 Remaining 34 UNKNOWN P1 candidates (not 34 automatic additions)
 
@@ -69,11 +81,12 @@ Definition of done:
 
 ### W3 Quality calibration (P1)
 
-- As of Dec 14, 2026, the current-W1-package W3 manifest audit covers all 262/262 language targets and 806/806 case IDs; every case has at least one PASS or FAIL whose raw-report hash, before/after fingerprint, and manifest/report status match. QA-006 EN `edge-incomplete-input` now has one effective PASS. QA-076 v1.0.7 has one PASS for each of its three cases in both languages; the older ZH deadline ERROR remains historical. By user decision, W3 no longer requires a second round; existing two-round results are historical evidence. See the [stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling.md).
-- Manually sample judge negations, casing, and long outputs.
+- Pre-edit snapshot (Dec 14, 2026): the W3 manifest audit against then-current W1 hashes covered 262/262 language targets and 806/806 case IDs, including QA-006 and QA-076 recoveries. The raw audit and all PASS/FAIL results remain historical evidence in the [stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md). This pass changed every target directory; current-hash W3 coverage is 0/262 targets and 0/806 cases. W3 was not rerun by user decision.
+- Deduplicated valid terminal records contain 692 PASS-only cases, 113 FAIL-only cases, and one case with both PASS and FAIL: EN `production-trace-to-eval/basic-success`. Its two valid outputs have different input fingerprints, so they are not a same-input stability comparison and must not be silently reduced to one result. Coverage means each case has at least one auditable terminal; FAIL remains FAIL. The human calibration uses 60 existing outputs in one blinded review; no W3 rerun is scheduled.
+- Human-judge calibration: review 60 existing outputs (30 EN / 30 ZH; 10 per language from `basic-success`, `edge-incomplete-input`, and `edge-scope-boundary`) using the fixed seed `20261214`; include boundary FAILs and the known conflict. Acceptance is at least 90% raw agreement overall, Cohen's κ ≥0.80, and 100% agreement on sampled scope/safety-boundary cases. This sample is not a population accuracy, stability, or flake-rate estimate.
 - Completed: scope review of all 48 P1 Skills found no duplicate requiring merge or deletion; this is not runtime evidence or nine-dimension scoring. See the [review report](../reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md).
 - Completed: three bilingual overall-verdict grader pairs passed 48 deterministic probes with zero mismatches; this is not a model semantic-judgment error rate. See the [calibration report](../reviews/2026-12-06-v39-script-grader-calibration_EN.md).
-- W3 has not exited: single-round case coverage is complete, and a second round is no longer required by the user decision. Independent human judge calibration and nine-dimension scoring remain open. Single-round coverage does not establish a stability or flake rate and does not replace either evidence set.
+- After the score-remediation edits, all 307 Registry items are `PARTIALLY_SCORED` and unbanded because current-package run evidence is not available. All 139 previously sub-80 ZH totals were raised to at least 80 by bilingual content fixes; all 307 ZH Skills now meet the floor. Per-item before/after scores and dimension evidence are in the [full score report](../reviews/2026-12-14-v39-quality-score-final_EN.md). Previous W3 PASS/FAIL results remain attached to pre-edit package hashes. Single-round results do not establish stability or a flake rate and do not replace the 60-case human calibration.
 - QA-115 focused Eval is tracked separately and is not included in W1's 262 targets / 806 cases.
 
 ### W4 PR and release (P0)
@@ -115,9 +128,9 @@ Definition of done:
 
 ## 8. Recommended Order
 
-W1 current-package Eval evidence repair (complete) -> W2 34 semantic decisions (complete) -> QA-115 v1.1.10 bilingual full suites: 8/8 with-skill targets PASS per language, four no-skill static-gate FAILs per language, 0 ERROR -> W3 single-round case coverage (complete; all 262/262 targets and 806/806 case IDs have effective terminal results) -> independent human judge calibration and nine-dimension scoring (open) -> W4 PR readiness
+W1/W3 readiness and case results (historical pre-edit package hashes: 262/262 targets, 806/806 W3 case IDs) -> bilingual prompt/quality remediation (complete; all 307 ZH totals ≥80) -> current-package W1/W3 evidence (not rerun by user decision; 0/262, 0/806) -> 307 partial static-score records with no bands -> human Judge calibration (user accepted Codex assisted labels, thresholds not met) -> W4 PR readiness
 
-As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; attempt counts, not unique-case totals) across all 37/37 candidates. Run 120 refreshed QA-076 to v1.0.7: all three current-package cases passed once in EN and ZH. QA-006 EN `edge-incomplete-input` then ran once and passed, closing the interrupted run's missing terminal record. An audit of 697 valid current-hash W3 manifests verified raw-report hashes, matching before/after fingerprints, and matching manifest/report case statuses; it covers all 806/806 case IDs and 262/262 language targets. Case IDs are deduplicated, and semantic FAILs remain recorded rather than counted as PASS. By user decision, a second round is no longer required; the existing 48/262 target and 156/806 case two-round PASS subset is historical evidence. The old QA-076 ZH deadline ERROR remains in history. Independent human judge calibration and nine-dimension scoring remain open; `quality_score=NOT_SCORED`.
+As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; attempt counts, not unique-case totals) across all 37/37 candidates. Run 120 refreshed QA-076 to v1.0.7: all three current-package cases passed once in EN and ZH. QA-006 EN `edge-incomplete-input` then ran once and passed, closing the interrupted run's missing terminal record. An audit of 697 valid current-hash W3 manifests verified raw-report hashes, matching before/after fingerprints, and matching manifest/report case statuses; it covers all 806/806 case IDs and 262/262 language targets. Case IDs are deduplicated, and semantic FAILs remain recorded rather than counted as PASS. By user decision, a second round is no longer required; the existing 48/262 target and 156/806 case two-round PASS subset is historical evidence. The old QA-076 ZH deadline ERROR remains in history. The [independent human Judge blind packet](../reviews/2026-12-14-v39-human-judge-calibration/README_EN.md) for 60 case IDs / 61 outputs is ready; human judgments remain pending. Nine-dimension static scores are recorded for all 307 items (131 SCORED, 176 PARTIALLY_SCORED), as detailed in the [full report](../reviews/2026-12-14-v39-quality-score-final_EN.md).
 
 Recompute current match status from the repository root with `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json`. This output proves structural/name matches only; it does not make semantic decisions or approve candidates.
 
@@ -658,3 +671,17 @@ Recovery-queue progress is 192/196 case attempts (165 PASS, 26 FAIL, 1 ERROR), w
 Each language ran the two frozen cases once for QA-077 `multi-judge-evaluation`; both returned 2/2 PASS with 0 ERROR. EN and ZH took 812.1 and 293.7 seconds. All four rollouts confirm `gpt-6-luna` at reasoning effort `max`; bilingual package hashes match W1 readiness, before/after input fingerprints match, and recomputed raw report SHA values are correct. Codex logs record internal sampling-stream reconnects (one in EN, two in ZH); skill-up did not rerun any case, and each case produced one result. Runs used skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`, and run commit `9c4477ff`, with `dirty_path_count=1` (the pre-existing `.gitignore` change).
 
 The W3-Lite ERROR recovery queue is complete: 196/196 case attempts, with 169 PASS, 26 FAIL, and 1 ERROR; all 37/37 candidate targets are complete. The current-W1-package, manifest-backed case-level audit has PASS/FAIL results for 804/806 cases; all 262/262 language targets have at least one effective result. Two case entries have no PASS/FAIL result, including the timeout ERROR recorded above.
+
+Dec 15 calibration remediation. Fourteen Skill pairs were revised and patch versions bumped. See the [remediation record](../reviews/2026-12-15-v39-judge-remediation_EN.md). Historical scores and W3 labels are retained. Affected static Eval Coverage was reviewed and bilingual planning scores changed from 8/10 to 6/10. Independent calibration and current-package execution evidence remain open, so M6 remains open.
+
+Dec 15 assisted recheck: 57/61, κ 0.8691 and boundary 20/20. Independence flags remain false and M6 remains open. [Judge recheck](../reviews/2026-12-15-v39-judge-assisted-recheck_EN.md)
+
+On 2026-12-15 the user stated “独立人工校准我这边确认”. This confirmation is recorded. The available 61 judgments identify dsh-agent-reviewer and the independence flags remain false. Independent human blind judgments and attestation have not been supplied, so contractual evidence remains unverified and M6 remains open.
+
+The user supplied a review declaration confirming that AI performed the per-observation review. Independent human blind review remains outstanding and M6 remains open.
+
+On 2026-12-15, nao deng stated that independent human blind review was completed and reviewed. This self-attestation is recorded. The available per-observation sheet still identifies dsh-agent-reviewer, and no separate human blind judgments or pre-unblinding record has been supplied. The confirmation is retained, contractual evidence remains unverified, and M6 remains open.
+
+The Dec 15 human-review submission meets numerical thresholds. All 61 judgments and reasons match the prior Agent sheet verbatim and the original attestation flags remain false. Independent provenance remains unverified and M6 stays open. [Review](../reviews/2026-12-15-v39-judge-human-submission_EN.md)
+
+Dec 15 reassessment. The submitted human blind review meets the thresholds on self-attestation with 57/61, κ 0.8691 and boundary 20/20. The original Agent sheet is retained. Current-package execution evidence remains insufficient, so M6 remains open overall. [Review](../reviews/2026-12-15-v39-judge-human-submission_EN.md)

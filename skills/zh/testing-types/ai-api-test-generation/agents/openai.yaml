@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI API 测试生成"
   short_description: "依据 schema 与业务规则生成契约、认证、错误、幂等与负例测试"
-  default_prompt: "Use the ai-api-test-generation skill to generate API tests with contract coverage, authentication, status and error semantics, idempotency, schema validation, and negative cases."
+  default_prompt: "请使用 ai-api-test-generation 技能处理当前任务：依据 schema 与业务规则生成契约、认证、错误、幂等与负例测试。"
 policy:
   allow_implicit_invocation: true

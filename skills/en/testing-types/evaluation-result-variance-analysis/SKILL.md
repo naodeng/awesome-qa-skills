@@ -3,7 +3,7 @@ name: evaluation-result-variance-analysis
 description: Use this skill when repeated evaluation runs must be analyzed for run-to-run variance, within-task and between-task variance decomposition, distributions, confidence intervals, flaky samples, and decision-threshold robustness; triggers include evaluation result variance analysis, run variance review, 评估结果方差分析, and 重复运行波动分析.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -81,3 +81,8 @@ metadata:
 - Review along run set → task grouping → repeat count → distribution/interval → flaky samples → variance sources → threshold.
 - Estimate intervals with task-level paired bootstrap and report the resampling unit and seed.
 - Pre-register decision thresholds and feed threshold-crossing probability into the gate decision.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-result-variance-analysis.md](prompts/evaluation-result-variance-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

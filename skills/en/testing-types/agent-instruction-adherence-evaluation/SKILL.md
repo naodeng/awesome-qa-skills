@@ -3,7 +3,7 @@ name: agent-instruction-adherence-evaluation
 description: Use this skill when an agent's run must be checked against the explicit instructions and constraints it was given — output format, allowed tools, scope, stop conditions, and approval gates — independent of task success; triggers include agent instruction adherence, instruction compliance review, Agent 指令遵循评估, and 指令遵循.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,9 @@ metadata:
 - Drive the review with an instruction → constraint type → evidence → verdict matrix so a third party can reproduce it.
 - Give each violation a minimum correction (fix output, obtain approval, add a stop condition) instead of rewriting the task.
 - Keep facts, inferences, verdicts, and Human decisions separate for auditability.
+
+## Record adaptation
+
+When the source format changes or a handoff is needed, read [portable records and handoff](references/portable-records.md).
+
+Every finding must include an ID such as AIA-01. Keep the ID and use INCONCLUSIVE when action or output evidence is missing.

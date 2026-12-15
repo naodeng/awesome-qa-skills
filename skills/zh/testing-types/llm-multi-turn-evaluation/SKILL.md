@@ -3,7 +3,7 @@ name: llm-multi-turn-evaluation
 description: Use this skill when an LLM multi-turn session must be evaluated for state carryover, instruction persistence, contradictions, and correction handling, with turn-level and session-level scoring kept separate; triggers include LLM 多轮对话评估, 多轮一致性, 状态继承, multi-turn evaluation, and instruction persistence.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -89,3 +89,8 @@ metadata:
 - 同时保留逐轮表与会话级结论，便于定位传播路径。
 - 用最小必要状态集评估，避免收集无关敏感数据。
 - 把指令分为常驻、单轮、作用域三类分别验证。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/llm-multi-turn-evaluation.md](prompts/llm-multi-turn-evaluation.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

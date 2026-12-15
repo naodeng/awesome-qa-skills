@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "不稳定测试分析"
   short_description: "从运行证据分析间歇性测试失败"
-  default_prompt: "Use the flaky-test-analysis skill to analyze flaky tests."
+  default_prompt: "请使用 flaky-test-analysis 技能处理当前任务：从运行证据分析间歇性测试失败。"
 policy:
   allow_implicit_invocation: true

@@ -3,7 +3,7 @@ name: evaluation-cost-optimization
 description: Use this skill when an evaluation cost plan must be assessed for baseline cost, budget, risk-tiered sampling, caching, judge cost, coverage tradeoffs, and miss risk; triggers include evaluation cost optimization, eval budget review, 评估成本优化, and 评测降本评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -81,3 +81,8 @@ metadata:
 - Build the baseline cost and coverage table first, then compare stratified sampling, caching, and cascaded judges on cost and risk.
 - Set full coverage or a miss upper bound for high-risk tiers, and keep a Human exception.
 - Write conclusions as "saved X versus baseline, coverage changed by Y, miss risk upper bound Z", with stop conditions attached.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/evaluation-cost-optimization.md](prompts/evaluation-cost-optimization.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

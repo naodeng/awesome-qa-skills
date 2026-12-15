@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "变更到回归工作流"
   short_description: "Pre-change guardrails and evidence-bounded post-change regression scope."
-  default_prompt: "Use the change-to-regression skill for pre-change guardrails or traceable post-change regression scope."
+  default_prompt: "请使用 change-to-regression 技能处理当前任务：制定变更前的防护措施，或明确可追溯的变更后回归范围；结论须可追溯并明确证据边界。"
 policy:
   allow_implicit_invocation: true

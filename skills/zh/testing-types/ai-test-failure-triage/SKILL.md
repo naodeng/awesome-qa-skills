@@ -3,7 +3,7 @@ name: ai-test-failure-triage
 description: Use this skill when a test failure must be classified before any repair, including product defect, test defect, environment, data, flakiness, or expected change; triggers include 测试失败分诊, 失败归因, test failure triage, and failure classification.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -74,3 +74,8 @@ metadata:
 - 用最小失败样本和差异对照固定归因。
 - 每个分类都写“什么证据会推翻它”。
 - 让修复/验证 Skill 直接消费 `TFT-##`，不重新猜失败原因。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ai-test-failure-triage.md](prompts/ai-test-failure-triage.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

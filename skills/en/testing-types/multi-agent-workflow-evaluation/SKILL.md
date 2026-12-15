@@ -3,7 +3,7 @@ name: multi-agent-workflow-evaluation
 description: Use this skill when a multi-agent workflow must be judged against its overall goal, final state, and handoff gates rather than by counting successful subtasks; triggers include multi-agent workflow evaluation, multi-agent overall success evaluation, 多 Agent 工作流评估, and 整体结果评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -83,3 +83,8 @@ metadata:
 - Drive evaluation with a goal → acceptance criteria → final-state evidence → handoff gates → overall verdict matrix.
 - Treat subtask results as input evidence and the overall oracle as the only pass criterion.
 - Record whether failure sits in integration, gates, or the goal layer to support ownership and minimum correction.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/multi-agent-workflow-evaluation.md](prompts/multi-agent-workflow-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

@@ -3,7 +3,7 @@ name: api-contract-testing
 description: Use this skill when you need to verify API contract compatibility, consumer expectations, and schema change risk; triggers include API 契约测试 and API contract testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

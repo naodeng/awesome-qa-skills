@@ -3,7 +3,7 @@ name: agent-reproducibility-evaluation
 description: Use this skill when an agent run must be assessed for reproducibility under stated conditions (pinned model/Prompt/tool versions, seed, environment, inputs, repeats, variance, and output equivalence); triggers include agent reproducibility evaluation, run reproducibility review, Agent 可复现性评估, and 可复现性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -78,3 +78,8 @@ metadata:
 - Drive the evaluation with a conditions → repeats → variance → equivalence → verdict matrix.
 - Freeze equivalence criteria and tolerance before runs, and record versioned configuration hashes.
 - Let a third party re-check the verdict from the same condition list and equivalence criteria.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/agent-reproducibility-evaluation.md](prompts/agent-reproducibility-evaluation.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

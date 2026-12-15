@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "多 Agent 冲突检测"
   short_description: "检测多 Agent 事实、动作与计划冲突，分析权威与证据并给出可复核的解决建议"
-  default_prompt: "Use the multi-agent-conflict-detection skill to detect conflicting facts, actions, or plans across agents and recommend an evidence-based resolution."
+  default_prompt: "请使用 multi-agent-conflict-detection 技能处理当前任务：检测多 Agent 事实、动作与计划冲突，分析权威与证据并给出可复核的解决建议。"
 policy:
   allow_implicit_invocation: true
