@@ -94,6 +94,10 @@ Closes #123
 - 添加使用示例
 - 翻译文档到其他语言
 
+### 第三方 Skill 收录
+
+推荐上游维护的 Skill 到社区外部 Skills 表时，请使用[第三方收录指南](docs/contributing/EXTERNAL_SKILL_SUBMISSION.md)和[专用 PR 模板](.github/PULL_REQUEST_TEMPLATE/external-skill.md)。
+
 ### 质量检查清单
 
 提交前请检查：
