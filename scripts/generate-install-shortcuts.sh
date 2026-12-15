@@ -81,11 +81,11 @@ cat >"$TARGET_ROOT/README.md" <<EOF
 
 This directory contains one-click installers for every skill.
 
-Generated directory: edit `scripts/generate-install-shortcuts.sh`, then regenerate this directory instead of hand-editing installer files.
+Generated directory: edit \`scripts/generate-install-shortcuts.sh\`, then regenerate this directory instead of hand-editing installer files.
 
 Structure:
 
-\`\`\`
+\`\`\`text
 installers/{lang}/{skill-name}/{os}/{tool-script}
 \`\`\`
 
