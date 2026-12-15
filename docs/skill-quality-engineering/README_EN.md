@@ -2,7 +2,7 @@
 
 # Skill Quality Engineering Toolkit (SQET)
 
-> Version: 1.0<br>
+> Version: 1.1<br>
 > Core model: Skill Quality Evaluation Model (SQEM)<br>
 > Current status: Pilot validation
 
@@ -16,6 +16,16 @@ SQET is the Skill quality-engineering methodology layer for Awesome QA Skills. I
 - [2026-10-03 Codex Pilot evidence](../../evidence/skill-quality/2026-10-03-codex-pilot/README_EN.md): real bilingual text runs, selected single-trial Benchmarks, second-model sampling, and explicit unverified items; not business or release approval.
 - [2026-10-05 Benchmark repeated sampling](../../evidence/skill-quality/2026-10-05-codex-benchmark-repeat/README_EN.md): two more pairs per existing Chinese task, retaining per-sample differences, interrupted costs, and unfinished acceptance.
 
+Start with the [Practice Guide](./PRACTICE_GUIDE_EN.md) for a worked path from risk to evidence.
+
+The [current evidence review](./CURRENT_EVIDENCE_REVIEW_EN.md) records differences from the historical snapshot.
+
+The [worked example](./WORKED_EXAMPLE_EN.md) links behaviors to cases and historical evidence.
+
+[Evaluation design](./EVALUATION_DESIGN_EN.md)
+
+[Evaluation design](./EVALUATION_DESIGN_EN.md) · [Executable example](./examples/executable-skill_EN.md) · [Router example](./examples/router-skill_EN.md)
+
 ### Templates
 
 - [Behavior Contract](./templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE.md)
@@ -23,6 +33,14 @@ SQET is the Skill quality-engineering methodology layer for Awesome QA Skills. I
 - [Quality CI Guide](./templates/SKILL_QUALITY_CI_GUIDE.md)
 - [Quality Profile](./templates/SKILL_QUALITY_PROFILE_TEMPLATE.md)
 - [Risk Profile](./templates/SKILL_RISK_PROFILE_TEMPLATE.md)
+
+- [BENCHMARK_PLAN_TEMPLATE](./templates/BENCHMARK_PLAN_TEMPLATE.md)
+- [JUDGE_CALIBRATION_TEMPLATE](./templates/JUDGE_CALIBRATION_TEMPLATE.md)
+- [PILOT_DECISION_TEMPLATE](./templates/PILOT_DECISION_TEMPLATE.md)
+
+- [BENCHMARK_PLAN_TEMPLATE](./templates/BENCHMARK_PLAN_TEMPLATE.md)
+- [JUDGE_CALIBRATION_TEMPLATE](./templates/JUDGE_CALIBRATION_TEMPLATE.md)
+- [PILOT_DECISION_TEMPLATE](./templates/PILOT_DECISION_TEMPLATE.md)
 
 ## Relationship to other repository layers
 

@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -45,6 +47,12 @@ jobs:
 
       - name: Run project-document unit tests
         run: python3 -m unittest scripts.tests.test_check_docs_bilingual -v
+
+      - name: Review Skill change impact
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/check_skill_quality_profile.py impact --base "$BASE_SHA"
 
       - name: Run project quality gate
         env:

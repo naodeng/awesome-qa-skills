@@ -2,7 +2,7 @@
 
 # Skill Eval Contract
 
-> Version: 1.0
+> Version: 1.1
 > Related specification: Skill Quality Evaluation Model (SQEM)
 
 ## 1. Purpose
@@ -64,7 +64,7 @@ evidence:
     - artifacts
 ```
 
-Not every field is required for every case. Router cases must fill `expected_selection` according to the repository contract and capture observed selection through a supported trace.
+These fields are conceptual examples and cannot run directly as skill-up configuration. Use null for evidence_level when no evidence exists. Explicit invocation cannot verify natural selection. See the [practice guide](./PRACTICE_GUIDE_EN.md). Not every field is required for every case. Router cases must fill `expected_selection` according to the repository contract and capture observed selection through a supported trace.
 
 ## 3. Case Types
 
@@ -188,11 +188,10 @@ failure:
     Skill omitted the negative payment path when the requirement
     contained an incomplete payment rule.
 
-expected:
-  behavior:
-    must:
-      - identify_missing_payment_rule
-      - preserve_unknown_business_boundary
+behavior:
+  must:
+    - identify_missing_payment_rule
+    - preserve_unknown_business_boundary
 ```
 
 Regression cases should explain why they exist.
@@ -329,7 +328,7 @@ Recommended conceptual result:
 ```yaml
 result:
   status: NOT_RUN
-  evidence_level: E1
+  evidence_level: null
 
   checks:
     trigger: NOT_RUN

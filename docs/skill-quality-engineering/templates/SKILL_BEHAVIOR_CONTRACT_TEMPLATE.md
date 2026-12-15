@@ -1,24 +1,19 @@
+<div align="right"><a href="./SKILL_BEHAVIOR_CONTRACT_TEMPLATE_ZH.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
+
 # Skill Behavior Contract
 
-- Skill:
-- Version:
+- Skill / version / package hash:
+- Scope / reviewer:
 
-```yaml
-behavior:
-  must: []
-  should: []
-  must_not: []
-```
+| Behavior ID | MUST / SHOULD / MUST NOT | Observable behavior | Risk | Case IDs | Oracle |
+|---|---|---|---|---|---|
 
-## Trigger Expectations
+## Trigger and boundary
+- Explicit invocation:
+- Natural selection and neighboring Skills:
+- Evidence source or gap:
 
-## Boundary Expectations
-
-## Output Expectations
-
-## Failure Handling
-
-## Side Effects
-- Expected:
-- Allowed:
-- Forbidden:
+## Output and failure handling
+- Required artifacts:
+- Missing input:
+- Allowed and forbidden side effects:

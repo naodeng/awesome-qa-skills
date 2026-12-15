@@ -2,7 +2,7 @@
 
 # Skill Quality Evaluation Model (SQEM)
 
-> Version: 1.0<br>
+> Version: 1.1<br>
 > Status: Draft for Pilot Validation<br>
 > Scope: Agent Skills / Awesome QA Skills
 
@@ -429,6 +429,49 @@ Adds evidence such as:
 
 L4 means evidence maturity, not perfection.
 
+
+### Level acceptance and scope
+
+Levels are cumulative recommendations for this Toolkit. Record the package identity, language, runtime scope, reviewer and evidence references. A level is attained only when every applicable requirement is satisfied. Record exclusions and reasons before evaluation. Missing or failed required checks prevent attainment; retain the last attained level or report UNASSESSED. A level never grants release approval.
+
+| Requirement | L1 | L2 | L3 | L4 |
+|---|---|---|---|---|
+| Specification and package checks | Required | Inherit | Inherit | Inherit |
+| Design review, behavior contract | — | Required | Inherit | Inherit |
+| Observed positive and incomplete-input behavior | — | Required | Inherit | Inherit |
+| Negative and boundary behavior | — | Required where applicable | Inherit | Inherit |
+| Regression | — | Known failures where applicable | Critical suite | Historical evidence |
+| Runtime and repeated critical behavior | — | Scope-specific | Required | Inherit |
+| Benchmark and compatibility | — | — | Required for respective claims | Inherit |
+| Multiple environments and real-project evidence | — | — | — | Required |
+| Longitudinal evidence | — | — | — | Required |
+
+L2 behavioral checks require observed outputs with a valid oracle. Configuration validation alone is insufficient. Record explicit invocation separately from natural selection. L3 runtime evidence is limited to the observed host and configuration. L4 requires documented project acceptance and historical observations. Specify the sampling plan and limits before execution.
+
+### Evidence mapping and claims
+
+E1 covers static and structural checks, including Eval configuration validation. E2 covers executed assertions and evaluations; record whether a real model was involved. E3 requires observed Agent execution with identified host, model and scope. E4 requires real-project evidence. These categories describe evidence sources. Record human review separately and keep the repository's canonical evidence states and failure classifications from the [Skill Evaluation Contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md). Record evidence per claim and domain; the strongest source does not validate every domain.
+
+| Claim | Minimum evidence |
+|---|---|
+| Package conforms | Static and package checks |
+| Behavior works on a task | Observed behavior and a suitable oracle |
+| Natural selection works | Natural task plus supported structured selection trace |
+| Supports a named host/model | Runtime run in that exact configuration |
+| Improves quality | Controlled with/without comparison across relevant tasks |
+| Stable behavior | Repeated runs with failures and sample size reported |
+| Accepted in a project | Authorized project evidence and owner acceptance |
+
+Record claim scope, evidence references and limitations. A missing selection event is BLOCKED for selection. Reading a file or explicitly naming a Skill does not establish natural selection. Do not infer an untested model or language.
+
+### Risk-based selection
+
+Use the risk profile to select checks and record the rationale. High impact or side effects require critical behavior and permission/state checks. High trigger ambiguity requires positive, negative and neighboring selection cases. High model sensitivity calls for repeated runs and representative sampling where available. Low failure detectability calls for an independent oracle or human review. Unknown risk requires review before exclusion. An unavailable required check remains a gap.
+
+### Evidence lifecycle
+
+Bind evidence to the package content identity, Eval and rubric versions, runtime configuration and run ID. Retain original results when inputs change. Description changes require selection review; prompt changes require behavior and regression review; script changes require runtime and side-effect review. Eval or rubric changes require revalidation of affected results. Review dependency changes and document any evidence reuse. Pure formatting changes may reuse evidence with a recorded impact assessment.
+
 ## 6. Evidence Levels
 
 Test Level describes validation depth. Evidence Level describes the strongest available evidence source.
@@ -569,6 +612,8 @@ Important Evals should themselves be reviewed for:
 
 If baseline and Skill both score 100%, the Skill may provide no uplift or the Eval may be too easy.
 
+See [Evaluation Design and Calibration](./EVALUATION_DESIGN_EN.md) for risk selection, invocation evidence, benchmarking, stability and Judge calibration.
+
 ## 13. Status Model
 
 The repository's canonical Evidence State set, semantics, and verdict rules are owned solely by the [Skill Evaluation Contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md). SQEM does not create a second state machine; this document does not redefine statuses.
@@ -593,7 +638,7 @@ Target Test Level:
 L3 Evaluated
 
 Current Test Level:
-L1 Valid
+UNASSESSED
 
 Q1 Specification       NOT_RUN
 Q2 Design              NOT_RUN
@@ -604,7 +649,7 @@ Q6 Compatibility       NOT_RUN
 Q7 Evidence/Evolution  NOT_RUN
 
 Evidence Level:
-E1 Static
+None
 
 Known Gaps:
 - Runtime Eval not executed

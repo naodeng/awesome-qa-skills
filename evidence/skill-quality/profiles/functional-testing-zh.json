@@ -1,0 +1,50 @@
+{
+  "schema": "skill-quality-profile/v1",
+  "skill_dir": "skills/zh/testing-types/functional-testing",
+  "package_sha256": "9759cbde6a414c924718d23e41c6ca574f23d8f343511d9a8e755070489e8f8a",
+  "language": "zh",
+  "scope": "static package checks only",
+  "target_level": "L2",
+  "attained_level": "L1",
+  "level_review": "decision",
+  "domains": {
+    "Q1": "PASS",
+    "Q2": "UNASSESSED",
+    "Q3": "PASS",
+    "Q4": "UNASSESSED",
+    "Q5": "UNASSESSED",
+    "Q6": "UNASSESSED",
+    "Q7": "UNASSESSED"
+  },
+  "domain_evidence": {
+    "Q1": [
+      "static"
+    ],
+    "Q3": [
+      "static"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "static",
+      "path": "evidence/skill-quality/2026-12-15-sqet-static/zh-static-review.json",
+      "sha256": "1486441d033f956e821ebde913dc43fab88c846e41edab2b051cece9578bfaa2"
+    },
+    {
+      "id": "decision",
+      "path": "evidence/skill-quality/2026-12-15-sqet-static/zh-level-review.json",
+      "sha256": "b4091a96e9150a64e2e34dc38b8e6271800b40f73fcb4f755c75f3c3a18912d7"
+    }
+  ],
+  "claims": [
+    {
+      "id": "static-conformance",
+      "kind": "conformance",
+      "status": "PASS",
+      "scope": "static package checks only",
+      "evidence_ids": [
+        "static"
+      ]
+    }
+  ]
+}

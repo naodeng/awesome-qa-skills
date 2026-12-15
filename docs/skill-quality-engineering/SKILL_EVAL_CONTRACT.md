@@ -2,7 +2,7 @@
 
 # Skill Eval 契约
 
-> 版本：1.0
+> 版本：1.1
 > 关联规范：Skill Quality Evaluation Model（SQEM）
 
 ## 1. 目的
@@ -64,7 +64,7 @@ evidence:
     - artifacts
 ```
 
-不是每个 Case 都必须填写全部字段；Router case 必须按仓库主契约填写 `expected_selection`，并用受支持的 trace 记录 observed selection。
+这些字段是概念示例，不能直接作为 skill-up 配置运行。未执行时 evidence_level 为 null。显式指定 Skill 的用例无法验证自然选择，见[实践指南](./PRACTICE_GUIDE.md)。不是每个 Case 都必须填写全部字段；Router case 必须按仓库主契约填写 `expected_selection`，并用受支持的 trace 记录 observed selection。
 
 ## 3. Case 类型
 
@@ -186,11 +186,10 @@ failure:
   description: >
     当需求中的支付规则不完整时，Skill 漏掉了支付失败路径。
 
-expected:
-  behavior:
-    must:
-      - identify_missing_payment_rule
-      - preserve_unknown_business_boundary
+behavior:
+  must:
+    - identify_missing_payment_rule
+    - preserve_unknown_business_boundary
 ```
 
 Regression Case 应解释它为什么存在。
@@ -327,7 +326,7 @@ runs:
 ```yaml
 result:
   status: NOT_RUN
-  evidence_level: E1
+  evidence_level: null
 
   checks:
     trigger: NOT_RUN

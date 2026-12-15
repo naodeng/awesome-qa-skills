@@ -61,6 +61,7 @@ python3 scripts/check_docs_bilingual.py --repo-root .
 
 echo "[10/11] Validate local Skill eval rule catalog"
 python3 scripts/validate_skill_eval_rules.py
+python3 scripts/check_skill_quality_profile.py validate-all
 python3 -m unittest discover -s scripts/tests -v
 
 echo "Skills quality checks passed."
