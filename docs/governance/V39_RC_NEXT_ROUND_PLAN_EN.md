@@ -28,7 +28,7 @@ The five final pairs passed one focused development case per language on their f
 | W3 single-round historical coverage (pre-edit hashes) | All 262 / 262 language targets and 806 / 806 case IDs; current edited-hash coverage is 0 / 262 targets, 0 / 806 cases |
 | Historical two-round evidence | 48 / 262 targets and 156 / 806 cases had two PASS outcomes on pre-edit hashes; by user decision, a second round is no longer an acceptance requirement |
 | Quality Score | All 307 rerated; all canonical static scores ≥80; 307 `PARTIALLY_SCORED`, unbanded (current-package evidence is incomplete); human calibration meets thresholds on self-attestation |
-| PR #54 | Verified open / mergeable on Dec 14, 2026; five checks passed on the older `20bb654b` head on Dec 8 |
+| PR #54 | Fix commits pushed to PR #54 on Dec 15, 2026; merge and release remain after CI and review |
 
 ## 2. Workstreams and Priority
 
@@ -121,7 +121,7 @@ The 34 are still-unmatched UNKNOWN candidates, not 34 automatic additions. Revie
 
 ### W4 PR and Release
 
-1. PR #54's current remote head `20bb654b` has five successful GitHub checks (2026-12-08); the local `explore` commits remain unpushed and have no CI result yet.
+1. The latest fix commits are pushed to `explore`; use the current PR head for GitHub checks and wait for CI and review before merge.
 2. PR #54 has no unresolved inline review thread; the new commits still need later review.
 3. Merge to `main` and update release notes.
 4. Do not merge unevaluated PASS claims.
@@ -165,7 +165,7 @@ Work continues on `explore`; PR merge and release remain later stages. The Dec 1
 - `cross-provider-evaluation` v1.0.2 passed 3/3 in EN/ZH in both W3 rounds. Package hashes match W1 readiness; per-language rounds share a commit and matching before/after fingerprints. The four runs took 4.41–4.92 minutes, with no case deadline, ERROR, or stale reason; Codex emitted non-fatal project-configuration and plugin-metadata warnings.
 - The agent-context-integrity-testing v1.0.1 English Round 1 emitted generic `PASS` instead of canonical `INTACT` and is excluded; v1.0.2 now requires canonical tokens in both Skills, prompts, and success cases, and passed W1 plus both W3 rounds.
 - Run IDs, package SHA, fingerprints, report hashes, and local manifest paths for completed targets are in the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md); W1 machine-readable entries were refreshed in [readiness](data/v39-eval-readiness.json). Codex logged stream disconnects/request timeouts during the English W1 run, then retried successfully; the pairwise W3 runs had no case-level deadline or ERROR.
-- W3-Lite target-level single-round coverage is complete. Strict two-round repeats remain below threshold for 214/262 targets and 650/806 cases. Independent human judge calibration and nine-dimension scoring remain incomplete; `quality_score=NOT_SCORED`.
+- W3-Lite target-level single-round coverage is complete. Strict two-round repeats remain below threshold for 214/262 targets and 650/806 cases. Static nine-dimension scoring covers all 307 Skills, all currently `PARTIALLY_SCORED` with no band pending current-package execution evidence; the self-attested human submission meets calibration thresholds; M6 remains open because current-package execution evidence is missing.
 - Dec 10: `evaluation-cost-optimization` v1.0.6 EN/ZH W1 current-package baselines each passed 3/3. W3 has two PASS outcomes per case; the Round 2 EN full-suite 600-second deadline ERROR was recovered by a same-package `basic-success` focused retry and remains recorded. `evaluation-replay-validation` v1.0.3 EN/ZH full suites passed 3/3 in both rounds. Its initial sandboxed EN Round 1 attempt returned three Codex initialization ERRORs before evaluation output; an approved rerun with identical inputs passed 3/3, and the infrastructure ERROR remains recorded. W3 progress is 26/262 targets and 84/806 cases, with 236 targets / 722 cases remaining; the next target is `llm-abstention-evaluation`. Detailed run IDs, package hashes, input fingerprints, and raw report SHA values are in the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
 - Dec 10 additional update: W1 readiness package hashes for EN/ZH `llm-abstention-evaluation` v1.0.2 match the current packages. All four W3 full-suite runs passed 3/3, each raw report SHA-256 matches its file, and Round 1/2 input fingerprints match within each language. W3 now stands at 28/262 targets and 90/806 cases; 234 targets / 716 cases remain. Next target: `llm-uncertainty-calibration`. Full evidence is in the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
 - Dec 10 additional update: W1 readiness package hashes for EN/ZH `llm-uncertainty-calibration` v1.0.4 match the current packages. All four W3 full-suite runs passed 3/3, each raw report SHA-256 matches its file, and Round 1/2 input fingerprints match within each language. The EN Round 1 stream disconnect recovered through a CLI retry; no case deadline or ERROR occurred. W3 now stands at 30/262 targets and 96/806 cases; 232 targets / 710 cases remain. Next target: `llm-output-stability-evaluation`. Full evidence is in the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
@@ -790,16 +790,16 @@ The W3-Lite ERROR recovery queue is complete: 196/196 case attempts, with 169 PA
 
 QA-006 `ai-unit-test-generation` EN `edge-incomplete-input` ran once with gpt-6-luna at max reasoning and passed in 61.2 seconds; skill-up 0.15.0, Codex CLI 0.171.0, `--parallelism 2`. Package SHA, before/after fingerprint, and raw-report SHA were verified. Full values and manifest path are in the [W3 stability sampling record](../reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
 
-The current-W1-package W3 audit covers 806/806 unique case IDs and all 262/262 language targets. Preserve semantic FAIL; no second round is required. No W3 model Eval remains queued. The independent human Judge blind packet is ready; human judgments and statistics remain pending. Static scores cover all 307 canonical Skills (131 SCORED, 176 PARTIALLY_SCORED); the 176 partial items still lack run evidence. W3 was not rerun, so M6 remains open.
+The current-W1-package W3 audit covers 806/806 unique case IDs and all 262/262 language targets. Preserve semantic FAIL; no second round is required. No W3 model Eval remains queued. The self-attested human submission meets calibration thresholds; all 307 Skills are `PARTIALLY_SCORED` and still lack current-package execution evidence. W3 was not rerun, so M6 remains open.
 
 
 ## Dec 14, 2026 Quality Score closeout
 
-- Static nine-dimension scoring is complete for all 307 Registry canonical Skills (614 EN/ZH packages). Scores, evidence paths/lines, rationale, gaps, confidence, and run-evidence state are recorded in the Registry and [full bilingual score report](../reviews/2026-12-14-v39-quality-score-final_EN.md). 131 items are `SCORED`; 176 are `PARTIALLY_SCORED` because current-package run evidence is missing. W3 was not rerun.
-- Formal bands among the 131 `SCORED` items: 20 Stable, 110 Beta, 1 Experimental. All 307 lower-language static totals are recorded; partial items have no formal band.
-- The [independent human Judge blind packet](../reviews/2026-12-14-v39-human-judge-calibration/README_EN.md) for 60 case IDs / 61 outputs is ready. Human judgments and statistics have not been supplied; calibration remains open and M6 remains in progress. No commit or push was made.
+- Static nine-dimension scoring is complete for all 307 Registry canonical Skills (614 EN/ZH packages). Scores, evidence paths/lines, rationale, gaps, confidence, and run-evidence state are recorded in the Registry and [full bilingual score report](../reviews/2026-12-14-v39-quality-score-final_EN.md). All 307 items are `PARTIALLY_SCORED` with no band because current-package run evidence is missing. W3 was not rerun.
+- All 307 lower-language static totals are recorded; partial items have no formal band.
+- The [human submission](../reviews/2026-12-15-v39-judge-human-submission_EN.md) for 60 case IDs / 61 outputs meets calibration thresholds on self-attestation; independence still relies on that self-attestation. M6 remains in progress because current-package execution evidence is missing. This report and the Registry are committed and pushed with PR #54.
 
-Dec 15 calibration remediation. Fourteen Skill pairs were revised and patch versions bumped. See the [remediation record](../reviews/2026-12-15-v39-judge-remediation_EN.md). Historical scores and W3 labels are retained. Affected static Eval Coverage was reviewed and bilingual planning scores changed from 8/10 to 6/10. Independent calibration and current-package execution evidence remain open, so M6 remains open.
+Dec 15 calibration remediation. Fourteen Skill pairs were revised and patch versions bumped. See the [remediation record](../reviews/2026-12-15-v39-judge-remediation_EN.md). Historical scores and W3 labels are retained. Affected static Eval Coverage was reviewed and bilingual planning scores changed from 8/10 to 6/10. The self-attested human submission meets calibration thresholds; current-package execution evidence remains open, so M6 remains open.
 
 Dec 15 assisted recheck: 57/61, κ 0.8691 and boundary 20/20. Independence flags remain false and M6 remains open. [Judge recheck](../reviews/2026-12-15-v39-judge-assisted-recheck_EN.md)
 

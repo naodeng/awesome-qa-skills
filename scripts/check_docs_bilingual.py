@@ -209,6 +209,62 @@ PROJECT_PAIRS = (
         "docs/reviews/2026-11-30-v3.9-rc-batch-6_EN.md",
     ),
     (
+        "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md",
+        "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-06-v39-p1-capability-overlap-review.md",
+        "docs/reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-06-v39-script-grader-calibration.md",
+        "docs/reviews/2026-12-06-v39-script-grader-calibration_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-07-v39-qa115-dependency-eval.md",
+        "docs/reviews/2026-12-07-v39-qa115-dependency-eval_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-07-v39-w3-stability-sampling.md",
+        "docs/reviews/2026-12-07-v39-w3-stability-sampling_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-14-v39-human-judge-calibration/README.md",
+        "docs/reviews/2026-12-14-v39-human-judge-calibration/README_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-14-v39-quality-score-batch-01.md",
+        "docs/reviews/2026-12-14-v39-quality-score-batch-01_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-14-v39-quality-score-final.md",
+        "docs/reviews/2026-12-14-v39-quality-score-final_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-15-v39-canonical-score-followup.md",
+        "docs/reviews/2026-12-15-v39-canonical-score-followup_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-15-v39-independent-review-preparation.md",
+        "docs/reviews/2026-12-15-v39-independent-review-preparation_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-15-v39-judge-assisted-recheck.md",
+        "docs/reviews/2026-12-15-v39-judge-assisted-recheck_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-15-v39-judge-calibration.md",
+        "docs/reviews/2026-12-15-v39-judge-calibration_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-15-v39-judge-human-submission.md",
+        "docs/reviews/2026-12-15-v39-judge-human-submission_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-15-v39-judge-remediation.md",
+        "docs/reviews/2026-12-15-v39-judge-remediation_EN.md",
+    ),
+    (
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design.md",
         "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design_EN.md",
     ),

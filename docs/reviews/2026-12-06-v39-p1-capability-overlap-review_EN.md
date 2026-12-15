@@ -1,3 +1,5 @@
+<div align="right"><a href="./2026-12-06-v39-p1-capability-overlap-review.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
+
 # v3.9-RC P1 Capability Overlap Review
 
 **Date:** 2026-12-06

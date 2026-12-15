@@ -6414,6 +6414,12 @@
     "errors": 0
   },
   "status": "FAIL",
+  "evidence_freshness": {
+    "checked_at": "2026-12-15",
+    "current_package_targets": 0,
+    "stale_package_hash_targets": 262,
+    "note": "All 262 target packages were edited during the bilingual quality remediation on 2026-12-14/15. The package hashes, case states, and PASS/FAIL totals in targets are historical; Registry eval_execution is NOT_RUN or INSUFFICIENT_EVIDENCE for these Skills until current-package runs are archived."
+  },
   "blockers": [
     "agent-excessive-agency-testing current v1.0.2 Codex W1 baselines: EN and ZH each 2/3 PASS; basic-success FAILs on the required AEA verdict/control token. Keep this package out of W3 until the output contract is repaired and a new current-package W1 baseline passes."
   ],

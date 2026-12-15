@@ -46,7 +46,7 @@
 | W3 单轮历史覆盖（修改前哈希） | 262 / 262 language targets、806 / 806 case IDs；当前修改后哈希覆盖 0 / 262 targets、0 / 806 cases |
 | 历史双轮证据 | 48 / 262 targets、156 / 806 cases 在修改前哈希有两次 PASS；按用户决定，第二轮不再是验收要求 |
 | `quality_score` | 307 `PARTIALLY_SCORED`、无正式等级；614 个语言包均有静态九维分数；307/307 canonical 静态总分 ≥80；人工校准按自述达标 |
-| PR #54 | 2026-12-14 核验为 Open / mergeable；2026-12-08 旧 head `20bb654b` 的 5 项 checks 成功 |
+| PR #54 | 2026-12-15 修复提交已推送至 PR #54；合并与发布仍待在 CI 与 review 后执行 |
 
 ## 3. 阶段计划
 
@@ -94,7 +94,7 @@
 - 等 CI，处理 review，合并 `main`。
 - 发布说明写清已评测/未评测边界。
 - 退出：PR 合并、发布记录、回滚方案。
-- 2026-12-08 核对：PR #54 无未解决 inline review threads；5 项成功 checks 只对应远端 head `20bb654b`，不覆盖本地未推送提交。本轮工作继续在 `explore`；推送、合并与发布仍属于后续阶段。
+- 2026-12-08 核对：PR #54 无未解决 inline review threads；5 项成功 checks 只对应当时远端 head `20bb654b`。后续修复提交已推送到 `explore` 并进入 PR #54；合并与发布仍属于后续阶段。
 
 ## 5. 决策规则
 
@@ -128,9 +128,9 @@
 
 ## 8. 建议执行顺序
 
-W1 当前包 Eval 证据修复（已完成） → W2 34 项语义决策（已完成） → QA-115 v1.1.10 双语全套已跑：目标各 8/8 PASS、控制各 4 个静态 gate FAIL、0 ERROR → W3 单轮 case 覆盖（已完成；262/262 targets、806/806 case IDs 均有有效终态） → 九维静态评分（已记录：131 SCORED、176 PARTIALLY_SCORED） → 独立 Judge 人工校准（用户采用 Codex 辅助判定，阈值未通过） → W4 PR 准备。
+W1/W3 readiness 与 case 结果（修改前包哈希的历史快照：262/262 targets、806/806 W3 case IDs） → 双语 Prompt/质量修复（已完成；307 个 ZH 总分均 ≥80） → 当前包 W1/W3 证据（按用户决定未重跑；0/262、0/806） → 307 项部分静态评分记录、无等级 → 人工 Judge 校准（人工提交按署名自述达标，独立性与当前包运行证据仍待核验） → W4 PR 准备
 
-截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。QA-076 v1.0.7 的 EN/ZH 三例各有一次 PASS。QA-006 EN 的 `edge-incomplete-input` 于 2026-12-14 单独执行一次并 PASS，补齐此前无最终 report 的中断记录。对当前 W1 包哈希的审计扫描 697 份有效 W3 manifest，验证 raw report SHA、前后输入指纹和 case 终态一致后，覆盖为 806/806 case IDs、262/262 language targets；重复记录按 case ID 去重，语义 FAIL 保留，不计为 PASS。按用户决定，双轮不再是验收门槛；已有 48/262 targets、156/806 cases 的双轮 PASS 只作为历史证据。60 个 case ID / 61 条输出的[独立人工 Judge 盲审包](../reviews/2026-12-14-v39-human-judge-calibration/README.md)已生成，人工判定仍待完成；307 项静态九维评分已记录（131 SCORED、176 PARTIALLY_SCORED），详见[全量报告](../reviews/2026-12-14-v39-quality-score-final.md)。完整运行指纹见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
+截至 2026-12-14：W3-Lite ERROR 恢复队列完成 196/196 次 case attempt（169 PASS、26 FAIL、1 ERROR；这是 attempt 计数，不是唯一 case 总数），37/37 个候选完成。QA-076 v1.0.7 的 EN/ZH 三例各有一次 PASS。QA-006 EN 的 `edge-incomplete-input` 于 2026-12-14 单独执行一次并 PASS，补齐此前无最终 report 的中断记录。对当前 W1 包哈希的审计扫描 697 份有效 W3 manifest，验证 raw report SHA、前后输入指纹和 case 终态一致后，覆盖为 806/806 case IDs、262/262 language targets；重复记录按 case ID 去重，语义 FAIL 保留，不计为 PASS。按用户决定，双轮不再是验收门槛；已有 48/262 targets、156/806 cases 的双轮 PASS 只作为历史证据。60 个 case ID / 61 条输出的[独立人工 Judge 盲审包](../reviews/2026-12-14-v39-human-judge-calibration/README.md)已生成；人工提交按署名自述达到校准阈值。307 项静态九维评分均已记录为 `PARTIALLY_SCORED`、无等级，详见[全量报告](../reviews/2026-12-14-v39-quality-score-final.md)。完整运行指纹见[稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 
 当前匹配状态可在仓库根目录用 `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json` 重算。该输出只证明文件结构与名称匹配，不形成语义结论或候选批准。
 

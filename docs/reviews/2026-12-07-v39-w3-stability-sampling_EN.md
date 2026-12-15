@@ -62,10 +62,10 @@ These are observed model outputs that failed the current Eval. They do not by th
 
 ## Conclusion and follow-up
 
-- W3 single-round case coverage is complete; semantic FAILs remain Eval results, and strict two-round evidence is no longer an exit requirement. Single-round results do not establish an overall stability or flake rate. Static nine-dimension scores for all 307 Skills are recorded separately, with 131 `SCORED` and 176 `PARTIALLY_SCORED`; see the [full score report](2026-12-14-v39-quality-score-final_EN.md). The [independent human Judge blind packet](2026-12-14-v39-human-judge-calibration/README_EN.md) for 60 case IDs / 61 outputs is ready; human judgments remain pending.
+- W3 single-round case coverage is complete; semantic FAILs remain Eval results, and strict two-round evidence is no longer an exit requirement. Single-round results do not establish an overall stability or flake rate. Static nine-dimension scores for all 307 Skills are recorded separately, with all 307 currently `PARTIALLY_SCORED` and unbanded; see the [full score report](2026-12-14-v39-quality-score-final_EN.md). The [human submission](2026-12-15-v39-judge-human-submission_EN.md) for 60 case IDs / 61 outputs meets calibration thresholds on self-attestation; independence still relies on that self-attestation.
 - Historical FAILs exposed casing, hyphenation, synonym, and heading dependencies; current-package assertions have since been revised. The W3 sample is still too small to calculate an overall stability or flake rate.
 - As of Dec 14, valid current-package W3 terminal evidence covers 806/806 unique case IDs and all 262/262 language targets. The ERROR recovery queue recorded 196 case attempts: 169 PASS, 26 FAIL, and 1 ERROR; these are attempt counts, not replacements for original case outcomes.
-- W3 PASS/FAIL is not converted into nine-dimension points and does not replace independent human semantic calibration. Registry scoring states are `SCORED` / `PARTIALLY_SCORED`; M6 remains in progress until human calibration is reviewed.
+- W3 PASS/FAIL is not converted into nine-dimension points and does not replace independent human semantic calibration. All 307 Registry scoring states are currently `PARTIALLY_SCORED`, unbanded; human calibration meets thresholds on self-attestation; current-package execution evidence is still missing, so M6 remains in progress.
 
 ## Update (2026-12-08)
 

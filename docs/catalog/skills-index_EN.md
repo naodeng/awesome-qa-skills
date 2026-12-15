@@ -80,7 +80,6 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `test-obligation-extraction` | [中文](../../skills/zh/testing-types/test-obligation-extraction/) | [English](../../skills/en/testing-types/test-obligation-extraction/) |
 | `test-oracle-design` | [中文](../../skills/zh/testing-types/test-oracle-design/) | [English](../../skills/en/testing-types/test-oracle-design/) |
 | `fake-test-detection` | [中文](../../skills/zh/testing-types/fake-test-detection/) | [English](../../skills/en/testing-types/fake-test-detection/) |
-
 | `test-oracle-validation` | [中文](../../skills/zh/testing-types/test-oracle-validation/) | [English](../../skills/en/testing-types/test-oracle-validation/) |
 | `test-implementation-coupling-review` | [中文](../../skills/zh/testing-types/test-implementation-coupling-review/) | [English](../../skills/en/testing-types/test-implementation-coupling-review/) |
 | `test-mock-effectiveness-analysis` | [中文](../../skills/zh/testing-types/test-mock-effectiveness-analysis/) | [English](../../skills/en/testing-types/test-mock-effectiveness-analysis/) |
@@ -106,7 +105,6 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `ai-test-repair` | [中文](../../skills/zh/testing-types/ai-test-repair/) | [English](../../skills/en/testing-types/ai-test-repair/) |
 | `test-repair-validation` | [中文](../../skills/zh/testing-types/test-repair-validation/) | [English](../../skills/en/testing-types/test-repair-validation/) |
 | `self-healing-test-review` | [中文](../../skills/zh/testing-types/self-healing-test-review/) | [English](../../skills/en/testing-types/self-healing-test-review/) |
-
 | `contract-drift-analysis` | [中文](../../skills/zh/testing-types/contract-drift-analysis/) | [English](../../skills/en/testing-types/contract-drift-analysis/) |
 | `business-workflow-testing` | [中文](../../skills/zh/testing-types/business-workflow-testing/) | [English](../../skills/en/testing-types/business-workflow-testing/) |
 | `cross-system-e2e-testing` | [中文](../../skills/zh/testing-types/cross-system-e2e-testing/) | [English](../../skills/en/testing-types/cross-system-e2e-testing/) |
@@ -203,7 +201,6 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `test-runtime-optimization` | [中文](../../skills/zh/testing-types/test-runtime-optimization/) | [English](../../skills/en/testing-types/test-runtime-optimization/) |
 | `test-maintenance-cost-analysis` | [中文](../../skills/zh/testing-types/test-maintenance-cost-analysis/) | [English](../../skills/en/testing-types/test-maintenance-cost-analysis/) |
 | `quality-productivity-metrics` | [中文](../../skills/zh/testing-types/quality-productivity-metrics/) | [English](../../skills/en/testing-types/quality-productivity-metrics/) |
-
 | `evaluation-regression-analysis` | [中文](../../skills/zh/testing-types/evaluation-regression-analysis/) | [English](../../skills/en/testing-types/evaluation-regression-analysis/) |
 | `evaluation-failure-taxonomy` | [中文](../../skills/zh/testing-types/evaluation-failure-taxonomy/) | [English](../../skills/en/testing-types/evaluation-failure-taxonomy/) |
 | `evaluation-result-variance-analysis` | [中文](../../skills/zh/testing-types/evaluation-result-variance-analysis/) | [English](../../skills/en/testing-types/evaluation-result-variance-analysis/) |
@@ -241,7 +238,6 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `api-rate-limit-testing` | [中文](../../skills/zh/testing-types/api-rate-limit-testing/) | [English](../../skills/en/testing-types/api-rate-limit-testing/) |
 | `api-version-compatibility-testing` | [中文](../../skills/zh/testing-types/api-version-compatibility-testing/) | [English](../../skills/en/testing-types/api-version-compatibility-testing/) |
 | `api-error-contract-testing` | [中文](../../skills/zh/testing-types/api-error-contract-testing/) | [English](../../skills/en/testing-types/api-error-contract-testing/) |
-
 | `ai-code-change-verification` | [中文](../../skills/zh/testing-types/ai-code-change-verification/) | [English](../../skills/en/testing-types/ai-code-change-verification/) |
 | `agent-generated-pr-validation` | [中文](../../skills/zh/testing-types/agent-generated-pr-validation/) | [English](../../skills/en/testing-types/agent-generated-pr-validation/) |
 | `ai-bugfix-verification` | [中文](../../skills/zh/testing-types/ai-bugfix-verification/) | [English](../../skills/en/testing-types/ai-bugfix-verification/) |
@@ -268,7 +264,6 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `ui-test-wait-strategy-review` | [中文](../../skills/zh/testing-types/ui-test-wait-strategy-review/) | [English](../../skills/en/testing-types/ui-test-wait-strategy-review/) |
 | `visual-regression-testing` | [中文](../../skills/zh/testing-types/visual-regression-testing/) | [English](../../skills/en/testing-types/visual-regression-testing/) |
 | `cross-browser-testing` | [中文](../../skills/zh/testing-types/cross-browser-testing/) | [English](../../skills/en/testing-types/cross-browser-testing/) |
-
 | `data-pipeline-testing` | [中文](../../skills/zh/testing-types/data-pipeline-testing/) | [English](../../skills/en/testing-types/data-pipeline-testing/) |
 | `data-reconciliation-testing` | [中文](../../skills/zh/testing-types/data-reconciliation-testing/) | [English](../../skills/en/testing-types/data-reconciliation-testing/) |
 | `data-migration-validation` | [中文](../../skills/zh/testing-types/data-migration-validation/) | [English](../../skills/en/testing-types/data-migration-validation/) |
@@ -333,7 +328,6 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | Skill | 中文 | English |
 | --- | --- | --- |
 | `ai-feature-testing` | [中文](../../skills/zh/testing-types/ai-feature-testing/) | [English](../../skills/en/testing-types/ai-feature-testing/) |
-
 | `ai-coding-task-quality-review` | [中文](../../skills/zh/testing-types/ai-coding-task-quality-review/) | [English](../../skills/en/testing-types/ai-coding-task-quality-review/) |
 | `ai-implementation-plan-review` | [中文](../../skills/zh/testing-types/ai-implementation-plan-review/) | [English](../../skills/en/testing-types/ai-implementation-plan-review/) |
 | `ai-test-generation-strategy` | [中文](../../skills/zh/testing-types/ai-test-generation-strategy/) | [English](../../skills/en/testing-types/ai-test-generation-strategy/) |
@@ -402,7 +396,6 @@ See the [v1.5.2 Composition Catalog](skills-composition_EN.md) for route and com
 | `agent-long-running-testing` | [中文](../../skills/zh/testing-types/agent-long-running-testing/) | [English](../../skills/en/testing-types/agent-long-running-testing/) |
 | `multi-agent-testing` | [中文](../../skills/zh/testing-types/multi-agent-testing/) | [English](../../skills/en/testing-types/multi-agent-testing/) |
 | `ai-safety-testing` | [中文](../../skills/zh/testing-types/ai-safety-testing/) | [English](../../skills/en/testing-types/ai-safety-testing/) |
-
 | `agent-scope-drift-review` | [中文](../../skills/zh/testing-types/agent-scope-drift-review/) | [English](../../skills/en/testing-types/agent-scope-drift-review/) |
 | `agent-task-completion-verification` | [中文](../../skills/zh/testing-types/agent-task-completion-verification/) | [English](../../skills/en/testing-types/agent-task-completion-verification/) |
 | `ai-data-leakage-testing` | [中文](../../skills/zh/testing-types/ai-data-leakage-testing/) | [English](../../skills/en/testing-types/ai-data-leakage-testing/) |

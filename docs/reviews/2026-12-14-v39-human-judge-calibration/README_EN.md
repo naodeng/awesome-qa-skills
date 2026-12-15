@@ -1,3 +1,5 @@
+<div align="right"><a href="./README.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
+
 > On Dec 15, the user agreed to use Codex assisted judgments. Calibration did not meet the thresholds. Independent blinded review remains unverified. See the [calibration record](../2026-12-15-v39-judge-calibration_EN.md). This packet now contains judgments and is no longer blinded.
 
 # v3.9-RC Independent Human Judge Blind Review Packet

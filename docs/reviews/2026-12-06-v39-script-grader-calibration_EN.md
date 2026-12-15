@@ -1,3 +1,5 @@
+<div align="right"><a href="./2026-12-06-v39-script-grader-calibration.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
+
 # v3.9-RC Script Judge Calibration Probes
 
 **Date:** 2026-12-06

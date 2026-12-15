@@ -234,7 +234,7 @@ def complete_skill(**overrides):
         "governance_evidence": "skills/zh/testing-types/sample/SKILL.md",
         "evidence_paths": ["skills/zh/testing-types/sample/SKILL.md"],
         "quality_score": {"state": "NOT_SCORED"},
-        "eval_execution": {"state": "NOT_RUN"},
+        "eval_execution": {"state": "NOT_RUN", "reason": "No model execution recorded."},
         "lifecycle": {"state": "UNASSESSED", "reason": "No use evidence."},
     }
     skill.update(overrides)
@@ -998,6 +998,77 @@ class GovernanceMatrixTest(unittest.TestCase):
     def test_rejects_scored_entry_without_dimensions_and_evidence(self):
         skill = complete_skill(quality_score={"state": "SCORED", "dimensions": {}})
         self.assertEqual(matrix.validate_skill(skill), ["SCORED requires nine dimensions", "SCORED requires evidence"])
+
+    def test_rejects_eval_execution_without_reason_or_invalid_state(self):
+        skill = complete_skill(eval_execution={"state": "NOT_RUN"})
+        self.assertIn("eval_execution requires a reason", matrix.validate_skill(skill))
+        skill = complete_skill(eval_execution={"state": "PASSED", "reason": "typo"})
+        self.assertIn("invalid eval_execution state", matrix.validate_skill(skill))
+
+    def test_rejects_pass_claim_without_readiness_target_or_current_hash(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for language in matrix.LANGUAGES:
+                directory = root / "skills" / language / "testing-types" / "demo"
+                directory.mkdir(parents=True)
+                (directory / "SKILL.md").write_text(
+                    f"---\nname: demo\ndescription: fixture {language}\n---\n",
+                    encoding="utf-8",
+                )
+            registry = matrix.parse_registry(
+                {
+                    "skills": [
+                        {
+                            "slug": "demo",
+                            "zh_path": "skills/zh/testing-types/demo",
+                            "en_path": "skills/en/testing-types/demo",
+                            "eval_execution": {"state": "PASS", "reason": "fixture"},
+                        }
+                    ],
+                    "candidates": [],
+                }
+            )
+            readiness_path = root / "docs/governance/data/v39-eval-readiness.json"
+            readiness_path.parent.mkdir(parents=True)
+            readiness_path.write_text(json.dumps({"targets": []}), encoding="utf-8")
+            self.assertIn(
+                "demo: eval_execution PASS requires a readiness target for zh",
+                matrix.validate_eval_execution_evidence(registry, root),
+            )
+            zh_hash = matrix.package_manifest(root / "skills/zh/testing-types/demo")[0]
+            en_hash = matrix.package_manifest(root / "skills/en/testing-types/demo")[0]
+            readiness = {
+                "targets": [
+                    {
+                        "skill": "demo",
+                        "language": "zh",
+                        "execution": "PASS",
+                        "case_status": "PASS",
+                        "passed": 3,
+                        "total": 3,
+                        "package_sha256": zh_hash,
+                    },
+                    {
+                        "skill": "demo",
+                        "language": "en",
+                        "execution": "PASS",
+                        "case_status": "PASS",
+                        "passed": 3,
+                        "total": 3,
+                        "package_sha256": en_hash,
+                    },
+                ]
+            }
+            readiness_path.write_text(json.dumps(readiness), encoding="utf-8")
+            self.assertEqual(matrix.validate_eval_execution_evidence(registry, root), [])
+            (root / "skills/en/testing-types/demo/SKILL.md").write_text(
+                "---\nname: demo\ndescription: changed\n---\n",
+                encoding="utf-8",
+            )
+            self.assertIn(
+                "demo: eval_execution PASS is stale for en; the current package hash does not match readiness",
+                matrix.validate_eval_execution_evidence(registry, root),
+            )
 
     def test_rejects_stable_lifecycle_without_review_evidence(self):
         skill = complete_skill(lifecycle={"state": "STABLE", "reason": "Looks good", "evidence_paths": []})

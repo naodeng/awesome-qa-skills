@@ -28,7 +28,7 @@
 | W3 单轮历史覆盖（修改前哈希） | 262 / 262 language targets、806 / 806 case IDs；当前修改后哈希覆盖 0 / 262 targets、0 / 806 cases |
 | 历史双轮证据 | 48 / 262 targets、156 / 806 cases 在修改前哈希有两次 PASS；按用户决定，第二轮不再是验收要求 |
 | Quality Score | 307 项已重评；全库 canonical 静态总分均 ≥80；307 `PARTIALLY_SCORED`、无等级（当前包证据不足）；人工校准按自述达标 |
-| PR #54 | 2026-12-14 核验为 Open / mergeable；2026-12-08 旧 head `20bb654b` 的 5 项 checks 成功 |
+| PR #54 | 2026-12-15 修复提交已推送至 PR #54；合并与发布仍待在 CI 与 review 后执行 |
 
 ## 2. 工作流与优先级
 
@@ -121,7 +121,7 @@
 
 ### W4 PR 与发布
 
-1. PR #54 当前远端 head `20bb654b` 的 5 项 GitHub checks 已成功（2026-12-08）；本地 `explore` 尚有未推送提交，因此尚无对应 CI 结果。
+1. PR #54 的最新修复提交已推送到 `explore`；以 PR 当前 head 的 GitHub checks 为准，合并前需等待 CI 与 review。
 2. PR #54 当前无未解决 inline review thread；新提交仍需后续 review。
 3. 合并到 `main`，更新 release notes。
 4. 不合入未评测的 PASS 声明。
@@ -167,7 +167,7 @@ W1/W3 历史运行证据（修改前包哈希：W3 曾覆盖 262/262 targets、8
 - `cross-provider-evaluation` v1.0.2 EN/ZH 两轮 W3 重复均为 3/3 PASS；包哈希与 W1 readiness 一致，各语言两轮提交号及前后输入指纹匹配。四次运行用时 4.41–4.92 分钟，无 case deadline、ERROR 或 stale reason；Codex 项目配置和插件 metadata 警告均为非致命。
 - agent-context-integrity-testing v1.0.1 EN Round 1 曾输出通用 `PASS` 而未使用规范判定 `INTACT`，不计入；v1.0.2 双语 Skill、prompt 与成功用例已明确规范 token，W1 和两轮 W3 均通过。
 - 所有已完成目标的证据表、run IDs、package SHA、输入指纹、raw report SHA 与本地 manifest 路径见[W3 稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)；W1 机器可读条目已更新见 [readiness](data/v39-eval-readiness.json)。英文 W1 执行中出现 Codex stream disconnect/request timeout，CLI 重试后通过；有效 case 结果均无 deadline / ERROR。
-- W3-Lite 逐目标单轮覆盖已完成；严格双轮仍有 214/262 targets、650/806 cases 未满足两次 PASS（仅历史统计，不是当前验收条件）。双语九维静态评分已覆盖 307 项；131 `SCORED`、176 `PARTIALLY_SCORED`。独立人工 Judge 盲审包已生成，人工判定尚未完成；M6 仍开放。
+- W3-Lite 逐目标单轮覆盖已完成；严格双轮仍有 214/262 targets、650/806 cases 未满足两次 PASS（仅历史统计，不是当前验收条件）。双语九维静态评分已覆盖 307 项，当前 307 项均为 `PARTIALLY_SCORED`、无等级（等待当前包运行证据）；人工提交按署名自述达到校准阈值；M6 仍因当前包运行证据不足保持开放。
 - 2026-12-10：`evaluation-cost-optimization` v1.0.6 的 W1 EN/ZH 基线均 3/3 PASS；W3 每个 case 有两次 PASS，Round 2 EN 全套的 600 秒 deadline ERROR 由同包 focused retry 补齐但仍保留。随后 `evaluation-replay-validation` v1.0.3 EN/ZH 两轮全套均 3/3 PASS；EN Round 1 的一次沙箱内 Codex 初始化尝试为 3 ERROR，同输入获批重跑通过且原 ERROR 保留。W3 现为 26/262 targets、84/806 cases，剩余 236 targets / 722 cases；下一目标为 `llm-abstention-evaluation`。详细 run IDs、包哈希、输入指纹与 raw report SHA 见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 - 2026-12-10 追加：`llm-abstention-evaluation` v1.0.2 的 EN/ZH W1 readiness 包哈希与当前包一致；W3 两轮完整套件四次均 3/3 PASS，四份 raw report SHA-256 均与文件匹配，两种语言各自的两轮输入指纹匹配。W3 现为 28/262 targets、90/806 cases；剩余 234 targets / 716 cases，下一目标 `llm-uncertainty-calibration`。完整证据见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 - 2026-12-10 追加：`llm-uncertainty-calibration` v1.0.4 EN/ZH W1 readiness 包哈希与当前包一致；W3 两轮完整套件四次均 3/3 PASS，四份 raw report SHA-256 均与文件匹配，两种语言各自的两轮输入指纹匹配。EN Round 1 的 stream disconnect 经 CLI 自动重试后通过，无 case deadline 或 ERROR。W3 现为 30/262 targets、96/806 cases；剩余 232 targets / 710 cases，下一目标 `llm-output-stability-evaluation`。完整证据见[W3 抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
@@ -792,16 +792,16 @@ W3-Lite ERROR 恢复队列已完成 196/196 个 case attempt：169 PASS、26 FAI
 
 QA-006 `ai-unit-test-generation` EN `edge-incomplete-input` 按 gpt-6-luna / max 单独执行一次，PASS，耗时 61.2 秒；skill-up 0.15.0、Codex CLI 0.171.0、`--parallelism 2`。运行包 SHA、前后指纹和 raw report SHA 已核对，详细值与 manifest 路径见[W3 稳定性抽样记录](../reviews/2026-12-07-v39-w3-stability-sampling.md)。
 
-当前 W1 包哈希 W3 审计覆盖 806/806 个唯一 case ID、262/262 个语言目标；semantic FAIL 保留为 FAIL，不做第二轮。当前无待跑 W3 model Eval。独立人工 Judge 盲审包已生成，人工判定和统计待完成；176 个 PARTIALLY_SCORED 项仍缺运行证据并保持部分评分。本轮不重跑 W3。
+当前 W1 包哈希 W3 审计覆盖 806/806 个唯一 case ID、262/262 个语言目标；semantic FAIL 保留为 FAIL，不做第二轮。当前无待跑 W3 model Eval。人工提交按署名自述达到校准阈值；307 项均为 `PARTIALLY_SCORED`，仍缺当前包运行证据。本轮不重跑 W3。
 
 
 ## 2026-12-14 Quality Score 收尾
 
-- 全部 307 个 Registry canonical Skill（614 个 EN/ZH 语言包）已完成静态九维评分；分数、证据路径/行号、理由、缺口、置信度和运行证据状态已写入 Registry 与[全量双语评分报告](../reviews/2026-12-14-v39-quality-score-final.md)。131 项为 `SCORED`，176 项因缺当前包运行证据为 `PARTIALLY_SCORED`；本轮未重跑 W3。
-- 正式等级分布（仅 131 个 `SCORED` 项）：20 Stable、110 Beta、1 Experimental。所有 307 项的 canonical 较低语言静态分均有记录；部分评分项不赋正式等级。
-- 独立人工 Judge 校准仍待完成：60 个 case ID / 61 条输出的[盲审包](../reviews/2026-12-14-v39-human-judge-calibration/README.md)已生成，但人工判定和统计尚未执行；M6 保持进行中。未提交或推送。
+- 全部 307 个 Registry canonical Skill（614 个 EN/ZH 语言包）已完成静态九维评分；分数、证据路径/行号、理由、缺口、置信度和运行证据状态已写入 Registry 与[全量双语评分报告](../reviews/2026-12-14-v39-quality-score-final.md)。307 项均为 `PARTIALLY_SCORED`、无等级（缺当前包运行证据）；本轮未重跑 W3。
+- 所有 307 项的 canonical 较低语言静态分均有记录；部分评分项不赋正式等级。
+- 60 个 case ID / 61 条输出的[人工提交](../reviews/2026-12-15-v39-judge-human-submission.md)按署名自述达到校准阈值；独立性仍采用自述证据；M6 因当前包运行证据不足保持进行中。本报告与 Registry 已随 PR #54 提交并推送。
 
-2026-12-15 校准修复更新。已修订 14 对 Skill 并升 patch 版本，详见[分歧修复记录](../reviews/2026-12-15-v39-judge-remediation.md)。历史评分与 W3 标签保留。已复核受影响的静态 Eval Coverage，计划评估双语由 8/10 调为 6/10。独立校准和当前包运行证据仍未完成，M6 保持开放。
+2026-12-15 校准修复更新。已修订 14 对 Skill 并升 patch 版本，详见[分歧修复记录](../reviews/2026-12-15-v39-judge-remediation.md)。历史评分与 W3 标签保留。已复核受影响的静态 Eval Coverage，计划评估双语由 8/10 调为 6/10。人工提交按署名自述达到校准阈值；当前包运行证据仍未完成，M6 保持开放。
 
 2026-12-15 辅助复核得到 57/61、κ 0.8691、边界 20/20。独立性声明为 false，M6 仍开放。 [Judge recheck](../reviews/2026-12-15-v39-judge-assisted-recheck.md)
 

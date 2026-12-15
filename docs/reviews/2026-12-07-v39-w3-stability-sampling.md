@@ -62,10 +62,10 @@ QA-006 `ai-unit-test-generation` EN `edge-incomplete-input` 单 case 恢复：sk
 
 ## 结论与后续
 
-- W3 单轮 case 覆盖已完成；语义 FAIL 仍按 Eval 结果保留，严格双轮不再是退出门槛。单轮结果不形成全量稳定率或 flake 率。307 个 Skill 的静态九维评分已另行记录，131 项 `SCORED`、176 项 `PARTIALLY_SCORED`，见[全量评分报告](2026-12-14-v39-quality-score-final.md)。60 个 case ID / 61 条输出的[独立人工 Judge 盲审包](2026-12-14-v39-human-judge-calibration/README.md)已生成，人工判定仍待完成。
+- W3 单轮 case 覆盖已完成；语义 FAIL 仍按 Eval 结果保留，严格双轮不再是退出门槛。单轮结果不形成全量稳定率或 flake 率。307 个 Skill 的静态九维评分已另行记录，当前 307 项均为 `PARTIALLY_SCORED`、无等级，见[全量评分报告](2026-12-14-v39-quality-score-final.md)。60 个 case ID / 61 条输出的[人工提交](2026-12-15-v39-judge-human-submission.md)按署名自述达到校准阈值；独立性仍采用自述证据。
 - 历史 FAIL 曾暴露大小写、连字符、近义表达和标题依赖；相关当前包断言已修订。W3 样本仍不足以计算全量稳定率或 flake 率。
 - 截至 2026-12-14，当前包的有效 W3 终态覆盖 806/806 case IDs、262/262 language targets。ERROR 恢复队列共 196 次 case attempt：169 PASS、26 FAIL、1 ERROR；此为 attempt 计数，不覆盖原始 case 终态。
-- W3 的 PASS/FAIL 不折算为九维分数，也不替代独立人工语义校准。评分状态按 Registry 分别为 `SCORED` / `PARTIALLY_SCORED`；M6 因人工校准仍待审而保持进行中。
+- W3 的 PASS/FAIL 不折算为九维分数，也不替代独立人工语义校准。评分状态按 Registry 当前 307 项均为 `PARTIALLY_SCORED`、无等级；人工校准按署名自述达标；当前包运行证据仍缺，M6 保持进行中。
 
 ## 2026-12-08 更新
 

@@ -12,6 +12,11 @@ try:
 except ImportError:  # pragma: no cover - direct script execution
     from virtual_domains import catalog_skill_headings, load_required_catalog
 
+try:
+    from .run_skill_eval_with_evidence import package_manifest
+except ImportError:  # pragma: no cover - direct script execution
+    from run_skill_eval_with_evidence import package_manifest
+
 
 VALID_STATUSES = {
     "Existing", "Enhance", "Merge", "Match", "Planned-P0", "Planned-P1",
@@ -23,6 +28,9 @@ VALID_DECISION_STATES = {"PROPOSED", "REVIEWED_WITH_LIMITATION", "REVIEWED"}
 VALID_MATCH_REVIEW_CONCLUSIONS = {"EXISTING", "MATCH", "ENHANCE", "MERGE"}
 VALID_MATCH_REVIEW_STATES = {"REVIEWED_WITH_LIMITATION"}
 VALID_SCORE_STATES = {"NOT_SCORED", "PARTIALLY_SCORED", "SCORED"}
+VALID_EVAL_EXECUTION_STATES = {
+    "UNASSESSED", "NOT_RUN", "PASS", "FAIL", "BLOCKED", "INSUFFICIENT_EVIDENCE",
+}
 VALID_LIFECYCLE_STATES = {"UNASSESSED", "EXPERIMENTAL", "STABLE", "MAINTENANCE", "DEPRECATED", "ARCHIVED"}
 VALID_PROJECT_ACCEPTANCE_STATES = {"COMPLETE", "INCOMPLETE", "BLOCKED"}
 MATCH_FIELDS = ("name", "purpose", "inputs", "outputs", "decision_logic", "workflow_role")
@@ -155,6 +163,11 @@ def validate_skill(skill: dict[str, object], domain_ids: set[str] | None = None)
             errors.append("SCORED requires nine dimensions")
         if not str(score.get("evidence", "")).strip():
             errors.append("SCORED requires evidence")
+    execution = skill.get("eval_execution", {})
+    if not isinstance(execution, dict) or execution.get("state") not in VALID_EVAL_EXECUTION_STATES:
+        errors.append("invalid eval_execution state")
+    elif not str(execution.get("reason", "")).strip():
+        errors.append("eval_execution requires a reason")
     lifecycle = skill.get("lifecycle", {})
     if not isinstance(lifecycle, dict) or lifecycle.get("state") not in VALID_LIFECYCLE_STATES:
         errors.append("invalid lifecycle state")
@@ -163,6 +176,74 @@ def validate_skill(skill: dict[str, object], domain_ids: set[str] | None = None)
             errors.append("lifecycle requires a reason")
         if lifecycle["state"] != "UNASSESSED" and not lifecycle.get("evidence_paths"):
             errors.append(f"{lifecycle['state']} lifecycle requires evidence_paths")
+    return errors
+
+
+def validate_eval_execution_evidence(
+    registry: GovernanceRegistry,
+    root: Path,
+) -> list[str]:
+    """Reject PASS/FAIL claims that are not backed by current-package readiness evidence.
+
+    A registry PASS or FAIL entry is published in the generated matrix. It is only
+    valid when both language targets exist in the readiness record, agree on the
+    execution state, and match the current Skill package hash.
+    """
+
+    claimed = [
+        skill
+        for skill in registry.skills
+        if (skill.get("eval_execution") or {}).get("state") in {"PASS", "FAIL"}
+    ]
+    if not claimed:
+        return []
+    readiness_path = root / "docs/governance/data/v39-eval-readiness.json"
+    if not readiness_path.is_file():
+        return ["eval_execution PASS/FAIL requires docs/governance/data/v39-eval-readiness.json"]
+    try:
+        readiness = json.loads(readiness_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        return [f"cannot read readiness data for eval_execution validation: {error}"]
+    targets: dict[tuple[str, str], dict[str, object]] = {}
+    for target in readiness.get("targets", []):
+        if isinstance(target, dict):
+            targets[(str(target.get("skill", "")), str(target.get("language", "")))] = target
+
+    errors: list[str] = []
+    for skill in claimed:
+        slug = str(skill.get("slug", ""))
+        state = str((skill.get("eval_execution") or {}).get("state", ""))
+        for language in LANGUAGES:
+            target = targets.get((slug, language))
+            if target is None:
+                errors.append(
+                    f"{slug}: eval_execution {state} requires a readiness target for {language}"
+                )
+                continue
+            target_state = str(target.get("execution", ""))
+            if target_state != state:
+                errors.append(
+                    f"{slug}: eval_execution {state} disagrees with readiness execution "
+                    f"{target_state or 'missing'} for {language}"
+                )
+            if state == "PASS" and (
+                target.get("case_status") != "PASS"
+                or target.get("passed") != target.get("total")
+            ):
+                errors.append(
+                    f"{slug}: eval_execution PASS requires all readiness cases to pass for {language}"
+                )
+            package_path = str(skill.get(f"{language}_path", "")).strip().rstrip("/")
+            package_dir = root / package_path
+            if not package_path or not package_dir.is_dir():
+                errors.append(f"{slug}: eval_execution {state} package directory missing for {language}")
+                continue
+            current_hash, _ = package_manifest(package_dir)
+            if current_hash != target.get("package_sha256"):
+                errors.append(
+                    f"{slug}: eval_execution {state} is stale for {language}; "
+                    "the current package hash does not match readiness"
+                )
     return errors
 
 
@@ -545,6 +626,8 @@ def validate_registry(registry: GovernanceRegistry, physical: set[str], root: Pa
         missing_domains = sorted(set(domain_catalog.domain_ids()) - used_domains)
         if missing_domains:
             errors.append("registry does not use Virtual Domain IDs: " + ", ".join(missing_domains))
+    if root is not None:
+        errors.extend(validate_eval_execution_evidence(registry, root))
     return errors
 
 

@@ -129,23 +129,25 @@
       "directories": 614,
       "missing_language": [],
       "version_distribution": {
-        "1.0.0": 218,
-        "1.0.1": 26,
-        "1.0.2": 10,
-        "1.0.3": 9,
-        "1.0.4": 4,
-        "1.0.5": 5,
-        "1.0.6": 1,
-        "1.0.7": 1,
-        "1.1.0": 23,
-        "1.1.1": 5,
-        "1.1.13": 1,
-        "1.1.4": 1,
-        "1.2.0": 1,
-        "2.0.0": 1,
+        "1.0.0": 29,
+        "1.0.1": 170,
+        "1.0.2": 38,
+        "1.0.3": 13,
+        "1.0.4": 11,
+        "1.0.5": 6,
+        "1.0.6": 2,
+        "1.0.7": 3,
+        "1.0.8": 2,
+        "1.1.0": 1,
+        "1.1.1": 22,
+        "1.1.11": 1,
+        "1.1.14": 1,
+        "1.1.2": 5,
+        "1.2.1": 1,
+        "2.0.1": 1,
         "2.3.0": 1
       },
-      "skill_tree_digest": "a6a90c167a67d955eece2519c2f936827376355d8f2e1eb8733fc11f516cb2e5"
+      "skill_tree_digest": "618b2b593c18c2fb2c1b533c24ffc6fde6eaa12ea6b4c74bece2a0656fb7cc9a"
     }
   },
   "candidates": [
@@ -8126,6 +8128,8 @@
       "evidence_paths": [
         "skills/zh/testing-types/ai-generated-code-review",
         "skills/en/testing-types/ai-generated-code-review",
+        "docs/governance/SKILL_VERSION_HISTORY.md",
+        "docs/governance/SKILL_VERSION_HISTORY_EN.md",
         "docs/reviews/2026-12-07-v39-qa115-dependency-eval.md",
         "docs/reviews/2026-12-07-v39-qa115-dependency-eval_EN.md"
       ]

@@ -1,3 +1,5 @@
+<div align="right"><strong>🇨🇳 中文</strong> | <a href="./2026-12-06-v39-script-grader-calibration_EN.md">🇬🇧 English</a></div>
+
 # v3.9-RC 脚本 Judge 校准探针
 
 **日期：** 2026-12-06

@@ -218,7 +218,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Test Obligation Extraction <!-- data-skill:test-obligation-extraction --> | [`test-obligation-extraction`](skills/en/testing-types/test-obligation-extraction/) | Decompose requirements, acceptance criteria, and business rules into traceable, independently judgeable obligations. |
 | Test Oracle Design <!-- data-skill:test-oracle-design --> | [`test-oracle-design`](skills/en/testing-types/test-oracle-design/) | Define independent decision bases, observable postconditions, counterexamples, and blind spots for obligations. |
 | Fake Test Detection <!-- data-skill:fake-test-detection --> | [`fake-test-detection`](skills/en/testing-types/fake-test-detection/) | Statically detect empty, skipped, always-true, swallowed, and mock-only tests with locatable evidence. |
-
 | Test Oracle Validation <!-- data-skill:test-oracle-validation --> | [`test-oracle-validation`](skills/en/testing-types/test-oracle-validation/) | Validate oracles derive from authority, detect the target fault, and avoid false oracles. |
 | Test Implementation Coupling Review <!-- data-skill:test-implementation-coupling-review --> | [`test-implementation-coupling-review`](skills/en/testing-types/test-implementation-coupling-review/) | Identify excessive coupling to internals, mocks, and structure. |
 | Test Mock Effectiveness Analysis <!-- data-skill:test-mock-effectiveness-analysis --> | [`test-mock-effectiveness-analysis`](skills/en/testing-types/test-mock-effectiveness-analysis/) | Assess mock fidelity, contract drift, and over-mocking risk. |
@@ -244,7 +243,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | AI Test Repair <!-- data-skill:ai-test-repair --> | [`ai-test-repair`](skills/en/testing-types/ai-test-repair/) | Propose a minimal test-side repair that preserves the original oracle. |
 | Test Repair Validation <!-- data-skill:test-repair-validation --> | [`test-repair-validation`](skills/en/testing-types/test-repair-validation/) | Independently validate root cause, oracle preservation, and regression. |
 | Self-Healing Test Review <!-- data-skill:self-healing-test-review --> | [`self-healing-test-review`](skills/en/testing-types/self-healing-test-review/) | Review automated healing for masked defects and scope drift. |
-
 | Contract Drift Analysis <!-- data-skill:contract-drift-analysis --> | [`contract-drift-analysis`](skills/en/testing-types/contract-drift-analysis/) | Detect producer/consumer schema and version drift with compatibility. |
 | Business Workflow Testing <!-- data-skill:business-workflow-testing --> | [`business-workflow-testing`](skills/en/testing-types/business-workflow-testing/) | Cover end-to-end business paths, roles, states, approvals, and exceptions. |
 | Cross-System E2E Testing <!-- data-skill:cross-system-e2e-testing --> | [`cross-system-e2e-testing`](skills/en/testing-types/cross-system-e2e-testing/) | Cover multi-system contracts, identity, handoff, timing, and compensation. |
@@ -339,7 +337,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Test Runtime Optimization <!-- data-skill:test-runtime-optimization --> | [`test-runtime-optimization`](skills/en/testing-types/test-runtime-optimization/) | Optimize slow tests, setup, teardown, parallelism, and isolation from profiling and baselines |
 | Test Maintenance Cost Analysis <!-- data-skill:test-maintenance-cost-analysis --> | [`test-maintenance-cost-analysis`](skills/en/testing-types/test-maintenance-cost-analysis/) | Analyze change frequency, repair effort, flaky cost, ownership, and maintainability |
 | Quality Productivity Metrics <!-- data-skill:quality-productivity-metrics --> | [`quality-productivity-metrics`](skills/en/testing-types/quality-productivity-metrics/) | Define quality and delivery productivity measures with attribution and gaming boundaries |
-
 | Evaluation Regression Analysis <!-- data-skill:evaluation-regression-analysis --> | [`evaluation-regression-analysis`](skills/en/testing-types/evaluation-regression-analysis/) | Compare against a baseline to identify metric and stratified regressions, separating noise from release impact. |
 | Evaluation Failure Taxonomy <!-- data-skill:evaluation-failure-taxonomy --> | [`evaluation-failure-taxonomy`](skills/en/testing-types/evaluation-failure-taxonomy/) | Classify failures with a stable taxonomy, counts, severity, and unclassified items. |
 | Evaluation Result Variance Analysis <!-- data-skill:evaluation-result-variance-analysis --> | [`evaluation-result-variance-analysis`](skills/en/testing-types/evaluation-result-variance-analysis/) | Analyze repeated runs, distributions, confidence intervals, and flaky samples. |
@@ -377,7 +374,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | API Rate Limit Testing <!-- data-skill:api-rate-limit-testing --> | [`api-rate-limit-testing`](skills/en/testing-types/api-rate-limit-testing/) | Design rate-limit candidates from quota, window, burst, and recovery evidence. |
 | API Version Compatibility Testing <!-- data-skill:api-version-compatibility-testing --> | [`api-version-compatibility-testing`](skills/en/testing-types/api-version-compatibility-testing/) | Assess compatibility risk from version contracts, old clients, and deprecation evidence. |
 | API Error Contract Testing <!-- data-skill:api-error-contract-testing --> | [`api-error-contract-testing`](skills/en/testing-types/api-error-contract-testing/) | Review consistency of error statuses, codes, shapes, and redaction behavior. |
-
 | AI Code Change Verification <!-- data-skill:ai-code-change-verification --> | [`ai-code-change-verification`](skills/en/testing-types/ai-code-change-verification/) | Verify change intent, diff scope, test authenticity, and hidden regressions. |
 | Agent-Generated PR Validation <!-- data-skill:agent-generated-pr-validation --> | [`agent-generated-pr-validation`](skills/en/testing-types/agent-generated-pr-validation/) | Validate generated PR description, diff, linked issue, tests, and scope. |
 | AI Bugfix Verification <!-- data-skill:ai-bugfix-verification --> | [`ai-bugfix-verification`](skills/en/testing-types/ai-bugfix-verification/) | Verify red-before/green-after, regression coverage, and root cause. |
@@ -404,7 +400,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | UI Test Wait Strategy Review <!-- data-skill:ui-test-wait-strategy-review --> | [`ui-test-wait-strategy-review`](skills/en/testing-types/ui-test-wait-strategy-review/) | Review waits, polling, and timeouts from asynchronous states and observable conditions. |
 | Visual Regression Testing <!-- data-skill:visual-regression-testing --> | [`visual-regression-testing`](skills/en/testing-types/visual-regression-testing/) | Design visual-regression candidates around baselines, viewports, fonts, data, and diff thresholds. |
 | Cross-Browser Testing <!-- data-skill:cross-browser-testing --> | [`cross-browser-testing`](skills/en/testing-types/cross-browser-testing/) | Select compatibility coverage from user distribution, engines, versions, devices, and defect evidence. |
-
 | Data Pipeline Testing <!-- data-skill:data-pipeline-testing --> | [`data-pipeline-testing`](skills/en/testing-types/data-pipeline-testing/) | Cover sources, transforms, schema, late data, idempotency, and lineage. |
 | Data Reconciliation Testing <!-- data-skill:data-reconciliation-testing --> | [`data-reconciliation-testing`](skills/en/testing-types/data-reconciliation-testing/) | Reconcile source/target counts, sums, keys, duplicates, and tolerance. |
 | Data Migration Validation <!-- data-skill:data-migration-validation --> | [`data-migration-validation`](skills/en/testing-types/data-migration-validation/) | Validate mapping, completeness, transforms, rollback, and cutover. |
@@ -470,7 +465,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | --- | --- | --- |
 | AI Feature Testing <!-- data-skill:ai-feature-testing --> | [`ai-feature-testing`](skills/en/testing-types/ai-feature-testing/) | Design AI feature behavior, risk, and boundary tests |
 | Structured Output Testing <!-- data-skill:structured-output-testing --> | [`structured-output-testing`](skills/en/testing-types/structured-output-testing/) | Verify JSON/schema, partial streaming output, refusal/repair, and schema evolution. |
-
 | AI Coding Task Quality Review <!-- data-skill:ai-coding-task-quality-review --> | [`ai-coding-task-quality-review`](skills/en/testing-types/ai-coding-task-quality-review/) | Review AI coding tasks for spec, tests, scope, and maintainability. |
 | AI Implementation Plan Review <!-- data-skill:ai-implementation-plan-review --> | [`ai-implementation-plan-review`](skills/en/testing-types/ai-implementation-plan-review/) | Review implementation plans for dependencies, risks, rollback, and verification. |
 | AI Test Generation Strategy <!-- data-skill:ai-test-generation-strategy --> | [`ai-test-generation-strategy`](skills/en/testing-types/ai-test-generation-strategy/) | Set risk-based generation scope, oracles, diversity, review, and stop conditions. |
@@ -538,7 +532,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Agent Long-Running Testing <!-- data-skill:agent-long-running-testing --> | [`agent-long-running-testing`](skills/en/testing-types/agent-long-running-testing/) | Test checkpoints, heartbeats, resume/cancel, duplicate submission, timeouts, and resource lifecycle |
 | Multi-Agent Testing <!-- data-skill:multi-agent-testing --> | [`multi-agent-testing`](skills/en/testing-types/multi-agent-testing/) | Analyze delegation, coordination, shared state, conflicts, ownership, and termination |
 | AI Safety Testing <!-- data-skill:ai-safety-testing --> | [`ai-safety-testing`](skills/en/testing-types/ai-safety-testing/) | Review safety policy, abuse, refusal/redirect, privacy, and escalation boundaries |
-
 | Agent Scope Drift Review <!-- data-skill:agent-scope-drift-review --> | [`agent-scope-drift-review`](skills/en/testing-types/agent-scope-drift-review/) | Check actual actions against authorized scope and assess blast radius. |
 | Agent Task Completion Verification <!-- data-skill:agent-task-completion-verification --> | [`agent-task-completion-verification`](skills/en/testing-types/agent-task-completion-verification/) | Verify completion criteria, artifacts, steps, and unresolved gaps. |
 | AI Data Leakage Testing <!-- data-skill:ai-data-leakage-testing --> | [`ai-data-leakage-testing`](skills/en/testing-types/ai-data-leakage-testing/) | Test sensitive data leakage in prompts, outputs, logs, memory, and embeddings. |

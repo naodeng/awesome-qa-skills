@@ -1,3 +1,5 @@
+<div align="right"><strong>🇨🇳 中文</strong> | <a href="./README_EN.md">🇬🇧 English</a></div>
+
 > 2026-12-15 已按用户同意采用 Codex 辅助判定。校准未通过阈值，独立盲审仍未建立。详见[校准记录](../2026-12-15-v39-judge-calibration.md)。本目录已含判定，不再适合作为未揭盲的审查包。
 
 # v3.9-RC 独立人工 Judge 盲审包

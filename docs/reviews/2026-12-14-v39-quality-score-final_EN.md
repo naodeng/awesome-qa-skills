@@ -5405,7 +5405,7 @@ These 139 items had a pre-remediation static ZH total below 80. Each was rerated
 
 - The historical AI-assisted review had 18 disagreements. The later human submission meets calibration thresholds on self-attestation; see the [human submission](2026-12-15-v39-judge-human-submission_EN.md).
 - W3 was not rerun by user decision. To restore `SCORED` or assign bands to the current package versions, run W3 against the new hashes later while preserving the old outcomes.
-- These reports and the Registry have not been committed or pushed.
+- This report and the Registry are committed and pushed with PR #54.
 
 Dec 15 calibration remediation. Fourteen Skill pairs were revised and patch versions bumped. See the [remediation record](2026-12-15-v39-judge-remediation_EN.md). Historical scores and W3 labels are retained. Affected static Eval Coverage was reviewed and bilingual planning scores changed from 8/10 to 6/10. Human calibration later met thresholds on self-attestation. Current-package execution evidence remains incomplete, so M6 remains open.
 

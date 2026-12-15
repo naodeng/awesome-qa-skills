@@ -324,6 +324,22 @@ def registry_workflow(slug: str, registry: dict[str, Any]) -> str | None:
     return None
 
 
+def registry_candidate_docs_evidence(slug: str, registry: dict[str, Any]) -> list[str]:
+    """Return non-Skill evidence paths recorded on the matching registry candidate."""
+    for candidate in registry.get("candidates", []):
+        if not isinstance(candidate, dict) or candidate.get("slug") != slug:
+            continue
+        paths = candidate.get("target_evidence_paths", [])
+        if not isinstance(paths, list):
+            return []
+        return [
+            str(path)
+            for path in paths
+            if isinstance(path, str) and path.startswith("docs/") and ".." not in path.split("/")
+        ]
+    return []
+
+
 def match_candidate(
     candidate: dict[str, str],
     inventory: dict[str, Any],
@@ -379,6 +395,9 @@ def match_candidate(
                     "review_state": candidate_record.get("decision_state"),
                 }
                 break
+    docs_evidence = registry_candidate_docs_evidence(slug, registry)
+    if docs_evidence:
+        row["evidence_paths"] = list(dict.fromkeys([*row["evidence_paths"], *docs_evidence]))
     return row
 
 

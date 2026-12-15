@@ -86,6 +86,10 @@ def make_repository(root: Path) -> None:
                         "target": "exact-skill",
                         "conclusion": "MERGE",
                         "decision_state": "REVIEWED_WITH_LIMITATION",
+                        "target_evidence_paths": [
+                            "skills/zh/testing-types/exact-skill/SKILL.md",
+                            "docs/reviews/example-review.md",
+                        ],
                     }
                 ],
                 "match_reviews": [],
@@ -192,6 +196,11 @@ class ReconcileTest(unittest.TestCase):
             self.assertEqual(rows["alias-candidate"]["match_state"], "ALIAS_MATCH")
             self.assertEqual(rows["alias-candidate"]["target"], "exact-skill")
             self.assertEqual(rows["alias-candidate"]["register_conclusion"]["conclusion"], "MERGE")
+            self.assertIn("docs/reviews/example-review.md", rows["alias-candidate"]["evidence_paths"])
+            self.assertNotIn(
+                "skills/zh/testing-types/exact-skill/SKILL.md",
+                rows["alias-candidate"]["evidence_paths"],
+            )
             self.assertEqual(rows["missing-skill"]["match_state"], "UNKNOWN")
             self.assertEqual(rows["missing-skill"]["dimensions"]["name"]["level"], "UNKNOWN")
             self.assertEqual(payload["summary"]["state_counts"], {

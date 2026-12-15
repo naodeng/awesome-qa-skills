@@ -46,7 +46,7 @@ Definition of done:
 | W3 single-round historical coverage (pre-edit hashes) | All 262 / 262 language targets and 806 / 806 case IDs; current edited-hash coverage is 0 / 262 targets, 0 / 806 cases |
 | Historical two-round evidence | 48 / 262 targets and 156 / 806 cases had two PASS outcomes on pre-edit hashes; by user decision, a second round is no longer an acceptance requirement |
 | `quality_score` | 307 `PARTIALLY_SCORED`, no formal bands; all 614 language packages have static scores; all 307 canonical static totals ≥80; human calibration meets thresholds on self-attestation |
-| PR #54 | Verified open / mergeable on Dec 14, 2026; five checks passed on the older `20bb654b` head on Dec 8 |
+| PR #54 | Fix commits pushed to PR #54 on Dec 15, 2026; merge and release remain after CI and review |
 
 ## 3. Stage Plan
 
@@ -94,7 +94,7 @@ Definition of done:
 - Wait for CI, address review, merge `main`.
 - Release notes state what was and was not evaluated.
 - Exit: PR merged, release record, rollback plan.
-- Checked 2026-12-08: PR #54 has no unresolved inline review threads. Its five successful checks apply only to remote head `20bb654b`, not the local unpushed commits. Work stays on `explore`; push, merge, and release remain later stages.
+- Checked 2026-12-08: PR #54 has no unresolved inline review threads. Its five successful checks apply only to the then-remote head `20bb654b`. Later fix commits have been pushed to `explore` and are part of PR #54; merge and release remain later stages.
 
 ## 5. Decision Rules
 
@@ -128,9 +128,9 @@ Definition of done:
 
 ## 8. Recommended Order
 
-W1/W3 readiness and case results (historical pre-edit package hashes: 262/262 targets, 806/806 W3 case IDs) -> bilingual prompt/quality remediation (complete; all 307 ZH totals ≥80) -> current-package W1/W3 evidence (not rerun by user decision; 0/262, 0/806) -> 307 partial static-score records with no bands -> human Judge calibration (user accepted Codex assisted labels, thresholds not met) -> W4 PR readiness
+W1/W3 readiness and case results (historical pre-edit package hashes: 262/262 targets, 806/806 W3 case IDs) -> bilingual prompt/quality remediation (complete; all 307 ZH totals ≥80) -> current-package W1/W3 evidence (not rerun by user decision; 0/262, 0/806) -> 307 partial static-score records with no bands -> human Judge calibration (self-attested submission meets thresholds; independence and current-package execution evidence remain unverified) -> W4 PR readiness
 
-As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; attempt counts, not unique-case totals) across all 37/37 candidates. Run 120 refreshed QA-076 to v1.0.7: all three current-package cases passed once in EN and ZH. QA-006 EN `edge-incomplete-input` then ran once and passed, closing the interrupted run's missing terminal record. An audit of 697 valid current-hash W3 manifests verified raw-report hashes, matching before/after fingerprints, and matching manifest/report case statuses; it covers all 806/806 case IDs and 262/262 language targets. Case IDs are deduplicated, and semantic FAILs remain recorded rather than counted as PASS. By user decision, a second round is no longer required; the existing 48/262 target and 156/806 case two-round PASS subset is historical evidence. The old QA-076 ZH deadline ERROR remains in history. The [independent human Judge blind packet](../reviews/2026-12-14-v39-human-judge-calibration/README_EN.md) for 60 case IDs / 61 outputs is ready; human judgments remain pending. Nine-dimension static scores are recorded for all 307 items (131 SCORED, 176 PARTIALLY_SCORED), as detailed in the [full report](../reviews/2026-12-14-v39-quality-score-final_EN.md).
+As of Dec 14, 2026, the W3-Lite ERROR recovery queue is complete: 196/196 case attempts (169 PASS, 26 FAIL, 1 ERROR; attempt counts, not unique-case totals) across all 37/37 candidates. Run 120 refreshed QA-076 to v1.0.7: all three current-package cases passed once in EN and ZH. QA-006 EN `edge-incomplete-input` then ran once and passed, closing the interrupted run's missing terminal record. An audit of 697 valid current-hash W3 manifests verified raw-report hashes, matching before/after fingerprints, and matching manifest/report case statuses; it covers all 806/806 case IDs and 262/262 language targets. Case IDs are deduplicated, and semantic FAILs remain recorded rather than counted as PASS. By user decision, a second round is no longer required; the existing 48/262 target and 156/806 case two-round PASS subset is historical evidence. The old QA-076 ZH deadline ERROR remains in history. The [independent human Judge blind packet](../reviews/2026-12-14-v39-human-judge-calibration/README_EN.md) for 60 case IDs / 61 outputs is ready; the self-attested human submission meets calibration thresholds. Nine-dimension static scores are recorded for all 307 items as `PARTIALLY_SCORED`, with no formal band, as detailed in the [full report](../reviews/2026-12-14-v39-quality-score-final_EN.md).
 
 Recompute current match status from the repository root with `python3 scripts/reconcile_v39_candidates.py --output /tmp/v39-candidate-reconciliation-current.json`. This output proves structural/name matches only; it does not make semantic decisions or approve candidates.
 

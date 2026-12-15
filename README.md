@@ -218,7 +218,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 测试义务提取 <!-- data-skill:test-obligation-extraction --> | [`test-obligation-extraction`](skills/zh/testing-types/test-obligation-extraction/) | 把需求、验收标准和业务规则拆成可独立判定、可追溯的测试义务。 |
 | 测试 Oracle 设计 <!-- data-skill:test-oracle-design --> | [`test-oracle-design`](skills/zh/testing-types/test-oracle-design/) | 为测试义务定义独立判定依据、可观察后置条件、反例与盲区。 |
 | 无效测试检测 <!-- data-skill:fake-test-detection --> | [`fake-test-detection`](skills/zh/testing-types/fake-test-detection/) | 静态识别空测试、跳过、恒真断言、异常吞噬与只断言 mock 等假绿模式。 |
-
 | 测试 Oracle 验证 <!-- data-skill:test-oracle-validation --> | [`test-oracle-validation`](skills/zh/testing-types/test-oracle-validation/) | 验证 Oracle 来自权威依据、能检出目标故障且无误判。 |
 | 测试实现耦合评审 <!-- data-skill:test-implementation-coupling-review --> | [`test-implementation-coupling-review`](skills/zh/testing-types/test-implementation-coupling-review/) | 识别测试对内部实现、Mock 与结构的过度耦合。 |
 | 测试 Mock 有效性分析 <!-- data-skill:test-mock-effectiveness-analysis --> | [`test-mock-effectiveness-analysis`](skills/zh/testing-types/test-mock-effectiveness-analysis/) | 评估 Mock 保真度、契约漂移与过度 Mock 风险。 |
@@ -244,7 +243,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | AI 测试修复 <!-- data-skill:ai-test-repair --> | [`ai-test-repair`](skills/zh/testing-types/ai-test-repair/) | 为测试侧失败提出最小、保持 Oracle 的修复建议。 |
 | 测试修复验证 <!-- data-skill:test-repair-validation --> | [`test-repair-validation`](skills/zh/testing-types/test-repair-validation/) | 独立核验修复是否解决根因、未削弱测试。 |
 | 自愈测试评审 <!-- data-skill:self-healing-test-review --> | [`self-healing-test-review`](skills/zh/testing-types/self-healing-test-review/) | 评审自动修复是否掩盖产品缺陷或扩大范围。 |
-
 | 契约漂移分析 <!-- data-skill:contract-drift-analysis --> | [`contract-drift-analysis`](skills/zh/testing-types/contract-drift-analysis/) | 检测生产者/消费者 schema 与版本漂移及兼容性。 |
 | 业务工作流测试 <!-- data-skill:business-workflow-testing --> | [`business-workflow-testing`](skills/zh/testing-types/business-workflow-testing/) | 覆盖端到端业务路径、角色、状态、审批与异常。 |
 | 跨系统端到端测试 <!-- data-skill:cross-system-e2e-testing --> | [`cross-system-e2e-testing`](skills/zh/testing-types/cross-system-e2e-testing/) | 覆盖多系统契约、身份、数据交接、时序与补偿。 |
@@ -339,7 +337,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 测试运行时间优化 <!-- data-skill:test-runtime-optimization --> | [`test-runtime-optimization`](skills/zh/testing-types/test-runtime-optimization/) | 基于剖析和基线优化慢测试、初始化、清理、并行和隔离 |
 | 测试维护成本分析 <!-- data-skill:test-maintenance-cost-analysis --> | [`test-maintenance-cost-analysis`](skills/zh/testing-types/test-maintenance-cost-analysis/) | 分析变更频率、修复工时、波动成本、所有权和可维护性 |
 | 质量生产力指标 <!-- data-skill:quality-productivity-metrics --> | [`quality-productivity-metrics`](skills/zh/testing-types/quality-productivity-metrics/) | 定义质量与交付生产力指标并保留归因和操纵边界 |
-
 | 评估回归分析 <!-- data-skill:evaluation-regression-analysis --> | [`evaluation-regression-analysis`](skills/zh/testing-types/evaluation-regression-analysis/) | 对比基线识别指标与分层回归，区分噪声和发布影响。 |
 | 评估失败分类 <!-- data-skill:evaluation-failure-taxonomy --> | [`evaluation-failure-taxonomy`](skills/zh/testing-types/evaluation-failure-taxonomy/) | 用固定分类法归类失败、计数、定级并保留未分类项。 |
 | 评估结果方差分析 <!-- data-skill:evaluation-result-variance-analysis --> | [`evaluation-result-variance-analysis`](skills/zh/testing-types/evaluation-result-variance-analysis/) | 重复运行、分布、置信区间与不稳定样本分析。 |
@@ -377,7 +374,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | API 限流测试 <!-- data-skill:api-rate-limit-testing --> | [`api-rate-limit-testing`](skills/zh/testing-types/api-rate-limit-testing/) | 根据配额、窗口、突发和恢复证据设计限流候选。 |
 | API 版本兼容性测试 <!-- data-skill:api-version-compatibility-testing --> | [`api-version-compatibility-testing`](skills/zh/testing-types/api-version-compatibility-testing/) | 从版本契约、旧客户端和弃用证据评估兼容性风险。 |
 | API 错误契约测试 <!-- data-skill:api-error-contract-testing --> | [`api-error-contract-testing`](skills/zh/testing-types/api-error-contract-testing/) | 评审错误状态码、错误码、字段结构和脱敏行为的一致性。 |
-
 | AI 代码变更验证 <!-- data-skill:ai-code-change-verification --> | [`ai-code-change-verification`](skills/zh/testing-types/ai-code-change-verification/) | 核验变更意图、diff 范围、测试真实性与隐藏回归。 |
 | Agent 生成 PR 验证 <!-- data-skill:agent-generated-pr-validation --> | [`agent-generated-pr-validation`](skills/zh/testing-types/agent-generated-pr-validation/) | 核验生成 PR 的描述、diff、关联 issue、测试与范围。 |
 | AI 缺陷修复验证 <!-- data-skill:ai-bugfix-verification --> | [`ai-bugfix-verification`](skills/zh/testing-types/ai-bugfix-verification/) | 核验修复前失败、修复后通过、回归与根因。 |
@@ -404,7 +400,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | UI 测试等待策略评审 <!-- data-skill:ui-test-wait-strategy-review --> | [`ui-test-wait-strategy-review`](skills/zh/testing-types/ui-test-wait-strategy-review/) | 从异步状态和可观察条件评审等待、轮询与超时策略。 |
 | 视觉回归测试 <!-- data-skill:visual-regression-testing --> | [`visual-regression-testing`](skills/zh/testing-types/visual-regression-testing/) | 围绕基线、视口、字体、数据和差异阈值设计视觉回归候选。 |
 | 跨浏览器测试 <!-- data-skill:cross-browser-testing --> | [`cross-browser-testing`](skills/zh/testing-types/cross-browser-testing/) | 根据用户分布、引擎、版本、设备和缺陷证据选择兼容性覆盖。 |
-
 | 数据管道测试 <!-- data-skill:data-pipeline-testing --> | [`data-pipeline-testing`](skills/zh/testing-types/data-pipeline-testing/) | 覆盖来源、转换、schema、迟到数据、幂等与血缘。 |
 | 数据对账测试 <!-- data-skill:data-reconciliation-testing --> | [`data-reconciliation-testing`](skills/zh/testing-types/data-reconciliation-testing/) | 核对源/目标计数、金额、键、重复与容差。 |
 | 数据迁移验证 <!-- data-skill:data-migration-validation --> | [`data-migration-validation`](skills/zh/testing-types/data-migration-validation/) | 验证映射、完整性、转换、回滚与切换。 |
@@ -470,7 +465,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | --- | --- | --- |
 | AI 功能测试 <!-- data-skill:ai-feature-testing --> | [`ai-feature-testing`](skills/zh/testing-types/ai-feature-testing/) | 设计 AI 功能行为、风险和边界测试 |
 | 结构化输出测试 <!-- data-skill:structured-output-testing --> | [`structured-output-testing`](skills/zh/testing-types/structured-output-testing/) | 验证 JSON/schema、流式部分输出、拒绝与修复和 schema 演进。 |
-
 | AI 编码任务质量评审 <!-- data-skill:ai-coding-task-quality-review --> | [`ai-coding-task-quality-review`](skills/zh/testing-types/ai-coding-task-quality-review/) | 评审 AI 编码任务是否满足规格、测试、范围与可维护性。 |
 | AI 实施计划评审 <!-- data-skill:ai-implementation-plan-review --> | [`ai-implementation-plan-review`](skills/zh/testing-types/ai-implementation-plan-review/) | 评审实施计划的依赖、风险、回滚与验证。 |
 | AI 测试生成策略 <!-- data-skill:ai-test-generation-strategy --> | [`ai-test-generation-strategy`](skills/zh/testing-types/ai-test-generation-strategy/) | 按风险确定生成范围、Oracle、多样性、复核与停止条件。 |
@@ -538,7 +532,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 长运行 Agent 测试 <!-- data-skill:agent-long-running-testing --> | [`agent-long-running-testing`](skills/zh/testing-types/agent-long-running-testing/) | 测试检查点、心跳、恢复取消、重复提交、超时和资源生命周期 |
 | 多 Agent 测试 <!-- data-skill:multi-agent-testing --> | [`multi-agent-testing`](skills/zh/testing-types/multi-agent-testing/) | 分析委派、协调、共享状态、冲突、所有权和终止 |
 | AI 安全测试 <!-- data-skill:ai-safety-testing --> | [`ai-safety-testing`](skills/zh/testing-types/ai-safety-testing/) | 审查安全政策、滥用、拒答重定向、隐私和升级边界 |
-
 | Agent 范围漂移评审 <!-- data-skill:agent-scope-drift-review --> | [`agent-scope-drift-review`](skills/zh/testing-types/agent-scope-drift-review/) | 核验实际动作是否超出授权范围并评估影响半径。 |
 | Agent 任务完成验证 <!-- data-skill:agent-task-completion-verification --> | [`agent-task-completion-verification`](skills/zh/testing-types/agent-task-completion-verification/) | 核验完成标准、产物、步骤与未解决缺口。 |
 | AI 数据泄漏测试 <!-- data-skill:ai-data-leakage-testing --> | [`ai-data-leakage-testing`](skills/zh/testing-types/ai-data-leakage-testing/) | 测试提示、输出、日志、记忆与向量中的敏感数据泄漏。 |

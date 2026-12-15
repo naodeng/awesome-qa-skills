@@ -1,3 +1,5 @@
+<div align="right"><strong>🇨🇳 中文</strong> | <a href="./2026-12-06-v39-p1-capability-overlap-review_EN.md">🇬🇧 English</a></div>
+
 # v3.9-RC P1 技能能力重叠复核
 
 **日期：** 2026-12-06
