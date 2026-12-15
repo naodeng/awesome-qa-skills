@@ -25,6 +25,7 @@
 
 ## 治理和维护
 
+- [v3.9-RC 总体计划与审查证据](./governance/V39_RC_MASTER_PLAN.md)
 - [双语文档维护策略](./governance/DOCUMENTATION_POLICY.md)：哪些文档需要双语镜像，以及例外范围。
 - [中英文一致性契约](./governance/BILINGUAL_CONSISTENCY_CONTRACT.md)：路径、入口、目录和链接的可复现检查。
 - [QA Skills 演进路线图](./governance/QA_SKILLS_EVOLUTION_ROADMAP.md)：能力层与研发测试阶段导航。

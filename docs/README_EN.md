@@ -25,6 +25,7 @@ Browse project documentation by task and topic. New users can start with the roo
 
 ## Governance and maintenance
 
+- [v3.9-RC plan and review evidence](./governance/V39_RC_MASTER_PLAN_EN.md)
 - [Bilingual documentation policy](./governance/DOCUMENTATION_POLICY_EN.md): which documents need bilingual mirrors and the exceptions.
 - [Bilingual consistency contract](./governance/BILINGUAL_CONSISTENCY_CONTRACT_EN.md): reproducible checks for paths, entry points, directories, and links.
 - [QA Skills evolution roadmap](./governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md): capability stages and R&D/testing lifecycle navigation.

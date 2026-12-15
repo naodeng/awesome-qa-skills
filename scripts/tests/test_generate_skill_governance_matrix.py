@@ -999,6 +999,42 @@ class GovernanceMatrixTest(unittest.TestCase):
         skill = complete_skill(quality_score={"state": "SCORED", "dimensions": {}})
         self.assertEqual(matrix.validate_skill(skill), ["SCORED requires nine dimensions", "SCORED requires evidence"])
 
+    def test_v39_reports_match_registry_dimension_scores(self):
+        registry = json.loads((ROOT / "docs/governance/skill-governance-registry.yaml").read_text())
+        for suffix in ("", "_EN"):
+            report = ROOT / f"docs/reviews/2026-12-14-v39-quality-score-final{suffix}.md"
+            sections = re.split(r"(?m)^#### ([a-z0-9-]+)\n", report.read_text())
+            entries = dict(zip(sections[1::2], sections[2::2]))
+            for skill in registry["skills"]:
+                slug = skill["slug"]
+                with self.subTest(report=report.name, slug=slug):
+                    rows = re.findall(r"(?m)^\| [^|]+ \([0-9]+\) \| (\d+) / (\d+) \|", entries[slug])
+                    dimensions = skill["quality_score"]["dimensions"]
+                    expected = [(str(dimensions[k]["en"]), str(dimensions[k]["zh"]))
+                                for k in matrix.SCORE_DIMENSIONS]
+                    self.assertEqual(rows, expected)
+
+    def test_bilingual_static_score_invariants(self):
+        registry = json.loads((ROOT / "docs/governance/skill-governance-registry.yaml").read_text())
+        original = registry["skills"][0]["quality_score"]
+        self.assertEqual(matrix.validate_score_totals(original), [])
+        for path, value in [
+            (("dimensions", "problem_value", "max"), 10),
+            (("dimensions", "documentation", "anchor_en"), 6),
+            (("dimensions", "reusability", "zh"), 3),
+            (("languages", "en", "total"), 101),
+            (("canonical_total",), 101),
+            (("canonical_band",), "Stable"),
+        ]:
+            with self.subTest(path=path):
+                score = deepcopy(original)
+                score["state"] = "PARTIALLY_SCORED"
+                field = score
+                for key in path[:-1]:
+                    field = field[key]
+                field[path[-1]] = value
+                self.assertTrue(matrix.validate_skill(complete_skill(quality_score=score)))
+
     def test_rejects_eval_execution_without_reason_or_invalid_state(self):
         skill = complete_skill(eval_execution={"state": "NOT_RUN"})
         self.assertIn("eval_execution requires a reason", matrix.validate_skill(skill))
@@ -1061,6 +1097,32 @@ class GovernanceMatrixTest(unittest.TestCase):
             }
             readiness_path.write_text(json.dumps(readiness), encoding="utf-8")
             self.assertEqual(matrix.validate_eval_execution_evidence(registry, root), [])
+            readiness_path.write_text(json.dumps({**readiness, "current_targets": []}), encoding="utf-8")
+            self.assertTrue(matrix.validate_eval_execution_evidence(registry, root))
+            readiness_path.write_text(json.dumps({"targets": [], "current_targets": readiness["targets"]}),
+                                      encoding="utf-8")
+            self.assertEqual(matrix.validate_eval_execution_evidence(registry, root), [])
+            for counts in ({"total": 0, "passed": 0}, {"passed": None, "total": None},
+                           {"cases": 4}, {"case_states": {"PASS": 2, "FAIL": 1}}):
+                with self.subTest(counts=counts):
+                    invalid = deepcopy(readiness)
+                    invalid["targets"][0].update(counts)
+                    readiness_path.write_text(json.dumps(invalid), encoding="utf-8")
+                    self.assertTrue(matrix.validate_eval_execution_evidence(registry, root))
+            failed = deepcopy(readiness)
+            failed_registry = deepcopy(registry)
+            failed_registry.skills[0]["eval_execution"]["state"] = "FAIL"
+            for target in failed["targets"]:
+                target.update(execution="FAIL", case_status="FAIL", passed=2,
+                              case_states={"PASS": 2, "FAIL": 1})
+            readiness_path.write_text(json.dumps(failed), encoding="utf-8")
+            self.assertEqual(matrix.validate_eval_execution_evidence(failed_registry, root), [])
+            for states in (None, {"ERROR": 1, "PASS": 2}, {"PASS": 2, "FAIL": 2}):
+                with self.subTest(states=states):
+                    failed["targets"][0]["case_states"] = states
+                    readiness_path.write_text(json.dumps(failed), encoding="utf-8")
+                    self.assertTrue(matrix.validate_eval_execution_evidence(failed_registry, root))
+            readiness_path.write_text(json.dumps(readiness), encoding="utf-8")
             (root / "skills/en/testing-types/demo/SKILL.md").write_text(
                 "---\nname: demo\ndescription: changed\n---\n",
                 encoding="utf-8",

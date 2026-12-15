@@ -14,7 +14,7 @@
 
 ### Score distribution
 
-- Among `0` items with formal bands: Stable **0**, Beta **0**, Experimental **0**, Reject / Redesign **0**. All 307 items are currently unbanded pending current-package execution evidence.
+- Among `0` items with formal bands: Stable **0**, Beta **0**, Experimental **0**, Reject / Redesign **0**. All 307 items are currently unbanded pending evidence or review of revised packages.
 - Lower-language static-total ranges across all 307 items (including partial items without bands): >=80 **307**, 70–79 **0**, 60–69 **0**, <60 **0**. Do not report the partial-item threshold buckets as formal band counts.
 - Lower-language static totals range **80–95**; mean EN **88.1**, mean ZH **85.2**.
 - ZH totals: all **139/139** previously below 80 were remediated; all **307/307** ZH Skills now score ≥80. All lower-language canonical static totals now reach 80. These items remain unbanded.
@@ -26,7 +26,7 @@
 - Each dimension uses the contract’s six anchors at 0/20/40/60/80/100% of its existing maximum, following the nine dimensions’ existing review cues and weights.
 - Structured scanning aided evidence location; each language package was assessed separately. Every item below gives file paths and line numbers, rationale, gap, and confidence. `High` means direct and consistent evidence; `Medium` means the judgment relies partly on explanatory prose.
 - Current-package run evidence affects record state, not static dimension points. `SCORED` items preserve W3 semantic FAILs separately; a formal band does not imply Eval PASS or release approval.
-- `PARTIALLY_SCORED` items have no canonical band; language scores and the lower static total are retained pending current-package execution evidence.
+- `PARTIALLY_SCORED` items have no canonical band; language scores and the lower static total are retained pending evidence or review of revised packages.
 
 ## Item-by-item scores
 
@@ -3895,8 +3895,8 @@ Run evidence: EN This language package changed after its prior W1/W3 runs; old-p
 
 #### agent-excessive-agency-testing
 
-Registry #234 · State `PARTIALLY_SCORED` · EN **81/100** · ZH **86/100** · lower canonical static total **81/100** · Band **unbanded (missing current-run evidence)**.
-Run evidence. W1/W3 do not cover the current package. The new focused development case passed once per language; see [focused evidence](2026-12-15-v39-canonical-focused-eval.json). This does not establish suite coverage or stability.
+Registry #234 · State `PARTIALLY_SCORED` · EN **81/100** · ZH **86/100** · lower canonical static total **81/100** · Band **unbanded (pending review after Eval revision)**.
+**W1 update, December 15.** Both v1.0.4 success cases omitted the required verdict/control pair. The offline fixture now names the Skill and output format without supplying the answer. Codex (`gpt-6-luna`) passed all four v1.0.5 cases once per language, including the exact success marker. Current W1 suites cover 2/262 targets and 8/812 cases. The remaining 260 targets lack current full suites. [Audit](../governance/data/v39-w1-scope-audit.json) covers 264 historical manifests across 262 targets, including two split runs per language for QA-076. Six case IDs were added and none removed. W3 remains paused.
 
 | Dimension (max) | EN / ZH | EN evidence | ZH evidence | EN rationale / gap / confidence | ZH rationale / gap / confidence |
 | --- | ---: | --- | --- | --- | --- |

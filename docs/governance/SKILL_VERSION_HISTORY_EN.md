@@ -6,6 +6,12 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 
 ## 2026-12-15
 
+### W1 regression
+
+| Skill | Versions (zh/en) | Change |
+| --- | --- | --- |
+| `agent-excessive-agency-testing` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Load the Skill output contract explicitly in the offline success case and check the combined finding ID, verdict and control marker. |
+
 ### Canonical score follow-up
 
 | Skill | Versions (zh/en) | Summary |

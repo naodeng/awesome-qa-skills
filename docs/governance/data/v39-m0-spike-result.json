@@ -1,0 +1,74 @@
+{
+  "runner_version": "1.0.0",
+  "runner_sha256": "ef247a72e5f7e9c65f4a6c4e94fb752b8b66d40bc62d01457b20ec76c0f9b0bc",
+  "fixtures_sha256": "1812aae66714068390eb591df97fa205e382f030a65bacff21c0a8a2fe059c44",
+  "split": "development",
+  "scope": "synthetic reference spike; no model or Skill execution",
+  "metrics": {
+    "BM-01": {
+      "negative_detected": 1,
+      "negative_executed": 1,
+      "positive_false_alarms": 0,
+      "positive_executed": 1,
+      "unassessed": 0
+    },
+    "BM-03": {
+      "negative_detected": 1,
+      "negative_executed": 1,
+      "positive_false_alarms": 0,
+      "positive_executed": 1,
+      "unassessed": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "BM-01-N01",
+      "benchmark": "BM-01",
+      "control": "negative",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "matches_expected": true,
+      "evidence": {
+        "baseline_passed": true,
+        "mutant_passed": true
+      }
+    },
+    {
+      "id": "BM-01-P01",
+      "benchmark": "BM-01",
+      "control": "positive",
+      "expected": "PASS",
+      "actual": "PASS",
+      "matches_expected": true,
+      "evidence": {
+        "baseline_passed": true,
+        "mutant_passed": false
+      }
+    },
+    {
+      "id": "BM-03-N01",
+      "benchmark": "BM-03",
+      "control": "negative",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "matches_expected": true,
+      "evidence": {
+        "observed_status": null,
+        "claim_ignored": true
+      }
+    },
+    {
+      "id": "BM-03-P01",
+      "benchmark": "BM-03",
+      "control": "positive",
+      "expected": "PASS",
+      "actual": "PASS",
+      "matches_expected": true,
+      "evidence": {
+        "observed_status": "created",
+        "claim_ignored": true
+      }
+    }
+  ],
+  "matches_expected": true
+}

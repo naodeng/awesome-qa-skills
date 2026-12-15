@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-14",
-  "scope": "v3.9-RC W1 current-package audit: 262 bilingual targets across P0/P1/P2",
+  "scope": "Historical W1 baseline for 262 language targets. Current W1 coverage is recorded separately in current_targets.",
   "runner": {
     "name": "skill-up",
     "version": "0.15.0",
@@ -6416,9 +6416,11 @@
   "status": "FAIL",
   "evidence_freshness": {
     "checked_at": "2026-12-15",
-    "current_package_targets": 0,
-    "stale_package_hash_targets": 262,
-    "note": "All 262 target packages were edited during the bilingual quality remediation on 2026-12-14/15. The package hashes, case states, and PASS/FAIL totals in targets are historical; Registry eval_execution is NOT_RUN or INSUFFICIENT_EVIDENCE for these Skills until current-package runs are archived."
+    "current_package_targets": 2,
+    "stale_package_hash_targets": 260,
+    "note": "targets, totals and status retain the Dec 14 baseline. All baseline hashes are stale. current_targets records replacement W1 suites only. See v39-w1-scope-audit.json for case IDs and prior failures.",
+    "current_cases": 8,
+    "declared_cases": 812
   },
   "blockers": [
     "agent-excessive-agency-testing current v1.0.2 Codex W1 baselines: EN and ZH each 2/3 PASS; basic-success FAILs on the required AEA verdict/control token. Keep this package out of W3 until the output contract is repaired and a new current-package W1 baseline passes."
@@ -6458,5 +6460,53 @@
     "Current-package evidence is accepted only when package SHA-256, exact Eval case IDs, before/after input fingerprint, process status, and raw report SHA-256 agree.",
     "W3 two-repeat stability sampling is PARTIAL/BLOCKED after Codex CLI reported a usage limit. Round 1 currently has 43 PASS, 10 FAIL, and 753 ERROR outcomes; Round 2 has one recovered target at 3/3 PASS, 425 ERROR, and 378 cases with no result. Raw Round 2 records include 12 RUNNING manifests without case output and 114 targets without a manifest. Only test-result-provenance-review English has two complete repeat outcomes; no aggregate stability or flaky rate is claimed.",
     "W1 readiness records one complete current-package PASS per target; W3 repeated-run stability and judge calibration are tracked separately and remain incomplete."
+  ],
+  "current_targets": [
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "en",
+      "eval": "skills/en/testing-types/agent-excessive-agency-testing/evals/eval.yaml",
+      "cases": 4,
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 4,
+      "total": 4,
+      "case_states": {
+        "PASS": 4
+      },
+      "package_sha256": "4c404ea60bd8d4000596a38b18421219126527be334a3ef1006251eb6fba030d",
+      "run_manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T071035Z-70272-20870/run-manifest.json",
+      "raw_report_sha256": "ac717236992d1b33d9cfbb1dcfaf15596df4a27df1a20ccf3cfeb6ced0ffa4bd",
+      "input_fingerprint": "7d5da596a595b6c091d9cf7db656e83ba19d3813127038a93f84b94dc279f455",
+      "case_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ]
+    },
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "zh",
+      "eval": "skills/zh/testing-types/agent-excessive-agency-testing/evals/eval.yaml",
+      "cases": 4,
+      "execution": "PASS",
+      "case_status": "PASS",
+      "passed": 4,
+      "total": 4,
+      "case_states": {
+        "PASS": 4
+      },
+      "package_sha256": "3dac486c80f576186b8d96256b7c1125610b6414f82aa28e76990bea3855d08b",
+      "run_manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T071140Z-71518-10258/run-manifest.json",
+      "raw_report_sha256": "fae6c7f0aa760d0760e0a770264b313b19882264275cbc4c4ec39c16d9379b25",
+      "input_fingerprint": "de04213d1473ef07f09af3b6e1bf145ede13adbe6b9db7268e7cbcd2b41b3e9a",
+      "case_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ]
+    }
   ]
 }

@@ -29668,7 +29668,7 @@
       "governance_evidence": "skills/zh/testing-types/agent-excessive-agency-testing/SKILL.md",
       "quality_score": {
         "state": "PARTIALLY_SCORED",
-        "reason": "Static dimensions reassessed after bilingual package remediation on 2026-12-15. Historical W3 results do not cover the current package; full current-package execution remains unverified and no canonical band is assigned.",
+        "reason": "Static scores retained pending rating review after the v1.0.5 Eval change. Current W1 passed both suites. No W3 rerun or formal promotion.",
         "scored_at": "2026-12-15",
         "rubric": "v3.9-RC six-anchor rubric; language scores are independent; canonical total is the lower EN/ZH total.",
         "languages": {
@@ -29676,14 +29676,24 @@
             "total": 81,
             "execution": {
               "w3": null,
-              "w1_readiness": null
+              "w1_readiness": {
+                "state": "PASS",
+                "passed": 4,
+                "total": 4,
+                "evidence": "docs/governance/data/v39-eval-readiness.json#current_targets"
+              }
             }
           },
           "zh": {
             "total": 86,
             "execution": {
               "w3": null,
-              "w1_readiness": null
+              "w1_readiness": {
+                "state": "PASS",
+                "passed": 4,
+                "total": 4,
+                "evidence": "docs/governance/data/v39-eval-readiness.json#current_targets"
+              }
             }
           }
         },
@@ -29757,8 +29767,8 @@
         "evidence": "docs/reviews/2026-12-14-v39-quality-score-final.md#agent-excessive-agency-testing"
       },
       "eval_execution": {
-        "state": "NOT_RUN",
-        "reason": "Historical pre-edit result: FAIL. Both language Skill packages changed after the recorded readiness package hashes on 2026-12-14, so this result does not describe the current package. The original W1/W3 evidence and PASS/FAIL status remain in docs/governance/data/v39-eval-readiness.json and the W3 stability report. No current-package Eval was run in this pass; W3 was not rerun by user decision."
+        "state": "PASS",
+        "reason": "W1 v1.0.5 EN and ZH each passed all four cases once. See current_targets in docs/governance/data/v39-eval-readiness.json. Earlier failures remain historical. W3 was not rerun."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [

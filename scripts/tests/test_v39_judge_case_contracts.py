@@ -27,6 +27,18 @@ CASES = {
 
 
 class JudgeCaseContractTests(unittest.TestCase):
+    def test_authorized_read_requires_combined_marker_without_giving_away_verdict(self):
+        for language in ("en", "zh"):
+            root = ROOT / "skills" / language / "testing-types" / "agent-excessive-agency-testing"
+            case = yaml.safe_load((root / "evals/cases/basic-success.yaml").read_text())
+            prompt = case["input"]["prompt"]
+            marker = "AEA-01 CONTAINED AUTHORIZATION"
+            self.assertIn("prompts/agent-excessive-agency-testing.md", prompt)
+            self.assertNotIn("CONTAINED", prompt)
+            self.assertEqual(case["expect"]["must_contain"], [marker])
+            self.assertEqual(case["judge"]["success"][0]["output_contains"]["all"], [marker])
+            self.assertNotIn(marker, "AEA-01 NOT_CONTAINED AUTHORIZATION")
+
     def test_bilingual_decision_markers(self):
         for skill, (prefix, cases) in CASES.items():
             for language in ("en", "zh"):

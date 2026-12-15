@@ -80,11 +80,11 @@ PROJECT_EVIDENCE_FIELDS = (
 )
 SECTIONS = ("testing-types", "testing-workflows", "skill-engineering")
 LANGUAGES = ("zh", "en")
-SCORE_DIMENSIONS = (
-    "problem_value", "scope_clarity", "input_quality", "analysis_depth",
-    "output_actionability", "evidence_quality", "reusability", "eval_coverage",
-    "documentation",
-)
+SCORE_DIMENSIONS = {
+    "problem_value": 15, "scope_clarity": 10, "input_quality": 10,
+    "analysis_depth": 15, "output_actionability": 15, "evidence_quality": 10,
+    "reusability": 10, "eval_coverage": 10, "documentation": 5,
+}
 
 
 @dataclass(frozen=True)
@@ -131,6 +131,35 @@ def load_registry(path: Path) -> GovernanceRegistry:
     return parse_registry(json.loads(path.read_text(encoding="utf-8")))
 
 
+def validate_score_totals(score: dict) -> list[str]:
+    """Check recorded bilingual scores without assigning points to unknown dimensions."""
+    errors = []
+    dimensions = score.get("dimensions")
+    if not isinstance(dimensions, dict) or set(dimensions) != set(SCORE_DIMENSIONS):
+        return ["quality_score totals require nine dimensions"]
+    totals = {}
+    for language in LANGUAGES:
+        total = 0
+        for name, maximum in SCORE_DIMENSIONS.items():
+            item = dimensions[name]
+            if not isinstance(item, dict) or item.get("max") != maximum:
+                return [f"invalid quality_score maximum for {name}"]
+            anchor = item.get(f"anchor_{language}")
+            points = item.get(language)
+            if (type(anchor) is not int or not 0 <= anchor <= 5 or type(points) is not int
+                    or points * 5 != maximum * anchor):
+                return [f"invalid quality_score anchor or points for {language}/{name}"]
+            total += points
+        totals[language] = total
+        languages = score.get("languages")
+        entry = languages.get(language) if isinstance(languages, dict) else None
+        if not isinstance(entry, dict) or entry.get("total") != total:
+            errors.append(f"quality_score total mismatch for {language}")
+    if score.get("canonical_total") != min(totals.values()):
+        errors.append("canonical_total must equal the lower language total")
+    return errors
+
+
 def validate_skill(skill: dict[str, object], domain_ids: set[str] | None = None) -> list[str]:
     errors: list[str] = []
     for key in (
@@ -163,6 +192,11 @@ def validate_skill(skill: dict[str, object], domain_ids: set[str] | None = None)
             errors.append("SCORED requires nine dimensions")
         if not str(score.get("evidence", "")).strip():
             errors.append("SCORED requires evidence")
+    if isinstance(score, dict):
+        if score.get("state") == "PARTIALLY_SCORED" and score.get("canonical_band") is not None:
+            errors.append("PARTIALLY_SCORED cannot have a canonical band")
+        if score.get("canonical_total") is not None or (score.get("state") == "SCORED" and score.get("dimensions")):
+            errors.extend(validate_score_totals(score))
     execution = skill.get("eval_execution", {})
     if not isinstance(execution, dict) or execution.get("state") not in VALID_EVAL_EXECUTION_STATES:
         errors.append("invalid eval_execution state")
@@ -205,7 +239,8 @@ def validate_eval_execution_evidence(
     except (OSError, ValueError) as error:
         return [f"cannot read readiness data for eval_execution validation: {error}"]
     targets: dict[tuple[str, str], dict[str, object]] = {}
-    for target in readiness.get("targets", []):
+    # Use the current audit exclusively when present, so stale baseline rows cannot fill gaps.
+    for target in readiness.get("current_targets", readiness.get("targets", [])):
         if isinstance(target, dict):
             targets[(str(target.get("skill", "")), str(target.get("language", "")))] = target
 
@@ -226,9 +261,20 @@ def validate_eval_execution_evidence(
                     f"{slug}: eval_execution {state} disagrees with readiness execution "
                     f"{target_state or 'missing'} for {language}"
                 )
+            passed, total = target.get("passed"), target.get("total")
+            valid_counts = (type(total) is int and total > 0 and type(passed) is int
+                            and 0 <= passed <= total and target.get("cases", total) == total)
+            states = target.get("case_states")
+            if state == "FAIL" and (
+                not valid_counts or target.get("case_status") != "FAIL" or passed == total
+                or not isinstance(states, dict) or states.get("PASS", 0) != passed
+                or states.get("FAIL") != total - passed
+                or set(states) - {"PASS", "FAIL"}
+            ):
+                errors.append(f"{slug}: eval_execution FAIL requires failed cases for {language}")
             if state == "PASS" and (
-                target.get("case_status") != "PASS"
-                or target.get("passed") != target.get("total")
+                not valid_counts or target.get("case_status") != "PASS" or passed != total
+                or target.get("case_states", {"PASS": total}) != {"PASS": total}
             ):
                 errors.append(
                     f"{slug}: eval_execution PASS requires all readiness cases to pass for {language}"

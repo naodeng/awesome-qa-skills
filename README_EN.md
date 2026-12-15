@@ -19,7 +19,7 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 **Quick links:** [Find a Skill by task](#find-a-skill-by-task) · [Complete Skill catalog](docs/catalog/skills-index_EN.md) · [Quick start](#quick-start) · [Community-recommended external Skills](#community-recommended-external-skills) · [Installation guide](scripts/INSTALL_SKILLS_EN.md) · [Documentation map](docs/README_EN.md)
 
-[v3.9-RC independent review tool and guide](docs/reviews/2026-12-15-v39-independent-review-preparation_EN.md)
+[v3.9-RC plan and review evidence](docs/governance/V39_RC_MASTER_PLAN_EN.md)
 
 ---
 
