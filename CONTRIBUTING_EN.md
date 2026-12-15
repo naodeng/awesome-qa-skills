@@ -94,6 +94,10 @@ Documentation contributions are equally important! You can:
 - Add usage examples
 - Translate documentation
 
+### External Skill listings
+
+To recommend an upstream-maintained Skill for the community external Skills tables, use the [external submission guide](docs/contributing/EXTERNAL_SKILL_SUBMISSION_EN.md) and [PR template](.github/PULL_REQUEST_TEMPLATE/external-skill.md).
+
 ### Quality Checklist
 
 Before submitting, check:

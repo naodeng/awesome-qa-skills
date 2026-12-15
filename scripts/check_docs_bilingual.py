@@ -14,6 +14,10 @@ PROJECT_PAIRS = (
     ("docs/README.md", "docs/README_EN.md"),
     ("skills/zh/README.md", "skills/en/README.md"),
     ("CONTRIBUTING.md", "CONTRIBUTING_EN.md"),
+    (
+        "docs/contributing/EXTERNAL_SKILL_SUBMISSION.md",
+        "docs/contributing/EXTERNAL_SKILL_SUBMISSION_EN.md",
+    ),
     ("FAQ.md", "FAQ_EN.md"),
     ("docs/catalog/skills-index.md", "docs/catalog/skills-index_EN.md"),
     ("docs/catalog/skills-graph.md", "docs/catalog/skills-graph_EN.md"),
