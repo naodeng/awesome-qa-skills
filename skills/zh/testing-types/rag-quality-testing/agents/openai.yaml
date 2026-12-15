@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "RAG 质量测试"
   short_description: "围绕RAG 质量输出证据边界与可执行分析"
-  default_prompt: "Use the rag-quality-testing skill to perform RAG quality analysis."
+  default_prompt: "请使用 rag-quality-testing 技能处理当前任务：围绕RAG 质量输出证据边界与可执行分析。"
 policy:
   allow_implicit_invocation: true

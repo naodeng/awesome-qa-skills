@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: pairwise-response-evaluation
+interface:
+  display_name: "成对响应评估"
+  short_description: "盲化比较同一任务的两个响应，逐条核验偏好、平局、顺序偏差与证据"
+  default_prompt: "请使用 pairwise-response-evaluation 技能处理当前任务：盲化比较同一任务的两个响应，逐条核验偏好、平局、顺序偏差与证据。"
+policy:
+  allow_implicit_invocation: true

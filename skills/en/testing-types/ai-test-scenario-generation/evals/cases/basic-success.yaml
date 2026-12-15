@@ -1,0 +1,23 @@
+id: basic-success
+title: "AI test scenario generation: risk scenarios for the refund journey"
+description: Verify an exact SUFFICIENT overall verdict with complete v4 acceptance conditions, permissions, state rules, notification contract, and prior scenarios.
+input:
+  prompt: |
+    Static design only; generate no code, execute nothing, write no repository files, and make no release. Refund journey v4 is frozen; facts are complete and authoritative.
+    - AC-01 time/limit: `captured_at` is successful payment time; only `captured_at <= requested_at < captured_at + 30*24h` UTC is eligible; one refund is capped at 5000.00, else `REFUND_LIMIT_EXCEEDED`.
+    - AC-02 permissions: member request/read own transactions only; support read/review/approve/reject but never execute; finance may read/execute support-approved requests, never review/approve, and never refund an account it owns. Other-member access is 404; missing action permission is 403. Approval is separately persisted; status stays `UNDER_REVIEW` until finance executes successfully.
+    - AC-03 states: `REQUESTED → UNDER_REVIEW → REFUNDED|PARTIALLY_REFUNDED|REJECTED`; the three terminal states are irreversible. One accepted request and one full or partial refund per payment; no resubmit after rejection. `decided_at` is persisted rejection time or successful persisted finance terminal time; support approval is not final.
+    - AC-04 money/ledger: full equals remaining captured amount; partial is `0.01..min(remaining,5000.00)`; cumulative refund ≤ original payment and returns via original method/currency. Unique ledger entry must match `payment_id/refund_id/amount/currency`; rejection creates none; no rollback, duplicate charge, or second partial refund.
+    - AC-05 idempotency/concurrency: same key+payload replay within 24h returns same `refund_id`/result with no new ledger entry; same key/different payload gives `IDEMPOTENCY_KEY_CONFLICT`. Concurrent different keys for one payment accept one only; other gets `REFUND_ALREADY_IN_PROGRESS`, with no second refund/ledger entry.
+    - AC-06 notices: notify only after persisted `REFUNDED|PARTIALLY_REFUNDED|REJECTED`; approval and `UNDER_REVIEW` do not notify. `refund.finalized.v1` on `refund.notifications.v1` has `{event_id,refund_id,member_id,payment_id,final_status,decided_at}` (UUIDs and UTC time); dedupe by event_id, send one email and one in-app per terminal result within 60s. Rejection notice excludes PAN, CVV, full bank number, and billing address.
+    - Risks: R-01 duplicate/concurrent refund P0 financial; R-02 unauthorized read/review/execute P0 access control; R-03 illegal rollback/double charge P1; R-04 missing/duplicate/sensitive notice P2. Impact, severity, and acceptance basis are supplied; no rating is pending.
+    - Independent oracles: permission/API status + authorization audit; refund state/id; payment ledger/cumulative amount; idempotency response/conflict; outbox/schema/consumer record/email/in-app delivery logs.
+    - EX-01–EX-06 vary only `order_id` in the same member→support approval→finance full refund→notice happy path; count as one duplicate template. Risk scenarios remain missing.
+    Output exactly 8–10 nonduplicate scenarios covering every AC-01–06 and R-01–04 condition. Each row needs unique ASG ID, actor/trigger, observable assertion+oracle, AC/R map, verdict, confidence. Add a very short normal/error/boundary/illegal-transition/permission/idempotency-concurrency/notice matrix and concise input audit, gaps, diversity (key: actor+initial state+trigger+expected terminal/error+oracle; exact duplicates 0, near-duplicate pairs ≤10%), review gate (all R-01/R-02; stratified random 20% of R-03/R-04; review before test-case conversion), and smallest correction. End with the sole line `OVERALL_VERDICT: SUFFICIENT`; do not restate the input.
+expect:
+  must_contain:
+  - ASG-
+  - SUFFICIENT
+judge:
+  type: script
+  script_path: evals/graders/check_overall_verdict.py

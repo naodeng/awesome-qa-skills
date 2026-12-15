@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-chunking-quality-evaluation
+interface:
+  display_name: "RAG Chunking Quality Evaluation"
+  short_description: "Assess chunk boundaries, context, recall, overlap, and metadata for RAG retrieval"
+  default_prompt: "Use the rag-chunking-quality-evaluation skill to assess RAG chunk boundaries, context preservation, overlap, metadata, and retrieval recall before indexing."
+policy:
+  allow_implicit_invocation: true

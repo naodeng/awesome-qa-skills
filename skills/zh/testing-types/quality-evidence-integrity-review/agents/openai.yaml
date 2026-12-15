@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: quality-evidence-integrity-review
+interface:
+  display_name: "质量证据完整性评审"
+  short_description: "只读评审质量证据的来源、篡改、完整性、一致性、授权与保留"
+  default_prompt: "请使用 quality-evidence-integrity-review 技能处理当前任务：只读评审质量证据的来源、篡改、完整性、一致性、授权与保留。"
+policy:
+  allow_implicit_invocation: true

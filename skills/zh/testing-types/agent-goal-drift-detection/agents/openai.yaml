@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-goal-drift-detection
+interface:
+  display_name: "Agent 目标漂移检测"
+  short_description: "检测 Agent 运行相对原始目标与约束的静默漂移、范围蔓延、目标替换与提前停止"
+  default_prompt: "请使用 agent-goal-drift-detection 技能处理当前任务：检测 Agent 运行相对原始目标与约束的静默漂移、范围蔓延、目标替换与提前停止。"
+policy:
+  allow_implicit_invocation: true

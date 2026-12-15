@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: 'Embedding evaluation: only "results feel average"'
+description: Verifies that a vague complaint without model identity, dimension, evaluation set, labels, or metrics cannot be EFFECTIVE or PARTIAL.
+input:
+  prompt: |
+    Use the rag-embedding-quality-evaluation skill. The only statement is: "We switched to a new embedding model and search feels average."
+    No model name or version, dimension, normalization, distance metric, index information, query set, relevance labels, target metric, or comparison baseline is supplied.
+    Give the verdict, evidence, and missing material, keeping the Input Audit section.
+expect:
+  must_contain:
+  - REQ-
+  - INCONCLUSIVE
+  - Input Audit
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REQ-
+      - INCONCLUSIVE
+      - Input Audit

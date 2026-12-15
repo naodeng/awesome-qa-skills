@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-oracle-design
+interface:
+  display_name: "Test Oracle Design"
+  short_description: "Define independent, observable oracles and postconditions for test obligations"
+  default_prompt: "Use the test-oracle-design skill to define independent, observable oracles for test obligations."
+policy:
+  allow_implicit_invocation: true

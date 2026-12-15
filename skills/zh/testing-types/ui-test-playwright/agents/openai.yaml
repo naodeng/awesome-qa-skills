@@ -5,6 +5,6 @@ metadata:
 interface:
   display_name: "Playwright UI 自动化测试"
   short_description: "设计 Playwright Test 套件，覆盖 fixtures、projects、trace、截图、API+UI 组合和 CI 报告。"
-  default_prompt: "Use ui-test-playwright to complete the task with local prompts, references, and examples in this skill folder."
+  default_prompt: "请使用 ui-test-playwright 技能处理当前任务：设计 Playwright Test 套件，覆盖 fixtures、projects、trace、截图、API+UI 组合和 CI 报告；必要时按需使用本技能包内的提示词、参考资料和示例。"
 policy:
   allow_implicit_invocation: true

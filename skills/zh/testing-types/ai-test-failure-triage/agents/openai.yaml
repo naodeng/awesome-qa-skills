@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-failure-triage
+interface:
+  display_name: "测试失败分诊"
+  short_description: "在修复前把失败归因到产品、测试、环境、数据或偶发"
+  default_prompt: "请使用 ai-test-failure-triage 技能处理当前任务：在修复前把失败归因到产品、测试、环境、数据或偶发；在修复前完成归因。"
+policy:
+  allow_implicit_invocation: true

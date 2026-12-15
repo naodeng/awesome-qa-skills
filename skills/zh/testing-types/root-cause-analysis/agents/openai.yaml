@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "根因分析"
   short_description: "形成并验证基于证据的根因假设"
-  default_prompt: "Use the root-cause-analysis skill to analyze root causes."
+  default_prompt: "请使用 root-cause-analysis 技能处理当前任务：形成并验证基于证据的根因假设。"
 policy:
   allow_implicit_invocation: true

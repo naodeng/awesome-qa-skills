@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: 'CDC 一致性：只有一句现象描述'
+description: 验证缺少 offset、删除事件、应用语义与 oracle 时不能判 CONSISTENT。
+input:
+  prompt: |
+    请使用 cdc-consistency-testing Skill 判定：CDC 同步最近偶尔漏删除，目标表有时多出已删除订单。
+    目前只有这句描述：没有连接器版本、捕获窗口与 offset、删除事件或 tombstone、schema 版本、应用与去重语义、滞后上界，也没有目标状态或 oracle。
+    请给出判定、还缺哪些证据，以及最小补充清单。
+expect:
+  must_contain:
+  - CDC-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CDC-
+      - INCONCLUSIVE
+      - 证据

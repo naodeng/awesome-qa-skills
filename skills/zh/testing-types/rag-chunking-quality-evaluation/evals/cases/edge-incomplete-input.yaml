@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "分块评估：只有一句“效果不好”"
+description: 验证缺少文档、分块配置、chunk 快照、查询与标注时不能判 EFFECTIVE 或 PARTIAL。
+input:
+  prompt: |
+    请使用 rag-chunking-quality-evaluation Skill。当前只有一句话：“我们用某个模型把文档切块了，感觉效果不好。”
+    没有文档集、分块器版本、块大小、重叠、chunk 快照、查询、标注支撑段落、目标指标或元数据规则。
+    请给出判定、证据和缺失材料。
+expect:
+  must_contain:
+  - RCQ-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RCQ-
+      - INCONCLUSIVE
+      - 证据

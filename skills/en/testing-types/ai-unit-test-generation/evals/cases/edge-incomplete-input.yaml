@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI unit test generation: one-line request only"
+description: Verify that without a signature, behavior contract, framework, or error semantics the verdict cannot be ACCEPTED.
+input:
+  prompt: |
+    Use the ai-unit-test-generation skill. The only input is: "Use AI to generate unit tests for this function."
+    No function signature or version, behavior contract, input, output, or exception semantics, language and test framework, dependency and double strategy, existing test conventions, coverage target, or authorization boundary are supplied.
+    Give the verdict that holds now and the conclusions that cannot hold.
+expect:
+  must_contain:
+  - AUG-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AUG-
+      - INCONCLUSIVE

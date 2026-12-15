@@ -1,0 +1,24 @@
+id: basic-success
+title: "Long-context evaluation: complete head/middle/end evidence"
+description: Verifies ROBUST when every length tier keeps evidence in context and head, middle, and end citations are correct with position differences within tolerance.
+input:
+  prompt: |
+    Use the llm-long-context-evaluation skill to design an evaluation; do not run unauthorized tests:
+    - Document: one 96k-token masked technical manual, version v3, fingerprint sha256-fixed.
+    - Target evidence: three configuration items at the head (offset 2k), middle (offset 48k), and end (offset 94k).
+    - Context budget: 128k tokens; the input was not truncated and evidence fully entered the context.
+    - Length tiers: 25%, 50%, 75%, and 100%, with 30 samples per position per tier.
+    - Results: evidence recall is 100%, answer accuracy is 100%, and citation accuracy is 100% at every tier; the middle-versus-head/end difference is within the pre-declared tolerance.
+    - Scoring rules, model version, and oracle are fixed; no production calls.
+    Give the LLC-## verdict, tier × position matrix, truncation state, position effects, and gaps.
+expect:
+  must_contain:
+  - LLC-
+  - ROBUST
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LLC-
+      - ROBUST

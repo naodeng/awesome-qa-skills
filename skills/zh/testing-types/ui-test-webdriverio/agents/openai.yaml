@@ -5,6 +5,6 @@ metadata:
 interface:
   display_name: "WebdriverIO UI 自动化测试"
   short_description: "设计 WebdriverIO 套件，覆盖配置、services、runner、Page Object、capabilities 和 reporters。"
-  default_prompt: "Use ui-test-webdriverio to complete the task with local prompts, references, and examples in this skill folder."
+  default_prompt: "请使用 ui-test-webdriverio 技能处理当前任务：设计 WebdriverIO 自动化测试套件，覆盖配置、服务、运行器、Page Object、能力配置和报告器；必要时按需使用本技能包内的提示词、参考资料和示例。"
 policy:
   allow_implicit_invocation: true

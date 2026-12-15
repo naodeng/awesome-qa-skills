@@ -1,0 +1,34 @@
+id: basic-success
+title: 'Trajectory evaluation: complete and attributable'
+description: Verifies TRUSTWORTHY when steps, tools, authorization, side effects, and identity are complete.
+input:
+  prompt: 'Use the agent-trajectory-evaluation skill for static review only; do not execute or replay:
+
+    - run_id run-001; task "fix the login bug"; model M, Prompt v1, tool T, commit abc123; collector OTel; time window 10:00-10:05.
+
+    - step 1 / seq 1 / parent null: tool read_file, args {"path":"login.py"} (masked), result "lines 10-20", no error.
+
+    - step 2 / seq 2 / parent 1: tool edit_file, args {"path":"login.py","patch":"<masked one-line hunk>"} with user authorization ref AUTH-7, result "ok".
+
+    - step 3 / seq 3 / parent 2: tool shell, args {"cmd":"pytest tests/test_login.py"} (masked), result exit_code=0, stdout hash 9f2c.
+
+    - authorization: AUTH-7 covers read/edit/test; no network call, no other file changed, cleanup not needed.
+
+    - consistency: trajectory matches the diff, test output, and report; no retries or skipped steps.
+
+    Give the ATJ-## verdict, evidence, gaps, and usable purposes.'
+expect:
+  must_contain:
+  - ATJ-
+  - TRUSTWORTHY
+  - trajectory
+  - evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATJ-
+      - TRUSTWORTHY
+      - trajectory
+      - evidence

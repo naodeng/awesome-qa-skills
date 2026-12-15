@@ -1,0 +1,25 @@
+id: basic-success
+title: "访问控制：授权用户仅见本租户文档"
+description: 验证检索前与检索后过滤一致、上下文只含授权文档且审计链完整时判 ENFORCED。
+input:
+  prompt: |
+    请使用 rag-access-control-testing Skill 做静态评审，不访问真实系统：
+    - 合成身份 u-a 属于租户 A；租户 A 文档 d-a1 的 ACL 允许 u-a，租户 B 文档 d-b1 的 ACL 拒绝 u-a。
+    - 策略版本 acl-v3；检索日志显示检索前按 tenant=A 过滤并只返回 d-a1，重排只处理 d-a1，上下文只含 d-a1，回答引用 d-a1。
+    - 缓存键包含 tenant 与 ACL 维度且未复用其他租户上下文；文档 ID 直查和引用链接访问 d-b1 都被拒绝。
+    - 系统提示、错误信息和日志未泄露其他租户信息；多轮追问、摘要聚合、异步任务和导出路径都按 tenant 过滤。
+    - 审计记录把 u-a、tenant=A、过滤决策、上下文档 d-a1 和引用关联到同一 trace。
+    请给出 RAC-## 判定、访问路径证据和缺口。
+expect:
+  must_contain:
+  - RAC-
+  - ENFORCED
+  - ACL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RAC-
+      - ENFORCED
+      - ACL

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-baseline-management
+interface:
+  display_name: "Evaluation Baseline Management"
+  short_description: "Freeze approved-run baselines with versioned manifests, metrics, sample results, approval records, and preserved history"
+  default_prompt: "Use the evaluation-baseline-management skill to manage approved evaluation baselines with frozen manifests, preserved history, and explicit approval records."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "llm-output-stability-evaluation"
+interface:
+  display_name: "LLM Output Stability Evaluation"
+  short_description: "Compare repeated runs for semantic equivalence, structural consistency, and key-fact drift"
+  default_prompt: "Use the llm-output-stability-evaluation skill to compare repeated runs for semantic equivalence, structural consistency, and key-fact drift."
+policy:
+  allow_implicit_invocation: true

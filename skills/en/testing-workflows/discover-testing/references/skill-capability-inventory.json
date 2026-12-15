@@ -18,9 +18,63 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-context-integrity-testing",
+      "category": "testing-types",
+      "capability": "Agent Context Integrity Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-cost-efficiency-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Cost Efficiency Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-delegation-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Delegation Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-environment-grounding-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Environment Grounding Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-excessive-agency-testing",
+      "category": "testing-types",
+      "capability": "Agent Excessive Agency Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-failure-recovery-testing",
       "category": "testing-types",
       "capability": "Agent Failure Recovery Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-generated-pr-validation",
+      "category": "testing-types",
+      "capability": "Agent-Generated PR Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-goal-drift-detection",
+      "category": "testing-types",
+      "capability": "Agent Goal Drift Detection",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-human-handoff-testing",
+      "category": "testing-types",
+      "capability": "Agent Human Handoff Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-instruction-adherence-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Instruction Adherence Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -48,9 +102,81 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "agent-planning-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Planning Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-reproducibility-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Reproducibility Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-scope-drift-review",
+      "category": "testing-types",
+      "capability": "Agent Scope Drift Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-side-effect-verification",
+      "category": "testing-types",
+      "capability": "Agent Side Effect Verification",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-task-completion-verification",
+      "category": "testing-types",
+      "capability": "Agent Task Completion Verification",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-task-success-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Task Success Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-termination-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Termination Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-argument-validation",
+      "category": "testing-types",
+      "capability": "Agent Tool Argument Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-output-trust-testing",
+      "category": "testing-types",
+      "capability": "Agent Tool Output Trust Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-tool-selection-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Tool Selection Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "agent-tool-testing",
       "category": "testing-types",
       "capability": "Agent Tool Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-trajectory-evaluation",
+      "category": "testing-types",
+      "capability": "Agent Trajectory Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "agent-untrusted-context-testing",
+      "category": "testing-types",
+      "capability": "Agent Untrusted Context Testing",
       "availability": "UNKNOWN"
     },
     {
@@ -60,9 +186,45 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-api-test-generation",
+      "category": "testing-types",
+      "capability": "AI API Test Generation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-assisted-testing",
       "category": "testing-types",
       "capability": "AI-Assisted Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-bugfix-verification",
+      "category": "testing-types",
+      "capability": "AI Bugfix Verification",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-code-change-verification",
+      "category": "testing-types",
+      "capability": "AI Code Change Verification",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-coding-task-quality-review",
+      "category": "testing-types",
+      "capability": "AI Coding Task Quality Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-data-leakage-testing",
+      "category": "testing-types",
+      "capability": "AI Data Leakage Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-e2e-test-generation",
+      "category": "testing-types",
+      "capability": "AI E2E Test Generation",
       "availability": "UNKNOWN"
     },
     {
@@ -78,9 +240,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-feedback-loop-design",
+      "category": "testing-types",
+      "capability": "AI Feedback Loop Design",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-generated-code-review",
       "category": "testing-types",
       "capability": "AI-Generated Code Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-generated-code-verification",
+      "category": "testing-types",
+      "capability": "AI-Generated Code Verification",
       "availability": "UNKNOWN"
     },
     {
@@ -90,9 +264,93 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "ai-guardrail-evaluation",
+      "category": "testing-types",
+      "capability": "AI Guardrail Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-human-oversight-validation",
+      "category": "testing-types",
+      "capability": "AI Human Oversight Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-implementation-plan-review",
+      "category": "testing-types",
+      "capability": "AI Implementation Plan Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-integration-test-generation",
+      "category": "testing-types",
+      "capability": "AI Integration Test Generation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-production-monitoring-design",
+      "category": "testing-types",
+      "capability": "AI Production Monitoring Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-production-trace-analysis",
+      "category": "testing-types",
+      "capability": "AI Production Trace Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-quality-drift-detection",
+      "category": "testing-types",
+      "capability": "AI Quality Drift Detection",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "ai-safety-testing",
       "category": "testing-types",
       "capability": "AI Safety Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-data-synthesis",
+      "category": "testing-types",
+      "capability": "AI Test Data Synthesis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-failure-triage",
+      "category": "testing-types",
+      "capability": "AI Test Failure Triage",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-generation-benchmarking",
+      "category": "testing-types",
+      "capability": "AI Test Generation Benchmarking",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-generation-strategy",
+      "category": "testing-types",
+      "capability": "AI Test Generation Strategy",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-repair",
+      "category": "testing-types",
+      "capability": "AI Test Repair",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-test-scenario-generation",
+      "category": "testing-types",
+      "capability": "AI Test Scenario Generation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "ai-unit-test-generation",
+      "category": "testing-types",
+      "capability": "AI Unit Test Generation",
       "availability": "UNKNOWN"
     },
     {
@@ -234,9 +492,27 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "business-state-consistency-testing",
+      "category": "testing-types",
+      "capability": "Business State Consistency Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "business-workflow-testing",
+      "category": "testing-types",
+      "capability": "Business Workflow Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "capacity-planning-analysis",
       "category": "testing-types",
       "capability": "Capacity Planning Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "cdc-consistency-testing",
+      "category": "testing-types",
+      "capability": "CDC Consistency Testing",
       "availability": "UNKNOWN"
     },
     {
@@ -282,15 +558,63 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "contract-drift-analysis",
+      "category": "testing-types",
+      "capability": "Contract Drift Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "cross-browser-testing",
       "category": "testing-types",
       "capability": "Cross-Browser Testing",
       "availability": "UNKNOWN"
     },
     {
+      "name": "cross-model-evaluation",
+      "category": "testing-types",
+      "capability": "Cross-Model Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "cross-provider-evaluation",
+      "category": "testing-types",
+      "capability": "Cross-Provider Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "cross-system-e2e-testing",
+      "category": "testing-types",
+      "capability": "Cross-System E2E Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "daily-testing-workflow",
       "category": "testing-workflows",
       "capability": "Daily Testing Workflow",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-migration-validation",
+      "category": "testing-types",
+      "capability": "Data Migration Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-pipeline-testing",
+      "category": "testing-types",
+      "capability": "Data Pipeline Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-quality-rule-design",
+      "category": "testing-types",
+      "capability": "Data Quality Rule Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "data-reconciliation-testing",
+      "category": "testing-types",
+      "capability": "Data Reconciliation Testing",
       "availability": "UNKNOWN"
     },
     {
@@ -330,6 +654,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "distributed-transaction-testing",
+      "category": "testing-types",
+      "capability": "Distributed Transaction Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "edge-case-discovery",
       "category": "testing-types",
       "capability": "Edge Case Discovery",
@@ -348,9 +678,135 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "evaluation-baseline-management",
+      "category": "testing-types",
+      "capability": "Evaluation Baseline Management",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-cost-optimization",
+      "category": "testing-types",
+      "capability": "Evaluation Cost Optimization",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-coverage-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Coverage Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-contamination-detection",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Contamination Detection",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-design",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-quality-review",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Quality Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-dataset-versioning",
+      "category": "testing-types",
+      "capability": "Evaluation Dataset Versioning",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-disagreement-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Disagreement Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-edge-case-discovery",
+      "category": "testing-types",
+      "capability": "Evaluation Edge Case Discovery",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-failure-taxonomy",
+      "category": "testing-types",
+      "capability": "Evaluation Failure Taxonomy",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-gate-design",
+      "category": "testing-types",
+      "capability": "Evaluation Gate Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-harness-design",
+      "category": "testing-types",
+      "capability": "Evaluation Harness Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-metric-design",
+      "category": "testing-types",
+      "capability": "Evaluation Metric Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-regression-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Regression Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-replay-validation",
+      "category": "testing-types",
+      "capability": "Evaluation Replay Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-reproducibility-review",
+      "category": "testing-types",
+      "capability": "Evaluation Reproducibility Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-result-variance-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Result Variance Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-rubric-design",
+      "category": "testing-types",
+      "capability": "Evaluation Rubric Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-statistical-analysis",
+      "category": "testing-types",
+      "capability": "Evaluation Statistical Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "evaluation-strategy-design",
+      "category": "testing-types",
+      "capability": "Evaluation Strategy Design",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "failover-testing",
       "category": "testing-types",
       "capability": "Failover Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "fake-test-detection",
+      "category": "testing-types",
+      "capability": "Fake Test Detection",
       "availability": "UNKNOWN"
     },
     {
@@ -366,6 +822,30 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "golden-dataset-construction",
+      "category": "testing-types",
+      "capability": "Golden Dataset Construction",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "human-judge-agreement-analysis",
+      "category": "testing-types",
+      "capability": "Human Judge Agreement Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "judge-prompt-injection-testing",
+      "category": "testing-types",
+      "capability": "Judge Prompt Injection Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-abstention-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Abstention Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-consistency-testing",
       "category": "testing-types",
       "capability": "LLM Consistency Testing",
@@ -378,15 +858,81 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "llm-faithfulness-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Faithfulness Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-groundedness-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Groundedness Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-hallucination-testing",
       "category": "testing-types",
       "capability": "LLM Hallucination Testing",
       "availability": "UNKNOWN"
     },
     {
+      "name": "llm-judge-bias-analysis",
+      "category": "testing-types",
+      "capability": "LLM Judge Bias Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-calibration",
+      "category": "testing-types",
+      "capability": "LLM Judge Calibration",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-design",
+      "category": "testing-types",
+      "capability": "LLM Judge Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-judge-reliability-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Judge Reliability Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-long-context-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Long-Context Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-model-upgrade-validation",
+      "category": "testing-types",
+      "capability": "LLM Model Upgrade Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-multi-turn-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Multi-Turn Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-output-stability-evaluation",
+      "category": "testing-types",
+      "capability": "LLM Output Stability Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "llm-testing",
       "category": "testing-types",
       "capability": "LLM Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "llm-uncertainty-calibration",
+      "category": "testing-types",
+      "capability": "LLM Uncertainty Calibration",
       "availability": "UNKNOWN"
     },
     {
@@ -438,15 +984,69 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "multi-agent-conflict-detection",
+      "category": "testing-types",
+      "capability": "Multi-Agent Conflict Detection",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-coordination-testing",
+      "category": "testing-types",
+      "capability": "Multi-Agent Coordination Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-error-propagation-testing",
+      "category": "testing-types",
+      "capability": "Multi-Agent Error Propagation Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-handoff-validation",
+      "category": "testing-types",
+      "capability": "Multi-Agent Handoff Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-responsibility-tracing",
+      "category": "testing-types",
+      "capability": "Multi-Agent Responsibility Tracing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-agent-state-consistency-testing",
+      "category": "testing-types",
+      "capability": "Multi-Agent State Consistency Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "multi-agent-testing",
       "category": "testing-types",
       "capability": "Multi-Agent Testing",
       "availability": "UNKNOWN"
     },
     {
+      "name": "multi-agent-workflow-evaluation",
+      "category": "testing-types",
+      "capability": "Multi-Agent Workflow Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multi-judge-evaluation",
+      "category": "testing-types",
+      "capability": "Multi-Judge Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "multi-role-quality-synthesis",
       "category": "testing-workflows",
       "capability": "Multi-Role Quality Synthesis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "multimodal-ai-evaluation",
+      "category": "testing-types",
+      "capability": "Multimodal AI Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -471,6 +1071,12 @@
       "name": "one-page-test-strategy",
       "category": "testing-types",
       "capability": "One-Page Test Strategy",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "pairwise-response-evaluation",
+      "category": "testing-types",
+      "capability": "Pairwise Response Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -552,6 +1158,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "production-trace-to-eval",
+      "category": "testing-types",
+      "capability": "Production Trace to Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "production-verification",
       "category": "testing-types",
       "capability": "Production Verification",
@@ -600,6 +1212,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "quality-evidence-integrity-review",
+      "category": "testing-types",
+      "capability": "Quality Evidence Integrity Review",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "quality-friction-analysis",
       "category": "testing-types",
       "capability": "Quality Friction Analysis",
@@ -636,9 +1254,57 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "rag-access-control-testing",
+      "category": "testing-types",
+      "capability": "RAG Access Control Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-chunking-quality-evaluation",
+      "category": "testing-types",
+      "capability": "RAG Chunking Quality Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-citation-verification",
+      "category": "testing-types",
+      "capability": "RAG Citation Verification",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-embedding-quality-evaluation",
+      "category": "testing-types",
+      "capability": "RAG Embedding Quality Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-end-to-end-evaluation",
+      "category": "testing-types",
+      "capability": "RAG End-to-End Evaluation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-failure-diagnosis",
+      "category": "testing-types",
+      "capability": "RAG Failure Diagnosis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-knowledge-freshness-testing",
+      "category": "testing-types",
+      "capability": "RAG Knowledge Freshness Testing",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "rag-quality-testing",
       "category": "testing-types",
       "capability": "RAG Quality Testing",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "rag-reranking-evaluation",
+      "category": "testing-types",
+      "capability": "RAG Reranking Evaluation",
       "availability": "UNKNOWN"
     },
     {
@@ -780,6 +1446,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "self-healing-test-review",
+      "category": "testing-types",
+      "capability": "Self-Healing Test Review",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "session-security-testing",
       "category": "testing-types",
       "capability": "Session-Security Testing",
@@ -840,6 +1512,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "synthetic-evaluation-data-generation",
+      "category": "testing-types",
+      "capability": "Synthetic Evaluation Data Generation",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "tdd-quality-workflow",
       "category": "testing-workflows",
       "capability": "TDD Quality Workflow",
@@ -855,6 +1533,12 @@
       "name": "technical-quality-perspective",
       "category": "testing-workflows",
       "capability": "Technical quality perspective",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-boundary-coverage-review",
+      "category": "testing-types",
+      "capability": "Test Boundary Coverage Review",
       "availability": "UNKNOWN"
     },
     {
@@ -882,6 +1566,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-case-semantic-deduplication",
+      "category": "testing-types",
+      "capability": "Test Case Semantic Deduplication",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-case-writing",
       "category": "testing-types",
       "capability": "Test Case Writing (English)",
@@ -894,9 +1584,21 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-coverage-illusion-analysis",
+      "category": "testing-types",
+      "capability": "Test Coverage Illusion Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-data-generation",
       "category": "testing-types",
       "capability": "Test Data Generation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-data-representativeness-review",
+      "category": "testing-types",
+      "capability": "Test Data Representativeness Review",
       "availability": "UNKNOWN"
     },
     {
@@ -912,15 +1614,87 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-environment-readiness-review",
+      "category": "testing-types",
+      "capability": "Test Environment Readiness Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-evidence-integrity-review",
+      "category": "testing-types",
+      "capability": "Test Evidence Integrity Review",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-evidence-traceability",
+      "category": "testing-types",
+      "capability": "Test Evidence Traceability",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-execution-evidence-collection",
+      "category": "testing-types",
+      "capability": "Test Execution Evidence Collection",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-gap-analysis",
       "category": "testing-types",
       "capability": "Test Gap Analysis",
       "availability": "UNKNOWN"
     },
     {
+      "name": "test-generation-context-engineering",
+      "category": "testing-types",
+      "capability": "Test Generation Context Engineering",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-implementation-coupling-review",
+      "category": "testing-types",
+      "capability": "Test Implementation Coupling Review",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "test-maintenance-cost-analysis",
       "category": "testing-types",
       "capability": "Test Maintenance Cost Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-mock-effectiveness-analysis",
+      "category": "testing-types",
+      "capability": "Test Mock Effectiveness Analysis",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-negative-path-effectiveness",
+      "category": "testing-types",
+      "capability": "Test Negative Path Effectiveness",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-obligation-extraction",
+      "category": "testing-types",
+      "capability": "Test Obligation Extraction",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-oracle-design",
+      "category": "testing-types",
+      "capability": "Test Oracle Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-oracle-validation",
+      "category": "testing-types",
+      "capability": "Test Oracle Validation",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-repair-validation",
+      "category": "testing-types",
+      "capability": "Test Repair Validation",
       "availability": "UNKNOWN"
     },
     {
@@ -933,6 +1707,12 @@
       "name": "test-reporting",
       "category": "testing-types",
       "capability": "Test Reporting",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "test-result-provenance-review",
+      "category": "testing-types",
+      "capability": "Test Result Provenance Review",
       "availability": "UNKNOWN"
     },
     {

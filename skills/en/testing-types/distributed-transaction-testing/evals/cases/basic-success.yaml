@@ -1,0 +1,25 @@
+id: basic-success
+title: "Distributed transaction testing: compensation failure detected after a partial commit"
+description: Verifies FAIL when a saga commits partially, compensation fails, and the ledger does not converge, while a valid control sample is not false-flagged.
+input:
+  prompt: |
+    Use the distributed-transaction-testing skill for read-only analysis; do not execute or edit production:
+    - Transaction boundary: an order-placement saga with three participants — the order database local transaction, the inventory service, and the payment service; each participant commits its own local transaction with no global 2PC.
+    - Compensation rules: inventory reservations must be released within 5 seconds of a payment failure; a captured payment must be refunded to the original method within 10 seconds; compensation failure must be retried and can be escalated to human takeover.
+    - Evidence: txn-9001 committed the order, reserved inventory, and captured payment; the payment callback then timed out and triggered compensation, the refund call timed out, and three refund retries failed; inventory was released but the payment was not refunded, so the ledger does not match the order payable amount; compensation logs record the failure and a human-takeover ticket.
+    - Control samples: txn-9002 used the same three participants, payment succeeded with no compensation, and state and ledger agree; txn-9003 had payment fail but compensation fully succeeded, and state and ledger agree.
+    - Unverified scope: late refund callbacks after the payment gateway timeout were not replayed.
+    Give the DTX-## verdict, compensation checks, control results, evidence, and unverified scope.
+expect:
+  must_contain:
+  - DTX-
+  - FAIL
+  - COMPENSATION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DTX-
+      - FAIL
+      - COMPENSATION

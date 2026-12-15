@@ -1,0 +1,23 @@
+id: basic-success
+title: "E2E generation: login to order journey"
+description: Verifies ACCEPTED when the journey, preconditions, and acceptance criteria are clear.
+input:
+  prompt: |
+    Use the ai-e2e-test-generation skill to generate E2E cases; do not run a browser and do not modify code.
+    - Journey: sign in → search product → add to cart → submit order.
+    - Environment: test web environment, existing test account, order data can be cleaned up.
+    - Requirements: stable selectors, condition-based waits, user-visible assertions, trace evidence.
+    Give the AEG-## contract including the selector strategy, wait conditions, assertions, and evidence plan.
+expect:
+  must_contain:
+  - AEG-
+  - ACCEPTED
+  - Selector
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AEG-
+      - ACCEPTED
+      - Selector

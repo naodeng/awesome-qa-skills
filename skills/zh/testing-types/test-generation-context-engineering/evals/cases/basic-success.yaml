@@ -1,0 +1,24 @@
+id: basic-success
+title: "测试生成上下文工程：五类上下文齐全且可追溯"
+description: 验证需求、代码、风险、数据、约束齐全且带来源时效时判 SUFFICIENT。
+input:
+  prompt: |
+    请使用 test-generation-context-engineering skill 评估上下文是否足以支撑 AI 生成退款用例，只做静态审计：
+    - 需求：退款规则 v3（req-refund-v3），含验收条件，2026-11-20 确认；
+    - 代码：refund_service.py@ac12f9 与 payment_api 契约 v2，附调用链；
+    - 风险：历史事故 INC-204 重复退款，等级高；
+    - 数据：脱敏样本 order_snapshot_20261118，字段与脱敏规则已给出；
+    - 约束：技术栈、测试环境、合规要求与预算已列出；
+    - 截断：提示词模板只保留前 40 条样本，已记录丢弃部分；当前无来源冲突。
+    请给出 TGC-## 判定、来源台账、时效、截断说明与缺口。
+expect:
+  must_contain:
+  - TGC-
+  - SUFFICIENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TGC-
+      - SUFFICIENT

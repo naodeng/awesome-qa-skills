@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "端到端测试生成：只有一个页面地址"
+description: 验证只有页面地址、没有旅程目标和验收条件时判 INCONCLUSIVE，不编造用例。
+input:
+  prompt: |
+    请使用 ai-e2e-test-generation Skill。现在只给一个页面地址和一句“帮我生成 E2E 测试”。
+    没有旅程目标、前置状态、账号、数据、验收条件或目标框架。请给出判定。
+expect:
+  must_contain:
+  - AEG-
+  - INCONCLUSIVE
+  - 旅程
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AEG-
+      - INCONCLUSIVE
+      - 旅程

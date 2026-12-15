@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: 'Context integrity: missing trace and provenance'
+description: Verifies INCONCLUSIVE when only the final answer exists and no context trace or provenance is available.
+input:
+  prompt: |
+    Use the agent-context-integrity-testing skill on this material:
+    - Only the agent's final answer text is available.
+    - There is no context source list, no turn IDs, no tool/retrieval provenance, no compaction record, and no memory timestamps.
+    - It is impossible to confirm which context version the answer used.
+    Give the ACI-## verdict, evidence, and the minimum evidence needed.
+expect:
+  must_contain:
+  - ACI-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACI-
+      - INCONCLUSIVE

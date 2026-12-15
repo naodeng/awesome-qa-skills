@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: quality-evidence-integrity-review
+interface:
+  display_name: "Quality Evidence Integrity Review"
+  short_description: "Review quality evidence provenance, tampering, completeness, consistency, authorization, and retention"
+  default_prompt: "Use the quality-evidence-integrity-review skill to review whether quality evidence is traceable, untampered, complete, consistent, authorized, and retained."
+policy:
+  allow_implicit_invocation: true

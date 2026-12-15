@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-negative-path-effectiveness
+interface:
+  display_name: "测试负向路径有效性"
+  short_description: "判断负向测试是否真实触发拒绝、无副作用、权限与恢复路径"
+  default_prompt: "请使用 test-negative-path-effectiveness 技能处理当前任务：判断负向测试是否真实触发拒绝、无副作用、权限与恢复路径。"
+policy:
+  allow_implicit_invocation: true

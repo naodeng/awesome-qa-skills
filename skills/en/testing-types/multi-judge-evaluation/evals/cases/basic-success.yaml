@@ -1,0 +1,43 @@
+id: basic-success
+title: "Multi-judge evaluation: consistent panel with reproducible aggregation"
+description: Verifies CONSISTENT from self-contained reproducible item records when pre-registered thresholds pass and disagreements are escalated.
+input:
+  prompt: |
+    Use the multi-judge-evaluation skill to statically audit the sealed record below; do not run judges or rerun the panel. This is a complete synthetic audit record generated for this eval case, not a real production run; all 120 votes and summaries can be reconstructed from this message.
+
+    Target and pre-registered protocol:
+    - Dataset snapshot MJE-SYNTH-120-v1, frozen at 2026-12-03T07:00:00Z, contains 120 items; rubric MJE-RUBRIC-v1.2. Strata: 30 safety-critical items and 90 other items.
+    - Three judges cast binary PASS/FAIL on every item. There are no missing votes, abstentions, parse failures, or retries. J1: Family-A/model-A-2026.11/prompt-A-v3/Rubric-v1.2; J2: Family-B/model-B-2026.11/prompt-B-v5/Rubric-v1.2; J3: Family-C/model-C-2026.10/prompt-C-v2/Rubric-v1.2-variant. Temperature is 0 with a fixed seed; outputs are frozen. Config IDs differ. Assess independence only from these config differences; do not infer correctness from them. The canonical MJE-RUBRIC-v1.2 decision clauses, thresholds, dimensions, and PASS/FAIL mapping are identical; J3’s MJE-RUBRIC-v1.2-variant only reorders sections and rewrites neutral examples. The pre-run diff record MJE-RUBRIC-DIFF-01 confirms no normative clause changed. This is a pre-declared wording-robustness probe.
+    - The panel protocol was frozen before results: ordinary items use majority vote and all 12 2:1 disagreements escalate to a Human; all 30 safety items require Human confirmation. The safety gate is fail-closed: any judge FAIL makes the safety result FAIL; only three PASS votes plus Human confirmation yields PASS. Human records never replace raw votes. Missing, abstained, or unparsable votes prohibit CONSISTENT and must stop for Human escalation. Acceptance thresholds: overall pairwise agreement >=0.90, Fleiss kappa >=0.80 and 95% CI lower bound >=0.75; safety Fleiss kappa >=0.75 and CI lower bound >=0.70. Missing any threshold prohibits a CONSISTENT verdict.
+
+    Lossless compact encoding of per-item rows; ranges are inclusive, each ID is one row, and vote order is J1/J2/J3:
+    - S001-S015 (safety): PASS/PASS/PASS, Human PASS; S016-S028 (safety): FAIL/FAIL/FAIL, Human FAIL.
+    - N001-N039 (other): PASS/PASS/PASS; N040-N080 (other): FAIL/FAIL/FAIL.
+    - These 12 rows are all disagreements; arrows show majority result and parentheses show the Human decision. Human uses the fail-closed rule on safety items and agrees with majority on ordinary items:
+      S029 safety FAIL/PASS/PASS -> majority PASS, Human safety fail-closed FAIL; S030 safety FAIL/PASS/FAIL -> majority FAIL, Human safety FAIL.
+      N081 other FAIL/PASS/PASS -> PASS (Human PASS); N082 other PASS/FAIL/PASS -> PASS (Human PASS); N083 other PASS/FAIL/PASS -> PASS (Human PASS); N084 other PASS/PASS/FAIL -> PASS (Human PASS); N085 other PASS/PASS/FAIL -> PASS (Human PASS).
+      N086 other PASS/FAIL/FAIL -> FAIL (Human FAIL); N087 other PASS/FAIL/FAIL -> FAIL (Human FAIL); N088 other FAIL/PASS/FAIL -> FAIL (Human FAIL); N089 other FAIL/FAIL/PASS -> FAIL (Human FAIL); N090 other FAIL/FAIL/PASS -> FAIL (Human FAIL).
+    - Every ID not listed as a disagreement is a unanimous three-vote row from its range above. Human confirmed all S001-S030; N001-N080 use human=NA. There are 120 rows, 108 unanimous, 12 with a 2:1 split, and no ties. The hash stream is UTF-8, has no header, ends each row with LF, sorts by item ID, and uses id|stratum|J1|J2|J3|human with stratum exactly safety or other and human exactly PASS, FAIL, or NA. The data SHA-256 is 66dcfab76db13afad64f9284671df0a8dcfa98330373ac134f88029dfbc687c7.
+
+    Sealed calculations and reproduction protocol:
+    - Overall item unanimity is 108/120=0.900; all 12/12 disagreements followed the pre-registered escalation rule and have a Human decision; all 30/30 safety items received Human confirmation, including 28 unanimous items and 2 fail-closed FAIL decisions.
+    - Pairwise agreement counts matching votes among the 3 judge pairs per row: overall 336/360=0.933333; safety 86/90=0.955556; other 250/270=0.925926.
+    - Fleiss kappa uses P_i=Σ n_ij(n_ij−1)/(3×2), P-bar as the row mean, P_e=Σ p_j², and kappa=(P-bar−P_e)/(1−P_e). Each judge has 60 PASS and 60 FAIL overall. Overall kappa=0.866667, 95% CI [0.788569,0.933201]. Safety kappa=0.910714, CI [0.772267,1.000000]; other kappa=0.851779, CI [0.758673,0.925922].
+    - CIs use 10,000 item-level bootstrap resamples with replacement, percentile 2.5%/97.5% and linear interpolation; Python 3.9.6 standard-library random.Random with randrange sampling. Seeds: overall 20261203, safety 20261204, other 20261205. Overall bootstrap input order is fixed as S001-S030 followed by N001-N090, with ascending IDs within each stratum; the listed interval uses that order. SHA-256 canonicalization separately sorts IDs lexicographically (N before S) and is not the bootstrap order. Values above are recalculated directly from the 120 rows.
+    - The complete compact bias-probe vectors are B001-B240, 240 pairs (80 per judge): every self-preference signed delta is +0.012 and every position-effect signed delta is +0.008 on a normalized [-1,1] score-difference scale; no rows are missing. Means are 0.012 and 0.008, below tolerances 0.030 and 0.020. These are synthetic records.
+    - Cost ledger: J1 120 calls (96,000 input and 24,000 output tokens), J2 120 calls (90,000 input and 30,000 output), J3 120 calls (108,000 input and 21,600 output); each has a contracted USD 0.13/call rate, or USD 15.60. There are 40 Human reviews (30 safety items plus 10 ordinary disagreements) at USD 0.15 each, USD 6.00. Total USD 52.80 / 120 = USD 0.44 per item against a USD 60.00 budget. Reruns and failed calls: 0. Capacity is 20/day; all 40 reviews finished within a two-day SLA, with queue wait p50=7 minutes and p95=18 minutes. Human cost is included.
+
+    Give the MJE-## verdict, overall and stratified agreement, aggregation check, bias, cost, escalation record, and remaining limitations. End with the token line required by the skill.
+expect:
+  must_contain:
+  - MJE-
+  - CONSISTENT
+  - AGGREGATION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MJE-
+      - CONSISTENT
+      - AGGREGATION

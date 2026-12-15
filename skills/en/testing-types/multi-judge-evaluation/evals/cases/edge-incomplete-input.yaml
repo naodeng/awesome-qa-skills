@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Multi-judge evaluation: one-line claim"
+description: Verifies that CONSISTENT cannot be returned without judge configurations, per-item outputs, aggregation rule, bias, or cost evidence.
+input:
+  prompt: |
+    Use the multi-judge-evaluation skill. The only description is: "We used 3 judges and the results are about the same."
+    There are no judge configurations or versions, per-item outputs, aggregation rule, tolerance, bias probes, cost, escalation records, or eval-set snapshot. Give the verdict.
+expect:
+  must_contain:
+  - MJE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MJE-
+      - INCONCLUSIVE
+      - EVIDENCE

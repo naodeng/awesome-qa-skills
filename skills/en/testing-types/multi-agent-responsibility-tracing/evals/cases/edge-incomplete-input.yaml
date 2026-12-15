@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: 'Responsibility tracing: one line that it followed process'
+description: Verifies INCONCLUSIVE when roles, task, events, approval, and audit records are missing.
+input:
+  prompt: |
+    Use the multi-agent-responsibility-tracing skill on this change.
+    The only material supplied is one line: "Some agent changed the order data, and everyone says it followed the process."
+    There is no role registry, no authority scope, no task assignment, no event log, no handoff or ACK, no approval record,
+    no timestamp, no audit trail, and no before/after write state. Give the verdict and state the gaps.
+expect:
+  must_contain:
+  - MRT-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MRT-
+      - INCONCLUSIVE
+      - EVIDENCE

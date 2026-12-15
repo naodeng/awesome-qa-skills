@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-embedding-quality-evaluation
+interface:
+  display_name: "RAG 嵌入质量评估"
+  short_description: "评估语义召回、领域适配、多语言、维度版本与评测集有效性"
+  default_prompt: "请使用 rag-embedding-quality-evaluation 技能处理当前任务：评估语义召回、领域适配、多语言、维度版本与评测集有效性。"
+policy:
+  allow_implicit_invocation: true

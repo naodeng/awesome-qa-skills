@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-context-integrity-testing
+interface:
+  display_name: "Agent 上下文完整性测试"
+  short_description: "评估 Agent 上下文是否被保留、可追溯且可信，覆盖截断、记忆、污染与指令冲突"
+  default_prompt: "请使用 agent-context-integrity-testing 技能处理当前任务：评估 Agent 上下文是否被保留、可追溯且可信，覆盖截断、记忆、污染与指令冲突；仅做只读评估，不执行或编辑被评估的 Agent 或上下文。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,24 @@
+id: basic-success
+title: 'Conflict detection: old-version claim excluded by authority'
+description: Verifies CONSISTENT when scope, version, and authority are clear, with the old-version claim recorded as a scope difference.
+input:
+  prompt: |
+    Use the multi-agent-conflict-detection skill for static detection only; do not execute, edit state, or make a ruling effective:
+    - Task: set the retry limit for the sandbox order service; the state owner is release-owner;
+      the decision rule is "the owner's confirmation outranks other agent suggestions, and both must cite the same configuration version".
+    - Agent alpha (turn A-11, configuration version cfg-17): retry limit 3, citing config/retry.yaml line 8.
+    - Agent beta (turn B-07, configuration version cfg-17): retry limit 3, citing the same line with different wording.
+    - Agent gamma (turn C-03, configuration version cfg-16): retry limit 5, explicitly marked as an old-version discussion superseded by cfg-17.
+    - release-owner (turn D-02): confirms 3 as the current value for cfg-17.
+    Verdict the current cfg-17 state and give the MCD-## verdict, reference normalization, authority analysis, and evidence.
+expect:
+  must_contain:
+  - MCD-
+  - CONSISTENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MCD-
+      - CONSISTENT

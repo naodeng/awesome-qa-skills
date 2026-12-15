@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: data-quality-rule-design
+interface:
+  display_name: "Data Quality Rule Design"
+  short_description: "Design completeness, uniqueness, validity, timeliness, and consistency rules with thresholds and owners"
+  default_prompt: "Use the data-quality-rule-design skill to design data quality rules with thresholds, ownership, and false-positive handling."
+policy:
+  allow_implicit_invocation: true

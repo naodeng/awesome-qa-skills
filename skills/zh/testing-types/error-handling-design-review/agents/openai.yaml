@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "错误处理设计评审"
   short_description: "依据已提供证据审查错误处理设计评审，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the error-handling-design-review skill to assess this failure-handling design before implementation."
+  default_prompt: "请使用 error-handling-design-review 技能处理当前任务：依据已提供证据审查错误处理设计评审，明确来源、缺口与尚未执行的验证；在实现前完成评估。"
 policy:
   allow_implicit_invocation: true

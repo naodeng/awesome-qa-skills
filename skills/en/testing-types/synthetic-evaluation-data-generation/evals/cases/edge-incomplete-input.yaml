@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "Synthetic evaluation data: a one-line generation request"
+description: Verifies that a missing target population, constraints, seed, privacy, labels, and authorization cannot be SAFE.
+input:
+  prompt: |
+    Use the synthetic-evaluation-data-generation skill. The only material is: "Generate some evaluation data."
+    There is no target population, scenario constraint, stratification quota, seed, privacy rule, label rule,
+    leakage check, or data authorization. Give the verdict.
+expect:
+  must_contain:
+  - SEG-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - SEG-
+      - INCONCLUSIVE
+      - EVIDENCE

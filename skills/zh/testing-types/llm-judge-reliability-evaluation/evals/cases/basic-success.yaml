@@ -1,0 +1,24 @@
+id: basic-success
+title: "LLM Judge 可靠性评估：重复运行达到阈值"
+description: 验证在固定配置重复运行、组内一致性、方差、失败率和弃权均达预注册阈值时判 RELIABLE。
+input:
+  prompt: |
+    请使用 llm-judge-reliability-evaluation Skill 做静态评估，不修改 Judge，不批准门禁：
+    - Judge：judge-v2，Prompt v3，temperature=0，seed 固定；
+    - 样本：30 条固定样本，含 6 条边界样本；
+    - 重复：同一配置独立运行 5 次，保留 run ID 与每次判定/分数；
+    - 结果：重测一致率 96%，kappa 0.91，ICC 0.93；分数标准差 0.04；
+      判定翻转 1/150，解析失败率 0%，弃权率 0%，弃权无漂移；
+    - 预注册阈值：一致率 ≥90%，kappa ≥0.8，标准差 ≤0.1，翻转为 0，失败/弃权 ≤1%。
+    请给出 LJR-## 判定、重复证据、方差、弃权稳定性和适用范围。
+expect:
+  must_contain:
+  - LJR-
+  - RELIABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJR-
+      - RELIABLE

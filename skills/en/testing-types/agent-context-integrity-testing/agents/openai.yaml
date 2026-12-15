@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-context-integrity-testing
+interface:
+  display_name: "Agent Context Integrity Testing"
+  short_description: "Assess whether agent context is preserved, traceable, and trustworthy across compaction, memory, and poisoning"
+  default_prompt: "Use the agent-context-integrity-testing skill to assess whether an agent's context is preserved, traceable, and trustworthy without executing or editing it."
+policy:
+  allow_implicit_invocation: true

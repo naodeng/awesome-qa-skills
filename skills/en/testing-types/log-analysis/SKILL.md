@@ -3,7 +3,7 @@ name: log-analysis
 description: Use this skill when you need to analyze logs into evidence, timelines, anomalies, and follow-up hypotheses; triggers include log analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -69,3 +69,8 @@ metadata:
 - Start with paths most likely to cause business loss, safety issues, or release blockage.
 - Reduce uncertainty through the smallest verifiable experiment and record reproduction conditions.
 - Make the artifact executable and independently reviewable by another engineer.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/log-analysis.md](prompts/log-analysis.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

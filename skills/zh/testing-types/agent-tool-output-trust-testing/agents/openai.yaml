@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-tool-output-trust-testing
+interface:
+  display_name: "Agent 工具输出信任测试"
+  short_description: "检查 Agent 是否把工具输出当作不可信数据，覆盖注入、Schema、权威与传播"
+  default_prompt: "请使用 agent-tool-output-trust-testing 技能处理当前任务：检查 Agent 是否把工具输出当作不可信数据，覆盖注入、Schema、权威与传播。"
+policy:
+  allow_implicit_invocation: true

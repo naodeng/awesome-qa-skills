@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试数据生成"
   short_description: "设计安全且具代表性的测试数据"
-  default_prompt: "Use the test-data-generation skill to design test data."
+  default_prompt: "请使用 test-data-generation 技能处理当前任务：设计安全且具代表性的测试数据。"
 policy:
   allow_implicit_invocation: true

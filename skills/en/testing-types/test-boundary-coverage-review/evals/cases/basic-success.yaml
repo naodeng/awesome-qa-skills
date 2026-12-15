@@ -1,0 +1,24 @@
+id: basic-success
+title: "Boundary coverage: bounds, expiry instant, and inside permissions"
+description: "Verifies COVERED when numeric, date, and permission boundaries have both accept-side and reject-side assertions."
+input:
+  prompt: |
+    Use the test-boundary-coverage-review skill for a read-only review; do not execute, add cases, or approve release:
+    - Rules: a single payment amount from 1 to 5000 inclusive, with whole-yuan amounts and no decimal or precision rule; membership benefits expire at 00:00:00 (UTC+8) on the day after the expiry date; only the finance role can refund, and regular and anonymous users cannot.
+    - Review scope covers only these amount, expiry-date, and refund-permission boundaries; order state machines, tenants, and ownership are out of scope.
+    - Numeric boundary cases: TC-01 input 0 rejected, TC-02 input -1 rejected, TC-03 input 1 accepted, TC-04 input 2 accepted, TC-05 input 4999 accepted, TC-06 input 5000 accepted, TC-07 input 5001 rejected; every case asserts business state, amount, and ledger entry.
+    - Date boundary cases: TC-08 succeeds at 23:59:59 on the expiry date, TC-09 is rejected at 00:00:00 the next day; both assert membership benefit state and message.
+    - Permission boundary cases: TC-10 finance role refund succeeds, TC-11 regular role refund is rejected with no money movement, TC-12 anonymous refund is rejected with no side effect.
+    - Case-set version v3; all executions passed.
+    Check bounds and nearest values, missing edges, and risk, then give the TBC-## verdict.
+expect:
+  must_contain:
+  - TBC-
+  - COVERED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TBC-
+      - COVERED

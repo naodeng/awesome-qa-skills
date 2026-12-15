@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Variance analysis: only one run"
+description: Verify that without task grouping, repeated runs, or configuration, run variance cannot be estimated and the verdict is INCONCLUSIVE.
+input:
+  prompt: |
+    Use the evaluation-result-variance-analysis skill. There is only one run with overall score 0.84,
+    and no task grouping, repeated runs, configuration, seeds, evaluator version, or per-sample results. Return a verdict.
+expect:
+  must_contain:
+  - ERV-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERV-
+      - INCONCLUSIVE

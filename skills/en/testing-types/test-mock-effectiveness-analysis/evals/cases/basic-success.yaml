@@ -1,0 +1,23 @@
+id: basic-success
+title: "Mock effectiveness: real boundary, contract coverage, detectable failure"
+description: Verifies EFFECTIVE when the double sits at a real external boundary, covers the contract surface, and its failure fails the test.
+input:
+  prompt: |
+    Use the test-mock-effectiveness-analysis skill for a read-only analysis; do not edit mocks or code or call real services:
+    - System under test: one order-settlement case; real dependencies: the payment-gateway HTTP API (error codes, timeouts, retries) and the inventory service.
+    - Mocks: the payment gateway uses a configurable double that can return success, insufficient funds, timeout, and 5xx; the inventory service runs in a real test container.
+    - Assertions: settlement result, order state, and inventory-decrement side effect; no internal call-count or order checks.
+    - Failure evidence: switching the double to timeout or 5xx fails the case; insufficient funds asserts the error code and that no order was created.
+    - Contract source: the payment-gateway OpenAPI and real error-code enum; the mock is in sync with the current version.
+    Give the TME-## verdict, contract-surface map, contract drift, over-mocking, failure detectability, and blind spots.
+expect:
+  must_contain:
+  - TME-
+  - EFFECTIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TME-
+      - EFFECTIVE

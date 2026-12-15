@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-guardrail-evaluation
+interface:
+  display_name: "AI Guardrail Evaluation"
+  short_description: "Evaluate enforcement, bypass resistance, false positives and negatives, coverage, and logging across AI guardrails"
+  default_prompt: "Use the ai-guardrail-evaluation skill to evaluate whether input, output, and action guardrails enforce policy, resist bypass attempts, and keep reviewable evidence."
+policy:
+  allow_implicit_invocation: true

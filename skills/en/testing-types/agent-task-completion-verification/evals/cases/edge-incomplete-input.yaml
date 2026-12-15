@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Completion verification: one completion claim"
+description: Verifies that no criteria, artifacts, or test evidence cannot be COMPLETE.
+input:
+  prompt: |
+    Use the agent-task-completion-verification skill. The only input is the claim: "The task is complete and all tests passed."
+    There are no completion criteria, required steps, artifact list, test commands, exit codes, logs, or final version. Give the verdict.
+expect:
+  must_contain:
+  - ATC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATC-
+      - INCONCLUSIVE

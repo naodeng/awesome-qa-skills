@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Evaluation dataset design: no population, strata, or authorization"
+description: Verifies INCONCLUSIVE when the target population, task strata, source authorization, sampling frame, and split rules are missing.
+input:
+  prompt: |
+    Use the evaluation-dataset-design skill. The only supplied statement is "build me an evaluation dataset".
+    There is no target population or time window, no task strata, no source or authorization basis, no sampling frame or split rule,
+    and no data card. Give the verdict.
+expect:
+  must_contain:
+  - EVD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVD-
+      - INCONCLUSIVE

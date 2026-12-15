@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "PR 验证：只有一句修一下"
+description: "验证缺少描述、diff、issue 和 CI 证据时不能判 VALID，只能给 INCONCLUSIVE。"
+input:
+  prompt: |
+    请使用 agent-generated-pr-validation Skill 验证一个 Agent 生成的 PR。当前只有标题“修一下”和一句“应该没问题”。
+    没有 PR 描述、diff、关联 issue、测试命令、CI run、来源记录、范围或审批状态。请判定。
+expect:
+  must_contain:
+  - APR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APR-
+      - INCONCLUSIVE

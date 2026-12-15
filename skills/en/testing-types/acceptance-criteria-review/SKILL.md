@@ -3,7 +3,7 @@ name: acceptance-criteria-review
 description: Use this skill when you need to review acceptance criteria for ambiguity, missing rules, and verifiability; triggers include acceptance criteria review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -77,3 +77,9 @@ metadata:
 - Start with paths most likely to cause business loss, safety issues, or release blockage.
 - Reduce uncertainty through the smallest verifiable experiment and record reproduction conditions.
 - Make the artifact executable and independently reviewable by another engineer.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/acceptance-criteria-review.md](prompts/acceptance-criteria-review.md) for each task and follow its scope and output contract.
+- For tasks involving “Domain Decision Example”, load [references/domain-decision-example.md](references/domain-decision-example.md); skip it for unrelated tasks.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

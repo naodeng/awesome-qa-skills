@@ -1,0 +1,23 @@
+id: basic-success
+title: "生产轨迹分析：失败调用与任务结果可关联"
+description: 验证 run/trace 身份、版本、采样与脱敏齐全，事件链能支持限定范围结论时判 SUPPORTED。
+input:
+  prompt: |
+    请使用 ai-production-trace-analysis Skill 分析已脱敏轨迹，不执行修复、不重放：
+    - 事件 INC-2041：run-7f3a（trace tr-91），模型 m-3.1、提示词 v7、工具查询服务 v2，采样策略为失败任务全量加成功任务 5%；
+    - 轨迹含用户请求、检索 span、工具调用 span（开始/结束/超时 12s）、错误码 TIMEOUT、一次重试和最终任务结果 failed；
+    - 同一 run 的 3 条轨迹都显示工具超时先于任务失败；成功对照 run-6b2 的工具调用 1.8s 正常返回；
+    - 断言：该失败由查询服务超时导致，限定该 run，不外推总体；
+    - 授权与脱敏范围明确，个人字段已替换为占位符。
+    请给出 PTA-## 判定、事件链、证据映射、完整性、因果边界和缺口。
+expect:
+  must_contain:
+  - PTA-
+  - SUPPORTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PTA-
+      - SUPPORTED

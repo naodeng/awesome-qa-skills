@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "测试用例编写（中文版）"
   short_description: "Use this skill when you need to create high-quality test cases with normal, exception, and boundary scenarios; triggers include 测试用例编写 and test case writing."
-  default_prompt: "Use the test-case-writing skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 test-case-writing 技能处理当前任务：编写覆盖正常、异常和边界场景的高质量测试用例；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

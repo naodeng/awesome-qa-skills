@@ -1,0 +1,24 @@
+id: edge-incomplete-input
+title: 'Evidence traceability: one claim and old reports'
+description: Verifies that missing obligation, test version, run, and commit cannot be TRACEABLE.
+input:
+  prompt: 'Use the test-evidence-traceability skill to judge this:
+
+    "Login regression passed; last week''s test report and logs are attached."
+
+    There is no obligation ID, test version, run ID, commit or build, environment, artifact back-reference, or owner, and it is not stated which version the report covers.
+
+    Give the verdict, the broken links, and the minimum follow-up list.
+
+    '
+expect:
+  must_contain:
+  - TET-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TET-
+      - INCONCLUSIVE

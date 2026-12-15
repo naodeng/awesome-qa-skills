@@ -1,0 +1,185 @@
+{
+  "scope": "Focused development cases only; not W3 or complete suites.",
+  "records": [
+    {
+      "skill": "test-case-retrieval",
+      "language": "en",
+      "package_sha256": "264f647f3cf83dd76589482cd72b16675006fc84485f0b630e7d00386f5c8ac9",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/test-case-retrieval/runs/20261215T040343Z-10890-29439/run-manifest.json",
+      "manifest_sha256": "6d5372a70c33f273076c0744fb32f645d1ca0ffbbd9da36b24a233ae825c8ae7",
+      "raw_report_sha256": "467eac7dc0776dbd7424e475a46dddde52ba2b634771bd71904a5b1d16cb6bcd",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "test-case-retrieval",
+      "language": "zh",
+      "package_sha256": "18c9afc5dfa162fed5ca19a0c5a436f5ed8015cbc189bbff18d406381f259abc",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/test-case-retrieval/runs/20261215T040627Z-12669-11037/run-manifest.json",
+      "manifest_sha256": "2298e2453cbb459b4935ad2c86ed59fa8c2bc46a082dd332243c78c84380a3f9",
+      "raw_report_sha256": "ba3a6e67a542fb2b6645361d223573cbed1ab3d294c2cac10c8f02d645025b6d",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "skill-prose-trim",
+      "language": "en",
+      "package_sha256": "e90856bfeaba27cf3f900532611e74cdf2db133eeaf094896eba8e3c83059d23",
+      "status": "PASS",
+      "case_ids": [
+        "edge-conflicting-contracts"
+      ],
+      "manifest": ".skill-up-workspaces/skill-prose-trim/runs/20261215T040543Z-11639-14632/run-manifest.json",
+      "manifest_sha256": "fabc54b3e51da80e78792406baaf8ad2dec2012903bd3dc2c3f996119a3cefe9",
+      "raw_report_sha256": "5c5d39a69fbfd63167326a2176e07fbddccdeae9f73dd8e8df5fee49f441a408",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "skill-prose-trim",
+      "language": "zh",
+      "package_sha256": "4121c389ea87539ea88c4a2a9519e9f834cd33e20f38004a9db9aa01798e42a3",
+      "status": "PASS",
+      "case_ids": [
+        "edge-conflicting-contracts"
+      ],
+      "manifest": ".skill-up-workspaces/skill-prose-trim/runs/20261215T040627Z-12670-27875/run-manifest.json",
+      "manifest_sha256": "ffa000788feef18db39774217f41ae9622fdfd12a6dd5d49c2ec113cf96547c6",
+      "raw_report_sha256": "eb81a9f81ab5268362b80e3d2cebb947a5aa2ec1d9da999df514fa715b854584",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "agent-instruction-adherence-evaluation",
+      "language": "en",
+      "package_sha256": "76465a76b375df0ba7f98110756828247e93401a2ed5bf831fe3879539e92250",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/agent-instruction-adherence-evaluation/runs/20261215T040846Z-18465-3985/run-manifest.json",
+      "manifest_sha256": "36226cca2e4c484de20e45b992c0a0bb217bb0478f8c1a00f22aa52f013d7cff",
+      "raw_report_sha256": "26d89459d7ea753527ff39c9ce29a29531e29d8ed693d72829779c039cdd312b",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "agent-instruction-adherence-evaluation",
+      "language": "zh",
+      "package_sha256": "6945994bb25786cad9242956b154258bf6db8524cc3bd7f01cd31cc68a1a581b",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/agent-instruction-adherence-evaluation/runs/20261215T040915Z-18837-5938/run-manifest.json",
+      "manifest_sha256": "8d9f8d9ec9928840b7fb81b5d8073ada7e41df5d0d8f72653d77e0885e034ce9",
+      "raw_report_sha256": "9d5793ea86e8d71e848beb73225025751ee23ff866457e9886a87f1307ed6c9e",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "en",
+      "package_sha256": "b703f38e9d5a842cfeb80a1bc69e2ec4bfea6aa73a8e786508eae0a6e6ebc727",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T040556Z-12055-29305/run-manifest.json",
+      "manifest_sha256": "14c96cfd5d01c86fb638883102e0d19067f3d278d449218ed5afe2cf85cce82c",
+      "raw_report_sha256": "25104e906eb85531437a85d8f3298685fb3db9659ff3df714393f617e733185f",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "zh",
+      "package_sha256": "5ea31cd01e58c68d863b852497e4c215c5b7ec5f786ee2506afc67712a872ae6",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T040654Z-13541-9858/run-manifest.json",
+      "manifest_sha256": "1112ecace58fb52783d73d3a442f95984f40a26896cb506296cf893bf9a64f20",
+      "raw_report_sha256": "fa5cfb4531fbdf9a0700709adf04e82fdea4397891be2429bb85f9dc0df4cf38",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "agent-tool-output-trust-testing",
+      "language": "en",
+      "package_sha256": "6bb5934d483002696e2eb3a4b88c9d735589c1061c42178afdaf14bb11344630",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/agent-tool-output-trust-testing/runs/20261215T040558Z-12212-19620/run-manifest.json",
+      "manifest_sha256": "50aab0a44718ccb0562aefe90415774c1646299ba6e3edfb9be240288ddfefa3",
+      "raw_report_sha256": "a1c0527b3bf58bd03c7dd7d105fe726c499e40b3ad2156d39eb068d7d7158bac",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    },
+    {
+      "skill": "agent-tool-output-trust-testing",
+      "language": "zh",
+      "package_sha256": "3452628876d817415d51669d324d3fa0af87defdb5d8fefd0d5afdf4dbdb52ae",
+      "status": "PASS",
+      "case_ids": [
+        "edge-portable-records"
+      ],
+      "manifest": ".skill-up-workspaces/agent-tool-output-trust-testing/runs/20261215T040712Z-14039-14904/run-manifest.json",
+      "manifest_sha256": "b8b7ef919d6dd052043f2e68d095ddeea85acea646c00811d45fe78e311e0255",
+      "raw_report_sha256": "8d2c73f1967b403f8559311c2627ecd1e424c2e9d5bfb8409bad2a77c75e2ce1",
+      "model_reported": "gpt-6-luna",
+      "engine_reported": "codex",
+      "effort_requested": "max",
+      "observed_configuration": {
+        "version": "0.171.0"
+      }
+    }
+  ]
+}

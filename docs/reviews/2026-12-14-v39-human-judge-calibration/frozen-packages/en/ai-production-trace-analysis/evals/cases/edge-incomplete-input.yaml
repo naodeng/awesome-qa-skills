@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Production trace analysis: key events missing"
+description: Verifies INCONCLUSIVE when only a failure record exists without run/trace identity, event chain, versions, sampling, or authorization.
+input:
+  prompt: |
+    Use the ai-production-trace-analysis skill. The only input is "task failed, error code 500".
+    There is no run/trace ID, event chain, tool calls, versions, sampling policy, masking, or authorization. Give the verdict.
+expect:
+  must_contain:
+  - PTA-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PTA-
+      - INCONCLUSIVE

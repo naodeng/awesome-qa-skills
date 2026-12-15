@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "质量仪表盘设计"
   short_description: "围绕质量仪表盘输出证据边界与可执行分析"
-  default_prompt: "Use the quality-dashboard-design skill to perform quality dashboard analysis."
+  default_prompt: "请使用 quality-dashboard-design 技能处理当前任务：围绕质量仪表盘输出证据边界与可执行分析。"
 policy:
   allow_implicit_invocation: true

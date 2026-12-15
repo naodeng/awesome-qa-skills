@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-generated-code-verification
+interface:
+  display_name: "AI-Generated Code Verification"
+  short_description: "Verify AI-generated code provenance, licensing, security, tests, correctness, scope, and human review"
+  default_prompt: "Use the ai-generated-code-verification skill to verify AI-generated code provenance, licensing, security, tests, correctness, scope, and human review before adoption."
+policy:
+  allow_implicit_invocation: true

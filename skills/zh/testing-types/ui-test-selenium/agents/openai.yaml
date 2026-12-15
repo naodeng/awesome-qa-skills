@@ -5,6 +5,6 @@ metadata:
 interface:
   display_name: "Selenium UI 自动化测试"
   short_description: "设计 Selenium WebDriver UI 自动化方案，覆盖稳定定位、等待、Page Object、Grid 和 CI 执行。"
-  default_prompt: "Use ui-test-selenium to complete the task with local prompts, references, and examples in this skill folder."
+  default_prompt: "请使用 ui-test-selenium 技能处理当前任务：设计 Selenium WebDriver UI 自动化方案，覆盖稳定定位、等待、Page Object、Grid 和 CI 执行；必要时按需使用本技能包内的提示词、参考资料和示例。"
 policy:
   allow_implicit_invocation: true

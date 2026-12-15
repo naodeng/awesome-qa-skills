@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-result-variance-analysis
+interface:
+  display_name: "Evaluation Result Variance Analysis"
+  short_description: "Analyze repeated-run distributions, confidence intervals, flaky samples, and variance sources to judge stability"
+  default_prompt: "Use the evaluation-result-variance-analysis skill to analyze run-to-run variance, distributions, confidence intervals, and flaky samples before trusting an evaluation result."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,25 @@
+id: basic-success
+title: "End-to-end evaluation: correct evidence and grounded answer"
+description: Verifies PASS when every layer has trace evidence, the answer cites the right document, and latency and cost stay within budget.
+input:
+  prompt: |
+    Use the rag-end-to-end-evaluation skill for a static review; do not run a new evaluation.
+    - Query q1 asks about the refund window; in knowledge Snapshot ks-v4 chunk c1 says "refund within 30 days" and c2 is unrelated marketing copy.
+    - The chunking and index versions match knowledge Snapshot ks-v4, so the Knowledge and Chunking layers have no gaps; traces are complete for every layer.
+    - The retrieval trace returns c1 (rank 1) and c2; rerank keeps c1 and truncates c2; context holds only c1.
+    - The answer states only "refund within 30 days" and cites c1; the expected answer matches, and the citation supports the claim and belongs to the current tenant.
+    - Latency: retrieval p50 40 ms and p95 55 ms, rerank p50 25 ms and p95 30 ms, generation p50 900 ms and p95 1100 ms; this sample uses 1200 tokens and costs 0.02 USD, all within budget.
+    Give the REE-## layer verdicts, Citation check, failure attribution, and end-to-end verdict.
+expect:
+  must_contain:
+  - REE-
+  - PASS
+  - Citation
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REE-
+      - PASS
+      - Citation

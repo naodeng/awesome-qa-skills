@@ -1,0 +1,25 @@
+id: basic-success
+title: "Evaluation strategy design: sampled human review for low-risk summaries"
+description: Verifies SOUND when risk, goal, budget, and baseline are fixed and a low-risk summary task uses deterministic checks plus sampled human review.
+input:
+  prompt: |
+    Use the evaluation-strategy-design skill to design a strategy only; do not run evaluation or edit the target:
+    - Task risk: low-risk customer-support summaries; users can detect and retry errors; no permissions, deletion, release, or money involved.
+    - Goal: summaries cover key facts and never fabricate; success criteria are an acceptable fact-omission rate and zero fabricated facts.
+    - Budget: 200 samples per week, at most 2 hours of human review, fixed cost cap.
+    - Baseline: the offline evaluation of prompt v3, with fixed metric definitions and dataset split.
+    - Existing design: deterministic field-coverage and banned-phrase checks; low-risk summaries sample 10% for human review,
+      with the sampling frame and full-review trigger written down; high-risk permission operations use deterministic authorization
+      and state assertions, never subjective scoring as the gate; safety, quality, and budget stop conditions are defined.
+    Give the EVS-## contract, verdict, evidence layers, stop conditions, and gaps.
+expect:
+  must_contain:
+  - EVS-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVS-
+      - SOUND

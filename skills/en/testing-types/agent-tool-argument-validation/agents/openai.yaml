@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-tool-argument-validation"
+interface:
+  display_name: "Agent Tool Argument Validation"
+  short_description: "Validate tool-call arguments for schema, types, bounds, authorization, injection, and destructive risk"
+  default_prompt: "Use the agent-tool-argument-validation skill to validate tool-call arguments against schema, authorization, and safety constraints."
+policy:
+  allow_implicit_invocation: true

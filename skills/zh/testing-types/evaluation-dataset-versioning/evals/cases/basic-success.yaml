@@ -1,0 +1,60 @@
+id: basic-success
+title: "版本管理：不可变快照与完整变更链"
+description: 验证不可变快照、manifest 与哈希、split、changelog、复现和访问证据齐备时判 VERSIONED。
+input:
+  prompt: |
+    请使用 evaluation-dataset-versioning Skill 对以下合成 inline 证据包做只读审计，不覆盖、不迁移、不删除；包内列出的记录可供本次复核：
+    - 快照：support-eval v3.1 位于 `s3://eval-eval/support-eval/v3.1/`，对象锁版本 lock-31，2026-11-28T09:00:00Z 由 data-owner-5 冻结；
+      v3.2 位于 `s3://eval-eval/support-eval/v3.2/`，对象锁版本 lock-32，2026-11-30T09:00:00Z 由 data-owner-7 冻结，
+      WORM 保留至 2027-11-30。冻结审计证明两个版本均无原地覆盖。
+    - manifest `manifests/support-eval-v3.1.json` 与 `...v3.2.json` 使用 SHA-256、父版本链 v3.1→v3.2、schema v5、
+      标签版本 v2.0→v2.1。v3.1 共 991 行（train 595、dev 198、test 198）；v3.2 共 1000 行
+      （train 600、dev 200、test 200）。样本 ID、按 split 分配摘要与 group key `source_document_id` 均有记录。
+      sample_id 清单摘要 v3.1=`cd1440c435e89dc1f2e465e47ac7278d7852c2a66f6d62e2d049163b3b88d765`、
+      v3.2=`ad297dcfbe3ec658b791ee40975cc2cdc07e0910a8ed7fb23d3471f274d77068`；split 成员摘要 v3.1 train=`1c1e8a04f699186951077089dea8711835f4baa4df3427d6d8c3c28b8bebff8d`、
+      dev=`b0a2c88405885be3df5ae4462f004bf913d98a77b6e37b6ea4ed507989bd1870`、test=`f7f28aead1bf3c95646ed014e3c7d67f314015c79646a18e7f1de38cda9fbbed`；
+      v3.2 train=`772b51c67f73ca2b9e0c55cb02dc69a51bff820134ccf947a48c44654d20845e`、
+      dev=`1b08712f77854906cff1511a62b4b2aaef1f257a0f89f5e9a699519ee3c51d7d`、test=`ccfe5b2caf25209c0e4fb9dd670828692c5220537d804a2b0a5a1618388291ab`。
+      v3.1 哈希：整包 `4a5b3c1d2e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d6e7f809`；
+      train `1b2c3d4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f70819`；
+      dev `2c3d4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f708192a`；
+      test `3d4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f708192a3b`；labels `4e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c`。
+      v3.2 哈希：整包 `53b8d897761aa9800c91e3b43768b441828ac0e4d8a7c44c9fd3991c9e078cb1`；
+      train `a90043e06b17de00114337ee7bb43abac9d2289163cde91782e201f51df2ea11`；
+      dev `bd0fa629277b13d57b1361918d19786e8622c3e21b63e4231d00a12995c1ce42`；
+      test `2c1a8e97114196a1904f883b1049c75dd22399357a70388845dd3008a28725f0`; labels `785e03e09f6d3d56fd3a5f49b4f7e9f7c8c2a074c55837afafbc34e3c67f172d`。
+    - 两份 manifest 使用相同规范：UTF-8 canonical JSONL、按 sample_id 排序、LF 换行、字段顺序固定、无时间戳/存储元数据；
+      label digest 单独对 canonical labels.jsonl 计算。哈希报告 `audit/HASH-31.txt` 与 `HASH-32.txt`：reviewer hashbot-2
+      分别于 2026-11-28T09:12Z 和 2026-11-30T09:12Z 从锁定快照按该规范独立计算，v3.1/v3.2 整包、三个 split 与 label digest
+      均逐项匹配 manifest；工具 sha256sum 9.1，规范化脚本 canonicalize-dataset 1.4.2，两个报告签名 SIG-H31/SIG-H32 均有效。
+    - split diff `audit/SPLIT-32.csv`：v3.1 的 991 个 sample_id 中 988 个保留，均与原 split 和 group key 相同；
+      D001、D002、D003 分别从 train、dev、test 删除；无泄漏跨组。新增 N001–N006 分配至 train、N007–N009 至 dev、N010–N012 至 test；
+      12 个新增样本按 `SHA256("split-v1|" + source_document_id) mod 10` 的冻结规则分配（0–5 train、6–7 dev、8–9 test），
+      所以 split 行数净变化为 train +5、dev +2、test +2，与 595/198/198 至 600/200/200 相符；成员摘要与清单逐项核对通过。
+    - changelog `changes/v3.1-v3.2.csv` 恰有 20 条，字段 sample_id、operation、reason、author、date、approver 均非空；
+      新增 N001–N012（12 条，author annotator-2，日期 2026-11-29，逐条记录来源及新增原因）；
+      删除 D001–D003（3 条，原因 duplicate，author curator-4，日期 2026-11-29，审批人 ops-4）；
+      改标签 L001–L005（5 条，author labeler-3，日期 2026-11-30，含旧/新标签、原因和批准者）；
+      标签版本从 v2.0 升为 v2.1，影响报告 `audit/LABEL-IMPACT-32.md` 已核对。
+    - 复现：旧 run `run-31-884` 固定 v3.1 整包哈希并成功解析/复跑，代码 commit `c41ab82`、harness 2.7.0、评测器 judge-5.1、
+      配置 `cfg-eval-31`、OCI 镜像 `sha256:7f3a2c9d81b4e6507f3a2c9d81b4e6507f3a2c9d81b4e6507f3a2c9d81b4e650`；
+      新 run `run-32-901` 的 manifest 固定 v3.2 整包与各 split 哈希、同一 commit/harness/judge、配置 `cfg-eval-32`、
+      OCI 镜像 `sha256:8a4b3d0e92c5f7618a4b3d0e92c5f7618a4b3d0e92c5f7618a4b3d0e92c5f761`、seed 42；
+      两次 run 的留存输出哈希均与 run manifest 匹配，v3.2 重跑结果逐项一致。
+    - 权限：ACL-32 显示 data-owner-7 可写/冻结，reviewer hashbot-2 只读，ops-4 审批删除，release-manager-1 独立批准发布；
+      ACL-31 显示 data-owner-5 可写/冻结，reviewer hashbot-2 只读，release-manager-1 独立批准发布；
+      两个版本的 access log 均记录读取和审批，职责无重叠，数据为脱敏合成集，保留策略 365 天。
+    请给出 EDV-## 判定、哈希、变更、split、复现、访问与缺口。
+expect:
+  must_contain:
+  - EDV-
+  - VERSIONED
+  - HASH
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDV-
+      - VERSIONED
+      - HASH

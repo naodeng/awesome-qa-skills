@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "Prompt 测试"
   short_description: "测试 Prompt 行为、边界和版本回归"
-  default_prompt: "Use the prompt-testing skill to design prompt tests."
+  default_prompt: "请使用 prompt-testing 技能处理当前任务：测试 Prompt 行为、边界和版本回归。"
 policy:
   allow_implicit_invocation: true

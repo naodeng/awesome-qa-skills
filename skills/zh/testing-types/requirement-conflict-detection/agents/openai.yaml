@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "需求冲突检测"
   short_description: "依据已提供证据分析需求冲突检测，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the requirement-conflict-detection skill to identify conflicting requirement statements and preserve both sources for human decision."
+  default_prompt: "请使用 requirement-conflict-detection 技能处理当前任务：依据已提供证据分析需求冲突检测，明确来源、缺口与尚未执行的验证；保留冲突双方的来源，供人工决策。"
 policy:
   allow_implicit_invocation: true

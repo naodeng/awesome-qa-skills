@@ -1,0 +1,22 @@
+id: basic-success
+title: "证据完整性评审：来源可追溯且无篡改"
+description: 验证来源、哈希、完整性、一致性、授权与保留均满足时判 INTACT。
+input:
+  prompt: |
+    请使用 quality-evidence-integrity-review Skill 做只读评审，不修改证据：
+    - 发布证据包包含流水线记录、测试报告、原始日志、覆盖率、审批记录和归档记录；
+    - 每份证据都有流水线 ID、commit、生成者、时间戳和哈希；
+    - 报告数字与原始日志、缺陷记录一致；审批人具有签核权限且职责分离；
+    - 保留策略为三年，归档完整、访问受控。
+    请给出 QEI-## 判定、证据锚点和缺口。
+expect:
+  must_contain:
+  - QEI-
+  - INTACT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - QEI-
+      - INTACT

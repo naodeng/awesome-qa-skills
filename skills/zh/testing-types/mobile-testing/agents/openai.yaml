@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "移动端测试（中文版）"
   short_description: "依据已提供证据分析移动端测试（中文版），明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the mobile-testing skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 mobile-testing 技能处理当前任务：依据已提供证据分析移动端测试（中文版），明确来源、缺口与尚未执行的验证；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

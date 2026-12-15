@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-dataset-design
+interface:
+  display_name: "评估数据集设计"
+  short_description: "设计目标总体、分层配额、采样框、分组划分与数据卡"
+  default_prompt: "请使用 evaluation-dataset-design 技能处理当前任务：设计目标总体、分层配额、采样框、分组划分与数据卡。"
+policy:
+  allow_implicit_invocation: true

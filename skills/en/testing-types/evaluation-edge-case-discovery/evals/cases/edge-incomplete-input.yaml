@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "Edge case discovery: a one-line request for cases"
+description: Verifies that a missing task distribution, current suite, historical failures, and evidence sources cannot be COVERED.
+input:
+  prompt: |
+    Use the evaluation-edge-case-discovery skill. The only material is: "Please find some edge cases."
+    There is no task distribution, current suite version, case inventory, historical failure, boundary rule,
+    or evidence source. Give the verdict.
+expect:
+  must_contain:
+  - EEC-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EEC-
+      - INCONCLUSIVE
+      - EVIDENCE

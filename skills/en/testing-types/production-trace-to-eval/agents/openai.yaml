@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: production-trace-to-eval
+interface:
+  display_name: "Production Trace to Evaluation"
+  short_description: "Turn authorized production traces into minimal, redacted, reproducible eval cases"
+  default_prompt: "Use the production-trace-to-eval skill to check authorization, redaction, failure causality, and confirmed expectations before a trace becomes an eval case."
+policy:
+  allow_implicit_invocation: true

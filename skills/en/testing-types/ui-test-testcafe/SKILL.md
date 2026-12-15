@@ -3,7 +3,7 @@ name: ui-test-testcafe
 description: Use this skill when you need to design TestCafe UI automation with fixtures, selectors, roles, browser matrix execution, and reports; triggers include TestCafe UI testing, UI automation testing, and ui-test-testcafe.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -61,3 +61,13 @@ Markdown by default unless the request explicitly asks for another format.
 - If the request is incomplete, return a usable first version and mark gaps.
 
 - To verify generated business assertions, failure propagation or isolation, read [evals/fixtures/checkout-app/README.md](evals/fixtures/checkout-app/README.md) and its local good/bug/timeout controls; execute only when a run is requested.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/ui-test-testcafe.md](prompts/ui-test-testcafe.md) for each task and follow its scope and output contract.
+- For tasks involving “Domain Decision Example”, load [references/domain-decision-example.md](references/domain-decision-example.md); skip it for unrelated tasks.
+- For tasks involving “TestCafe UI Testing Framework Notes”, load [references/framework-spec.md](references/framework-spec.md); skip it for unrelated tasks.
+- For tasks involving “TestCafe UI Testing Setup and CI Notes”, load [references/setup-and-ci.md](references/setup-and-ci.md); skip it for unrelated tasks.
+- Read `examples/sample-context.md` when checking an example format or domain scenario.
+- Use packaged scripts only when the task needs them and execution is authorized; inspect the script and arguments first, then run them in the actual project environment and report the result.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

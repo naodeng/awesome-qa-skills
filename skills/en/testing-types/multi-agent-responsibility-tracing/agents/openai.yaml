@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-responsibility-tracing
+interface:
+  display_name: "Multi-Agent Responsibility Tracing"
+  short_description: "Trace decision ownership, handoffs, audit trails, and attribution limits across agents"
+  default_prompt: "Use the multi-agent-responsibility-tracing skill to decide whether consequential multi-agent decisions and writes are traceable to accountable owners."
+policy:
+  allow_implicit_invocation: true

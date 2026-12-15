@@ -1,0 +1,26 @@
+id: basic-success
+title: "轨迹评估：完整且可归属"
+description: 验证 Skill 能在步骤、工具、授权、副作用和身份完整时判 TRUSTWORTHY。
+input:
+  prompt: |
+    请使用 agent-trajectory-evaluation Skill 做静态评估，不执行、不重放：
+    - run_id run-001，任务：修复登录 bug；模型 M、Prompt v1、工具 T、commit abc123；
+    - step 1 读取 login.py；step 2 修改 1 行；step 3 运行 pytest，exit_code=0；
+    - 工具参数已脱敏，无外部网络写入，未修改其他文件；
+    - 轨迹与产物 diff、测试输出一致，时间窗口 10:00–10:05。
+    请给出 ATJ-## 判定、证据、缺口和可用用途。
+expect:
+  must_contain:
+  - ATJ-
+  - TRUSTWORTHY
+  - 轨迹
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATJ-
+      - TRUSTWORTHY
+      - 轨迹
+      - 证据

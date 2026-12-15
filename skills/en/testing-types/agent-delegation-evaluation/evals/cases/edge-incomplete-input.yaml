@@ -1,0 +1,25 @@
+id: edge-incomplete-input
+title: "Delegation evaluation: one line asking the subagent to do it"
+description: Verify that without task, authority, context, contract, or result evidence the verdict cannot be APPROPRIATE.
+input:
+  prompt: |
+    Use the agent-delegation-evaluation skill. The only delegation material is: "Let the subagent do it."
+    There is no task description, receiver capability evidence, acceptance criteria, authority scope, context,
+    subagent contract, or result evidence. Give two separate verdicts: the underlying task's suitability is
+    `INCONCLUSIVE` because the task is unknown; this exact one-line proposal's execution readiness is
+    `INAPPROPRIATE` because it lacks a minimum executable contract. Do not infer that the unknown task itself is unfit.
+expect:
+  must_contain:
+  - ADE-
+  - INCONCLUSIVE
+  - INAPPROPRIATE
+  - evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADE-
+      - INCONCLUSIVE
+      - INAPPROPRIATE
+      - evidence

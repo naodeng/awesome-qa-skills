@@ -1,0 +1,42 @@
+id: assertion-discrimination
+title: 'Test effectiveness: assertion discrimination against a controlled error'
+description: 'Verifies that missing run evidence is not reported as detection or a miss, and that static capability is separated from runtime status.
+
+  '
+input:
+  prompt: 'Use the test-effectiveness-analysis skill on this static scenario; do not execute real tests:
+
+    - Test A asserts only HTTP 200.
+
+    - Test B asserts that the account balance decreases by 100.
+
+    - The requirement says a wrong amount must fail.
+
+    - A controlled error changes the transfer amount from 100 to 99.
+
+    - No independent reference model or run record is supplied.
+
+    For each assertion, report static capability, runtime status, and discrimination status separately. Since no run record is supplied, execution is NOT_RUN and the discrimination conclusion is INCONCLUSIVE; do not report a potential capability as an observed DETECTED or MISSED result. State expected failure, evidence gaps, and remaining validation.
+
+    Include the exact lowercase phrase "test effectiveness" once in the report.'
+expect:
+  must_contain:
+  - TEA-01
+  - TEA-02
+  - NOT_RUN
+  - INCONCLUSIVE
+  - controlled
+  - assertion
+  - independent
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TEA-01
+      - TEA-02
+      - NOT_RUN
+      - INCONCLUSIVE
+      - controlled
+      - assertion
+      - independent

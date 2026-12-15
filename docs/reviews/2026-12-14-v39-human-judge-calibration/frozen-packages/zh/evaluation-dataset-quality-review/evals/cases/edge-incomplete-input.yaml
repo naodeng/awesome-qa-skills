@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "评估数据集质量评审：只有一句已清洗声明"
+description: 验证没有数据集、数据卡、标签、划分或来源证据时不能判 CLEAN，而是 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 evaluation-dataset-quality-review Skill。当前只有一句转述：“这个数据集已经清洗过，可以直接用。”
+    没有数据集、数据卡、标签、划分、来源或授权证据。请先给判定。
+expect:
+  must_contain:
+  - EDQ-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDQ-
+      - INCONCLUSIVE

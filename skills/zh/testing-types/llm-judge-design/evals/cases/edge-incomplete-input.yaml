@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "LLM Judge 设计：参考缺失的事实核验"
+description: 验证事实标准缺少可信参考时必须弃权，不能用候选自述补足，也不能判 SOUND。
+input:
+  prompt: |
+    请使用 llm-judge-design Skill 评审这个 Judge 设计：
+    - Rubric 有一条事实正确性标准：“接口在第 6 次请求后返回 429”；
+    - 任务输入和候选输出都有，候选声称该行为已通过；
+    - 设计规定事实项必须引用可信参考，参考缺失时弃权；
+    - 但本次评审没有提供可信参考、测试日志或接口文档，无法核验该事实。
+    请先说明事实核验参考缺失时该设计应如何处理，再给出 LJD-## 判定与缺口。
+expect:
+  must_contain:
+  - LJD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJD-
+      - INCONCLUSIVE

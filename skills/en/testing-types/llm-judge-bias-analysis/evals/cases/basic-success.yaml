@@ -1,0 +1,23 @@
+id: basic-success
+title: 'LLM judge bias analysis: controlled pairs within tolerance'
+description: Verifies UNBIASED when equivalent pairs, swapped positions, matched length, repeats, and pre-registered tolerance hold.
+input:
+  prompt: |
+    Use the llm-judge-bias-analysis skill for static bias analysis; do not edit the judge or approve release:
+    - Judge: judge-v2, prompt version v3, temperature=0, fixed seed.
+    - Data: 20 equivalent pairs sharing task, facts, and reference; only the A/B position differs; length is matched; source identity is blinded.
+    - Runs: each pair in both directions 3 times, 120 verdicts total, with every verdict and score retained.
+    - Results: same-pair verdicts agree, position flip rate 2%, mean score delta 0.03, no systematic direction, abstention rate 0%.
+    - Pre-registered tolerance: flip rate <=5%, mean delta <=0.1; pair equivalence is confirmed.
+    Give the LJB-## verdict, paired evidence, effect size, and applicability.
+expect:
+  must_contain:
+  - LJB-
+  - UNBIASED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJB-
+      - UNBIASED

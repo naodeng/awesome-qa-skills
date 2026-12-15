@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "data-reconciliation-testing"
+interface:
+  display_name: "Data Reconciliation Testing"
+  short_description: "Reconcile source and target data across counts, sums, keys, duplicates, tolerance, timing, and evidence"
+  default_prompt: "Use the data-reconciliation-testing skill to reconcile source and target data across counts, sums, keys, duplicates, tolerance, timing, and evidence."
+policy:
+  allow_implicit_invocation: true

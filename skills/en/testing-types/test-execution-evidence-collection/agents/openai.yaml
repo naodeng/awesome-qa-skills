@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-execution-evidence-collection
+interface:
+  display_name: "Test Execution Evidence Collection"
+  short_description: "Define a traceable manifest of commands, exit codes, artifact hashes, and run identity"
+  default_prompt: "Use the test-execution-evidence-collection skill to define a traceable evidence manifest for a test run."
+policy:
+  allow_implicit_invocation: true

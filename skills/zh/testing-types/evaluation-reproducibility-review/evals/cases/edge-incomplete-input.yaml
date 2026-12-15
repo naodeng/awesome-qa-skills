@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "可复现性评审：只有一次运行"
+description: 验证单次运行、无 manifest、无版本、无产物时不能判 REPRODUCIBLE。
+input:
+  prompt: |
+    请使用 evaluation-reproducibility-review Skill。当前只有“昨天评测跑过，结果不错，模型用的是最新版本”。
+    没有 manifest、模型/数据/环境版本、seed、命令、产物或独立复跑证据，只有一次运行。请判定。
+expect:
+  must_contain:
+  - ERR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERR-
+      - INCONCLUSIVE

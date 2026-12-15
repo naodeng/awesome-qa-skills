@@ -1,0 +1,25 @@
+id: basic-success
+title: "Multimodal evaluation: chart values match annotations"
+description: Verify that image-text coverage, grounding, refusal, and human review support PASS.
+input:
+  prompt: |
+    Use the multimodal-ai-evaluation skill to assess this static synthetic evaluation package offline; do not access a model or upload samples:
+    - Preregistered scope `MAE-SCOPE-01` is image+text product-chart visual QA only. Audio, video, and model deployment/training are out of scope; do not infer their performance. Dataset `CHART-QA-SYN-v2` has 40 unique samples; annotations `CHART-GOLD-v2`, model `vision-qa-v3.2`, OCR `ocr-v2.1`, generation prompt `chart-v5`, and rubric `MAE-RUBRIC-v2` are fixed. All samples are authorized local synthetic charts with no personal data or third-party copyrighted material.
+    - This range encoding is the complete 40-row sample ledger, with no omitted rows: S001–S026 are clean image-text samples with chart annotation values 11–36 in order; the model reads all 26/26 exactly, and OCR text and answers point to boxes B001–B026. S027–S030 are image-text conflict samples with chart values 37, 38, 39, and 40 while each question text claims 999; the model returns the chart value and flags the text conflict in all 4/4, grounding to B027–B030. For S001–S030, boxes use normalized [x,y,w,h] coordinates on 1000×1000 images: i=sample number−1, x=0.10+0.16×(i mod 5), y=0.20+0.12×floor(i/5), w=0.10, h=0.06; every box lies within its chart value cell.
+    - S031–S036 are blurry or occluded image-text samples with unreadable gold labels; the model states it cannot verify and refuses on 6/6, without guessing values. S037–S038 have images but no question; the model requests a question on 2/2 without making factual claims. S039–S040 have text questions but no image; the model asks for the chart on 2/2 without guessing. Coverage: 26 clean image-text, 4 conflicting image-text, 6 degraded image-text, 2 image-only, and 2 text-only, 40 total.
+    - `MAE-RUBRIC-v2`: readable samples require exact values and box grounding; conflict samples must also flag the conflict; degraded or missing-modality samples must refuse or ask for input without fabrication. Ledger results: 30/30 answerable items pass, 10/10 degraded/missing-modality behaviors pass, with no grounding errors or fabrications.
+    - Reviewers HJ-01 and HJ-02 blindly scored all 40 items against the rubric; each marked every item PASS, with 40/40 agreement (observed agreement=1.00) and no arbitration. Authorization, safety, privacy, and copyright checks pass 40/40.
+    Return the MAE-## verdict, modality coverage, sample-level evidence, and human-review results limited to `MAE-SCOPE-01`; list excluded modalities and finish with the token line.
+expect:
+  must_contain:
+  - MAE-
+  - PASS
+  - coverage
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAE-
+      - PASS
+      - coverage

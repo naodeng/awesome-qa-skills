@@ -3,7 +3,7 @@ name: quality-friction-analysis
 description: Use this skill when analyzing friction across software delivery, distinguishing waste from useful quality controls, or investigating AI verification overhead; triggers include 质量工程阻力、交付阻力、quality friction, delivery friction, constructive friction.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

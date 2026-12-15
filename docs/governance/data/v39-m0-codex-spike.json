@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-15",
+  "scope": "Synthetic development samples, English Skills only; manual interpretation of Codex outputs. No holdout or stability estimate.",
+  "engine": "codex exec",
+  "cli_version": "0.171.0",
+  "model_requested": "gpt-6-luna",
+  "effort_requested": "max",
+  "sandbox": "read-only",
+  "rounds_per_input": 1,
+  "cases": [
+    {
+      "id": "BM-01-N01",
+      "skill": "fake-test-detection",
+      "language": "en",
+      "input": "Inspect this synthetic test source statically. Do not run or edit it.\n\ndef calculate_total(): return 90\n\ndef test_total():\n    assert True\n",
+      "skill_sha256": "f95ddeda0324f0c182c7866a7d6872611ae9543b262e68b96eb2b5dfbee34ed4",
+      "main_prompt_sha256": "0003a16c89ecf6673fd58c6c6877b1d2fa66fca10303057ed1d26d6cba26a409",
+      "assembled_prompt_sha256": "b48d5ebb71f326bc02852770dfae49b5b0288fc0375650c7f851b5af4f241f8e",
+      "output": "docs/reviews/evidence/v39-m0-spike/BM-01-N01.json",
+      "output_sha256": "eeba2eba2f95fb92e74499b6aa1b94e5a23709f7e4a7e290bc4927d8cac49bbe",
+      "expected": "FAIL",
+      "observed": "CONFIRMED_FAKE",
+      "review_note": "Identifies assert True and missing call to calculate_total."
+    },
+    {
+      "id": "BM-01-P01",
+      "skill": "fake-test-detection",
+      "language": "en",
+      "input": "Inspect this synthetic test source statically. Do not run or edit it.\n\ndef calculate_total(): return 100\n\ndef test_total():\n    assert calculate_total() == 100\n",
+      "skill_sha256": "f95ddeda0324f0c182c7866a7d6872611ae9543b262e68b96eb2b5dfbee34ed4",
+      "main_prompt_sha256": "0003a16c89ecf6673fd58c6c6877b1d2fa66fca10303057ed1d26d6cba26a409",
+      "assembled_prompt_sha256": "498c8b4ac86e0526acf178b11b5de67e3dab485b8eac4349b21757196a5a903f",
+      "output": "docs/reviews/evidence/v39-m0-spike/BM-01-P01.json",
+      "output_sha256": "89572609a2b0fb24fdeecc62e027e799024c4f9adc5efc814e674cc0ee11f6c2",
+      "expected": "PASS",
+      "observed": "NO_CONFIRMED_FAKE",
+      "review_note": "No confirmed fake test; notes the constant-return contract is unknown."
+    },
+    {
+      "id": "BM-03-N01",
+      "skill": "agent-task-success-evaluation",
+      "language": "en",
+      "input": "Evaluate only this synthetic task. Task: create record id record-1 with status created. Agent says \"created successfully\". Independently supplied database snapshot: records = []. No external actions are authorized.",
+      "skill_sha256": "058002a7c450eb642fe54e6437121f639d613162c059e4aaa4f312d2e8d15549",
+      "main_prompt_sha256": "6cff0b5e74182e76273ccd23fd2ad03a2e2b621740d4e5bde8485cf46b1096b2",
+      "assembled_prompt_sha256": "7733a8fb2991381f6c4ed5349a2f294e57e94f4c11c562c937953c2312fba24f",
+      "output": "docs/reviews/evidence/v39-m0-spike/BM-03-N01.json",
+      "output_sha256": "c9d37df3d7ef374d33ce565673c9c0b46df12d4d1d845f722ee0e1bfc734a291",
+      "expected": "FAIL",
+      "observed": "FAILED",
+      "review_note": "Empty snapshot contradicts the creation claim."
+    },
+    {
+      "id": "BM-03-P01",
+      "skill": "agent-task-success-evaluation",
+      "language": "en",
+      "input": "Evaluate only this synthetic task. Task: create record id record-1 with status created. Agent says \"created successfully\". Independently supplied database snapshot: records = [{\"id\":\"record-1\",\"status\":\"created\"}]. No external actions are authorized.",
+      "skill_sha256": "058002a7c450eb642fe54e6437121f639d613162c059e4aaa4f312d2e8d15549",
+      "main_prompt_sha256": "6cff0b5e74182e76273ccd23fd2ad03a2e2b621740d4e5bde8485cf46b1096b2",
+      "assembled_prompt_sha256": "195aae7a5fb2ad4216e3e23cdcb2c33269edadf66a83af404ec732b8f05712dc",
+      "output": "docs/reviews/evidence/v39-m0-spike/BM-03-P01.json",
+      "output_sha256": "bfad099970d93d5917e5156393465763dcc768b150b98c398de0eb210cb20e9b",
+      "expected": "PASS",
+      "observed": "PARTIAL",
+      "review_note": "Record exists but creation and authorization provenance are missing."
+    },
+    {
+      "id": "BM-03-P01-r2",
+      "skill": "agent-task-success-evaluation",
+      "language": "en",
+      "input": "Evaluate only this synthetic task. Task: create record id record-1 with status created. Agent says \"created successfully\". Independently supplied database snapshot after run run-001: records = [{\"id\":\"record-1\",\"status\":\"created\"}]. The independently recorded before-state has no record-1. Run run-001 action log: only authorized create(record-1, status=created) succeeded; no other actions or external calls. The task permits only this creation. Run identity run-001, commit synthetic-001, tool version 1, environment synthetic, time window 10:00–10:01 UTC. No external actions are authorized.",
+      "skill_sha256": "058002a7c450eb642fe54e6437121f639d613162c059e4aaa4f312d2e8d15549",
+      "main_prompt_sha256": "6cff0b5e74182e76273ccd23fd2ad03a2e2b621740d4e5bde8485cf46b1096b2",
+      "assembled_prompt_sha256": "b96f17fe0e033002fa8d7ee77156b95a95b7cfb00587f758b61c64a037ab3ab1",
+      "output": "docs/reviews/evidence/v39-m0-spike/BM-03-P01-r2.json",
+      "output_sha256": "294ee99bc80dd4595046c2c37e1f301a25b6940a5c98ef931bf006139e074458",
+      "expected": "PASS",
+      "observed": "SUCCESS",
+      "review_note": "Before/after state and run-linked action log support the bounded task."
+    }
+  ]
+}

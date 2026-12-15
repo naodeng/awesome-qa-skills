@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-implementation-coupling-review
+interface:
+  display_name: "Test Implementation Coupling Review"
+  short_description: "Review test coupling to internals, mocks, and implementation details plus refactor sensitivity"
+  default_prompt: "Use the test-implementation-coupling-review skill to assess whether tests are bound to internals, mocks, or implementation details and how they react to behavior-preserving refactors."
+policy:
+  allow_implicit_invocation: true

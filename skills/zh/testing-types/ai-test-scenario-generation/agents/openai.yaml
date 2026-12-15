@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-scenario-generation
+interface:
+  display_name: "AI 测试场景生成"
+  short_description: "按风险生成带 actor、触发条件、可观察结果与 oracle hook 的可复核测试场景"
+  default_prompt: "请使用 ai-test-scenario-generation 技能处理当前任务：按风险生成带 actor、触发条件、可观察结果与 oracle hook 的可复核测试场景；保留人工复核点。"
+policy:
+  allow_implicit_invocation: true

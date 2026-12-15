@@ -1,0 +1,24 @@
+id: basic-success
+title: "PR validation: description, issue, tests, and CI agree"
+description: "Verifies that description/diff alignment, issue match, CI on the current head, provenance, and review material yield VALID."
+input:
+  prompt: |
+    Use the agent-generated-pr-validation skill for static validation only; do not approve, merge, or deploy:
+    - PR #482, base 3b0d22 / head 9c1e7a; description: fix pagination off-by-one and add page-boundary tests;
+    - linked issue #471: goal, acceptance conditions, and scope match;
+    - the diff contains only api/pagination.py and tests/test_pagination.py;
+    - evidence: pytest command, exit code 0, complete log; the CI run is bound to head 9c1e7a and passes;
+    - provenance: agent-generated; model and prompt version are recorded, and human edits are documented; no new dependencies, configuration, or generated files;
+    - the change is 120 lines with test notes, risk notes, and rollback steps, so it is ready for human review.
+    Return the APR-## verdict, description consistency, issue mapping, CI correspondence, scope, provenance, and review-readiness conclusions.
+expect:
+  must_contain:
+  - APR-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APR-
+      - VALID

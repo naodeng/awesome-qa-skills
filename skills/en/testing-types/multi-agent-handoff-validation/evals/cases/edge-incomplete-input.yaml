@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Handoff validation: one-line claim'
+description: Verifies INCONCLUSIVE when the schema, upstream/downstream records, and ACK are missing.
+input:
+  prompt: |
+    Use the multi-agent-handoff-validation skill on this handoff.
+    The only material supplied is one line: "The upstream says the handoff is done and the downstream should know what to do."
+    There is no handoff schema, no handoff ID, no critical constraints, no version, no ACK record, and no upstream or downstream identity.
+    Give the verdict and state the gaps.
+expect:
+  must_contain:
+  - MAH-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAH-
+      - INCONCLUSIVE

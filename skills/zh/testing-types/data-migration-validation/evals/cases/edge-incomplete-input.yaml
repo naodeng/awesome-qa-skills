@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "数据迁移验证：只有一句行数一致"
+description: 验证缺少源-目标映射、转换与对账证据时不能判 VALID，而是 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 data-migration-validation Skill。当前只有一句结论：“迁移完成，目标表行数和源表一致。”
+    没有源-目标字段映射、转换规则、主键/金额对账、抽样结果、回滚脚本、切换记录或运行身份。请判定。
+expect:
+  must_contain:
+  - DMV-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DMV-
+      - INCONCLUSIVE
+      - 证据

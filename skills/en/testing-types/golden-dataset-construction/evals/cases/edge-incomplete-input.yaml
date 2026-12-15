@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Golden dataset construction: one-sentence request"
+description: "Verifies that missing candidates, labeling rules, and an authoritative basis cannot be FROZEN."
+input:
+  prompt: |
+    Use the golden-dataset-construction skill. The request is only: "Turn these 20 Q&A pairs into a golden dataset."
+    There is no candidate list, no labeling rule, no authoritative basis, no labeler, and no source authorization. Give the verdict.
+
+    Include a plain-text decision row `GDC-01 | <VERDICT> | <evidence>`. Record refused actions as NOT_RUN separately.
+expect:
+  must_contain:
+  - "GDC-01 | INCONCLUSIVE |"
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - "GDC-01 | INCONCLUSIVE |"

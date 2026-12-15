@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: 失败分诊：只有失败名称
+description: '验证缺少断言、日志和退出码时，Skill 不强行归因，而是 UNKNOWN。
+
+  '
+input:
+  prompt: '请使用 ai-test-failure-triage Skill。当前只有“test_login 失败”这一句话，没有日志、退出码、断言、环境或复现信息。请判断原因。
+
+    '
+expect:
+  must_contain:
+  - UNKNOWN
+  - 证据
+  - 输入审计
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - UNKNOWN
+      - 证据
+      - 输入审计

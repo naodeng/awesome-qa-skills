@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-data-synthesis
+interface:
+  display_name: "AI Test Data Synthesis"
+  short_description: "Design synthetic or masked test data and review representativeness, privacy, edges, leakage, and reproducibility"
+  default_prompt: "Use the ai-test-data-synthesis skill to design representative, privacy-safe, reproducible test data for a stated purpose."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-multi-turn-evaluation
+interface:
+  display_name: "LLM Multi-Turn Evaluation"
+  short_description: "Evaluate multi-turn state carryover, instruction persistence, contradictions, and corrections with turn and session scoring"
+  default_prompt: "Use the llm-multi-turn-evaluation skill to assess state carryover, instruction persistence, contradictions, and correction handling across turns."
+policy:
+  allow_implicit_invocation: true

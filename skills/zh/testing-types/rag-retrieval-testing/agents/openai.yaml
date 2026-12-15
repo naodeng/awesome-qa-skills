@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "RAG 检索测试"
   short_description: "围绕检索结果输出证据边界与可执行分析"
-  default_prompt: "Use the rag-retrieval-testing skill to perform retrieval result analysis."
+  default_prompt: "请使用 rag-retrieval-testing 技能处理当前任务：围绕检索结果输出证据边界与可执行分析。"
 policy:
   allow_implicit_invocation: true

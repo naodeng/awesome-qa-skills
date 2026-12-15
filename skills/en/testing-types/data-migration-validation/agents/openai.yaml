@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: data-migration-validation
+interface:
+  display_name: "Data Migration Validation"
+  short_description: "Validate source-target mapping, completeness, transformations, reconciliation, rollback, and cutover"
+  default_prompt: "Use the data-migration-validation skill to validate a data migration for mapping, completeness, reconciliation, rollback, and cutover safety."
+policy:
+  allow_implicit_invocation: true

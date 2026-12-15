@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-coverage-analysis
+interface:
+  display_name: "Evaluation Coverage Analysis"
+  short_description: "Analyze covered, uncovered, and unknown obligations with risk-weighted stratified coverage"
+  default_prompt: "Use the evaluation-coverage-analysis skill to compute risk-weighted obligation coverage and expose high-risk gaps without executing tests."
+policy:
+  allow_implicit_invocation: true

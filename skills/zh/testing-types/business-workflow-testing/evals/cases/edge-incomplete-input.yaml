@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "业务工作流测试：只有一句流程应该没问题"
+description: 验证没有路径、角色、状态机、审批和证据时不能判 PASS。
+input:
+  prompt: |
+    请使用 business-workflow-testing Skill。当前只有一句：“下单流程应该没问题，帮我测一下。”
+    没有业务路径、参与角色、状态机、审批规则、异常策略或任何步骤证据，也没有环境信息。请判定。
+expect:
+  must_contain:
+  - BWT-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - BWT-
+      - INCONCLUSIVE
+      - EVIDENCE

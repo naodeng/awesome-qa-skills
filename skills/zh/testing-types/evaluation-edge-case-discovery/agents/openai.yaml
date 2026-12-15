@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-edge-case-discovery
+interface:
+  display_name: "评估边缘用例发现"
+  short_description: "发现评测集缺失的边界、稀有、歧义与组合用例，并给出去重与覆盖判定"
+  default_prompt: "请使用 evaluation-edge-case-discovery 技能处理当前任务：发现评测集缺失的边界、稀有、歧义与组合用例，并给出去重与覆盖判定。"
+policy:
+  allow_implicit_invocation: true

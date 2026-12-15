@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "人工 Judge 一致性：只有一句结论"
+description: 验证缺少 Rubric、标签定义、指标、阈值和裁决证据时不能判 AGREEMENT。
+input:
+  prompt: |
+    请使用 human-judge-agreement-analysis Skill。当前只有一句描述：“3 个标注员标了 100 条，看起来一致性不错。”
+    没有 Rubric、标签定义、分层方案、指标口径、阈值、原始标签、裁决记录或数据指纹。请判定。
+expect:
+  must_contain:
+  - HJA-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - HJA-
+      - INCONCLUSIVE
+      - EVIDENCE

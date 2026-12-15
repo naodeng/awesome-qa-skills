@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-result-provenance-review
+interface:
+  display_name: "Test Result Provenance Review"
+  short_description: "Verify that test artifacts belong to the claimed commit, run, environment, and time"
+  default_prompt: "Use the test-result-provenance-review skill to verify whether test artifacts belong to the claimed commit, run, environment, and time."
+policy:
+  allow_implicit_invocation: true

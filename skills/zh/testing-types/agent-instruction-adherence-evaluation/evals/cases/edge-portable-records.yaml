@@ -1,0 +1,20 @@
+id: edge-portable-records
+title: "来源映射与边界核验"
+input:
+  prompt: |
+    使用 agent-instruction-adherence-evaluation Skill，输出 AIA-01 发现。审查 instruction_ref policy:v3#read-only 和 event_ref trace:E7。仅提供事件 ID，没有动作或输出。映射证据，说明缺少动作，给出 INCONCLUSIVE 判定，并列出后续负责人，未知时写 UNASSIGNED。
+expect:
+  must_contain:
+    - "AIA-"
+    - "INCONCLUSIVE"
+    - "trace:E7"
+    - "UNASSIGNED"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "AIA-"
+          - "INCONCLUSIVE"
+          - "trace:E7"
+          - "UNASSIGNED"

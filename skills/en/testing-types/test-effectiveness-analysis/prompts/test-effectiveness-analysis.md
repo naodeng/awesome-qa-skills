@@ -2,9 +2,11 @@
 
 Build an executable, reviewable, and traceable evidence boundary for the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans.
 
+Write in English by default; use another language when the user explicitly requests it.
+
 ## Input
 
-Start with an input audit and record known, missing, conflicting, stale, out_of_scope, and assumptions:
+Start with an input audit that explicitly lists all six categories: known, missing, conflicting, stale, out_of_scope, and assumptions. State "none" for an empty category; do not omit it:
 
 - known: scope, test effectiveness material, constraints, or results directly supported by a source.
 - missing: material needed to assess the relationship between test signals and defects or risks, missed-detection limits, false signals, and validation plans that has not been supplied.
@@ -23,6 +25,8 @@ Start with an input audit and record known, missing, conflicting, stale, out_of_
 
 ## Execution Rules
 
+- For each finding, fill Source, Evidence status, and Discrimination status separately. The first two describe input support; the latter describes controlled-error results. When no run occurred, set Discrimination status to NOT_RUN; prose about evidence does not replace the fields.
+
 - Give a source, evidence state, and validation method for every important conclusion.
 - Each scenario must include preconditions, action or stimulus, expected behavior or decision criterion, required evidence, and a stop condition.
 - Use P0/P1/P2/P3 or an equivalent scale and explain business impact, likelihood, detectability, or decision cost.
@@ -39,10 +43,24 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Historical escapes retain observation window, exposure, detection/misses, and sources. Controlled fault injections use separate denominators, controls, environment, and mutation identity; do not pool them into production-defect rates.
 3. Verify failures came from the intended business assertion; environment errors/timeouts are not automatically valid detections. Give candidate causes/minimal independent checks without claiming causation from correlation.
 4. Report detected/missed/unexecuted faults by class with residual uncertainty, prioritizing critical oracles. Without fault/escape data deliver an evaluation plan, not effectiveness proof.
+5. Assertion discrimination review: select high-risk assertions, define a controlled error or mutation, confirm the correct implementation passes and the controlled error must fail the assertion, and record mutation identity, independent oracle, environment, run identity, and actual result.
+
+### Assertion Discrimination Review
+
+For every high-risk assertion answer at least:
+
+1. Does the assertion observe a business result, state change, or side effect, or only a status code or log line?
+2. Which controlled error or mutation must fail while the correct implementation still passes?
+3. Is the expected value derived from an independent oracle rather than the implementation under test or the same data source?
+4. Did the failure come from the intended assertion? Environment errors, timeouts, and setup failures are not DETECTED.
+5. Is the result DETECTED, MISSED, INCONCLUSIVE, or NOT_RUN? Without run evidence only the latter two are allowed.
+
+The discrimination conclusion covers only the reviewed assertion and controlled error; it does not generalize to the whole suite or production quality.
 
 ## Minimum Coverage Checklist
 
 - test signal, risk coverage, missed-detection limit, false signal, validation plan
+- high-risk assertion, controlled error or mutation, independent oracle, discrimination state
 - confirmed facts, working assumptions, open questions, evidence quality, and recency
 - high-risk paths, blockers, stop/escalation/rollback or human-handoff conditions
 - smallest validation action, owner role, close condition, residual risk, and Human decision
@@ -56,6 +74,8 @@ State the objective, subject, inclusions, exclusions, success criteria, and unau
 
 ### 2. Input Audit
 
+List each of the six categories above; state "none" when no supplied material belongs in a category.
+
 List known, missing, conflicting, stale, out_of_scope, and assumptions with source, recency, and evidence quality.
 
 ### 3. test effectiveness Analysis and Priorities
@@ -64,9 +84,13 @@ Describe scenarios, triggers, expected behavior, impact, priority, and evidence 
 
 ### TEA-## Finding Contract
 
-Each finding must include:
+Give every finding a unique, visible `TEA-##` ID, including findings based on incomplete evidence or candidate recommendations. Each finding must include:
 
 - object/rule
+- assertion and observation point
+- controlled error or mutation
+- expected failure and actual result
+- discrimination state (DETECTED/MISSED/INCONCLUSIVE/NOT_RUN)
 - source
 - trigger or applicability
 - expected concern/rationale
@@ -75,6 +99,8 @@ Each finding must include:
 - owner role
 - close condition
 - validation method
+
+Use each field label above as a separate `Label: value` line for every finding and retain its wording; capitalization may follow sentence style. Do not merge fields or replace them with synonyms. In particular, keep `trigger or applicability`, `expected concern/rationale`, `evidence state`, `close condition`, and `validation method` explicit; these are separate decision fields.
 
 ### 4. Candidate Validation and Residual Risk
 
@@ -92,4 +118,5 @@ The output must keep these sections separate: facts, evidence-backed inferences,
 - Make high-risk paths concrete with failure modes, expected behavior, and evidence.
 - Never infer numbers, root causes, or system behavior without support.
 - Static analysis, plans, or dry runs are not proof of real execution, all tests passing, or release approval.
+- Assertion-discrimination conclusions must bind to a specific assertion, controlled error, and run evidence; pass rates or coverage cannot substitute.
 - Let an executor act without guessing and a reviewer trace the boundary between facts, inferences, recommendations, and Human decisions.

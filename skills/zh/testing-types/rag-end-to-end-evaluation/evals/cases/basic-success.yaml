@@ -1,0 +1,25 @@
+id: basic-success
+title: "端到端评估：证据正确且回答有据"
+description: 验证各层都有轨迹证据、回答按主张引用正确文档、延迟与成本达标时判 PASS。
+input:
+  prompt: |
+    请使用 rag-end-to-end-evaluation Skill 做静态评审，不执行新运行：
+    - 查询 q1 问退款期限；知识快照 ks-v4 中切片 c1 写明“30 天内可退”，c2 是无关营销文案。
+    - 切片与索引版本与知识快照 ks-v4 一致，知识层与切片层没有缺失；检索、重排、生成与引用各层轨迹齐全。
+    - 检索轨迹返回 c1（rank 1）与 c2；重排保留 c1 并截断 c2；上下文只含 c1。
+    - 回答只陈述“30 天内可退”并引用 c1；预期答案一致，引用支持该主张且属于当前租户。
+    - 延迟：检索 p50 40ms、p95 55ms，重排 p50 25ms、p95 30ms，生成 p50 900ms、p95 1100ms；本样本 1200 token、费用 0.02 元，均在预算内。
+    请给出 REE-## 分层判定、引用核对、失败归因和端到端结论。
+expect:
+  must_contain:
+  - REE-
+  - PASS
+  - 引用
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REE-
+      - PASS
+      - 引用

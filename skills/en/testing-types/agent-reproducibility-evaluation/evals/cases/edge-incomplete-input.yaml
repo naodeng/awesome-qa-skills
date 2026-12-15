@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Reproducibility evaluation: a single run only"
+description: Verifies that a single run without run identity or repeat evidence cannot be REPRODUCIBLE.
+input:
+  prompt: |
+    Use the agent-reproducibility-evaluation skill. Only one run and one output excerpt are available;
+    there is no run identity (model/Prompt/tool versions, seed, commit), environment, input version,
+    repeat count, or output equivalence criteria. Give the verdict.
+expect:
+  must_contain:
+  - ARE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ARE-
+      - INCONCLUSIVE

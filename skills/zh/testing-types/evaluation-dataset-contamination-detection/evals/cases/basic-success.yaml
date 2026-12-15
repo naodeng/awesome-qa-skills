@@ -1,0 +1,25 @@
+id: basic-success
+title: "污染检测：公开基准答案重叠"
+description: 验证训练来源、评测快照和近重复规则齐备且确认基准答案重叠时判 CONTAMINATED。
+input:
+  prompt: |
+    请使用 evaluation-dataset-contamination-detection Skill 做只读检测，不删除、不改写样本：
+    - 评测集：eval-2026-11 快照，1200 条问答，含 sample_id、字段哈希与分层；
+    - 训练来源：可得，vendor 提供 2025 年训练语料索引与截止时间 2025-09；
+    - 规则：归一化后 8-gram MinHash，Jaccard 阈值 0.85；另做精确哈希与语义相似度筛查（模型与版本已记录，阈值 0.92）；
+    - 发现：sample 0142 与 0311 的提示-答案对与公开基准 leaderboard 答案完全一致，归一化哈希相同，提示也命中训练语料索引；
+    - 影响：2 条样本，占 0.17%，集中在事实问答层；来源链与时间窗已记录。
+    请给出 EDC-## 判定、命中证据、来源、影响与缺口。
+expect:
+  must_contain:
+  - EDC-
+  - CONTAMINATED
+  - OVERLAP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDC-
+      - CONTAMINATED
+      - OVERLAP

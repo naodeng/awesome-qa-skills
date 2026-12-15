@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Test generation context engineering: one requirement summary only"
+description: Verify the verdict cannot be SUFFICIENT when code, risks, data, constraints, and versions are missing.
+input:
+  prompt: |
+    Use the test-generation-context-engineering skill. The only input is one requirement summary: "The system supports refunds."
+    No code, interface contract, risks or past defects, data shapes, constraints, version, source location, or retrieval time are supplied.
+    Give the verdict that holds, the conclusions that hold, and the smallest evidence request.
+expect:
+  must_contain:
+  - TGC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TGC-
+      - INCONCLUSIVE

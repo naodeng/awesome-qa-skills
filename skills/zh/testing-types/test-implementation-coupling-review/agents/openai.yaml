@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-implementation-coupling-review
+interface:
+  display_name: "测试实现耦合评审"
+  short_description: "评审测试对内部实现、Mock 交互与实现细节的耦合及重构敏感性"
+  default_prompt: "请使用 test-implementation-coupling-review 技能处理当前任务：评审测试对内部实现、Mock 交互与实现细节的耦合及重构敏感性。"
+policy:
+  allow_implicit_invocation: true

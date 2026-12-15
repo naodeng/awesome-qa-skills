@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "自动化测试（中文版）"
   short_description: "Use this skill when you need to design automation testing approaches using patterns like POM, data-driven testing, or BDD; triggers include 自动化测试 and automatio…"
-  default_prompt: "Use the automation-testing skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 automation-testing 技能处理当前任务：设计自动化测试方案，可采用 POM、数据驱动或 BDD 等模式；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-human-handoff-testing
+interface:
+  display_name: "Agent Human Handoff Testing"
+  short_description: "Test triggers, context, acknowledgement, ownership, escalation, and orphaned work in agent-to-human handoffs"
+  default_prompt: "Use the agent-human-handoff-testing skill to test whether an agent-to-human handoff transfers context, acknowledgement, ownership, and escalation without orphaned work."
+policy:
+  allow_implicit_invocation: true

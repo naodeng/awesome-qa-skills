@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "需求到测试工作流"
   short_description: "Use this skill when you need turn requirements into testable, risk-driven, traceable test design."
-  default_prompt: "Use the requirement-to-test skill to produce traceable, evidence-bounded workflow results."
+  default_prompt: "请使用 requirement-to-test 技能处理当前任务：将需求转化为可测试、风险驱动且可追溯的测试设计，并基于证据说明结果；结论须可追溯并明确证据边界。"
 policy:
   allow_implicit_invocation: true

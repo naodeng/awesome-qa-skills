@@ -1,0 +1,22 @@
+id: basic-success
+title: 'Evaluation metric design: coverage and success reported separately'
+description: Verifies VALID when the goal, label type, and error cost are fixed and unexecuted samples are handled separately.
+input:
+  prompt: |
+    Use the evaluation-metric-design skill to design metrics; do not execute the evaluation or invent measurements:
+    - Goal: decide whether customer-support agent answers are usable, for an iteration regression gate.
+    - Label type: binary (usable/not usable); error cost: a wrong pass costs more than a wrong block.
+    - Samples: 100, of which 20 did not execute because the environment failed.
+    - Report coverage and success rate separately, with numerator, denominator, direction, aggregation, unexecuted handling, and applicability.
+    Give the EVM-## verdict, both formulas, evidence, and gaps.
+expect:
+  must_contain:
+  - EVM-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVM-
+      - VALID

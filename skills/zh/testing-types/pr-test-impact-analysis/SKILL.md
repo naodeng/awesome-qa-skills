@@ -3,7 +3,7 @@ name: pr-test-impact-analysis
 description: Use this skill when you need to determine test impact from a pull request or code diff and predict how specific existing cases align with the change; triggers include PR 测试影响分析, 逐用例变更预测, and PR test impact analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

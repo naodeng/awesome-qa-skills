@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Tool selection evaluation: agent self-report only"
+description: Verifies INCONCLUSIVE when the task need, catalog, and call trace are missing.
+input:
+  prompt: |
+    Use the agent-tool-selection-evaluation skill on this run.
+    The only record is: "The agent picked a suitable tool; it looks fine."
+    No task capability need, no tool catalog, no call trace, no permission boundary, and no selection rationale are supplied.
+    Give the verdict and the gaps.
+expect:
+  must_contain:
+  - TSE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TSE-
+      - INCONCLUSIVE

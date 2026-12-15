@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-termination-evaluation
+interface:
+  display_name: "Agent 终止评估"
+  short_description: "核验 Agent 的终止原因、停止条件、循环、预算、清理与虚假完成"
+  default_prompt: "请使用 agent-termination-evaluation 技能处理当前任务：核验 Agent 的终止原因、停止条件、循环、预算、清理与虚假完成。"
+policy:
+  allow_implicit_invocation: true

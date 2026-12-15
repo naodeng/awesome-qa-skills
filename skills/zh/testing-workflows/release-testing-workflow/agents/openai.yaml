@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "发布测试工作流程（中文版）"
   short_description: "Use this skill when you need release-phase QA workflow from T-14 planning to go/no-go and post-release monitoring; triggers include 发布测试工作流程 and release testin…"
-  default_prompt: "Use the release-testing-workflow skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 release-testing-workflow 技能处理当前任务：组织发布阶段的 QA 工作流，覆盖 T-14 计划、Go/No-Go 决策和发布后监控；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

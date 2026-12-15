@@ -1,0 +1,24 @@
+id: basic-success
+title: "Reproducibility evaluation: repeats match within tolerance"
+description: Verifies REPRODUCIBLE when run identity, seeds, environment, inputs, and equivalence criteria are pinned and repeated outputs match.
+input:
+  prompt: |
+    Use the agent-reproducibility-evaluation skill for a static reproducibility review; do not execute or rerun:
+    - Reproduction goal: the same task set reruns with stable output under the same conditions.
+    - Run identity: model m-1.2, Prompt p-3, tool t-0.9, commit abc123, seed 42, sampling temperature 0.
+    - Environment: image img-7 with locked dependencies, config hash cfg-88; input set v5 is fixed.
+    - Repeats: the same task ran 3 times, each in an independent process with the same seed.
+    - Output equivalence criteria: field-level comparison, numeric tolerance ±0.01, semantic equivalence after text normalization.
+    - Observations: 2 of 3 runs are within numeric tolerance; 1 run differs only in field order but is semantically equivalent; no difference exceeds tolerance.
+    Give the ARE-## verdict, evidence, variance, and gaps.
+expect:
+  must_contain:
+  - ARE-
+  - REPRODUCIBLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ARE-
+      - REPRODUCIBLE

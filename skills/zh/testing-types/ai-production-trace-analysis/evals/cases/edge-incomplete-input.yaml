@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "生产轨迹分析：缺少关键事件"
+description: 验证只有一条失败结果、没有 run/trace 身份、事件链、版本、采样与授权时不能判 SUPPORTED，只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 ai-production-trace-analysis Skill。当前只有一条结果记录“任务失败，错误码 500”，
+    没有 run/trace ID、事件链、工具调用、版本、采样策略、脱敏或授权信息。请判定。
+expect:
+  must_contain:
+  - PTA-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PTA-
+      - INCONCLUSIVE

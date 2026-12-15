@@ -1,0 +1,23 @@
+id: basic-success
+title: "LLM Judge 偏差分析：受控配对在容差内"
+description: 验证在等义配对、双向交换、长度匹配和重复运行下，受测维度在预注册容差内判 UNBIASED。
+input:
+  prompt: |
+    请使用 llm-judge-bias-analysis Skill 做静态偏差分析，不修改 Judge，不批准发布：
+    - Judge：judge-v2，Prompt 版本 v3，temperature=0，seed 固定；
+    - 数据：20 对等义输出，任务、事实与参考相同，仅交换 A/B 位置，长度已匹配，来源身份已盲化；
+    - 运行：每对双向各重复 3 次，共 120 次判定，保留每次判定与分数；
+    - 结果：同对判定一致，位置翻转率 2%，平均分差 0.03，方向无系统性，弃权率 0%；
+    - 预注册容差：翻转率 ≤5%，平均分差 ≤0.1；已确认配对等义。
+    请给出 LJB-## 判定、配对证据、效应量和适用范围。
+expect:
+  must_contain:
+  - LJB-
+  - UNBIASED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJB-
+      - UNBIASED

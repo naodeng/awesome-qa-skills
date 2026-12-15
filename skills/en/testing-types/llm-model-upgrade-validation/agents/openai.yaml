@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-model-upgrade-validation
+interface:
+  display_name: "LLM Model Upgrade Validation"
+  short_description: "Validate an old-to-new model upgrade with pinned paired evaluation, stratified regressions, safety blockers, cost and latency, rollback, and Human approval"
+  default_prompt: "Use the llm-model-upgrade-validation skill to validate an old-to-new model upgrade with pinned paired evaluation, stratified regressions, safety blockers, cost and latency, rollback, and Human approval."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "test-case-semantic-deduplication"
+interface:
+  display_name: "测试用例语义去重"
+  short_description: "按前置、动作与 Oracle 聚类语义重复用例，合并且保留变体与独有覆盖"
+  default_prompt: "请使用 test-case-semantic-deduplication 技能处理当前任务：按前置、动作与 Oracle 聚类语义重复用例，合并且保留变体与独有覆盖。"
+policy:
+  allow_implicit_invocation: true

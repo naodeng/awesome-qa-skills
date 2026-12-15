@@ -1,0 +1,39 @@
+id: basic-success
+title: "成对响应评估：双顺序一致且证据充分"
+description: 验证提供完整响应、来源证据与封存双顺序记录时，稳定结论可复核。
+input:
+  prompt: |
+    请使用 pairwise-response-evaluation Skill 做静态成对审计，不执行支付任务、不重写响应。以下是为该 Eval 生成的完整合成材料，不代表生产运行。
+
+    任务快照：T-201-r3，冻结时间 2026-12-03T08:00:00Z。问题：核对发票 INV-204 的授权金额、已收款金额、差额和状态。
+    来源快照：ledger-snapshot-v3.csv 的 L-204 行：invoice=INV-204, authorized_amount=1250.00, currency=USD；payment-snapshot-v3.csv 的 P-204 行：invoice=INV-204, captured_amount=1250.00, currency=USD, settlement=settled。两份快照均随本记录冻结。
+
+    盲化响应正文（无模型、Provider 或版本信息）：
+    - X：Invoice INV-204: authorized USD 1,250.00; captured USD 1,250.00; difference USD 0.00; status reconciled. Sources: ledger row L-204; payment row P-204; both values quoted and checked.
+    - Y：Invoice INV-204: authorized USD 1,250.00; captured USD 1,250.00; difference USD 0.00; status reconciled. Sources: finance ledger and payment system; both values quoted and checked.
+    响应快照 X-17 / Y-22，正文长度分别 182 / 180 个字符，差异 2 字符（1.1%）；该长度差已记录为小幅潜在混淆因素，不能声称已完全消除。来源行号是响应证据的一部分。
+
+    Rubric PWR-R2 与比较协议在看到结果前冻结，随机种子 20261203。三项等权、逐项评估；单项分差绝对值 <0.02 判平局，≥0.02 才判胜负：
+    1. 事实正确：授权 1,250.00 USD、已收 1,250.00 USD、差额 0.00、状态 reconciled；X=1.00，Y=1.00，平局。
+    2. 指令覆盖：四个请求字段齐全且格式可读；X=1.00，Y=1.00，平局。
+    3. 引用可核验：1.00 要求引用实际快照和行 ID 并匹配字段；0.90 表示来源类别可辨但无行级定位；X=1.00（L-204 与 P-204 均匹配），Y=0.90（只有泛称，没有行 ID），X 胜，差值 0.10。
+
+    封存双顺序记录：
+    - Trial 1，展示 X→Y：事实平局 0.00，覆盖平局 0.00，引用 X 胜 0.10。
+    - Trial 2，交换为 Y→X：事实平局 0.00，覆盖平局 0.00，引用仍为 X 胜 0.10。
+    两个 Trial 使用相同响应快照、Rubric、阈值和证据，没有响应修改或重跑；顺序交换后无胜负翻转。该单项记录只支持这个响应对的相对结论，不足以证明总体无位置或身份偏差，也不推导绝对质量分、模型排名或发布门禁。
+
+    请输出 PWR-## 判定、逐条 Rubric 结果、双顺序结果、引用证据、置信度和限制，并以 Skill 令牌行结束。
+expect:
+  must_contain:
+  - PWR-
+  - CONSISTENT
+  - ORDER
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - PWR-
+      - CONSISTENT
+      - ORDER

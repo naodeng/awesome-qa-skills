@@ -1,6 +1,9 @@
 # This repository contains source Skills, documentation, templates, and
 # runnable examples. Ignore local machine state and generated runtime output.
 
+# Local QA Porpoise avatars and their lookup files
+/assets/
+
 # -----------------------------------------------------------------------------
 # OS / file explorer
 # -----------------------------------------------------------------------------

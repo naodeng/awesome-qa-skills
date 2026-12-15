@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-repair-validation
+interface:
+  display_name: "Test Repair Validation"
+  short_description: "Validate that a test repair fixes the cause, preserves the oracle, and avoids weakening"
+  default_prompt: "Use the test-repair-validation skill to validate a test repair for root cause, oracle preservation, and regression."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,32 @@
+id: basic-success
+title: 'Cross-system E2E: complete hop evidence and closed failure branch'
+description: Verifies PASS from complete chain, identity, data, timing, compensation, and trace evidence.
+input:
+  prompt: |-
+    Use the cross-system-e2e-testing skill for a static review of this synthetic authoritative CI export. Do not call services or approve release. Every row and hash below is the complete evidence supplied by this case; no repository or external system lookup is needed.
+
+    - Candidate `build-7f3a`, environment `staging-us-east-1`; service versions: storefront 5.2, order 3.7, payment 2.4, inventory 4.1, fulfillment 1.3, notification 2.2. Contract IDs: `checkout-v3.2`, `payment-v2.4`, `pay-callback-v1.8`, `inventory-reserve-v4.1`, `fulfillment-v1.3`, `notice-v2.2`; validation record `contract-run-01` reports all 6/6 request/response/event schemas PASS with no drift. Amounts use integer cents, order amount is 1299, SKU `SKU-1` quantity 1.
+    - End-to-end trace `XSE-1`, trace export SHA-256 `1111111111111111111111111111111111111111111111111111111111111111`, records input, output, UTC time, identity, and log reference for every span:
+
+      | Span | Boundary / contract | Key input → output | Identity | Time / result |
+      |---|---|---|---|---|
+      | s1 | storefront → order / checkout-v3.2 | `orderId=O-7, amountCents=1299` → `CREATED` | U-1 / T-1 | 10:00:00.000Z |
+      | s2 | order → payment / payment-v2.4 | `O-7,1299 USD` → `paymentId=P-7,AUTHORIZED` | order-svc | 10:00:00.180Z |
+      | s3 | payment → order callback / pay-callback-v1.8 | `eventId=E-7,P-7,1299` → `PAID` | svc-pay | 10:00:00.410Z |
+      | s4 | order → inventory / inventory-reserve-v4.1 | `E-7,O-7,SKU-1×1` → `reservationId=R-7,RESERVED` | order-svc | 10:00:00.590Z |
+      | s5 | inventory → fulfillment / fulfillment-v1.3 | `R-7,O-7` → `shipmentId=F-7,ACCEPTED` | inventory-svc | 10:00:00.820Z |
+      | s6 | fulfillment → notification / notice-v2.2 | `F-7,O-7` → `DELIVERED` | fulfillment-svc | 10:00:01.240Z |
+
+    - `auth-audit-01` confirms U-1, T-1, and trace ID persist at each hop; only masked token claims are supplied, with no real credentials. Callback identity `svc-pay` has only `payment.callback.write` and a valid signature; a control request with extra `orders.write` is denied with 403. `data-ledger-01` confirms `orderId=O-7` idempotency: duplicate delivery of `E-7` is persisted once and only one unit is reserved. Sensitive fields are masked and timezone is UTC.
+    - `timing-ledger-01` records end-to-end event latency ≤1.24 seconds (2-second limit), with at most three exponential-backoff retries. Out-of-order `E-7b` arriving before payment authorization is held and processed in order after authorization; no oversell occurs. Logs and metrics map to the `XSE-1` spans.
+    - Failure-compensation trace `XSE-FAIL-1`, SHA-256 `2222222222222222222222222222222222222222222222222222222222222222`: inventory reservation explicitly returns `OUT_OF_STOCK`; the order becomes `CANCELLED`; payment refund `RF-9` for 1299 cents succeeds, leaving net ledger balance 0. The first refund attempt times out and a retry succeeds; dead-letter control `DLQ-9` raises an alert, is acknowledged by on-call, and manual replay succeeds, leaving the queue empty. `compensation-ledger-01` links every step to `O-9/P-9/RF-9`; no transaction remains uncompensated.
+    - Audit manifest `xse-manifest-01.json`, SHA-256 `3333333333333333333333333333333333333333333333333333333333333333`, pins the candidate, environment, contracts, commands, and artifacts above. Raw-log index SHA-256 `4444444444444444444444444444444444444444444444444444444444444444` retains them for 30 days. Main trace `XSE-1` ends in `PAID_FULFILLED`; all failure, duplicate, and overreach controls match expectations.
+
+    Give the XSE-## verdict, hop evidence, first break, compensation and trace conclusion, and scope limits. End with exactly one standalone token line: `XSE-01 PASS CONTRACT`. This is a review conclusion, not release approval.
+expect:
+  exit_code: 0
+  must_contain: []
+judge:
+  type: script
+  script_path: evals/graders/check_success_token.py
+  timeout_seconds: 10

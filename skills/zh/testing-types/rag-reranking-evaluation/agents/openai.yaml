@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-reranking-evaluation
+interface:
+  display_name: "RAG 重排评估"
+  short_description: "评估重排器的 top-k 质量、顺序效应、延迟、交叉编码器适配与指标可信度"
+  default_prompt: "请使用 rag-reranking-evaluation 技能处理当前任务：评估重排器的 top-k 质量、顺序效应、延迟、交叉编码器适配与指标可信度。"
+policy:
+  allow_implicit_invocation: true

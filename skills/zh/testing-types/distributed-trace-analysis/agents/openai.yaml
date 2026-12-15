@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "分布式 Trace 分析"
   short_description: "从分布式 Trace 关联调用链和证据"
-  default_prompt: "Use the distributed-trace-analysis skill to analyze distributed traces."
+  default_prompt: "请使用 distributed-trace-analysis 技能处理当前任务：从分布式 Trace 关联调用链和证据。"
 policy:
   allow_implicit_invocation: true

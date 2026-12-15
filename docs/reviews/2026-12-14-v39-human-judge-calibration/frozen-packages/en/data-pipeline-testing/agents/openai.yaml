@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "data-pipeline-testing"
+interface:
+  display_name: "Data Pipeline Testing"
+  short_description: "Test data pipelines end to end across sources, transforms, schema, late data, idempotency, lineage, and observability"
+  default_prompt: "Use the data-pipeline-testing skill to verify source completeness, transform correctness, schema contracts, late data, idempotent replay, lineage, and observability end to end."
+policy:
+  allow_implicit_invocation: true

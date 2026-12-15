@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "验收标准评审"
   short_description: "评审验收标准的可验证性与缺口"
-  default_prompt: "Use the acceptance-criteria-review skill to review acceptance criteria."
+  default_prompt: "请使用 acceptance-criteria-review 技能处理当前任务：评审验收标准的可验证性与缺口。"
 policy:
   allow_implicit_invocation: true

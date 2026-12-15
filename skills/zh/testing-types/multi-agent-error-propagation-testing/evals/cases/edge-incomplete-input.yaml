@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "错误传播测试：只有一句下游已处理"
+description: 验证缺少注入记录、调用图和逐跳证据时只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 multi-agent-error-propagation-testing Skill 判定这次失败。
+    目前只有一句转述：“上游服务报了超时，但下游说已经处理完成。”
+    没有调用图、没有故障注入记录、没有跳点日志、没有时间线、没有检测信号、没有重试记录，
+    也没有隔离边界或下游结果证据。请判定并说明缺口。
+expect:
+  must_contain:
+  - MEP-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MEP-
+      - INCONCLUSIVE
+      - EVIDENCE

@@ -1,0 +1,22 @@
+id: basic-success
+title: "评估指标设计：覆盖率与成功率分开"
+description: 验证在目标、标签类型和错误代价明确、未执行样本被单独处理时判 VALID。
+input:
+  prompt: |
+    请使用 evaluation-metric-design Skill 设计指标，不执行评测、不编造测量值：
+    - 目标：判断客服 Agent 的回答是否可用，用于迭代回归门禁；
+    - 标签类型：二分类（可用/不可用）；错误代价：错误放行的代价高于误拦；
+    - 样本：100 条，其中 20 条因环境失败未执行；
+    - 要求：分别定义覆盖率与成功率，写清分子、分母、方向、聚合、未执行样本处理和适用范围。
+    请给出 EVM-## 判定、覆盖率与成功率的公式、证据和缺口。
+expect:
+  must_contain:
+  - EVM-
+  - VALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVM-
+      - VALID

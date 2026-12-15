@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: contract-drift-analysis
+interface:
+  display_name: "Contract Drift Analysis"
+  short_description: "Detect breaking producer-consumer contract drift without false-flagging compatible extensions"
+  default_prompt: "Use the contract-drift-analysis skill to detect breaking producer-consumer contract drift, avoid false positives on compatible extensions, and record migration and evidence."
+policy:
+  allow_implicit_invocation: true

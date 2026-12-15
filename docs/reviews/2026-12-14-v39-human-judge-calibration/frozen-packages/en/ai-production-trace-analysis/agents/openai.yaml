@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-production-trace-analysis
+interface:
+  display_name: "AI Production Trace Analysis"
+  short_description: "Reconstruct masked production trace event chains to judge evidence, completeness, causality, and attribution limits"
+  default_prompt: "Use the ai-production-trace-analysis skill to reconstruct a masked production trace event chain and return the PTA-## evidence verdict."
+policy:
+  allow_implicit_invocation: true

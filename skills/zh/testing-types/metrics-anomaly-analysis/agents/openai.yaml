@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "指标异常分析"
   short_description: "识别指标异常、基线与排查证据"
-  default_prompt: "Use the metrics-anomaly-analysis skill to analyze metric anomalies."
+  default_prompt: "请使用 metrics-anomaly-analysis 技能处理当前任务：识别指标异常、基线与排查证据。"
 policy:
   allow_implicit_invocation: true

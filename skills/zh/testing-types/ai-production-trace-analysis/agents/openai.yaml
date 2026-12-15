@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-production-trace-analysis
+interface:
+  display_name: "AI 生产轨迹分析"
+  short_description: "从已脱敏生产轨迹重建事件链，判断结论证据、完整性、因果与归因限制"
+  default_prompt: "请使用 ai-production-trace-analysis 技能处理当前任务：从已脱敏生产轨迹重建事件链，判断结论证据、完整性、因果与归因限制；发现使用 PTA-## 编号。"
+policy:
+  allow_implicit_invocation: true

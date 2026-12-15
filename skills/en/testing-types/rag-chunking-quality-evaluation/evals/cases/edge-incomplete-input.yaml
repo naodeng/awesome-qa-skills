@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: 'Chunking evaluation: one sentence and no chunk evidence'
+description: Verifies that a vague complaint without documents, chunker configuration, snapshot, queries, or labels cannot be EFFECTIVE or PARTIAL.
+input:
+  prompt: |
+    Use the rag-chunking-quality-evaluation skill. The only statement is: "We chunked documents with some model and the results feel bad."
+    No document set, chunker version, chunk size, overlap, chunk snapshot, queries, labeled supporting passages, target metric, or metadata rule is supplied.
+    Give the verdict, evidence, and missing material, keeping the Input Audit section.
+expect:
+  must_contain:
+  - RCQ-
+  - INCONCLUSIVE
+  - Input Audit
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RCQ-
+      - INCONCLUSIVE
+      - Input Audit

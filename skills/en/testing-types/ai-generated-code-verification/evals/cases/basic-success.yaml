@@ -1,0 +1,24 @@
+id: basic-success
+title: "AI-generated code verification: provenance, licensing, security, tests, and review complete"
+description: Verifies VERIFIED when evidence covers all seven dimensions.
+input:
+  prompt: |
+    Use the ai-generated-code-verification skill for a read-only verification; do not execute generated code or merge.
+    - Provenance: tool and model versions, prompt version, generation date, and scope are recorded.
+    - Licensing: generated-code and dependency licenses are permissive and comply with organizational policy.
+    - Security: SAST/SCA report no high findings; no hardcoded secrets or injection risk.
+    - Tests: commands, exit codes, and raw logs are complete and cover normal, boundary, and error paths.
+    - Correctness: each acceptance criterion maps to behavior evidence; changed files are within the authorized scope.
+    - Human review: a named reviewer completed review and signed off; issues are closed.
+    Give the AGV-## verdict, evidence anchors, and gaps.
+expect:
+  must_contain:
+  - AGV-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AGV-
+      - VERIFIED

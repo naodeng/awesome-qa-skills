@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-replay-validation
+interface:
+  display_name: "Evaluation Replay Validation"
+  short_description: "Verify replay determinism, recorded inputs and outputs, environment pinning, drift, and evidence"
+  default_prompt: "Use the evaluation-replay-validation skill to verify whether a recorded run replays reproducibly and what the replay actually proves."
+policy:
+  allow_implicit_invocation: true

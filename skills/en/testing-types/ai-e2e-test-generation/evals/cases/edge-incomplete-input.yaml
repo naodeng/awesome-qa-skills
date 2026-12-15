@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "E2E generation: page URL only"
+description: Verifies INCONCLUSIVE when only a page URL exists and no journey goal or acceptance criteria are supplied.
+input:
+  prompt: |
+    Use the ai-e2e-test-generation skill. The only input is a page URL plus "generate E2E tests for me".
+    There is no journey goal, precondition, account, data, acceptance criteria, or target framework. Give the verdict.
+expect:
+  must_contain:
+  - AEG-
+  - INCONCLUSIVE
+  - Journey
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AEG-
+      - INCONCLUSIVE
+      - Journey

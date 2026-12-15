@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: production-trace-to-eval
+interface:
+  display_name: "生产轨迹转评测"
+  short_description: "将授权生产轨迹最小化提取、脱敏并重建为可复现评测场景"
+  default_prompt: "请使用 production-trace-to-eval 技能处理当前任务：将授权生产轨迹最小化提取、脱敏并重建为可复现评测场景；仅处理已授权并完成脱敏的轨迹；核实失败因果和预期结果后，才能生成 Eval 用例。"
+policy:
+  allow_implicit_invocation: true

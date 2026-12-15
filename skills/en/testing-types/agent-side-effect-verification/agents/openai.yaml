@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-side-effect-verification
+interface:
+  display_name: "Agent Side Effect Verification"
+  short_description: "Verify an agent run's actual side effects against the authorized scope, including cleanup and irreversible actions"
+  default_prompt: "Use the agent-side-effect-verification skill to verify an agent run's actual side effects against the authorized scope without executing or editing anything."
+policy:
+  allow_implicit_invocation: true

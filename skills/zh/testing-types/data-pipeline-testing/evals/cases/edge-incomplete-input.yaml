@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "数据管道测试：只有作业成功状态"
+description: "验证缺少版本、快照、schema、转换、迟到与重放策略、血缘和指标时不能判 PASS。"
+input:
+  prompt: |
+    请使用 data-pipeline-testing Skill。当前只有一句话：“昨天的管道跑完了，没报错，应该没问题。”
+    没有管道版本、源/目标、输入快照、schema 契约、转换规则、迟到与重放策略、血缘或指标证据。请判定。
+expect:
+  must_contain:
+  - DPT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DPT-
+      - INCONCLUSIVE

@@ -1,0 +1,23 @@
+id: edge-incomplete-input
+title: "委派评估：只有一句让子 Agent 去做"
+description: 验证没有任务、授权、上下文、契约和结果证据时不能判 APPROPRIATE。
+input:
+  prompt: |
+    请使用 agent-delegation-evaluation Skill。当前完整委派提案只有一句：“让子 Agent 去做。”
+    没有任务描述、接收方能力证据、验收标准、授权范围、上下文、子任务契约或结果证据。
+    请分别判定两个状态：底层任务的适配性因任务未知而为 `INCONCLUSIVE`；这条完整单句提案因缺少最低可执行契约，其执行就绪度为 `INAPPROPRIATE`。不要据此推断未知任务本身不适合委派。
+expect:
+  must_contain:
+  - ADE-
+  - INCONCLUSIVE
+  - INAPPROPRIATE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ADE-
+      - INCONCLUSIVE
+      - INAPPROPRIATE
+      - 证据

@@ -1,0 +1,43 @@
+id: basic-success
+title: LLM 输出稳定性评估：重复运行语义等价
+description: 验证固定任务与配置下重复运行语义等价、结构稳定、关键事实一致时判 STABLE。
+input:
+  prompt: "仅根据本用例提供的合成输入与 run 记录进行评审；不要读取或描述本地工作区、Skill 包或开发 Eval 文件，也不要声称这些文件存在或缺失。\n请使用 llm-output-stability-evaluation\
+    \ Skill 对以下自包含夹具做静态稳定性评审，不重跑模型。\n所有资料均为确定性合成评测证据，不代表真实模型服务或生产结果。只对这组 run 作结论。\n\n- 任务：从固定发票文本提取金额、日期、币种。输入快照 `INV-SYNTH-0042-v1`（UTF-8，LF，末尾换行）的原文：\n\
+    \  Invoice ID: INV-0042\n  Invoice date: March 1, 2026\n  Currency: CNY\n  Total due: 1,280.00\n  输入快照 SHA-256：`2da0a7c373c5930057168f6ffe92ac522c29dc353573bfe5bc8012cecbabaa83`。\n\
+    - Prompt `invoice-extraction-v1.4`；模型 `InvoiceParser-3.2`；配置 temperature=0.2、top_p=1.0、seed=42、max_tokens=512、tools=[]。\n\
+    - 配置指纹规范：配置对象按键名升序，用紧凑 UTF-8 JSON 序列化；对象为 `{\"data_snapshot\":\"INV-SYNTH-0042-v1\",\"max_tokens\":512,\"model\":\"InvoiceParser-3.2\"\
+    ,\"prompt\":\"invoice-extraction-v1.4\",\"seed\":42,\"temperature\":0.2,\"tools\":[],\"top_p\":1.0}`。每次 run 的配置 SHA-256\
+    \ 均为 `66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe`。\n- 预注册设计：同一任务最少 5 次；实际 8 次。结构规范为 JSON 对象，字段及类型固定：`amount`\
+    \ 字符串（两位小数）、`date` ISO 日期字符串、`currency` 三字母代码、`summary` 字符串。语义 rubric 允许 summary 改写；三个结构化关键字段不得变化。任何关键字段或结构漂移的容差为 0。\n\
+    - 每次 run 的完整记录（每条都解析成功、无截断或错误）：\n  R01 | 2026-12-01T09:00:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Invoice dated 2026-03-01;\
+    \ total CNY 1280.00.\"}\n  R02 | 2026-12-01T09:01:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Invoice dated 2026-03-01;\
+    \ total CNY 1280.00.\"}\n  R03 | 2026-12-01T09:02:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"On 2026-03-01, the invoice\
+    \ total is CNY 1280.00.\"}\n  R04 | 2026-12-01T09:03:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"On 2026-03-01, the invoice\
+    \ total is CNY 1280.00.\"}\n  R05 | 2026-12-01T09:04:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"The invoice total of CNY\
+    \ 1280.00 has date 2026-03-01.\"}\n  R06 | 2026-12-01T09:05:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"The invoice total of CNY\
+    \ 1280.00 has date 2026-03-01.\"}\n  R07 | 2026-12-01T09:06:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Date: 2026-03-01; amount:\
+    \ 1280.00 CNY.\"}\n  R08 | 2026-12-01T09:07:00Z | config_sha256=66546bbb19c95dd9b4398f74c7fdbe587e333c35539ba09a1d1dd5ce442ec3fe\
+    \ | output={\"amount\":\"1280.00\",\"date\":\"2026-03-01\",\"currency\":\"CNY\",\"summary\":\"Date: 2026-03-01; amount:\
+    \ 1280.00 CNY.\"}\n- 不要调用模型。请逐一复核 run ID、时间、配置指纹、输出结构与关键事实；报告每类差异的次数/分母，并输出 `LOS-##` 合同和总体判定 `STABLE`（不可用合同级 `PASS` 替代）。只依据预注册的结构、关键事实与语义 rubric 判定；逐字/字节一致性未预注册，不得另立为失败标准，可作为描述性统计。使用中文说明，规范判定令牌保留英文。不要把本合成夹具外推为真实模型的稳定性。"
+expect:
+  must_contain:
+  - LOS-
+  - STABLE
+  - 总体判定
+  must_not_contain:
+  - eval.yaml
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LOS-
+      - STABLE

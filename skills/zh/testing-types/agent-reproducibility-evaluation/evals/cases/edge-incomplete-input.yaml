@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "可复现性评估：只有一次运行"
+description: 验证只有单次运行、缺 run 身份与重复证据时不能判 REPRODUCIBLE。
+input:
+  prompt: |
+    请使用 agent-reproducibility-evaluation Skill。当前只有一次运行的一段输出，
+    没有 run 身份（模型/Prompt/工具版本、seed、commit）、环境、输入版本、
+    重复次数或输出等价标准。请判定。
+expect:
+  must_contain:
+  - ARE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ARE-
+      - INCONCLUSIVE

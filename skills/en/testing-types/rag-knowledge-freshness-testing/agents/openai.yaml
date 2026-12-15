@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-knowledge-freshness-testing
+interface:
+  display_name: "RAG Knowledge Freshness Testing"
+  short_description: "Assess timestamps, index lag, update propagation, staleness detection, and cache invalidation"
+  default_prompt: "Use the rag-knowledge-freshness-testing skill to judge whether RAG knowledge stays fresh across timestamps, index lag, source updates, and cache invalidation."
+policy:
+  allow_implicit_invocation: true

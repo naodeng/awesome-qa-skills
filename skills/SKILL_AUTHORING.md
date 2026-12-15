@@ -44,6 +44,11 @@ metadata:
 - 仅在有具体运行环境要求时添加顶层 `compatibility`；不要为了字段齐全而添加日期或预批准工具权限。`allowed-tools` 是实验性字段，应只在明确需要并确认适用时使用。
 - 不要只写「功能介绍」而缺少 `when` / triggers（触发会偏弱）。
 
+### `agents/openai.yaml`
+
+- `interface.default_prompt` 使用包对应的语言：`skills/en/` 用英文，`skills/zh/` 用简体中文。保留英文 canonical Skill 名称和必要的技术 token。
+- EN/ZH 默认提示保持相同的任务目标、范围和关键约束；本地化时以配对 Skill 的能力说明为准，不要机械替换开头或直接复制英文短描述。
+
 ### 正文结构（推荐）
 
 1. **何时使用**：2–4 条真实触发场景。

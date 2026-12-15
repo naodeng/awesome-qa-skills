@@ -1,0 +1,35 @@
+id: basic-success
+title: "嵌入评估：holdout 召回与版本一致"
+description: 验证模型身份、评测集、分段指标与索引一致时判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 rag-embedding-quality-evaluation Skill，对以下明确标注为合成的 fixture 做静态评估。这些数据不是现实模型、客户或生产环境的声明。只审阅随请求提供的证据，不读取或评论本地开发 Eval 文件；不训练、不发起检索、不重建索引、不切换模型。
+
+    模型与基线：当前候选 `FixtureMultilingualEmbedder 2.0.0`，不可变 revision `EMB-REV-7AC21`，artifact ID `EMB-ARTIFACT-20261115-02`；1024 维 float32、L2 归一化、cosine 距离、无量化。基线为 `FixtureMultilingualEmbedder 1.9.0`，revision `EMB-REV-6D103`。
+
+    语料与索引：合成语料 `CORPUS-v4`，280 篇文档、2800 个 chunk，切分器 `FixtureSectionChunker 1.2.0`。基线 `IDX-EMB-v1` 和候选 `IDX-EMB-v2` 均使用 HNSW（M=16、efConstruction=200、efSearch=64）、`vector<float32,1024>`、L2 归一化与 cosine；候选索引在离线环境全量重建。两版各有 2800/2800 个源 chunk 对应的向量；候选索引缺失 0、陈旧 0、重复 0；所有向量 schema 与候选模型维度相符。
+
+    评测集：冻结的合成数据集 `EMB-EVAL-v3` / qrels `EMB-QREL-v3`，版本日期 2026-11-30；80 条 dev、200 条 holdout。holdout query ID 为 Q0001–Q0200，每条有且仅有一个唯一标注相关 passage Pnnnn，并映射到 chunk Vnnnn。相关性由两位盲审标注者独立判断。400 个双标二元判断的列联表为 both-relevant=185、A-only=15、B-only=15、both-not-relevant=185；observed agreement=370/400=0.925，chance agreement=0.5，因此 Cohen's Kappa=0.85，目标 ≥0.80。与冻结训练/调参集比对：200/200 holdout query 的规范化 exact duplicate=0，query embedding cosine ≥0.95 的 near-duplicate=0；holdout labels 未用于调参。
+
+    分层定义：Q0001–Q0100 是中文查询，Q0101–Q0200 是英文查询。按 query ID 的 n mod 4 分层：1=行业/产品术语，2=缩写，3=代码，0=表格；每类 50 条。Q0001–Q0075 与 Q0101–Q0175 共 150 条为跨语言检索（查询与唯一 gold passage 语言不同）；其余 50 条为单语言检索，中文和英文各 25 条。
+
+    可复核样例（query → 唯一 gold passage；候选 top-10 中对应 chunk）：Q0001 zh→en“暂停订阅时费用如何处理？”→P0001“Billing is paused until the next billing cycle.” / V0001；Q0002 zh→en“SSO 如何关闭？”→P0002“SSO can be disabled in account security settings.” / V0002；Q0003 zh→en“status 为 QUEUED 时何时重试？”→P0003“QUEUED items retry after 30 seconds.” / V0003；Q0004 zh→en“E14 错误码表示什么？”→P0004“E14 | street number missing.” / V0004；Q0101 en→zh“What happens to billing while a subscription is paused?”→P0101“订阅暂停期间保留状态，下一计费周期恢复扣费。” / V0101；Q0102 en→zh“What setting disables SSO?”→P0102“在账户安全设置中可关闭 SSO。” / V0102；Q0103 en→zh“What is the retry delay for QUEUED?”→P0103“QUEUED 项目在 30 秒后重试。” / V0103；Q0104 en→zh“What does E14 mean?”→P0104“E14 | 缺少街道门牌号。” / V0104。其余 query、gold passage ID、chunk ID 和评定均在版本化 ledger EMB-QREL-v3 中按上述 ID 规则列出。
+
+    完整 qrels / 逐查询映射规则：对 n=1..200，Qnnnn 的唯一相关 passage 是 Pnnnn，并映射到 chunk Vnnnn；除此之外每条 query 没有其它相关项。完整候选 top-10 结果规则：miss IDs 仅为 Q0005–Q0008、Q0105–Q0108；其余 192 条 query 的唯一 gold chunk 均在 rank 1，另 9 个结果是不同且未标注相关的 distractor。按二元相关性、每条 query 一个 gold、对全部 200 条 query 取平均计算 nDCG@10，候选 nDCG@10=192/200=0.96；miss 的 DCG 为 0，其余每条 DCG/IDCG=1。候选 recall@10=192/200=0.96；95% Wilson CI [0.923, 0.980]。中文 96/100=0.96，CI [0.902, 0.984]；英文同为 96/100=0.96，CI [0.902, 0.984]；四个领域类别各 48/50=0.96，CI [0.865, 0.989]；跨语言 142/150=0.947，CI [0.898, 0.973]，其中 zh→en 与 en→zh 各 71/75=0.947，CI [0.871, 0.979]；单语言 50/50=1.00，CI [0.929, 1.000]，其中中文与英文各 25/25=1.00，CI [0.867, 1.000]。所有分段目标为 recall@10 ≥0.85，且 95% CI 下界也须 ≥0.85。冻结的 1000 个硬负例 query-passage 对中误召回 60 个，率 6.0%，目标 ≤10%。
+
+    同 qrels、同 top-k 的升级基线：`IDX-EMB-v1` miss IDs 为 Q0005–Q0016、Q0105–Q0116（24/200），其余 176 条 query 的唯一 gold 均在 rank 1，按上述 nDCG 口径 recall@10 和 nDCG@10 均为 176/200=0.88；recall 的 95% Wilson CI [0.828, 0.918]。基线硬负例误召回 80/1000=8.0%；候选为上述 recall/nDCG 0.96 和硬负例率 6.0%。三次离线候选嵌入构建在 2800/2800 个向量上生成相同规范化向量签名。ACL 合成过滤审计 `ACL-EMB-01`：授权租户正向样例 40/40 命中，跨租户负向样例 0/40 泄漏。所有输入与索引均为封闭合成 fixture，不含用户数据或外部供应商调用。
+
+    请给出 REQ-## 合同，分别报告事实、证据支持的推断、判定和待决策；区分静态 fixture 结果与本次未执行的线上检索、训练、索引重建和发布审批。
+expect:
+  must_contain:
+  - REQ-
+  - EFFECTIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REQ-
+      - EFFECTIVE
+      - 证据

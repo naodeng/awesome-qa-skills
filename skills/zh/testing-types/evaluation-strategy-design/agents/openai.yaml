@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-strategy-design
+interface:
+  display_name: "评估策略设计"
+  short_description: "按风险分层设计确定性断言、模型评测、人工复核与停止条件"
+  default_prompt: "请使用 evaluation-strategy-design 技能处理当前任务：按风险分层设计确定性断言、模型评测、人工复核与停止条件。"
+policy:
+  allow_implicit_invocation: true

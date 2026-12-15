@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: data-quality-rule-design
+interface:
+  display_name: "数据质量规则设计"
+  short_description: "设计五维质量规则、阈值、责任人、告警与误报处理"
+  default_prompt: "请使用 data-quality-rule-design 技能处理当前任务：设计五维质量规则、阈值、责任人、告警与误报处理。"
+policy:
+  allow_implicit_invocation: true

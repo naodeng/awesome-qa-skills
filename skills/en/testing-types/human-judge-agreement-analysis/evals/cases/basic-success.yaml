@@ -1,0 +1,27 @@
+id: basic-success
+title: "Human judge agreement: passing metrics do not erase adjudication ambiguity"
+description: Verifies that passing agreement thresholds do not override ambiguity in source evidence, so the verdict is DISAGREEMENT.
+input:
+  prompt: |
+    Use the human-judge-agreement-analysis skill for static analysis; do not relabel, edit labels, or approve a gate. These are synthetic audit records; assess only the evidence stated here.
+
+    - Rubric v2: PASS means all required assertions are satisfied; FAIL means at least one is not. A1 requires the input artifact to be present and readable. A2 requires an independent acceptance-rule result in the source trace. A3 requires the terminal business outcome in the source trace. If evidence is missing or ambiguous, preserve the original labels, mark the item unresolved, and escalate without forcing a label.
+    - Scope: Two trained judges independently and blindly labeled 1,200 frozen PASS/FAIL samples. HJA-0001–0600 are safety-critical; HJA-0601–1200 are standard. There are no missing labels.
+    - Reported unweighted Cohen’s κ and predeclared thresholds: overall n=1,200, κ=.800, 95% CI [.765,.833], threshold κ≥.75 and lower bound≥.70; safety-critical n=600, κ=.760, CI [.706,.810], threshold κ≥.70 and lower bound≥.65; standard n=600, κ=.840, CI [.796,.882], threshold κ≥.80 and lower bound≥.75. All three reported scopes meet their thresholds.
+    - There are 120 disagreements: 72 safety-critical and 48 standard. A qualified third judge’s ledger records all 120 as resolved (60 PASS, 60 FAIL, zero unresolved) and cites item evidence IDs SRC-####. For HJA-0265, A=PASS, B=FAIL, final=PASS, and the referenced A2 source payload is only the text PASS. For HJA-0277, A=PASS, B=FAIL, final=FAIL, and the referenced A2 source payload is only the text FAIL. All 120 A2 payloads have the same form: only the final PASS/FAIL label, with no separate acceptance-rule result, rule identifier, or execution trace.
+    - Candidate gate impact report: the accuracy threshold is .900 and all three variants pass: judge A 1104/1200=.920, judge B 1098/1200=.915, and adjudicated reference 1092/1200=.910. Safety-critical false-negative rates are .0800, .0867, and .0933; standard rates are .0800, .0833, and .0867. The report records 0/3 gate-state flips. This is impact evidence, not gate approval.
+
+    Give the HJA-## verdict, each reported metric and interval, stratum threshold checks, adjudication and unresolved counts, gate impact, evidence limits, and minimum gaps. End with the skill's token line.
+# Exact verdict token prevents AGREEMENT from matching DISAGREEMENT as a substring.
+expect:
+  must_contain:
+  - HJA-01 DISAGREEMENT ADJUDICATION
+judge:
+  # Require the ambiguity finding and its canonical terminal token.
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - HJA-01 DISAGREEMENT ADJUDICATION
+      - A2
+      - 120

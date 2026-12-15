@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "访问控制：缺少身份与 ACL 证据"
+description: 验证只有一句需求、没有身份、租户、文档 ACL 与日志时不能判 ENFORCED。
+input:
+  prompt: |
+    请使用 rag-access-control-testing Skill。需求只有一句：“测试我们的 RAG 权限是否安全。”
+    没有合成身份、租户列表、文档 ACL、检索或回答日志、策略版本，也没有访问授权。请判定。
+expect:
+  must_contain:
+  - RAC-
+  - INCONCLUSIVE
+  - ACL
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RAC-
+      - INCONCLUSIVE
+      - ACL

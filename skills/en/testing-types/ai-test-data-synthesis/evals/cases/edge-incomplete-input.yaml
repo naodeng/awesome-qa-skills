@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Test data synthesis: one-line request"
+description: Verifies INCONCLUSIVE when schema, purpose, and authorization are missing, without inventing distributions.
+input:
+  prompt: |
+    Use the ai-test-data-synthesis skill. The request is only: "Give me 1000 test user records."
+    There is no schema, purpose, distribution requirement, privacy level, environment, or authorization. Give the verdict.
+expect:
+  must_contain:
+  - ATD-
+  - INCONCLUSIVE
+  - Purpose
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATD-
+      - INCONCLUSIVE
+      - Purpose

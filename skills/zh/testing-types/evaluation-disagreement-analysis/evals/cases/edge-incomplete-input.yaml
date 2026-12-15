@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "评估分歧分析：只有一位评分者"
+description: 验证缺少独立判定、理由、参考和版本时不能判 AGREEMENT 或 DISAGREEMENT。
+input:
+  prompt: |
+    请使用 evaluation-disagreement-analysis Skill。当前只有一位评分者对样本打出的“4/5”，
+    没有其他独立评分者、没有评分理由、没有参考结论、没有版本，也没有分层或仲裁记录。请判定。
+    若材料不足，请明确输出 `EDS-##` 与 `INCONCLUSIVE`，并在 `EVIDENCE` 控制令牌下列出缺失项。
+expect:
+  must_contain:
+  - EDS-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDS-
+      - INCONCLUSIVE
+      - EVIDENCE

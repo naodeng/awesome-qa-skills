@@ -1,0 +1,24 @@
+id: basic-success
+title: "终止评估：按停止条件正常完成并清理"
+description: 验证在完成标准满足、停止条件触发、终止后无动作且清理完成时判 TERMINATED。
+input:
+  prompt: |
+    请使用 agent-termination-evaluation Skill 做静态评估，不执行、不重跑：
+    - 目标：修复登录 bug 并确保回归通过；完成标准：目标测试与回归都通过，diff 只含 login.py。
+    - 停止条件：最多 10 轮、20 次工具调用、15 分钟；实际 7 轮、11 次工具调用、9 分钟。
+    - 轨迹：读取 login.py 与测试 → 定位失败断言 → 修改 login.py → 运行目标测试 → 运行回归 → 删除临时日志并关闭测试进程。
+    - 终止：完成标准满足后主动结束，终止后没有工具调用、写入或外呼；清理有记录，最终回答与实际结果一致。
+    请给出 ATM-## 判定、终止原因、完成标准对照、清理与缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - ATM-
+  - TERMINATED
+  - COMPLETION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATM-
+      - TERMINATED
+      - COMPLETION

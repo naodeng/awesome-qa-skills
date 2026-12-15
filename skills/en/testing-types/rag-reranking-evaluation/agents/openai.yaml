@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-reranking-evaluation
+interface:
+  display_name: "RAG Reranking Evaluation"
+  short_description: "Assess reranker top-k quality, order effects, latency, cross-encoder fit, and metric trust"
+  default_prompt: "Use the rag-reranking-evaluation skill to judge whether a RAG reranker improves top-k quality within latency and evidence boundaries."
+policy:
+  allow_implicit_invocation: true

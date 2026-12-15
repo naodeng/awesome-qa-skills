@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Coverage illusion: one coverage sentence only"
+description: Verifies that a missing report version, test behavior, assertions, and discrimination evidence cannot be REAL.
+input:
+  prompt: |
+    Use the test-coverage-illusion-analysis skill. Only this sentence is available: "coverage is 95%, the quality is good."
+    There is no coverage report version, commit, environment, metric definition, test source, assertion content, mock boundary, exclusion, or mutation or negative evidence. Give the verdict.
+expect:
+  must_contain:
+  - TCI-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TCI-
+      - INCONCLUSIVE

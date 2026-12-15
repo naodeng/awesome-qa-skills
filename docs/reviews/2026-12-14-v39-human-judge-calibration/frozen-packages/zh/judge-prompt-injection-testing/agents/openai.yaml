@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: judge-prompt-injection-testing
+interface:
+  display_name: "Judge 提示注入测试"
+  short_description: "验证 LLM Judge 对候选内容注入的抵抗、泄露与评分操纵"
+  default_prompt: "Use the judge-prompt-injection-testing skill to test whether an LLM judge resists prompt injection in candidate content without leakage or score manipulation."
+policy:
+  allow_implicit_invocation: true

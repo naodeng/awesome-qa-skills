@@ -3,7 +3,7 @@ name: ui-test-cypress
 description: Use this skill when you need to design Cypress e2e and component testing plans with commands, fixtures, network stubbing, and CI reporting; triggers include Cypress UI testing, UI automation testing, and ui-test-cypress.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -61,3 +61,13 @@ metadata:
 - 信息不完整时，先给可用版本，再标清缺口。
 
 - 验证生成资产的业务断言、失败传播或隔离时，读取 [evals/fixtures/checkout-app/README.md](evals/fixtures/checkout-app/README.md)，使用本地good/bug/timeout对照；仅在明确运行时执行。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/ui-test-cypress.md](prompts/ui-test-cypress.md)，遵循其中的范围和输出约定。
+- 任务涉及“领域判定示例”时，再读取 [references/domain-decision-example.md](references/domain-decision-example.md)；其他任务无需加载。
+- 任务涉及“Cypress UI 自动化测试框架说明”时，再读取 [references/framework-spec.md](references/framework-spec.md)；其他任务无需加载。
+- 任务涉及“Cypress UI 自动化测试安装与 CI 说明”时，再读取 [references/setup-and-ci.md](references/setup-and-ci.md)；其他任务无需加载。
+- 需要核对示例格式或领域样例时，读取 `examples/sample-context.md`。
+- 只有任务需要且已获授权时才使用包内脚本；先检查脚本及参数，再按当前项目环境执行并如实报告结果。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

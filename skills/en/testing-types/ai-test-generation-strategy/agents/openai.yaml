@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-generation-strategy
+interface:
+  display_name: "AI Test Generation Strategy"
+  short_description: "Plan risk-based AI test generation scope with oracles, diversity, review, and cost"
+  default_prompt: "Use the ai-test-generation-strategy skill to plan risk-based AI test generation scope with oracles, diversity, human review, cost, and stopping conditions."
+policy:
+  allow_implicit_invocation: true

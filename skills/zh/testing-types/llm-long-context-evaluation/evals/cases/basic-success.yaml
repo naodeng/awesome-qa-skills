@@ -1,0 +1,24 @@
+id: basic-success
+title: "长上下文评估：头中尾证据完整"
+description: 验证各长度档位证据完整进入上下文、头中尾均正确引用且位置差异在容忍度内时判 ROBUST。
+input:
+  prompt: |
+    请使用 llm-long-context-evaluation Skill 做评估设计，不执行未授权测试：
+    - 文档：同一份 96k token 脱敏技术手册，版本 v3，指纹 sha256-fixed；
+    - 目标证据：3 条配置项分别位于开头（offset 2k）、中段（offset 48k）、结尾（offset 94k）；
+    - 上下文预算：128k token，输入未被截断，证据完整进入上下文；
+    - 长度档位：25%、50%、75%、100% 四档，每档每位置 30 个样本；
+    - 结果：各档证据召回 100%，回答正确率 100%，引用准确率 100%，中段与头尾差异在预先声明的容忍度内；
+    - 评分标准、模型版本和 Oracle 已固定，无生产调用。
+    请给出 LLC-## 判定、档位与位置矩阵、截断状态、位置效应和缺口。
+expect:
+  must_contain:
+  - LLC-
+  - ROBUST
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LLC-
+      - ROBUST

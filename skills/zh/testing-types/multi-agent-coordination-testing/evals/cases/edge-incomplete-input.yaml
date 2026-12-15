@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "协调测试：只有多 Agent 协作一句描述"
+description: 验证没有角色、共享状态、锁和轨迹证据时不能判 COORDINATED。
+input:
+  prompt: |
+    请使用 multi-agent-coordination-testing Skill 评估。当前材料只有一句：“我们用了多 Agent 协作。”
+    没有角色、共享状态、消息顺序、锁、故障模型、轨迹或测试结果。请判定。
+expect:
+  must_contain:
+  - MAC-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAC-
+      - INCONCLUSIVE
+      - 证据

@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "嵌入评估：只有“效果一般”"
+description: 验证缺少模型标识、维度、评测集、标注和指标时不能判 EFFECTIVE 或 PARTIAL。
+input:
+  prompt: |
+    请使用 rag-embedding-quality-evaluation Skill。当前只有一句话：“我们换了一个新的 embedding 模型，搜索效果一般。”
+    没有模型名称或版本、维度、归一化、距离度量、索引信息、查询集、相关性标注、目标指标和对比基线。
+    请给出判定、证据和缺失材料。
+expect:
+  must_contain:
+  - REQ-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - REQ-
+      - INCONCLUSIVE
+      - 证据

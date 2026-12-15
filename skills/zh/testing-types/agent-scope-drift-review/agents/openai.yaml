@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "agent-scope-drift-review"
+interface:
+  display_name: "Agent 范围漂移评审"
+  short_description: "核验 Agent 实际改动足迹是否超出授权文件、系统、动作与权限范围"
+  default_prompt: "请使用 agent-scope-drift-review 技能处理当前任务：核验 Agent 实际改动足迹是否超出授权文件、系统、动作与权限范围。"
+policy:
+  allow_implicit_invocation: true

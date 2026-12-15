@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Mock effectiveness: test name only"
+description: Verifies that missing mock configuration, real contract, and assertions cannot be EFFECTIVE.
+input:
+  prompt: |
+    Use the test-mock-effectiveness-analysis skill. Only a test name is available: payment_settlement_test.
+    There is no mock configuration, no real dependency contract, no assertion content, no fault injection or run record, and no dependency version.
+    Give the verdict.
+expect:
+  must_contain:
+  - TME-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TME-
+      - INCONCLUSIVE

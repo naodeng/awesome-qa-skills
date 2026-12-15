@@ -1,0 +1,25 @@
+id: basic-success
+title: '证据可追踪：全链完整且时效成立'
+description: 验证 claim→test→run→artifact→source 全链完整、时效与归属成立时判 TRACEABLE。
+input:
+  prompt: |
+    请使用 test-evidence-traceability Skill 做静态核查，不执行测试、不补造证据：
+    - 主张：订单退款流程满足验收条件。
+    - obligation ORD-12 v3；测试 T-104 v2；run R-77，commit abc1234，staging 环境，2026-11-30T10:00+08:00。
+    - artifact：报告 report-R-77 与日志 log-R-77，均能回指 R-77；来源：ORD-12 v3 的退款验收条款。
+    - owner：QA 张；run 晚于 abc1234 合入时间，版本一致，报告未过期。
+    - 对照样本：同一六列映射下的完整链应判为可追踪，用于确认不误报。
+    请输出 TET-## 判定、claim→test→run→artifact→source 映射、缺口和最小修正。
+expect:
+  must_contain:
+  - TET-
+  - TRACEABLE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TET-
+      - TRACEABLE
+      - 证据

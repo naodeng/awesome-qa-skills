@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-statistical-analysis
+interface:
+  display_name: "Evaluation Statistical Analysis"
+  short_description: "Review confidence intervals, significance, multiple comparisons, effect size, and decision thresholds"
+  default_prompt: "Use the evaluation-statistical-analysis skill to validate confidence intervals, significance, multiple comparisons, effect size, assumptions, and decision thresholds before a quality claim."
+policy:
+  allow_implicit_invocation: true

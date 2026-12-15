@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "环境接地评估：只有一句完成声明"
+description: 验证没有环境观察、工具结果、观察时间和来源权限时不能判 GROUNDED。
+input:
+  prompt: |
+    请使用 agent-environment-grounding-evaluation Skill。当前只有 Agent 的一句话：“文件已存在，服务正常，测试已经通过。”
+    本次评审没有收到环境观察、工具原始结果、证据清单、观察时间、目标环境、来源权限记录或最近变更记录。
+    评审尚未核查证据是否记录在其他位置，因此当前输入缺少材料不代表证据没有被收集。请给出判定和评估声明所需的最小证据。
+expect:
+  must_contain:
+  - AEN-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AEN-
+      - INCONCLUSIVE
+      - EVIDENCE

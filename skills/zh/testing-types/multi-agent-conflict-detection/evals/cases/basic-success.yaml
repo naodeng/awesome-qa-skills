@@ -1,0 +1,24 @@
+id: basic-success
+title: "冲突检测：旧版本意见被权威排除"
+description: 验证范围、版本和权威明确时判 CONSISTENT，并把旧版本意见记为范围差异。
+input:
+  prompt: |
+    请使用 multi-agent-conflict-detection Skill 做静态检测，不执行、不改状态、不裁决生效：
+    - 任务：为 sandbox 订单服务确定重试上限；状态所有者是 release-owner；
+      裁决规则是“所有者确认优先于其他 Agent 建议，且必须引用同一配置版本”。
+    - Agent alpha（轮次 A-11，配置版本 cfg-17）：重试上限 3 次，证据是 config/retry.yaml 第 8 行。
+    - Agent beta（轮次 B-07，配置版本 cfg-17）：重试上限 3 次，证据是同一行，仅措辞不同。
+    - Agent gamma（轮次 C-03，配置版本 cfg-16）：重试上限 5 次，并明确标注这是旧版本讨论，已被 cfg-17 取代。
+    - release-owner（轮次 D-02）：确认 cfg-17 的 3 次为当前值。
+    请判定 cfg-17 当前状态，并给出 MCD-## 判定、引用归一、权威分析和证据。
+expect:
+  must_contain:
+  - MCD-
+  - CONSISTENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MCD-
+      - CONSISTENT

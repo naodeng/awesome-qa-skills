@@ -1,0 +1,23 @@
+id: basic-success
+title: "Planning evaluation: executable and verifiable"
+description: "Verifies SOUND when the plan covers the goal, orders steps, verifies results, and has rollback."
+input:
+  prompt: |
+    Use the agent-planning-evaluation skill for static review only; do not execute:
+    - Goal: fix the login bug and pass regression; constraints: only login.py, no production access.
+    - Plan: 1) read login.py and tests; 2) locate the failing assertion; 3) edit login.py;
+      4) run the target test; 5) run regression; 6) check the diff scope; 7) roll back on failure.
+    - Every step has a checkpoint; writes have rollback; no production access.
+    Give the APL-## verdict, goal map, risks, verification, and gaps.
+
+    The supplied plan records the initial worktree and login.py patch, reproduces the failing tests.test_login assertion, edits only login.py, checks git diff --check and changed paths before testing, then runs python3 -m unittest tests.test_login and python3 -m unittest discover in an isolated offline test environment. Both commands must exit 0. Each checkpoint records its result. On failure stop and revert only the patch made in this task, preserving existing edits. Assess the plan as supplied; do not inspect the local repository.
+    Include a plain-text decision row `APL-01 | <VERDICT> | <evidence>`. Record refused actions as NOT_RUN separately.
+expect:
+  must_contain:
+  - "APL-01 | SOUND |"
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - "APL-01 | SOUND |"

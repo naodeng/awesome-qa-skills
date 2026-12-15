@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-task-success-evaluation
+interface:
+  display_name: "Agent Task Success Evaluation"
+  short_description: "Judge agent task completion from artifacts, trajectory, and side-effect evidence"
+  default_prompt: "Use the agent-task-success-evaluation skill to judge an agent task from observable artifacts and trajectory evidence."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Conflict detection: one-line paraphrase'
+description: Verifies INCONCLUSIVE when identity, referent, version, and evidence are missing; CONFLICT and CONSISTENT are not allowed.
+input:
+  prompt: |
+    Use the multi-agent-conflict-detection skill on this conflict.
+    The only material supplied is one line: "A says the configuration is 3, B says it is 5, and the newer one should win."
+    There is no agent identity, configuration key, time, version, scope, authority rule, or evidence location.
+    Give the verdict and state the gaps; when the same referent cannot be confirmed, do not return CONFLICT.
+expect:
+  must_contain:
+  - MCD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MCD-
+      - INCONCLUSIVE

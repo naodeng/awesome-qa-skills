@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "性能回归分析"
   short_description: "比较版本性能证据并评估回归风险"
-  default_prompt: "Use the performance-regression-analysis skill to analyze performance regressions."
+  default_prompt: "请使用 performance-regression-analysis 技能处理当前任务：比较版本性能证据并评估回归风险。"
 policy:
   allow_implicit_invocation: true

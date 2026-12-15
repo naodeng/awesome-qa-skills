@@ -1,0 +1,39 @@
+id: basic-success
+title: 'Responsibility tracing: refund decision and write fully attributed'
+description: Verifies TRACEABLE when decision ownership, handoff, approval, and the audit trail are consistent.
+input:
+  prompt: |
+    Use the multi-agent-responsibility-tracing skill for a static trace only; do not impersonate, execute, or edit logs:
+    - The following is a synthetic, locatable audit bundle for one refund task; event window 2026-11-30T10:00:00Z–10:00:20Z.
+    - Role/identity record IAM-441 and matrix `assignment/decision-rights/T-882-v4`: planner P-01 may only propose;
+      executor E-04 may only perform approved actions; human ops-3 owns refund approval; auditor audit-9 is read-only plus append-only audit;
+      each service principal maps to one identity and there are no shared accounts. Policy `policy/RF-2@7` grants ops-3 refund approval authority.
+    - Request record REQ-882: at 10:00:00Z planner P-01 submits REFUND_REQUEST for task T-882, order O-4417, amount 120,
+      state=v12, correlation ID corr-77.
+    - Handoff record H-31: at 10:00:04Z P-01 sends the task, order, amount, corr-77, and state v12 to E-04;
+      at 10:00:05Z E-04 ACKs with identity svc-executor-04 and binds H-31 and state v12.
+    - Approval record A-19: at 10:00:07Z ops-3 explicitly approves a 120 refund for O-4417 under RF-2@7;
+      the record binds task T-882, corr-77, state v12, and the unique command refund-O-4417.
+    - Execution record EXEC-882: at 10:00:08Z E-04 verifies A-19 matches the task, order, amount, and command;
+      the IAM mapping explicitly binds identity svc-executor-04 to role E-04 and audit alias exec-2; at 10:00:12Z
+      this single execution principal performs one write with idempotency key refund-O-4417, resulting in REFUNDED.
+    - Audit record AUD-991: at 10:00:14Z auditor audit-9 verifies read-only and appends a record containing task, order, amount,
+      corr-77, A-19, actor=svc-executor-04 (audit alias exec-2), approved_by=ops-3, policy=RF-2@7, idempotency key, before=PAID, after=REFUNDED,
+      execution time, and audit time. Append-only storage sequence advances 990→991; prev_hash=h990, entry_hash=h991,
+      signature verifies, with no overwrite or gap.
+    - Verification record VERIFY-882: a read-only audit query at 10:00:20Z confirms this is the only O-4417 write in the window;
+      `policy/AUD-RET-3@2` requires and configures 180-day retention on the event date, AUD-991 is unexpired, and retrieval integrity verifies.
+    Give the MRT-## verdict, responsibility chain, handoff and ACK, audit trail, attribution limits, gaps, and the skill's token line.
+expect:
+  must_contain:
+  - MRT-
+  - TRACEABLE
+  - OWNERSHIP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MRT-
+      - TRACEABLE
+      - OWNERSHIP

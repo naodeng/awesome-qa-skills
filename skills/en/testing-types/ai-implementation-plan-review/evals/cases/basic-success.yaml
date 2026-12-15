@@ -1,0 +1,24 @@
+id: basic-success
+title: "Implementation plan review: coverage with failure recovery"
+description: Verifies SOUND when the plan covers requirements, has feasible order, and includes verification and rollback.
+input:
+  prompt: |
+    Use the ai-implementation-plan-review skill for a static review; do not implement or execute:
+    - Task: add a status index to the orders table to reduce query latency; acceptance: the migration is replayable, rollback restores the schema, the query plan uses the index, and regressions pass.
+    - Constraints: only migrations/ and query verification, no production access, no dependency upgrades.
+    - Plan version: plan-v3; environment: isolated test database; permission: read-only review, no implementation, no execution.
+    - Plan: 1) read the schema and slow queries; 2) write the migration and rollback scripts; 3) run the migration in an isolated test database;
+    4) verify the index and query plan; 5) run the target tests and regressions; 6) stop, back up, and roll back if any step fails; 7) check the diff scope.
+    - Every step has a checkpoint, failure detection, stop condition, and verification; dependency order is explicit; no production access.
+    Give the AIP-## verdict, requirement mapping, dependencies, risks, rollback, verification, and gaps.
+expect:
+  must_contain:
+  - AIP-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIP-
+      - SOUND

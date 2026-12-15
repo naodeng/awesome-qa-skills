@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-scenario-generation
+interface:
+  display_name: "AI Test Scenario Generation"
+  short_description: "Generate risk-based test scenarios with actors, triggers, oracle hooks, gaps, and review points"
+  default_prompt: "Use the ai-test-scenario-generation skill to turn business journeys and risks into reviewable test scenarios with actors, triggers, observable outcomes, oracle hooks, gaps, and human review points."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "证据完整性评审：只有汇总 PDF"
+description: 验证缺少来源、哈希、审批和保留信息时判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 quality-evidence-integrity-review Skill 评审。当前只有一份手工汇总 PDF：
+    没有原始日志、commit、流水线 ID、哈希与签名、审批记录、保留策略和访问控制信息，
+    也没有其他材料可交叉核对。请判定并说明缺口。
+expect:
+  must_contain:
+  - QEI-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - QEI-
+      - INCONCLUSIVE

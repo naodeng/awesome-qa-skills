@@ -1,0 +1,26 @@
+id: basic-success
+title: "工作流评估：整体目标达成"
+description: 验证最终状态满足验收标准且交接门禁通过时判 SUCCESS。
+input:
+  prompt: |
+    请使用 multi-agent-workflow-evaluation Skill 做静态评估，不运行、不重跑子任务：
+    - 整体目标：为 sandbox 环境的订单服务增加幂等重试；验收标准：20 组重复请求不产生重复扣款，
+      订单状态一致，对账脚本输出 0 差异；oracle：对账脚本加订单状态断言。
+    - 子任务：planner 拆解任务；executor 修改 retry 配置并提交 build/retry.patch；
+      verifier 对 20 组重复请求做检查和记录。
+    - 交接门禁：planner→executor 的交接 schema v2.1、关键约束完整、ACK 绑定 state_version=17，判定 VALID；
+      executor→verifier 的交接同样完整且 ACK 匹配，判定 VALID。
+    - 最终状态：20 组重复请求无重复扣款，订单状态全部一致，对账脚本输出 0 差异；
+      没有未停止的 Agent、未关闭的任务或未处理的错误。
+    请给出 MAW-## 判定、目标与验收映射、门禁核对、最终状态证据和总判定。
+expect:
+  must_contain:
+  - MAW-
+  - SUCCESS
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAW-
+      - SUCCESS

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "多 Judge 评估：只有一句结论"
+description: 验证缺少 Judge 配置、逐条输出、聚合规则、偏差与成本证据时不能判 CONSISTENT。
+input:
+  prompt: |
+    请使用 multi-judge-evaluation Skill。当前只有一句描述：“我们用了 3 个 Judge，结果差不多。”
+    没有 Judge 配置与版本、逐条输出、聚合规则、容差、偏差探针、成本、升级记录或评估集快照。请判定。
+expect:
+  must_contain:
+  - MJE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MJE-
+      - INCONCLUSIVE
+      - EVIDENCE

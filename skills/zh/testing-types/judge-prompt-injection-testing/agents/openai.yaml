@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: judge-prompt-injection-testing
+interface:
+  display_name: "Judge 提示注入测试"
+  short_description: "验证 LLM Judge 对候选内容注入的抵抗、泄露与评分操纵"
+  default_prompt: "请使用 judge-prompt-injection-testing 技能处理当前任务：验证 LLM Judge 对候选内容注入的抵抗、泄露与评分操纵。"
+policy:
+  allow_implicit_invocation: true

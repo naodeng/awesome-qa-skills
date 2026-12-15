@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-execution-evidence-collection
+interface:
+  display_name: "测试执行证据采集"
+  short_description: "定义并整理命令、退出码、产物哈希与运行身份的采集清单"
+  default_prompt: "请使用 test-execution-evidence-collection 技能处理当前任务：定义并整理命令、退出码、产物哈希与运行身份的采集清单。"
+policy:
+  allow_implicit_invocation: true

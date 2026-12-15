@@ -1,0 +1,23 @@
+id: basic-success
+title: "质量漂移检测：分层内质量下降达到预注册阈值"
+description: 验证基线、版本和阈值齐全，且同一分层内质量下降达到预注册阈值时判 DRIFTED。
+input:
+  prompt: |
+    请使用 ai-quality-drift-detection Skill 做检测分析，不回滚、不改流量：
+    - 冻结基线 base-2026-10：任务集 qa-frozen-v6、模型 m-3.0、数据索引 idx-31、评测器 judge-5，采样策略与指标定义已冻结；
+    - 当前窗口 2026-11-20 至 2026-11-27：模型 m-3.1、数据索引 idx-33，任务类型/语言/难度分层与基线一致；
+    - 流量结构有变化：长文档任务占比从 20% 升到 35%，已按同一分层权重复核；
+    - 分层内质量：代码解释通过率 -9pp（95% CI [-12, -6]），长文档摘要 -7pp（[-10, -4]），其他分层在噪声内；
+    - 预注册阈值：任一分层下降 ≥5pp 且置信区间上界 < 0 触发告警；评测器与采样策略未变，上游无故障记录。
+    请给出 AQD-## 判定、输入/结果分布、漂移信号、阈值、混杂因素和缺口。
+expect:
+  must_contain:
+  - AQD-
+  - DRIFTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AQD-
+      - DRIFTED

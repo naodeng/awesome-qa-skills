@@ -3,7 +3,7 @@ name: mcp-server-testing
 description: Use this skill when planning or reviewing versioned tests for Model Context Protocol servers, including discovery, tools, transports, authorization, and safe side-effect boundaries; triggers include MCP server testing and MCP 服务端测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

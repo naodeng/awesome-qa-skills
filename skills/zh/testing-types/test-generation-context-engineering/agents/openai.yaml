@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-generation-context-engineering
+interface:
+  display_name: "测试生成上下文工程"
+  short_description: "构建带来源、时效、截断与冲突记录的测试生成上下文包"
+  default_prompt: "请使用 test-generation-context-engineering 技能处理当前任务：构建带来源、时效、截断与冲突记录的测试生成上下文包。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "边缘用例发现：只有一句找用例"
+description: 验证缺少任务分布、现有评测集、历史失败和证据来源时不能判 COVERED。
+input:
+  prompt: |
+    请使用 evaluation-edge-case-discovery Skill。当前材料只有一句：“请帮我找一些边缘用例。”
+    没有任务分布、现有评测集版本、用例清单、历史失败、边界规则或证据来源。请判定。
+expect:
+  must_contain:
+  - EEC-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EEC-
+      - INCONCLUSIVE
+      - EVIDENCE

@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: 'Workflow evaluation: only subtask status'
+description: Verifies INCONCLUSIVE when only an "all subtasks succeeded" claim exists, with no final state or acceptance evidence.
+input:
+  prompt: |
+    Use the multi-agent-workflow-evaluation skill on this multi-agent workflow.
+    The only material supplied is one claim: "All 3 subtasks returned success, so the whole workflow succeeded."
+    There is no overall goal, acceptance criteria, final state, handoff gate, oracle, or run record. Give the verdict and state the gaps.
+expect:
+  must_contain:
+  - MAW-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAW-
+      - INCONCLUSIVE

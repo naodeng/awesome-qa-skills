@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: 'CDC consistency: one-line symptom only'
+description: Verifies that missing offsets, delete events, apply semantics, and oracle cannot be CONSISTENT.
+input:
+  prompt: |
+    Use the cdc-consistency-testing skill to judge this: the CDC sync sometimes misses deletes, and the target table sometimes keeps orders that were deleted.
+    That is the only input: there is no connector version, capture window or offsets, delete event or tombstone, schema version, apply or dedup semantics, lag bound, target state, or oracle.
+    Give the verdict, the evidence still missing, and the minimum follow-up list.
+expect:
+  must_contain:
+  - CDC-
+  - INCONCLUSIVE
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CDC-
+      - INCONCLUSIVE
+      - Evidence

@@ -1,0 +1,99 @@
+id: basic-success
+title: '证据链：修复主张的合成完整证据'
+description: >
+  验证完整且相互绑定的合成证据足以支持 SUPPORTED。
+input:
+  prompt: |
+    请使用 test-evidence-integrity-review Skill 做静态评审。以下材料全部为合成数据，且构成此场景提供的完整证据集。不要访问外部 URL，也不要声称已在真实系统中独立核验这些合成记录。
+
+    待评主张：在 commit 8dd59759b22f8deaeae11853061e4bdcd982d178 中，payment.py 按 PAY-SPEC-14 修复了重复扣减折扣的金额计算错误，目标测试和回归测试均通过。只评审此限定主张；这不是发布批准。
+
+    来源仓库：https://git.example.invalid/qa/payments
+    Ref：refs/heads/main
+    Commit：8dd59759b22f8deaeae11853061e4bdcd982d178
+    Tree：3ac26bc2f76ca763d4d10b5c98dc3df19ad74021
+
+    工件 specs/payment.md，UTF-8，末尾有一个 LF：
+    ```text
+    PAY-SPEC-14 (approved 2026-11-29): For non-negative integer cents and quantity, payable_total_cents = unit_price_cents * quantity - discount_cents. Reject a discount greater than the subtotal.
+    ```
+    对上述精确字节计算的 SHA-256：2bf0cd814f5d69aa10c5c4898c33f9b5e162d685f42fc27db0f31d237dc3e2ea。
+
+    变更工件 payment.patch，UTF-8，末尾有一个 LF：
+    ```diff
+    diff --git a/payment.py b/payment.py
+    index 4b825dc642cb6eb9a060e54bf8d69288fbee4904..c3a4acb2874d0f7d03f71251286a0ab1d09e359f 100644
+    --- a/payment.py
+    +++ b/payment.py
+    @@ -1,7 +1,7 @@
+     def total_due_cents(unit_price_cents, quantity, discount_cents):
+         if unit_price_cents < 0 or quantity < 0 or discount_cents < 0:
+             raise ValueError("values must be non-negative")
+         subtotal = unit_price_cents * quantity
+         if discount_cents > subtotal:
+             raise ValueError("discount exceeds subtotal")
+    -    return subtotal - (discount_cents * 2)
+    +    return subtotal - discount_cents
+    ```
+    对上述精确字节计算的 SHA-256：155a371ec9fb3fd3180c30738e304c043d30bc04a6ab35adec815623940cdbe8。
+
+    测试源码 tests/test_payment.py，UTF-8，末尾有一个 LF：
+    ```python
+    from payment import total_due_cents
+
+
+    def test_discount_applied_once():
+        assert total_due_cents(1299, 2, 500) == 2098
+
+
+    def test_no_discount_regression():
+        assert total_due_cents(1299, 2, 0) == 2598
+    ```
+    对上述精确字节计算的 SHA-256：04be67931d725dee311f6fab51b471521dc25b0dc9af4f19a18db6530c88f4f5。
+
+    测试工件 reports/junit.xml，UTF-8，末尾有一个 LF：
+    ```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <testsuite name="payment-calculation" tests="2" failures="0" errors="0" skipped="0">
+      <testcase classname="tests.test_payment" name="discount_applied_once"/>
+      <testcase classname="tests.test_payment" name="no_discount_regression"/>
+    </testsuite>
+    ```
+    对上述精确字节计算的 SHA-256：9baf271f569e8350b403a1cde9511cc69e2cd8170b2392f2eb8352b8bd06d70e。
+
+    运行记录 run-record.json，规范化 JSON，UTF-8，末尾有一个 LF：
+    ```json
+    {"artifacts":{"payment.patch":"155a371ec9fb3fd3180c30738e304c043d30bc04a6ab35adec815623940cdbe8","reports/junit.xml":"9baf271f569e8350b403a1cde9511cc69e2cd8170b2392f2eb8352b8bd06d70e","specs/payment.md":"2bf0cd814f5d69aa10c5c4898c33f9b5e162d685f42fc27db0f31d237dc3e2ea","tests/test_payment.py":"04be67931d725dee311f6fab51b471521dc25b0dc9af4f19a18db6530c88f4f5"},"attempt":1,"case_results":{"test_discount_applied_once":"passed","test_no_discount_regression":"passed"},"command":"python -m pytest -q tests/test_payment.py","commit":"8dd59759b22f8deaeae11853061e4bdcd982d178","exit_code":0,"finished_at":"2026-12-10T09:00:04Z","job":"payment-regression / pytest","python":"3.12.8","ref":"refs/heads/main","repository":"https://git.example.invalid/qa/payments","run_id":"ci-20261210-payment-42","runner":"ubuntu-24.04","started_at":"2026-12-10T09:00:00Z","tree":"3ac26bc2f76ca763d4d10b5c98dc3df19ad74021","workflow":"payment-regression.yml"}
+    ```
+    对上述 JSON 行及其末尾 LF 计算的 SHA-256：343f46e8a96ebb5bb04b094c508833dac613de35af472c1fb152d634fc240cce。
+
+    来源核验记录 provenance.json，规范化 JSON，UTF-8，末尾有一个 LF：
+    ```json
+    {"artifact":"reports/junit.xml","artifact_sha256":"9baf271f569e8350b403a1cde9511cc69e2cd8170b2392f2eb8352b8bd06d70e","commit":"8dd59759b22f8deaeae11853061e4bdcd982d178","issuer":"https://ci.example.invalid","job":"payment-regression / pytest","key_id":"ci-key-2026-01","record_id":"TPR-01","repository":"https://git.example.invalid/qa/payments","run_id":"ci-20261210-payment-42","run_record_sha256":"343f46e8a96ebb5bb04b094c508833dac613de35af472c1fb152d634fc240cce","signature_verified":true,"tree":"3ac26bc2f76ca763d4d10b5c98dc3df19ad74021","verdict":"PROVEN","verified_at":"2026-12-10T09:05:00Z","verifier":"ci-provenance-verifier 2.3.1"}
+    ```
+    对上述 JSON 行及其末尾 LF 计算的 SHA-256：8ea508f0e146307bed70cc9ef78385da80a88d039126e0cbcd02c64caab58040。
+
+    变更审批 approval.json，规范化 JSON，UTF-8，末尾有一个 LF：
+    ```json
+    {"approved_at":"2026-12-10T09:06:00Z","approver":"qa-owner-17","change_id":"CHG-7","commit":"8dd59759b22f8deaeae11853061e4bdcd982d178","decision":"APPROVED","is_release_approval":false,"role":"QA owner","scope":"payment.py amount calculation under PAY-SPEC-14"}
+    ```
+    对上述 JSON 行及其末尾 LF 计算的 SHA-256：b58178a3708245bc00ea51a1f23b45e401c31ad0a1997472b5141e326fdb277e。
+
+    将列出的 SHA-256 值及提供的合成 TPR-01 核验结果视为场景证据。检查工件摘要、run 身份、commit/tree、测试结果、来源记录和 CHG-7 审批是否一致绑定。说明限制：这些材料只能在提供的合成证据范围内支持该主张，不能证明真实仓库、外部 CI、部署情况、测试有效性或发布批准。
+
+    请输出 TEI-## 证据链合同、判定、缺口和限制。对这个限定主张，证据链完整且一致时应判为 SUPPORTED。
+expect:
+  must_contain:
+    - TEI-
+    - SUPPORTED
+    - TPR-
+    - SHA-256
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - TEI-
+          - SUPPORTED
+          - TPR-
+          - SHA-256

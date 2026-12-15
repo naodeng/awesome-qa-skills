@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Data quality rule design: only one sentence"
+description: Verifies INCONCLUSIVE when field semantics, thresholds, windows, and owners are missing, never SOUND.
+input:
+  prompt: |
+    Use the data-quality-rule-design skill. The only requirement supplied is: "Design data quality rules for the user table."
+    No table structure, field semantics, dimensions, thresholds, measurement window, owner role, false-positive baseline, or volume is supplied. Decide.
+expect:
+  must_contain:
+  - DQR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DQR-
+      - INCONCLUSIVE

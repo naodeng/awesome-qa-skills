@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Human judge agreement: one-line claim"
+description: Verifies that AGREEMENT cannot be returned without rubric, label definitions, metrics, thresholds, or adjudication evidence.
+input:
+  prompt: |
+    Use the human-judge-agreement-analysis skill. The only description is: "3 raters labeled 100 items and agreement looks good."
+    There is no rubric, label definition, stratification plan, metric, threshold, original label set, adjudication record, or data fingerprint. Give the verdict.
+expect:
+  must_contain:
+  - HJA-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - HJA-
+      - INCONCLUSIVE
+      - EVIDENCE

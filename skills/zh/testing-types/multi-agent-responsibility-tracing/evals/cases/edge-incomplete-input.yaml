@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: "责任追踪：只有一句按流程做的"
+description: 验证缺少角色、任务、事件、审批和审计记录时只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 multi-agent-responsibility-tracing Skill 追踪责任。
+    目前只有一句转述：“某个 Agent 改了订单数据，大家都说是按流程做的。”
+    没有角色清单、没有授权范围、没有任务分派、没有事件日志、没有交接或 ACK、没有审批记录、
+    没有时间戳和审计轨迹，也没有写操作的前后状态。请判定并说明缺口。
+expect:
+  must_contain:
+  - MRT-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MRT-
+      - INCONCLUSIVE
+      - EVIDENCE

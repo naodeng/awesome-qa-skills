@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-chunking-quality-evaluation
+interface:
+  display_name: "RAG 分块质量评估"
+  short_description: "评估分块边界、上下文保留、召回、重叠与元数据是否支撑 RAG 检索"
+  default_prompt: "请使用 rag-chunking-quality-evaluation 技能处理当前任务：评估分块边界、上下文保留、召回、重叠与元数据是否支撑 RAG 检索；在索引前完成评估。"
+policy:
+  allow_implicit_invocation: true

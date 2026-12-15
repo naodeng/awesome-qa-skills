@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Cost efficiency: a save-money goal only"
+description: Verifies that missing budget, usage, outcome value, and attribution evidence cannot be EFFICIENT.
+input:
+  prompt: |
+    Use the agent-cost-efficiency-evaluation skill. The only material is the goal: "Optimize the report and save money."
+    There is no budget, actual usage, outcome rubric, cache, retry, failed-task cost, or cost-attribution material. Give the verdict.
+expect:
+  must_contain:
+  - ACE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACE-
+      - INCONCLUSIVE
+      - EVIDENCE

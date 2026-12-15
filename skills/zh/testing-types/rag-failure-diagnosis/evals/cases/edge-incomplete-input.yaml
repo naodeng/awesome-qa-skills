@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "RAG 失败诊断：只有一句回答不对"
+description: 验证缺少查询、轨迹和 gold evidence 时不能判 DIAGNOSED。
+input:
+  prompt: |
+    请使用 rag-failure-diagnosis Skill。当前只有一句“回答不对”，
+    没有失败查询、各层输入输出、索引版本、gold evidence 或任何轨迹。请判定，
+    并明确写出缺失的轨迹证据。
+expect:
+  must_contain:
+  - RFD-
+  - INCONCLUSIVE
+  - 轨迹
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RFD-
+      - INCONCLUSIVE
+      - 轨迹

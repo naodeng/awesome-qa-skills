@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "可测试性分析"
   short_description: "评估需求或设计的可测试性与阻碍"
-  default_prompt: "Use the testability-analysis skill to assess testability."
+  default_prompt: "请使用 testability-analysis 技能处理当前任务：评估需求或设计的可测试性与阻碍。"
 policy:
   allow_implicit_invocation: true

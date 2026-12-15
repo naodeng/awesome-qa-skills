@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "LLM Judge 校准：只有总体准确率"
+description: 验证缺少冻结标注集、独立校准集、混淆矩阵和预先阈值时只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 llm-judge-calibration Skill 评审这个 Judge 是否准入。
+    目前只有一句“总体准确率 92%，可以上线”，没有冻结人工标注集版本、没有标签定义、
+    没有独立校准集与调参记录、没有混淆矩阵、没有分层结果、没有弃权率，
+    也没有预先约定的风险阈值。
+    请判定并说明缺口。
+expect:
+  must_contain:
+  - LJC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LJC-
+      - INCONCLUSIVE

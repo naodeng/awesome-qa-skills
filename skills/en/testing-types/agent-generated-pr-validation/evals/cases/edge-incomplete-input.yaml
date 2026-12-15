@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "PR validation: only a vague fix title"
+description: "Verifies that missing description, diff, issue, and CI evidence yields INCONCLUSIVE instead of VALID."
+input:
+  prompt: |
+    Use the agent-generated-pr-validation skill to validate an agent-generated PR. The only input is the title "fix stuff" and the claim "should be fine".
+    There is no PR description, diff, linked issue, test command, CI run, provenance record, scope, or approval state. Return a verdict.
+expect:
+  must_contain:
+  - APR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - APR-
+      - INCONCLUSIVE

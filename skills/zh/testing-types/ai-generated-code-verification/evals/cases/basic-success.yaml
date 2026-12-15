@@ -1,0 +1,24 @@
+id: basic-success
+title: "AI 生成代码验证：来源、许可、安全、测试与复核齐全"
+description: 验证七维证据齐全时判 VERIFIED。
+input:
+  prompt: |
+    请使用 ai-generated-code-verification Skill 做只读验证，不执行生成代码、不合并：
+    - 生成来源：工具与模型版本、prompt 版本、生成日期和范围均有记录；
+    - 许可：生成代码与依赖许可证均为宽松许可，符合组织许可策略；
+    - 安全：SAST/SCA 无高危发现，未见硬编码密钥或注入风险；
+    - 测试：命令、退出码和原始日志齐全，覆盖正常、边界和错误路径；
+    - 正确性：逐条验收条件映射到行为证据；改动文件在授权范围内；
+    - 人工复核：具名复核人已完成复核并签核，问题已关闭。
+    请给出 AGV-## 判定、证据锚点和缺口。
+expect:
+  must_contain:
+  - AGV-
+  - VERIFIED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AGV-
+      - VERIFIED

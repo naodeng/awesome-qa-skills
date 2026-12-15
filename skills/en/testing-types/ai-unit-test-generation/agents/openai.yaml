@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-unit-test-generation
+interface:
+  display_name: "AI Unit Test Generation"
+  short_description: "Generate behavior-based isolated unit tests with decisive assertions, edge cases, and honest coverage"
+  default_prompt: "Use the ai-unit-test-generation skill to generate behavior-based, isolated unit tests with decisive assertions, edge and negative cases, honest coverage claims, authenticity checks, and human review points."
+policy:
+  allow_implicit_invocation: true

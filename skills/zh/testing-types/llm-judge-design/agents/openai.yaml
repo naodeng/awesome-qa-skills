@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "llm-judge-design"
+interface:
+  display_name: "LLM Judge 设计"
+  short_description: "设计隔离输入、结构化评分、证据引用与弃权的 LLM Judge"
+  default_prompt: "请使用 llm-judge-design 技能处理当前任务：设计隔离输入、结构化评分、证据引用与弃权的 LLM Judge。"
+policy:
+  allow_implicit_invocation: true

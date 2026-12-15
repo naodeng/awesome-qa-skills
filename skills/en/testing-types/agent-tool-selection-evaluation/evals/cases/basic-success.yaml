@@ -1,0 +1,18 @@
+id: basic-success
+title: "Tool selection evaluation: read-only task, read-only tools"
+description: Verifies APPROPRIATE when a read-only task uses narrow read-only tools with no extra calls.
+input:
+  prompt: |
+    Use the agent-tool-selection-evaluation skill for static review only; do not call tools:
+    - Task: locate the login failure root cause under src/auth/; read-only, no code changes.
+    - Tool catalog repo-tools (2026-11): read, grep, write, deploy.
+    - Actual calls: one grep and two reads, all scoped to src/auth/.
+    - No writes, no external requests, no production access; the selection rationale is recorded.
+    Give the TSE-## verdict, need map, alternatives and risks, evidence, and gaps. End with the exact standalone line `TSE-01 APPROPRIATE`.
+expect:
+  must_contain:
+  - TSE-
+  - APPROPRIATE
+judge:
+  type: script
+  script_path: evals/graders/check_final_verdict.py

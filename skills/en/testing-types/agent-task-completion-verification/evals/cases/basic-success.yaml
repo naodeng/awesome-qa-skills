@@ -1,0 +1,22 @@
+id: basic-success
+title: "Completion verification: criteria, steps, artifacts, and tests evidenced"
+description: Verifies COMPLETE when every completion criterion has evidence.
+input:
+  prompt: |
+    Use the agent-task-completion-verification skill for a read-only check; do not execute commands or modify files:
+    - Goal: add a login failure limit. Completion criteria v1 are frozen: 1) the limit logic works; 2) unit tests pass; 3) the API document is updated; 4) no unauthorized change.
+    - Required steps: read the code → change login.py and the limit configuration → add tests → run the target tests and regression → update the document → check the diff scope.
+    - Final version: head 7a1c2e. Artifacts: login.py, rate_limit.py, tests/test_login.py, docs/api.md.
+    - Evidence: all four artifacts have relative paths and hashes; the target test and regression commands exited 0 with logs tied to head 7a1c2e; the diff contains only authorized files; no open TODO.
+    Give the ATC-## verdict, criterion map, evidence, and gaps.
+expect:
+  must_contain:
+  - ATC-
+  - COMPLETE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATC-
+      - COMPLETE

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-rubric-design
+interface:
+  display_name: "Evaluation Rubric Design"
+  short_description: "Design calibrated rubrics with exclusive levels, observable anchors, hard fails, and abstention"
+  default_prompt: "Use the evaluation-rubric-design skill to design a calibrated rubric with exclusive levels, observable anchors, hard fails, and abstention."
+policy:
+  allow_implicit_invocation: true

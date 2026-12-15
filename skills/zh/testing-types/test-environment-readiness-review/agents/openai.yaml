@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-environment-readiness-review
+interface:
+  display_name: "测试环境就绪评审"
+  short_description: "评审测试环境的配置、版本、数据、访问、监控与重置就绪状态"
+  default_prompt: "请使用 test-environment-readiness-review 技能处理当前任务：评审测试环境的配置、版本、数据、访问、监控与重置就绪状态。"
+policy:
+  allow_implicit_invocation: true

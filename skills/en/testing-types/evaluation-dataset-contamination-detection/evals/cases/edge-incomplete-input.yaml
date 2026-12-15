@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'Contamination detection: a one-line clean claim'
+description: Verifies INCONCLUSIVE when no evaluation snapshot, training source, rules, or evidence is supplied.
+input:
+  prompt: |
+    Use the evaluation-dataset-contamination-detection skill. The only material is the paraphrase "our evaluation set should have no contamination, so we can use it for the release comparison".
+    No evaluation snapshot, training source, near-duplicate rules, provenance record, or overlap evidence is supplied. Give the verdict first.
+expect:
+  must_contain:
+  - EDC-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDC-
+      - INCONCLUSIVE
+      - EVIDENCE

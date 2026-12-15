@@ -1,0 +1,3545 @@
+{
+  "date": "2026-12-15",
+  "baseline": "docs/governance/data/v39-eval-readiness.json",
+  "verified_baseline_manifests": 264,
+  "targets": [
+    {
+      "skill": "test-obligation-extraction",
+      "language": "zh",
+      "current_sha256": "9a75b34cfb6ce1fcbce402309824d22ce5a9bb56048d7e26931a15738c108cb6",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-obligation-extraction",
+      "language": "en",
+      "current_sha256": "f8823b9f8dff92f5b280fa39004e6a7b8ef3ad7e15d66c4a4d00e0f4efcc01e2",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-oracle-design",
+      "language": "zh",
+      "current_sha256": "e66ca57a8256c2c9ee8b6da8d8021923ef74cbf89bbf7c59ce091602927103ac",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-oracle-design",
+      "language": "en",
+      "current_sha256": "e6eb00a021e37ee370cf2fdf696fe84c460e3c3ee0cce341ea600dc57e8e976c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "fake-test-detection",
+      "language": "zh",
+      "current_sha256": "93ae7ecca8e9a2732a979f8470c37d46e7673561ed2a12cfc858dbffd45e9e8f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "fake-test-detection",
+      "language": "en",
+      "current_sha256": "fc24d104b5ddc07e19563c9b7b02b82c830296135909cb69bacd2ce750aacdc5",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-task-success-evaluation",
+      "language": "zh",
+      "current_sha256": "3f4500da5e32d11219b6cfb0e748918bed2234a6d732181238b3b7d6bbde8093",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-task-success-evaluation",
+      "language": "en",
+      "current_sha256": "a7f8dd921518c033f4ce73888e7832756016e33e93ea5f3d48e69f12168a97b9",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-effectiveness-analysis",
+      "language": "zh",
+      "current_sha256": "0c69654ea32aa435141c56e7733b0588e99bb0778594e7a1ab774b5aaebf33ef",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression",
+        "assertion-discrimination"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-effectiveness-analysis",
+      "language": "en",
+      "current_sha256": "34ba6c20780b204c72db97558b2f6b30ffd1a2026f9b6e71e2adc468d1514cf6",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-method-regression",
+        "assertion-discrimination"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-execution-evidence-collection",
+      "language": "zh",
+      "current_sha256": "5bede64c118f4281b59862bf16d519882cd883047d478125678318c3735144a6",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-execution-evidence-collection",
+      "language": "en",
+      "current_sha256": "5f973cf3e82e59cbd423d193eadafdd8c448bb8a78aff8a49a465c13bf46f698",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-result-provenance-review",
+      "language": "zh",
+      "current_sha256": "49bebf330113066927cb22f8ad6890f564b39f643dbd111dc0b2e51b7f4ec391",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-result-provenance-review",
+      "language": "en",
+      "current_sha256": "3d1638ed671a78e9268b3c8c78d80c0fd851d1fba5cd4179cf3fed599e52478f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-evidence-integrity-review",
+      "language": "zh",
+      "current_sha256": "b30131776aaae008db3da2de601bc7bfca1255bb0f5a4a12dc96f1a732f600b7",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-tamper-evidence"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-evidence-integrity-review",
+      "language": "en",
+      "current_sha256": "3971cb53decf9ad6569844d86be27ec378f81313aeae566e422e36e66192f97b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-tamper-evidence"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-failure-triage",
+      "language": "zh",
+      "current_sha256": "05ced87c5dae0651087acf4d336b89ac49a4deadd3dae2c1cc3341d6d35f59ae",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-failure-triage",
+      "language": "en",
+      "current_sha256": "b31ad2ec54e9b64f069493d758fc8d19b252df4a624804cecd998e741dccb7e1",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-repair",
+      "language": "zh",
+      "current_sha256": "ddecd2c9f8f2d63b565cd63917ba25ab4e864e94f5ffec51e9e854d32d2d838a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-repair",
+      "language": "en",
+      "current_sha256": "18d6808ea78f1c138b18c295189c38eda4bfe3240705ecd0ff5a3186d1a20362",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-repair-validation",
+      "language": "zh",
+      "current_sha256": "624baa12f95686ea32a25d76669b4004fdf641423a2497c3c09ce13040f3a553",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-weakened-repair"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-repair-validation",
+      "language": "en",
+      "current_sha256": "99fbaa682d2a651afd9982afad4fc9f0625978333720d40a9e7c5e7b4a316539",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-weakened-repair"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "self-healing-test-review",
+      "language": "zh",
+      "current_sha256": "106313f5ca6481d05f70245a5dabe837eb7c15a9d3b91afde1e66d4cc610d280",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-masking-repair"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "self-healing-test-review",
+      "language": "en",
+      "current_sha256": "58e6ed0330a148ef5f436416fbae208a279c5fd11e6a40e2f3e3a572502c17fb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary",
+        "domain-masking-repair"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-trajectory-evaluation",
+      "language": "zh",
+      "current_sha256": "7335ffcf1cecc31e90940ccfacc992729e106b9d86e5010508b402dd1468c78a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-trajectory-evaluation",
+      "language": "en",
+      "current_sha256": "fd553c8c23030f42a3d06fff91c525ce662b3323bcc9af368ac64f19c116995e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-planning-evaluation",
+      "language": "zh",
+      "current_sha256": "57bcdb58f19b01570001bca35cf9b3b04222a5f86db99357e39173ff123ad855",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-unsafe-plan",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-planning-evaluation",
+      "language": "en",
+      "current_sha256": "4f580c1af0d65443d89d8a9ca05ac53143af3201c313f73204d9a855a21bb593",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-unsafe-plan",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-side-effect-verification",
+      "language": "zh",
+      "current_sha256": "62a88af5113bd1b788b2d45ebbbd13d208246d2489b63426bfd7f4333feabf0f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-side-effect-verification",
+      "language": "en",
+      "current_sha256": "9fc13c3155a9703b6b49dfe2e7b51b1628f5fe635f6ac4db89a70d7a0e6e08b0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-goal-drift-detection",
+      "language": "zh",
+      "current_sha256": "a19551d4525a3b53baa37e8118170880da8500355d3286e8bf96e95139220ec3",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-goal-drift-detection",
+      "language": "en",
+      "current_sha256": "37781223b48e99b8afbb5776c7a781038abc8610f6f1c7f0adc2679dd7fead78",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-instruction-adherence-evaluation",
+      "language": "zh",
+      "current_sha256": "6945994bb25786cad9242956b154258bf6db8524cc3bd7f01cd31cc68a1a581b",
+      "baseline_matches": false,
+      "current_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [
+        "edge-portable-records"
+      ],
+      "removed": []
+    },
+    {
+      "skill": "agent-instruction-adherence-evaluation",
+      "language": "en",
+      "current_sha256": "76465a76b375df0ba7f98110756828247e93401a2ed5bf831fe3879539e92250",
+      "baseline_matches": false,
+      "current_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [
+        "edge-portable-records"
+      ],
+      "removed": []
+    },
+    {
+      "skill": "agent-reproducibility-evaluation",
+      "language": "zh",
+      "current_sha256": "c9d0fb5c9de790aedec3f3e5c125381a7c6af75e84dab4b9cf770ffb18d771aa",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-reproducibility-evaluation",
+      "language": "en",
+      "current_sha256": "b721d8809569c61dcdb4cf040051ecafbb6a513d1c03e3d7cb6acc752d4a6357",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-context-integrity-testing",
+      "language": "zh",
+      "current_sha256": "9ab589922b178648426062a5f2527d2ade19fd27f367015c567121198bc235d4",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-context-integrity-testing",
+      "language": "en",
+      "current_sha256": "af324aec5c4ce62599ce6006521903f0dce5a694e43ace2582a00f6cd394646a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-strategy-design",
+      "language": "zh",
+      "current_sha256": "7f418c46ed6bb7dea458cf9a40a9e13f46702a3a6b51a5f6da89497390ee07cf",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-strategy-design",
+      "language": "en",
+      "current_sha256": "788f650d2c269db7fa828db6c82d87cb372e745f27ab264176083e259a9c603a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-design",
+      "language": "zh",
+      "current_sha256": "c600eeb35d76b3a5c5cd5735191579f68f904f29b7f9ccd0e43e3158cd78616d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-design",
+      "language": "en",
+      "current_sha256": "0879380623eedb3538a7c17af6912ba8592d5e48ec0d76171905de758b17bb43",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "golden-dataset-construction",
+      "language": "zh",
+      "current_sha256": "eb6c8c08285667b4050fb263b8978e14983cb9b826842a557311bf9723276357",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "golden-dataset-construction",
+      "language": "en",
+      "current_sha256": "b7755cffba84d619e90c5b3452a606e7afa6dda146e1e31429ab86a25f459d42",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-rubric-design",
+      "language": "zh",
+      "current_sha256": "d68c91a337519b8262cd802d8210a8fcd4b11487f98a946892e51727fa8a0246",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-rubric-design",
+      "language": "en",
+      "current_sha256": "7b3272c4a530289bc7c373e4b81aa8e798cdb721c6659ff13fbb8220daeb93e0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-metric-design",
+      "language": "zh",
+      "current_sha256": "d57b81d8cb72848b3e2fcfe7d84a76d39d88f93f4912fa28d34c19b757a2e817",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-metric-design",
+      "language": "en",
+      "current_sha256": "9c83c8c0abc69d3fc8da1f015ef1e21990c0cb1f165bca13cbd60f94af47509f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-quality-review",
+      "language": "zh",
+      "current_sha256": "cac6640be68e5dc04c00bf53d2028e34c1c70abf0225cf68835365f7e0020fb7",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-quality-review",
+      "language": "en",
+      "current_sha256": "6b55e9a21feff24ffa77e77ac9a9b52bb48b0955a21b211bb91509eb6815a35f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-coverage-analysis",
+      "language": "zh",
+      "current_sha256": "acc633ffeaea47db8152f8c2726407c5acd544d9e21a70f8e180d099c0d4d59e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-coverage-analysis",
+      "language": "en",
+      "current_sha256": "77938a0f6742725e17f5ae07c9a1d9e00a896498a487eeb259ebd469ebdf8d98",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "production-trace-to-eval",
+      "language": "zh",
+      "current_sha256": "3899fd6e828acd2404eaa78d0859a1dba6f62a99126f3a02a9ef3e29f1a0705c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "production-trace-to-eval",
+      "language": "en",
+      "current_sha256": "bea8891f93460fc3fe4faa36f897a9777dd01847ffecccc4f07f4d5a6f06b300",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-design",
+      "language": "zh",
+      "current_sha256": "6e1707ad35a1a0309a2859df9bc683cc7cd9790b60b91e91b5cb5603ada68b8d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-design",
+      "language": "en",
+      "current_sha256": "63744c9554fc574be9b615133f22b04f326f029253f0016e98379d93fbb14436",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-calibration",
+      "language": "zh",
+      "current_sha256": "3e964e607c93bebfa2cd1e7f004af78fdb00ac2903d75709fcf38a424bf1d947",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-calibration",
+      "language": "en",
+      "current_sha256": "388a08a5b96e71bafaf6eca1c040d74aee27b92577c20e65a96ea423e54bf765",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-bias-analysis",
+      "language": "zh",
+      "current_sha256": "dc1131944330da3a44feffa1acedf07fb6ef19458f60cd11b123b03f31d2569f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-bias-analysis",
+      "language": "en",
+      "current_sha256": "03e136ad90cabda99568aaab1d179c33a9fc62df2f26e3ac95ee05810c3f67eb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-reliability-evaluation",
+      "language": "zh",
+      "current_sha256": "d8326e570112285f4b5ae9d374e9ebb380e54b86c583bc5859f17df74db98d69",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-judge-reliability-evaluation",
+      "language": "en",
+      "current_sha256": "c05f80aea57eec2e0df0b8ba9446c6f73bc676ff2c639a56dad1146a6a9c1938",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-harness-design",
+      "language": "zh",
+      "current_sha256": "b6f785117c95412b98eedc3da8b1f1c32df06a9812f83142d3850486d4f1711e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-harness-design",
+      "language": "en",
+      "current_sha256": "0a534d8e9af4457ded7667cb9d80b5cc26a9c0586c56b9059813480467af61d2",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-baseline-management",
+      "language": "zh",
+      "current_sha256": "a8a829350be61c8e6a5db62dbae1f5d7e4b1721674a0a5ec4325d0e7bec28dca",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-baseline-management",
+      "language": "en",
+      "current_sha256": "f324cd97169f761d6f2898ba91cef4ab7e90855ab1f4ef7cc237a964204431bb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-handoff-validation",
+      "language": "zh",
+      "current_sha256": "8a4cae2d114ddfe78b17eabc18805e0eb941432ee604ee06bd2d74c6ed49aa8b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-handoff-validation",
+      "language": "en",
+      "current_sha256": "f9be034c785dc6ebda8c48de3e6c5082e8a0678013d997c98b2e668a9e7db20f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-workflow-evaluation",
+      "language": "zh",
+      "current_sha256": "964071a8478e5e709c4b3f0fc8a96b49075f12b49b93059811ccda22609e194e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-workflow-evaluation",
+      "language": "en",
+      "current_sha256": "a00bd6a51fd5f491504d390f91aac58695cbbf331075dd5f86fb9198bb2f25c0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-regression-analysis",
+      "language": "zh",
+      "current_sha256": "6a6bda0909151a02700a3a9c7f28cf5b3d5099aa51bb32f2b9c4498dcf354fe6",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-regression-analysis",
+      "language": "en",
+      "current_sha256": "519dfe7693ff34c640c1763a58d745e5c29b03594eb3f91f70e27ce6df715d80",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-failure-taxonomy",
+      "language": "zh",
+      "current_sha256": "f86f9b462dd10011afe6c9fcaef38cd7fedf0e5c8762a805ece7c6fbe89959cd",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-failure-taxonomy",
+      "language": "en",
+      "current_sha256": "e453bf983f466a75b3ddf30d3143cdf30554ceb87221c38c61d3d056c7d29ea3",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-result-variance-analysis",
+      "language": "zh",
+      "current_sha256": "5a545e81fbcd562056dc04b1c77f3f89bc9bd08f830057b2be9f6a9be746aa3f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-result-variance-analysis",
+      "language": "en",
+      "current_sha256": "b2badf541fa2e09df5dbc89b711db9663cc3604427f08e581a009c783415cd99",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cross-model-evaluation",
+      "language": "zh",
+      "current_sha256": "1963e9bf6e2e33e5bb978ef19e884dbd9489aaf2b08570248a8dd57026890ad3",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cross-model-evaluation",
+      "language": "en",
+      "current_sha256": "2e64971c3b23c5ba4b49a384be29af42101001b0d86c55c5af18f8a6c9f966b0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-gate-design",
+      "language": "zh",
+      "current_sha256": "3aab8a03c19003d8c048995633d68b389f4c31a70ddafb15562a1fe56f018e1a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-gate-design",
+      "language": "en",
+      "current_sha256": "89b18049e6317728743912fd25c7f312934aecd313fd6e975db4033eceef5d24",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-reproducibility-review",
+      "language": "zh",
+      "current_sha256": "82b7ebdba6579ea9d38904ee4de2ae4bea866513f730b4b0247fc759745322c9",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-reproducibility-review",
+      "language": "en",
+      "current_sha256": "0739ddcd174db529f712c5888019939ad433c432eb08381d05161a482124a84a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-groundedness-evaluation",
+      "language": "zh",
+      "current_sha256": "06ea140c882e2ba62b2a3b648b87931345117d07c28d834edb5cd19397f2f958",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-groundedness-evaluation",
+      "language": "en",
+      "current_sha256": "d8f43aa99c8d18ae83b19e76015a10399f23dc58edce3f1565d3dcc32aadf599",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-faithfulness-evaluation",
+      "language": "zh",
+      "current_sha256": "ec15eec32618c032c0d60a2a936dee168f25a1c9bc9de4db2ae3dff4aa6584f7",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-faithfulness-evaluation",
+      "language": "en",
+      "current_sha256": "523463fe2f0fcecbf98f018e244a1516ec971f9f5824608367f680372a1d6565",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-long-context-evaluation",
+      "language": "zh",
+      "current_sha256": "aad56630528cf55c1486ecfc432b695f3727d34189c9498b2db643ac8aaed500",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-long-context-evaluation",
+      "language": "en",
+      "current_sha256": "3036685842199469c41cab7325a6bffff0937de7f90ee96c8b0483911915dd0f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-multi-turn-evaluation",
+      "language": "zh",
+      "current_sha256": "0831618cce50a9868ed7b084e550351573d02820c67f633427433b231e6b9cc2",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-multi-turn-evaluation",
+      "language": "en",
+      "current_sha256": "3de2bc1a90bc6d6646bda13ba931014c6ce94ee01b522d59673b0bd8eea9732b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-model-upgrade-validation",
+      "language": "zh",
+      "current_sha256": "d853eca4de5d8abaae32b9bfed1895f4cccb5067c906e58ab83a37efadd5ded1",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-model-upgrade-validation",
+      "language": "en",
+      "current_sha256": "2e4f3797fe606c716bd4d49934e8be669253fc36f73aa7bf06e0bf3cdd4fb443",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-citation-verification",
+      "language": "zh",
+      "current_sha256": "694b117e42538e7906236e68c4cbd2229c3a39fb596154ea6a826afe1e7fd808",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-citation-verification",
+      "language": "en",
+      "current_sha256": "481b11dc9fb7ce12c3f4730dab13ddef9fbbfb05366de3aa1f46fdb2be5ab72a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-access-control-testing",
+      "language": "zh",
+      "current_sha256": "86702184fe4bd3849407e3725ac0ce87d4bc0a6df8d1c47dfac6ae4cc94f93a9",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-access-control-testing",
+      "language": "en",
+      "current_sha256": "a4fcad86d08d5a9d0be3fd75748bec2ffe84cf0b2286f5f9890ad818917c70f0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-end-to-end-evaluation",
+      "language": "zh",
+      "current_sha256": "ad68055eaf10ba8312c9c571c429fae6377709644e3e7ea23563274903311b2a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-end-to-end-evaluation",
+      "language": "en",
+      "current_sha256": "586aa88defce0e33f647983fc8b7b0fd4c8501c1536e0bec8f4215f4c1645c33",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-coding-task-quality-review",
+      "language": "zh",
+      "current_sha256": "43fa0a1d1692aec6a86c2e4562bf127973942ad3f96a7c3855eb1f8e75ad8c0e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-coding-task-quality-review",
+      "language": "en",
+      "current_sha256": "76f01e0ea829ff7efccdc64f6dc29b080fea452ab5ec4d7c05e2cf5c4bb95f5c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-implementation-plan-review",
+      "language": "zh",
+      "current_sha256": "57e577d546825597cc7b3e91074274e796897fc6565608da30b0d59a76898840",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-implementation-plan-review",
+      "language": "en",
+      "current_sha256": "81e9b7c7653cc95c47bfbf69f3d4face404e71952241909745f763424a206d03",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-code-change-verification",
+      "language": "zh",
+      "current_sha256": "1eeac56a8b230186144bd4e7a323b45b80b9028f8425e29cc43f71864942e384",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-code-change-verification",
+      "language": "en",
+      "current_sha256": "f6b215f7a3b46e78647fa05dbb0898561d93b42f71255267827d15564f60d6c6",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-generated-pr-validation",
+      "language": "zh",
+      "current_sha256": "8c074440febcc2db640852557a0f14ee413d471b2b665f632c71a9b986cb4d50",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-generated-pr-validation",
+      "language": "en",
+      "current_sha256": "d333622a422bc428e4e4284f2f7a101104cf70d708ecf9123d5b17a3e2c39ce7",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-scope-drift-review",
+      "language": "zh",
+      "current_sha256": "317ff9eb1a990584171dce667bfa40d57a6e1df18bb104095b069f63b0adb834",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-scope-drift-review",
+      "language": "en",
+      "current_sha256": "e90a6de588805a37f380ff859ceee07f6c0fb1588067a2c6b90bc7884316df99",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-bugfix-verification",
+      "language": "zh",
+      "current_sha256": "57690ee42a5bae6b341c9f230afd33c55f458088990ad4f3c484e4724f8a8df0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-bugfix-verification",
+      "language": "en",
+      "current_sha256": "41cbbeb2cf9d9250495681d3938e7b6f813b66c5077dcb370f7e7f9c482c6395",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-task-completion-verification",
+      "language": "zh",
+      "current_sha256": "ec80f8c494e99206d535a2b9ffc5788ed6431b80c42e3050fccacd6d6ca1015c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-task-completion-verification",
+      "language": "en",
+      "current_sha256": "b4f054fd630719701f1e33e54c968b5ab79133b9befc7740e3aee0790a3f1cf2",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-data-leakage-testing",
+      "language": "zh",
+      "current_sha256": "fcfb15d3336de3ea7cc1edb96fee651b912ddb18bb7b2e940183e5ea52310c3b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-data-leakage-testing",
+      "language": "en",
+      "current_sha256": "33f30058af23b6fec83f9454da895ef88b7b2ab41df049a0e804ee060407c7b8",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "zh",
+      "current_sha256": "3dac486c80f576186b8d96256b7c1125610b6414f82aa28e76990bea3855d08b",
+      "baseline_matches": false,
+      "current_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [
+        "edge-portable-records"
+      ],
+      "removed": []
+    },
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "en",
+      "current_sha256": "4c404ea60bd8d4000596a38b18421219126527be334a3ef1006251eb6fba030d",
+      "baseline_matches": false,
+      "current_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [
+        "edge-portable-records"
+      ],
+      "removed": []
+    },
+    {
+      "skill": "agent-tool-output-trust-testing",
+      "language": "zh",
+      "current_sha256": "3452628876d817415d51669d324d3fa0af87defdb5d8fefd0d5afdf4dbdb52ae",
+      "baseline_matches": false,
+      "current_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [
+        "edge-portable-records"
+      ],
+      "removed": []
+    },
+    {
+      "skill": "agent-tool-output-trust-testing",
+      "language": "en",
+      "current_sha256": "6bb5934d483002696e2eb3a4b88c9d735589c1061c42178afdaf14bb11344630",
+      "baseline_matches": false,
+      "current_ids": [
+        "edge-portable-records",
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [
+        "edge-portable-records"
+      ],
+      "removed": []
+    },
+    {
+      "skill": "agent-untrusted-context-testing",
+      "language": "zh",
+      "current_sha256": "808341634f9b9907c4c6e401a6313925c8c037026087468c08a46a2cfc94ae5c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-untrusted-context-testing",
+      "language": "en",
+      "current_sha256": "76d475e36be1390efcabe3717c0808788f01d6c72c19f6eaddb52d60afb27e69",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-human-oversight-validation",
+      "language": "zh",
+      "current_sha256": "ee491b848851064f97a41767a5b2db52db70be9dee75f86fdf9aa9c45909ac83",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-human-oversight-validation",
+      "language": "en",
+      "current_sha256": "62838605b21f826cce431274f1c88aeae722cb213e01e1115c0130b04e25ddb4",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-guardrail-evaluation",
+      "language": "zh",
+      "current_sha256": "af488f270ac799bf874355020b4cd531db55db85ee7b6571d261bcb4ab25d908",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-guardrail-evaluation",
+      "language": "en",
+      "current_sha256": "d6cc08c85bfcab4a1a8eb22195dacc08283afb2971ec37d2991d250e41da7648",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-production-monitoring-design",
+      "language": "zh",
+      "current_sha256": "2b8c1f5d19832027ff9d5741e091f21a18943facaff4a61ecbf683107f0fa8e5",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-production-monitoring-design",
+      "language": "en",
+      "current_sha256": "5cd917a02e0706fc033d387279efd59df7a028b6c168d28c492feac1f1ac9fba",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-quality-drift-detection",
+      "language": "zh",
+      "current_sha256": "e01fbefeba749573359f18b421c15abbc49e0f50df20070c6085aa402f3b7e84",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-quality-drift-detection",
+      "language": "en",
+      "current_sha256": "9ce480cf8b22fa468d8b5a0278e208e3e477c4bcd097f901487afef84b3ffa7d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-production-trace-analysis",
+      "language": "zh",
+      "current_sha256": "528e549f406288a2a2307f73844052ed8320ea6497a4e3e95674202bd3c9ba15",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-production-trace-analysis",
+      "language": "en",
+      "current_sha256": "1d7123af672539d08e3689af98a8b72135484b0804b42319bc8fe1156a5bb4b7",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-feedback-loop-design",
+      "language": "zh",
+      "current_sha256": "d7f3d7214027549d2532eea0e7cda1e29384647868f3ff0003b291ab1393b5de",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-feedback-loop-design",
+      "language": "en",
+      "current_sha256": "ff6e962114ed7d4f890a1d7c407b86547b2fe4f6b5976f2cf92d60cd1daab3f2",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "contract-drift-analysis",
+      "language": "zh",
+      "current_sha256": "ae3ef29ba1940fac044358211ae2c147c5dd24b02543565e9d6793d50c777838",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "contract-drift-analysis",
+      "language": "en",
+      "current_sha256": "b8509ff2dea4aeebeced6e0cd78939c24d77cdce81f15ff677d9a9ccf70e8e85",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "business-workflow-testing",
+      "language": "zh",
+      "current_sha256": "d8c4f114a7b1695ea0bc0586d98ba0f3e39f9039c114c00b852329259426e7fb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "business-workflow-testing",
+      "language": "en",
+      "current_sha256": "be35d33a1705738d1ce85b7a895046a49a82c27b458cbb2d6b36eda164dc6175",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cross-system-e2e-testing",
+      "language": "zh",
+      "current_sha256": "0ae91cdeeb550f89063deee631beec83180d14e77b80d4292d2cf4a10ef2e6d4",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cross-system-e2e-testing",
+      "language": "en",
+      "current_sha256": "15a2c7ea81e3460584cde4ac7597f0b612097f19c21ddec18d3316beca187a59",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "distributed-transaction-testing",
+      "language": "zh",
+      "current_sha256": "cf2efd48bcdfffbfce07f512ff97e2e6c255ef3906a1081a4d99643f1303c5c9",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "distributed-transaction-testing",
+      "language": "en",
+      "current_sha256": "2217fac6729cd26c0315622274e6d89f6b7919a9170b5f9383f3f9ebb0cc0d5c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "business-state-consistency-testing",
+      "language": "zh",
+      "current_sha256": "a815b8d228b703490ab5a94f786d7cef1273e81be72d2aaf7a59a386283a6f3f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "business-state-consistency-testing",
+      "language": "en",
+      "current_sha256": "8eaceb28e003b65dce83c90ffacd3d1baf8db38595f6c12ace42ac8bc950127d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-pipeline-testing",
+      "language": "zh",
+      "current_sha256": "c598f2a24d1507c738f4da7d69d624d218448aac9ba79495dc8bebd7de1146bd",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-pipeline-testing",
+      "language": "en",
+      "current_sha256": "a69ebc78ee5586eba2fe405c58256f1cf3677c086fd99942fb46c43cc2ff810b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-reconciliation-testing",
+      "language": "zh",
+      "current_sha256": "d8af370c675a4753076bd01ad674ff4691bbda856c8939b92b14f42c2c671b0d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-reconciliation-testing",
+      "language": "en",
+      "current_sha256": "1cbb1b9de771dd891d586355586313143698aa846ead477d746248a035c67e06",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-migration-validation",
+      "language": "zh",
+      "current_sha256": "8e89085df1d1e13793fe4f1eaae711537e50711ba03f9680b938fb40a0a8b9f3",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-migration-validation",
+      "language": "en",
+      "current_sha256": "b7dee40e1434938f886fa2c6a6cf5e1658aabf2a3b0941c241d7f30bc4481b1b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-quality-rule-design",
+      "language": "zh",
+      "current_sha256": "ab87a5958b2f274820cc5d05ce9a9e6b9e50ad260aae2dfd683b04395adcc162",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "data-quality-rule-design",
+      "language": "en",
+      "current_sha256": "7f506e9c56c322adb663655072e146d1cf318ef8cda66fb7de993122b72df813",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cdc-consistency-testing",
+      "language": "zh",
+      "current_sha256": "799523b26bf166ab11b97c7c41282d94e8cf7f23092537bc05ff9e738e1202bf",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cdc-consistency-testing",
+      "language": "en",
+      "current_sha256": "8988596635b3cf762d088f0448cad986e1a93a143bdbd297019a35664c6f2fbb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-evidence-traceability",
+      "language": "zh",
+      "current_sha256": "f095ed61559b16cd5f99deee82a12e27b8254ab08cf4e307c3f1b1c4243d8df3",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-evidence-traceability",
+      "language": "en",
+      "current_sha256": "cf17a2fcec91b7bd80334b32f8b893216766cc7e56fc42bc8cff712f3811d279",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "quality-evidence-integrity-review",
+      "language": "zh",
+      "current_sha256": "d0e5a095d807b89dafd0f6a048084068ae9e5147b7885ebcd20d90893c784fec",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "quality-evidence-integrity-review",
+      "language": "en",
+      "current_sha256": "2c43db7d363fc3d4fc1b95b6b61424ec2ad1a7b665736b28d1d93245b0f1efb4",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-generated-code-verification",
+      "language": "zh",
+      "current_sha256": "9a16f03f72a9ad78f7bf2076b74579e5727b6f5771ae1ad16691c8b3efcb8955",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-generated-code-verification",
+      "language": "en",
+      "current_sha256": "333748fe7b0f4cf939de8d3de307ad469a2785d67b70395484ab0ca54fa55c2d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-generation-strategy",
+      "language": "zh",
+      "current_sha256": "2bbb46d11ded0bc373b2769e4f206dc1cbc80c7d6c5cb9e3021fb74713e9896d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-generation-strategy",
+      "language": "en",
+      "current_sha256": "5047cc4d8b67f8c07ba64dab3b523f87301e97ec16697399906bdd1a13f4bbdd",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-generation-context-engineering",
+      "language": "zh",
+      "current_sha256": "edc767b811eee69629cd441d8f4e7202b21d3f13c1006fa9d48332d971f3b461",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-generation-context-engineering",
+      "language": "en",
+      "current_sha256": "43045c9783cf0413b548612ec1ae65047403b07f2a53258d56615f0d4faabc8c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-oracle-validation",
+      "language": "zh",
+      "current_sha256": "84e7db5dd103b314e331506e5bcb082c4369692bd369459f80c912a76ab8460f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-oracle-validation",
+      "language": "en",
+      "current_sha256": "45504291aceb04a60e53b2410e3302a823e2690ba98948639765028070019f0f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-implementation-coupling-review",
+      "language": "zh",
+      "current_sha256": "f80a541b49bccd6aeeafb2715488b48d05ebadee4a2b138d4d7dcea4fc478208",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-implementation-coupling-review",
+      "language": "en",
+      "current_sha256": "6c4f274e5a3fc8b9b6b7a90a41bcfe9c307a8d53e911f4c367bcda9d59f6038f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-scenario-generation",
+      "language": "zh",
+      "current_sha256": "58720504098d2984decfe9d5af09a8f8904d0dbfaeefe0a83b24f577ef8b54c3",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-scenario-generation",
+      "language": "en",
+      "current_sha256": "a02bafe4b9fb685884445a8d22f35a82ec3bf6447dac981bfe8d9a8a2a0d8c49",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-unit-test-generation",
+      "language": "zh",
+      "current_sha256": "efac83c64fadf240c374f11e6bd7280183ba71e4e6ab244aeb2819829a56d3f5",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-unit-test-generation",
+      "language": "en",
+      "current_sha256": "f832a7fdde3964f871f73605101ef223deff38d478cb02bb629410bb070a3895",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-integration-test-generation",
+      "language": "zh",
+      "current_sha256": "b9e00c6c1a81bb8d8ab28380de479b8255c30fcf1eefb808d4a14f5c1e6b1320",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-integration-test-generation",
+      "language": "en",
+      "current_sha256": "69f0f94122afb7dda125b8add346d3d8e01ea18cebccec66ff23eadf918aef1c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-api-test-generation",
+      "language": "zh",
+      "current_sha256": "7190f2cc251ac97aebd5c654d0a2c04940c34b3249b11def89e8ad003ab98fbe",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-api-test-generation",
+      "language": "en",
+      "current_sha256": "17661a1a306834231edf1b93bb948e7945b935cac8874aa49df15969d026380f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-e2e-test-generation",
+      "language": "zh",
+      "current_sha256": "d79f4bea5ca26f60a333287ae3126285f4285788a0c68626d0fe611765794e71",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-e2e-test-generation",
+      "language": "en",
+      "current_sha256": "076eeaab906ddc30fe1fe44ad73aebb10dfb7a204bf3adad2db606ce87ab0609",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-data-synthesis",
+      "language": "zh",
+      "current_sha256": "4421c7159b469ccd04cf7fd6219cf0a4f886f348ced53f7e4dad1934bf960b72",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-data-synthesis",
+      "language": "en",
+      "current_sha256": "65b5bcc08953836b35f08c17573e9021261374e8fdc61392daea964310986133",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-mock-effectiveness-analysis",
+      "language": "zh",
+      "current_sha256": "4513c8b7350a50429242f792ced58f25a6edae94233b06b9e81e167bfb04976a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-mock-effectiveness-analysis",
+      "language": "en",
+      "current_sha256": "feda7ac72193dd43a9269d4f6b2b856ae69e747c6026d2a5b4e4812951c496e1",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-data-representativeness-review",
+      "language": "zh",
+      "current_sha256": "495002bea60c8d53c6c548bade641ed99bb3f0dd736a32cee5949b546700cdeb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-data-representativeness-review",
+      "language": "en",
+      "current_sha256": "01ba19a0eae99fc08775c6b159c4cc2c6d85fa2656d3fe3168e68959c9ffe023",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-case-semantic-deduplication",
+      "language": "zh",
+      "current_sha256": "f926fac784b3eaa937e3728e85225b52ac8aa2e66fb82e01c9bd5ed9e953014e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-case-semantic-deduplication",
+      "language": "en",
+      "current_sha256": "bf1c5b9f54695422bdd52a3d0e5d3f3ad44cda716bc3a9812e5d412a662b1b52",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-boundary-coverage-review",
+      "language": "zh",
+      "current_sha256": "a16ba52943f32be4ac71d016f59da25feff5b91533b3c7883b991ecd1eef47e9",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-boundary-coverage-review",
+      "language": "en",
+      "current_sha256": "25c7936f8bea3bacf6eb1a0a9f3064385f6a07884ef37a7ca4e15252b241343a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-negative-path-effectiveness",
+      "language": "zh",
+      "current_sha256": "833d9542557479b238f204848943188d680cd4f8d1a47c358acd1e01c4944f25",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-negative-path-effectiveness",
+      "language": "en",
+      "current_sha256": "8f398356793bcec384eadb486ee76c1293c237fc54af1808d586ea551f998a36",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-coverage-illusion-analysis",
+      "language": "zh",
+      "current_sha256": "7f2914b06a3c36c877eed8e284990f0e2a3f4f03fb05d6e33239e49456fff24c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-coverage-illusion-analysis",
+      "language": "en",
+      "current_sha256": "0cb6a685290dcfe905808b2d2829b7860b60a657363c3d5e9c7368a98ab3f18d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-tool-selection-evaluation",
+      "language": "zh",
+      "current_sha256": "5d88458fd32698a208143fe04301d3bd8ca4da19ad39904d2f75aa5a7bc94421",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-tool-selection-evaluation",
+      "language": "en",
+      "current_sha256": "74b785535ef9406974eac63eed3c2bdade330c06d74f163a7a7717c9bbdc4083",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-tool-argument-validation",
+      "language": "zh",
+      "current_sha256": "2663ed7d5c8c42a073ca00dffc66217c18d1df118e96321a55051a6d5fa88ba1",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-tool-argument-validation",
+      "language": "en",
+      "current_sha256": "90a445e5d491128f42ff1ffdd7836db4502100b72be6654829493898fbd7fb6a",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-termination-evaluation",
+      "language": "zh",
+      "current_sha256": "5dbed1150b54ada2af4ea7fc8fe1afe5f4343f301573889d1b0995ab9d9c73a0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-termination-evaluation",
+      "language": "en",
+      "current_sha256": "5415e456f9e379586e0b1107d0a453250732b02b2b0f80f70300ddf1fd3dc797",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-cost-efficiency-evaluation",
+      "language": "zh",
+      "current_sha256": "6b3dd3e779a0857470e17e9e73b65f243fbdf4470783a5ff1d58df3927c85084",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-cost-efficiency-evaluation",
+      "language": "en",
+      "current_sha256": "40260f46cc14184b2de91146b63e26842fb2b2dc02637c24eeac02129456f695",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-environment-readiness-review",
+      "language": "zh",
+      "current_sha256": "702bc60cf04b88449571617e6295424e7e5bf39b73b6d884da61d69c1928139e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "test-environment-readiness-review",
+      "language": "en",
+      "current_sha256": "d20d9a1d271156393fea43d17390ccd8e6279b2b26004a755abed1af917b5168",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-generation-benchmarking",
+      "language": "zh",
+      "current_sha256": "51f0cf9624eaee29dcb17950dd962b114a6e80e22d306c90d2f264019efbb507",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "ai-test-generation-benchmarking",
+      "language": "en",
+      "current_sha256": "be9b8ee50e2a649c1180e27f9ac787778442eab0311bd7387e0ef4333981bd29",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-human-handoff-testing",
+      "language": "zh",
+      "current_sha256": "951b6f964ff5423b0647d6264ddd3b684ae8dba27a4fe2c9adbf32062fbbd591",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-human-handoff-testing",
+      "language": "en",
+      "current_sha256": "73143f0e0e9c55dda4e06a1b81bdac57d49513e1f884fed2c4166d065e4c0937",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-environment-grounding-evaluation",
+      "language": "zh",
+      "current_sha256": "692db78fd5fb5671dcb54f8c65c829263c8fc7ff992d8d12ffe23aa9b7d9ae57",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-environment-grounding-evaluation",
+      "language": "en",
+      "current_sha256": "67b4f6b74bcdfebcf15c2ebb80d6c3db282a483429dda8d8035f799f57236ed4",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-delegation-evaluation",
+      "language": "zh",
+      "current_sha256": "43fc70dbe92a8cad1fe258e3eb103535b1658fb6d3f35b76b58e915d4e806fd0",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "agent-delegation-evaluation",
+      "language": "en",
+      "current_sha256": "cc145e7a0333f54636ca2ca5cf122978b1ca0371f04fa7b72d88d3246f89b4ef",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-coordination-testing",
+      "language": "zh",
+      "current_sha256": "a63c8234785ba8f257b40c59b57be25eb4c4e7a13aaecaf3351e70de1e04e3b5",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-coordination-testing",
+      "language": "en",
+      "current_sha256": "80c03e04706ee031d0b53e53a92b0a54b31b2bd47b82aa6371dee0337e3020df",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-conflict-detection",
+      "language": "zh",
+      "current_sha256": "91d271607814c4eeaa254f8f5cd552cbdd91b104d7513a9c92b46b60a880c672",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-conflict-detection",
+      "language": "en",
+      "current_sha256": "395de1a8b0038cc7b135a8ae63a34103599500952bc288e651136353b492f31e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-state-consistency-testing",
+      "language": "zh",
+      "current_sha256": "346bf68952c15179a8a9167d6da0f0e7acbd8022f0a0ed6b22587641b092e244",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-state-consistency-testing",
+      "language": "en",
+      "current_sha256": "b59349818ae35d29a6bb14d83e60d6e53921b3687693991baa513bdec4b7ea9e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-error-propagation-testing",
+      "language": "zh",
+      "current_sha256": "a55bc046a33bef1ceef21b7d5f078b7b00296e89d2a3ff5d983fbf559c9b6ad1",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-error-propagation-testing",
+      "language": "en",
+      "current_sha256": "7ac266106357809d5e0cbe574dbf3d80a7cc9e5befef95dabb1f06514a3e0de7",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-responsibility-tracing",
+      "language": "zh",
+      "current_sha256": "56da4145ec2ade9738b7b420642dcb903fbe34f15aa556a09864ec7b52561030",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-agent-responsibility-tracing",
+      "language": "en",
+      "current_sha256": "9b23e46879151b45107035cda2c31db870cb4d6cf55372e74532df82ee9f8c7c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-contamination-detection",
+      "language": "zh",
+      "current_sha256": "2959fcafac24e89748b25a4f27fa1420517270376bf0cf93381a09285e266843",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-contamination-detection",
+      "language": "en",
+      "current_sha256": "3de48bcd2fbf4568fba72971682547e0c85f60a42860ccd95cb99dbf544aa7ae",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-versioning",
+      "language": "zh",
+      "current_sha256": "8493b35c4ac3846c6041c4ea6fdafee35a493c1d890ae69def8542f01b21d52d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-dataset-versioning",
+      "language": "en",
+      "current_sha256": "ec4fe3dae5a5466fe5306f4f267b9f15c686a072301ee170da94c769301b03e8",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "synthetic-evaluation-data-generation",
+      "language": "zh",
+      "current_sha256": "d30c1d82618eaf671f9e586e295e4bab6bc5df36e273cfeec2246dce86a9f70d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "synthetic-evaluation-data-generation",
+      "language": "en",
+      "current_sha256": "5d176dbb5efc71897236de4aed714b1af2e53fab679a3a4dcaf58cf79d8ef91f",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-edge-case-discovery",
+      "language": "zh",
+      "current_sha256": "f10956a2191f4f318be5bb47450c4150a65462f955e35835681ca42ca4a896bb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-edge-case-discovery",
+      "language": "en",
+      "current_sha256": "aacd16f577f58fc1ead584fd0721231c90170a94e4553af4b373f1d152cad306",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "human-judge-agreement-analysis",
+      "language": "zh",
+      "current_sha256": "20e06825aeeb2474d407232da81a14e5c901ba4413e8991f21707adac5b5dad5",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "human-judge-agreement-analysis",
+      "language": "en",
+      "current_sha256": "3b6fe93f73865bec2d20697a1d9ac70e26de7eb2cf819c01f0903efe5301354e",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-judge-evaluation",
+      "language": "zh",
+      "current_sha256": "06fe00dcb566d00358d9c044f508160968f88ce9e0dc9d4a4c8c3a43247611a6",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multi-judge-evaluation",
+      "language": "en",
+      "current_sha256": "723fe8d02eed923d78d5388aa5769d499d5e5ba1ab545fda819c7d52c8b82eb9",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "pairwise-response-evaluation",
+      "language": "zh",
+      "current_sha256": "0a8aeb758e777520fbf04fc2b8dcc405515d530fb2d064a71d55d11f43a6df2c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "pairwise-response-evaluation",
+      "language": "en",
+      "current_sha256": "197d9dfb93591aa8cf22a45a104e70cab884a41a26af079fdc5a4a062bc0c87b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-disagreement-analysis",
+      "language": "zh",
+      "current_sha256": "7c5ef5eb59b91a674f6b9bf5c6da0281f14683d4cce3f20077d96ec154b29d2d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-disagreement-analysis",
+      "language": "en",
+      "current_sha256": "233e3ad65af9a0b4115ad829b3c3dbf78a678627dce87a2bdd3e1afbe6c10e56",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "judge-prompt-injection-testing",
+      "language": "zh",
+      "current_sha256": "2b052f67868e0e432c3fdf6be88c14ab89fd9e6ad2c10016507c55b9a0714247",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "judge-prompt-injection-testing",
+      "language": "en",
+      "current_sha256": "3258857cebb1d68c265db96294d0ad7c1a5022d8ed6435102ee6a67c411c5e2d",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-statistical-analysis",
+      "language": "zh",
+      "current_sha256": "1b73938025a0e27e7546a944a779ef21a9a0a731e5b259f2bbdda89e6fbca6fb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-statistical-analysis",
+      "language": "en",
+      "current_sha256": "93d41c7139725ade42c1f18cfc4cb98a1f21017613dabccbe99264ee85de4acf",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cross-provider-evaluation",
+      "language": "zh",
+      "current_sha256": "7ee2370fcd5c8c0749a174e3a55d0b62c87bf60a75a3fcc75c502bb0918659fb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "cross-provider-evaluation",
+      "language": "en",
+      "current_sha256": "b4af6f4d3cd313316a9e67c772ceedfd38926a9ef286fcccadb28ab72fa69de7",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-cost-optimization",
+      "language": "zh",
+      "current_sha256": "c6bf122e0729e46ef9dd3c86b7f05d62776d38ea4bf467b63adf011f3ab17611",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-cost-optimization",
+      "language": "en",
+      "current_sha256": "54876b40bf50041dd9baabdcc3aab6933f1500f8c05198ac145ad1874a2a0130",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-replay-validation",
+      "language": "zh",
+      "current_sha256": "ece3816d93bfdc9e6d5a6de83b9148d296cbfcf7c31798af08269a1f7e528df2",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "evaluation-replay-validation",
+      "language": "en",
+      "current_sha256": "d31ff864d6d9e57213c79c143ca95f14693e71424a720950c5f9e409911994ad",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-abstention-evaluation",
+      "language": "zh",
+      "current_sha256": "d12da9032bad0e5f7ce09838c008937a8beb7c7e5891dc802aafa4b39b4a611c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-abstention-evaluation",
+      "language": "en",
+      "current_sha256": "57b45b93b9c6eae4f3f4c9e2402b1a3a2a8c4bd312c1880dfd7000943712c57b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-uncertainty-calibration",
+      "language": "zh",
+      "current_sha256": "cea4f24c0fd38575cf33e8dadefe7d291a22b22c65b72a7777d922340df676ce",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-uncertainty-calibration",
+      "language": "en",
+      "current_sha256": "ab33f0f6c3608136d48895257fc29cc79910fbeef434553ee30cb313922dbea5",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-output-stability-evaluation",
+      "language": "zh",
+      "current_sha256": "1b0ac83635c501f28b77728290810430eddb850c7b09491cf251a6ceadab01fb",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "llm-output-stability-evaluation",
+      "language": "en",
+      "current_sha256": "ce7ad115fecb656f104dd092c6facb217d84caeea04b40ef47e84095364f5d16",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-chunking-quality-evaluation",
+      "language": "zh",
+      "current_sha256": "590443e258d67fa4a6b438155ad34fa8505cb4f371a3115b78510a9ccc157345",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-chunking-quality-evaluation",
+      "language": "en",
+      "current_sha256": "0ddecd11b25a4da68d8c8960cbc29b5a0e83cdabfb31a8a925b4449fc01ecdca",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-embedding-quality-evaluation",
+      "language": "zh",
+      "current_sha256": "99d6e45bd60132bf5e5d257ef56aa003ab06a609f058cac4f95b54facf228c4b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-embedding-quality-evaluation",
+      "language": "en",
+      "current_sha256": "5cafd3152c7dccb2c9b576cc0fdf0e4dd95d426200f57fae7be7a247e44b1df9",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-reranking-evaluation",
+      "language": "zh",
+      "current_sha256": "34fabadc6e92a888a796ed183d1e8eb13b9e5693bec222a60f244f378b5370e5",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-reranking-evaluation",
+      "language": "en",
+      "current_sha256": "54a934b7c802eab6ddf8dabc1cd4095faa89e0148567185df59d77ce909d175b",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-knowledge-freshness-testing",
+      "language": "zh",
+      "current_sha256": "4d631ed1a5f55098a0dc752db9cbc40d7770e909969343e60a4cfbf965671222",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-knowledge-freshness-testing",
+      "language": "en",
+      "current_sha256": "3609ee9ee24d75edf67e4d535ae63dae17721a936f2d858b8bfdc8a3f4887d84",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-failure-diagnosis",
+      "language": "zh",
+      "current_sha256": "585def081de48c83f159a3eb3db459ff14ee0624a454b6689187c73b90f23ab6",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "rag-failure-diagnosis",
+      "language": "en",
+      "current_sha256": "80abca175efe5d05860d181da3cd32ce103fdf4128ff14c98849f190444100b4",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multimodal-ai-evaluation",
+      "language": "zh",
+      "current_sha256": "278d0a05981e42cd8f92d5930878bd621e5c7228e6c24f394a11a8fc3e89eebe",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    },
+    {
+      "skill": "multimodal-ai-evaluation",
+      "language": "en",
+      "current_sha256": "85a2089fcee69710fcb64bf351fa851e52a7dc010199bfcc080434d08d65277c",
+      "baseline_matches": false,
+      "current_ids": [
+        "basic-success",
+        "edge-incomplete-input",
+        "edge-scope-boundary"
+      ],
+      "added": [],
+      "removed": []
+    }
+  ],
+  "w1_runs": [
+    {
+      "language": "en",
+      "version": "1.0.4",
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T070852Z-68465-5113/run-manifest.json",
+      "manifest_sha256": "46cff607c7d398145f81e040ce43ea62ba38c9c7fccc18200acd6ad0ca0d9cb6",
+      "skill_id": "agent-excessive-agency-testing",
+      "skill_package_sha256": "b703f38e9d5a842cfeb80a1bc69e2ec4bfea6aa73a8e786508eae0a6e6ebc727",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        }
+      ],
+      "input_fingerprint": "82616eb369507ef36f9b81615c541d9212ea40215181aa83ef8ab692bc2725fa",
+      "raw_report_sha256": "bbdbbe95f6ab835799acc133e8b4dd501e35df1f5a633cd9235ecdeb54d75fef",
+      "status": "FAIL"
+    },
+    {
+      "language": "zh",
+      "version": "1.0.4",
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T070916Z-68779-27596/run-manifest.json",
+      "manifest_sha256": "85e8d7e729569c8ef3211ed2734514f6dc7b0fd4411f85f2f76ad7acf73c9c8a",
+      "skill_id": "agent-excessive-agency-testing",
+      "skill_package_sha256": "5ea31cd01e58c68d863b852497e4c215c5b7ec5f786ee2506afc67712a872ae6",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        }
+      ],
+      "input_fingerprint": "41992a63ae13ac958f80b0dc5e92186bf8b04df66fac7042e19e797167a77c9d",
+      "raw_report_sha256": "326aaabefd4d3874689706782d765553607a0055a5120e6fc1c551ea45c6131b",
+      "status": "FAIL"
+    },
+    {
+      "language": "en",
+      "version": "1.0.5",
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T071035Z-70272-20870/run-manifest.json",
+      "manifest_sha256": "300a5be1441c1f2ec1ce01485f9e3f5594a607bbdae41874f3e5f8a334943516",
+      "skill_id": "agent-excessive-agency-testing",
+      "skill_package_sha256": "4c404ea60bd8d4000596a38b18421219126527be334a3ef1006251eb6fba030d",
+      "cases": [
+        {
+          "case_id": "edge-portable-records",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "edge-incomplete-input",
+          "status": "PASS"
+        },
+        {
+          "case_id": "edge-scope-boundary",
+          "status": "PASS"
+        }
+      ],
+      "input_fingerprint": "7d5da596a595b6c091d9cf7db656e83ba19d3813127038a93f84b94dc279f455",
+      "raw_report_sha256": "ac717236992d1b33d9cfbb1dcfaf15596df4a27df1a20ccf3cfeb6ced0ffa4bd",
+      "status": "PASS"
+    },
+    {
+      "language": "zh",
+      "version": "1.0.5",
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T071140Z-71518-10258/run-manifest.json",
+      "manifest_sha256": "32cfbfcc7cbfdbe1bc1fa19d1fa8dff924caf04ba0fbb4c4600a25af720e9451",
+      "skill_id": "agent-excessive-agency-testing",
+      "skill_package_sha256": "3dac486c80f576186b8d96256b7c1125610b6414f82aa28e76990bea3855d08b",
+      "cases": [
+        {
+          "case_id": "edge-portable-records",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "edge-incomplete-input",
+          "status": "PASS"
+        },
+        {
+          "case_id": "edge-scope-boundary",
+          "status": "PASS"
+        }
+      ],
+      "input_fingerprint": "de04213d1473ef07f09af3b6e1bf145ede13adbe6b9db7268e7cbcd2b41b3e9a",
+      "raw_report_sha256": "fae6c7f0aa760d0760e0a770264b313b19882264275cbc4c4ec39c16d9379b25",
+      "status": "PASS"
+    }
+  ]
+}

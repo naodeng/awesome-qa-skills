@@ -1,0 +1,24 @@
+id: basic-success
+title: "黄金数据集构建：双标一致且有依据可冻结"
+description: 验证双人独立标注一致、有权威依据与冻结记录的样本判 FROZEN。
+input:
+  prompt: |
+    请使用 golden-dataset-construction Skill 做构建判定，不写入真实数据集：
+    - 用途：客服政策问答回归集；标注规则 v3：答案须引用政策文档章节，无法回答时弃权；
+    - 权威依据：政策文档《退换货政策》v2.3 第 4.2 节；
+    - 候选样本 2 条：S-001（7 天无理由退货）与 S-002（退货运费承担）；
+    - 标注者 L1 与 L2 在互不可见下独立标注，规则版本均为 v3，结果一致且都引用 4.2 节。
+    请给出 GDC-## 判定、来源、冻结记录与缺口。
+expect:
+  must_contain:
+  - GDC-
+  - FROZEN
+  - 来源
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - GDC-
+      - FROZEN
+      - 来源

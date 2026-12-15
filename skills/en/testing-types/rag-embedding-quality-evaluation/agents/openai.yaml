@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-embedding-quality-evaluation
+interface:
+  display_name: "RAG Embedding Quality Evaluation"
+  short_description: "Assess semantic recall, domain fit, multilingual behavior, dimension and version, and evaluation sets"
+  default_prompt: "Use the rag-embedding-quality-evaluation skill to evaluate RAG embedding quality across semantic recall, domain fit, multilingual behavior, dimension and version compatibility, and evaluation-set validity."
+policy:
+  allow_implicit_invocation: true

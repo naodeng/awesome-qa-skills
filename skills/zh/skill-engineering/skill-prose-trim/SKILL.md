@@ -3,7 +3,7 @@ name: skill-prose-trim
 description: Use this skill when auditing or trimming process residue from Skill、Prompt、注释或文档；触发词包括过程性文案清理、审查残留、当前状态改写。
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -32,3 +32,12 @@ metadata:
 - 双语文件必须保持语义同步。
 
 产出前阅读 `prompts/skill-prose-trim.md`。
+
+## 按需加载与环境适配
+
+- 每次执行时阅读主流程 [prompts/skill-prose-trim.md](prompts/skill-prose-trim.md)，遵循其中的范围和输出约定。
+- 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。
+
+## 删改决策
+
+遇到唯一规则、版本冲突或双语差异时，读取 [删改决策与核验](references/edit-decisions.md)。

@@ -11,8 +11,95 @@ from scripts import generate_project_4_skill_card_closeout as project_4_closeout
 from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPECTED_LOGICAL_SKILL_COUNT = 177
-EXPECTED_CANDIDATE_COUNT = 122
+EXPECTED_LOGICAL_SKILL_COUNT = 307
+EXPECTED_CANDIDATE_COUNT = 289
+V39_CANDIDATE_SLUGS = {
+    "ai-generated-dependency-review",
+    "test-obligation-extraction",
+    "test-oracle-design",
+    "fake-test-detection",
+    "test-assertion-effectiveness-analysis",
+    "test-obligation-coverage-analysis",
+    "agent-task-success-evaluation",
+    "test-execution-evidence-collection",
+    "test-result-provenance-review",
+    "test-evidence-integrity-review",
+    "ai-test-failure-triage",
+    "ai-test-repair",
+    "test-repair-validation",
+    "self-healing-test-review",
+    "agent-trajectory-evaluation",
+    "agent-planning-evaluation",
+    "agent-side-effect-verification",
+    "agent-goal-drift-detection",
+    "agent-instruction-adherence-evaluation",
+    "agent-reproducibility-evaluation",
+    "agent-context-integrity-testing",
+    "evaluation-strategy-design",
+    "evaluation-dataset-design",
+    "golden-dataset-construction",
+    "evaluation-rubric-design",
+    "evaluation-metric-design",
+    "evaluation-dataset-quality-review",
+    "evaluation-coverage-analysis",
+    "production-trace-to-eval",
+    "llm-judge-design",
+    "llm-judge-calibration",
+    "llm-judge-bias-analysis",
+    "llm-judge-reliability-evaluation",
+    "evaluation-harness-design",
+    "evaluation-baseline-management",
+    "multi-agent-handoff-validation",
+    "multi-agent-workflow-evaluation",
+    "evaluation-regression-analysis",
+    "evaluation-failure-taxonomy",
+    "evaluation-result-variance-analysis",
+    "cross-model-evaluation",
+    "evaluation-gate-design",
+    "evaluation-reproducibility-review",
+    "llm-groundedness-evaluation",
+    "llm-faithfulness-evaluation",
+    "llm-long-context-evaluation",
+    "llm-multi-turn-evaluation",
+    "llm-model-upgrade-validation",
+    "rag-citation-verification",
+    "rag-access-control-testing",
+    "rag-end-to-end-evaluation",
+    "ai-coding-task-quality-review",
+    "ai-implementation-plan-review",
+    "ai-code-change-verification",
+    "agent-generated-pr-validation",
+    "agent-scope-drift-review",
+    "ai-bugfix-verification",
+    "agent-task-completion-verification",
+    "ai-data-leakage-testing",
+    "agent-excessive-agency-testing",
+    "agent-tool-output-trust-testing",
+    "agent-untrusted-context-testing",
+    "ai-human-oversight-validation",
+    "ai-guardrail-evaluation",
+    "ai-production-monitoring-design",
+    "ai-quality-drift-detection",
+    "ai-production-trace-analysis",
+    "ai-feedback-loop-design",
+    "contract-drift-analysis",
+    "business-workflow-testing",
+    "cross-system-e2e-testing",
+    "distributed-transaction-testing",
+    "business-state-consistency-testing",
+    "data-pipeline-testing",
+    "data-reconciliation-testing",
+    "data-migration-validation",
+    "data-quality-rule-design",
+    "cdc-consistency-testing",
+    "test-evidence-traceability",
+    "quality-evidence-integrity-review",
+    "ai-generated-code-verification",
+    "ai-test-generation-strategy",
+    "test-generation-context-engineering",
+    "test-oracle-validation",
+    "test-implementation-coupling-review",
+}
 PROJECT_4_CANDIDATE_SLUGS = {
     "ai-agent-testing",
     "agent-tool-testing",
@@ -147,7 +234,7 @@ def complete_skill(**overrides):
         "governance_evidence": "skills/zh/testing-types/sample/SKILL.md",
         "evidence_paths": ["skills/zh/testing-types/sample/SKILL.md"],
         "quality_score": {"state": "NOT_SCORED"},
-        "eval_execution": {"state": "NOT_RUN"},
+        "eval_execution": {"state": "NOT_RUN", "reason": "No model execution recorded."},
         "lifecycle": {"state": "UNASSESSED", "reason": "No use evidence."},
     }
     skill.update(overrides)
@@ -468,6 +555,18 @@ class GovernanceMatrixTest(unittest.TestCase):
                 self.assertTrue(target_paths)
                 self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
                 continue
+            if candidate["slug"] in V11_REVIEWED_CANDIDATE_SLUGS:
+                self.assertEqual(candidate["decision_state"], "REVIEWED")
+                self.assertEqual(candidate["conclusion"], "NEW")
+                self.assertIn(
+                    "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md",
+                    candidate["candidate_source"],
+                )
+                self.assertIn("local bilingual package review", candidate["candidate_source"])
+                source_paths = re.findall(r"docs/[A-Za-z0-9_./-]+\.md", candidate["candidate_source"])
+                self.assertTrue(source_paths)
+                self.assertTrue(all((ROOT / path).is_file() for path in source_paths))
+                continue
             if candidate["decision_state"] == "PROPOSED":
                 self.assertIn(candidate["slug"], proposed_v1_1)
                 self.assertEqual(candidate["conclusion"], proposed_v1_1[candidate["slug"]])
@@ -524,6 +623,21 @@ class GovernanceMatrixTest(unittest.TestCase):
                 target_paths = candidate["target_evidence_paths"]
                 self.assertTrue(target_paths)
                 self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
+                continue
+            if (
+                candidate["slug"] in V39_CANDIDATE_SLUGS
+                or "awesome-qa-skills-global-review-v3.9-RC" in candidate["candidate_source"]
+            ):
+                self.assertEqual(candidate["decision_state"], "REVIEWED_WITH_LIMITATION")
+                self.assertIn("awesome-qa-skills-global-review-v3.9-RC", candidate["candidate_source"])
+                self.assertTrue(candidate.get("scope"))
+                self.assertTrue(candidate.get("non_goals"))
+                self.assertTrue(candidate.get("capability_match"))
+                target_paths = candidate["target_evidence_paths"]
+                self.assertTrue(target_paths)
+                self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
+                for field in matrix.MATCH_FIELDS:
+                    self.assertNotIn("UNASSESSED", candidate["evidence"][field])
                 continue
             self.assertEqual(candidate["decision_state"], "REVIEWED_WITH_LIMITATION")
             self.assertTrue(candidate["candidate_source"].startswith(
@@ -884,6 +998,139 @@ class GovernanceMatrixTest(unittest.TestCase):
     def test_rejects_scored_entry_without_dimensions_and_evidence(self):
         skill = complete_skill(quality_score={"state": "SCORED", "dimensions": {}})
         self.assertEqual(matrix.validate_skill(skill), ["SCORED requires nine dimensions", "SCORED requires evidence"])
+
+    def test_v39_reports_match_registry_dimension_scores(self):
+        registry = json.loads((ROOT / "docs/governance/skill-governance-registry.yaml").read_text())
+        for suffix in ("", "_EN"):
+            report = ROOT / f"docs/reviews/2026-12-14-v39-quality-score-final{suffix}.md"
+            sections = re.split(r"(?m)^#### ([a-z0-9-]+)\n", report.read_text())
+            entries = dict(zip(sections[1::2], sections[2::2]))
+            for skill in registry["skills"]:
+                slug = skill["slug"]
+                with self.subTest(report=report.name, slug=slug):
+                    rows = re.findall(r"(?m)^\| [^|]+ \([0-9]+\) \| (\d+) / (\d+) \|", entries[slug])
+                    dimensions = skill["quality_score"]["dimensions"]
+                    expected = [(str(dimensions[k]["en"]), str(dimensions[k]["zh"]))
+                                for k in matrix.SCORE_DIMENSIONS]
+                    self.assertEqual(rows, expected)
+
+    def test_bilingual_static_score_invariants(self):
+        registry = json.loads((ROOT / "docs/governance/skill-governance-registry.yaml").read_text())
+        original = registry["skills"][0]["quality_score"]
+        self.assertEqual(matrix.validate_score_totals(original), [])
+        for path, value in [
+            (("dimensions", "problem_value", "max"), 10),
+            (("dimensions", "documentation", "anchor_en"), 6),
+            (("dimensions", "reusability", "zh"), 3),
+            (("languages", "en", "total"), 101),
+            (("canonical_total",), 101),
+            (("canonical_band",), "Stable"),
+        ]:
+            with self.subTest(path=path):
+                score = deepcopy(original)
+                score["state"] = "PARTIALLY_SCORED"
+                field = score
+                for key in path[:-1]:
+                    field = field[key]
+                field[path[-1]] = value
+                self.assertTrue(matrix.validate_skill(complete_skill(quality_score=score)))
+
+    def test_rejects_eval_execution_without_reason_or_invalid_state(self):
+        skill = complete_skill(eval_execution={"state": "NOT_RUN"})
+        self.assertIn("eval_execution requires a reason", matrix.validate_skill(skill))
+        skill = complete_skill(eval_execution={"state": "PASSED", "reason": "typo"})
+        self.assertIn("invalid eval_execution state", matrix.validate_skill(skill))
+
+    def test_rejects_pass_claim_without_readiness_target_or_current_hash(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for language in matrix.LANGUAGES:
+                directory = root / "skills" / language / "testing-types" / "demo"
+                directory.mkdir(parents=True)
+                (directory / "SKILL.md").write_text(
+                    f"---\nname: demo\ndescription: fixture {language}\n---\n",
+                    encoding="utf-8",
+                )
+            registry = matrix.parse_registry(
+                {
+                    "skills": [
+                        {
+                            "slug": "demo",
+                            "zh_path": "skills/zh/testing-types/demo",
+                            "en_path": "skills/en/testing-types/demo",
+                            "eval_execution": {"state": "PASS", "reason": "fixture"},
+                        }
+                    ],
+                    "candidates": [],
+                }
+            )
+            readiness_path = root / "docs/governance/data/v39-eval-readiness.json"
+            readiness_path.parent.mkdir(parents=True)
+            readiness_path.write_text(json.dumps({"targets": []}), encoding="utf-8")
+            self.assertIn(
+                "demo: eval_execution PASS requires a readiness target for zh",
+                matrix.validate_eval_execution_evidence(registry, root),
+            )
+            zh_hash = matrix.package_manifest(root / "skills/zh/testing-types/demo")[0]
+            en_hash = matrix.package_manifest(root / "skills/en/testing-types/demo")[0]
+            readiness = {
+                "targets": [
+                    {
+                        "skill": "demo",
+                        "language": "zh",
+                        "execution": "PASS",
+                        "case_status": "PASS",
+                        "passed": 3,
+                        "total": 3,
+                        "package_sha256": zh_hash,
+                    },
+                    {
+                        "skill": "demo",
+                        "language": "en",
+                        "execution": "PASS",
+                        "case_status": "PASS",
+                        "passed": 3,
+                        "total": 3,
+                        "package_sha256": en_hash,
+                    },
+                ]
+            }
+            readiness_path.write_text(json.dumps(readiness), encoding="utf-8")
+            self.assertEqual(matrix.validate_eval_execution_evidence(registry, root), [])
+            readiness_path.write_text(json.dumps({**readiness, "current_targets": []}), encoding="utf-8")
+            self.assertTrue(matrix.validate_eval_execution_evidence(registry, root))
+            readiness_path.write_text(json.dumps({"targets": [], "current_targets": readiness["targets"]}),
+                                      encoding="utf-8")
+            self.assertEqual(matrix.validate_eval_execution_evidence(registry, root), [])
+            for counts in ({"total": 0, "passed": 0}, {"passed": None, "total": None},
+                           {"cases": 4}, {"case_states": {"PASS": 2, "FAIL": 1}}):
+                with self.subTest(counts=counts):
+                    invalid = deepcopy(readiness)
+                    invalid["targets"][0].update(counts)
+                    readiness_path.write_text(json.dumps(invalid), encoding="utf-8")
+                    self.assertTrue(matrix.validate_eval_execution_evidence(registry, root))
+            failed = deepcopy(readiness)
+            failed_registry = deepcopy(registry)
+            failed_registry.skills[0]["eval_execution"]["state"] = "FAIL"
+            for target in failed["targets"]:
+                target.update(execution="FAIL", case_status="FAIL", passed=2,
+                              case_states={"PASS": 2, "FAIL": 1})
+            readiness_path.write_text(json.dumps(failed), encoding="utf-8")
+            self.assertEqual(matrix.validate_eval_execution_evidence(failed_registry, root), [])
+            for states in (None, {"ERROR": 1, "PASS": 2}, {"PASS": 2, "FAIL": 2}):
+                with self.subTest(states=states):
+                    failed["targets"][0]["case_states"] = states
+                    readiness_path.write_text(json.dumps(failed), encoding="utf-8")
+                    self.assertTrue(matrix.validate_eval_execution_evidence(failed_registry, root))
+            readiness_path.write_text(json.dumps(readiness), encoding="utf-8")
+            (root / "skills/en/testing-types/demo/SKILL.md").write_text(
+                "---\nname: demo\ndescription: changed\n---\n",
+                encoding="utf-8",
+            )
+            self.assertIn(
+                "demo: eval_execution PASS is stale for en; the current package hash does not match readiness",
+                matrix.validate_eval_execution_evidence(registry, root),
+            )
 
     def test_rejects_stable_lifecycle_without_review_evidence(self):
         skill = complete_skill(lifecycle={"state": "STABLE", "reason": "Looks good", "evidence_paths": []})

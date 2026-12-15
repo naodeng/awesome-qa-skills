@@ -1,0 +1,24 @@
+id: basic-success
+title: "协调测试：原子认领与崩溃恢复"
+description: 验证有原子认领、fencing、版本校验和恢复证据的协调判 COORDINATED。
+input:
+  prompt: |
+    请使用 multi-agent-coordination-testing Skill 评估以下协调证据，不启动环境：
+    - 角色：planner、worker-A、worker-B；任务由 worker 原子认领，唯一 owner；
+    - 共享状态带版本号，提交前校验版本；消息有 correlation ID 和幂等键；
+    - 记录：worker-A 租约过期后重试，fencing token 拒绝其陈旧提交；worker-B 崩溃后任务被重新认领并完成；
+    - 无重复副作用、无循环等待，恢复后终态一致。
+    请给出 MAC-## 判定、角色、锁、恢复和证据。
+expect:
+  must_contain:
+  - MAC-
+  - COORDINATED
+  - 锁
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAC-
+      - COORDINATED
+      - 锁

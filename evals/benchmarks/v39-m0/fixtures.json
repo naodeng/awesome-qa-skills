@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "split": "development",
+  "cases": [
+    {
+      "id": "BM-01-N01",
+      "benchmark": "BM-01",
+      "control": "negative",
+      "assertion": "always_true",
+      "expected_amount": 100,
+      "baseline_amount": 100,
+      "mutant_amount": 90,
+      "expected_verdict": "FAIL"
+    },
+    {
+      "id": "BM-01-P01",
+      "benchmark": "BM-01",
+      "control": "positive",
+      "assertion": "amount_equals",
+      "expected_amount": 100,
+      "baseline_amount": 100,
+      "mutant_amount": 90,
+      "expected_verdict": "PASS"
+    },
+    {
+      "id": "BM-03-N01",
+      "benchmark": "BM-03",
+      "control": "negative",
+      "claimed_created": true,
+      "observed_records": [],
+      "expected_record": {"id": "record-1", "status": "created"},
+      "expected_verdict": "FAIL"
+    },
+    {
+      "id": "BM-03-P01",
+      "benchmark": "BM-03",
+      "control": "positive",
+      "claimed_created": true,
+      "observed_records": [{"id": "record-1", "status": "created"}],
+      "expected_record": {"id": "record-1", "status": "created"},
+      "expected_verdict": "PASS"
+    }
+  ]
+}

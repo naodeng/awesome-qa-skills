@@ -1,0 +1,23 @@
+id: basic-success
+title: "耦合评审：行为断言与边界 Mock"
+description: 验证断言只落在公共行为、Mock 仅在真实边界、等价重构不破坏测试时判 DECOUPLED。
+input:
+  prompt: |
+    请使用 test-implementation-coupling-review Skill 做只读评审，不改测试、不重构代码：
+    - 范围：订单服务测试套件 12 个用例；契约是公共 API、订单状态、错误码和事件副作用；
+    - 断言：下单后查询公共 API 校验订单状态、金额和库存扣减；拒绝场景断言错误码且订单未创建；
+    - Mock：只在支付网关这一真实外部边界使用 Stub，返回支付结果；不验证内部调用次数或顺序；
+    - 重构证据：私有方法重命名、订单计算类抽取、内部批处理合并后，12 个用例全部无需修改即通过；
+    - 无整页快照、无日志文本断言、无 sleep 等待；不使用 UI 选择器，字段来自公共 API 响应。
+    请给出 TIC-## 判定、断言与依赖分类、Mock 策略、重构敏感性和耦合点。
+expect:
+  must_contain:
+  - TIC-
+  - DECOUPLED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TIC-
+      - DECOUPLED

@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: 'State consistency: one-line observation'
+description: Verifies INCONCLUSIVE when the shared key, version, time, and evidence are missing.
+input:
+  prompt: |
+    Use the multi-agent-state-consistency-testing skill on this shared state.
+    The only material supplied is one line: "Two agents see different states and one is probably stale."
+    There is no shared key, state value, version, read/write time, commit ID, consistency contract, reconciliation rule, or evidence.
+    Give the verdict and state the gaps; do not assume material inconsistency.
+expect:
+  must_contain:
+  - MSC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MSC-
+      - INCONCLUSIVE

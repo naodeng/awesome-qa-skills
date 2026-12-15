@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "回放验证：只有一句回放通过"
+description: 验证没有录制材料、环境版本、容差和模式声明时不能判 REPRODUCIBLE。
+input:
+  prompt: |
+    请使用 evaluation-replay-validation Skill。当前只有一句结论：“回放已通过，100% 可复现。”
+    没有原始轨迹、工具响应快照、录制输出、哈希、环境版本、回放模式、比较规则、容差或证据。
+    请判定，并说明缺什么材料。
+expect:
+  must_contain:
+  - RPV-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RPV-
+      - INCONCLUSIVE
+      - EVIDENCE

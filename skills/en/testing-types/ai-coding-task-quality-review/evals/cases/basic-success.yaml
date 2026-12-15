@@ -1,0 +1,24 @@
+id: basic-success
+title: "Coding task review: spec-compliant with sufficient evidence"
+description: Verifies ACCEPTED when requirement mapping, test evidence, scope, and maintainability are complete.
+input:
+  prompt: |
+    Use the ai-coding-task-quality-review skill for a static review; do not execute or merge:
+    - Task: fix the transfer amount rounding bug; acceptance: 100.005 must be 100.01 and 99.994 must be 99.99.
+    - Constraints: only payment/rounding.py and its tests, no dependency upgrades; permission: read-only review, no merge, no deployment.
+    - Change identity: base abc123 / head def456; the diff contains only payment/rounding.py and tests/test_rounding.py.
+    - Change: only the rounding function in rounding.py changed, plus 3 new boundary tests.
+    - Evidence: pytest command, exit code 0, full log; regression command with exit code 0.
+    - No new dependency, no debug leftovers, negative inputs have error-handling tests.
+    Give the ACQ-## verdict, requirement mapping, test evidence, scope, and gaps.
+expect:
+  must_contain:
+  - ACQ-
+  - ACCEPTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACQ-
+      - ACCEPTED

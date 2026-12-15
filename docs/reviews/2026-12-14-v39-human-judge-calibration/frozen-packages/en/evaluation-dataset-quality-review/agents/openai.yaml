@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-dataset-quality-review
+interface:
+  display_name: "Evaluation Dataset Quality Review"
+  short_description: "Review evaluation dataset duplicates, leakage, labels, sensitivity, and provenance read-only"
+  default_prompt: "Use the evaluation-dataset-quality-review skill to review an evaluation dataset for hygiene, leakage, label quality, sensitivity, split contamination, and provenance."
+policy:
+  allow_implicit_invocation: true

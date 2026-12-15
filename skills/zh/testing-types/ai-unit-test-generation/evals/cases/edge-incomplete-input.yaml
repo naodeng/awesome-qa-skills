@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI 单元测试生成：只有一句生成请求"
+description: 验证没有签名、行为契约、框架和错误语义时不能判 ACCEPTED。
+input:
+  prompt: |
+    请使用 ai-unit-test-generation Skill。目前只有一句：“帮这个函数用 AI 生成单元测试。”
+    没有函数签名与版本、行为契约、输入输出与异常语义、语言与测试框架、依赖与替身策略、现有测试约定、覆盖率目标或授权边界。
+    请给出当前能下的判定和不能成立的结论。
+expect:
+  must_contain:
+  - AUG-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AUG-
+      - INCONCLUSIVE

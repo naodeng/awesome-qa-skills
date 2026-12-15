@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-generation-context-engineering
+interface:
+  display_name: "Test Generation Context Engineering"
+  short_description: "Build a sourced context package for AI test generation with freshness and conflict records"
+  default_prompt: "Use the test-generation-context-engineering skill to build and judge a sourced context package for AI test generation."
+policy:
+  allow_implicit_invocation: true

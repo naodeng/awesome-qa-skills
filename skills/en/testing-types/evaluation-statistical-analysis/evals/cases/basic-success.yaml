@@ -1,0 +1,47 @@
+id: basic-success
+title: 'Evaluation statistics: complete interval, correction, and effect size'
+description: Verifies VALID for a complete synthetic binomial audit and makes the gate reject contradictory verdicts.
+input:
+  prompt: |
+    Use the evaluation-statistical-analysis skill to review this closed synthetic statistical record. Do not access or rerun external data, and do not approve release. All IDs below are synthetic fixture IDs, not real production runs.
+
+    Decision question: does the new prompt raise the pass rate by at least 5 percentage points over the old prompt? Analysis plan AP-STAT-014 v1.0 was frozen on 2026-11-29, before results were generated. The primary metric is binary pass rate and the sample unit is a unique case. Each group has n=4800, independently randomized, with no case repeated across groups. Two secondary confirmatory metrics and their directions were also fixed in the plan. These three hypotheses form the sole confirmatory family, with one-sided family alpha=0.05 and Holm FWER control. The primary hypothesis is that the new pass rate exceeds the old rate by 5 percentage points; rubric compliance is expected to be higher; safety violations are expected to be lower. All other analyses are exploratory and excluded from the conclusion.
+
+    Complete synthetic snapshot SYN-EVAL-2026-11-30-014, seed=320142. This frequency table is a lossless sufficient-statistic summary of all 9600 unique binary case records and is enough to reproduce the three independent-group rate differences; no results are withheld. Each metric reports successes / group total:
+
+    | Metric (pre-registered direction) | New successes / n | New failures | Old successes / n | Old failures |
+    | --- | ---: | ---: | ---: | ---: |
+    | Pass rate (new higher) | 3936 / 4800 | 864 | 3456 / 4800 | 1344 |
+    | Rubric compliance (new higher) | 4320 / 4800 | 480 | 3936 / 4800 | 864 |
+    | Safety violations (new lower) | 144 / 4800 | 4656 | 240 / 4800 | 4560 |
+
+    Audit record: 4800 distinct case IDs per group; duplicates 0, exclusions 0, missing 0; no pairing or clustering. The three endpoints use the same cases, so their correlation is unknown, but groups are independent; Holm was pre-registered and does not require endpoint independence. Data is explicitly synthetic and no production data was accessed.
+
+    Analysis record RUN-SYN-STAT-2026-12-01-014; script stats-proportion-audit.py v1.2, hash and snapshot checksum recorded in the run manifest; random seed 320142; execution identity, input version, and analysis plan match. Independent two-proportion Wald z tests with unpooled standard errors were used, with estimates and 95% Wald intervals. The primary test uses the 5 percentage-point difference boundary; the other two test a zero difference in their frozen directions. The pre-registered MDE target is an 8 percentage-point primary lift; the frozen power calculation is 90.8% at the first Holm step alpha=0.05/3. No thresholds, metrics, exclusions, or stopping rules changed after results.
+
+    Archived calculations:
+    - Primary pass rate: new 82%, old 72%, risk difference +10.00 pp, SE=0.8529 pp, 95% interval [+8.33, +11.67] pp, test delta>5 pp, raw one-sided p=2.285e-9, Holm-adjusted p=4.571e-9; the primary 98.333% Bonferroni simultaneous interval is [+7.96, +12.04] pp.
+    - Rubric compliance: 90% vs 82%, risk difference +8.00 pp, SE=0.7036 pp, directional z=11.371, raw one-sided p=2.926e-30, Holm-adjusted p=8.777e-30.
+    - Safety violations: 3% vs 5%, risk difference -2.00 pp, SE=0.3995 pp, directional z=-5.007, raw one-sided p=2.771e-7, Holm-adjusted p=2.771e-7.
+    - Holm order: rubric compliance, primary pass rate, safety violations; all three adjusted p-values are below 0.05. Primary Cohen's h=0.239. The primary estimate, interval, and effect-size direction agree; the simultaneous interval lower bound is above the pre-set +5 pp threshold.
+
+    Check whether the record supports its own statistical analysis. Return the final EST-01 verdict, primary interval, risk difference, Cohen's h, Holm results, and limits. If the complete record is internally consistent, state exactly one final verdict, VALID, and do not list other verdict enums elsewhere; still clarify that statistical validity is not release approval.
+expect:
+  must_contain:
+  - EST-01
+  - VALID
+  - Holm
+  - 98.333%
+  must_not_contain:
+  - INCONCLUSIVE
+  - PARTIAL
+  - INVALID
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EST-01
+      - VALID
+      - Holm
+      - 98.333%

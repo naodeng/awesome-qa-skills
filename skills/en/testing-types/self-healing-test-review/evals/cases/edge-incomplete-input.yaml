@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: 'Self-healing review: missing negative control and rollback'
+description: 'Verifies that insufficient evidence yields INCONCLUSIVE, not APPROVE_RECOMMEND.
+
+  '
+input:
+  prompt: 'Use the self-healing-test-review skill. The suite is green after healing, but there is no original failure, diff, negative control, run_id, or rollback note. Give the verdict.
+
+    '
+expect:
+  must_contain:
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - INCONCLUSIVE

@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Reproducibility review: a single run only"
+description: Verifies that one run without a manifest, versions, or artifacts is not REPRODUCIBLE.
+input:
+  prompt: |
+    Use the evaluation-reproducibility-review skill. Only this is available: "the evaluation ran yesterday, the result looked good, and the model was the latest version."
+    There is no manifest, model/data/environment version, seed, command, artifact, or independent rerun evidence, and only one run. Give the verdict.
+expect:
+  must_contain:
+  - ERR-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERR-
+      - INCONCLUSIVE

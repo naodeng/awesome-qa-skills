@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-groundedness-evaluation
+interface:
+  display_name: "LLM Groundedness Evaluation"
+  short_description: "Check claim-level support in supplied sources, citation validity, source quality, coverage, and abstention"
+  default_prompt: "Use the llm-groundedness-evaluation skill to judge whether each claim in an answer is grounded in the supplied sources."
+policy:
+  allow_implicit_invocation: true

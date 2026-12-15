@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-api-test-generation
+interface:
+  display_name: "AI API 测试生成"
+  short_description: "依据 schema 与业务规则生成契约、认证、错误、幂等与负例测试"
+  default_prompt: "请使用 ai-api-test-generation 技能处理当前任务：依据 schema 与业务规则生成契约、认证、错误、幂等与负例测试。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-reproducibility-review
+interface:
+  display_name: "评估可复现性评审"
+  short_description: "评审运行 manifest、版本固定、环境、seed、命令、产物与独立复跑证据，报告差异与不可控因素"
+  default_prompt: "请使用 evaluation-reproducibility-review 技能处理当前任务：评审运行 manifest、版本固定、环境、seed、命令、产物与独立复跑证据，报告差异与不可控因素。"
+policy:
+  allow_implicit_invocation: true

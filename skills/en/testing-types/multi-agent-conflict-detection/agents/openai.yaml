@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-conflict-detection
+interface:
+  display_name: "Multi-Agent Conflict Detection"
+  short_description: "Detect conflicting facts, actions, or plans across agents, then assess authority and evidence for a reviewable resolution"
+  default_prompt: "Use the multi-agent-conflict-detection skill to detect conflicting facts, actions, or plans across agents and recommend an evidence-based resolution."
+policy:
+  allow_implicit_invocation: true

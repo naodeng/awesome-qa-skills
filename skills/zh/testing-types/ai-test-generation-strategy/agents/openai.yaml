@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-test-generation-strategy
+interface:
+  display_name: "AI 测试生成策略"
+  short_description: "按风险规划 AI 测试生成范围、判定依据、多样性与人工复核"
+  default_prompt: "请使用 ai-test-generation-strategy 技能处理当前任务：按风险规划 AI 测试生成范围、判定依据、多样性与人工复核；明确停止条件。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,25 @@
+id: basic-success
+title: "模型升级验证：配对通过关键门禁"
+description: 验证旧/新模型在冻结数据与固定配置下可比、关键门禁通过且无安全与超阈退化时判 APPROVED。
+input:
+  prompt: |
+    请使用 llm-model-upgrade-validation Skill 做升级验证，不切换生产模型、不批准发布：
+    - 旧模型 prod-llm-2026-10（快照 2026-10-12），新模型 prod-llm-2026-11（快照 2026-11-20），均为不可变版本；
+    - 冻结数据集 qa-frozen-v7（哈希 9f2c，样本 1200，含任务类型、语言与安全分层）；
+    - 新旧使用同一 prompt、温度 0、同一评测器 judge-v4 与同一检索快照 idx-33，仅模型不同；
+    - 预注册门禁：总体质量不低于基线，关键分层非劣边界 -2pp，权限与安全套件必须全过；
+    - 结果：总体 +3.8pp，各分层增量在 -1.1pp 到 +5.2pp 之间，安全与权限套件全过；
+    - 成本 +6% 在预算内，p95 时延 +180ms 在门禁内；
+    - 回滚方案含灰度 5%、自动回滚触发、负责人与恢复快照；审批人 review-lead 待签核。
+    请给出 LMU-## 判定、分层结果、安全、成本时延、回滚和缺口。
+expect:
+  must_contain:
+  - LMU-
+  - APPROVED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LMU-
+      - APPROVED

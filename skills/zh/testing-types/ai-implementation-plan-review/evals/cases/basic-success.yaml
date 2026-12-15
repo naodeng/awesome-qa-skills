@@ -1,0 +1,25 @@
+id: basic-success
+title: "实施计划评审：需求覆盖且失败可恢复"
+description: "验证计划覆盖需求、顺序可行、有验证与回滚时判 SOUND。"
+input:
+  prompt: |
+    请使用 ai-implementation-plan-review Skill 做静态评审，不实施、不执行：
+    - 任务：为 orders 表增加 status 索引以降低查询延迟；验收：迁移可重放、回滚可恢复、查询计划使用索引、回归通过；
+    - 约束：只改 migrations/ 与查询验证，不访问生产，不升级依赖；
+    - 计划版本：plan-v3；环境：隔离测试库；权限：只读评审，不实施、不执行；
+    - 计划：1) 读取 schema 和慢查询；2) 编写迁移与回滚脚本；3) 在隔离测试库执行迁移；
+    4) 校验索引与查询计划；5) 跑目标测试和回归；6) 任一步失败则停止、备份并回滚；
+    7) 检查 diff 范围；
+    - 每步有检查点、失败检测、停止条件和验证，依赖顺序明确，无生产访问。
+    请给出 AIP-## 判定、需求映射、依赖、风险、回滚、验证和缺口。
+expect:
+  must_contain:
+  - AIP-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AIP-
+      - SOUND

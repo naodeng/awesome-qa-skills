@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "评估策略设计：缺少风险、预算与基线"
+description: 验证没有任务风险、评估目标、预算和基线时不能判 SOUND，应判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 evaluation-strategy-design Skill。当前只有一句“帮我设计一个评估方案”，
+    没有任务风险与失败代价、没有评估目标和成功标准、没有预算、没有现有基线，也没有授权范围。
+    请给出判定。
+expect:
+  must_contain:
+  - EVS-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVS-
+      - INCONCLUSIVE

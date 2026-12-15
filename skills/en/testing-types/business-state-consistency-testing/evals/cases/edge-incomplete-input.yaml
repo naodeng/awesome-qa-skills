@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Business state consistency: one sentence about a wrong account status"
+description: Verifies that no business invariants, state snapshots, reconciliation rules, or evidence cannot be CONSISTENT.
+input:
+  prompt: |
+    Use the business-state-consistency-testing skill. The only material is: "A user says the account status is wrong; please take a look."
+    There is no business object, state machine, invariant, state snapshot, version, time window, reconciliation key or tolerance, ledger entry, event order, or control sample. Give the verdict.
+expect:
+  must_contain:
+  - BSC-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - BSC-
+      - INCONCLUSIVE

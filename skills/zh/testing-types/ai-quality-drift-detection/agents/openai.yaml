@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-quality-drift-detection
+interface:
+  display_name: "AI 质量漂移检测"
+  short_description: "对比冻结基线与当前分层样本，识别质量漂移、阈值、混杂因素与响应边界"
+  default_prompt: "请使用 ai-quality-drift-detection 技能处理当前任务：对比冻结基线与当前分层样本，识别质量漂移、阈值、混杂因素与响应边界；发现使用 AQD-## 编号。"
+policy:
+  allow_implicit_invocation: true

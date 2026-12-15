@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-judge-bias-analysis
+interface:
+  display_name: "LLM Judge Bias Analysis"
+  short_description: "Measure LLM judge position, length, source, style, order, language, and reference-format bias with controlled pairs"
+  default_prompt: "Use the llm-judge-bias-analysis skill to measure LLM judge bias with controlled paired samples and report evidence, effect size, and limits."
+policy:
+  allow_implicit_invocation: true

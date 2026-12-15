@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "AI 功能测试"
   short_description: "设计 AI 功能行为、风险和边界测试"
-  default_prompt: "Use the ai-feature-testing skill to design AI feature tests."
+  default_prompt: "请使用 ai-feature-testing 技能处理当前任务：设计 AI 功能行为、风险和边界测试。"
 policy:
   allow_implicit_invocation: true

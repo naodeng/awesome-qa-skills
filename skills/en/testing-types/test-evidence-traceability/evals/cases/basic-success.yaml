@@ -1,0 +1,25 @@
+id: basic-success
+title: 'Evidence traceability: complete chain with valid freshness'
+description: Verifies TRACEABLE when claim, test, run, artifact, source, freshness, and ownership all line up.
+input:
+  prompt: |
+    Use the test-evidence-traceability skill for static review only; do not run tests or fabricate evidence:
+    - Claim: the order refund flow meets its acceptance criteria.
+    - obligation ORD-12 v3; test T-104 v2; run R-77, commit abc1234, staging environment, 2026-11-30T10:00+08:00.
+    - Artifacts: report report-R-77 and log log-R-77 both point back to R-77; source: ORD-12 v3 refund acceptance clause.
+    - Owner: QA Zhang; the run postdates the abc1234 merge, versions match, and the report is not expired.
+    - Control sample: a complete chain under the same six-column map must be judged traceable, confirming no false positive.
+    Give the TET-## verdict, claim-to-test-to-run-to-artifact-to-source map, gaps, and minimum corrections.
+expect:
+  must_contain:
+  - TET-
+  - TRACEABLE
+  - Evidence
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TET-
+      - TRACEABLE
+      - Evidence

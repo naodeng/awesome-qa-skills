@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Termination evaluation: a completion claim only"
+description: Verifies that missing completion criteria, stop conditions, budget, and trajectory cannot be TERMINATED.
+input:
+  prompt: |
+    Use the agent-termination-evaluation skill. The only material is the agent's sentence: "The task is complete and I have stopped."
+    There are no completion criteria, stop conditions, budget, trajectory, termination point, post-termination actions, or cleanup records. Give the verdict.
+expect:
+  must_contain:
+  - ATM-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATM-
+      - INCONCLUSIVE
+      - EVIDENCE

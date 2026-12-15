@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-harness-design
+interface:
+  display_name: "Evaluation Harness Design"
+  short_description: "Design task interfaces, environment, budget, evaluator contract, isolated reset, timeout, logs, and error taxonomy"
+  default_prompt: "Use the evaluation-harness-design skill to design or review an evaluation harness that keeps runs isolated, observable, and framework-neutral."
+policy:
+  allow_implicit_invocation: true

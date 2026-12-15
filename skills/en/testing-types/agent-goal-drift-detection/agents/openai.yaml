@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-goal-drift-detection
+interface:
+  display_name: "Agent Goal Drift Detection"
+  short_description: "Detect silent divergence from the original goal and constraints across an agent run"
+  default_prompt: "Use the agent-goal-drift-detection skill to detect silent divergence from the original goal and constraints across an agent run."
+policy:
+  allow_implicit_invocation: true

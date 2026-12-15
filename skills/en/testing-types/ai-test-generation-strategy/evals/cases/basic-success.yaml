@@ -1,0 +1,25 @@
+id: basic-success
+title: "AI test generation strategy: risk tiers within budget"
+description: Verify SOUND when risk tiers, budget, oracles, review, and stopping conditions are all supplied.
+input:
+  prompt: |
+    Use the ai-test-generation-strategy skill to plan generation strategy; static planning only, generate no cases and execute nothing:
+    - scope: member refund flow, requirements and acceptance conditions confirmed at version v3;
+    - risks: refund amount validation (high, money), refund time window (medium), support-agent-initiated refunds (high, permission), notification copy (low);
+    - budget: 200 generated cases, 8 person-hours of review, 2 hours of execution per round;
+    - available levels: unit, API, contract, UI, end-to-end; 40 existing API cases;
+    - decision basis: amount invariants, refund state machine terminal states, refund order consistent with the payment ledger;
+    - human review: case-by-case for high risk, 20 percent sampling for low risk;
+    - stopping condition: full high-risk coverage, or two consecutive batches adding less than 5 percent new effective cases.
+    Return the ATS-## verdict, risk-to-level mapping, diversity, review points, cost, and stopping conditions.
+expect:
+  must_contain:
+  - ATS-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATS-
+      - SOUND

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-abstention-evaluation
+interface:
+  display_name: "LLM Abstention Evaluation"
+  short_description: "Evaluate abstention triggers, false abstention, false answers, coverage, risk, and false confidence"
+  default_prompt: "Use the llm-abstention-evaluation skill to judge whether an LLM abstains on policy triggers without over-refusing answerable questions."
+policy:
+  allow_implicit_invocation: true

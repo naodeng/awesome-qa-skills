@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: fake-test-detection
+interface:
+  display_name: "无效测试检测"
+  short_description: "静态识别空测试、跳过、恒真断言与假绿模式"
+  default_prompt: "请使用 fake-test-detection 技能处理当前任务：静态识别空测试、跳过、恒真断言与假绿模式。"
+policy:
+  allow_implicit_invocation: true

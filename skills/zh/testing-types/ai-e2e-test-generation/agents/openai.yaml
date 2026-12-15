@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-e2e-test-generation
+interface:
+  display_name: "AI 端到端测试生成"
+  short_description: "按用户旅程生成 E2E 用例，并评审前置状态、选择器、等待、断言与证据"
+  default_prompt: "请使用 ai-e2e-test-generation 技能处理当前任务：按用户旅程生成 E2E 用例，并评审前置状态、选择器、等待、断言与证据。"
+policy:
+  allow_implicit_invocation: true

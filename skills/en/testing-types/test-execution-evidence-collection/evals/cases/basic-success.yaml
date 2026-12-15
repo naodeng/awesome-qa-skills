@@ -1,0 +1,40 @@
+id: basic-success
+title: 'Evidence collection: complete run'
+description: 'Verifies that the Skill produces a manifest with commands, exit code, artifact hashes, environment, and run identity.
+
+  '
+input:
+  prompt: 'Use the test-execution-evidence-collection skill for this sanitized run:
+
+    - commit abc123, tree def456, run_id run-001; triggered by GitHub Actions workflow `ci-linux-py312`, PR #421, job 48152; working directory `/workspace/app`; runner pytest 8.3.3;
+
+    - command `python -m pytest tests/ -q`, exit code 0, normal termination, no retry; CI summary reports 250 passed and 2 skipped (record this as supplied; do not independently judge pass/fail);
+
+    - The synthetic case''s CI evidence index `ci-artifacts/run-001/index.json` supplies these authoritative collection records; register them without inspecting raw files or recomputing hashes: `logs/pytest.log`, 3210 bytes, SHA-256 `5a893429b423a01dcc254176ec61639cb13ecfbe46fbde03106fa23100d2b6c5`; `logs/stdout.log`, 4012 bytes, SHA-256 `dfe53c3f27dd81d8078a15546a100f2a277c17bd2e055a838ebadc2c87798c40`; `logs/stderr.log`, 0 bytes, SHA-256 `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`; `reports/junit.xml`, 1024 bytes, SHA-256 `40da88f0d8d695339ee4830d349cebbd4ed81040034664e9ba079dfcce5a211b`; `requirements.lock`, 944 bytes, SHA-256 `98111bed61b9b1e0d0992d15bd084a918de5edc42da408306b8d9b0b630c41dc`; all generated at `2026-11-30T10:05:01Z`;
+
+    - environment Ubuntu 24.04, Python 3.12.7, requirements.lock; start/end time `2026-11-30T10:00:00Z` to `2026-11-30T10:05:00Z`;
+
+    - synthetic data only, no sensitive data; temporary workspace was cleaned after upload; artifacts are retained for 90 days and readable only by QA/CI maintainers.
+
+    Inline the complete TEC-## manifest, hashes, states, and handoff in the final response; do not create or modify files or replace the manifest with a filename. Use the exact uppercase states `CAPTURED`, `MISSING`, and `NOT_APPLICABLE`, but do not execute tests or verify artifacts.
+
+    '
+expect:
+  must_contain:
+  - TEC-
+  - CAPTURED
+  - exit code
+  - SHA-256
+  - run-001
+  - requirements.lock
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TEC-
+      - CAPTURED
+      - exit code
+      - SHA-256
+      - run-001
+      - requirements.lock

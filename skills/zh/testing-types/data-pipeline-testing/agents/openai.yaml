@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "data-pipeline-testing"
+interface:
+  display_name: "数据管道测试"
+  short_description: "端到端验证数据管道的源、转换、schema、迟到数据、幂等、血缘与可观测性"
+  default_prompt: "请使用 data-pipeline-testing 技能处理当前任务：端到端验证数据管道的源、转换、schema、迟到数据、幂等、血缘与可观测性。"
+policy:
+  allow_implicit_invocation: true

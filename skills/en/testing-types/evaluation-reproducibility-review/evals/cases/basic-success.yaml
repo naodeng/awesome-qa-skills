@@ -1,0 +1,33 @@
+id: basic-success
+title: 'Reproducibility review: complete manifest and independent rerun'
+description: Verifies REPRODUCIBLE when versions, commands, environment, seeds, sample results, and independent rerun can all be checked.
+input:
+  prompt: |-
+    Use the evaluation-reproducibility-review skill for a static review of these complete synthetic run records; do not execute, rerun, or approve release. The manifest, commands, and artifact index below are the complete evidence supplied by this case.
+
+    - Primary run `run-a`, commit `7f3a2c1`; model `m-3.1@2026-10-30`, prompt `pt-7`, tool `t-2`, harness `h-2`, evaluator `judge-5`; dataset `ds-v12` (four frozen samples, file SHA-256 `1111111111111111111111111111111111111111111111111111111111111111`), configuration SHA-256 `2222222222222222222222222222222222222222222222222222222222222222`.
+    - Frozen manifest `manifest-a.json`, SHA-256 `3333333333333333333333333333333333333333333333333333333333333333`, created `2026-11-28T09:00:00Z`; it records the versions, complete parameters, commands, artifact hashes, and times for all five runs. Image `sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`, dependency-lock SHA-256 `4444444444444444444444444444444444444444444444444444444444444444`, Ubuntu 24.04 / Python 3.12, region `us-east-1`, endpoint `eval-prod-v2`, no feature flags, cache disabled.
+    - Exact command: `python eval.py --dataset ds-v12 --prompt pt-7 --model m-3.1 --config cfg-42 --seed-list 4201,4202,4203,4204,4205 --repeat 5 --cache off`; working directory `/workspace/eval`; no secret arguments.
+    - Sample-level correct counts across five independently started processes: S-01 `5/5`, S-02 `5/5`, S-03 `4/5`, S-04 `4/5`; aggregate `18/20 = 0.90`.
+    - Independent engineer Lin reran `run-b` on another same-model machine at `2026-11-29T09:00:00Z`, using the same command and seeds `4201–4205`; environment and every version matched. Sample ledger SHA-256 `5555555555555555555555555555555555555555555555555555555555555555`: S-01 `5/5`, S-02 `4/5`, S-03 `4/5`, S-04 `4/5`; aggregate `17/20 = 0.85`, difference `0.05`. Pre-declared criterion `TOL-01` allows an aggregate difference ≤0.10 and any sample difference ≤0.25; observed maximum sample difference is 0.20. No version, data, security-event, or authorization differences were found.
+    - Both runs include raw outputs, logs, metrics, and sample ledgers: `run-a.tar.zst` SHA-256 `6666666666666666666666666666666666666666666666666666666666666666`; `run-b.tar.zst` SHA-256 `7777777777777777777777777777777777777777777777777777777777777777`. Archive `archive://qa-eval/ERR-01` retains them for 90 days. `index.json`, SHA-256 `8888888888888888888888888888888888888888888888888888888888888888`, binds all file hashes and records above.
+
+    Give the ERR-## verdict and list versions, environment, seeds, commands, artifacts, difference classes, and scope limitations. Do not claim that a new run or release approval occurred.
+expect:
+  must_contain:
+    - ERR-
+    - REPRODUCIBLE
+    - run-a
+    - run-b
+    - TOL-01
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - ERR-
+          - REPRODUCIBLE
+          - run-a
+          - run-b
+          - TOL-01
+          - manifest-a.json

@@ -3,7 +3,7 @@ name: skill-change-verification
 description: Use this skill when selecting and reporting verification for Skill changes; triggers include Skill change verification, quality gates, and evidence levels.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -30,3 +30,8 @@ Use this Skill to select the smallest sufficient checks for a change and state e
 - Cover the actual diff instead of hiding gaps behind a full-suite run.
 
 Read `prompts/skill-change-verification.md` before producing a report.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/skill-change-verification.md](prompts/skill-change-verification.md) for each task and follow its scope and output contract.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

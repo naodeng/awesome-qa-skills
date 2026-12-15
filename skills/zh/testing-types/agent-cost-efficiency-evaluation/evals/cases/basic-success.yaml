@@ -1,0 +1,24 @@
+id: basic-success
+title: "成本效率评估：预算内交付被验收结果"
+description: 验证成本在预算内、结果价值达标、缓存与重试有账且无实质浪费时判 EFFICIENT。
+input:
+  prompt: |
+    请使用 agent-cost-efficiency-evaluation Skill 做静态评估，不执行、不重跑：
+    - 目标：生成周报并修正数据口径；结果标准：报告被验收，抽检数据正确，无需返工。
+    - 预算：20k token、12 次工具调用、10 分钟；实际：14k token、9 次工具调用、6 分钟。
+    - 缓存：命中 40%，节省约 3k token，输出正确性抽检通过；1 次超时重试后成功，重试成本已计入。
+    - 成本：无外部付费工具；每成功任务成本 14k token / 6 分钟，低于预算；无失败任务。
+    请给出 ACE-## 判定、预算对照、结果价值、单位成本、边际成本与缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - ACE-
+  - EFFICIENT
+  - BUDGET
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACE-
+      - EFFICIENT
+      - BUDGET

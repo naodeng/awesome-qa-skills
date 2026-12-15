@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-negative-path-effectiveness
+interface:
+  display_name: "Test Negative Path Effectiveness"
+  short_description: "Judge negative-path tests for real rejection coverage, oracle strength, side effects, permissions, and recovery"
+  default_prompt: "Use the test-negative-path-effectiveness skill to judge negative-path tests for real rejection coverage, oracle strength, no side effects, permissions, recovery, and false-green risk."
+policy:
+  allow_implicit_invocation: true

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "需求分析（中文版）"
   short_description: "Use this skill when you need to analyze requirements, identify test points, boundaries, dependencies, and risks before test design; triggers include 需求分析 and r…"
-  default_prompt: "Use the requirements-analysis skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "请使用 requirements-analysis 技能处理当前任务：分析需求，在测试设计前识别测试点、边界、依赖和风险；按技能要求提供结构清晰、可执行的结果和后续建议。"
 policy:
   allow_implicit_invocation: true

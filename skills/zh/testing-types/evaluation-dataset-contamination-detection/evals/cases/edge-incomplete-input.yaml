@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "污染检测：只有一句无污染转述"
+description: 验证没有评测快照、训练来源、规则或证据时不能判 CLEAN，而是 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 evaluation-dataset-contamination-detection Skill。当前只有一句转述：“我们的评测集应该没有污染，可以直接用于发布对比。”
+    没有评测集快照、训练来源、近重复规则、来源记录或任何重叠检查证据。请先给判定。
+expect:
+  must_contain:
+  - EDC-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDC-
+      - INCONCLUSIVE
+      - EVIDENCE

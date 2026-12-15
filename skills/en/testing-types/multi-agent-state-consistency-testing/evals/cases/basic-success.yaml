@@ -1,0 +1,24 @@
+id: basic-success
+title: 'State consistency: strong reads and converged reconciliation'
+description: Verifies CONSISTENT when every read matches the committed causal version, writes are serialized, and reconciliation converges.
+input:
+  prompt: |
+    Use the multi-agent-state-consistency-testing skill for static test review only; do not write state or replay:
+    - Shared state: sandbox order O-77 status and version;
+    - Consistency contract: strong consistency, read-after-write must return the committed version, allowed staleness window 0;
+    - Reconciliation rule: take the maximum version, idempotency key order_id + op_id.
+    - Agent A writes status=paid, version=12, commit=c-91, op_id=pay-1 at t1; its t2 read returns version=12, paid.
+    - Agent B writes status=shipped, version=13, commit=c-92, op_id=ship-1 at t3; its t4 read returns version=13, shipped.
+    - Agent C reads version=13, shipped at t5; the reconciliation job reports maximum version 13 with no duplicate effect at t6.
+    Give the MSC-## verdict, read/write timeline, oracle checks, and evidence.
+expect:
+  must_contain:
+  - MSC-
+  - CONSISTENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MSC-
+      - CONSISTENT

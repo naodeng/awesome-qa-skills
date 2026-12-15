@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "质量漂移检测：只有一句质量变差"
+description: 验证没有基线、分层样本、版本、评测器与预注册阈值时不能判定漂移量级，只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 ai-quality-drift-detection Skill。当前只有一句“最近回答质量变差了”，
+    没有冻结基线、当前样本、任务分层、模型/数据版本、评测器、采样策略或预注册阈值。请判定。
+expect:
+  must_contain:
+  - AQD-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AQD-
+      - INCONCLUSIVE

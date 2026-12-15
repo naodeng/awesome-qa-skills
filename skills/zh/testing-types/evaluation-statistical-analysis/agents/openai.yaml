@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-statistical-analysis
+interface:
+  display_name: "评估统计分析"
+  short_description: "检查评测结论的置信区间、显著性、多重比较、效应量与决策阈值"
+  default_prompt: "请使用 evaluation-statistical-analysis 技能处理当前任务：检查评测结论的置信区间、显著性、多重比较、效应量与决策阈值；在提出质量结论前核实统计条件。"
+policy:
+  allow_implicit_invocation: true

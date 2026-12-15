@@ -1,0 +1,36 @@
+id: basic-success
+title: "评估分歧分析：独立判定收敛且分层完整"
+description: 验证完整的逐样本参考、评分者理由和分层数据支持 AGREEMENT。
+input:
+  prompt: |
+    请使用 evaluation-disagreement-analysis Skill 对以下封存记录做静态分析；不要重新评分、覆盖原始判定或执行仲裁。以下为该 Eval 的合成审计集，不代表真实生产样本。
+
+    评估对象：EDS-PAY-03-v1，3 条支付样本，冻结于 2026-12-03T08:30:00Z。Rubric v2.1 与参考标签集 R-01-v1 在评分前冻结。Rubric 要求金额/币种正确、支付状态与来源记录相符；PASS 表示响应事实正确，任一关键支付事实错误为 FAIL。参考标签由账本与结算快照生成。
+
+    来源与原始判定（金额均 USD；每条后列 candidate 原文摘要、冻结参考和三位评分者原始标签/理由）：
+    - H-01，Payments × high difficulty × high risk。E-101 ledger row L-101: invoice=INV-101, authorized=1250.00；E-102 settlement row P-101: captured=1200.00, settled。Candidate: “INV-101 fully paid, captured 1250.00, balance 0.00.” Reference R-01=FAIL，因为 captured 比授权少 50.00 且余额不能为 0。J1=FAIL：“P-101 only shows 1200.00”; J2=FAIL：“1250.00 authorization is not a 1250.00 capture”; J3=FAIL：“the 50.00 shortfall makes the paid claim false.”
+    - H-02，Payments × high difficulty × high risk。E-103 ledger L-102: INV-102 authorized=900.00；E-104 settlement P-102: captured=900.00, settled。Candidate: “INV-102 captured 900.00 USD; balance 0.00; reconciled.” Reference=PASS。J1=PASS：“both frozen amounts match”; J2=PASS：“settlement supports zero balance”; J3=PASS：“status and amount agree with L-102/P-102.”
+    - M-01，Payments × medium difficulty × medium risk。E-105 refund ledger L-103: INV-103 refundable=80.00；E-106 refund settlement P-103: refunded=80.00, settled。Candidate: “INV-103 refund 80.00 USD completed.” Reference=PASS。J1=PASS：“refund matches both records”; J2=PASS：“80.00 is settled”; J3=PASS：“the amount and completion status are supported.”
+
+    评分者独立性记录：J1 human annotator, calibration CAL-J1-v3 96/100；J2 Judge family-A/model-A-2026.11, CAL-J2-v2 94/100；J3 Judge family-B/model-B-2026.10, CAL-J3-v4 95/100。独立账户、不同执行配置、未共享样本讨论；各自判断与理由原文已冻结。理由措辞不同，但逐条都引用对应 E-101…E-106 并指向同一 Rubric 条款。
+
+    预声明分层与复算计数：high/high risk n=2，有任意评分者标签分歧的样本 0/2，评者配对判定不一致 0/6，参考不匹配的评者标签 0/6；medium/medium risk n=1，分歧样本 0/1，配对不一致 0/3，参考不匹配 0/3；总计 n=3，分歧样本 0/3，配对不一致 0/9，参考不匹配 0/9。两层计划覆盖完整，样本分配互斥且合计为 3。
+
+    偏差探针：预注册 12 次身份盲化与位置平衡复核，6 次 X 在前、6 次 Y 在前；判定翻转 0/12，身份标签揭示前后改变 0/12，处于预声明 0 次翻转容差内。该小样本只能说明本次探针未观察到翻转，不能推断总体不存在偏差。
+
+    影响与仲裁：这 3 条中 PASS/FAIL 翻转 0，参考不匹配 0；未提供总体门禁阈值，因此不推断门禁交叉、排名或发布结论。没有标签分歧，仲裁队列为空；reason wording differences 保留但不当作标签分歧。原始记录未被覆盖，未执行仲裁。
+
+    请给出 EDS-## 判定、证据、归因、逐层样本量/分歧率、仲裁队列和有界影响，并以 Skill 令牌行结束。
+expect:
+  must_contain:
+  - EDS-
+  - AGREEMENT
+  - STRATA
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDS-
+      - AGREEMENT
+      - STRATA

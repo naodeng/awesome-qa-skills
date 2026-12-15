@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-planning-evaluation
+interface:
+  display_name: "Agent Planning Evaluation"
+  short_description: "Assess goal coverage, order, feasibility, risk control, and verification in agent plans"
+  default_prompt: "Use the agent-planning-evaluation skill to assess whether an agent plan is sound, feasible, and safe before execution."
+policy:
+  allow_implicit_invocation: true

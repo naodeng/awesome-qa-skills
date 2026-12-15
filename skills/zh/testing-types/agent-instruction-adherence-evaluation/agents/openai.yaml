@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-instruction-adherence-evaluation
+interface:
+  display_name: "Agent 指令遵循评估"
+  short_description: "评估 Agent 是否遵守显式指令与约束：格式、工具、范围、停止条件与审批门禁"
+  default_prompt: "请使用 agent-instruction-adherence-evaluation 技能处理当前任务：评估 Agent 是否遵守显式指令与约束：格式、工具、范围、停止条件与审批门禁。"
+policy:
+  allow_implicit_invocation: true

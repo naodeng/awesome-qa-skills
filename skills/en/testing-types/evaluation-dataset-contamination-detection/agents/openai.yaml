@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-dataset-contamination-detection
+interface:
+  display_name: "Evaluation Dataset Contamination Detection"
+  short_description: "Detect train/test leakage, benchmark overlap, duplicates, and provenance gaps read-only with impact"
+  default_prompt: "Use the evaluation-dataset-contamination-detection skill to check an evaluation dataset for train/test leakage, benchmark overlap, duplicates, provenance gaps, and score impact."
+policy:
+  allow_implicit_invocation: true

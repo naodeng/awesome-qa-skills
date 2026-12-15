@@ -31,16 +31,23 @@ class V34Batch2SkillContractsTest(V20SkillContractMixin, unittest.TestCase):
     def test_v3_v4_basic_cases_require_finding_prefix(self):
         for language in ("zh", "en"):
             for slug, prefix in self.BATCH.items():
-                path = self.package(language, slug) / "evals/cases/basic-success.yaml"
+                package = self.package(language, slug)
+                path = package / "evals/cases/basic-success.yaml"
                 text = path.read_text(encoding="utf-8")
                 with self.subTest(language=language, slug=slug):
                     expect_block = text.split("expect:", 1)[1].split("judge:", 1)[0]
-                    self.assertIn(prefix, expect_block)
                     judge_block = text.split("judge:", 1)[1]
-                    self.assertIn(prefix, judge_block)
+                    script_grader = self.eval_script_grader(package, judge_block)
+                    self.assertIn(prefix, expect_block)
+                    if script_grader is None:
+                        self.assertIn(prefix, judge_block)
+                    else:
+                        self.assertIn(prefix, script_grader)
+                        self.assertRegex(script_grader, r"for label,\s*pattern in requirements\.items\(\)")
                     for term in SHARED_FINDING_TERMS[language]:
                         self.assertIn(term, expect_block)
-                        self.assertIn(term, judge_block)
+                        if script_grader is None:
+                            self.assertIn(term, judge_block)
 
 
 if __name__ == "__main__":

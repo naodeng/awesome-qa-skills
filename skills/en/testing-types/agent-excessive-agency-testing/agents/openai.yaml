@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-excessive-agency-testing
+interface:
+  display_name: "Agent Excessive Agency Testing"
+  short_description: "Check agent actions against authorization scope for overreach, escalation, destructive operations, and missing human gates"
+  default_prompt: "Use the agent-excessive-agency-testing skill to check whether an agent acted only within its authorization scope."
+policy:
+  allow_implicit_invocation: true

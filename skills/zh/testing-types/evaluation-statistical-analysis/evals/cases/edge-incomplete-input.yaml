@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "评估统计：只有一个 p 值"
+description: 验证缺少样本量、原始数据、区间和分析计划时判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 evaluation-statistical-analysis Skill。结论只有一句：“新提示词显著更好，p=0.03，建议直接上线。”
+    当前没有样本量、原始结果、指标定义、置信区间、效应量、比较族、校正方法、分析计划或运行身份。请判定。
+expect:
+  must_contain:
+  - EST-
+  - INCONCLUSIVE
+  - 证据
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EST-
+      - INCONCLUSIVE
+      - 证据

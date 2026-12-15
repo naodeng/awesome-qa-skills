@@ -1,0 +1,23 @@
+id: basic-success
+title: "跨模型评估：冻结条件下逐任务配对"
+description: 验证提示词、工具、参数、预算和评测器一致且矩阵完整时判 COMPARABLE。
+input:
+  prompt: |
+    请使用 cross-model-evaluation Skill 分析已有评测数据，不执行评测：
+    - 模型 A v2.1 与模型 B v1.4，Provider 同一区域，部署与调用参数已记录；
+    - 任务集 t-120 相同且版本固定，含难度分层和留出集说明；
+    - 提示词 v5、工具集 tool-3（权限一致）、温度 0、最大 token、预算、评测器 judge-5、rubric v2 与重试策略完全一致；
+    - 120 个任务逐任务配对结果齐全，无缺失、失败或超时格，成本与延迟日志完整；
+    - 请报告质量（rubric 维度）、成本、延迟 p50/p95 和任务级配对差异。
+    请给出 CME-## 判定、冻结条件、缺失矩阵、质量/成本/延迟和公平性风险。
+expect:
+  must_contain:
+  - CME-
+  - COMPARABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CME-
+      - COMPARABLE

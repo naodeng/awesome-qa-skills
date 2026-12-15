@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "llm-uncertainty-calibration"
+interface:
+  display_name: "LLM Uncertainty Calibration"
+  short_description: "Check explicit confidence against verified accuracy with fixed bins, ECE, Brier, and abstention"
+  default_prompt: "Use the llm-uncertainty-calibration skill to check stated confidence against observed accuracy with fixed bins, ECE, Brier, and abstention."
+policy:
+  allow_implicit_invocation: true

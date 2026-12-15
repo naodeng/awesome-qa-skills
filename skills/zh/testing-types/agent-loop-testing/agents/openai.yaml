@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "Agent 循环测试"
   short_description: "围绕Agent 循环输出证据边界与可执行分析"
-  default_prompt: "Use the agent-loop-testing skill to perform Agent loop analysis."
+  default_prompt: "请使用 agent-loop-testing 技能处理当前任务：围绕Agent 循环输出证据边界与可执行分析。"
 policy:
   allow_implicit_invocation: true

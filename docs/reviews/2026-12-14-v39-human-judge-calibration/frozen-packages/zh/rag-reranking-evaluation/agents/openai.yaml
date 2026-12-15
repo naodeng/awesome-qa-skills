@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: rag-reranking-evaluation
+interface:
+  display_name: "RAG 重排评估"
+  short_description: "评估重排器的 top-k 质量、顺序效应、延迟、交叉编码器适配与指标可信度"
+  default_prompt: "Use the rag-reranking-evaluation skill to judge whether a RAG reranker improves top-k quality within latency and evidence boundaries."
+policy:
+  allow_implicit_invocation: true

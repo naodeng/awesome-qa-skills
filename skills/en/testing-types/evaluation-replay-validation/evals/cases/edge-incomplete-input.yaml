@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Replay validation: a single passed claim"
+description: Verifies that missing recordings, environment versions, tolerances, and mode cannot be REPRODUCIBLE.
+input:
+  prompt: |
+    Use the evaluation-replay-validation skill. The only material is the claim: "The replay passed and is 100% reproducible."
+    There is no original trajectory, tool-response snapshot, recorded output, hash, environment version, replay mode, comparison rule, tolerance, or evidence. Decide, and state what material is missing.
+expect:
+  must_contain:
+  - RPV-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - RPV-
+      - INCONCLUSIVE
+      - EVIDENCE

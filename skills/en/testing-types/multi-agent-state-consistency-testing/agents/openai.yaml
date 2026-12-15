@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multi-agent-state-consistency-testing
+interface:
+  display_name: "Multi-Agent State Consistency Testing"
+  short_description: "Test shared state across agents for stale reads, write conflicts, and reconciliation convergence with reviewable verdicts"
+  default_prompt: "Use the multi-agent-state-consistency-testing skill to test shared state across agents for stale reads, write conflicts, and reconciliation convergence."
+policy:
+  allow_implicit_invocation: true

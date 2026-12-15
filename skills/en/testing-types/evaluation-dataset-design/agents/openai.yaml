@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-dataset-design
+interface:
+  display_name: "Evaluation Dataset Design"
+  short_description: "Design target population, stratified quotas, sampling frame, grouped split, and data card"
+  default_prompt: "Use the evaluation-dataset-design skill to design a sampling frame, stratified quotas, leakage-safe dev/holdout split, and data card for an evaluation dataset."
+policy:
+  allow_implicit_invocation: true

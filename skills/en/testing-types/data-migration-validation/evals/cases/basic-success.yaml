@@ -1,0 +1,27 @@
+id: basic-success
+title: "Data migration validation: complete mapping, reconciliation, and rollback"
+description: Verifies VALID when mapping, completeness, transformations, reconciliation, rollback, and cutover evidence are complete.
+input:
+  prompt: |
+    Use the data-migration-validation skill for static validation only; do not connect to a database or execute the migration.
+    - Migration: orders_v1 to orders_v2; source 120,000 rows, target 120,000 rows.
+    - Source-target field mapping and transformation rules are supplied, including status enum mapping and date-timezone conversion.
+    - Completeness: row counts, primary-key sets, and amount totals match.
+    - Transformations: 500 sampled rows with zero amount error; all enum values fall inside the target domain.
+    - Reconciliation: daily, by status, and by amount band all reconcile.
+    - Rollback: source snapshot and rollback script retained; rollback rehearsal took 12 minutes.
+    - Cutover: 10% read traffic gray release then full traffic; stop conditions and rollback window are defined.
+    Give the DMV-## verdict, source-target mapping, reconciliation, rollback, evidence, and gaps.
+expect:
+  must_contain:
+  - DMV-
+  - VALID
+  - Reconciliation
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DMV-
+      - VALID
+      - Reconciliation

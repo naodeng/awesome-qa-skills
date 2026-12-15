@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "AI 测试生成策略：只有一句生成请求"
+description: 验证没有风险清单、预算、层级和判定依据时不能判 SOUND。
+input:
+  prompt: |
+    请使用 ai-test-generation-strategy Skill。目前只有一句：“帮我们用 AI 生成退款流程的测试用例。”
+    没有需求范围与版本、风险清单、测试预算、可用层级、已有用例、判定依据、复核角色或停止条件。
+    请给出当前能下的判定和不能成立的结论。
+expect:
+  must_contain:
+  - ATS-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ATS-
+      - INCONCLUSIVE

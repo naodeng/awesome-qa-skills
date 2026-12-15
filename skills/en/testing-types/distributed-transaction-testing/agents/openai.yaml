@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: distributed-transaction-testing
+interface:
+  display_name: "Distributed Transaction Testing"
+  short_description: "Test saga, 2PC, and outbox flows for compensation failure, retries, idempotency, and partial-failure consistency with evidence"
+  default_prompt: "Use the distributed-transaction-testing skill to test saga, 2PC, and outbox flows for compensation failure, retries, idempotency, and partial-failure consistency with evidence."
+policy:
+  allow_implicit_invocation: true

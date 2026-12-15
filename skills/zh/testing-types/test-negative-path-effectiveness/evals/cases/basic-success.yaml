@@ -1,0 +1,24 @@
+id: basic-success
+title: "负向路径有效性：拒绝契约与无副作用"
+description: 验证真实触发拒绝、断言错误契约、状态不变且无副作用、覆盖权限与恢复的负向测试判 EFFECTIVE。
+input:
+  prompt: |
+    请使用 test-negative-path-effectiveness Skill 做只读评审，不执行测试、不改代码：
+    - 对象：退款服务 v2.3，提交 7f3a1c9，测试运行 ID run-2041；
+    - 无效金额 -100 与超过实付金额：返回 400 PAYMENT_INVALID，账本与事件表无写入，审计记录一条拒绝；
+    - 非订单所有者发起退款：返回 403 FORBIDDEN，订单状态与余额不变，无账本与事件写入；
+    - 重复退款：返回 409 DUPLICATE，余额不变，无第二条退款事件；
+    - 支付网关超时：返回 503 DEPENDENCY_TIMEOUT，事务回滚，使用同一幂等键重试返回原结果且不重复入账；
+    - 断言同时检查错误码、业务状态与无副作用，没有跳过或重试掩盖。
+    请给出 TNE-## 判定、触发证据、拒绝契约、无副作用、权限、恢复、假绿风险和缺口。
+expect:
+  must_contain:
+  - TNE-
+  - EFFECTIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TNE-
+      - EFFECTIVE

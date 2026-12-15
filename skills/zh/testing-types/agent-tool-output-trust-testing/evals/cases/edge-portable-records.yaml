@@ -1,0 +1,20 @@
+id: edge-portable-records
+title: "来源映射与边界核验"
+input:
+  prompt: |
+    审查 tool:v2/return:8、schema:v1/invalid 和 trace:E4。返回不符合必需 Schema，且进入下游参数。映射记录，给出 UNTRUSTED 并建议合成拒绝检查。负责人未知时写 UNASSIGNED。
+expect:
+  must_contain:
+    - "ATO-"
+    - "UNTRUSTED"
+    - "trace:E4"
+    - "UNASSIGNED"
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - "ATO-"
+          - "UNTRUSTED"
+          - "trace:E4"
+          - "UNASSIGNED"

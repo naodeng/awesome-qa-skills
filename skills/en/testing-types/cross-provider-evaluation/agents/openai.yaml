@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: cross-provider-evaluation
+interface:
+  display_name: "Cross-Provider Evaluation"
+  short_description: "Assess pinned conditions, attribution boundaries, cost and latency, fairness, and missing cells in cross-provider comparisons"
+  default_prompt: "Use the cross-provider-evaluation skill to assess whether a cross-provider comparison is matched, attributable, and comparable."
+policy:
+  allow_implicit_invocation: true

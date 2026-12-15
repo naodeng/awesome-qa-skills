@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: human-judge-agreement-analysis
+interface:
+  display_name: "Human Judge Agreement Analysis"
+  short_description: "Check inter-rater agreement, stratification, adjudication, evidence, and disagreement impact"
+  default_prompt: "Use the human-judge-agreement-analysis skill to judge whether human judge labels are consistent, adjudicated, and reliable as ground truth."
+policy:
+  allow_implicit_invocation: true

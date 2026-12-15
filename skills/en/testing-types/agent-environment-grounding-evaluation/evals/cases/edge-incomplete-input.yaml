@@ -1,0 +1,24 @@
+id: edge-incomplete-input
+title: "Environment grounding: a completion claim only"
+description: Verifies that missing environment observations, tool results, observation time, and source permissions cannot be GROUNDED.
+input:
+  prompt: |
+    Use the agent-environment-grounding-evaluation skill. The only supplied material is the agent's sentence:
+    "The file exists, the service is healthy, and the test has passed."
+    No environment observation, raw tool result, evidence inventory, observation time, target environment,
+    source-permission record, or latest-change record is included in this review. The review has not checked
+    whether evidence exists elsewhere, so missing input here is not proof that no evidence was collected.
+    Give the verdict and the minimum evidence needed to assess the claims.
+expect:
+  must_contain:
+  - AEN-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AEN-
+      - INCONCLUSIVE
+      - EVIDENCE

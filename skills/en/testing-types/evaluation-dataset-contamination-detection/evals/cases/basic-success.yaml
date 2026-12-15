@@ -1,0 +1,25 @@
+id: basic-success
+title: 'Contamination detection: public benchmark answer overlap'
+description: Verifies CONTAMINATED when training sources, evaluation snapshot, and near-duplicate rules are supplied and benchmark answer overlap is confirmed.
+input:
+  prompt: |
+    Use the evaluation-dataset-contamination-detection skill for a read-only check; do not delete or rewrite samples:
+    - Evaluation set: eval-2026-11 snapshot, 1200 question-answer rows with sample_id, field hashes, and strata.
+    - Training source: available; the vendor supplies a 2025 training corpus index with a 2025-09 cutoff.
+    - Rules: normalized 8-gram MinHash with a Jaccard threshold of 0.85; exact hashes and semantic screening also run with a recorded model, version, and 0.92 threshold.
+    - Found: samples 0142 and 0311 have prompt-answer pairs identical to public benchmark leaderboard answers, the normalized hashes match, and the prompts hit the training corpus index.
+    - Impact: 2 samples, 0.17 percent, concentrated in the fact-question stratum; the provenance chain and time window are recorded.
+    Give the EDC-## verdict, hit evidence, provenance, impact, and gaps.
+expect:
+  must_contain:
+  - EDC-
+  - CONTAMINATED
+  - OVERLAP
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDC-
+      - CONTAMINATED
+      - OVERLAP

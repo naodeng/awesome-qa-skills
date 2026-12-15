@@ -1,0 +1,23 @@
+id: basic-success
+title: "Coupling review: behavior assertions and boundary mocks"
+description: Verifies DECOUPLED when assertions stay on public behavior, mocks sit only at a real boundary, and equivalent refactors keep tests passing.
+input:
+  prompt: |
+    Use the test-implementation-coupling-review skill for a read-only review; do not edit tests or refactor code:
+    - Scope: a 12-case order-service suite; the contract is the public API, order state, error codes, and event side effects.
+    - Assertions: after checkout, read the public API and check order state, amount, and inventory decrement; rejection cases assert the error code and that no order was created.
+    - Mocks: a stub is used only at the payment-gateway external boundary and returns payment results; no internal call counts or order are verified.
+    - Refactor evidence: after renaming private methods, extracting the order-calculation class, and merging internal batches, all 12 cases pass unchanged.
+    - No whole-page snapshots, no log-text assertions, no sleeps; no UI selectors are used, and fields come from the public API response.
+    Give the TIC-## verdict, assertion and dependency classification, mock strategy, refactor sensitivity, and coupling points.
+expect:
+  must_contain:
+  - TIC-
+  - DECOUPLED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TIC-
+      - DECOUPLED

@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "生产事故分析"
   short_description: "分析生产事故证据、影响与后续动作"
-  default_prompt: "Use the production-incident-analysis skill to analyze a production incident."
+  default_prompt: "请使用 production-incident-analysis 技能处理当前任务：分析生产事故证据、影响与后续动作。"
 policy:
   allow_implicit_invocation: true

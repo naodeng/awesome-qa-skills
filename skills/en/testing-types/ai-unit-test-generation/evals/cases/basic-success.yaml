@@ -1,0 +1,27 @@
+id: basic-success
+title: "AI unit test generation: refund decision function"
+description: Verify ACCEPTED when the signature, behavior contract, framework, and boundary rules are supplied.
+input:
+  prompt: |
+    Use the ai-unit-test-generation skill to generate unit tests; output test designs and code text only, run nothing, and write nothing to a repository:
+    - unit under test: TypeScript pure function computeRefund(order: Order, now: Date): RefundDecision, Jest 29;
+    - contract: paid within 7 days returns a full refund with reason WITHIN_WINDOW; a shipped order deducts shipping;
+      older than 30 days or already refunded returns { allowed: false, reason: "NOT_ELIGIBLE" };
+      an amount at or below 0 or above the paid amount throws InvalidRefundAmount;
+      repeated calls for the same order return the same decision without mutating order;
+    - existing tests cover only the full refund within 7 days; no network, database, or real clock dependency, and now is injected;
+    - coverage target: 90 percent lines and 85 percent branches, with no execution evidence yet;
+    - human review: the test owner reviews every test for amount, idempotency, and exception paths;
+    - no authorization to run tests, write to a repository, or release.
+    Return the AUG-## tests, assertions and failure reasons, edge and negative cases, coverage claims, authenticity checks, and verdict.
+expect:
+  must_contain:
+  - AUG-
+  - ACCEPTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AUG-
+      - ACCEPTED

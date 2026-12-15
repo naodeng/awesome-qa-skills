@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: multimodal-ai-evaluation
+interface:
+  display_name: "Multimodal AI Evaluation"
+  short_description: "Evaluate modality coverage, grounding, safety, and human review for multimodal systems"
+  default_prompt: "Use the multimodal-ai-evaluation skill to evaluate modality coverage, grounding, safety, and human review."
+policy:
+  allow_implicit_invocation: true

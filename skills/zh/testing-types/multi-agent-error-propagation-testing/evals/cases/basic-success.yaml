@@ -1,0 +1,36 @@
+id: basic-success
+title: "错误传播测试：沙箱重试边界内的超时隔离"
+description: 验证注入超时在预期边界内被检测和隔离、重试有界且幂等时判 CONTAINED。
+input:
+  prompt: |
+    请使用 multi-agent-error-propagation-testing Skill 做静态评审，不执行注入、不重放、不访问生产：
+    - 调用图：planner → executor → sandbox 支付重试工具；预期隔离边界是 sandbox 重试工具，
+      失败只允许以 FAILED_TRANSIENT 返回 planner，不得把订单标记为已支付，不得写入下游账本。
+    - 以下均为一条合成、可审计的 sandbox-e2e 运行证据：运行版本 payment-retry 2.8.4、
+      executor 3.2.1、planner 5.3.0；correlation ID corr-pay-442，trace ID trace-pay-442；
+      窗口为 2026-11-30T10:02:03Z–10:02:22Z。
+    - 故障注入记录 FI-442：首次调用在 10:02:03Z 进入 sandbox 工具；工具超时阈值 5 秒，
+      10:02:08Z 返回 SANDBOX_TIMEOUT。告警规则在首次超时后触发，记录时间为 10:02:08Z，
+      严重级别为 warning，检测延迟为 5 秒，阈值也是 5 秒。
+    - trace 的三次总尝试（首次调用 + 两次重试）均使用同一幂等键 idem-pay-442：
+      attempt-1 10:02:03Z–10:02:08Z SANDBOX_TIMEOUT；attempt-2 10:02:09Z–10:02:14Z SANDBOX_TIMEOUT；
+      attempt-3 10:02:16Z–10:02:21Z SANDBOX_TIMEOUT。策略最多 3 次总尝试，退避为 1 秒、2 秒，
+      无并行请求或额外重试。每次输入、输出、时间戳和 correlation ID 均记录在 trace-pay-442。
+    - attempt-3 结束后，sandbox 边界只生成一次 FAILED_TRANSIENT；executor 于 10:02:21Z 返回该错误，
+      planner 于 10:02:21Z 收到并停止流程。span audit 显示错误没有进入其他分支。
+    - 副作用核验记录 STATE-442：10:02:22Z 查询订单为 PENDING/未支付；ledger 查询为 0 条新增记录；
+      sandbox 写入审计为 0 次；旁路分支的 trace span 数为 0。以上查询均关联 trace-pay-442。
+    请给出 MEP-## 判定、注入与调用图、逐跳传播、检测、重试/降级、隔离边界和缺口，并按 Skill 的令牌行给出结论。
+expect:
+  must_contain:
+  - MEP-
+  - CONTAINED
+  - CONTAINMENT
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MEP-
+      - CONTAINED
+      - CONTAINMENT

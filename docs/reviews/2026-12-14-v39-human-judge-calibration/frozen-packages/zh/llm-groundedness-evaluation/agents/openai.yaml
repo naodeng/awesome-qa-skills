@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: llm-groundedness-evaluation
+interface:
+  display_name: "LLM 有据性评估"
+  short_description: "逐条核对回答主张是否有给定来源支撑、引用是否有效、来源质量与覆盖是否足够"
+  default_prompt: "Use the llm-groundedness-evaluation skill to judge whether each claim in an answer is grounded in the supplied sources."
+policy:
+  allow_implicit_invocation: true

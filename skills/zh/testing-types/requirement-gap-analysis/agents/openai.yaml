@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "需求缺口分析"
   short_description: "识别需求信息缺口、冲突与影响"
-  default_prompt: "Use the requirement-gap-analysis skill to analyze requirement gaps."
+  default_prompt: "请使用 requirement-gap-analysis 技能处理当前任务：识别需求信息缺口、冲突与影响。"
 policy:
   allow_implicit_invocation: true

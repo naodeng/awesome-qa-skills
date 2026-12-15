@@ -1,0 +1,23 @@
+id: basic-success
+title: "Variance analysis: stable across repeated runs"
+description: Verify STABLE when repeats are sufficient, the confidence interval is within the pre-registered threshold, and flakiness is controlled.
+input:
+  prompt: |
+    Use the evaluation-result-variance-analysis skill to analyze existing run records; do not run extra evaluations:
+    - model m-3.1, prompt v7, configuration cfg-42, temperature 0, evaluator judge-5 are fixed;
+    - 20 tasks each repeated 5 times, run IDs, execution order, and seeds complete, per-sample results with no missing cells;
+    - pre-registered thresholds: pass-rate 95% confidence interval width <= 0.04 and threshold-crossing probability <= 0.05;
+    - within-task variance is small; 2 flaky samples flip 20% of runs but do not change task pass verdicts;
+    - task-level paired bootstrap (10000 iterations, seed 42) gives 95% interval [0.83, 0.86] against threshold 0.80.
+    Return the ERV-## verdict, distribution, confidence intervals, flaky samples, variance sources, and gaps.
+expect:
+  must_contain:
+  - ERV-
+  - STABLE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ERV-
+      - STABLE

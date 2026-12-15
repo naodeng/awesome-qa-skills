@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "ai-implementation-plan-review"
+interface:
+  display_name: "AI 实施计划评审"
+  short_description: "评审实施计划的需求覆盖、依赖顺序、风险、回滚、验证与范围"
+  default_prompt: "请使用 ai-implementation-plan-review 技能处理当前任务：评审实施计划的需求覆盖、依赖顺序、风险、回滚、验证与范围；在执行前完成评审。"
+policy:
+  allow_implicit_invocation: true

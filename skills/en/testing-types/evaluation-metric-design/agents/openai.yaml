@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: evaluation-metric-design
+interface:
+  display_name: "Evaluation Metric Design"
+  short_description: "Define recomputable evaluation metrics with explicit numerators, denominators, and missing handling"
+  default_prompt: "Use the evaluation-metric-design skill to define defensible evaluation metrics with explicit numerators, denominators, missing-sample handling, and applicability."
+policy:
+  allow_implicit_invocation: true

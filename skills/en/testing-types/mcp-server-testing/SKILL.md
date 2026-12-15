@@ -3,7 +3,7 @@ name: mcp-server-testing
 description: Use this skill when designing or reviewing versioned tests for Model Context Protocol servers, including discovery, tools, transports, authorization, and safe side-effect boundaries; triggers include MCP server testing and MCP 服务端测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -48,3 +48,9 @@ metadata:
 - [ ] Allowed behavior has a valid control beside denial and malformed-input cases.
 - [ ] Tool side effects, identity, authorization, and retry expectations have observable oracles.
 - [ ] Missing runtime evidence remains NOT_RUN or UNKNOWN; no production result is invented.
+
+## Progressive Disclosure and Host Adaptation
+
+- Read the primary workflow [prompts/mcp-server-testing.md](prompts/mcp-server-testing.md) for each task and follow its scope and output contract.
+- For tasks involving “MCP protocol basis for server tests”, load [references/mcp-spec-2026-07-28.md](references/mcp-spec-2026-07-28.md); skip it for unrelated tasks.
+- Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

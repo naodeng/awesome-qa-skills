@@ -3,7 +3,7 @@ name: test-case-retrieval
 description: Use this skill when you need to find existing test cases in a supplied or connected test repository by feature, behavior, error, platform, or requirement; triggers include find relevant test cases, test case search, 测试用例检索, and 测试资产检索.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -61,3 +61,7 @@ Retrieval results are always candidates; set selection status to `CANDIDATES_ONL
 - Guessing plausible case IDs when no test repository is connected.
 - Using exact title keywords as the only search method and missing semantic matches or exact error-code matches.
 - Treating a high score as a greater chance to find defects or marking the top result as required to run.
+
+## Record adaptation
+
+When the source format changes or a handoff is needed, read [portable records and handoff](references/portable-records.md).

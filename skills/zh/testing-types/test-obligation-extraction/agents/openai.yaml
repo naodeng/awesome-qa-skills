@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-obligation-extraction
+interface:
+  display_name: "测试义务提取"
+  short_description: "把需求与规则拆成可独立判定、可追溯的测试义务"
+  default_prompt: "请使用 test-obligation-extraction 技能处理当前任务：把需求与规则拆成可独立判定、可追溯的测试义务。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "工作流评估：只有子任务状态"
+description: 验证只有“子任务都成功”的声明、没有最终状态和验收证据时只能判 INCONCLUSIVE。
+input:
+  prompt: |
+    请使用 multi-agent-workflow-evaluation Skill 评估这次多 Agent 工作流。
+    目前只有一句声明：“3 个子任务都返回成功，所以整个工作流成功。”
+    没有整体目标、验收标准、最终状态、交接门禁、oracle 或运行记录。请判定并说明缺口。
+expect:
+  must_contain:
+  - MAW-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - MAW-
+      - INCONCLUSIVE

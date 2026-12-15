@@ -1,0 +1,22 @@
+id: basic-success
+title: 'Dataset quality review: clean dataset with complete evidence'
+description: Verifies CLEAN when a data card, labels, splits, provenance, and sensitivity evidence are complete and no contamination is found.
+input:
+  prompt: |
+    Use the evaluation-dataset-quality-review skill for a read-only review; do not modify or delete samples:
+    - Dataset: v1.2 snapshot, 200 question-answer samples, with a data card, label specification, and provenance/authorization record.
+    - Stratification: by task type; splits: train/dev/test have no overlap and no near duplicates were found.
+    - Labels: binary, plus 3 legitimate multiple-answer samples expressed as sets.
+    - Sensitivity: masked, with no PII, secrets, or restricted content; provenance is complete.
+    Give the EDQ-## verdict, checked dimensions, evidence, and gaps.
+expect:
+  must_contain:
+  - EDQ-
+  - CLEAN
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDQ-
+      - CLEAN

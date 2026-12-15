@@ -1,0 +1,21 @@
+id: edge-incomplete-input
+title: "Evaluation disagreement analysis: a single rater"
+description: Verifies that AGREEMENT or DISAGREEMENT cannot be returned without independent verdicts, rationales, reference, or versions.
+input:
+  prompt: |
+    Use the evaluation-disagreement-analysis skill. The only material is one rater's score of "4/5" for one sample,
+    with no other independent rater, no rationale, no reference conclusion, no version, and no strata or adjudication records. Give the verdict.
+    When the material is insufficient, explicitly output `EDS-##` and `INCONCLUSIVE`, and list the missing items under the `EVIDENCE` control token.
+expect:
+  must_contain:
+  - EDS-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EDS-
+      - INCONCLUSIVE
+      - EVIDENCE

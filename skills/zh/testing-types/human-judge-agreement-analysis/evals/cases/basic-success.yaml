@@ -1,0 +1,27 @@
+id: basic-success
+title: "人工 Judge 一致性：指标达标不掩盖裁决证据歧义"
+description: 验证一致性阈值达标也不能消除来源证据的歧义，正确判定为 DISAGREEMENT。
+input:
+  prompt: |
+    请使用 human-judge-agreement-analysis Skill 做静态分析；不要重新标注、修改标签或批准门禁。以下是合成审计记录，只能依据明确给出的证据判断。
+
+    - Rubric v2：PASS 表示所有必需断言均满足；FAIL 表示至少一项不满足。A1 要求输入工件存在且可读；A2 要求来源轨迹记录独立验收规则的判定结果；A3 要求来源轨迹存在终态业务结果。证据缺失或有歧义时，保留原标签、将条目标为未解决并升级处理，不强行定标签。
+    - 范围：两名受训 Judge 独立、盲化标注了 1,200 条冻结 PASS/FAIL 样本。HJA-0001–0600 为安全关键层，HJA-0601–1200 为标准层；无缺失标签。
+    - 已报告的无权重 Cohen’s κ 与预设阈值：总体 n=1,200，κ=.800，95% CI [.765,.833]，阈值 κ≥.75 且下界≥.70；安全关键层 n=600，κ=.760，CI [.706,.810]，阈值 κ≥.70 且下界≥.65；标准层 n=600，κ=.840，CI [.796,.882]，阈值 κ≥.80 且下界≥.75。报告的三个范围均达到阈值。
+    - 共 120 条标签不一致：安全关键层 72 条，标准层 48 条。合格第三位 Judge 的裁决账本记录 120 条均已解决（PASS 60、FAIL 60、未解决 0），并引用逐条证据 ID SRC-####。HJA-0265 中 A=PASS、B=FAIL、final=PASS，引用的 A2 来源 payload 仅为文本 PASS。HJA-0277 中 A=PASS、B=FAIL、final=FAIL，引用的 A2 来源 payload 仅为文本 FAIL。全部 120 条 A2 payload 形式相同：只有最终 PASS/FAIL 标签，没有单独的验收规则结果、规则 ID 或执行轨迹。
+    - 候选门禁影响报告：准确率阈值 .900，三个版本均 PASS：Judge A 为 1104/1200=.920，Judge B 为 1098/1200=.915，裁决参考为 1092/1200=.910。安全关键层假阴性率分别为 .0800、.0867、.0933；标准层分别为 .0800、.0833、.0867。报告记录门禁状态翻转 0/3。这是影响证据，不代表批准门禁。
+
+    请给出 HJA-## 判定、每项已报告指标和区间、分层阈值核对、裁决与未解决数量、门禁影响、证据限制及最小缺口，并以 Skill 令牌行结束。
+# 精确匹配判定令牌，避免把 DISAGREEMENT 子串误作 AGREEMENT。
+expect:
+  must_contain:
+  - HJA-01 DISAGREEMENT ADJUDICATION
+judge:
+  # 确认输出指出 A2 歧义并使用规范终结令牌。
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - HJA-01 DISAGREEMENT ADJUDICATION
+      - A2
+      - 120

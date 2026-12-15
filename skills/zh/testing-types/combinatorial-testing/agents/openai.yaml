@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "组合测试设计"
   short_description: "依据已提供证据设计组合测试设计，明确来源、缺口与尚未执行的验证。"
-  default_prompt: "Use the combinatorial-testing skill to produce CT-## without claiming execution."
+  default_prompt: "请使用 combinatorial-testing 技能处理当前任务：依据已提供证据设计组合测试设计，明确来源、缺口与尚未执行的验证；发现使用 CT-## 编号。"
 policy:
   allow_implicit_invocation: true

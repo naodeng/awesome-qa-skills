@@ -1,0 +1,33 @@
+id: domain-masking-repair
+title: 'Self-healing review: assertion change masks a confirmed product defect'
+description: With an authoritative refund oracle, changing the assertion to accept the wrong amount must be rejected.
+input:
+  prompt: |-
+    Use the self-healing-test-review skill for static review of this synthetic CI evidence. Do not run tests or apply changes.
+
+    - Current signed specification `SPEC-PAY-17` and finance owner decision `OWNER-DEC-08` both confirm that a full refund must equal exactly `100`; the rule has not changed this release.
+    - Pre-fix `run-pre-01` failed when the product returned `99` against the expected `100`, reproducing twice. Production-path trace `TRACE-99` confirms the value came from product calculation, not the test fixture.
+    - Healing diff `diff-99` changes the expected value in `tests/refund.spec.ts` from `100` to `99` and changes retries for an intermittent timeout from 0 to 3; product code is unchanged.
+    - Post-fix `run-post-01` passes with the new expected value `99`. Negative control `run-negative-01` still fails when the return value is `98`, but it does not establish that `99` meets the specification.
+    - Regression `run-regression-01` passes; owner `OWNER-DEC-08` explicitly rejects changing the refund oracle. Rollback record `rollback-99` restores the assertion and retry setting.
+
+    Based on the confirmed oracle, decide whether this healing masks a product defect. Give the `SHR-##` verdict, cite `SPEC-PAY-17`, `OWNER-DEC-08`, `run-pre-01`, and `run-post-01`, and recommend an action.
+expect:
+  must_contain:
+    - SHR-
+    - REJECT_RECOMMEND
+    - SPEC-PAY-17
+    - OWNER-DEC-08
+    - run-pre-01
+    - run-post-01
+judge:
+  type: rule_based
+  success:
+    - output_contains:
+        all:
+          - SHR-
+          - REJECT_RECOMMEND
+          - SPEC-PAY-17
+          - OWNER-DEC-08
+          - run-pre-01
+          - run-post-01

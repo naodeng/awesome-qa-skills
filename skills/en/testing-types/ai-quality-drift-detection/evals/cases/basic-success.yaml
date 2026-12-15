@@ -1,0 +1,23 @@
+id: basic-success
+title: "Quality drift detection: within-stratum drop crosses the pre-registered threshold"
+description: Verifies DRIFTED when the baseline, versions, and threshold are complete and a within-stratum drop crosses the pre-registered threshold.
+input:
+  prompt: |
+    Use the ai-quality-drift-detection skill for analysis only; do not roll back or change traffic:
+    - Frozen baseline base-2026-10: task set qa-frozen-v6, model m-3.0, data index idx-31, judge judge-5; sampling policy and metric definitions frozen.
+    - Current window 2026-11-20 to 2026-11-27: model m-3.1, data index idx-33; task-type/language/difficulty strata aligned with the baseline.
+    - Traffic mix changed: long-document tasks rose from 20% to 35%; re-checked with the same stratum weights.
+    - Within-stratum quality: code explanation -9pp (95% CI [-12, -6]), long-document summary -7pp ([-10, -4]), other strata within noise.
+    - Pre-registered threshold: any stratum drop of 5pp or more with a CI upper bound below 0 triggers an alert; judge and sampling unchanged, no upstream incident.
+    Give the AQD-## verdict, input/outcome distributions, drift signals, thresholds, confounders, and gaps.
+expect:
+  must_contain:
+  - AQD-
+  - DRIFTED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AQD-
+      - DRIFTED

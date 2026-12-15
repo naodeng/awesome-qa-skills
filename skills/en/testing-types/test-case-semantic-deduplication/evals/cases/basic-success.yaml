@@ -1,0 +1,24 @@
+id: basic-success
+title: "Semantic deduplication: merged set is deduplicated and keeps permission variants"
+description: "Verifies DEDUPLICATED when the merge history is traceable, every unique obligation has a carrier, and same-title permission variants stay separate."
+input:
+  prompt: |
+    Use the test-case-semantic-deduplication skill for a read-only review; do not execute, delete, or merge:
+    - Case-set version v3 has already completed one merge round, with this merge record:
+      - Before merging, TC-101 and TC-102 had the same preconditions "logged-in regular user, balance 100, no order in progress"; the same action "submit a 50 order"; the same oracle "order state pending payment, balance reduced by 50, one ledger entry created"; and the same data and permissions. After merging, TC-102 is retained and carries all assertions from both cases.
+      - TC-103 has the same title "submit order", preconditions "logged-in VIP user, balance 100, no order in progress", and the same actions and assertions as TC-102; different permission, kept as a variant.
+      - TC-104 has the same title "submit order" but oracle "order state paid", different from TC-102, and is kept.
+      - TC-105 coupon-stacking validation is an independent obligation and is kept.
+    - The current set contains only TC-102, TC-103, TC-104, and TC-105, with the merge record and assertion list; this review judges semantic deduplication only and does not require execution results.
+    Verify whether the current set is semantically deduplicated and whether the merge preserved every unique obligation, then give the TCD-## verdict, equivalence rationale, variant differences, and evidence.
+expect:
+  must_contain:
+  - TCD-
+  - DEDUPLICATED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - TCD-
+      - DEDUPLICATED

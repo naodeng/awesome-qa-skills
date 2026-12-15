@@ -1,0 +1,20 @@
+id: edge-incomplete-input
+title: "Cross-system E2E: one line saying goods never arrived"
+description: Verifies that no system list, contracts, identity, trace, or compensation evidence cannot be PASS.
+input:
+  prompt: |
+    Use the cross-system-e2e-testing skill. The only material is one line: "the goods never arrived after checkout, it must be a system problem".
+    No system list, contract versions, identity model, data handoff, timing, trace, compensation, hop evidence, environment, or run authorization is supplied. Decide.
+expect:
+  must_contain:
+  - XSE-
+  - INCONCLUSIVE
+  - EVIDENCE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - XSE-
+      - INCONCLUSIVE
+      - EVIDENCE

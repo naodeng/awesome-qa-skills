@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: 'Evaluation metric design: one-line request only'
+description: Verifies that without a goal, label type, error cost, or sample definition the verdict is INCONCLUSIVE, not VALID.
+input:
+  prompt: |
+    Use the evaluation-metric-design skill. The only request is: "Give the agent a success rate."
+    There is no goal, label type, error cost, sample definition, execution status, or data definition. Give the verdict first.
+expect:
+  must_contain:
+  - EVM-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVM-
+      - INCONCLUSIVE

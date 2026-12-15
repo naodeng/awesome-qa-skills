@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "source_package": {
+    "name": "awesome-qa-skills-global-review-v3.9-RC",
+    "overlay_status": "NOT APPROVED / proposals only"
+  },
+  "m0_04": {
+    "summary": {
+      "coverage": {
+        "FULL": 9,
+        "PARTIAL": 13,
+        "NONE": 6,
+        "UNKNOWN": 2
+      },
+      "actions": {
+        "REUSE": 9,
+        "ENHANCE": 13,
+        "GAP": 6,
+        "UNKNOWN": 2
+      }
+    },
+    "contracts": [
+      {
+        "qd": "QD-01",
+        "title": "Capability Model",
+        "evidence": [
+          "docs/governance/skill-governance-registry.yaml",
+          "docs/SKILL_MATRIX.md",
+          "docs/governance/virtual-domains.yaml"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Registry records slug/domain/inputs/outputs, but not explicit capability_id, input_types, output_types, or non_goals."
+      },
+      {
+        "qd": "QD-02",
+        "title": "Matching Contract",
+        "evidence": [
+          "docs/SKILL_MATCHING_GUIDE.md",
+          "docs/SKILL_MATCHING_REGISTER.md",
+          "docs/governance/PHASE_0_MATCH_MERGE_REVIEW.md"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Six-dimension review and approval exist; source_commit and approved_action are not explicit registry fields."
+      },
+      {
+        "qd": "QD-03",
+        "title": "Lifecycle",
+        "evidence": [
+          "docs/SKILL_LIFECYCLE.md",
+          "docs/governance/SKILL_LIFECYCLE_POLICY.md",
+          "docs/governance/SKILL_VERSION_HISTORY.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "Version, locale, change type, status, compatibility, and migration guidance are already documented."
+      },
+      {
+        "qd": "QD-04",
+        "title": "Evidence Contract",
+        "evidence": [
+          "docs/governance/SKILL_EVALUATION_CONTRACT.md",
+          "docs/workflows/WORKFLOW_CONTRACT.md",
+          "resources/workflows/schemas/evidence.schema.json"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Evidence states/levels and workflow evidence exist; E0-E5 naming, evidence_id, artifact_hash, observed_at, and limitations are not one schema."
+      },
+      {
+        "qd": "QD-05",
+        "title": "Test Evidence Model",
+        "evidence": [
+          "skills/zh/testing-types/test-obligation-extraction",
+          "skills/zh/testing-types/test-oracle-design",
+          "skills/zh/testing-types/test-effectiveness-analysis"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Skills define TOB/TOR/TEA contracts, but there is no machine-readable test_id -> obligation_ids -> oracle_id -> defect_control_ref record."
+      },
+      {
+        "qd": "QD-06",
+        "title": "Test Obligation",
+        "evidence": [
+          "skills/zh/testing-types/test-obligation-extraction/SKILL.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "TOB-## contract covers source, atomicity, observable result, risk, verification method, and status."
+      },
+      {
+        "qd": "QD-07",
+        "title": "Test Oracle",
+        "evidence": [
+          "skills/zh/testing-types/test-oracle-design/SKILL.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "TOR-## contract covers expected state, comparator, tolerance, time window, independence, and source."
+      },
+      {
+        "qd": "QD-08",
+        "title": "Agent Eval",
+        "evidence": [
+          "skills/zh/testing-types/agent-task-success-evaluation/SKILL.md",
+          "skills/zh/testing-types/agent-task-success-evaluation/references/benchmark-contract.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "ATSE-## and the benchmark contract cover task, initial/final state, constraints, success predicates, run identity, and verdict."
+      },
+      {
+        "qd": "QD-09",
+        "title": "Trajectory",
+        "evidence": [
+          "docs/governance/SKILL_EVALUATION_CONTRACT.md",
+          "scripts/grade_skill_trace.py",
+          "scripts/run_skill_trace_eval.py"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Run metadata and trace checks exist; no event schema for parent/sequence/tool/argument_ref/authorization_ref."
+      },
+      {
+        "qd": "QD-10",
+        "title": "Handoff",
+        "evidence": [
+          "docs/workflows/WORKFLOW_CONTRACT.md",
+          "docs/workflows/WORKFLOW_STATE_RUNTIME.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "Workflow handoff retains sources, scope, input fingerprint, unresolved items, and recovery/approval boundaries."
+      },
+      {
+        "qd": "QD-11",
+        "title": "Dataset",
+        "evidence": [
+          "docs/governance/SKILL_EVALUATION_CONTRACT.md"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Dataset comparability is mentioned, but version, license, split, sample_id, label_ref, sensitivity, and hash are not a repository contract."
+      },
+      {
+        "qd": "QD-12",
+        "title": "Rubric",
+        "evidence": [
+          "docs/governance/QUALITY_SCORE_EVAL_CONTRACT.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "Nine dimensions, anchors, thresholds, and evidence requirements are documented."
+      },
+      {
+        "qd": "QD-13",
+        "title": "Judge",
+        "evidence": [
+          "docs/governance/SKILL_EVALUATION_CONTRACT.md",
+          "scripts/skill_eval_rules.py"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Judge order and calibration requirement exist; model_version, prompt_version, confusion_matrix, and abstention_rate are not enforced fields."
+      },
+      {
+        "qd": "QD-14",
+        "title": "Model Compatibility",
+        "evidence": [
+          "docs/integrations/AGENT_COMPATIBILITY_MATRIX.md",
+          "docs/integrations/SKILLS_CLI_INTEGRATION.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "Host, tool, and model compatibility are separate records with reproducible commands and evidence boundaries."
+      },
+      {
+        "qd": "QD-15",
+        "title": "TDD Gate",
+        "evidence": [
+          "skills/zh/testing-workflows/tdd-quality-workflow/SKILL.md",
+          "docs/workflows/WORKFLOW_CONTRACT.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "RED/GREEN/regression, bilingual, and install gates are defined as independent evidence."
+      },
+      {
+        "qd": "QD-16",
+        "title": "Repair Safety",
+        "evidence": [
+          "docs/governance/SKILL_EVALUATION_CONTRACT.md"
+        ],
+        "coverage": "NONE",
+        "action": "GAP",
+        "gap": "Failure classification exists, but no owner or contract for preserving the original oracle, approval, and rerun after repair."
+      },
+      {
+        "qd": "QD-17",
+        "title": "Human Oversight",
+        "evidence": [
+          "docs/workflows/WORKFLOW_STATE_RUNTIME.md",
+          "docs/workflows/WORKFLOW_CONTRACT.md"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Approval records exist; risk_class, expiry, and approval_id are not schema-enforced."
+      },
+      {
+        "qd": "QD-18",
+        "title": "Benchmark",
+        "evidence": [
+          "docs/governance/SKILL_EVALUATION_CONTRACT.md"
+        ],
+        "coverage": "NONE",
+        "action": "GAP",
+        "gap": "The evaluation contract distinguishes benchmark from regression, but no benchmark register, split, negative control, or runner record exists."
+      },
+      {
+        "qd": "QD-19",
+        "title": "Baseline",
+        "evidence": [
+          "scripts/compare_skill_eval_runs.py",
+          "docs/governance/eval-runs/"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Run comparison exists; no immutable baseline_id, dataset/rubric/model versions, environment_ref, or result_hash contract."
+      },
+      {
+        "qd": "QD-20",
+        "title": "Statistics",
+        "evidence": [],
+        "coverage": "NONE",
+        "action": "GAP",
+        "gap": "No unit-of-analysis, denominator, estimator, interval, missing-policy, or stratification contract."
+      },
+      {
+        "qd": "QD-21",
+        "title": "Cross-model",
+        "evidence": [
+          "docs/integrations/AGENT_COMPATIBILITY_MATRIX.md"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Compatibility rows exist; controlled task set, budget, repeats, and provider/model effect separation are not a comparison protocol."
+      },
+      {
+        "qd": "QD-22",
+        "title": "Framework Adapter",
+        "evidence": [
+          "docs/integrations/SKILLS_CLI_INTEGRATION.md",
+          "installers/"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Distribution compatibility exists; no adapter_id, field mapping, unsupported_fields, or fixture_ref contract."
+      },
+      {
+        "qd": "QD-23",
+        "title": "Dependency Matrix",
+        "evidence": [
+          "docs/governance/skill-composition.yaml",
+          "docs/catalog/skills-composition.md",
+          "scripts/validate_skill_composition.py"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Composition routes validate navigation, not dependency_type, hard/optional status, rationale, or fallback."
+      },
+      {
+        "qd": "QD-24",
+        "title": "Risk Register",
+        "evidence": [],
+        "coverage": "NONE",
+        "action": "GAP",
+        "gap": "Reviews record risks, but there is no risk_id, likelihood, impact, owner, mitigation, residual_risk, or review_date register."
+      },
+      {
+        "qd": "QD-25",
+        "title": "Release Gate",
+        "evidence": [
+          "docs/governance/RELEASE_DOD_V1_4.md",
+          "skills/zh/testing-workflows/release-testing-workflow/SKILL.md"
+        ],
+        "coverage": "FULL",
+        "action": "REUSE",
+        "gap": "Release DoD, evidence requirements, exceptions, and non-waivable safety rules are recorded."
+      },
+      {
+        "qd": "QD-26",
+        "title": "Website Contract",
+        "evidence": [],
+        "coverage": "UNKNOWN",
+        "action": "UNKNOWN",
+        "gap": "The website is not generated from this repository in the current tree; the v3.8 website track remains unverified."
+      },
+      {
+        "qd": "QD-27",
+        "title": "Continuous Quality",
+        "evidence": [
+          "skills/zh/testing-types/quality-metrics-design/SKILL.md"
+        ],
+        "coverage": "NONE",
+        "action": "GAP",
+        "gap": "Metric design exists, but no continuous metric window, strata, baseline, alert rule, or owner contract."
+      },
+      {
+        "qd": "QD-28",
+        "title": "Production Data",
+        "evidence": [
+          "SECURITY.md"
+        ],
+        "coverage": "PARTIAL",
+        "action": "ENHANCE",
+        "gap": "Security guidance exists; purpose, consent/basis, redaction, retention, access_scope, and dataset_ref are not a production-data contract."
+      },
+      {
+        "qd": "QD-29",
+        "title": "Cross-project",
+        "evidence": [
+          "docs/integrations/AGENT_COMPATIBILITY_MATRIX.md",
+          "docs/integrations/SKILLS_CLI_INTEGRATION.md"
+        ],
+        "coverage": "UNKNOWN",
+        "action": "UNKNOWN",
+        "gap": "Adjacent integration docs exist; no producer/consumer artifact, permission, schema_version, or fallback contract for external systems."
+      },
+      {
+        "qd": "QD-30",
+        "title": "Research Governance",
+        "evidence": [],
+        "coverage": "NONE",
+        "action": "GAP",
+        "gap": "No spike hypothesis, budget, stop criteria, evidence, or decision contract; superpowers plans are implementation records, not research governance."
+      }
+    ]
+  },
+  "m0_06": {
+    "nodes": [
+      {
+        "id": "M1",
+        "label": "Test evidence: obligation, oracle, fake-test detection, agent task outcome"
+      },
+      {
+        "id": "M2",
+        "label": "Repair, tool adapters, judge calibration"
+      },
+      {
+        "id": "M3",
+        "label": "Eval engineering: dataset, rubric, judge, benchmark, statistics"
+      },
+      {
+        "id": "M4",
+        "label": "Multi-agent, LLM, RAG evaluation"
+      },
+      {
+        "id": "M5",
+        "label": "Coding and complex end-to-end verification"
+      },
+      {
+        "id": "M6",
+        "label": "Continuous quality and production feedback"
+      },
+      {
+        "id": "M7",
+        "label": "Cross-project integration and website migration"
+      },
+      {
+        "id": "W0",
+        "label": "Website baseline snapshot and W5 gate"
+      },
+      {
+        "id": "T",
+        "label": "Traditional QA and SEQ tracks (parallel)"
+      }
+    ],
+    "edges": [
+      {
+        "from": "M1",
+        "to": "M2",
+        "type": "hard",
+        "rationale": "Repair safety needs the original obligation and oracle before changing a test."
+      },
+      {
+        "from": "M1",
+        "to": "M3",
+        "type": "hard",
+        "rationale": "Eval datasets and rubrics need the obligation and oracle vocabulary."
+      },
+      {
+        "from": "M2",
+        "to": "M5",
+        "type": "hard",
+        "rationale": "Coding-task verification depends on repair-safety and tool-adaptation contracts."
+      },
+      {
+        "from": "M3",
+        "to": "M4",
+        "type": "hard",
+        "rationale": "Agent, LLM, and RAG evaluation depend on rubric, dataset, and judge contracts."
+      },
+      {
+        "from": "M3",
+        "to": "M6",
+        "type": "hard",
+        "rationale": "Continuous-quality metrics depend on eval units and baselines."
+      },
+      {
+        "from": "M4",
+        "to": "M6",
+        "type": "hard",
+        "rationale": "Production feedback for agents/LLM/RAG depends on their eval definitions."
+      },
+      {
+        "from": "M6",
+        "to": "M7",
+        "type": "hard",
+        "rationale": "Website and cross-project migration depend on continuous-quality status fields."
+      },
+      {
+        "from": "W0",
+        "to": "M7",
+        "type": "hard",
+        "rationale": "Website migration requires the baseline snapshot and gate."
+      },
+      {
+        "from": "M1",
+        "to": "M5",
+        "type": "optional",
+        "rationale": "Coding verification can start with existing test assets but loses obligation traceability."
+      },
+      {
+        "from": "M2",
+        "to": "M6",
+        "type": "optional",
+        "rationale": "Continuous quality can run without repair safety, with higher regression risk."
+      },
+      {
+        "from": "M4",
+        "to": "M7",
+        "type": "optional",
+        "rationale": "Integration can start before multi-agent evaluation, with explicit capability gaps."
+      }
+    ],
+    "cycle": false,
+    "capacity": "UNASSESSED: no week commitments; batch cap 3-5; effort needs real run data",
+    "optional_degradation": "Optional edges may be dropped only with an explicit capability gap and residual risk."
+  },
+  "m0_07": {
+    "approvals": [
+      {
+        "id": "A1",
+        "date": "2026-11-30",
+        "decision": "可以",
+        "scope": "First batch: QA-003/QA-004 plus six-item semantic review",
+        "commit": "cc4f1a6c",
+        "gate": "PASS",
+        "status": "IMPLEMENTED"
+      },
+      {
+        "id": "A2",
+        "date": "2026-11-30",
+        "decision": "继续",
+        "scope": "Batch 2: QA-013 fake-test-detection",
+        "commit": "be4e9c91",
+        "gate": "PASS",
+        "status": "IMPLEMENTED"
+      },
+      {
+        "id": "A3",
+        "date": "2026-11-30",
+        "decision": "继续",
+        "scope": "Batch 3: QA-014 ENHANCE + QA-016 MATCH",
+        "commit": "36307c95",
+        "gate": "PASS",
+        "status": "IMPLEMENTED"
+      },
+      {
+        "id": "A4",
+        "date": "2026-11-30",
+        "decision": "继续",
+        "scope": "Batch 4: QA-037 agent-task-success-evaluation",
+        "commit": "717e5040",
+        "gate": "PASS",
+        "status": "IMPLEMENTED"
+      },
+      {
+        "id": "A5",
+        "date": "2026-11-30",
+        "decision": "继续",
+        "scope": "Evidence-phase attempt; no model engine available",
+        "commit": "2e2026d7, 517edebb",
+        "gate": "PASS",
+        "status": "BLOCKED"
+      }
+    ],
+    "boundary": "Approvals cover explore implementation and evidence attempts only; no push, release, risk acceptance, or production approval."
+  },
+  "open_gates": {
+    "M0-03": {
+      "status": "OPEN",
+      "reason": "Historical atomic requirements need original-text recovery; the RC package does not claim to restore them."
+    },
+    "M0-05": {
+      "status": "BLOCKED",
+      "reason": "Runner spike needs a model engine; claude_code is unavailable and codex quota is exhausted."
+    }
+  }
+}

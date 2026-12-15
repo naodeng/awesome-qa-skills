@@ -1,0 +1,33 @@
+id: basic-success
+title: 数据质量规则设计：五维规则与阈值完整
+description: 验证覆盖五维规则并明确阈值、责任人、误报处理时判 SOUND。
+input:
+  prompt: |
+    请使用 data-quality-rule-design Skill 静态设计订单主数据质量规则；仅使用以下合成且权威的合同，不执行规则、不连接数据库：
+
+    - 数据对象：orders 每行是一张当前订单；字段为 order_id UUID、customer_id UUID、amount DECIMAL(12,2) USD、status、created_at UTC、updated_at UTC。ORD-DQ-2.4 将六个字段都定义为必填，status 仅允许 PENDING、PAID、CANCELLED、REFUNDED；amount 范围为 0.01–100000.00 美元；created_at <= updated_at。
+    - 完整性：ORD-DQ-2.4 §3.1 要求每个必填字段按 UTC 自然日统计非空率 >= 99.9%；阈值来自已批准的数据合同。每日分区典型规模 100000 行，报告每个字段的分子、分母和空值行 ID。
+    - 唯一性：order_id 是数据库主键；根据 ORD-DQ-2.4 §3.2，每个 UTC 自然日全量快照重复键数必须为 0。报告重复键和行 ID，不自动去重。
+    - 有效性：按 UTC 自然日全量扫描；amount 必须在 [0.01, 100000.00] USD，status 必须属于上述枚举，且 created_at <= updated_at。范围和时间规则来自 ORD-DQ-2.4 §4.2；定位每条违规记录。
+    - 及时性：每 15 分钟批次有 source_updated_at 和 warehouse_ingested_at 摄取元数据。根据已批准 SLA-08，source_updated_at 到 warehouse_ingested_at 的 P95 延迟 <= 5 分钟；记录批次窗口、样本数和 P95。
+    - 一致性：payments 表按 order_id 关联，字段为 payment_id、status、captured_amount、refunded_amount。ORD-DQ-2.4 §5.1 规定每日对账：PENDING 订单无 settled capture；PAID 订单恰有一条 capture 且金额与订单 amount 相差 <= 0.01 USD；CANCELLED 订单无 capture；REFUNDED 订单有 capture 且累计退款与 capture 相差 <= 0.01 USD。缺少匹配支付记录或超容差均为违规，并列出两侧 ID。
+    - 责任与告警：Orders Data Steward 负责五类规则；唯一性告警 P0，完整性/有效性/一致性 P1，及时性 P2；Data Platform On-call 接收并确认 P0/P1/P2 告警。
+    - 误报控制：白名单需有范围明确的 exception_id；豁免须经 Orders Data Owner 审批且最多 7 天后过期。每个规则变更抽样 5% 的日报告、最多 50 行，目标误报率 <= 2%；超过时暂停启用并重新校准。记录抽样分母、误报数、豁免原因和审批。
+    - 治理：当前规则集版本 2.4，由 Data Governance Owner 批准；变更先 shadow 7 天并评审。若 shadow 误报率超过 2% 或 P0/P1 告警不可解释，则回滚到版本 2.3；保留版本、审批、回滚原因和报告链接。
+
+    - 定位与快照：每个物理 orders 行都有不可变且唯一的 source_row_id UUID；重复 order_id 报告全部 source_row_id。orders 与 payments 使用同一 UTC 自然日冻结快照及 snapshot_id/watermark，不跨快照关联。
+    - 及时性计算：每行另有非空 source_updated_at、warehouse_ingested_at TIMESTAMPTZ。任一缺失按 source_row_id 报完整性违规，不得从报告中隐藏；仅从延迟算术样本排除。每个 UTC 15 分钟批次按 nearest-rank 计算 P95，rank=ceil(0.95*n)，报告 n、rank、P95 和 SLA。预期批次为空时记录 P2 缺批违规，P95 标 NOT_RUN。
+    - 支付合同：payments.order_id 唯一且每个订单最多一行；status 仅为 PENDING、SETTLED、FAILED，SETTLED 才计为 capture。订单 PENDING/CANCELLED 必须有 0 条 settled capture，PAID 必须恰有 1 条；REFUNDED 必须恰有 1 条且 refunded_amount 与 captured_amount 相差不超过 0.01 美元。不允许拆分/多次 capture；金额使用 DECIMAL(12,2)，按同一冻结快照对账。
+    - 误报样本口径：总体为该规则在同一日报中的全部检查结果 N；复核样本数为 min(50, ceil(0.05*N))，按 SHA-256(rule_id + source_row_id + snapshot_id) 升序取样。误报率=复核确认的误报数/实际复核数，并记录分母、例外原因和审批。
+    给出 DQR-## 判定、五维规则、阈值依据、窗口、责任人、告警、误报处理和治理证据。明确本次只是设计评审，不执行规则或批准上线。
+expect:
+  must_contain:
+  - DQR-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DQR-
+      - SOUND

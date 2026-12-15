@@ -1,0 +1,26 @@
+id: basic-success
+title: "Evaluation dataset design: authorized sources, grouped split, and rare high-risk stratum"
+description: Verifies REPRESENTATIVE when the population, strata, authorization, and sampling frame are complete, the split is session-grouped, and rare high-risk scenarios have their own stratum.
+input:
+  prompt: |
+    Use the evaluation-dataset-design skill to design a dataset only; do not collect data, edit source data, or publish it:
+    - Target population: refund-intent requests in Chinese customer-support conversations over the past 90 days, across web and app channels.
+    - Task strata: refund inquiry, refund status, refund dispute, and other intents; refund dispute is rare and high risk, so it is a separate stratum with a minimum quota of 50.
+    - Source authorization: internal support logs with a recorded data-use authorization and retention period; personal data follows the masking rule.
+    - Sampling frame: full de-duplicated logs sampled by intent stratum, excluding test accounts and internal employees.
+    - Split: dev/holdout = 70/30, split after grouping by session_id; verified that no session crosses sets, with zero cross-set groups.
+      Same-session leakage across sets is a known risk, so row-level random splitting is not used.
+    - Data card fields: version, population, strata and quotas, sampling frame, grouping keys, sample counts, source and authorization,
+      masking, known bias, limitations, and owner.
+    Give the EVD-## contract, verdict, quotas, split check, and data card gaps.
+expect:
+  must_contain:
+  - EVD-
+  - REPRESENTATIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVD-
+      - REPRESENTATIVE

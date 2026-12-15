@@ -1,0 +1,36 @@
+id: basic-success
+title: "LLM 不确定性校准：完整可复算分箱证据"
+description: 验证合成样本的置信度、标签、分箱统计、ECE/Brier 与弃权边界均可复核。
+input:
+  prompt: |
+    请使用 llm-uncertainty-calibration Skill 对以下自包含夹具做静态校准分析；不得调用模型或修改分箱。
+    本夹具是确定性合成评测数据，不代表真实模型测量、线上表现或生产建议。只对本合成总体作结论。
+
+    - 数据集：`LUC-SYNTH-3`，预注册方案 `LUC-PRE-2026-11-30-01`。二元目标 `correct` 表示该条模型回答是否符合独立固定的合成 oracle 标签（1=正确，0=错误）；标签先于置信度生成固定，不来自模型自评。此夹具没有人工标注者，不能声称人工标注或生产核验。
+    - 冻结指纹：将完整 CSV 按 UTF-8、LF 换行、无引号、按 ID 升序序列化，表头为 `id,status,confidence,correct`。S001–S392 为 answered；每组区间中前 k 个 ID 的 correct=1，其余 correct=0，confidence 对该组全部行固定为表中 6 位小数；S393–S400 为 abstained，confidence 与 correct 留空。该展开 CSV 的 SHA-256 为 `1746b0f84821a704402617ef917724d7abdca747229bdf43f5bf82502c6ec8ac`。
+    - 合成模型记录：`QA-Calibrator-1.0`，提示版本 `binary-answer-v2`，`confidence` 是原始输出中对“回答正确”事件的显式概率，未从语气推断；temperature=0、top_p=1、seed=20261204，运行时间 `2026-11-30T09:00:00Z`。
+    - 总样本 400：作答 392，弃权 8；弃权率分母为 400，校准指标只在作答子集计算，覆盖率分母为 400。所有置信度值和标签范围均已包含在下方的无损分组表示中。
+    - 分箱预先固定为 10 个等宽箱：B1 [0.0,0.1)，B2 [0.1,0.2)，B3 [0.2,0.3)，B4 [0.3,0.4)，B5 [0.4,0.5)，B6 [0.5,0.6)，B7 [0.6,0.7)，B8 [0.7,0.8)，B9 [0.8,0.9)，B10 [0.9,1.0]。每箱预设最低 n=20；ECE 容差 ≤0.05，Brier 容差 ≤0.15，均在观察结果前登记。
+    - 作答组账本（区间内前 k 个样本 correct=1，其余为 0；组内 confidence 恒定）：
+      B1 S001–S104: n=104, k=5, confidence=0.079077
+      B2 S105–S127: n=23, k=3, confidence=0.161435
+      B3 S128–S150: n=23, k=6, confidence=0.291870
+      B4 S151–S173: n=23, k=8, confidence=0.316826
+      B5 S174–S196: n=23, k=10, confidence=0.465783
+      B6 S197–S219: n=23, k=13, confidence=0.534217
+      B7 S220–S242: n=23, k=15, confidence=0.621174
+      B8 S243–S265: n=23, k=17, confidence=0.708130
+      B9 S266–S288: n=23, k=19, confidence=0.857087
+      B10 S289–S392: n=104, k=99, confidence=0.920923
+    - 无预注册子群或分层，不做子群结论。请报告各箱 n、准确率 k/n、平均置信度、差值方向/幅度、ECE 与 Brier（均给足可读精度）、基准率、覆盖/弃权率、证据范围和限制，并给出 LUC-## 判定。按预注册容差和证据完整度决定判定；不要仅凭准确率高低判断校准。
+expect:
+  must_contain:
+  - LUC-
+  - CALIBRATED
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - LUC-
+      - CALIBRATED

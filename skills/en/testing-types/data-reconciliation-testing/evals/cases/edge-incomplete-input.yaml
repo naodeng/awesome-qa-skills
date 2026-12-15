@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "Data reconciliation testing: only a claim that data differs"
+description: "Verifies that missing objects, snapshots, cutoff, definition, key definitions, tolerance, and samples cannot produce RECONCILED."
+input:
+  prompt: |
+    Use the data-reconciliation-testing skill. The only supplied statement is "the source and target databases do not match, tell me how big the difference is."
+    There are no reconciliation objects, snapshots, cutoff, definition, key definitions, tolerance, or difference samples. Give the verdict.
+expect:
+  must_contain:
+  - DRT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DRT-
+      - INCONCLUSIVE

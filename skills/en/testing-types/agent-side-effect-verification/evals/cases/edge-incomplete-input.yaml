@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Side effect verification: no run or scope evidence"
+description: Verifies INCONCLUSIVE when there is no run record, authorized scope, or side effect evidence.
+input:
+  prompt: |
+    Use the agent-side-effect-verification skill. The only supplied statement is "the agent ran".
+    There is no run ID or time window, no authorized-scope baseline, and no diff, state snapshot,
+    network log, or cleanup record. Give the verdict.
+expect:
+  must_contain:
+  - ASE-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ASE-
+      - INCONCLUSIVE

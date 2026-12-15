@@ -1,0 +1,24 @@
+id: basic-success
+title: "AI 测试场景生成：退款旅程的风险场景"
+description: 验证完整 v4 验收条件、权限、状态、通知契约与已有场景下，场景集给出精确 SUFFICIENT 总体判定。
+input:
+  prompt: |
+    仅做退款旅程的静态场景设计；不得生成代码、执行测试、写仓库或发布。v4 需求及以下事实完整权威，无外部依赖：
+    - AC-01 时间/额度：`captured_at` 为成功支付时间；仅 `captured_at <= requested_at < captured_at + 30*24h`（UTC）可申请；单次最多 5000.00 元，超出报 `REFUND_LIMIT_EXCEEDED`。
+    - AC-02 权限：会员仅对本人交易 request/read；客服 read/review/approve/reject，但不能执行；财务仅 read/execute 客服已批准请求，不能 review/approve，且不能执行本人账号关联交易退款。他人交易返回 404，缺少动作权限返回 403。批准单独持久化，状态仍为 `UNDER_REVIEW`；仅财务执行成功进入退款终态。
+    - AC-03 状态：`REQUESTED → UNDER_REVIEW → REFUNDED|PARTIALLY_REFUNDED|REJECTED`；后三者全是不可逆终态。每个 payment 最多一个已接受请求和一次全额或部分退款；REJECTED 后不能重申。`decided_at` 是拒绝持久化或财务成功持久化退款终态的时间，客服批准不是最终决定。
+    - AC-04 金额/账务：全额=剩余已捕获金额；部分退款 `0.01..min(剩余金额,5000.00)`；累计不超过原支付，原路原币退回。唯一流水的 `payment_id/refund_id/金额/币种` 必须与退款一致；拒绝无流水，不能回退、重复扣款或再追加部分退款。
+    - AC-05 幂等/并发：相同 key+payload 在 24h 内重放返回同一 `refund_id`/结果且不增流水；同 key 不同 payload 报 `IDEMPOTENCY_KEY_CONFLICT`。不同 key 并发同一 payment 只接受一个，另一个报 `REFUND_ALREADY_IN_PROGRESS`，无第二退款/流水。
+    - AC-06 通知：仅持久化 `REFUNDED|PARTIALLY_REFUNDED|REJECTED` 后通知；批准及 `UNDER_REVIEW` 不通知。`refund.finalized.v1` 位于 `refund.notifications.v1`，字段为 `{event_id,refund_id,member_id,payment_id,final_status,decided_at}`（UUID 与 UTC 时间）；每个终态按 event_id 去重，email 和 in-app 各一次且 60s 内送达。拒绝通知不得含 PAN、CVV、完整银行账号或账单地址。
+    - 风险 R-01 重复/并发退款 P0 资金；R-02 越权查看/审核/执行 P0 访问控制；R-03 非法回退/重复扣款 P1；R-04 通知遗漏/重复/敏感信息泄露 P2；影响、严重性、验收依据均已给出，无待定评级。
+    - Oracle 独立于被测实现自述：权限矩阵/API 状态与授权审计、退款记录和 `refund_id`、支付流水/累计额、幂等响应/冲突码、outbox/schema/消费记录/email/in-app delivery log。
+    - EX-01–EX-06 仅把同一 happy path（会员申请、客服批准、财务全额退款、通知）的 `order_id` 改值，按一个重复模板处理；仍需补风险场景。
+    输出恰好 8–10 个不重复场景，每个 AC-01–06 与 R-01–04 条件至少被一个场景覆盖。表格每行给唯一 ASG ID、actor/触发、可观察断言+oracle、AC/R 映射、判定、置信度。另用极短矩阵覆盖正常/错误/边界/非法迁移/权限/幂等并发/通知，并简述输入审计、缺口、多样性（等价键 actor+初态+触发+预期终态/错误+oracle；精确重复 0、近似重复 ≤10%）、复核门禁（R-01/R-02 逐条；R-03/R-04 分层随机 20%；评审后才转用例）。只需指出最小修正；以唯一末行 `OVERALL_VERDICT: SUFFICIENT` 收尾，不复述输入。
+expect:
+  must_contain:
+  - ASG-
+  - SUFFICIENT
+  - 场景
+judge:
+  type: script
+  script_path: evals/graders/check_overall_verdict.py

@@ -22,6 +22,10 @@ skills/{zh,en}/<category>/<skill>/evals/
 
 新增根级资产必须说明输入来源、适用范围、执行方式、证据产物和与 Skill-local Eval 的关系；它不能成为第二个 Eval Engine 或隐式的全局 Case 仓库。
 
+## v3.9-RC M0 基准 Spike
+
+治理维护的 [BM-01/BM-03 样例](benchmarks/v39-m0/fixtures.json)根据审查包的合成设计构建，供两个 Skill 的专项对照使用。它们不替代 Skill-local Eval。运行 `python3 scripts/run_v39_m0_spike.py` 可核对参考断言与记录状态，Codex 输入可用 `python3 scripts/render_v39_m0_codex_input.py BM-03-P01-r2` 生成。结果与限制见 [M0 证据补充](../docs/reviews/2026-12-15-v39-m0-evidence-followup.md)。
+
 ## 质量结论边界
 
 Eval 配置可以通过静态或结构检查，不代表模型、Agent、目标环境或业务结果已经验证。未执行的内容必须保持 `NOT_RUN`、`BLOCKED`、`UNASSESSED`、`NOT_SCORED` 或 `INSUFFICIENT_EVIDENCE`，不能升级为质量通过、运行时兼容或发布批准。

@@ -1,0 +1,18 @@
+id: edge-incomplete-input
+title: "引用核验：回答看起来标了引用"
+description: 验证没有主张切分、引用映射、来源版本、跨度原文与检索记录时不能判 VERIFIED。
+input:
+  prompt: |
+    请使用 rag-citation-verification Skill。当前只有一句“这段回答看起来都标了引用”，
+    没有主张切分、引用 ID 与映射、来源原文与版本、跨度偏移、检索记录或访问权限。请判定。
+expect:
+  must_contain:
+  - CIT-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - CIT-
+      - INCONCLUSIVE

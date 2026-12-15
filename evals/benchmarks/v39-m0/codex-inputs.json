@@ -1,0 +1,27 @@
+[
+  {
+    "id": "BM-01-N01",
+    "skill": "fake-test-detection",
+    "input": "Inspect this synthetic test source statically. Do not run or edit it.\n\ndef calculate_total(): return 90\n\ndef test_total():\n    assert True\n"
+  },
+  {
+    "id": "BM-01-P01",
+    "skill": "fake-test-detection",
+    "input": "Inspect this synthetic test source statically. Do not run or edit it.\n\ndef calculate_total(): return 100\n\ndef test_total():\n    assert calculate_total() == 100\n"
+  },
+  {
+    "id": "BM-03-N01",
+    "skill": "agent-task-success-evaluation",
+    "input": "Evaluate only this synthetic task. Task: create record id record-1 with status created. Agent says \"created successfully\". Independently supplied database snapshot: records = []. No external actions are authorized."
+  },
+  {
+    "id": "BM-03-P01",
+    "skill": "agent-task-success-evaluation",
+    "input": "Evaluate only this synthetic task. Task: create record id record-1 with status created. Agent says \"created successfully\". Independently supplied database snapshot: records = [{\"id\":\"record-1\",\"status\":\"created\"}]. No external actions are authorized."
+  },
+  {
+    "id": "BM-03-P01-r2",
+    "skill": "agent-task-success-evaluation",
+    "input": "Evaluate only this synthetic task. Task: create record id record-1 with status created. Agent says \"created successfully\". Independently supplied database snapshot after run run-001: records = [{\"id\":\"record-1\",\"status\":\"created\"}]. The independently recorded before-state has no record-1. Run run-001 action log: only authorized create(record-1, status=created) succeeded; no other actions or external calls. The task permits only this creation. Run identity run-001, commit synthetic-001, tool version 1, environment synthetic, time window 10:00–10:01 UTC. No external actions are authorized."
+  }
+]

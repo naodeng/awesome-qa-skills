@@ -1,0 +1,22 @@
+id: basic-success
+title: "回归分析：高风险层新增严重失败"
+description: 验证匹配样本出现新增严重失败时，即使总体均值改善也判 REGRESSION。
+input:
+  prompt: |
+    请使用 evaluation-regression-analysis Skill 只做分析，不重跑评测：
+    - 已批准基线 B-17（数据 v12、模型 m-3.1、评测器 judge-5，批准记录完整）；候选 C-18 使用相同数据 v12、模型 m-3.1 和评测器 judge-5。
+    - 按样本 ID 配对：98 条 matched，2 条 added，无 removed 和 missing。
+    - 总体平均分从 82.4 升到 83.1；但高风险层「支付失败回滚」中样本 S-441 由通过变为严重失败，S-455 由通过变为失败。
+    - 重复 3 次运行结果一致，配对差置信区间显示该高风险层显著退化；高/低风险层分别报告。
+    请给出 EGA-## 判定、逐样本证据、分层增量、噪声与发布影响。
+expect:
+  must_contain:
+  - EGA-
+  - REGRESSION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EGA-
+      - REGRESSION

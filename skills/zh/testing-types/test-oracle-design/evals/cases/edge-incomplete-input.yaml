@@ -1,0 +1,22 @@
+id: edge-incomplete-input
+title: 测试 Oracle 设计：缺少业务规则
+description: '验证缺少金额、状态或容差规则时，Skill 不编造期望值，而是标出未知和待确认问题。
+
+  '
+input:
+  prompt: '请使用 test-oracle-design Skill。当前只有一句义务：“用户余额应当正确。”
+
+    没有初始余额、交易规则、精度、币种、并发条件或数据来源。请给出当前可用的受限设计。
+
+    '
+expect:
+  must_contain:
+  - 输入审计
+  - UNKNOWN
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - 输入审计
+      - UNKNOWN

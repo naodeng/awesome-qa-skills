@@ -1,0 +1,33 @@
+id: basic-success
+title: 'Data quality rule design: five dimensions with thresholds'
+description: Verifies SOUND when five-dimension rules carry thresholds, owners, and false-positive handling.
+input:
+  prompt: |
+    Use the data-quality-rule-design skill for a static design of order master-data rules. Use only these synthetic authoritative contracts; do not execute rules or connect to a database.
+
+    - Data object: each orders row is one current order. Fields are order_id UUID, customer_id UUID, amount DECIMAL(12,2) USD, status, created_at UTC, and updated_at UTC. ORD-DQ-2.4 defines all six as required; status is one of PENDING, PAID, CANCELLED, REFUNDED; amount is $0.01–$100,000.00; created_at <= updated_at.
+    - Completeness: ORD-DQ-2.4 §3.1 requires a non-null rate >= 99.9% for each required field per UTC calendar day; the threshold comes from the approved data contract. A daily partition is typically 100,000 rows. Report numerator, denominator, and null row IDs per field.
+    - Uniqueness: order_id is the database primary key; duplicate key count must be 0 on the full UTC daily snapshot under ORD-DQ-2.4 §3.2. Report duplicate keys and row IDs; never deduplicate automatically.
+    - Validity: scan the full daily snapshot in UTC; amount must be within [0.01, 100000.00] USD, status must be in the enum above, and created_at <= updated_at. Bounds and time rule come from ORD-DQ-2.4 §4.2; locate every violating row.
+    - Timeliness: every 15-minute batch has ingestion metadata source_updated_at and warehouse_ingested_at. P95 latency from source_updated_at to warehouse_ingested_at must be <= 5 minutes per approved SLA-08. Record the batch window, sample count, and P95.
+    - Consistency: payments is keyed by order_id and records payment_id, status, captured_amount, and refunded_amount. ORD-DQ-2.4 §5.1 requires daily reconciliation: PENDING orders have no settled capture; PAID orders have exactly one capture within $0.01 of order amount; CANCELLED orders have no capture; REFUNDED orders have a capture and cumulative refunds within $0.01 of captured amount. Missing matches or out-of-tolerance values are violations with IDs from both sides.
+    - Ownership and alerts: Orders Data Steward owns all five dimensions; uniqueness alerts P0, completeness/validity/consistency P1, timeliness P2. Data Platform On-call receives and acknowledges P0/P1/P2 alerts.
+    - False-positive controls: allowlists require a scoped exception_id. Exceptions need Orders Data Owner approval and expire after at most 7 days. For each rule change, sample 5% of daily reports up to 50 rows; target false-positive rate is <= 2%. Above that rate, pause enablement and recalibrate. Record denominator, false positives, waiver reason, and approval.
+    - Governance: current ruleset is version 2.4, approved by Data Governance Owner. Changes run in shadow for 7 days and receive review. If shadow false positives exceed 2% or P0/P1 alerts are unexplained, roll back to version 2.3; preserve versions, approval, rollback reason, and report links.
+
+    - Locator and snapshot: every physical orders row has an immutable unique source_row_id UUID; duplicate order_id findings list every source_row_id. Orders and payments use the same frozen UTC calendar-day snapshot and snapshot_id/watermark; never join across snapshots.
+    - Timeliness calculation: each row also has non-null source_updated_at and warehouse_ingested_at TIMESTAMPTZ. Report either missing value as a completeness violation by source_row_id; do not hide it, and exclude it only from latency arithmetic. Compute P95 per 15-minute UTC batch with nearest-rank rank=ceil(0.95*n), reporting n, rank, P95, and SLA. An empty expected batch is a P2 missing-batch violation and its P95 is NOT_RUN.
+    - Payment contract: payments.order_id is unique with at most one row per order; status is PENDING, SETTLED, or FAILED, and only SETTLED counts as a capture. PENDING/CANCELLED orders require zero settled captures; PAID requires exactly one; REFUNDED requires exactly one and refunded_amount within $0.01 of captured_amount. Split/multiple captures are disallowed; amounts are DECIMAL(12,2); reconcile against the same frozen snapshot.
+    - False-positive sample: the population N is every result for that rule in the same daily report; review min(50, ceil(0.05*N)) rows, ordered by SHA-256(rule_id + source_row_id + snapshot_id). False-positive rate is confirmed false positives divided by rows actually reviewed; record the denominator, exception reason, and approval.
+    Give the DQR-## verdict, five rule dimensions, threshold rationale, windows, owners, alerts, false-positive handling, and governance evidence. State that this is a design review only; do not execute rules or approve go-live.
+expect:
+  must_contain:
+  - DQR-
+  - SOUND
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - DQR-
+      - SOUND

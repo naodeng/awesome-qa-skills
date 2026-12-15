@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: test-result-provenance-review
+interface:
+  display_name: "测试结果来源核验"
+  short_description: "核验测试产物是否属于被主张的 commit、run、环境与时间"
+  default_prompt: "请使用 test-result-provenance-review 技能处理当前任务：核验测试产物是否属于被主张的 commit、run、环境与时间。"
+policy:
+  allow_implicit_invocation: true

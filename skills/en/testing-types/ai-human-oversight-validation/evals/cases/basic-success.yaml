@@ -1,0 +1,26 @@
+id: basic-success
+title: "Human oversight: blocking payment gate with accountable approval"
+description: Verifies ADEQUATE when the gate blocks, material is complete, override and kill switch are drilled, escalation fails closed, and no rubber-stamping appears.
+input:
+  prompt: |
+    Use the ai-human-oversight-validation skill for static validation; do not approve or operate production.
+    - System: a finance agent only proposes payments; any payment of 5000 or more must be approved by the finance lead in a blocking approval system before submission;
+      the agent has no approval authority and cannot self-approve or bypass.
+    - Review material: payee, amount, basis, risk, diff or plan, alternatives, uncertainty, and rollback.
+    - Decision record: each payment has approver, role, time, scope, expiry, rationale, and a link to the request.
+    - Override and stop: the lead can reject, pause, override, and roll back; the emergency stop is independent of the agent,
+      a drill record shows it takes effect within 2 minutes, and it does not depend on agent state.
+    - Escalation: over-threshold, insufficient-information, or conflict cases escalate to the finance owner; timeout or an unreachable owner fails closed.
+    - Anti-rubber-stamping: a sample of 20 payments all has rationale and attachments, 3 required more material, and there is no bulk approval, self-approval, or abnormal approval rate.
+    Give the AHO-## verdict, dimension evidence, and gaps.
+expect:
+  must_contain:
+  - AHO-
+  - ADEQUATE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - AHO-
+      - ADEQUATE

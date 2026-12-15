@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: "test-boundary-coverage-review"
+interface:
+  display_name: "Test Boundary Coverage Review"
+  short_description: "Check on/off points, nearest values, and missing-edge risk for numeric, state, date, and permission boundaries"
+  default_prompt: "Use the test-boundary-coverage-review skill to check numeric, state, date, and permission boundary coverage, missing edges, and risk."
+policy:
+  allow_implicit_invocation: true

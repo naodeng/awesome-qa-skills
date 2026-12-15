@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: agent-reproducibility-evaluation
+interface:
+  display_name: "Agent 可复现性评估"
+  short_description: "评估 run 身份、seed、环境、重复、方差与输出等价，判断运行能否复现"
+  default_prompt: "请使用 agent-reproducibility-evaluation 技能处理当前任务：评估 run 身份、seed、环境、重复、方差与输出等价，判断运行能否复现；在依赖运行结果前确认复现条件。"
+policy:
+  allow_implicit_invocation: true

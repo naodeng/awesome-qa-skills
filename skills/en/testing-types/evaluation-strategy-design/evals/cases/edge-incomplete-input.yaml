@@ -1,0 +1,19 @@
+id: edge-incomplete-input
+title: "Evaluation strategy design: no risk, budget, or baseline"
+description: Verifies INCONCLUSIVE when task risk, evaluation goal, budget, baseline, and authorization are missing.
+input:
+  prompt: |
+    Use the evaluation-strategy-design skill. The only supplied statement is "help me design an evaluation plan".
+    There is no task risk or failure cost, no evaluation goal or success criteria, no budget, no existing baseline,
+    and no authorization scope. Give the verdict.
+expect:
+  must_contain:
+  - EVS-
+  - INCONCLUSIVE
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - EVS-
+      - INCONCLUSIVE

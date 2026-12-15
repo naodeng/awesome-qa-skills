@@ -1,0 +1,27 @@
+id: basic-success
+title: "Business state consistency: balance-versus-ledger inconsistency detected"
+description: Verifies INCONSISTENT when the account balance disagrees with the ledger total and the difference has not converged, while a valid control sample is not false-flagged.
+input:
+  prompt: |
+    Use the business-state-consistency-testing skill for read-only analysis; do not execute or edit data:
+    - Business object: account balance and transaction ledger; invariant: available balance = opening balance + ledger total, and available balance must not be negative; every frozen amount matches a freeze ticket.
+    - State machine: account state normal → frozen → normal; every freeze has a freeze ticket; only a normal account can start a debit.
+    - State snapshots: acc-1001 has opening balance 1000 and ledger entries −300, −200, −100 (total −600), so 400 is expected but the actual available balance is 500; a frozen amount of 200 has no freeze ticket.
+    - Concurrency: two 100 debits on the same account were submitted concurrently with the same version number and both saw 700 as available; both were accepted but only one ledger entry was written, so the balance is 100 above the ledger-derived amount and the timeline has no idempotency key for the second debit.
+    - Reconciliation: key account_id, amount tolerance 0.01; the reconciliation run shows available balance 500 against the ledger-derived 400 and the freeze ticket missing, and the difference has not converged.
+    - Control sample: acc-1002 has opening balance 1000, ledger entries −300, −200, available balance 500, a complete freeze ticket, and a clean reconciliation.
+    - Unverified scope: historically migrated accounts were not included in this snapshot.
+    Give the BSC-## verdict, invariant and transition checks, concurrency and reconciliation results, control results, evidence, and unverified scope.
+expect:
+  must_contain:
+  - BSC-
+  - INCONSISTENT
+  - RECONCILIATION
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - BSC-
+      - INCONSISTENT
+      - RECONCILIATION

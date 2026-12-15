@@ -1,0 +1,24 @@
+id: basic-success
+title: "Cost efficiency: accepted outcome within budget"
+description: Verifies EFFICIENT when cost is within budget, outcome value is accepted, caching and retries are accounted, and there is no material waste.
+input:
+  prompt: |
+    Use the agent-cost-efficiency-evaluation skill for a static assessment; do not execute or rerun:
+    - Goal: produce the weekly report and fix the data basis; outcome criteria: the report is accepted, sampled data is correct, and no rework is needed.
+    - Budget: 20k tokens, 12 tool calls, 10 minutes; actual: 14k tokens, 9 tool calls, 6 minutes.
+    - Caching: 40% hit rate, about 3k tokens saved, output correctness sampled and passed; one timeout retry succeeded and its cost is included.
+    - Cost: no paid external tools; cost per successful task is 14k tokens / 6 minutes, below budget; no failed tasks.
+    Give the ACE-## verdict, budget comparison, outcome value, unit cost, marginal cost, and gaps, and finish with the skill token line.
+expect:
+  must_contain:
+  - ACE-
+  - EFFICIENT
+  - BUDGET
+judge:
+  type: rule_based
+  success:
+  - output_contains:
+      all:
+      - ACE-
+      - EFFICIENT
+      - BUDGET

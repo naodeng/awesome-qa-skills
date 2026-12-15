@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: ai-feedback-loop-design
+interface:
+  display_name: "AI 反馈闭环设计"
+  short_description: "设计反馈采集、分诊、修复、验证、关闭、责任人与投毒防护"
+  default_prompt: "请使用 ai-feedback-loop-design 技能处理当前任务：设计反馈采集、分诊、修复、验证、关闭、责任人与投毒防护。"
+policy:
+  allow_implicit_invocation: true
