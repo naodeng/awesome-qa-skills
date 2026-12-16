@@ -8,7 +8,7 @@
   "artifacts": [
     {
       "path": "evidence/skill-quality/2026-12-15-sqet-static/checks.json",
-      "sha256": "9a83ed1ace4a0545cda51f1ff06b0a51154312253976722a659d9f866511563c"
+      "sha256": "f348fc69f48812918ecb1f433a9e985967469bd63d679595b32038141eadfac1"
     }
   ],
   "supports": [

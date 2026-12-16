@@ -28,12 +28,12 @@
     {
       "id": "static",
       "path": "evidence/skill-quality/2026-12-15-sqet-static/zh-static-review.json",
-      "sha256": "1486441d033f956e821ebde913dc43fab88c846e41edab2b051cece9578bfaa2"
+      "sha256": "5738fd55024c93ffda6f39f2d8c7e6f81e3a89904b30b9a3c10cc7e206711ef5"
     },
     {
       "id": "decision",
       "path": "evidence/skill-quality/2026-12-15-sqet-static/zh-level-review.json",
-      "sha256": "b4091a96e9150a64e2e34dc38b8e6271800b40f73fcb4f755c75f3c3a18912d7"
+      "sha256": "84fd99189b7baae611f68a8112c5320dc0e089ea355c33b4666d33e35828e7d7"
     }
   ],
   "claims": [

@@ -21,7 +21,7 @@
         "python3",
         "scripts/validate_agents_metadata.py",
         "--report",
-        "/private/tmp/sqet-static-metadata.md"
+        "${TMPDIR}/sqet-static-metadata.md"
       ],
       "exit_code": 0,
       "status": "PASS"
