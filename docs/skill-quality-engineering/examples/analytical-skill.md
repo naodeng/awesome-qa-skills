@@ -4,7 +4,7 @@
 
 ## 当前范围
 
-[当前中文质量档案](../../../evidence/skill-quality/profiles/functional-testing-zh.json)绑定当前包哈希，范围是静态检查，达成 L1。它没有当前模型行为、自然选择、增益或业务验收证据。下表中的历史结果只用于说明已知行为和 Eval 限制。
+[当前中文质量档案](../../../evidence/skill-quality/profiles/functional-testing-zh.json)绑定当前包哈希，范围是静态检查，达成 L1。Q1/Q3 证据等级为 E1，整体最高也为 E1。它没有当前模型行为、自然选择、增益或业务验收证据。下表中的历史结果只用于说明已知行为和 Eval 限制。
 
 ## 行为到 Case 的追溯
 

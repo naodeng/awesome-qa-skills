@@ -24,7 +24,9 @@ The [current evidence review](./CURRENT_EVIDENCE_REVIEW_EN.md) records differenc
 
 The [analytical example](./examples/analytical-skill_EN.md) links behaviors to cases and historical evidence.
 
-[Evaluation design](./EVALUATION_DESIGN_EN.md) · [Analytical example](./examples/analytical-skill_EN.md) · [Executable example](./examples/executable-skill_EN.md) · [Router example](./examples/router-skill_EN.md)
+[Evaluation design](./EVALUATION_DESIGN_EN.md)
+
+[Executable example](./examples/executable-skill_EN.md) · [Router example](./examples/router-skill_EN.md)
 
 ### Templates
 
@@ -32,6 +34,7 @@ The [analytical example](./examples/analytical-skill_EN.md) links behaviors to c
 - [Evidence Report](./templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md)
 - [Quality CI Guide](./templates/SKILL_QUALITY_CI_GUIDE.md)
 - [Quality Profile](./templates/SKILL_QUALITY_PROFILE_TEMPLATE.md)
+- [Quality Profile JSON starter](./templates/SKILL_QUALITY_PROFILE_STARTER.json): a language-neutral starter structure for the validator.
 - [Risk Profile](./templates/SKILL_RISK_PROFILE_TEMPLATE.md)
 
 - [BENCHMARK_PLAN_TEMPLATE](./templates/BENCHMARK_PLAN_TEMPLATE.md)

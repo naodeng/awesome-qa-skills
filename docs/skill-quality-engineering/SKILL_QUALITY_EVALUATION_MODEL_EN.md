@@ -394,10 +394,10 @@ Expected for all maintained Skills.
 Adds:
 
 - Positive Eval;
-- Negative Eval;
+- Negative Eval, selected by risk with applicability recorded;
 - Boundary Eval where applicable;
 - Behavior Contract;
-- basic regression.
+- basic regression when known failures apply.
 
 Answers: Have the Skill's critical behaviors been verified?
 
@@ -446,11 +446,11 @@ Levels are cumulative recommendations for this Toolkit. Record the package ident
 | Multiple environments and real-project evidence | — | — | — | Required |
 | Longitudinal evidence | — | — | — | Required |
 
-L2 behavioral checks require observed outputs with a valid oracle. Configuration validation alone is insufficient. Record explicit invocation separately from natural selection. L3 runtime evidence is limited to the observed host and configuration. L4 requires documented project acceptance and historical observations. Specify the sampling plan and limits before execution.
+L2 behavioral checks require observed outputs with a valid oracle. Configuration validation alone is insufficient. Record applicability for negative, boundary and known-failure regression checks. Applicable checks need a passing result with scoped evidence; mark an inapplicable check `NOT_RUN` with a reason. Record explicit invocation separately from natural selection. L3 runtime evidence is limited to the observed host and configuration. L4 requires documented project acceptance and historical observations. Specify the sampling plan and limits before execution.
 
 ### Evidence mapping and claims
 
-E1 covers static and structural checks, including Eval configuration validation. E2 covers executed assertions and evaluations; record whether a real model was involved. E3 requires observed Agent execution with identified host, model and scope. E4 requires real-project evidence. These categories describe evidence sources. Record human review separately and keep the repository's canonical evidence states and failure classifications from the [Skill Evaluation Contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md). Record evidence per claim and domain; the strongest source does not validate every domain.
+E1 covers static and structural checks, including Eval configuration validation. E2 covers executed assertions and evaluations; record whether a real model was involved. E3 requires observed Agent execution with identified host, model and scope. E4 requires real-project evidence. These categories describe evidence sources. Record human review separately and keep the repository's canonical evidence states and failure classifications from the [Skill Evaluation Contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md). Record an evidence level for each domain in the Quality Profile; the strongest source does not validate every domain.
 
 | Claim | Minimum evidence |
 |---|---|

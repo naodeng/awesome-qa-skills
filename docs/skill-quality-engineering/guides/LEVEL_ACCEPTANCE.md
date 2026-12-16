@@ -16,7 +16,15 @@
 | 多环境与项目验收 | — | — | — | 必需 |
 | 长期证据 | — | — | — | 必需 |
 
-必需项有 FAIL、BLOCKED 或 NOT_RUN 时，不授予相应等级。适用性例外需写明理由。没有充分证据时保留较低等级或标记 UNASSESSED。等级不是发布批准。
+适用的必需项有 FAIL、BLOCKED 或 NOT_RUN 时，不授予相应等级。不适用项需使用 `status: NOT_RUN`、`applicability: not_applicable` 并写明 `reason`；适用项使用 `applicability: required` 并提供通过证据。没有充分证据时保留较低等级或标记 UNASSESSED。等级不是发布批准。
+
+```yaml
+negative:
+  status: NOT_RUN
+  applicability: not_applicable
+  reason: "本范围没有相邻能力或负向触发风险"
+  evidence_ids: []
+```
 
 评审记录用 `requirements` 为每项关联检查状态和证据 ID。校验器核对累计要求、包身份、范围与证据引用。静态检查通过不能证明 Agent 行为。
 

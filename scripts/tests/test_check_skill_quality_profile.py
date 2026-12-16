@@ -8,8 +8,11 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.check_skill_quality_profile import (
-    DOMAIN_CHECK, LEVEL_CHECKS, OBSERVED_CHECKS, audit_snapshot, changed_paths, digest, package_manifest, recommend, repo_file, validate_profile,
+    CONDITIONAL_LEVEL_CHECKS, DOMAIN_CHECK, LEVEL_CHECKS, OBSERVED_CHECKS, audit_snapshot, changed_paths,
+    digest, package_manifest, recommend, repo_file, validate_profile,
 )
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class QualityProfileTests(unittest.TestCase):
@@ -25,7 +28,9 @@ class QualityProfileTests(unittest.TestCase):
             "schema": "skill-quality-profile/v1",
             "skill_dir": self.skill.relative_to(self.root).as_posix(),
             "package_sha256": self.hash, "language": "zh", "target_level": "L2",
-            "attained_level": None, "domains": {f"Q{i}": "UNASSESSED" for i in range(1, 8)},
+            "attained_level": None, "highest_evidence_level": None,
+            "domains": {f"Q{i}": "UNASSESSED" for i in range(1, 8)},
+            "domain_evidence_levels": {f"Q{i}": None for i in range(1, 8)},
             "domain_evidence": {}, "evidence": [], "claims": [],
         }
 
@@ -58,6 +63,12 @@ class QualityProfileTests(unittest.TestCase):
 
     def test_unassessed_profile_is_valid(self):
         self.assertEqual(validate_profile(self.profile, self.root), [])
+
+    def test_json_profile_starter_matches_validator(self):
+        starter = json.loads((REPO_ROOT / "docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_STARTER.json").read_text(encoding="utf-8"))
+        starter.update(skill_dir=self.skill.relative_to(self.root).as_posix(), package_sha256=self.hash,
+                       language="zh", scope="sample scope")
+        self.assertEqual(validate_profile(starter, self.root), [])
 
     def test_stale_package_and_unbacked_pass_are_rejected(self):
         (self.skill / "SKILL.md").write_text("changed", encoding="utf-8")
@@ -98,6 +109,8 @@ class QualityProfileTests(unittest.TestCase):
         })
         self.profile.update(evidence=[review],
                             domain_evidence={"Q4": ["review"]},
+                            domain_evidence_levels={**self.profile["domain_evidence_levels"], "Q4": "E2"},
+                            highest_evidence_level="E2",
                             claims=[{"id": "c", "kind": "behavior", "scope": "sample text task",
                                      "status": "PASS", "evidence_ids": ["review"]}])
         self.profile["domains"]["Q4"] = "PASS"
@@ -119,13 +132,18 @@ class QualityProfileTests(unittest.TestCase):
                                      for c in checks if c in OBSERVED_CHECKS]})
         decision = self.save("evidence/decision.json", {
             **common, "attained_level": "L4",
-            "requirements": {c: {"status": "PASS", "evidence_ids": ["observed"]} for c in checks}})
+            "requirements": {c: ({"status": "PASS", "applicability": "required",
+                                  "evidence_ids": ["observed"]} if c in CONDITIONAL_LEVEL_CHECKS
+                                 else {"status": "PASS", "evidence_ids": ["observed"]})
+                             for c in checks}})
         self.profile.update(scope="sample scope", attained_level="L4", level_review="decision",
                             evidence=[observed, decision])
         self.assertTrue(any("level requires" in e for e in validate_profile(self.profile, self.root)))
         for domain in ("Q1", "Q2", "Q3", "Q4", "Q6", "Q7"):
             self.profile["domains"][domain] = "PASS"
             self.profile["domain_evidence"][domain] = ["observed"]
+            self.profile["domain_evidence_levels"][domain] = "E4"
+        self.profile["highest_evidence_level"] = "E4"
         self.assertEqual(validate_profile(self.profile, self.root), [])
         self.profile["scope"] = "other"
         self.assertTrue(any("scope" in e for e in validate_profile(self.profile, self.root)))
@@ -136,6 +154,26 @@ class QualityProfileTests(unittest.TestCase):
         path.write_text(json.dumps(record))
         decision["sha256"] = digest(path)
         self.assertTrue(any("runtime" in e for e in validate_profile(self.profile, self.root)))
+        observed_path = self.root / observed["path"]
+        observed_record = json.loads(observed_path.read_text(encoding="utf-8"))
+        observed_record["checks"].remove("negative")
+        observed_record["artifacts"] = [
+            artifact for artifact in observed_record["artifacts"]
+            if json.loads((self.root / artifact["path"]).read_text(encoding="utf-8")).get("check") != "negative"
+        ]
+        observed_path.write_text(json.dumps(observed_record), encoding="utf-8")
+        observed["sha256"] = digest(observed_path)
+        record["requirements"]["runtime"]["evidence_ids"] = ["observed"]
+        record["requirements"]["negative"] = {
+            "status": "NOT_RUN", "applicability": "not_applicable",
+            "reason": "No negative-trigger risk in this scope", "evidence_ids": []}
+        path.write_text(json.dumps(record), encoding="utf-8")
+        decision["sha256"] = digest(path)
+        self.assertEqual(validate_profile(self.profile, self.root), [])
+        record["requirements"]["negative"].pop("applicability")
+        path.write_text(json.dumps(record), encoding="utf-8")
+        decision["sha256"] = digest(path)
+        self.assertTrue(any("applicability" in e for e in validate_profile(self.profile, self.root)))
 
     def test_claim_requires_specific_review_check(self):
         source = self.save("evidence/source.json", {"observation": "fixture"})

@@ -1,0 +1,32 @@
+{
+  "schema": "skill-quality-profile/v1",
+  "skill_dir": "skills/zh/testing-types/functional-testing",
+  "package_sha256": "<replace with scripts/check_skill_quality_profile.py fingerprint output>",
+  "language": "zh",
+  "scope": "<reviewed scope>",
+  "target_level": "L1",
+  "attained_level": null,
+  "level_review": null,
+  "highest_evidence_level": null,
+  "domains": {
+    "Q1": "UNASSESSED",
+    "Q2": "UNASSESSED",
+    "Q3": "UNASSESSED",
+    "Q4": "UNASSESSED",
+    "Q5": "UNASSESSED",
+    "Q6": "UNASSESSED",
+    "Q7": "UNASSESSED"
+  },
+  "domain_evidence_levels": {
+    "Q1": null,
+    "Q2": null,
+    "Q3": null,
+    "Q4": null,
+    "Q5": null,
+    "Q6": null,
+    "Q7": null
+  },
+  "domain_evidence": {},
+  "evidence": [],
+  "claims": []
+}

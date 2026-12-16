@@ -31,11 +31,22 @@ The command invokes the model configured by the Eval and may incur cost. It writ
 
 ## 5. Create and review a quality profile
 
-Copy the [Quality Profile template](./templates/SKILL_QUALITY_PROFILE_TEMPLATE.md), then fill in the package fingerprint, scope, claims and evidence references.
+Copy the [machine-readable Quality Profile starter](./templates/SKILL_QUALITY_PROFILE_STARTER.json), generate the current package fingerprint and edit the JSON:
 
 ```bash
-python3 scripts/check_skill_quality_profile.py validate evidence/skill-quality/profiles/PROFILE.json
-python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/PROFILE.json
+cp docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_STARTER.json \
+  evidence/skill-quality/profiles/functional-testing-en.json
+python3 scripts/check_skill_quality_profile.py fingerprint \
+  skills/en/testing-types/functional-testing
+```
+
+Put the output in `package_sha256` and confirm `skill_dir` and `language`. The Markdown [Quality Profile template](./templates/SKILL_QUALITY_PROFILE_TEMPLATE.md) is a review worksheet, not JSON input. Set domain states, per-domain evidence levels, claims and references only when supported by reviewed evidence; leave unsupported domains `UNASSESSED` with a `null` evidence level.
+
+Save and complete the profile, then run:
+
+```bash
+python3 scripts/check_skill_quality_profile.py validate evidence/skill-quality/profiles/functional-testing-en.json
+python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/functional-testing-en.json
 ```
 
 `validate` checks structure and provenance. Reviewers still inspect source artifacts and conclusions. See the [guide index](./guides/README_EN.md) for Benchmark, Judge and evidence inheritance guidance.

@@ -7,6 +7,7 @@
   "target_level": "L2",
   "attained_level": "L1",
   "level_review": "decision",
+  "highest_evidence_level": "E1",
   "domains": {
     "Q1": "PASS",
     "Q2": "UNASSESSED",
@@ -23,6 +24,15 @@
     "Q3": [
       "static"
     ]
+  },
+  "domain_evidence_levels": {
+    "Q1": "E1",
+    "Q2": null,
+    "Q3": "E1",
+    "Q4": null,
+    "Q5": null,
+    "Q6": null,
+    "Q7": null
   },
   "evidence": [
     {

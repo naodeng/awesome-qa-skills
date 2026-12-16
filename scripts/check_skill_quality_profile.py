@@ -22,12 +22,15 @@ else:
 CLAIM_KINDS = {"eval_pass", "conformance", "behavior", "selection", "compatibility", "uplift", "stable", "project"}
 STATES = {"PASS", "FAIL", "BLOCKED", "NOT_RUN", "NOT_SCORED", "UNASSESSED", "INSUFFICIENT_EVIDENCE"}
 DOMAINS = {f"Q{i}" for i in range(1, 8)}
+EVIDENCE_LEVELS = {"E1", "E2", "E3", "E4"}
 LEVEL_CHECKS = {
     "L1": {"specification", "package"},
-    "L2": {"design_review", "behavior_contract", "positive", "incomplete_input", "boundary_review"},
+    "L2": {"design_review", "behavior_contract", "positive", "incomplete_input",
+           "negative", "boundary_review", "basic_regression"},
     "L3": {"critical_regression", "runtime", "repeated_behavior"},
     "L4": {"multiple_environments", "project_acceptance", "longitudinal"},
 }
+CONDITIONAL_LEVEL_CHECKS = {"negative", "boundary_review", "basic_regression"}
 LEVEL_DOMAINS = {
     "L1": {"Q1", "Q3"}, "L2": {"Q2", "Q4"}, "L3": {"Q7"}, "L4": {"Q6", "Q7"},
 }
@@ -44,7 +47,8 @@ DOMAIN_CHECK = {
 OBSERVED_CHECKS = {
     "behavior_observed", "selection_trace", "runtime_compatibility", "controlled_uplift",
     "repeated_behavior", "project_acceptance", "critical_regression", "runtime",
-    "multiple_environments", "longitudinal", "positive", "incomplete_input",
+    "multiple_environments", "longitudinal", "positive", "incomplete_input", "negative",
+    "boundary_review", "basic_regression",
 }
 
 
@@ -126,6 +130,16 @@ def validate_profile(profile: dict, root: Path) -> list[str]:
             not isinstance(state, str) or state not in STATES for state in domains.values()
         ):
             errors.append("domains must contain Q1–Q7 with canonical states")
+        evidence_levels = profile.get("domain_evidence_levels")
+        if not isinstance(evidence_levels, dict) or set(evidence_levels) != DOMAINS or any(
+            level is not None and (not isinstance(level, str) or level not in EVIDENCE_LEVELS)
+            for level in evidence_levels.values()
+        ):
+            errors.append("domain_evidence_levels must contain Q1–Q7 with E1–E4 or null")
+        else:
+            highest = max(evidence_levels.values(), key=lambda value: int(value[1:]) if value else 0)
+            if profile.get("highest_evidence_level") != highest:
+                errors.append("highest_evidence_level must match the highest per-domain evidence level")
         evidence = profile.get("evidence")
         claims = profile.get("claims")
         if not isinstance(evidence, list) or not isinstance(claims, list):
@@ -316,8 +330,11 @@ def validate_profile(profile: dict, root: Path) -> list[str]:
                 errors.append(f"{domain}: invalid reviewed evidence")
             elif state == "PASS" and not refs:
                 errors.append(f"{domain}: PASS requires reviewed evidence")
-            elif domain == "Q5" and state == "PASS" and not all(
-                valid[ref].get("uplift_improved") for ref in refs
+            if isinstance(evidence_levels, dict) and domain in evidence_levels:
+                if bool(refs) != (evidence_levels[domain] is not None):
+                    errors.append(f"{domain}: evidence level must match whether reviewed evidence is referenced")
+            if domain == "Q5" and state == "PASS" and not all(
+                valid.get(ref, {}).get("uplift_improved") for ref in refs
             ):
                 errors.append("Q5: PASS requires an improved primary metric in each referenced review")
         level = profile.get("attained_level")
@@ -338,8 +355,19 @@ def validate_profile(profile: dict, root: Path) -> list[str]:
                     requirements = {}
                 for check in sorted(required):
                     entry = requirements.get(check)
+                    if not isinstance(entry, dict):
+                        errors.append(f"level requirement {check}: passing scoped evidence required")
+                        continue
+                    if check in CONDITIONAL_LEVEL_CHECKS:
+                        applicability = entry.get("applicability")
+                        if applicability == "not_applicable":
+                            if entry.get("status") != "NOT_RUN" or not isinstance(entry.get("reason"), str) or not entry["reason"].strip() or entry.get("evidence_ids", []):
+                                errors.append(f"level requirement {check}: not_applicable requires NOT_RUN, a reason and no evidence")
+                            continue
+                        if applicability != "required":
+                            errors.append(f"level requirement {check}: applicability must be required or not_applicable")
                     refs = entry.get("evidence_ids") if isinstance(entry, dict) else None
-                    if not isinstance(entry, dict) or entry.get("status") != "PASS" or not isinstance(refs, list) or not refs or any(
+                    if entry.get("status") != "PASS" or not isinstance(refs, list) or not refs or any(
                         not isinstance(r, str) or r == ref or check not in valid.get(r, {}).get("checks", set())
                         or valid.get(r, {}).get("scope") != scope for r in refs
                     ):
@@ -510,7 +538,9 @@ def main() -> int:
                 print(f"Package: {profile['package_sha256']}  ")
                 print(f"Target: {profile['target_level']} · Reviewed level: {profile.get('attained_level') or 'UNASSESSED'}\n")
                 for domain, state in sorted(profile["domains"].items()):
-                    print(f"- {domain}: {state}")
+                    level = profile["domain_evidence_levels"][domain] or "—"
+                    print(f"- {domain}: {state} ({level})")
+                print(f"\nHighest evidence level: {profile['highest_evidence_level'] or 'None'}")
                 print("\n## Claims")
                 for claim in profile["claims"]:
                     print(f"- {claim['id']}: {claim['status']} ({claim['scope']})")

@@ -4,7 +4,7 @@
 
 ## Current scope
 
-The [current English Quality Profile](../../../evidence/skill-quality/profiles/functional-testing-en.json) is bound to the current package hash, covers static checks and attains L1. It has no current model behavior, natural selection, uplift or business-acceptance evidence. Historical results below describe known behavior and Eval limitations only.
+The [current English Quality Profile](../../../evidence/skill-quality/profiles/functional-testing-en.json) is bound to the current package hash, covers static checks and attains L1. Q1/Q3 evidence is E1, which is also the profile's highest evidence level. There is no current model behavior, natural selection, uplift or business-acceptance evidence. Historical results below describe known behavior and Eval limitations only.
 
 ## Trace behavior to cases
 

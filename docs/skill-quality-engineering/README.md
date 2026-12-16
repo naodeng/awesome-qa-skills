@@ -24,7 +24,9 @@ SQET 是 Awesome QA Skills 的 Skill 质量工程方法层，用于设计、评�
 
 [分析型案例](./examples/analytical-skill.md)连接行为、用例与历史证据。
 
-[评测设计](./EVALUATION_DESIGN.md) · [分析型案例](./examples/analytical-skill.md) · [执行型案例](./examples/executable-skill.md) · [Router 案例](./examples/router-skill.md)
+[评测设计](./EVALUATION_DESIGN.md)
+
+[执行型案例](./examples/executable-skill.md) · [Router 案例](./examples/router-skill.md)
 
 ### 模板
 
@@ -32,6 +34,7 @@ SQET 是 Awesome QA Skills 的 Skill 质量工程方法层，用于设计、评�
 - [Evidence Report](./templates/SKILL_EVIDENCE_REPORT_TEMPLATE_ZH.md)
 - [Quality CI Guide](./templates/SKILL_QUALITY_CI_GUIDE_ZH.md)
 - [Quality Profile](./templates/SKILL_QUALITY_PROFILE_TEMPLATE_ZH.md)
+- [Quality Profile JSON Starter](./templates/SKILL_QUALITY_PROFILE_STARTER.json)：校验器可读取的语言无关档案起始结构。
 - [Risk Profile](./templates/SKILL_RISK_PROFILE_TEMPLATE_ZH.md)
 
 - [BENCHMARK_PLAN_TEMPLATE](./templates/BENCHMARK_PLAN_TEMPLATE_ZH.md)
