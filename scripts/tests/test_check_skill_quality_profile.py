@@ -247,6 +247,49 @@ class QualityProfileTests(unittest.TestCase):
         review.update(self.save("evidence/review.json", record))
         self.assertEqual(validate_profile(self.profile, self.root), [])
 
+    def test_nested_native_evidence_requires_matching_inheritance(self):
+        previous = self.run_evidence()
+        manifest_path = self.root / previous["path"]
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        old_hash = "a" * 64
+        raw = self.save("runs/raw.json", {"cases": [{"case_id": "basic", "status": "FAIL"}]})
+        manifest.update(skill_package_sha256=old_hash, status="FAIL", process_exit_code=1,
+                        cases=[{"case_id": "basic", "status": "FAIL"}], raw_report_sha256=raw["sha256"])
+        previous.update(self.save(previous["path"], manifest))
+        observation = self.observation("behavior_observed", "task", previous)
+        record = {"schema": "skill-quality-review/v1", "skill_id": "sample", "package_sha256": self.hash,
+                  "status": "PASS", "reviewer": "reviewer", "scope": "task", "supports": ["behavior"],
+                  "domains": ["Q4"], "checks": ["behavior_observed"], "artifacts": [observation]}
+        review = self.save("evidence/review.json", record)
+        self.profile.update(evidence=[review], domain_evidence={"Q4": ["review"]},
+                            domain_evidence_levels={**self.profile["domain_evidence_levels"], "Q4": "E2"},
+                            highest_evidence_level="E2", claims=[{
+                                "id": "c", "kind": "behavior", "scope": "task", "status": "PASS",
+                                "evidence_ids": ["review"]}])
+        self.profile["domains"]["Q4"] = "PASS"
+        self.assertTrue(any("inheritance" in e for e in validate_profile(self.profile, self.root)))
+
+        previous = self.save("evidence/previous.json", {
+            "schema": "skill-quality-review/v1", "package_sha256": old_hash, "status": "PASS"})
+        record["artifacts"] = [self.observation("behavior_observed", "task", previous)]
+        record["inheritance"] = {"previous_package_sha256": old_hash, "source": previous,
+                                 "rationale": "Reviewed unchanged behavior", "changed_areas": "formatting",
+                                 "revalidation": "Rechecked the affected scope"}
+        review.update(self.save("evidence/review.json", record))
+        self.assertEqual(validate_profile(self.profile, self.root), [])
+
+        other = self.save("evidence/other.json", {
+            "schema": "skill-quality-review/v1", "package_sha256": "b" * 64})
+        observation = self.observation("behavior_observed", "task", other)
+        record["artifacts"] = [observation]
+        review.update(self.save("evidence/review.json", record))
+        self.assertTrue(any("inheritance" in e for e in validate_profile(self.profile, self.root)))
+
+        other = self.save("evidence/other.json", {"schema": "skill-quality-review/v1"})
+        record["artifacts"] = [self.observation("behavior_observed", "task", other)]
+        review.update(self.save("evidence/review.json", record))
+        self.assertTrue(any("package SHA-256" in e for e in validate_profile(self.profile, self.root)))
+
     def test_unstable_run_and_duplicate_ids_are_rejected(self):
         item = self.run_evidence()
         path = self.root / item["path"]

@@ -92,7 +92,7 @@ def comparison_improved(comparison: object) -> bool:
 
 
 def recorded_package(path: Path) -> str | None:
-    """Read package identity from a recognized evidence record, when present."""
+    """Read and validate the package identity of a recognized evidence record."""
     if path.suffix != ".json":
         return None
     try:
@@ -100,10 +100,14 @@ def recorded_package(path: Path) -> str | None:
     except (ValueError, UnicodeError):
         return None
     if record.get("record_version") == "skill-up-run-manifest/v1":
-        return record.get("skill_package_sha256")
-    if record.get("schema") == "skill-quality-review/v1":
-        return record.get("package_sha256")
-    return None
+        package = record.get("skill_package_sha256")
+    elif record.get("schema") in {"skill-quality-review/v1", "skill-quality-observation/v1"}:
+        package = record.get("package_sha256")
+    else:
+        return None
+    if not isinstance(package, str) or len(package) != 64 or any(c not in "0123456789abcdef" for c in package):
+        raise ValueError("evidence record lacks a valid package SHA-256")
+    return package
 
 
 def validate_profile(profile: dict, root: Path) -> list[str]:
@@ -262,6 +266,9 @@ def validate_profile(profile: dict, root: Path) -> list[str]:
                             native_path = repo_file(root, native.get("path"))
                             if native_path in {path, source} or digest(native_path) != native.get("sha256"):
                                 raise ValueError("observation artifact hash or reference mismatch")
+                            source_package = recorded_package(native_path)
+                            if source_package and source_package != package_hash:
+                                prior_sources.append((native_path, source_package))
                             native_paths.add(native_path)
                         if check == "selection_trace":
                             trace_path = repo_file(root, metadata.get("trace_path"))
