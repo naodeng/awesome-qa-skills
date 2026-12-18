@@ -26,6 +26,15 @@ Analyze requirements from a QA perspective and turn them into clear risks, gaps,
 - Focus on issues that affect delivery, quality, or testability.
 - Do not restate the whole document without adding value.
 
+## Design and decisions
+
+- Split independently acceptable behaviors in Requirement Understanding. Capture source, actor/resource, initial state, trigger, action and observable outcome. In Testability Impact link each rule to test points and acceptance evidence. Label proposed criteria separately.
+- For limits check units, precision, nulls and endpoint inclusion. For combined conditions list combinations and precedence. For states map origin, event, destination and forbidden transitions. Separate explicit prohibitions from unspecified behavior.
+- Compare versions for additions, changes and removals. Trace dependencies, existing data and affected regression points. For integrations consider failure, retry, compensation and duplicate requests. Raise performance, security or compatibility questions only where relevant.
+- Rank questions by the decisions they block. Cite conflicting passages, impacted points and evidence needed to close each question. Allow no gaps for complete rules within scope.
+- Carry supplied requirement, test point, scenario and case IDs in Trace. Label local IDs and their sources when absent. Expand only applicable dimensions and mark unknowns for confirmation.
+- Mark each rule CONFIRMED, OPEN or CONFLICT. Give each test point its own ID, input, observable outcome and rule source. Identify points blocked by unresolved rules and exclude them from confirmed coverage.
+
 ## Minimum Coverage Checklist
 
 Unless the user explicitly narrows the scope, make sure the result addresses these items:

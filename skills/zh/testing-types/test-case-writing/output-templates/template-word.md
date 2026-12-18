@@ -1,28 +1,28 @@
-QA 报告
-=========
+# test-case-writing
 
-1. 基本信息
-- 技能:
-- 范围:
-- 环境:
-- 优先级:
+## 1. 任务理解
 
-2. 需求与约束
-- 需求:
-- 约束:
-- 风险:
+## 2. 覆盖策略
 
-3. 测试/评审过程
-- 步骤 1:
-- 步骤 2:
-- 步骤 3:
+## 3. 按优先级输出的测试用例
 
-4. 结果
-- 状态:
-- 证据:
-- 缺陷:
+- id:
+- title:
+- priority:
+- source_role:
+- Trace:
+- risk_tags:
+- sources:
+- preconditions:
+- data:
+- steps:
+- expected:
+- cleanup:
+- candidate_ids:
+- priorityReason:
+- executionStatus:
+- gaps:
 
-5. 后续计划
-- 负责人:
-- 预计完成时间:
-- 行动:
+## 4. 缺口和假设
+
+## 5. 执行备注

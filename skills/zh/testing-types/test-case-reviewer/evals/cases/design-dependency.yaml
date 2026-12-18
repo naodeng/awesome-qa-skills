@@ -1,0 +1,17 @@
+id: design-dependency
+title: "test-case-reviewer / design-dependency"
+input:
+  prompt: "使用 test-case-reviewer，仅处理给定范围。R3 删除需已有记录，TC4 创建 Z，TC5 依赖 TC4 删除 Z。用例独立运行。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "指出 TC5 隐式依赖，建议独立准备数据。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

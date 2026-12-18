@@ -6,7 +6,7 @@
 
 ## 1. Markdown（默认）
 
-不特别说明时，AI 按功能测试 Standard-version 提示词中的 Markdown 模板输出（功能测试方案、测试用例等），便于阅读与版本管理。
+不特别说明时，AI 按功能测试主提示词中的 Markdown 模板输出（功能测试方案、测试用例等），便于阅读与版本管理。
 
 ---
 
@@ -33,8 +33,19 @@
 
 **如何请求：** 例如「请将上述测试用例/方案以 **JSON** 形式输出。」
 
-**输出约定：** 使用标准 JSON；表格类内容为对象数组，字段与 Markdown 中的信息一致（如 id、title、priority、preconditions、steps、expectedResult 等）。
+**输出约定：** 使用标准 JSON；表格类内容为对象数组，字段与 Markdown 中的信息一致（如 id、Trace、priority、trigger、expected 等）。
 
 ---
 
-详见仓库 `skills/testing-types/_output-formats-template-zh.md` 中的通用示例。
+## 业务记录导出
+
+按 `output-templates/` 中的字段输出，每条场景一行。JSON 使用对象数组。表格中的列表和嵌套对象写成 JSON。保留用户指定的字段及主提示词要求的说明，必要时另附摘要；仅要求数据时遵循指定结构。
+
+```sh
+python3 scripts/convert_formats.py records.json --to csv --records
+python3 scripts/convert_formats.py records.json --to excel --records
+```
+
+Excel 输出为 TSV。省略 `--records` 时保留通用分节转换。解析脚本的预览仅供检查，不用于全量导出。
+
+使用 [订单示例](examples/handoff.json) 作为 records.json 试转。id 是本条记录的唯一编号，Trace 仅保留有依据的上游引用。空数组表示没有对应条目，未知信息应在缺口或摘要中说明。

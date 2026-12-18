@@ -34,6 +34,15 @@ Write clear, executable test cases that cover the real business and quality risk
 - **Direct-input compatibility**: with no role candidates, retain the original direct-authoring behavior and use `source_role: [direct_input]` rather than guessing a role.
 - Do not infer amounts, status codes, API paths, time limits, concurrency counts, or other product rules absent from role candidates; put unknowns under assumptions/gaps.
 
+## Design and decisions
+
+- In Coverage Strategy justify methods by risk. Partition inputs and test endpoints and adjacent values at the smallest valid increment. Use decision tables for combined rules, transitions for lifecycles and scenarios for journeys. For many independent settings consider pairwise coverage plus explicit high-risk combinations and historical failures.
+- Give each case one decision objective, reproducible data and initial state. Pair ordered actions with assertions, including supported side effects. Give each parameter row its own expected outcome. Specify restoration when writes require it.
+- Separate drafts blocked by unknown outcomes from executable coverage and state the missing rule. Mark unexecuted work NOT_RUN. Justify priority by impact and likelihood. State execution dependencies separately.
+- Preserve stable IDs on update. Explain additions, edits and retirements. For splits retain the parent reference and give new cases distinct IDs. Use source_role=[direct_input] for direct input.
+- Carry supplied requirement, test point, scenario and case IDs in Trace. Label local IDs and their sources when absent. Expand only applicable dimensions and mark unknowns for confirmation.
+- Preserve supplied candidate_ids once in input order. Separate contributor roles from actors. Keep distinct permissions, ownership or initial states when they affect the verdict. Retain scenario IDs in Trace. Separate established assertions from open gaps for each parameter row.
+
 ## Minimum Coverage Checklist
 
 Unless the user explicitly narrows the scope, make sure the result addresses these items:

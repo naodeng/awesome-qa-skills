@@ -1,0 +1,17 @@
+id: design-handoff
+title: "test-case-reviewer / design-handoff"
+input:
+  prompt: "使用 test-case-reviewer，仅处理给定范围。R1/TP1/SC1 所有者提交 11 应拒绝且保留 2。TC1 所有者从 2 提交 11 预期保存 11。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "CHANGES_REQUIRED，保留 R1/TP1/SC1，定位 TC1 与 R1 反向断言，改为拒绝且保留 2。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

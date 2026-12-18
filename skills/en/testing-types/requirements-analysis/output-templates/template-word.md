@@ -1,28 +1,28 @@
-QA Report
-=========
+# requirements-analysis
 
-1. Basic Information
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Requirement Understanding
 
-2. Requirement and Constraints
-- Requirement:
-- Constraints:
-- Risks:
+## 2. Gaps and Ambiguities
 
-3. Test/Review Process
-- Step 1:
-- Step 2:
-- Step 3:
+## 3. Risk Assessment
 
-4. Outcome
-- Status:
-- Evidence:
-- Defects:
+## 4. Testability Impact
 
-5. Follow-up Plan
-- Owner:
-- ETA:
-- Action:
+- id:
+- Trace:
+- rule:
+- acceptance:
+- testPoints:
+- risk:
+- gaps:
+- owner:
+- nextAction:
+- closure:
+- evidence:
+- source:
+- priority:
+- status:
+
+## 5. Open Questions
+
+## 6. Recommended Next Steps

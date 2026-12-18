@@ -1,0 +1,17 @@
+id: design-ownership
+title: "functional-testing / design-ownership"
+input:
+  prompt: "Use functional-testing. Design functional scenarios within the supplied scope. R3 only owner edits. Others denied with no write."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Vary owner and non-owner for same resource, check absence of mutation."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

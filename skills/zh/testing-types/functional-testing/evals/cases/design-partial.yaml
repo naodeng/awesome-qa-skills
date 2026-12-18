@@ -1,0 +1,17 @@
+id: design-partial
+title: "functional-testing / design-partial"
+input:
+  prompt: "使用 functional-testing，仅处理给定范围。R5 已扣款但发货服务不可用。重试发货不得再扣。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "覆盖故障、恢复与重试发货，核对只有一笔扣款。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

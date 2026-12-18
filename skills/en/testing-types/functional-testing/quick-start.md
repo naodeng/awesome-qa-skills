@@ -1,5 +1,9 @@
 # Functional Testing: Quick Start
 
+Select scenarios and checks by journey and risk. Use test-case-writing for step-by-step cases. [Worked examples](examples/scenarios.md)
+
+Structured export fields — `id, Trace, priority, role, preconditions, data, trigger, expected, evidence, residualRisk, priorityReason, executionStatus, gaps`
+
 Use the `functional-testing` Skill to design executable functional coverage around business-critical user journeys.
 
 ## 1. Prepare the Minimum Context

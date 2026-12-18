@@ -6,4 +6,17 @@ This skill **defaults to Markdown**. To get **Excel**, **CSV**, or **JSON**, add
 - **CSV:** "Please output as CSV (comma-separated, header row first)."
 - **JSON:** "Please output as JSON."
 
-See repo `skills/testing-types/_output-formats-template-en.md` for examples.
+## Record export
+
+Use the fields under `output-templates/`. Emit one row per finding. Use a JSON array of objects. Encode lists and nested objects as JSON in cells. Preserve requested fields and prompt notes in a companion summary when needed. For data-only requests honor the requested schema.
+
+```sh
+python3 scripts/convert_formats.py records.json --to csv --records
+python3 scripts/convert_formats.py records.json --to excel --records
+```
+
+Excel output is TSV. Omit `--records` for generic section conversion. Parser previews are samples only.
+
+For no findings use an empty array and give conclusion and scope in the summary. For a single JSON report use `{"conclusion":"APPROVED","scope":"…","findings":[]}`. Use an array for findings alone.
+
+Use the [order example](examples/handoff.json) as records.json. Each id identifies one record. Keep only supported upstream references in Trace. An empty array means no entries. State unknowns in gaps or the summary.

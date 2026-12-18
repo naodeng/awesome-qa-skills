@@ -1,0 +1,17 @@
+id: design-no-source
+title: "test-case-reviewer / design-no-source"
+input:
+  prompt: "Use test-case-reviewer. Review the cases within the supplied scope. Only TC9 title: refund rejected. No source or full case. Review coverage."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "INSUFFICIENT_INFORMATION, request basis and steps without asserting a business omission."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

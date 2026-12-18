@@ -42,15 +42,23 @@ def equal(actual, expected):
 
 def ids(rows, key='id'):
     values = [row[key] for row in rows]
-    assert len(values) == len(set(values)), 'duplicate row identity'
+    if not all(isinstance(value, str) and value.strip() for value in values):
+        raise ValueError('missing row identity')
+    if len(values) != len(set(values)):
+        raise ValueError('duplicate row identity')
     return set(values)
 
 
 def grade(data):
     equal(len(data['cases']),2)
     ids(data['cases'])
-    merged=next(r for r in data['cases'] if set(r['candidate_ids'])=={'C1','C2','C3','C4'})
-    split=next(r for r in data['cases'] if r['candidate_ids']==['C5'])
+    groups = {tuple(row['candidate_ids']): row for row in data['cases']}
+    if set(groups) != {('C1', 'C2', 'C3', 'C4'), ('C5',)}:
+        raise ValueError('expected each candidate once in input order')
+    merged = groups[('C1', 'C2', 'C3', 'C4')]
+    split = groups[('C5',)]
+    if split.get('risk_tags') != ['disabled']:
+        raise ValueError('missing disabled risk')
     equal(merged['source_role'],['product','qa','ux','technical'])
     equal(merged['Trace'],['R1','AC1'])
     equal(merged['risk_tags'],['business','api','ux','consistency'])

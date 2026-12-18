@@ -1,0 +1,17 @@
+id: design-weak-oracle
+title: "test-case-reviewer / design-weak-oracle"
+input:
+  prompt: "Use test-case-reviewer. Review the cases within the supplied scope. R6 denied edit must preserve 2. TC10 submits forbidden edit and only checks error text."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Locate missing readback of 2 in TC10 and require change. CHANGES_REQUIRED."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

@@ -1,24 +1,27 @@
-# QA Output Mindmap
+# test-case-reviewer
 
-- QA Output
-  - Meta
-    - Skill
-    - Scope
-    - Environment
-    - Priority
-  - Inputs
-    - Requirement
-    - Constraints
-    - Risks
-  - Execution
-    - Step 1
-    - Step 2
-    - Step 3
-  - Results
-    - Status
-    - Evidence
-    - Defects
-  - Next Actions
-    - Owner
-    - ETA
-    - Action
+- 1. Review Conclusion
+
+- 2. High-Priority Findings
+
+  - id:
+  - caseId:
+  - Trace:
+  - severity:
+  - location:
+  - evidence:
+  - impact:
+  - correction:
+  - verification:
+  - owner:
+  - priority:
+  - nextAction:
+  - closure:
+
+- 3. Other Issues
+
+- 4. Missing Scenarios
+
+- 5. Recommended Fix Order
+
+- 6. Residual Risks

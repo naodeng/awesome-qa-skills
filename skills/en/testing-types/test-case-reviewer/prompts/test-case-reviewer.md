@@ -25,6 +25,15 @@ Review existing test cases deeply and point out the problems, gaps, and improvem
 - Separate severe problems, general problems, and improvement suggestions.
 - Explain why a missing scenario matters.
 
+## Design and decisions
+
+- Check rules for missing coverage, then verify each case against its sources. Check correctness, completeness, reproducible data/environment, step-to-assertion mapping, traceability, independence, maintenance and ability to detect defects. Compare cases for duplicates, conflicting expectations and hidden ordering dependencies.
+- Give each finding an ID, case ID and step/field, rule source, impact, smallest correction and recheck method. Locate an entirely missing scenario by rule ID. Separate confirmed omissions, unknowns and optional out-of-scope advice. Credit existing coverage.
+- Classify by impact. Blocker means a core goal cannot be tested or a critical assertion reverses a rule. Major means material omission or weak assertion. Minor covers local ambiguity or maintenance issues. Suggestion is optional.
+- In Review Conclusion use CHANGES_REQUIRED for any Blocker/Major. Otherwise use INSUFFICIENT_INFORMATION when essential evidence is missing and still review visible structure, APPROVED_WITH_COMMENTS for nonblocking comments only, or APPROVED for no findings. Approval does not establish runtime success.
+- Carry supplied requirement, test point, scenario and case IDs in Trace. Label local IDs and their sources when absent. Expand only applicable dimensions and mark unknowns for confirmation.
+- For titles, screenshots or excerpts identify the visible scope. Hidden steps are not evidence that the full case lacks steps. Without a confirmed defect or sufficient evidence use INSUFFICIENT_INFORMATION. Do not infer approval or missing coverage. Grade a demonstrably missing assertion in a complete case by impact. Separate risk, severity and fix priority.
+
 ## Minimum Coverage Checklist
 
 Unless the user explicitly narrows the scope, make sure the result addresses these items:

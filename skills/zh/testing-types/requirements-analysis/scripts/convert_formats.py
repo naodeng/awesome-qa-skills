@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+from __future__ import annotations
+
 import argparse
 import csv
 import json
@@ -120,10 +122,10 @@ def normalize(parsed: dict[str, Any]) -> dict[str, Any]:
     if "data" in parsed:
         data = parsed["data"]
         if isinstance(data, dict):
-            items = [{"key": k, "value": v} for k, v in list(data.items())[:100]]
+            items = [{"key": k, "value": v} for k, v in data.items()]
             sections.append({"name": "json_object", "items": items})
         elif isinstance(data, list):
-            sections.append({"name": "json_array", "items": [{"key": "row", "value": v} for v in data[:200]]})
+            sections.append({"name": "json_array", "items": [{"key": "row", "value": v} for v in data]})
         else:
             sections.append({"name": "json_value", "items": [{"key": "value", "value": data}]})
     if "sheets" in parsed:
@@ -133,13 +135,13 @@ def normalize(parsed: dict[str, Any]) -> dict[str, Any]:
             sections.append({"name": "worksheet:" + sheet["name"], "items": items})
     elif "rows" in parsed:
         rows = parsed["rows"]
-        sections.append({"name": "rows", "items": [{"key": f"row_{i+1}", "value": r} for i, r in enumerate(rows[:200])]})
+        sections.append({"name": "rows", "items": [{"key": f"row_{i+1}", "value": r} for i, r in enumerate(rows)]})
     if "columns" in parsed:
         sections.append({"name": "columns", "items": [{"key": "column", "value": c} for c in parsed["columns"]]})
     if "paragraphs" in parsed:
-        sections.append({"name": "paragraphs", "items": [{"key": f"p{i+1}", "value": p} for i, p in enumerate(parsed["paragraphs"][:200])]})
+        sections.append({"name": "paragraphs", "items": [{"key": f"p{i+1}", "value": p} for i, p in enumerate(parsed["paragraphs"])]})
     if "topics" in parsed:
-        sections.append({"name": "topics", "items": [{"key": "topic", "value": t} for t in parsed["topics"][:300]]})
+        sections.append({"name": "topics", "items": [{"key": "topic", "value": t} for t in parsed["topics"]]})
 
     return {"title": title, "sections": sections}
 
@@ -165,11 +167,28 @@ def write_csv(model: dict[str, Any], output: Path) -> None:
 
 
 def write_excel_tsv(model: dict[str, Any], output: Path) -> None:
-    lines = ["Section\tKey\tValue"]
-    for s in model.get("sections", []):
-        for item in s.get("items", []):
-            lines.append(f"{s.get('name','')}\t{item.get('key','')}\t{_scalar(item.get('value','')).replace(chr(9), ' ')}")
-    output.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    with output.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f, delimiter="\t", lineterminator="\n")
+        writer.writerow(["Section", "Key", "Value"])
+        for section in model["sections"]:
+            for item in section["items"]:
+                writer.writerow([section["name"], item["key"], _scalar(item["value"])])
+
+
+def write_records(records: Any, output: Path, delimiter: str) -> None:
+    """将 JSON 业务记录逐行导出，保留后续记录新增的字段。"""
+    if not isinstance(records, list) or not all(isinstance(row, dict) and row for row in records):
+        raise ValueError("--records requires a JSON array of non-empty objects")
+    columns = list(dict.fromkeys(key for row in records for key in row))
+    if not records:
+        template = Path(__file__).resolve().parents[1] / "output-templates/template-json.json"
+        columns = list(json.loads(template.read_text(encoding="utf-8"))[0])
+    with output.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=columns, delimiter=delimiter)
+        writer.writeheader()
+        for row in records:
+            writer.writerow({k: v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)
+                             for k, v in row.items()})
 
 
 def write_markdown(model: dict[str, Any], output: Path) -> None:
@@ -221,14 +240,23 @@ def main() -> None:
     parser.add_argument("--from", dest="from_fmt", default="auto", choices=["auto", "word", "excel", "xmind", "json", "csv", "markdown"])
     parser.add_argument("--to", required=True, choices=["word", "excel", "xmind", "json", "csv", "markdown"])
     parser.add_argument("--output", type=Path, help="Output file path")
+    parser.add_argument("--records", action="store_true", help="Export JSON object arrays as CSV or TSV records")
     args = parser.parse_args()
 
     in_fmt = detect_in_format(args.input, args.from_fmt)
+    output = args.output or default_output(args.input, args.to)
+    if args.records:
+        if in_fmt != "json" or args.to not in ("csv", "excel"):
+            parser.error("--records supports JSON to CSV or Excel TSV")
+        write_records(parse_json(args.input)["data"], output, "," if args.to == "csv" else "\t")
+        print(output)
+        return
     if in_fmt == "word":
         parsed = parse_docx(args.input)
     elif in_fmt == "excel":
         if args.input.suffix.lower() == ".tsv":
-            rows = [line.rstrip("\n").split("\t") for line in args.input.read_text(encoding="utf-8", errors="ignore").splitlines() if line]
+            with args.input.open(encoding="utf-8", newline="") as f:
+                rows = list(csv.reader(f, delimiter="\t"))
             parsed = {"title": args.input.stem, "rows": rows}
         else:
             parsed = parse_xlsx(args.input)
@@ -242,7 +270,6 @@ def main() -> None:
         parsed = parse_markdown(args.input)
 
     model = normalize(parsed)
-    output = args.output or default_output(args.input, args.to)
 
     if args.to == "json":
         write_json(model, output)

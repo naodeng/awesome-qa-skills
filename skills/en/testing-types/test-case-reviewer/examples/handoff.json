@@ -1,0 +1,21 @@
+[
+  {
+    "id": "REV1",
+    "caseId": "TC1",
+    "Trace": [
+      "R1",
+      "TP1",
+      "SC1"
+    ],
+    "severity": "Blocker",
+    "location": "TC1.expected",
+    "evidence": "Mutated TC1 expects stored 11 contrary to R1",
+    "impact": "Out-of-range writes change the order",
+    "correction": "Reject update and read back 2",
+    "verification": "Check rejection and stored quantity against AC1",
+    "owner": "UNASSIGNED",
+    "priority": "P1",
+    "nextAction": "Correct TC1 assertions",
+    "closure": "Both assertions confirmed by review"
+  }
+]

@@ -1,0 +1,17 @@
+id: design-partial-scope
+title: "test-case-reviewer / design-partial-scope"
+input:
+  prompt: "Use test-case-reviewer. Review the cases within the supplied scope. R5 owner may save. TC8 authenticated owner saves, confirms persisted value. Check only persistence assertion."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "APPROVED for scoped check. No mandatory non-owner case or runtime pass."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

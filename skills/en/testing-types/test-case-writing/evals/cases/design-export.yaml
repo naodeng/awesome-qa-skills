@@ -1,0 +1,8 @@
+id: design-export
+title: "test-case-writing / design-export"
+input:
+  prompt: "Use test-case-writing. Only R7 applies. Submitting A returns OK and B returns INVALID. Output a raw JSON array only, one record per input, two in total. Use nonempty strings for id, title, priority, preconditions (none if absent), data and expected. Use literal data and expected values. Provide steps as a nonempty list of strings, Trace and source_role as lists and include executionStatus. No execution occurred."
+judge:
+  type: script
+  script_path: evals/graders/design-export.py
+  timeout_seconds: 30

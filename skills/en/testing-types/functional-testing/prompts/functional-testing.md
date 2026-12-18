@@ -25,6 +25,15 @@ Design functional testing coverage for the features that matter most and make th
 - Group scenarios by user flow or business objective instead of random feature lists.
 - Call out areas that still need clarification before execution.
 
+## Design and decisions
+
+- In Core Functional Coverage follow the user goal through the main flow, branches, cancellation and recovery. For each relevant rule record scenario ID, Trace, priority and rationale, actor, initial state, data, trigger, observable outcome and evidence location.
+- Vary dimensions by risk. Compare resource ownership and allowed/denied operations. Cover valid and explicitly invalid transitions, data partitions, limits and legacy records. Separate direct change checks from related regression.
+- For writes across systems compare UI feedback with business state and side effects. Check duplicates, concurrency, retry after timeout and recovery from partial failure against supplied rules. When only a toast is available, identify missing business evidence.
+- In a short window retain high-impact journeys and critical failures. List deferrals, exposure and conditions for resuming. For detailed cases include prerequisites, data, ordered actions and matching assertions.
+- Carry supplied requirement, test point, scenario and case IDs in Trace. Label local IDs and their sources when absent. Expand only applicable dimensions and mark unknowns for confirmation.
+- Keep scenario IDs separate from Trace. For each point give the designed scenarios or explain gaps and deferrals. Count design and execution separately. Examples and static comparisons keep executionStatus at NOT_RUN.
+
 ## Minimum Coverage Checklist
 
 Unless the user explicitly narrows the scope, make sure the result addresses these items:

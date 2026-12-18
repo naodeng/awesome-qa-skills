@@ -1,26 +1,27 @@
-# QA Output Template
+# test-case-reviewer
 
-## Summary
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Review Conclusion
 
-## Inputs
-- Requirement:
-- Constraints:
-- Risks:
+## 2. High-Priority Findings
 
-## Execution
-1. Step 1
-2. Step 2
-3. Step 3
+- id:
+- caseId:
+- Trace:
+- severity:
+- location:
+- evidence:
+- impact:
+- correction:
+- verification:
+- owner:
+- priority:
+- nextAction:
+- closure:
 
-## Results
-- Status:
-- Evidence:
-- Defects:
+## 3. Other Issues
 
-## Next Actions
-- Owner:
-- ETA:
+## 4. Missing Scenarios
+
+## 5. Recommended Fix Order
+
+## 6. Residual Risks

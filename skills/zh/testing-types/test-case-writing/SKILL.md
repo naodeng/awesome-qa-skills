@@ -3,7 +3,7 @@ name: test-case-writing
 description: Use this skill when you need to create high-quality test cases with normal, exception, and boundary scenarios; triggers include 测试用例编写 and test case writing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -17,6 +17,8 @@ metadata:
 **英文版：** 见对应英文技能。
 
 ## 何时使用
+
+编写或增量更新一套可执行用例，保留来源和追踪关系。评审现有用例时使用 test-case-reviewer。
 
 - 需要在真实项目里处理 test case writing 相关任务。
 - 需要一份可以直接用于执行、评审或跟进的结果。
@@ -45,6 +47,8 @@ metadata:
 - 当任务需要跨多份异构来源核对冲突与来源有效性、把正式追踪矩阵作为独立交付物，或执行高风险路径正向+异常+边界、数据准备与清理等更高覆盖门槛时，选择 `testcase-writer-plus`。不要仅因为需要本 Skill 已要求的基础用例字段或 `Trace` 就切换；两者保持独立，不合并或改名。
 
 ## 按需加载
+
+- 需要对照输入与结果时读 `examples/scenarios.md`，快速调用见 `quick-start.md`。
 
 - 产出前必须阅读并遵循 `prompts/test-case-writing.md`（最低覆盖清单、输出结构、质量要求）。
 - 需要 Excel/CSV/JSON/Word 等格式时：读 `output-formats.md`，并按用户格式要求输出。

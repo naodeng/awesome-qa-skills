@@ -1,0 +1,17 @@
+id: design-legacy
+title: "functional-testing / design-legacy"
+input:
+  prompt: "使用 functional-testing，仅处理给定范围。R7 新资料必填别名，旧资料无别名仍可读。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "覆盖新建缺别名与旧资料读取，不假设已迁移。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

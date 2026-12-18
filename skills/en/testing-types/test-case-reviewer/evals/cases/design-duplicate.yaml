@@ -1,0 +1,17 @@
+id: design-duplicate
+title: "test-case-reviewer / design-duplicate"
+input:
+  prompt: "Use test-case-reviewer. Review the cases within the supplied scope. R2 A returns X. TC2 and TC3 same setup, input A and result X. Only review duplication."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Name both IDs and preserve trace on merge. No invented missing rule."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

@@ -1,28 +1,28 @@
-QA Report
-=========
+# test-case-writing
 
-1. Basic Information
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Task Understanding
 
-2. Requirement and Constraints
-- Requirement:
-- Constraints:
-- Risks:
+## 2. Coverage Strategy
 
-3. Test/Review Process
-- Step 1:
-- Step 2:
-- Step 3:
+## 3. Prioritized Test Cases
 
-4. Outcome
-- Status:
-- Evidence:
-- Defects:
+- id:
+- title:
+- priority:
+- source_role:
+- Trace:
+- risk_tags:
+- sources:
+- preconditions:
+- data:
+- steps:
+- expected:
+- cleanup:
+- candidate_ids:
+- priorityReason:
+- executionStatus:
+- gaps:
 
-5. Follow-up Plan
-- Owner:
-- ETA:
-- Action:
+## 4. Gaps or Assumptions
+
+## 5. Execution Notes

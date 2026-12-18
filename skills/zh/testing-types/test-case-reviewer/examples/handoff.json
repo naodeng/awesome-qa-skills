@@ -1,0 +1,21 @@
+[
+  {
+    "id": "REV1",
+    "caseId": "TC1",
+    "Trace": [
+      "R1",
+      "TP1",
+      "SC1"
+    ],
+    "severity": "Blocker",
+    "location": "TC1.expected",
+    "evidence": "反例把 TC1 预期改为保存 11，违反 R1",
+    "impact": "越界写入会改变订单",
+    "correction": "拒绝修改，重读仍为 2",
+    "verification": "对照 AC1 核对拒绝和持久化结果",
+    "owner": "UNASSIGNED",
+    "priority": "P1",
+    "nextAction": "修正 TC1 断言",
+    "closure": "评审确认两条断言"
+  }
+]

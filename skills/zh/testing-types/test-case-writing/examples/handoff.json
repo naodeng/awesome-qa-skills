@@ -1,0 +1,29 @@
+[
+  {
+    "id": "TC1",
+    "title": "拒绝超过上限的数量",
+    "priority": "P1",
+    "source_role": [
+      "direct_input"
+    ],
+    "Trace": [
+      "R1",
+      "TP1",
+      "SC1"
+    ],
+    "risk_tags": [],
+    "sources": [],
+    "preconditions": "所有者已登录，订单数量为 2",
+    "data": 11,
+    "steps": [
+      "提交数量 11",
+      "重读订单"
+    ],
+    "expected": "拒绝修改，重读仍为 2",
+    "cleanup": "使用隔离订单，若误写则恢复为 2",
+    "candidate_ids": [],
+    "priorityReason": "越界写入会改变订单",
+    "executionStatus": "NOT_RUN",
+    "gaps": []
+  }
+]

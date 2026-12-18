@@ -1,0 +1,29 @@
+[
+  {
+    "id": "TC1",
+    "title": "Reject above maximum",
+    "priority": "P1",
+    "source_role": [
+      "direct_input"
+    ],
+    "Trace": [
+      "R1",
+      "TP1",
+      "SC1"
+    ],
+    "risk_tags": [],
+    "sources": [],
+    "preconditions": "Authenticated owner, order quantity 2",
+    "data": 11,
+    "steps": [
+      "Submit quantity 11",
+      "Read order"
+    ],
+    "expected": "Reject update and read back 2",
+    "cleanup": "Use isolated order and restore 2 on erroneous mutation",
+    "candidate_ids": [],
+    "priorityReason": "Out-of-range writes change the order",
+    "executionStatus": "NOT_RUN",
+    "gaps": []
+  }
+]

@@ -1,0 +1,17 @@
+id: design-source-conflict
+title: "requirements-analysis / design-source-conflict"
+input:
+  prompt: "使用 requirements-analysis，仅处理给定范围。PRD R4 含上限 10，AC4 要求小于 10。同一版本。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "并列两处来源，指出 10 的歧义，不擅自选择。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

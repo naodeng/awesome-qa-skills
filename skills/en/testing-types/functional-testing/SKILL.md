@@ -3,7 +3,7 @@ name: functional-testing
 description: Use this skill when you need to design functional test plans or cases for business flows, UI, data, and integrations; triggers include functional testing and functional test cases.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -17,6 +17,8 @@ metadata:
 **Chinese version：** See the corresponding Chinese skill.
 
 ## When to Use
+
+Select scenarios and checks by journey and risk. Use test-case-writing for step-by-step cases.
 
 - Need help with functional testing in a real project context.
 - Need an output that can be used directly for execution, review, or follow-up.
@@ -36,6 +38,8 @@ metadata:
 - Keep output executable: concrete scenarios, clear priority, clear next steps.
 
 ## Progressive Disclosure
+
+- For sample inputs and decisions read `examples/scenarios.md`. See `quick-start.md` for invocation.
 
 - Before producing output, read and follow `prompts/functional-testing.md` (minimum coverage, output structure, quality bar).
 - When Excel/CSV/JSON/Word is requested: read `output-formats.md` and honor the format.

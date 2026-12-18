@@ -1,24 +1,27 @@
-# QA 输出脑图
+# test-case-reviewer
 
-- QA 输出
-  - 元信息
-    - 技能
-    - 范围
-    - 环境
-    - 优先级
-  - 输入
-    - 需求
-    - 约束
-    - 风险
-  - 执行
-    - 步骤 1
-    - 步骤 2
-    - 步骤 3
-  - 结果
-    - 状态
-    - 证据
-    - 缺陷
-  - 后续行动
-    - 负责人
-    - 预计完成时间
-    - 行动
+- 1. 评审结论
+
+- 2. 高优先级发现
+
+  - id:
+  - caseId:
+  - Trace:
+  - severity:
+  - location:
+  - evidence:
+  - impact:
+  - correction:
+  - verification:
+  - owner:
+  - priority:
+  - nextAction:
+  - closure:
+
+- 3. 其他问题
+
+- 4. 缺失场景
+
+- 5. 建议修改顺序
+
+- 6. 剩余风险

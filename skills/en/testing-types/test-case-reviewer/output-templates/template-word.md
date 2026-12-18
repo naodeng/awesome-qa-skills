@@ -1,28 +1,27 @@
-QA Report
-=========
+# test-case-reviewer
 
-1. Basic Information
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Review Conclusion
 
-2. Requirement and Constraints
-- Requirement:
-- Constraints:
-- Risks:
+## 2. High-Priority Findings
 
-3. Test/Review Process
-- Step 1:
-- Step 2:
-- Step 3:
+- id:
+- caseId:
+- Trace:
+- severity:
+- location:
+- evidence:
+- impact:
+- correction:
+- verification:
+- owner:
+- priority:
+- nextAction:
+- closure:
 
-4. Outcome
-- Status:
-- Evidence:
-- Defects:
+## 3. Other Issues
 
-5. Follow-up Plan
-- Owner:
-- ETA:
-- Action:
+## 4. Missing Scenarios
+
+## 5. Recommended Fix Order
+
+## 6. Residual Risks

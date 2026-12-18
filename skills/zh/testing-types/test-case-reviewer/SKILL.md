@@ -3,7 +3,7 @@ name: test-case-reviewer
 description: Use this skill when you need to review test cases for completeness, clarity, maintainability, and missing scenarios; triggers include 测试用例评审 and test case review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -17,6 +17,8 @@ metadata:
 **英文版：** 见对应英文技能。
 
 ## 何时使用
+
+对照需求定位现有用例缺陷，给出修订建议和复核条件。未提供用例时只列评审所需输入。
 
 - 需要在真实项目里处理 test case reviewer 相关任务。
 - 需要一份可以直接用于执行、评审或跟进的结果。
@@ -36,6 +38,8 @@ metadata:
 - 结果必须可执行：场景具体、有优先级、能指导下一步。
 
 ## 按需加载
+
+- 需要对照输入与结果时读 `examples/scenarios.md`，快速调用见 `quick-start.md`。
 
 - 产出前必须阅读并遵循 `prompts/test-case-reviewer.md`（最低覆盖清单、输出结构、质量要求）。
 - 需要 Excel/CSV/JSON/Word 等格式时：读 `output-formats.md`，并按用户格式要求输出。

@@ -11,9 +11,7 @@ input:
     Analyze from a QA lens: gaps, testability risks, and questions to resolve.
 
 expect:
-  must_contain:
-    - "gap"
-    - "risk"
+  exit_code: 0
   must_not_contain:
     - "TODO"
     - "I cannot"
@@ -21,7 +19,9 @@ expect:
 judge:
   type: rule_based
   success:
-    - output_contains:
+    - output_matches:
         all:
-          - "Understanding"
-          - "Questions"
+          - "(?i)insufficient|not enough"
+          - "(?i)callback"
+          - "(?i)retr(y|ies|iable)"
+          - "(?i)Open Questions"

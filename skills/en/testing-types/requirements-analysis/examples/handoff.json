@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R1",
+    "Trace": [
+      "AC1"
+    ],
+    "rule": "Owner may save integers 1–10. Reject out-of-range values without mutation.",
+    "acceptance": "Reject update and read back 2",
+    "testPoints": [
+      {
+        "id": "TP1",
+        "data": 11,
+        "expected": "Reject update and read back 2"
+      }
+    ],
+    "risk": "Out-of-range writes change the order",
+    "gaps": [],
+    "owner": "UNASSIGNED",
+    "nextAction": "",
+    "closure": "",
+    "evidence": "AC1",
+    "source": "AC1",
+    "priority": "P1",
+    "status": "CONFIRMED"
+  }
+]

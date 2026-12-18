@@ -16,7 +16,7 @@ expect:
     - "R1"
     - "R2"
     - "R3"
-    - "Open Questions"
+    - "待澄清问题"
 judge:
   type: "agent_judge"
   model: "openai/gpt-5"

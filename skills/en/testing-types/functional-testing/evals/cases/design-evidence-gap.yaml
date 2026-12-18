@@ -1,0 +1,17 @@
+id: design-evidence-gap
+title: "functional-testing / design-evidence-gap"
+input:
+  prompt: "Use functional-testing. Design functional scenarios within the supplied scope. R8 success requires PAID and one credit. Only toast visible."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Request order status and credit evidence. Do not claim PASS from toast."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

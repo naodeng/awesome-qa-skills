@@ -1,0 +1,17 @@
+id: design-partial
+title: "functional-testing / design-partial"
+input:
+  prompt: "Use functional-testing. Design functional scenarios within the supplied scope. R5 payment posted, shipment unavailable. Retry shipping without new debit."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Cover outage, recovery and shipment retry with one debit verified."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

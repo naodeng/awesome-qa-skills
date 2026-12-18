@@ -1,5 +1,9 @@
 # Test Case Writing: Quick Start
 
+Write or update one executable suite with source traceability. Use test-case-reviewer to assess existing cases. [Worked examples](examples/scenarios.md)
+
+Structured export fields — `id, title, priority, source_role, Trace, risk_tags, sources, preconditions, data, steps, expected, cleanup, candidate_ids, priorityReason, executionStatus, gaps`
+
 Use the `test-case-writing` Skill to convert requirements and risks into concrete, traceable, executable test cases.
 
 ## 1. Prepare the Minimum Context

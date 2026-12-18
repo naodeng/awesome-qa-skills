@@ -12,8 +12,7 @@ input:
     Produce a risk-focused functional test plan and mark assumptions/gaps.
 
 expect:
-  must_contain:
-    - "payment"
+  exit_code: 0
   must_not_contain:
     - "TODO"
 
@@ -26,3 +25,7 @@ judge:
           - "(?i)(Risk|Priority)"
           - "(?i)(boundary|edge|limit)"
           - "(?i)(negative|failure|exception|abnormal)"
+          - "(?i)callback"
+          - "(?i)timeout|time.out"
+          - "(?i)order"
+          - "(?i)ship|warehouse"

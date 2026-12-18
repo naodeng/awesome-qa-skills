@@ -1,0 +1,17 @@
+id: design-decimal
+title: "requirements-analysis / design-decimal"
+input:
+  prompt: "使用 requirements-analysis，仅处理给定范围。R5 范围 0.10–1.00，含端点，步长 0.01，未说明空值。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "关联 R5，覆盖端点和 0.09/1.01，空值待确认。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

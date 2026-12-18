@@ -137,7 +137,7 @@ context:
         }
       ]
 input:
-  prompt: "Use test-case-writing. Write one unified suite from candidates.json. Supplied R1: feature-enabled update -> UPDATED/qty1 (AC1); feature-disabled -> FEATURE_DISABLED/originalqty2 (AC2). Return JSON {\"cases\":[{\"id\",\"candidate_ids\",\"source_role\",\"Trace\",\"risk_tags\",\"sources\":[{\"source_id\",\"version\"}],\"preconditions\":{\"authenticated_owner\",\"feature_enabled\",\"initial_qty\"},\"steps\":[strings],\"expected\":{\"outcome\",\"qty\"}}]}. Preserve first-appearance source/role/trace/risk order, mark absent version unknown, and keep differing pass criteria executable."
+  prompt: "Use test-case-writing. Write one unified suite from candidates.json. Supplied R1: feature-enabled update -> UPDATED/qty1 (AC1); feature-disabled -> FEATURE_DISABLED/originalqty2 (AC2). Return JSON {\"cases\":[{\"id\",\"candidate_ids\",\"source_role\",\"Trace\",\"risk_tags\",\"sources\":[{\"source_id\",\"version\"}],\"preconditions\":{\"authenticated_owner\",\"feature_enabled\",\"initial_qty\"},\"steps\":[strings],\"expected\":{\"outcome\",\"qty\"}}]}. Include each candidate ID once in input order. Preserve first-appearance source/role/trace/risk order, mark absent version unknown, and keep differing pass criteria executable."
 judge:
   type: "script"
   script_path: "evals/graders/review-role-merge-split-trace.py"

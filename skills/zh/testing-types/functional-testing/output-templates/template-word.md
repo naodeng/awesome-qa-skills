@@ -1,28 +1,27 @@
-QA 报告
-=========
+# functional-testing
 
-1. 基本信息
-- 技能:
-- 范围:
-- 环境:
-- 优先级:
+## 1. 任务理解
 
-2. 需求与约束
-- 需求:
-- 约束:
-- 风险:
+## 2. 风险和优先级
 
-3. 测试/评审过程
-- 步骤 1:
-- 步骤 2:
-- 步骤 3:
+## 3. 核心功能覆盖
 
-4. 结果
-- 状态:
-- 证据:
-- 缺陷:
+## 4. 关键场景清单
 
-5. 后续计划
-- 负责人:
-- 预计完成时间:
-- 行动:
+- id:
+- Trace:
+- priority:
+- role:
+- preconditions:
+- data:
+- trigger:
+- expected:
+- evidence:
+- residualRisk:
+- priorityReason:
+- executionStatus:
+- gaps:
+
+## 5. 执行备注
+
+## 6. 待确认问题

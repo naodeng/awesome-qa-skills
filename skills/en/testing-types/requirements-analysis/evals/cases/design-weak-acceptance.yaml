@@ -1,0 +1,17 @@
+id: design-weak-acceptance
+title: "requirements-analysis / design-weak-acceptance"
+input:
+  prompt: "Use requirements-analysis. Analyze the requirements within the supplied scope. R8: search should be fast even at peak. No targets."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Ask for load, latency measure and target without inventing an SLA."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

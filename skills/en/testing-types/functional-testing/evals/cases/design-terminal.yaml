@@ -1,0 +1,17 @@
+id: design-terminal
+title: "functional-testing / design-terminal"
+input:
+  prompt: "Use functional-testing. Design functional scenarios within the supplied scope. R6 DRAFT → SENT. SENT rejects all edits. Draft allows edits."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Check edit before and after transition, including persisted state on denial."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

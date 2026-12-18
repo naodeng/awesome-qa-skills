@@ -1,0 +1,17 @@
+id: design-timeout
+title: "functional-testing / design-timeout"
+input:
+  prompt: "使用 functional-testing，仅处理给定范围。R2 提交后可能超时，同键只能扣一次。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "响应丢失后同键重试，验证只扣一次，不凭超时判断失败。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

@@ -21,6 +21,13 @@ cases:
     - evals/cases/edge-role-source-deduplication.yaml
     - evals/cases/edge-risk-priority.yaml
     - evals/cases/review-role-merge-split-trace.yaml
+    - evals/cases/design-handoff.yaml
+    - evals/cases/design-decision.yaml
+    - evals/cases/design-parameter.yaml
+    - evals/cases/design-incremental.yaml
+    - evals/cases/design-unknown.yaml
+    - evals/cases/design-same-trigger.yaml
+    - evals/cases/design-export.yaml
   defaults:
     timeout_seconds: 180
     max_turns: 8

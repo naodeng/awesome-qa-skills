@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "reviewer": "Codex automated checks",
+  "scope": "static package checks only",
+  "package_sha256": {
+    "skills/zh/testing-types/functional-testing": "ffa162f94411e0ace668bec70ea514f8b2c5a0e0a83b4d35a3e8ffc7c36216b7",
+    "skills/en/testing-types/functional-testing": "3f3b4448be8ae1cdbb516049e2af500afb2b4978ce9d653c89e077df619420c5"
+  },
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "scripts/validate_skills_integrity.py",
+        "--fail-on-findings"
+      ],
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/validate_agents_metadata.py",
+        "--report",
+        "${TMPDIR}/sqet-static-metadata.md"
+      ],
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/validate_skills_independence.py",
+        "--fail-on-findings"
+      ],
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "skill-up",
+        "validate",
+        "skills/zh/testing-types/functional-testing/evals/eval.yaml"
+      ],
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "skill-up",
+        "validate",
+        "skills/en/testing-types/functional-testing/evals/eval.yaml"
+      ],
+      "exit_code": 0,
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "No model, selection or business execution."
+  ]
+}

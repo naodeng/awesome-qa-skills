@@ -35,7 +35,10 @@ class PackagedGraderTests(unittest.TestCase):
         self.assertEqual(len(paths),32)
         for p in paths:
             module=load(p)
-            message='ID | DECISION | Evidence\n--- | --- | ---\n'+'\n'.join(f'{k} | {v} | source' for k,v in module.EXPECTED.items())
+            evidence = {}
+            if 'functional-testing' in p.parts:
+                evidence = {'F1': 'order=PENDING,credits=0', 'F2': 'order=PAID,credits=1', 'F3': 'credits=2'}
+            message='ID | DECISION | Evidence\n--- | --- | ---\n'+'\n'.join(f'{k} | {v} | {evidence.get(k, "source")}' for k,v in module.EXPECTED.items())
             with self.subTest(grader=str(p)):
                 module.grade(message,0)
                 with self.assertRaises(ValueError):module.grade(message+'\n'+message,0)

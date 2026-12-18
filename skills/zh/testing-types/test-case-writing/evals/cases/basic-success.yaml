@@ -10,9 +10,7 @@ input:
     请编写聚焦高风险的测试用例，并标明优先级与待确认项。
 
 expect:
-  must_contain:
-    - "优先级"
-    - "积分"
+  exit_code: 0
   must_not_contain:
     - "TODO"
     - "我无法"
@@ -20,7 +18,11 @@ expect:
 judge:
   type: rule_based
   success:
-    - output_contains:
+    - output_matches:
         all:
-          - "用例"
-          - "风险"
+          - "(?i)Trace"
+          - "(?i)direct_input"
+          - "(?i)积分不足|不足.*积分"
+          - "(?i)重试"
+          - "(?i)预期"
+          - "(?i)步骤|操作"

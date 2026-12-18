@@ -1,0 +1,20 @@
+[
+  {
+    "id": "SC1",
+    "Trace": [
+      "R1",
+      "TP1"
+    ],
+    "priority": "P1",
+    "role": "owner",
+    "preconditions": "所有者已登录，订单数量为 2",
+    "data": 11,
+    "trigger": "提交数量 11",
+    "expected": "拒绝修改，重读仍为 2",
+    "evidence": "计划核对提交响应和订单重读结果",
+    "residualRisk": "仅覆盖上限外",
+    "priorityReason": "越界写入会改变订单",
+    "executionStatus": "NOT_RUN",
+    "gaps": []
+  }
+]

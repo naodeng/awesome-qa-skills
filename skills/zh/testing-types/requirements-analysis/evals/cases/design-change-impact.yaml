@@ -1,0 +1,17 @@
+id: design-change-impact
+title: "requirements-analysis / design-change-impact"
+input:
+  prompt: "使用 requirements-analysis，仅处理给定范围。R6 v1 允许 1–10，v2 新订单 1–5，未提及存量。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "区分 6–10 变化与 1–5 保留，追问存量。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

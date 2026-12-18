@@ -1,0 +1,17 @@
+id: design-decision
+title: "test-case-writing / design-decision"
+input:
+  prompt: "使用 test-case-writing，仅处理给定范围。R2 会员且活跃才优惠，否则无优惠。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "覆盖四种组合，仅双真有优惠。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

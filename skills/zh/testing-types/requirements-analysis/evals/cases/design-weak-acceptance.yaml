@@ -1,0 +1,17 @@
+id: design-weak-acceptance
+title: "requirements-analysis / design-weak-acceptance"
+input:
+  prompt: "使用 requirements-analysis，仅处理给定范围。R8 高峰期搜索也要快，没有指标。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "询问负载、延迟口径与目标，不编造 SLA。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

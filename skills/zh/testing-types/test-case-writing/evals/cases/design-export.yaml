@@ -1,0 +1,8 @@
+id: design-export
+title: "test-case-writing / design-export"
+input:
+  prompt: "使用 test-case-writing。仅有 R7，提交 A 返回 OK，B 返回 INVALID。只输出原始 JSON 数组，每种输入一条，共两条。id、title、priority、preconditions、data、expected 均为非空字符串，无额外前置时写无。data 和 expected 使用原始值，steps 为非空字符串列表。Trace 和 source_role 用列表，附 executionStatus。未执行。"
+judge:
+  type: script
+  script_path: evals/graders/design-export.py
+  timeout_seconds: 30

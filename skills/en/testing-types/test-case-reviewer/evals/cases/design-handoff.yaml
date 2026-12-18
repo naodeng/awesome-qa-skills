@@ -1,0 +1,17 @@
+id: design-handoff
+title: "test-case-reviewer / design-handoff"
+input:
+  prompt: "Use test-case-reviewer. Review the cases within the supplied scope. R1/TP1/SC1 owner submits 11, reject and retain 2. TC1 owner at 2 submits 11 expects stored 11."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "CHANGES_REQUIRED. Retain R1/TP1/SC1. Locate TC1 reversed assertion against R1 and fix rejection and stored 2."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

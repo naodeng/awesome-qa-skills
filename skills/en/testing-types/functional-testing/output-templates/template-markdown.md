@@ -1,26 +1,27 @@
-# QA Output Template
+# functional-testing
 
-## Summary
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Task Understanding
 
-## Inputs
-- Requirement:
-- Constraints:
-- Risks:
+## 2. Risk and Priority
 
-## Execution
-1. Step 1
-2. Step 2
-3. Step 3
+## 3. Core Functional Coverage
 
-## Results
-- Status:
-- Evidence:
-- Defects:
+## 4. Key Scenario List
 
-## Next Actions
-- Owner:
-- ETA:
+- id:
+- Trace:
+- priority:
+- role:
+- preconditions:
+- data:
+- trigger:
+- expected:
+- evidence:
+- residualRisk:
+- priorityReason:
+- executionStatus:
+- gaps:
+
+## 5. Execution Notes
+
+## 6. Open Questions

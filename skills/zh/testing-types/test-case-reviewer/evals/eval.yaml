@@ -21,6 +21,13 @@ cases:
     - evals/cases/edge-risk-priority.yaml
     - evals/cases/review-located-case-defects.yaml
     - evals/cases/review-correct-case-control.yaml
+    - evals/cases/design-handoff.yaml
+    - evals/cases/design-duplicate.yaml
+    - evals/cases/design-dependency.yaml
+    - evals/cases/design-conflict.yaml
+    - evals/cases/design-partial-scope.yaml
+    - evals/cases/design-no-source.yaml
+    - evals/cases/design-weak-oracle.yaml
   defaults:
     timeout_seconds: 180
     max_turns: 8

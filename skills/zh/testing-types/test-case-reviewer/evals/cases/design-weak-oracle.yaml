@@ -1,0 +1,17 @@
+id: design-weak-oracle
+title: "test-case-reviewer / design-weak-oracle"
+input:
+  prompt: "使用 test-case-reviewer，仅处理给定范围。R6 拒绝修改需保留 2。TC10 提交禁止的编辑只看报错。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "指出 TC10 缺重读 2 的断言，CHANGES_REQUIRED。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

@@ -1,24 +1,20 @@
-{
-  "meta": {
-    "skill": "",
-    "scope": "",
-    "environment": "",
-    "priority": ""
-  },
-  "inputs": {
-    "requirement": "",
-    "constraints": [],
-    "risks": []
-  },
-  "execution": [
-    { "step": 1, "action": "", "expected": "" }
-  ],
-  "results": {
-    "status": "",
-    "evidence": [],
-    "defects": []
-  },
-  "next_actions": [
-    { "owner": "", "eta": "", "action": "" }
-  ]
-}
+[
+  {
+    "id": "",
+    "title": "",
+    "priority": "",
+    "source_role": [],
+    "Trace": [],
+    "risk_tags": [],
+    "sources": [],
+    "preconditions": "",
+    "data": "",
+    "steps": [],
+    "expected": "",
+    "cleanup": "",
+    "candidate_ids": [],
+    "priorityReason": "",
+    "executionStatus": "NOT_RUN",
+    "gaps": []
+  }
+]

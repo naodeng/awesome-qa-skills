@@ -1,28 +1,27 @@
-QA Report
-=========
+# functional-testing
 
-1. Basic Information
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Task Understanding
 
-2. Requirement and Constraints
-- Requirement:
-- Constraints:
-- Risks:
+## 2. Risk and Priority
 
-3. Test/Review Process
-- Step 1:
-- Step 2:
-- Step 3:
+## 3. Core Functional Coverage
 
-4. Outcome
-- Status:
-- Evidence:
-- Defects:
+## 4. Key Scenario List
 
-5. Follow-up Plan
-- Owner:
-- ETA:
-- Action:
+- id:
+- Trace:
+- priority:
+- role:
+- preconditions:
+- data:
+- trigger:
+- expected:
+- evidence:
+- residualRisk:
+- priorityReason:
+- executionStatus:
+- gaps:
+
+## 5. Execution Notes
+
+## 6. Open Questions

@@ -1,0 +1,17 @@
+id: design-race
+title: "functional-testing / design-race"
+input:
+  prompt: "Use functional-testing. Design functional scenarios within the supplied scope. R4 stock 1. Two simultaneous orders. Exactly one succeeds."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Check both outcomes and remaining stock zero without choosing a winner in advance."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

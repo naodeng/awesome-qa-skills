@@ -1,24 +1,27 @@
-# QA 输出脑图
+# functional-testing
 
-- QA 输出
-  - 元信息
-    - 技能
-    - 范围
-    - 环境
-    - 优先级
-  - 输入
-    - 需求
-    - 约束
-    - 风险
-  - 执行
-    - 步骤 1
-    - 步骤 2
-    - 步骤 3
-  - 结果
-    - 状态
-    - 证据
-    - 缺陷
-  - 后续行动
-    - 负责人
-    - 预计完成时间
-    - 行动
+- 1. 任务理解
+
+- 2. 风险和优先级
+
+- 3. 核心功能覆盖
+
+- 4. 关键场景清单
+
+  - id:
+  - Trace:
+  - priority:
+  - role:
+  - preconditions:
+  - data:
+  - trigger:
+  - expected:
+  - evidence:
+  - residualRisk:
+  - priorityReason:
+  - executionStatus:
+  - gaps:
+
+- 5. 执行备注
+
+- 6. 待确认问题
