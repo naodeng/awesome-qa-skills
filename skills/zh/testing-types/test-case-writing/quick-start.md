@@ -1,11 +1,18 @@
 # 测试用例编写 - 5分钟快速上手
 
+编写或增量更新一套可执行用例，保留来源和追踪关系。评审现有用例时使用 test-case-reviewer。 [输入输出示例](examples/scenarios.md)
+
+结构化导出字段 — `id, title, priority, source_role, Trace, risk_tags, sources, preconditions, data, steps, expected, cleanup, candidate_ids, priorityReason, executionStatus, gaps`
+
 本指南帮助你在 5 分钟内学会编写高质量的测试用例。
 
 ## 📋 基本模板（1分钟）
 
 ```markdown
 ## TC-001: 用例标题
+
+**Trace**: [模板-01]（来源为本节输入）
+**source_role**: [direct_input]
 
 **优先级**: P0 / P1 / P2 / P3
 **类型**: 功能 / 界面 / 性能 / 安全
@@ -27,7 +34,7 @@
 - 结果2
 
 **实际结果**: [执行时填写]
-**状态**: Pass / Fail
+**状态**: NOT_RUN / PASS / FAIL / BLOCKED
 ```
 
 ## 🎯 快速示例（2分钟）
@@ -37,17 +44,20 @@
 ```markdown
 ## TC-001: 使用有效凭据登录
 
+**Trace**: [登录-01]（来源为本节输入）
+**source_role**: [direct_input]
+
 **优先级**: P0
 **类型**: 功能测试
 
 **前置条件**:
-- 用户已注册（test@example.com / Test123!）
+- 用户已注册（test@example.com / ${TEST_PASSWORD}）
 - 用户状态正常（未锁定）
 
 **测试步骤**:
 1. 打开登录页面
 2. 输入用户名：test@example.com
-3. 输入密码：Test123!
+3. 输入密码：${TEST_PASSWORD}
 4. 点击"登录"按钮
 
 **预期结果**:
@@ -64,6 +74,9 @@
 
 ```markdown
 ## TC-002: 邮箱格式验证
+
+**Trace**: [邮箱-01]（来源为本节输入）
+**source_role**: [direct_input]
 
 **优先级**: P1
 **类型**: 功能测试
@@ -207,6 +220,9 @@
 
 ```markdown
 ## TC-001: 登录验证（参数化）
+
+**Trace**: [登录-02]（来源为本节输入）
+**source_role**: [direct_input]
 
 | ID | 用户名 | 密码 | 预期 |
 |----|--------|------|------|

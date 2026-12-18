@@ -1,0 +1,25 @@
+{
+  "schema": "skill-quality-review/v1",
+  "skill_id": "functional-testing",
+  "package_sha256": "3f3b4448be8ae1cdbb516049e2af500afb2b4978ce9d653c89e077df619420c5",
+  "status": "PASS",
+  "reviewer": "Codex automated static review",
+  "scope": "static package checks only",
+  "artifacts": [
+    {
+      "path": "evidence/skill-quality/2026-12-18-sqet-static/checks.json",
+      "sha256": "0544cbe3382fad57fef695221ea53d6a86e112e75b4bda687597253b417a5a62"
+    }
+  ],
+  "supports": [
+    "conformance"
+  ],
+  "domains": [
+    "Q1",
+    "Q3"
+  ],
+  "checks": [
+    "specification",
+    "package"
+  ]
+}

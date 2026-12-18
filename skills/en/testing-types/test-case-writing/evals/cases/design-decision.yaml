@@ -1,0 +1,17 @@
+id: design-decision
+title: "test-case-writing / design-decision"
+input:
+  prompt: "Use test-case-writing. Write test cases within the supplied scope. R2 discount only when member AND active. Otherwise none."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Cover all four combinations, only true/true qualifies."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

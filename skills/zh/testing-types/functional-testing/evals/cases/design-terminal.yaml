@@ -1,0 +1,17 @@
+id: design-terminal
+title: "functional-testing / design-terminal"
+input:
+  prompt: "使用 functional-testing，仅处理给定范围。R6 草稿可编辑，发送后拒绝一切编辑。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "覆盖迁移前后编辑，拒绝后重读状态。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

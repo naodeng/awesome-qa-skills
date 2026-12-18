@@ -20,6 +20,14 @@ cases:
     - evals/cases/edge-incomplete-input.yaml
     - evals/cases/edge-risk-priority.yaml
     - evals/cases/review-repair-regression.yaml
+    - evals/cases/design-handoff.yaml
+    - evals/cases/design-timeout.yaml
+    - evals/cases/design-ownership.yaml
+    - evals/cases/design-race.yaml
+    - evals/cases/design-partial.yaml
+    - evals/cases/design-terminal.yaml
+    - evals/cases/design-legacy.yaml
+    - evals/cases/design-evidence-gap.yaml
   defaults:
     timeout_seconds: 180
     max_turns: 8

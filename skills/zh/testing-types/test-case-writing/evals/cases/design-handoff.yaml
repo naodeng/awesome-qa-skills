@@ -1,0 +1,17 @@
+id: design-handoff
+title: "test-case-writing / design-handoff"
+input:
+  prompt: "使用 test-case-writing，仅处理给定范围。R1/TP1/SC1 所有者保存整数 1–10，0/11 拒绝并保留 2。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "保留三个 ID 与 direct_input，核对 1、10、0、11 的重读结果。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

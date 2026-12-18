@@ -1,12 +1,1 @@
-section,item,value
-meta,skill,
-meta,scope,
-meta,environment,
-meta,priority,
-inputs,requirement,
-results,status,
-results,evidence,
-results,defects,
-next_actions,owner,
-next_actions,eta,
-next_actions,action,
+id,Trace,rule,acceptance,testPoints,risk,gaps,owner,nextAction,closure,evidence,source,priority,status

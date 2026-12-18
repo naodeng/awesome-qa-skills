@@ -1,5 +1,9 @@
 # 需求分析 - 5分钟快速上手
 
+从需求提取可验证的业务规则、测试点和待确认问题。需要规划流程覆盖时使用 functional-testing。 [输入输出示例](examples/scenarios.md)
+
+结构化导出字段 — `id, Trace, rule, acceptance, testPoints, risk, gaps, owner, nextAction, closure, evidence, source, priority, status`
+
 ## 📋 基本模板（1分钟）
 
 ```markdown

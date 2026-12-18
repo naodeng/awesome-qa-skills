@@ -3,7 +3,7 @@ name: functional-testing
 description: Use this skill when you need to design functional test plans or cases for business flows, UI, data, and integrations; triggers include 功能测试 and functional testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -17,6 +17,8 @@ metadata:
 **英文版：** 见对应英文技能。
 
 ## 何时使用
+
+按业务流程和风险选择场景与验证点。需要逐步可执行的用例时使用 test-case-writing。
 
 - 需要在真实项目里处理 functional testing 相关任务。
 - 需要一份可以直接用于执行、评审或跟进的结果。
@@ -36,6 +38,8 @@ metadata:
 - 结果必须可执行：场景具体、有优先级、能指导下一步。
 
 ## 按需加载
+
+- 需要对照输入与结果时读 `examples/scenarios.md`，快速调用见 `quick-start.md`。
 
 - 产出前必须阅读并遵循 `prompts/functional-testing.md`（最低覆盖清单、输出结构、质量要求）。
 - 需要 Excel/CSV/JSON/Word 等格式时：读 `output-formats.md`，并按用户格式要求输出。

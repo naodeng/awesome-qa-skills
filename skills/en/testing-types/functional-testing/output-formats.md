@@ -6,7 +6,7 @@ This skill **defaults to Markdown**. To get **Excel**, **CSV**, or **JSON**, add
 
 ## 1. Markdown (default)
 
-The AI follows the functional-testing Standard-version Markdown template (test plan, test cases, etc.).
+The AI follows the functional-testing main prompt (test plan, test cases, etc.).
 
 ---
 
@@ -30,8 +30,19 @@ The AI follows the functional-testing Standard-version Markdown template (test p
 
 **How to request:** e.g. “Please output the test cases / plan as **JSON**.”
 
-**Conventions:** Valid JSON; table-like content as array of objects with fields consistent with the Markdown (e.g. id, title, priority, preconditions, steps, expectedResult).
+**Conventions:** Valid JSON; table-like content as array of objects with fields consistent with the Markdown (e.g. id, Trace, priority, trigger, expected).
 
 ---
 
-See repo `_output-formats-template-en.md` for generic examples.
+## Record export
+
+Use the fields under `output-templates/`. Emit one row per scenario. Use a JSON array of objects. Encode lists and nested objects as JSON in cells. Preserve requested fields and prompt notes in a companion summary when needed. For data-only requests honor the requested schema.
+
+```sh
+python3 scripts/convert_formats.py records.json --to csv --records
+python3 scripts/convert_formats.py records.json --to excel --records
+```
+
+Excel output is TSV. Omit `--records` for generic section conversion. Parser previews are samples only.
+
+Use the [order example](examples/handoff.json) as records.json. Each id identifies one record. Keep only supported upstream references in Trace. An empty array means no entries. State unknowns in gaps or the summary.

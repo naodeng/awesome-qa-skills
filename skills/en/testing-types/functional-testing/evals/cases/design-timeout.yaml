@@ -1,0 +1,17 @@
+id: design-timeout
+title: "functional-testing / design-timeout"
+input:
+  prompt: "Use functional-testing. Design functional scenarios within the supplied scope. R2 timeout may happen after commit. Same key must charge once."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Replay same key after lost response and verify one debit. Timeout alone is inconclusive."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

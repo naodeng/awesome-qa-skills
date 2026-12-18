@@ -1,24 +1,27 @@
-# QA Output Mindmap
+# functional-testing
 
-- QA Output
-  - Meta
-    - Skill
-    - Scope
-    - Environment
-    - Priority
-  - Inputs
-    - Requirement
-    - Constraints
-    - Risks
-  - Execution
-    - Step 1
-    - Step 2
-    - Step 3
-  - Results
-    - Status
-    - Evidence
-    - Defects
-  - Next Actions
-    - Owner
-    - ETA
-    - Action
+- 1. Task Understanding
+
+- 2. Risk and Priority
+
+- 3. Core Functional Coverage
+
+- 4. Key Scenario List
+
+  - id:
+  - Trace:
+  - priority:
+  - role:
+  - preconditions:
+  - data:
+  - trigger:
+  - expected:
+  - evidence:
+  - residualRisk:
+  - priorityReason:
+  - executionStatus:
+  - gaps:
+
+- 5. Execution Notes
+
+- 6. Open Questions

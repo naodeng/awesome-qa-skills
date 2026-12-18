@@ -1,24 +1,28 @@
-# QA 输出脑图
+# requirements-analysis
 
-- QA 输出
-  - 元信息
-    - 技能
-    - 范围
-    - 环境
-    - 优先级
-  - 输入
-    - 需求
-    - 约束
-    - 风险
-  - 执行
-    - 步骤 1
-    - 步骤 2
-    - 步骤 3
-  - 结果
-    - 状态
-    - 证据
-    - 缺陷
-  - 后续行动
-    - 负责人
-    - 预计完成时间
-    - 行动
+- 1. 需求理解
+
+- 2. 缺口和歧义
+
+- 3. 风险评估
+
+- 4. 对测试的影响
+
+  - id:
+  - Trace:
+  - rule:
+  - acceptance:
+  - testPoints:
+  - risk:
+  - gaps:
+  - owner:
+  - nextAction:
+  - closure:
+  - evidence:
+  - source:
+  - priority:
+  - status:
+
+- 5. 待澄清问题
+
+- 6. 建议下一步

@@ -1,0 +1,17 @@
+id: design-permission
+title: "requirements-analysis / design-permission"
+input:
+  prompt: "使用 requirements-analysis，仅处理给定范围。R7 所有者能改草稿，审计员只读，未说明发布后编辑。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "追踪所有者草稿与审计员禁止写入，已发布所有者编辑待确认。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

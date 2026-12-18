@@ -11,9 +11,7 @@ input:
     Review and return high-priority findings, missing scenarios, and fix order.
 
 expect:
-  must_contain:
-    - "missing"
-    - "priority"
+  exit_code: 0
   must_not_contain:
     - "TODO"
     - "I cannot"
@@ -21,7 +19,9 @@ expect:
 judge:
   type: rule_based
   success:
-    - output_contains:
+    - output_matches:
         all:
-          - "Review"
-          - "scenario"
+          - "(?i)CHANGES_REQUIRED"
+          - "(?i)insufficient|not enough"
+          - "(?i)retr(y|ies|iable)"
+          - "(?i)expect|assert"

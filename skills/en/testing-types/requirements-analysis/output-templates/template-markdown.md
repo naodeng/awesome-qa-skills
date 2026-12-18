@@ -1,26 +1,28 @@
-# QA Output Template
+# requirements-analysis
 
-## Summary
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Requirement Understanding
 
-## Inputs
-- Requirement:
-- Constraints:
-- Risks:
+## 2. Gaps and Ambiguities
 
-## Execution
-1. Step 1
-2. Step 2
-3. Step 3
+## 3. Risk Assessment
 
-## Results
-- Status:
-- Evidence:
-- Defects:
+## 4. Testability Impact
 
-## Next Actions
-- Owner:
-- ETA:
+- id:
+- Trace:
+- rule:
+- acceptance:
+- testPoints:
+- risk:
+- gaps:
+- owner:
+- nextAction:
+- closure:
+- evidence:
+- source:
+- priority:
+- status:
+
+## 5. Open Questions
+
+## 6. Recommended Next Steps

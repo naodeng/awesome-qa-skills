@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R1",
+    "Trace": [
+      "AC1"
+    ],
+    "rule": "所有者可保存整数 1–10，超出范围拒绝且原值不变",
+    "acceptance": "拒绝修改，重读仍为 2",
+    "testPoints": [
+      {
+        "id": "TP1",
+        "data": 11,
+        "expected": "拒绝修改，重读仍为 2"
+      }
+    ],
+    "risk": "越界写入会改变订单",
+    "gaps": [],
+    "owner": "UNASSIGNED",
+    "nextAction": "",
+    "closure": "",
+    "evidence": "AC1",
+    "source": "AC1",
+    "priority": "P1",
+    "status": "CONFIRMED"
+  }
+]

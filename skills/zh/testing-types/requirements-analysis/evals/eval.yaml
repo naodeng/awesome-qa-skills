@@ -22,6 +22,12 @@ cases:
     - evals/cases/edge-semantic-agent-judge.yaml
     - evals/cases/review-state-rule-trace.yaml
     - evals/cases/review-complete-analysis-control.yaml
+    - evals/cases/design-source-conflict.yaml
+    - evals/cases/design-decimal.yaml
+    - evals/cases/design-change-impact.yaml
+    - evals/cases/design-permission.yaml
+    - evals/cases/design-weak-acceptance.yaml
+    - evals/cases/design-handoff.yaml
   defaults:
     timeout_seconds: 180
     max_turns: 8

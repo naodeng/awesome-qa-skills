@@ -4,6 +4,6 @@ metadata:
 interface:
   display_name: "Requirements Analysis (English)"
   short_description: "Use this skill when you need to analyze requirements, identify test points, boundaries, dependencies, and risks before test design; triggers include requiremen…"
-  default_prompt: "Use the requirements-analysis skill to complete this testing task with structured outputs and practical next steps."
+  default_prompt: "Use the requirements-analysis skill. Extract testable rules, test points and open questions. Provide structured results and next steps."
 policy:
   allow_implicit_invocation: true

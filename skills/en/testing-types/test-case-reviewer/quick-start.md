@@ -1,6 +1,12 @@
 # Test Case Review: Quick Start
 
+Locate defects in existing cases against requirements and give corrections and recheck criteria. With no cases, list the inputs needed for review. [Worked examples](examples/scenarios.md)
+
+Structured export fields — `id, caseId, Trace, severity, location, evidence, impact, correction, verification, owner, priority, nextAction, closure`
+
 Use the `test-case-reviewer` Skill to review test cases for risk coverage, clarity, traceability, and execution value.
+
+Use CHANGES_REQUIRED for Blocker or Major. Otherwise use INSUFFICIENT_INFORMATION for missing evidence, APPROVED_WITH_COMMENTS for Minor or Suggestion alone, or APPROVED for no findings.
 
 ## 1. Prepare the Minimum Context
 

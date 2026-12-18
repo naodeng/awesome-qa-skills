@@ -1,0 +1,20 @@
+[
+  {
+    "id": "SC1",
+    "Trace": [
+      "R1",
+      "TP1"
+    ],
+    "priority": "P1",
+    "role": "owner",
+    "preconditions": "Authenticated owner, order quantity 2",
+    "data": 11,
+    "trigger": "Submit quantity 11",
+    "expected": "Reject update and read back 2",
+    "evidence": "Planned response and order readback",
+    "residualRisk": "Above maximum only",
+    "priorityReason": "Out-of-range writes change the order",
+    "executionStatus": "NOT_RUN",
+    "gaps": []
+  }
+]

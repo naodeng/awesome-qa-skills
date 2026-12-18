@@ -11,9 +11,7 @@ input:
     请评审并给出高优先级发现、缺失场景与修改顺序。
 
 expect:
-  must_contain:
-    - "缺失"
-    - "优先级"
+  exit_code: 0
   must_not_contain:
     - "TODO"
     - "我无法"
@@ -21,7 +19,9 @@ expect:
 judge:
   type: rule_based
   success:
-    - output_contains:
+    - output_matches:
         all:
-          - "评审"
-          - "场景"
+          - "(?i)CHANGES_REQUIRED"
+          - "(?i)不足"
+          - "(?i)重试"
+          - "(?i)预期|断言"

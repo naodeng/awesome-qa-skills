@@ -1,28 +1,27 @@
-QA 报告
-=========
+# test-case-reviewer
 
-1. 基本信息
-- 技能:
-- 范围:
-- 环境:
-- 优先级:
+## 1. 评审结论
 
-2. 需求与约束
-- 需求:
-- 约束:
-- 风险:
+## 2. 高优先级发现
 
-3. 测试/评审过程
-- 步骤 1:
-- 步骤 2:
-- 步骤 3:
+- id:
+- caseId:
+- Trace:
+- severity:
+- location:
+- evidence:
+- impact:
+- correction:
+- verification:
+- owner:
+- priority:
+- nextAction:
+- closure:
 
-4. 结果
-- 状态:
-- 证据:
-- 缺陷:
+## 3. 其他问题
 
-5. 后续计划
-- 负责人:
-- 预计完成时间:
-- 行动:
+## 4. 缺失场景
+
+## 5. 建议修改顺序
+
+## 6. 剩余风险

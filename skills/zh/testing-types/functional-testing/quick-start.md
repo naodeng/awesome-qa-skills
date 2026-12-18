@@ -1,5 +1,9 @@
 # 功能测试 - 快速开始 | Functional Testing - Quick Start
 
+按业务流程和风险选择场景与验证点。需要逐步可执行的用例时使用 test-case-writing。 [输入输出示例](examples/scenarios.md)
+
+结构化导出字段 — `id, Trace, priority, role, preconditions, data, trigger, expected, evidence, residualRisk, priorityReason, executionStatus, gaps`
+
 5 分钟快速上手功能测试 skill。
 
 ---

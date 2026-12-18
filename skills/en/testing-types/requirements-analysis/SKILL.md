@@ -3,7 +3,7 @@ name: requirements-analysis
 description: Use this skill when you need to analyze requirements, identify test points, boundaries, dependencies, and risks before test design; triggers include requirements analysis and test point analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -17,6 +17,8 @@ metadata:
 **Chinese version：** See the corresponding Chinese skill.
 
 ## When to Use
+
+Extract testable rules, test points and open questions. Use functional-testing for journey coverage.
 
 - Need help with requirements analysis in a real project context.
 - Need an output that can be used directly for execution, review, or follow-up.
@@ -36,6 +38,8 @@ metadata:
 - Keep output executable: concrete scenarios, clear priority, clear next steps.
 
 ## Progressive Disclosure
+
+- For sample inputs and decisions read `examples/scenarios.md`. See `quick-start.md` for invocation.
 
 - Before producing output, read and follow `prompts/requirements-analysis.md` (minimum coverage, output structure, quality bar).
 - When Excel/CSV/JSON/Word is requested: read `output-formats.md` and honor the format.

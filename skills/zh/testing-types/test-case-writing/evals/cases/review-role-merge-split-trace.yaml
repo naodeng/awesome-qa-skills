@@ -137,7 +137,7 @@ context:
         }
       ]
 input:
-  prompt: "使用 test-case-writing。从 candidates.json 写统一用例集。给定 R1：enabled 更新 -> UPDATED/qty1（AC1）；disabled -> FEATURE_DISABLED/原qty2（AC2）。返回 JSON {\"cases\":[{\"id\",\"candidate_ids\",\"source_role\",\"Trace\",\"risk_tags\",\"sources\":[{\"source_id\",\"version\"}],\"preconditions\":{\"authenticated_owner\",\"feature_enabled\",\"initial_qty\"},\"steps\":[字符串],\"expected\":{\"outcome\",\"qty\"}}]}。保留来源/角色/Trace/风险首次出现顺序，缺版本写unknown，不同通过条件需可执行。"
+  prompt: "使用 test-case-writing。从 candidates.json 写统一用例集。给定 R1：enabled 更新 -> UPDATED/qty1（AC1）；disabled -> FEATURE_DISABLED/原qty2（AC2）。返回 JSON {\"cases\":[{\"id\",\"candidate_ids\",\"source_role\",\"Trace\",\"risk_tags\",\"sources\":[{\"source_id\",\"version\"}],\"preconditions\":{\"authenticated_owner\",\"feature_enabled\",\"initial_qty\"},\"steps\":[字符串],\"expected\":{\"outcome\",\"qty\"}}]}。candidate_ids 按输入顺序各出现一次。保留来源/角色/Trace/风险首次出现顺序，缺版本写unknown，不同通过条件需可执行。"
 judge:
   type: "script"
   script_path: "evals/graders/review-role-merge-split-trace.py"

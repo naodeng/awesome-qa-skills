@@ -1,26 +1,27 @@
-# QA 输出模板
+# functional-testing
 
-## 摘要
-- 技能:
-- 范围:
-- 环境:
-- 优先级:
+## 1. 任务理解
 
-## 输入
-- 需求:
-- 约束:
-- 风险:
+## 2. 风险和优先级
 
-## 执行
-1. 步骤 1
-2. 步骤 2
-3. 步骤 3
+## 3. 核心功能覆盖
 
-## 结果
-- 状态:
-- 证据:
-- 缺陷:
+## 4. 关键场景清单
 
-## 后续行动
-- 负责人:
-- 预计完成时间:
+- id:
+- Trace:
+- priority:
+- role:
+- preconditions:
+- data:
+- trigger:
+- expected:
+- evidence:
+- residualRisk:
+- priorityReason:
+- executionStatus:
+- gaps:
+
+## 5. 执行备注
+
+## 6. 待确认问题

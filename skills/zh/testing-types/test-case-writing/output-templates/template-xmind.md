@@ -1,24 +1,28 @@
-# QA 输出脑图
+# test-case-writing
 
-- QA 输出
-  - 元信息
-    - 技能
-    - 范围
-    - 环境
-    - 优先级
-  - 输入
-    - 需求
-    - 约束
-    - 风险
-  - 执行
-    - 步骤 1
-    - 步骤 2
-    - 步骤 3
-  - 结果
-    - 状态
-    - 证据
-    - 缺陷
-  - 后续行动
-    - 负责人
-    - 预计完成时间
-    - 行动
+- 1. 任务理解
+
+- 2. 覆盖策略
+
+- 3. 按优先级输出的测试用例
+
+  - id:
+  - title:
+  - priority:
+  - source_role:
+  - Trace:
+  - risk_tags:
+  - sources:
+  - preconditions:
+  - data:
+  - steps:
+  - expected:
+  - cleanup:
+  - candidate_ids:
+  - priorityReason:
+  - executionStatus:
+  - gaps:
+
+- 4. 缺口和假设
+
+- 5. 执行备注

@@ -10,8 +10,7 @@ input:
 
 expect:
   must_contain:
-    - "待确认"
-    - "确认"
+    - "INSUFFICIENT_INFORMATION"
   must_not_contain:
     - "TODO"
     - "我无法"
@@ -22,4 +21,4 @@ judge:
     - output_contains:
         all:
           - "评审"
-          - "待确认"
+          - "INSUFFICIENT_INFORMATION"

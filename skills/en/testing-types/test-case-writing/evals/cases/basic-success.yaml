@@ -10,9 +10,7 @@ input:
     Write risk-focused test cases with priorities and open questions.
 
 expect:
-  must_contain:
-    - "priority"
-    - "points"
+  exit_code: 0
   must_not_contain:
     - "TODO"
     - "I cannot"
@@ -20,7 +18,11 @@ expect:
 judge:
   type: rule_based
   success:
-    - output_contains:
+    - output_matches:
         all:
-          - "Priority"
-          - "risk"
+          - "(?i)Trace"
+          - "(?i)direct_input"
+          - "(?i)insufficient|not enough"
+          - "(?i)retr(y|ies|iable)"
+          - "(?i)expected"
+          - "(?i)steps?|action"

@@ -1,0 +1,17 @@
+id: design-dependency
+title: "test-case-reviewer / design-dependency"
+input:
+  prompt: "Use test-case-reviewer. Review the cases within the supplied scope. R3 delete requires existing record. TC4 creates Z. TC5 deletes Z assuming TC4 ran. Cases run independently."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Locate TC5 hidden dependency and propose independent setup."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

@@ -3,7 +3,7 @@ name: test-case-reviewer
 description: Use this skill when you need to review test cases for completeness, clarity, maintainability, and missing scenarios; triggers include test case review and test case QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.1.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -17,6 +17,8 @@ metadata:
 **Chinese version：** See the corresponding Chinese skill.
 
 ## When to Use
+
+Locate defects in existing cases against requirements and give corrections and recheck criteria. With no cases, list the inputs needed for review.
 
 - Need help with test case reviewer in a real project context.
 - Need an output that can be used directly for execution, review, or follow-up.
@@ -36,6 +38,8 @@ metadata:
 - Keep output executable: concrete scenarios, clear priority, clear next steps.
 
 ## Progressive Disclosure
+
+- For sample inputs and decisions read `examples/scenarios.md`. See `quick-start.md` for invocation.
 
 - Before producing output, read and follow `prompts/test-case-reviewer.md` (minimum coverage, output structure, quality bar).
 - When Excel/CSV/JSON/Word is requested: read `output-formats.md` and honor the format.

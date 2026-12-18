@@ -1,0 +1,17 @@
+id: design-incremental
+title: "test-case-writing / design-incremental"
+input:
+  prompt: "Use test-case-writing. Write test cases within the supplied scope. TC8 checks 5 valid, TC9 checks 6 valid. R4 new max 5 inclusive. Update in place."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Keep TC8 and TC9 IDs, change only TC9 expectation to rejection and state reason."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

@@ -1,0 +1,17 @@
+id: design-conflict
+title: "test-case-reviewer / design-conflict"
+input:
+  prompt: "使用 test-case-reviewer，仅处理给定范围。R4 启用返回 OK。相同启用前置下 TC6 预期 OK，TC7 预期 DENIED。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "定位 TC7 矛盾，保留 TC6 断言，CHANGES_REQUIRED。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

@@ -1,0 +1,17 @@
+id: design-legacy
+title: "functional-testing / design-legacy"
+input:
+  prompt: "Use functional-testing. Design functional scenarios within the supplied scope. R7 new profiles require alias. Legacy profiles without alias remain readable."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Check missing alias on create and legacy read. Do not assume migration."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

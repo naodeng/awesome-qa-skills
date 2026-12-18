@@ -1,0 +1,17 @@
+id: design-duplicate
+title: "test-case-reviewer / design-duplicate"
+input:
+  prompt: "使用 test-case-reviewer，仅处理给定范围。R2 A 返回 X。TC2、TC3 前置相同，输入 A 返回 X。仅审重复。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "定位两个 ID，建议合并保留追踪，不编造漏测。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

@@ -1,0 +1,17 @@
+id: design-conflict
+title: "test-case-reviewer / design-conflict"
+input:
+  prompt: "Use test-case-reviewer. Review the cases within the supplied scope. R4 enabled returns OK. TC6 expects OK, TC7 expects DENIED under identical enabled setup."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Locate TC7 conflict and keep TC6 assertion. CHANGES_REQUIRED."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

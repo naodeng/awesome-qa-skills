@@ -1,26 +1,28 @@
-# QA Output Template
+# test-case-writing
 
-## Summary
-- Skill:
-- Scope:
-- Environment:
-- Priority:
+## 1. Task Understanding
 
-## Inputs
-- Requirement:
-- Constraints:
-- Risks:
+## 2. Coverage Strategy
 
-## Execution
-1. Step 1
-2. Step 2
-3. Step 3
+## 3. Prioritized Test Cases
 
-## Results
-- Status:
-- Evidence:
-- Defects:
+- id:
+- title:
+- priority:
+- source_role:
+- Trace:
+- risk_tags:
+- sources:
+- preconditions:
+- data:
+- steps:
+- expected:
+- cleanup:
+- candidate_ids:
+- priorityReason:
+- executionStatus:
+- gaps:
 
-## Next Actions
-- Owner:
-- ETA:
+## 4. Gaps or Assumptions
+
+## 5. Execution Notes

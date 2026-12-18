@@ -1,5 +1,9 @@
 # Requirements Analysis: Quick Start
 
+Extract testable rules, test points and open questions. Use functional-testing for journey coverage. [Worked examples](examples/scenarios.md)
+
+Structured export fields — `id, Trace, rule, acceptance, testPoints, risk, gaps, owner, nextAction, closure, evidence, source, priority, status`
+
 Use the `requirements-analysis` Skill to turn requirements into testable scope, rules, risks, and open questions.
 
 ## 1. Prepare the Minimum Context

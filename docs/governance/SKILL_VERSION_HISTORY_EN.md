@@ -4,6 +4,19 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-18
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `requirements-analysis` | `1.0.1` → `1.1.0` / `1.0.1` → `1.1.0` | Extract testable rules, test points and open questions. Align templates, examples and evals and prevent truncated conversions. |
+| `functional-testing` | `1.0.1` → `1.1.0` / `1.0.1` → `1.1.0` | Select scenarios and checks by journey and risk. Align templates, examples and evals and prevent truncated conversions. |
+| `test-case-writing` | `1.0.1` → `1.1.0` / `1.0.1` → `1.1.0` | Write or update one executable suite with source traceability. Align templates, examples and evals and prevent truncated conversions. |
+| `test-case-reviewer` | `1.0.1` → `1.1.0` / `1.0.1` → `1.1.0` | Locate defects in existing cases against requirements and give corrections and recheck criteria. Align templates, examples and evals and prevent truncated conversions. |
+| `requirements-analysis` | `1.1.0` → `1.1.1` / `1.1.0` → `1.1.1` | Add rule status, provenance and test point handoff. |
+| `functional-testing` | `1.1.0` → `1.1.1` / `1.1.0` → `1.1.1` | Separate design from execution and reject conflicting payment decisions. |
+| `test-case-writing` | `1.1.0` → `1.1.1` / `1.1.0` → `1.1.1` | Validate merged identities, risk tags and JSON input mappings. |
+| `test-case-reviewer` | `1.1.0` → `1.1.1` / `1.1.0` → `1.1.1` | Clarify excerpt review and finding closure fields. |
+
 ## 2026-12-15
 
 ### W1 regression

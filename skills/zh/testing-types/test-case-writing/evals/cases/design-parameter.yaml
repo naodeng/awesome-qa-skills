@@ -1,0 +1,17 @@
+id: design-parameter
+title: "test-case-writing / design-parameter"
+input:
+  prompt: "使用 test-case-writing，仅处理给定范围。R3 长度 2–4 的字符串可接受，其他拒绝。参数化。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "长度 1 至 5 分别有数据和对应预期。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

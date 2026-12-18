@@ -11,9 +11,7 @@ input:
     请从 QA 角度做需求分析，标出缺口、可测性风险与待澄清问题。
 
 expect:
-  must_contain:
-    - "缺口"
-    - "风险"
+  exit_code: 0
   must_not_contain:
     - "TODO"
     - "我无法"
@@ -21,7 +19,9 @@ expect:
 judge:
   type: rule_based
   success:
-    - output_contains:
+    - output_matches:
         all:
-          - "需求理解"
-          - "待澄清"
+          - "(?i)不足"
+          - "(?i)回调"
+          - "(?i)重试"
+          - "(?i)待澄清问题"

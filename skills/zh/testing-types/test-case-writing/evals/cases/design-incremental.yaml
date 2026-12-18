@@ -1,0 +1,17 @@
+id: design-incremental
+title: "test-case-writing / design-incremental"
+input:
+  prompt: "使用 test-case-writing，仅处理给定范围。TC8 验证 5 合法，TC9 验证 6 合法。R4 新上限为 5 含端点。增量更新。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "保留 TC8 和 TC9 编号，仅改 TC9 为拒绝并说明理由。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

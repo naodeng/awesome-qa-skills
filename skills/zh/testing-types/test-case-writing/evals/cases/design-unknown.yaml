@@ -1,0 +1,17 @@
+id: design-unknown
+title: "test-case-writing / design-unknown"
+input:
+  prompt: "使用 test-case-writing，仅处理给定范围。R5 取消后退款，无时限。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "验证退款资格，时限断言待确认，不编造时限。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

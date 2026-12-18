@@ -1,24 +1,28 @@
-# QA Output Mindmap
+# requirements-analysis
 
-- QA Output
-  - Meta
-    - Skill
-    - Scope
-    - Environment
-    - Priority
-  - Inputs
-    - Requirement
-    - Constraints
-    - Risks
-  - Execution
-    - Step 1
-    - Step 2
-    - Step 3
-  - Results
-    - Status
-    - Evidence
-    - Defects
-  - Next Actions
-    - Owner
-    - ETA
-    - Action
+- 1. Requirement Understanding
+
+- 2. Gaps and Ambiguities
+
+- 3. Risk Assessment
+
+- 4. Testability Impact
+
+  - id:
+  - Trace:
+  - rule:
+  - acceptance:
+  - testPoints:
+  - risk:
+  - gaps:
+  - owner:
+  - nextAction:
+  - closure:
+  - evidence:
+  - source:
+  - priority:
+  - status:
+
+- 5. Open Questions
+
+- 6. Recommended Next Steps

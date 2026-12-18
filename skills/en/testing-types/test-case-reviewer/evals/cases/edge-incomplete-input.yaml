@@ -10,8 +10,7 @@ input:
 
 expect:
   must_contain:
-    - "Open Questions"
-    - "confirm"
+    - "INSUFFICIENT_INFORMATION"
   must_not_contain:
     - "TODO"
     - "I cannot"
@@ -22,4 +21,4 @@ judge:
     - output_contains:
         all:
           - "Review"
-          - "Open Questions"
+          - "INSUFFICIENT_INFORMATION"

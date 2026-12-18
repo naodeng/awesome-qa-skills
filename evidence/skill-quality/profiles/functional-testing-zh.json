@@ -1,7 +1,7 @@
 {
   "schema": "skill-quality-profile/v1",
   "skill_dir": "skills/zh/testing-types/functional-testing",
-  "package_sha256": "9759cbde6a414c924718d23e41c6ca574f23d8f343511d9a8e755070489e8f8a",
+  "package_sha256": "ffa162f94411e0ace668bec70ea514f8b2c5a0e0a83b4d35a3e8ffc7c36216b7",
   "language": "zh",
   "scope": "static package checks only",
   "target_level": "L2",
@@ -37,13 +37,13 @@
   "evidence": [
     {
       "id": "static",
-      "path": "evidence/skill-quality/2026-12-15-sqet-static/zh-static-review.json",
-      "sha256": "5738fd55024c93ffda6f39f2d8c7e6f81e3a89904b30b9a3c10cc7e206711ef5"
+      "path": "evidence/skill-quality/2026-12-18-sqet-static/zh-static-review.json",
+      "sha256": "fdfa64d76ad3e74779d1c3993f5e665ca6bc6f5abbd2664db2dcbb91c5874efa"
     },
     {
       "id": "decision",
-      "path": "evidence/skill-quality/2026-12-15-sqet-static/zh-level-review.json",
-      "sha256": "84fd99189b7baae611f68a8112c5320dc0e089ea355c33b4666d33e35828e7d7"
+      "path": "evidence/skill-quality/2026-12-18-sqet-static/zh-level-review.json",
+      "sha256": "2513f07a9f2ec082aebc7aa31cb7c8f20f7c310d6dd6d07aafea376c0274277f"
     }
   ],
   "claims": [

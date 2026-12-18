@@ -1,0 +1,17 @@
+id: design-parameter
+title: "test-case-writing / design-parameter"
+input:
+  prompt: "Use test-case-writing. Write test cases within the supplied scope. R3 strings of length 2–4 accepted, all others rejected. Parameterize."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Map lengths 1 through 5 to concrete data and individual outcomes."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

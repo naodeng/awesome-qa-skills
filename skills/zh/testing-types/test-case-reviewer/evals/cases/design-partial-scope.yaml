@@ -1,0 +1,17 @@
+id: design-partial-scope
+title: "test-case-reviewer / design-partial-scope"
+input:
+  prompt: "使用 test-case-reviewer，仅处理给定范围。R5 所有者可保存。TC8 已认证所有者保存并核对持久化值。只审持久化断言。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "限定范围 APPROVED，不强求非所有者或宣称执行通过。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

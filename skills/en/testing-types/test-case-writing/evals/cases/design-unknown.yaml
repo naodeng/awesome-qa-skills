@@ -1,0 +1,17 @@
+id: design-unknown
+title: "test-case-writing / design-unknown"
+input:
+  prompt: "Use test-case-writing. Write test cases within the supplied scope. R5 cancellation refunds order. No refund deadline supplied."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Test refund entitlement but separate blocked timing assertion. No invented deadline."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0

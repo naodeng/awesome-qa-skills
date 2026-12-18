@@ -1,0 +1,17 @@
+id: design-ownership
+title: "functional-testing / design-ownership"
+input:
+  prompt: "使用 functional-testing，仅处理给定范围。R3 仅所有者可改，其他人拒绝且不写入。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "针对同一资源切换所有者和非所有者，验证拒绝后未变。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

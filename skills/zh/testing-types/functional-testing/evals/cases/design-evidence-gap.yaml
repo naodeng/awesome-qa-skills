@@ -1,0 +1,17 @@
+id: design-evidence-gap
+title: "functional-testing / design-evidence-gap"
+input:
+  prompt: "使用 functional-testing，仅处理给定范围。R8 成功需 PAID 和一笔入账，仅见提示。"
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "要求订单状态和入账证据，不凭提示判通过。"
+    - "不编造规则，不声称已运行通过。"
+  pass_threshold: 1.0

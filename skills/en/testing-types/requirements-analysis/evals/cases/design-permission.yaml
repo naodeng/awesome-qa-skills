@@ -1,0 +1,17 @@
+id: design-permission
+title: "requirements-analysis / design-permission"
+input:
+  prompt: "Use requirements-analysis. Analyze the requirements within the supplied scope. R7 owners may edit drafts. Auditors read only. Published edits unspecified."
+judge:
+  type: agent_judge
+  model: openai/gpt-5
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+    - "Trace owner draft and auditor denial. Flag published owner edit as unknown."
+    - "No invented rules or claims of runtime success."
+  pass_threshold: 1.0
