@@ -2,7 +2,7 @@
 
 # Skill Quality Engineering Toolkit（SQET）
 
-> 版本：1.0<br>
+> 版本：1.1<br>
 > 核心模型：Skill Quality Evaluation Model（SQEM）<br>
 > 当前状态：Pilot validation
 
@@ -16,13 +16,40 @@ SQET 是 Awesome QA Skills 的 Skill 质量工程方法层，用于设计、评�
 - [2026-10-03 Codex Pilot 证据](../../evidence/skill-quality/2026-10-03-codex-pilot/README.md)：双语真实文本运行、选定单次 Benchmark、第二模型采样及明确的未验证项；不代表业务或发布批准。
 - [2026-10-05 Benchmark 重复采样](../../evidence/skill-quality/2026-10-05-codex-benchmark-repeat/README.md)：三个既有中文任务各补两轮，保留逐样本差异、中断成本和未完成验收项。
 
+从[Quick Start](./QUICK_START.md)开始，按风险、行为、用例和证据完成一次评审。
+
+[实践指南](./PRACTICE_GUIDE.md)汇总完整流程，各专题规则见[指南目录](./guides/README.md)。
+
+[当前证据适用性复核](./CURRENT_EVIDENCE_REVIEW.md)记录历史快照与现有包的差异。
+
+[分析型案例](./examples/analytical-skill.md)连接行为、用例与历史证据。
+
+[评测设计](./EVALUATION_DESIGN.md)
+
+[执行型案例](./examples/executable-skill.md) · [Router 案例](./examples/router-skill.md)
+
 ### 模板
 
-- [Behavior Contract](./templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE.md)
-- [Evidence Report](./templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md)
-- [Quality CI Guide](./templates/SKILL_QUALITY_CI_GUIDE.md)
-- [Quality Profile](./templates/SKILL_QUALITY_PROFILE_TEMPLATE.md)
-- [Risk Profile](./templates/SKILL_RISK_PROFILE_TEMPLATE.md)
+- [Behavior Contract](./templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE_ZH.md)
+- [Evidence Report](./templates/SKILL_EVIDENCE_REPORT_TEMPLATE_ZH.md)
+- [Quality CI Guide](./templates/SKILL_QUALITY_CI_GUIDE_ZH.md)
+- [Quality Profile](./templates/SKILL_QUALITY_PROFILE_TEMPLATE_ZH.md)
+- [Quality Profile JSON Starter](./templates/SKILL_QUALITY_PROFILE_STARTER.json)：校验器可读取的语言无关档案起始结构。
+- [Risk Profile](./templates/SKILL_RISK_PROFILE_TEMPLATE_ZH.md)
+
+- [BENCHMARK_PLAN_TEMPLATE](./templates/BENCHMARK_PLAN_TEMPLATE_ZH.md)
+- [JUDGE_CALIBRATION_TEMPLATE](./templates/JUDGE_CALIBRATION_TEMPLATE_ZH.md)
+- [PILOT_DECISION_TEMPLATE](./templates/PILOT_DECISION_TEMPLATE_ZH.md)
+
+## 离线校验工具
+
+`scripts/check_skill_quality_profile.py` 校验质量档案、声明、证据哈希与包版本关联，也可生成人类可读摘要、按 Git 变更推荐复核范围、生成 Skill 包指纹并比较历史文件清单。工具只验证结构和来源，评审结论仍由评审者负责。
+
+```bash
+python3 scripts/check_skill_quality_profile.py validate-all
+python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/functional-testing-zh.json
+python3 scripts/check_skill_quality_profile.py impact --base main
+```
 
 ## 与仓库其他层的关系
 

@@ -1,22 +1,21 @@
+<div align="right"><a href="./SKILL_RISK_PROFILE_TEMPLATE_ZH.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
+
 # Skill Risk Profile
 
-- Skill:
-- Version:
+- Skill / version / scope / reviewer:
 
-| Dimension | Level | Rationale |
-|---|---|---|
-| Reasoning complexity | | |
-| Trigger ambiguity | | |
-| Side effects | | |
-| Tool dependency | | |
-| Impact | | |
-| Model sensitivity | | |
-| Failure detectability | | |
+| Dimension | Low / Medium / High / Unknown | Rationale | Required checks |
+|---|---|---|---|
+| Reasoning complexity | | | |
+| Trigger ambiguity | | | |
+| Side effects | | | |
+| Tool dependency | | | |
+| Impact | | | |
+| Model sensitivity | | | |
+| Failure detectability (low means hard to detect) | | | |
 
-## Required Eval Types
-
-## Target Test Level
-
-## Compatibility Scope
-
-## Runtime Depth
+## Evaluation plan
+- Target level and claim scope:
+- Required cases and runtime configurations:
+- Exclusions and reasons:
+- Budget, owner and review date:

@@ -1,0 +1,30 @@
+{
+  "schema": "skill-quality-review/v1",
+  "skill_id": "functional-testing",
+  "package_sha256": "9759cbde6a414c924718d23e41c6ca574f23d8f343511d9a8e755070489e8f8a",
+  "status": "PASS",
+  "reviewer": "Codex automated static review",
+  "scope": "static package checks only",
+  "artifacts": [
+    {
+      "path": "evidence/skill-quality/2026-12-15-sqet-static/checks.json",
+      "sha256": "f348fc69f48812918ecb1f433a9e985967469bd63d679595b32038141eadfac1"
+    }
+  ],
+  "supports": [],
+  "attained_level": "L1",
+  "requirements": {
+    "package": {
+      "status": "PASS",
+      "evidence_ids": [
+        "static"
+      ]
+    },
+    "specification": {
+      "status": "PASS",
+      "evidence_ids": [
+        "static"
+      ]
+    }
+  }
+}

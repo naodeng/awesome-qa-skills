@@ -1,54 +1,21 @@
+<div align="right"><a href="./SKILL_QUALITY_CI_GUIDE_ZH.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
+
 # Skill Quality CI Guide
 
-## Pull Request
+## Existing gates
+Run `bash scripts/check_skills_quality.sh` for repository validation. Run `bash scripts/check_skills_cli_compatibility.sh` for distribution changes. Check whether skill-up was available or validation was skipped.
 
-Recommended checks:
+## Change-based review
+| Change | Review and revalidate |
+|---|---|
+| Description | Natural selection, positive/negative and neighbor cases |
+| Prompt | Affected behavior and regression |
+| References | Domain correctness and affected outputs |
+| Scripts | Runtime, permissions, artifacts and side effects |
+| Eval or rubric | Controls, calibration and comparability |
+| Runtime or model | Corresponding compatibility and behavior |
 
-```text
-Static Validation
-Changed-Skill Eval
-Critical Behavior Eval
-Regression Smoke
-```
+## Gate decisions
+PR checks use existing static gates. Select behavior runs by risk and record scope. Required FAIL blocks the proposed gate; BLOCKED and NOT_RUN leave it unmet. Review unknown attribution before changing the Skill. Release decisions require the owner to review critical regressions, evidence and gaps. Schedule costly sampling only within an agreed budget.
 
-## Release
-
-Recommended checks:
-
-```text
-PR Gate
-Full relevant Eval
-Critical Regression
-Selected Benchmark
-Selected Compatibility
-Evidence Report
-Known Gaps declaration
-```
-
-## Scheduled Evaluation
-
-Use scheduled runs for higher-cost validation such as:
-
-- cross-model sampling;
-- cross-agent sampling;
-- extended benchmarks;
-- longitudinal regression.
-
-## Change-based Validation
-
-| Change | Likely impact | Recommended validation |
-|---|---|---|
-| description / trigger metadata | Discovery, trigger, selection | Positive, Negative, Boundary |
-| workflow instructions | Behavior, trajectory | Behavior, Regression, Runtime |
-| references | Evidence use, output | Behavior, Regression |
-| scripts/tools | Runtime, side effects | Runtime, side_effect, Regression |
-| Eval definition | Evidence validity | Eval review / calibration |
-
-## Gate Principle
-
-```text
-Quality Claim <= Available Evidence
-```
-
-CI success must not be presented as broader runtime or real-world evidence than
-the executed checks actually support.
+These are recommended procedures. Runtime gates require explicit CI configuration and credentials.

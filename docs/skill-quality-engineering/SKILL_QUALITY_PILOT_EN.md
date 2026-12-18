@@ -2,7 +2,7 @@
 
 # SQEM Pilot Plan for Awesome QA Skills
 
-> Version: 1.0<br>
+> Version: 1.1<br>
 > Purpose: Validate SQEM before repository-wide adoption.
 
 ## 1. Objective
@@ -209,3 +209,18 @@ ADOPT_WITH_CHANGES
 LIMITED_ADOPTION
 REWORK
 ```
+
+## Decision record
+
+Record method adoption separately from individual Skill acceptance. For each criterion record owner, evidence, status, limitations and decision date. Confirm the budget and acceptance thresholds before the next run. Missing evidence remains open.
+
+| Criterion | Acceptance evidence |
+|---|---|
+| Coverage | Five profiles and contracts; every critical behavior mapped to a case or explicit gap |
+| Consistency | Two independent reviewers resolve disagreements on critical gates |
+| Judge | Reviewed positive, negative and near-miss anchors with disagreements recorded |
+| Regression | One real failure traced through fix and rerun |
+| Runtime | Representative text, executable and Router evidence with limits |
+| Cost and usability | Measured time and usage against agreed budget; a new contributor completes the guide |
+
+Choose ADOPT, ADOPT_WITH_CHANGES, LIMITED_ADOPTION or REWORK with reasons, open items and owners. Existing reports do not automatically satisfy these criteria. See the [practice guide](./PRACTICE_GUIDE_EN.md).

@@ -2,7 +2,7 @@
 
 # Skill Quality Engineering Toolkit (SQET)
 
-> Version: 1.0<br>
+> Version: 1.1<br>
 > Core model: Skill Quality Evaluation Model (SQEM)<br>
 > Current status: Pilot validation
 
@@ -16,13 +16,40 @@ SQET is the Skill quality-engineering methodology layer for Awesome QA Skills. I
 - [2026-10-03 Codex Pilot evidence](../../evidence/skill-quality/2026-10-03-codex-pilot/README_EN.md): real bilingual text runs, selected single-trial Benchmarks, second-model sampling, and explicit unverified items; not business or release approval.
 - [2026-10-05 Benchmark repeated sampling](../../evidence/skill-quality/2026-10-05-codex-benchmark-repeat/README_EN.md): two more pairs per existing Chinese task, retaining per-sample differences, interrupted costs, and unfinished acceptance.
 
+Start with the [Quick Start](./QUICK_START_EN.md) for a worked path from risk to evidence.
+
+The [Practice Guide](./PRACTICE_GUIDE_EN.md) summarizes the full workflow. Topic guidance is in the [guide index](./guides/README_EN.md).
+
+The [current evidence review](./CURRENT_EVIDENCE_REVIEW_EN.md) records differences from the historical snapshot.
+
+The [analytical example](./examples/analytical-skill_EN.md) links behaviors to cases and historical evidence.
+
+[Evaluation design](./EVALUATION_DESIGN_EN.md)
+
+[Executable example](./examples/executable-skill_EN.md) · [Router example](./examples/router-skill_EN.md)
+
 ### Templates
 
 - [Behavior Contract](./templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE.md)
 - [Evidence Report](./templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md)
 - [Quality CI Guide](./templates/SKILL_QUALITY_CI_GUIDE.md)
 - [Quality Profile](./templates/SKILL_QUALITY_PROFILE_TEMPLATE.md)
+- [Quality Profile JSON starter](./templates/SKILL_QUALITY_PROFILE_STARTER.json): a language-neutral starter structure for the validator.
 - [Risk Profile](./templates/SKILL_RISK_PROFILE_TEMPLATE.md)
+
+- [BENCHMARK_PLAN_TEMPLATE](./templates/BENCHMARK_PLAN_TEMPLATE.md)
+- [JUDGE_CALIBRATION_TEMPLATE](./templates/JUDGE_CALIBRATION_TEMPLATE.md)
+- [PILOT_DECISION_TEMPLATE](./templates/PILOT_DECISION_TEMPLATE.md)
+
+## Offline validation tool
+
+`scripts/check_skill_quality_profile.py` validates quality profiles, claims, evidence hashes and package identity. It also creates a readable summary, recommends review scope from Git changes, fingerprints a Skill package and compares a package with a historical file manifest. It checks structure and provenance. Reviewers remain responsible for judging the conclusions.
+
+```bash
+python3 scripts/check_skill_quality_profile.py validate-all
+python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/functional-testing-en.json
+python3 scripts/check_skill_quality_profile.py impact --base main
+```
 
 ## Relationship to other repository layers
 
