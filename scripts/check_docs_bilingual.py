@@ -10,6 +10,7 @@ from urllib.parse import unquote
 
 
 PROJECT_PAIRS = (
+    ("docs/reviews/2026-12-19-process-document-cleanup.md", "docs/reviews/2026-12-19-process-document-cleanup_EN.md"),
     (
         "docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING.md",
         "docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING_EN.md",

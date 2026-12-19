@@ -1,8 +1,8 @@
 {
   "archive-sizes.json": "7251076d4a253afee1781918e7844d0e8b7c239027f1665f1f75a5348c5292ee",
   "bootstrap.json": "09a48847c239b16d07c05758f45a9681c0ecde5cb429dcb62ee92a80633ac5ed",
-  "cli-1.11.0-package.json": "3f1aa237c259754ef50701a926107acb2df523a381968bbc4ac92b14571f3140",
-  "cli-1.7.0-package.json": "d912e2f2fa141ba3d65b80e7374827d92ac4c6b81fdd63dcb80fdd641809f5d2",
+  "cli-1.11.0-package.json": "ec1824ed78a12f2be7c7fc2812e914be194683af61bf76d3b87b3fa93a9bed82",
+  "cli-1.7.0-package.json": "a07093e5ef06f30e6758cd872a588e7f210bd051a2f8f756fd7d8eaacb9132bd",
   "clone-stages.json": "c397d36621ac2ed2bbfabd625f51fa6daf94835554f40f87a0b6e70985ec80ed",
   "control.json": "e174770dccda81efaa9ad5e37c43f7ab7d9ad2eb6de749ec84bfd952b01953ea",
   "extra-1.11.0-update-1/output.txt": "778ff1198c139745d5948a5301e5b95387fa5c3de7c843944dd66c82bba65574",
