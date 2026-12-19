@@ -3,7 +3,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd -- "${SCRIPT_DIR}/.." && pwd)"
-CLI_VERSION="1.7.0"
+CLI_VERSION="1.11.0"
 CLI_PACKAGE="${SKILLS_CLI_PACKAGE:-naodeng/awesome-qa-skills}"
 SOURCE_SKILL=""
 if [[ -d "${CLI_PACKAGE}" ]]; then

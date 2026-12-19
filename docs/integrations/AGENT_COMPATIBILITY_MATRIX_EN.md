@@ -26,3 +26,5 @@ python3 scripts/manage_skill_packages.py check-residue --install-root /tmp/qa-sk
 ```
 
 Real Host acceptance should record the Host name/version, Skill version, installation method, load evidence, input case, output, and time. Without those records, retain `NOT_RUN`.
+
+The table above preserves its dated evidence. The current CLI pin is 1.11.0 after the P1 review; see the [current integration contract](SKILLS_CLI_INTEGRATION_EN.md). This does not expand historical Host runtime coverage.

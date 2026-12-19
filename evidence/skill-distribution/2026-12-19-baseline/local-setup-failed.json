@@ -1,0 +1,170 @@
+[
+  {
+    "version": "1.7.0",
+    "kind": "list",
+    "trial": 1,
+    "seconds": 0.059,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "list",
+    "trial": 2,
+    "seconds": 0.052,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "list",
+    "trial": 3,
+    "seconds": 0.051,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "single",
+    "trial": 1,
+    "seconds": 0.052,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "single",
+    "trial": 2,
+    "seconds": 0.051,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "single",
+    "trial": 3,
+    "seconds": 0.049,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "all",
+    "trial": 1,
+    "seconds": 0.056,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "all",
+    "trial": 2,
+    "seconds": 0.051,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "all",
+    "trial": 3,
+    "seconds": 0.049,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "zh-single",
+    "trial": 1,
+    "seconds": 0.052,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "zh-single",
+    "trial": 2,
+    "seconds": 0.049,
+    "exit": 1
+  },
+  {
+    "version": "1.7.0",
+    "kind": "zh-single",
+    "trial": 3,
+    "seconds": 0.049,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "list",
+    "trial": 1,
+    "seconds": 0.048,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "list",
+    "trial": 2,
+    "seconds": 0.044,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "list",
+    "trial": 3,
+    "seconds": 0.046,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "single",
+    "trial": 1,
+    "seconds": 0.056,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "single",
+    "trial": 2,
+    "seconds": 0.056,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "single",
+    "trial": 3,
+    "seconds": 0.048,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "all",
+    "trial": 1,
+    "seconds": 0.049,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "all",
+    "trial": 2,
+    "seconds": 0.046,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "all",
+    "trial": 3,
+    "seconds": 0.047,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "zh-single",
+    "trial": 1,
+    "seconds": 0.05,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "zh-single",
+    "trial": 2,
+    "seconds": 0.048,
+    "exit": 1
+  },
+  {
+    "version": "1.11.0",
+    "kind": "zh-single",
+    "trial": 3,
+    "seconds": 0.048,
+    "exit": 1
+  }
+]

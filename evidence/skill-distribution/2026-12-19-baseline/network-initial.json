@@ -1,0 +1,16 @@
+[
+  {
+    "label": "npm-latest",
+    "seconds": 0.145,
+    "exit": 1,
+    "stdout": "",
+    "stderr": "npm error code ENOTFOUND\nnpm error syscall getaddrinfo\nnpm error errno ENOTFOUND\nnpm error network request to https://registry.npmjs.org/skills failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org\nnpm error network This is a problem related to network connectivity.\nnpm error network In most cases you are behind a proxy or have bad network settings.\nnpm error network\nnpm error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'\nnpm error Log files were not written due to an error writing to the directory: <review-path>\nnpm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal\n"
+  },
+  {
+    "label": "ls-remote",
+    "seconds": 0.064,
+    "exit": 128,
+    "stdout": "",
+    "stderr": "fatal: unable to access 'https://github.com/naodeng/awesome-qa-skills.git/': Could not resolve host: github.com\n"
+  }
+]

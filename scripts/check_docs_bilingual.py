@@ -10,6 +10,14 @@ from urllib.parse import unquote
 
 
 PROJECT_PAIRS = (
+    (
+        "docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING.md",
+        "docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING_EN.md",
+    ),
+    (
+        "docs/reviews/2026-12-19-skill-distribution-performance-review.md",
+        "docs/reviews/2026-12-19-skill-distribution-performance-review_EN.md",
+    ),
     ("README.md", "README_EN.md"),
     ("docs/README.md", "docs/README_EN.md"),
     ("skills/zh/README.md", "skills/en/README.md"),

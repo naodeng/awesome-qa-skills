@@ -4,6 +4,8 @@
 
 本指南介绍如何把仓库中的 QA Skills 安装到 AI 编码工具。一般先用 `skills` CLI 安装单个 Skill；需要批量安装时使用仓库脚本；也可以手动复制单个 Skill 目录。
 
+Clone 超时、本地来源更新限制与远程探针见[安装排障说明](../docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING.md)。
+
 | 方式 | 适用场景 |
 | --- | --- |
 | [`skills` CLI](#使用-skills-cli) | 推荐方式，安装单个 Skill 或整套英文 Skills |
@@ -49,25 +51,25 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh
 
 ### 固定 CLI 版本和管理已安装的 Skill
 
-日常安装可以使用上面的简短命令。仓库兼容性检查固定使用 `skills@1.7.0`；需要复现该检查或锁定 CLI 版本时，使用固定版本命令：
+日常安装可以使用上面的简短命令。仓库兼容性检查固定使用 `skills@1.11.0`；需要复现该检查或锁定 CLI 版本时，使用固定版本命令：
 
 ```bash
 # 固定版本：安装英文 Skill 到 Codex 全局目标
-npx --yes skills@1.7.0 add naodeng/awesome-qa-skills --skill functional-testing -g -a codex -y
+npx --yes skills@1.11.0 add naodeng/awesome-qa-skills --skill functional-testing -g -a codex -y
 
 # 固定版本：显式安装中文 Skill 到 Codex 全局目标
-npx --yes skills@1.7.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
+npx --yes skills@1.11.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
 
 # 查看、更新或移除全局安装记录
-npx --yes skills@1.7.0 list --json
-npx --yes skills@1.7.0 update -g -y
-npx --yes skills@1.7.0 remove functional-testing -g -y
+npx --yes skills@1.11.0 list --json
+npx --yes skills@1.11.0 update -g -y
+npx --yes skills@1.11.0 remove functional-testing -g -y
 ```
 
 一次性使用时，固定版本 CLI 也提供 `use`。该命令需要交互式终端，具体参数可能随 CLI 版本变化：
 
 ```bash
-npx --yes skills@1.7.0 use https://github.com/naodeng/awesome-qa-skills --skill api-testing --agent codex
+npx --yes skills@1.11.0 use https://github.com/naodeng/awesome-qa-skills --skill api-testing --agent codex
 ```
 
 `use`、`update`、`remove` 等命令的参数可能随 CLI 版本变化。更完整的分发约定和兼容性范围见 [Skills CLI 集成指南](../docs/integrations/SKILLS_CLI_INTEGRATION.md)；CLI 基本用法见 [官方 CLI 文档](https://www.skills.sh/docs/cli)。
@@ -216,7 +218,7 @@ Claude Code 也可使用插件市场命令：`/plugin marketplace add uiverify/u
 - **同一个工具中出现同名 Skill：** 清理目标中的另一种语言版本，再只安装所需语言。
 - **安装后工具没有发现 Skill：** 确认目标路径与工具配置一致；通过 CLI 安装时可用 `-a` 显式指定工具。
 - **想确认复制范围：** 先用仓库脚本的 `--dry-run` 查看目标路径和待复制目录。
-- **需要复现仓库兼容性检查：** 使用 `skills@1.7.0`，并参阅 [Skills CLI 集成指南](../docs/integrations/SKILLS_CLI_INTEGRATION.md)。
+- **需要复现仓库兼容性检查：** 使用 `skills@1.11.0`，并参阅 [Skills CLI 集成指南](../docs/integrations/SKILLS_CLI_INTEGRATION.md)。
 
 ## 相关文档
 

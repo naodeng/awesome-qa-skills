@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "filesystem_files": 8848,
+    "apparent_bytes": 19724120,
+    "allocated_bytes": 45895680
+  },
+  "docs": {
+    "filesystem_files": 798,
+    "apparent_bytes": 19231772,
+    "allocated_bytes": 21291008
+  },
+  "evidence": {
+    "filesystem_files": 1662,
+    "apparent_bytes": 9745889,
+    "allocated_bytes": 14258176
+  },
+  "scripts": {
+    "filesystem_files": 296,
+    "apparent_bytes": 4026534,
+    "allocated_bytes": 4657152
+  },
+  "installers": {
+    "filesystem_files": 7369,
+    "apparent_bytes": 3370641,
+    "allocated_bytes": 30183424
+  },
+  "resources": {
+    "filesystem_files": 76,
+    "apparent_bytes": 587773,
+    "allocated_bytes": 753664
+  },
+  "proxy_env_present": {
+    "HTTP_PROXY": false,
+    "HTTPS_PROXY": false,
+    "ALL_PROXY": false,
+    "http_proxy": false,
+    "https_proxy": false,
+    "all_proxy": false
+  }
+}

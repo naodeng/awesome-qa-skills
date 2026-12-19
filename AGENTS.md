@@ -46,7 +46,7 @@ skills/{zh|en}/{testing-types|testing-workflows|skill-engineering}/<skill-name>/
 - Agent Skills / `skills` CLI 采用「兼容而不耦合」：CLI 是分发层，`skill-up` 是评测层，不把 CLI 加入运行时依赖。
 - 一个 leaf Skill 的相对资源必须在只复制该目录后仍可解析；禁止通过 Markdown 链接硬依赖另一个 Skill 的内部文件；安装不得隐式执行 Skill 脚本。
 - EN/ZH 可以共享 canonical name，但同一语言内不得重复；文档默认一个 target 只安装一种语言。
-- `skills@1.7.0` 是当前分发兼容性验证的固定版本；未经验证的上游 Agent 只能写成 Ecosystem compatible，不能写成项目 Tested。
+- `skills@1.11.0` 是当前分发兼容性验证的固定版本；未经验证的上游 Agent 只能写成 Ecosystem compatible，不能写成项目 Tested。
 
 分发相关贡献必须同时满足：
 
@@ -165,7 +165,7 @@ Agent Skills 分发兼容性 gate（需要 Node.js / `npx`）：
 bash scripts/check_skills_cli_compatibility.sh
 ```
 
-该 gate 使用固定 `skills@1.7.0` 验证 repository-level discovery、代表性 Skill 和 English-first `functional-testing` 安装。YAML frontmatter 校验使用 `requirements-dev.txt` 中固定版本的 PyYAML；它是仓库校验工具的开发依赖，不是 Skill 的安装或运行依赖。CI 会通过 `SKILLS_CLI_PACKAGE` 指向当前 checkout；手动运行未设置时默认使用 `naodeng/awesome-qa-skills`，本地复现 CI 可执行 `SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh`。只有本地目录源会与该源的安装后 metadata 比对；远程默认源只验证发现和安装 smoke，不会与当前 checkout 的字段做错误对比。它不替代 `skill-up` 行为评测、业务验收或生产发布证据。完整契约见 [`docs/integrations/SKILLS_CLI_INTEGRATION.md`](docs/integrations/SKILLS_CLI_INTEGRATION.md)。
+该 gate 使用固定 `skills@1.11.0` 验证 repository-level discovery、代表性 Skill 和 English-first `functional-testing` 安装。YAML frontmatter 校验使用 `requirements-dev.txt` 中固定版本的 PyYAML；它是仓库校验工具的开发依赖，不是 Skill 的安装或运行依赖。CI 会通过 `SKILLS_CLI_PACKAGE` 指向当前 checkout；手动运行未设置时默认使用 `naodeng/awesome-qa-skills`，本地复现 CI 可执行 `SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh`。只有本地目录源会与该源的安装后 metadata 比对；远程默认源只验证发现和安装 smoke，不会与当前 checkout 的字段做错误对比。它不替代 `skill-up` 行为评测、业务验收或生产发布证据。完整契约见 [`docs/integrations/SKILLS_CLI_INTEGRATION.md`](docs/integrations/SKILLS_CLI_INTEGRATION.md)。
 
 启用 git hook（可选）：
 

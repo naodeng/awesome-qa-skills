@@ -1,0 +1,16 @@
+[
+  {
+    "version": "1.7.0",
+    "exit": 0,
+    "seconds": 0.085,
+    "stdout": "\u001b[38;5;145mChecking for skill updates\u2026\u001b[0m\n\n\u001b[38;5;102mNo global skills tracked in lock file.\u001b[0m\n\u001b[38;5;102mInstall skills with\u001b[0m \u001b[38;5;145mnpx skills add <package> -g\u001b[0m\n\n\n",
+    "stderr": ""
+  },
+  {
+    "version": "1.11.0",
+    "exit": 0,
+    "seconds": 0.102,
+    "stdout": "Checking for skill updates\u2026\n\n\n1 skill(s) cannot be checked automatically:\n  \u2022 functional-testing (Local path)\n    To update: npx skills add <review-path> -g -y\n\n\n",
+    "stderr": ""
+  }
+]

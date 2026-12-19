@@ -4,6 +4,8 @@
 
 This guide covers installing QA Skills from the repository. Use the `skills` CLI for a single Skill, the repository scripts for batch installs, or copy a Skill directory manually.
 
+For clone timeouts, local-source update limitations and the remote probe, see [installation troubleshooting](../docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING_EN.md).
+
 | Method | Best for |
 | --- | --- |
 | [`skills` CLI](#use-the-skills-cli) | Recommended for installing one Skill or the full English collection |
@@ -49,25 +51,25 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh
 
 ### Pin the CLI version and manage installed Skills
 
-Use the short commands above for routine installs. The repository compatibility check pins `skills@1.7.0`; use the pinned commands to reproduce that check or require a fixed CLI version:
+Use the short commands above for routine installs. The repository compatibility check pins `skills@1.11.0`; use the pinned commands to reproduce that check or require a fixed CLI version:
 
 ```bash
 # Install the English Skill to Codex's global target
-npx --yes skills@1.7.0 add naodeng/awesome-qa-skills --skill functional-testing -g -a codex -y
+npx --yes skills@1.11.0 add naodeng/awesome-qa-skills --skill functional-testing -g -a codex -y
 
 # Explicitly install the Chinese Skill to Codex's global target
-npx --yes skills@1.7.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
+npx --yes skills@1.11.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
 
 # List, update, or remove global installation records
-npx --yes skills@1.7.0 list --json
-npx --yes skills@1.7.0 update -g -y
-npx --yes skills@1.7.0 remove functional-testing -g -y
+npx --yes skills@1.11.0 list --json
+npx --yes skills@1.11.0 update -g -y
+npx --yes skills@1.11.0 remove functional-testing -g -y
 ```
 
 The pinned CLI also exposes `use` for one-off use. It requires an interactive terminal, and its exact flags depend on the CLI version:
 
 ```bash
-npx --yes skills@1.7.0 use https://github.com/naodeng/awesome-qa-skills --skill api-testing --agent codex
+npx --yes skills@1.11.0 use https://github.com/naodeng/awesome-qa-skills --skill api-testing --agent codex
 ```
 
 See the [Skills CLI integration guide](../docs/integrations/SKILLS_CLI_INTEGRATION_EN.md) for the repository's distribution contract and compatibility scope, and the [official CLI documentation](https://www.skills.sh/docs/cli) for basic usage.
@@ -216,7 +218,7 @@ For Claude Code, you can also use the plugin marketplace command: `/plugin marke
 - **The same Skill appears twice:** remove the other language version from the target and install only the language you need.
 - **The tool does not discover an installed Skill:** verify the target path matches the tool configuration; when using the CLI, specify the agent with `-a` if needed.
 - **You want to inspect what the script will copy:** run the repository installer with `--dry-run` first.
-- **You need to reproduce the repository compatibility check:** use `skills@1.7.0` and see the [Skills CLI integration guide](../docs/integrations/SKILLS_CLI_INTEGRATION_EN.md).
+- **You need to reproduce the repository compatibility check:** use `skills@1.11.0` and see the [Skills CLI integration guide](../docs/integrations/SKILLS_CLI_INTEGRATION_EN.md).
 
 ## Related documentation
 

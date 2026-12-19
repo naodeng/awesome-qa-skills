@@ -1,0 +1,143 @@
+{
+  "date_utc": "2026-12-19",
+  "branch": "develop",
+  "checkout_base": "2a6d4e43da37be7a708e869dafe5581125033b9e",
+  "remote_reference_sha": "458a06feb2d14014eac477a10cc23a58c0f08f4a",
+  "remote_sha_after": "458a06feb2d14014eac477a10cc23a58c0f08f4a",
+  "cli_version": "1.7.0",
+  "local_node_version": "26.15.1",
+  "ci_node_version": "22.20.0",
+  "python_version": "3.12",
+  "quality_gate": {
+    "status": "PASS",
+    "unit_tests": 473
+  },
+  "cli_checkout_compatibility_gate": "PASS",
+  "remote_probe": {
+    "status": "PASS",
+    "trials": [
+      {
+        "phase": "discovery",
+        "trial": 1,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 6.999
+      },
+      {
+        "phase": "en-install",
+        "trial": 1,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 8.928,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 52,
+          "installed_files": 52,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "zh-install",
+        "trial": 1,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 9.58,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 68,
+          "installed_files": 68,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "discovery",
+        "trial": 2,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 7.209
+      },
+      {
+        "phase": "en-install",
+        "trial": 2,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 8.388,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 52,
+          "installed_files": 52,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "zh-install",
+        "trial": 2,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 8.535,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 68,
+          "installed_files": 68,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "discovery",
+        "trial": 3,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 6.889
+      },
+      {
+        "phase": "en-install",
+        "trial": 3,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 8.991,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 52,
+          "installed_files": 52,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "zh-install",
+        "trial": 3,
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 9.263,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 68,
+          "installed_files": 68,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      }
+    ]
+  },
+  "tdd": {
+    "initial_missing_implementation": "4 FAIL before implementation",
+    "prerequisite_not_run": "1 FAIL before NOT_RUN implementation",
+    "final_probe_unit_tests": "6 PASS"
+  },
+  "workflow_yaml": "PASS (PyYAML parse and manual review; not actionlint)",
+  "bilingual_docs": "PASS (0 findings)",
+  "ci_execution": "NOT_RUN (not pushed)",
+  "skill_behavior_evals": "SKIPPED (no Skill package changes)",
+  "initial_quality_attempt": "BLOCKED by system Python 3.9; rerun passed in Python 3.12 venv",
+  "scope": "No distribution migration; no commits or push; original main-workspace edits preserved"
+}
