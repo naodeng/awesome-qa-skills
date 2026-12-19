@@ -26,3 +26,9 @@ Net removed/compacted content: 84,499 bytes before adding this small bilingual r
 ## Validation
 
 PASS: full quality gate, 477 unit tests, bilingual documentation, protected-path diff check and archive manifest hashes. No Skill package changed; behavioral Eval replay is SKIPPED. No push or history rewrite.
+
+## Supplemental evidence consolidation
+
+Fifteen small measurement/metadata files are losslessly merged into `evidence/skill-distribution/2026-12-19-baseline/measurements.json`, keyed by original filename; parsed values were checked for exact equality before deleting the original files. `size.json` retains all totals/top-30 files and replaces verbose duplicate-path lists with occurrence counts, redundant bytes and two representative paths. Full original listings remain in the preceding Git commit. Raw network failures, three leaf traces, update outcomes, defect reproduction and final P1 validation remain. References and MANIFEST are updated. Earlier retention statements describe the initial cleanup; this section records the subsequent consolidation.
+
+Consolidation validation PASS: full quality gate (477 tests), bilingual references, exact parsed-value equality of all 15 merged sections, unchanged size totals and manifest hashes. Baseline archive reduced from 28 to 14 files and 296,909 to 233,601 bytes (63,308 bytes saved).
