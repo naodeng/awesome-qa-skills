@@ -1,0 +1,145 @@
+{
+  "date_utc": "2026-12-19",
+  "branch": "develop",
+  "cli_version": "1.11.0",
+  "ci_node_version": "22.20.0",
+  "local_runtime_checks": {
+    "node_22_20_0_quality_gate": "PASS",
+    "node_22_20_0_cli_gate": "PASS",
+    "unit_tests": 477,
+    "probe_tests": 10,
+    "remote_probe_node_26_15_1": "PASS",
+    "remote_reference_sha": "458a06feb2d14014eac477a10cc23a58c0f08f4a",
+    "remote_sha_after": "458a06feb2d14014eac477a10cc23a58c0f08f4a",
+    "trials": [
+      {
+        "phase": "discovery",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 6.831,
+        "trial": 1
+      },
+      {
+        "phase": "en-install",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 9.115,
+        "trial": 1,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 52,
+          "installed_files": 52,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "zh-install",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 10.769,
+        "trial": 1,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 68,
+          "installed_files": 68,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "discovery",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 6.915,
+        "trial": 2
+      },
+      {
+        "phase": "en-install",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 8.066,
+        "trial": 2,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 52,
+          "installed_files": 52,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "zh-install",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 10.443,
+        "trial": 2,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 68,
+          "installed_files": 68,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "discovery",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 6.89,
+        "trial": 3
+      },
+      {
+        "phase": "en-install",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 8.101,
+        "trial": 3,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 52,
+          "installed_files": 52,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      },
+      {
+        "phase": "zh-install",
+        "status": "PASS",
+        "returncode": 0,
+        "seconds": 10.179,
+        "trial": 3,
+        "integrity": {
+          "status": "PASS",
+          "expected_files": 68,
+          "installed_files": 68,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      }
+    ]
+  },
+  "review_findings_fixed": [
+    "Cancellation now stops process group, persists summary and records pending NOT_RUN trials",
+    "Source drift no longer masks existing FAIL results",
+    "Directory symlinks included in integrity manifests",
+    "Ignored archived logs renamed output.txt and manifest regenerated",
+    "Reference SHA lookup now bounded; workflow budgets cover 16 command deadlines"
+  ],
+  "actionlint": {
+    "status": "PASS",
+    "version": "v1.7.12",
+    "source": "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz",
+    "sha256": "aba9ced2dee8d27fecca3dc7feb1a7f9a52caefa1eb46f3271ea66b6e0e6953f"
+  },
+  "tdd_red": "3 regression tests failed before fixes; 10 probe tests now pass",
+  "github_actions": "NOT_RUN (not pushed)",
+  "skill_model_evals": "SKIPPED (no Skill package changes)",
+  "source_migration": "NONE"
+}

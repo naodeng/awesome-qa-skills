@@ -1,0 +1,7 @@
+Checking for skill updates…
+
+Fetching 1 source…
+Checking skills from source: naodeng/awesome-qa-skills
+  306 new skills available from naodeng/awesome-qa-skills: skill-change-verification, skill-evaluation, skill-prose-review, skill-prose-trim, skill-quality-review, and 301 more
+    Tip: To install new skills, run npx skills update -g --discover
+✓ All global skills are up to date

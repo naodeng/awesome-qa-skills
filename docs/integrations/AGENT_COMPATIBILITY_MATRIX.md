@@ -26,3 +26,5 @@ python3 scripts/manage_skill_packages.py check-residue --install-root /tmp/qa-sk
 ```
 
 实际 Host 验收需记录 Host 名称与版本、Skill 版本、安装方式、加载证据、输入案例、输出与时间；没有这些记录时保持 `NOT_RUN`。
+
+上表保留其注明日期的历史证据。P1 复审后当前 CLI pin 为 1.11.0，见[现行集成契约](SKILLS_CLI_INTEGRATION.md)；不扩展历史 Host 运行覆盖范围。

@@ -1,0 +1,42 @@
+name: Skills Remote Installation Probe
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skills-remote-install
+  cancel-in-progress: false
+
+jobs:
+  remote-install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - name: Check out probe implementation
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Set up supported Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22.20.0"
+      - name: Probe public remote discovery and bilingual installation
+        timeout-minutes: 100
+        run: >-
+          python3 scripts/probe_remote_skills_install.py
+          --trials 3 --timeout 360 --output "${{ runner.temp }}/skills-remote-probe"
+      - name: Upload remote evidence even after failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: skills-remote-install-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/skills-remote-probe
+          retention-days: 14
+          if-no-files-found: warn

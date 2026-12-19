@@ -1,0 +1,6 @@
+[38;5;145mChecking for skill updates…[0m
+
+
+[38;5;102mChecking skills from source: naodeng/awesome-qa-skills[0m[K
+
+[K[38;5;145m✓ All global skills are up to date[0m

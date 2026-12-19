@@ -2,7 +2,7 @@
 
 # Skills CLI / Agent Skills 集成契约
 
-状态：V2 单迭代交付。`skills` CLI 是默认分发入口，`skills@1.7.0` 是仓库 CI 的固定兼容性验证版本。
+状态：V2 单迭代交付。`skills` CLI 是默认分发入口，`skills@1.11.0` 是仓库 CI 的固定兼容性验证版本。
 
 本契约只覆盖分发、发现、安装路径和仓库边界。它不把 CLI 加入 Skill 运行时，也不替代 `skill-up` 行为评测、业务验收、发布批准或生产验证。
 
@@ -40,19 +40,19 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh 
 
 ## 固定版本与高级命令
 
-README 的日常命令保持简单、不锁定版本。复现 CI 或需要确定性工具版本时使用 `skills@1.7.0`：
+README 的日常命令保持简单、不锁定版本。复现 CI 或需要确定性工具版本时使用 `skills@1.11.0`：
 
 ```bash
 # 固定版本安装 English functional-testing 到全局 Codex target
-npx --yes skills@1.7.0 add naodeng/awesome-qa-skills --skill functional-testing -g -a codex -y
+npx --yes skills@1.11.0 add naodeng/awesome-qa-skills --skill functional-testing -g -a codex -y
 
 # 固定版本显式安装 Chinese functional-testing
-npx --yes skills@1.7.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
+npx --yes skills@1.11.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
 
 # 查看记录、更新和移除
-npx --yes skills@1.7.0 list --json
-npx --yes skills@1.7.0 update -g -y
-npx --yes skills@1.7.0 remove functional-testing -g -y
+npx --yes skills@1.11.0 list --json
+npx --yes skills@1.11.0 update -g -y
+npx --yes skills@1.11.0 remove functional-testing -g -y
 ```
 
 `use`、`update`、`remove` 和 Agent target 属于 CLI 版本行为。升级 pin 前先运行 `npx --yes skills@<version> --help`，再更新脚本、CI 和本文件。
@@ -70,14 +70,14 @@ bash scripts/check_skills_cli_compatibility.sh
 
 - 本地静态契约：`SKILL.md`、frontmatter、`name`、目录一致性、同语言重复、EN/ZH canonical name 对齐。
 - 代表性发现：`requirements-analysis`、`functional-testing`、`api-testing`、`performance-testing`、`ai-agent-testing`、`release-testing-workflow`、`skill-change-verification`。
-- 固定 `skills@1.7.0` 的 repository-level `--list` discovery。
+- 固定 `skills@1.11.0` 的 repository-level `--list` discovery。
 - English-first 的 `functional-testing` 全局 Codex smoke，并验证安装后的 `SKILL.md`、canonical name 和 English 标题。
 
 YAML frontmatter 静态校验使用 `requirements-dev.txt` 中固定版本的 PyYAML。它只供仓库校验脚本使用，不是 Skill 安装或运行依赖。CI 在现有 `project-quality.yml` 中使用一个 `skills-cli-compatibility` job，并将 `SKILLS_CLI_PACKAGE` 指向当前 checkout，确保 PR 验证的是本次变更而不是固定远程默认分支。手动运行未设置该变量时，默认使用 `naodeng/awesome-qa-skills`；要对本地 checkout 复现 CI，可运行 `SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh`。对于本地目录源，gate 会将安装后的 `functional-testing` metadata 与该目录中的同一 Skill 比对；远程源没有本地权威副本可供比对，因此只执行发现与安装 smoke。不会运行 latest Canary，也不把 Skill 总数作为契约。该 gate 不声称完成全量真实安装、模型 replay、浏览器运行时、业务验收或发布证据。
 
 ## Tested 与 Ecosystem compatible
 
-- **Tested by this repository**：固定 `skills@1.7.0`、仓库级 English discovery、上述代表性名称和 English `functional-testing` Codex 安装 smoke。
+- **Tested by this repository**：固定 `skills@1.11.0`、仓库级 English discovery、上述代表性名称和 English `functional-testing` Codex 安装 smoke。
 - **Ecosystem compatible**：上游 CLI 声明可用但没有本仓库持续 gate 证据的 Agent、版本或路径。不能把它写成项目 Tested。
 
 ## 旧安装器与手工路径
@@ -104,3 +104,7 @@ Windows 安装器和手工复制同样不因 CLI 引入而删除。它们是兼�
 - discovery 找不到代表性 Skill：确认仓库根入口、canonical name 和远程分支内容，而不是改成叶子 URL 绕过检查。
 - EN/ZH 覆盖：清理目标中的已有语言后只安装一个语言集合；不要假设同名 Skill 会自动隔离。
 - CLI 上游破坏：保留静态契约和旧安装器，暂停推荐 CLI 的发布性声明；固定 pin 不自动升级。
+
+## 独立远程探针（P1）
+
+PR 本地门禁保持原职责。`skills-remote-install.yml` 通过手动触发或每周定时，使用固定 CLI 检查公开默认分支并单独保存证据工件。探针重复检查发现与中英文单 Skill 文件完整性，记录参考 SHA、包启动/命令耗时和失败；不证明更新行为、地区 SLA 或全量安装。详见[排障与探针用法](SKILLS_INSTALL_TROUBLESHOOTING.md)。Node 固定为 22.20.0，满足 CLI 声明的最低版本；CLI pin 仍为 1.11.0。

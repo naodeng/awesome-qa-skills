@@ -641,6 +641,8 @@ bash scripts/check_skills_quality.sh
 
 This gate covers directory hygiene, agents metadata, install independence, integrity checks, and skill-up evals YAML validation.
 
+Remote installation monitoring: `python3 scripts/probe_remote_skills_install.py --output /tmp/qa-remote-probe` checks public GitHub discovery and bilingual single-skill integrity in isolated targets; see [troubleshooting](docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING_EN.md).
+
 For local deterministic checks over a `codex exec --json` run, use [Local Skill Evaluation Rules](docs/SKILL_EVAL_RULES_EN.md), `scripts/run_skill_trace_eval.py`, and `scripts/grade_skill_trace.py`; missing evidence is reported as `BLOCKED` rather than being treated as a substitute for model-assisted semantic grading.
 
 Optional validate / run with [skill-up](https://github.com/alibaba/skill-up):
