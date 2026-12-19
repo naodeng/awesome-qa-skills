@@ -63,7 +63,7 @@ EN 7,409,061 字节，ZH 7,267,878 字节，各 307 Skills；Skill 内 evals 4,7
 | git | shallow clone | 330.007 (censored), 330.007 (censored), 4.943 | 1/3 |
 | git | manual partial + sparse | 3.376, 3.442, 3.805 | 3/3 |
 
-单 Skill 与全量分别是 --skill functional-testing 和 --skill '*' -g -a codex -y；显式选择 Codex 避免交互/多 Agent 因素。中文单 Skill 使用本地 skills/zh 源。list 为“启动+发现+输出”，不是纯 discovery 时间；远程 list 还含 clone。clone-stages.json 给出远程 clone 单独时间，纯 discovery 的独立计时 NOT_RUN。对照小仓库 octocat/Hello-World 三次 clone 为 1.207、1.688、1.343 秒，只证明相同实验期间存在可用 GitHub Git 路径。
+单 Skill 与全量分别是 --skill functional-testing 和 --skill '*' -g -a codex -y；显式选择 Codex 避免交互/多 Agent 因素。中文单 Skill 使用本地 skills/zh 源。list 为“启动+发现+输出”，不是纯 discovery 时间；远程 list 还含 clone。measurements.json (`clone-stages.json` section) 给出远程 clone 单独时间，纯 discovery 的独立计时 NOT_RUN。对照小仓库 octocat/Hello-World 三次 clone 为 1.207、1.688、1.343 秒，只证明相同实验期间存在可用 GitHub Git 路径。
 
 两个版本本地全量各安装 307 个英文 Skill，逐文件核对 4,109 个文件哈希，全部相同；英文单 Skill 52 个文件、中文 68 个文件，三次各自完全一致。远程单 Skill 成功样本也校验了 52 个文件。完整性只针对当前提交的安装文件，不等于 Skill 行为或模型评测。
 
@@ -158,4 +158,6 @@ EN 7,409,061 字节，ZH 7,267,878 字节，各 307 Skills；Skill 内 evals 4,7
 - [Node child_process documentation](https://nodejs.org/api/child_process.html#child_processexecfilefile-args-options-callback): execFile defaults maxBuffer to 1 MiB.
 - [Owning CI workflow at reviewed commit](https://github.com/naodeng/awesome-qa-skills/blob/458a06feb2d14014eac477a10cc23a58c0f08f4a/.github/workflows/project-quality.yml), [compatibility gate](https://github.com/naodeng/awesome-qa-skills/blob/458a06feb2d14014eac477a10cc23a58c0f08f4a/scripts/check_skills_cli_compatibility.sh).
 
-Selected tables, Git traces, update logs and the buffer reproduction are in [evidence](../../evidence/skill-distribution/2026-12-19-baseline/). JSON stores per-trial observations; no benchmark failures are silently discarded. Setup failures before runtime dependencies were provisioned are separated in local-setup-failed.json and excluded from installation success denominators.
+Selected tables, Git traces, update logs and the buffer reproduction are in [evidence](../../evidence/skill-distribution/2026-12-19-baseline/). JSON stores per-trial observations; no benchmark failures are silently discarded. Setup failures before runtime dependencies were provisioned are retained in the `local-setup-failed.json` section of measurements.json and excluded from installation success denominators.
+
+证据收敛说明：辅助测量现已按原文件名无损合并到 `measurements.json`。`size.json` 保留目录汇总、前 30 大文件和重复数量/样例，移除展开的重复路径列表。慢速克隆原始日志、三份 leaf trace、更新日志、缺陷复现及最终 P1 摘要继续保留，历史结论和失败观测不变。

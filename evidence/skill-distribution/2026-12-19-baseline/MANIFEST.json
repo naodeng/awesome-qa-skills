@@ -1,19 +1,8 @@
 {
-  "archive-sizes.json": "7251076d4a253afee1781918e7844d0e8b7c239027f1665f1f75a5348c5292ee",
-  "bootstrap.json": "09a48847c239b16d07c05758f45a9681c0ecde5cb429dcb62ee92a80633ac5ed",
-  "cli-1.11.0-package.json": "3f1aa237c259754ef50701a926107acb2df523a381968bbc4ac92b14571f3140",
-  "cli-1.7.0-package.json": "d912e2f2fa141ba3d65b80e7374827d92ac4c6b81fdd63dcb80fdd641809f5d2",
-  "clone-stages.json": "c397d36621ac2ed2bbfabd625f51fa6daf94835554f40f87a0b6e70985ec80ed",
-  "control.json": "e174770dccda81efaa9ad5e37c43f7ab7d9ad2eb6de749ec84bfd952b01953ea",
   "extra-1.11.0-update-1/output.txt": "778ff1198c139745d5948a5301e5b95387fa5c3de7c843944dd66c82bba65574",
   "extra-1.11.0-update-from-1.7-1/output.txt": "778ff1198c139745d5948a5301e5b95387fa5c3de7c843944dd66c82bba65574",
   "extra-1.7.0-update-1/output.txt": "1ecc3811bd09ab16115d6b754eb04dc907ba9402194bdf72ab2227d824c5df24",
-  "extra.json": "0f81853e17e199c63bc50edf536b9fb8a6d2d5ea448954c4541165961f3bed9c",
-  "full-integrity.json": "3a8f4ef196765d6f148dbe8c2e2ab56d623ca94781ab914d80ee6bd82be53bc4",
-  "history.json": "53243a9f1354bf9c5211fe2221d08278cdbb8d8acfc172864a7943262621e714",
-  "local-setup-failed.json": "707eb4c9b6b40fb3be6348972bc479bfe1154c6b5e37b3c19bce30dc4cb73371",
-  "local-update.json": "2d2ab921658bffe1764ae0874bf8746a191e2401669ac4d5e90336e1ece5b383",
-  "local.json": "da15404b5fd9b78d0ab7f42cf78c3b73e581954988ab10abb12ca8a263a52fd3",
+  "measurements.json": "f7998e84f1efe03efb0d96beb2fef86c561012475c07d6adc5ccf065370d8390",
   "network-initial.json": "fb1bcb15d7e4a01a5b9780fd1c312aae991c9f452b8c3eb68f1e45432c4ed6bb",
   "network.json": "4e78575751354a3264f1a141aabc15405636999b2b829132e3e886a0dbcc4c96",
   "remote-1.11.0-leaf-1/git-trace.jsonl": "cc3c37214c37cd70c0481c2383f7da5a621da249ea53bc489a3113a946d74c46",
@@ -21,9 +10,6 @@
   "remote-1.11.0-leaf-3/git-trace.jsonl": "9e101c3e7f20e225fc577256681990fb8a4d37cb22ed7f822ba51cfb677361ed",
   "remote-cli.json": "c63bf9480c22ed8942c14141abd6de1aaa84b56909dc89578b9e3189ab745620",
   "reproduce_sparse_buffer.mjs": "19348a80149947c4e14da2df608fd89ddf4bed34e48da521c25ade6c7f2859a5",
-  "size.json": "888eaff07f3aaf5ad558aa7e8d04ece6b25cd4ecd90d8c647bc07028539d4ff1",
-  "sparse-buffer-repro.json": "8d9ee68816ff70341c460a4597a0779a73e849db7357eb171b7ce52f3f2746f4",
-  "sparse.json": "422af12f90591ecfa3c76c3d9df30c7b76daca7f6351a0d463bcca167b2471a8",
-  "update-checks.json": "6dcadc6112466e9f207429eec9ff9da23ea4c83630fe235fc1edc65ed0f6ba64",
-  "worktree.json": "bd6f2c6f286cb731550b0b17e35fa14d030f9c5c3fa75163fa273b8e35854397"
+  "size.json": "4e9c90efbf1b13717261fb1654f435890c1b148f9ad6557480749300733c83cb",
+  "sparse-buffer-repro.json": "8d9ee68816ff70341c460a4597a0779a73e849db7357eb171b7ce52f3f2746f4"
 }

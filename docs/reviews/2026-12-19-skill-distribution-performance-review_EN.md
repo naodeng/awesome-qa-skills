@@ -63,7 +63,7 @@ Each trial uses a fresh destination and temporary HOME, disables telemetry and l
 | git | shallow clone | 330.007 (censored), 330.007 (censored), 4.943 | 1/3 |
 | git | manual partial + sparse | 3.376, 3.442, 3.805 | 3/3 |
 
-Single/all use --skill functional-testing / --skill '*' with -g -a codex -y. Chinese local tests explicitly source skills/zh. List measures startup, discovery and output; remote list includes clone. clone-stages.json isolates Git clone durations. Pure discovery timing was NOT_RUN. Small same-host control clones of octocat/Hello-World took 1.207, 1.688 and 1.343 seconds; this demonstrates an available GitHub Git path during the experiment, without identifying the transfer fault.
+Single/all use --skill functional-testing / --skill '*' with -g -a codex -y. Chinese local tests explicitly source skills/zh. List measures startup, discovery and output; remote list includes clone. measurements.json (`clone-stages.json` section) isolates Git clone durations. Pure discovery timing was NOT_RUN. Small same-host control clones of octocat/Hello-World took 1.207, 1.688 and 1.343 seconds; this demonstrates an available GitHub Git path during the experiment, without identifying the transfer fault.
 
 Both local versions installed 307 English skills; all 4,109 files were hashed against the source and matched. English functional-testing has 52 files, Chinese 68; each local trial matched. Successful remote single-skill installs also matched all 52 files. File integrity does not establish model/skill behavior.
 
@@ -158,4 +158,6 @@ Controlled remote success in every trial and 30-second single / 120-second full 
 - [Node child_process documentation](https://nodejs.org/api/child_process.html#child_processexecfilefile-args-options-callback): execFile defaults maxBuffer to 1 MiB.
 - [Owning CI workflow at reviewed commit](https://github.com/naodeng/awesome-qa-skills/blob/458a06feb2d14014eac477a10cc23a58c0f08f4a/.github/workflows/project-quality.yml), [compatibility gate](https://github.com/naodeng/awesome-qa-skills/blob/458a06feb2d14014eac477a10cc23a58c0f08f4a/scripts/check_skills_cli_compatibility.sh).
 
-Selected tables, Git traces, update logs and the buffer reproduction are in [evidence](../../evidence/skill-distribution/2026-12-19-baseline/). JSON stores per-trial observations; no benchmark failures are silently discarded. Setup failures before runtime dependencies were provisioned are separated in local-setup-failed.json and excluded from installation success denominators.
+Selected tables, Git traces, update logs and the buffer reproduction are in [evidence](../../evidence/skill-distribution/2026-12-19-baseline/). JSON stores per-trial observations; no benchmark failures are silently discarded. Setup failures before runtime dependencies were provisioned are retained in the `local-setup-failed.json` section of measurements.json and excluded from installation success denominators.
+
+Evidence consolidation: supplemental measurements are now losslessly grouped in `measurements.json` under their original filenames. `size.json` retains directory totals, top 30 files and duplicate counts/examples instead of expanded duplicate-path lists. Raw slow-clone logs, all three leaf traces, update logs, defect reproduction and final P1 summaries remain. Historical conclusions and failures are unchanged.

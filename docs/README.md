@@ -42,6 +42,7 @@
 ## 评审记录与生成资料
 
 - [项目评审记录](./reviews/)：按日期归档的审查和研究结果。
+- [过程文档清理（2026-12-19）](./reviews/2026-12-19-process-document-cleanup.md)：全仓依赖盘点、删除清单及证据保留说明。
 - [Skill 分发性能专项审查（2026-12-19）](./reviews/2026-12-19-skill-distribution-performance-review.md)：传输样本、稀疏回退复现和 P1 建议。
 - [v3.9-RC 候选对账（2026-11-30）](./reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md)：341 个复审候选与现行 176 个逻辑 Skill 的六维证据对账，未批准任何候选。
 - [v3.9-RC 首批语义评审与实施（2026-11-30）](./reviews/2026-11-30-v3.9-rc-first-batch.md)：QA-003/004 的六维评审与双语落地，另含 4 项候选的评审结论。
