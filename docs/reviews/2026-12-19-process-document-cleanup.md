@@ -32,3 +32,19 @@ PASS：完整质量门禁、477 项单元测试、双语文档、受保护路径
 15 份辅助测量/元数据文件按原文件名无损合并至 `evidence/skill-distribution/2026-12-19-baseline/measurements.json`，删除原文件前已逐项校验解析值完全相等。`size.json` 保留所有汇总及前 30 大文件，将冗长重复路径清单改为出现次数、冗余字节及两条代表路径；完整旧清单可从前序 Git 提交追溯。原始网络失败、三份 leaf trace、更新结果、缺陷复现及最终 P1 验证继续保留。引用与 MANIFEST 同步更新；前文保留状态描述首次清理，本节记录后续收敛。
 
 收敛验证 PASS：完整质量门禁（477 项测试）、双语引用、15 个合并分区解析值完全相等、体积统计总量不变及 MANIFEST 哈希。基线归档由 28 份文件减为 14 份，296,909 字节减为 233,601 字节，减少 63,308 字节。
+
+## 其余项目文件复核
+
+检查根目录素材、旧提示词、resources、安装器、脚本、测试、CI 及生成视图。删除下列五份无引用的一次性脚本：两份针对已不存在的 `_external` 结构，三份会覆盖早期固定 Eval 配置/用例且不走版本生命周期。其目标现行用例文件均确认存在，没有删除活跃 Eval 或质量证据，也未执行这些脚本重新生成或覆盖 Skill。
+
+| 删除脚本 | 字节数 | 文件名/模块名入站引用 |
+|---|---:|---:|
+| `scripts/migrate_external_to_local_refs.py` | 3653 | 0 |
+| `scripts/optimize_skills_links_and_snapshots.py` | 6830 | 0 |
+| `scripts/write_a2_eval_cases.py` | 26689 | 0 |
+| `scripts/write_a3_eval_cases.py` | 27628 | 0 |
+| `scripts/write_pilot_eval_cases.py` | 15713 | 0 |
+
+保留 `scaffold_tool_specific_skills.py`：`test_skill_version_generation.py` 仍导入。31 份 legacy 提示词是已声明兼容内容，且并非当前 prompt 的完全相同副本；根目录图片由双语 README 引用，均保留。工作流公共 Schema/模板由文档、校验器和测试使用；Skill 内副本保障独立安装。安装快捷脚本与生成视图是公开入口或门禁维护产物，保留。不因缺少入站引用就删除用途不确定的手动工具。
+
+补充验证 PASS：126 个现行目标用例文件保留，Skill/Eval/evidence 无 diff；双语检查、完整质量门禁及 477 项测试通过。删除脚本源码共 80,513 字节。

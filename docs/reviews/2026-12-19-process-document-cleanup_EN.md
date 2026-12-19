@@ -32,3 +32,19 @@ PASS: full quality gate, 477 unit tests, bilingual documentation, protected-path
 Fifteen small measurement/metadata files are losslessly merged into `evidence/skill-distribution/2026-12-19-baseline/measurements.json`, keyed by original filename; parsed values were checked for exact equality before deleting the original files. `size.json` retains all totals/top-30 files and replaces verbose duplicate-path lists with occurrence counts, redundant bytes and two representative paths. Full original listings remain in the preceding Git commit. Raw network failures, three leaf traces, update outcomes, defect reproduction and final P1 validation remain. References and MANIFEST are updated. Earlier retention statements describe the initial cleanup; this section records the subsequent consolidation.
 
 Consolidation validation PASS: full quality gate (477 tests), bilingual references, exact parsed-value equality of all 15 merged sections, unchanged size totals and manifest hashes. Baseline archive reduced from 28 to 14 files and 296,909 to 233,601 bytes (63,308 bytes saved).
+
+## Remaining repository files
+
+Checked root assets, legacy prompts, resources, installers, scripts, tests, CI and generated views. Removed five unreferenced one-off scripts below: two target the obsolete `_external` layout (no such directory remains), and three overwrite initial fixed Eval configurations/cases without a version lifecycle. Their target canonical case files all still exist; no active Eval or quality evidence was deleted. No script was executed to regenerate or overwrite a Skill.
+
+| Removed script | Bytes | Inbound name/module references |
+|---|---:|---:|
+| `scripts/migrate_external_to_local_refs.py` | 3653 | 0 |
+| `scripts/optimize_skills_links_and_snapshots.py` | 6830 | 0 |
+| `scripts/write_a2_eval_cases.py` | 26689 | 0 |
+| `scripts/write_a3_eval_cases.py` | 27628 | 0 |
+| `scripts/write_pilot_eval_cases.py` | 15713 | 0 |
+
+Retained `scaffold_tool_specific_skills.py`: imported by `test_skill_version_generation.py`. Retained all 31 legacy prompt files: declared compatibility content, not identical copies of current prompts. Retained root images: referenced by both READMEs. Shared workflow schemas/templates are used by docs, validators and tests; skill-local copies preserve independent installation. Retained generated installer shortcuts and views: public installation paths and gate-managed outputs. Unknown manual tools were not deleted solely for lacking inbound references.
+
+Additional validation PASS: 126 existing target case files retained; no Skill/Eval/evidence diff; bilingual check, full quality gate and 477 tests passed. Removed script source totals 80,513 bytes.
