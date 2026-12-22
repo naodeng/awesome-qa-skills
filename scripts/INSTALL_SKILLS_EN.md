@@ -125,7 +125,9 @@ The scripts synchronize each Skill directory and replace an existing directory w
 
 ### Reinstall and recovery
 
-The Bash and PowerShell installers stage and filter the package before replacement; copy failures preserve the original. Changed packages are retained in `~/.awesome-qa-skills-backups/<skill>.<random>/package`; the log also prints the restore destination. Backups never expire automatically; remove them manually after recovery. Stop host reads, move the current leaf package aside, then copy the backup `package` to the original path printed in the log. Identical packages create no backup. Preview writes nothing; invalid tool/language or zero matches exit nonzero. Isolated PowerShell 7 regressions run on macOS; a new CI matrix covers native Windows and Windows PowerShell 5.1, with remote results still pending.
+The Bash and PowerShell installers stage and filter the package before replacement. Copy failures preserve the original. Changed packages are retained in `~/.awesome-qa-skills-backups/<skill>.<random>/package`, and the log prints the restore destination. Backups never expire automatically. Stop host reads, move the current leaf package aside, then copy the backup package to the original path printed in the log.
+
+Identical packages create no backup. Preview writes nothing. Invalid tool or language selections and zero matches exit nonzero. PowerShell verifies file contents and the directory manifest for cross-drive backups. If a cross-drive package contains reparse points, installation stops and preserves the original. The CI matrix covers native Windows and Windows PowerShell 5.1.
 
 Default installer targets:
 

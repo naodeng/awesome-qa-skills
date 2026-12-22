@@ -49,6 +49,61 @@ class CodexProfileTests(unittest.TestCase):
         self.assertEqual(profile["selected_case_ids"], ["basic"])
         self.assertNotEqual(profile["source_package_sha256"],profile["execution_package_sha256"])
 
+    def make_symlink(self, link, target, directory=False):
+        try:
+            link.symlink_to(target, target_is_directory=directory)
+        except OSError as exc:
+            self.skipTest(f"Creating symlinks requires privileges on this host: {exc}")
+
+    def test_selected_absolute_symlink_is_materialized_without_changing_source(self):
+        case = self.skill / "evals/cases/basic.yaml"
+        original = case.read_bytes()
+        backing = self.skill / "evals/cases/backing.yaml"
+        case.rename(backing)
+        self.make_symlink(case, backing)
+        result = self.run_profile()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        derived = self.output / "input/source/evals/cases/basic.yaml"
+        self.assertFalse(derived.is_symlink())
+        self.assertEqual(yaml.safe_load(derived.read_text())["judge"]["model"], "openai/fixture-model")
+        self.assertEqual(backing.read_bytes(), original)
+        self.assertEqual(case.read_bytes(), original)
+
+    def test_absolute_config_symlink_is_materialized_without_changing_source(self):
+        config = self.skill / "evals/eval.yaml"
+        original = config.read_bytes()
+        backing = self.skill / "evals/original.yaml"
+        config.rename(backing)
+        self.make_symlink(config, backing)
+        result = self.run_profile()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        derived = self.output / "input/source/evals/eval.yaml"
+        self.assertFalse(derived.is_symlink())
+        self.assertEqual(yaml.safe_load(derived.read_text())["engine"]["name"], "codex")
+        self.assertEqual(backing.read_bytes(), original)
+
+    def test_linked_parent_cannot_redirect_writes_to_source(self):
+        cases = self.skill / "evals/cases"
+        backing = self.skill / "evals/original-cases"
+        cases.rename(backing)
+        self.make_symlink(cases, backing, directory=True)
+        original = (backing / "basic.yaml").read_bytes()
+        result = self.run_profile()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("derived path escapes", result.stderr)
+        self.assertEqual((backing / "basic.yaml").read_bytes(), original)
+
+    def test_absolute_case_path_is_rejected_before_writing(self):
+        config = self.skill / "evals/eval.yaml"
+        data = yaml.safe_load(config.read_text())
+        data["cases"]["files"] = [str(self.skill / "evals/cases/basic.yaml")]
+        config.write_text(yaml.safe_dump(data))
+        original = (self.skill / "evals/cases/basic.yaml").read_bytes()
+        result = self.run_profile()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse(self.output.exists())
+        self.assertEqual((self.skill / "evals/cases/basic.yaml").read_bytes(), original)
+
     def test_zero_matches_and_nested_output_fail_without_writes(self):
         self.assertNotEqual(self.run_profile("typo").returncode, 0)
         self.assertFalse(self.output.exists())

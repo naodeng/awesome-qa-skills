@@ -96,7 +96,104 @@ class WindowsInstallSafetyTests(unittest.TestCase):
         self.assertEqual((target / "local.md").read_text(), "original")
         self.assertEqual(list(target.parent.iterdir()), [target])
 
+    def force_cross_volume(self):
+        # Exercise the cross-drive branch on hosts with only one writable volume.
+        script = self.repo / "scripts/install-skills-windows.ps1"
+        lines = script.read_text(encoding="utf-8").splitlines(keepends=True)
+        matches = [i for i, line in enumerate(lines) if line.strip().startswith("$sameVolume =")]
+        self.assertEqual(len(matches), 1)
+        lines[matches[0]] = "      $sameVolume = $false" + chr(10)
+        script.write_text("".join(lines), encoding="utf-8")
+
+    @unittest.skipUnless(os.name == "nt", "requires Windows drives")
+    def test_reinstall_across_native_windows_drives(self):
+        home_drive = os.path.splitdrive(str(Path.home()))[0].casefold()
+        candidates = (os.environ.get("RUNNER_TEMP"), tempfile.gettempdir(), os.environ.get("GITHUB_WORKSPACE"))
+        other_drive = next((path for path in candidates if path and os.path.isdir(path)
+                            and os.path.splitdrive(path)[0].casefold() != home_drive), None)
+        if not other_drive:
+            self.skipTest("No writable second Windows drive is available")
+        with tempfile.TemporaryDirectory(dir=other_drive) as other_root, \
+                tempfile.TemporaryDirectory(dir=Path.home()) as other_home:
+            self.destination = Path(other_root) / "installed"
+            self.env.update(HOME=other_home, USERPROFILE=other_home)
+            target = self.destination / "en/testing-types/demo"
+            target.mkdir(parents=True)
+            (target / "local.md").write_text("original")
+            result = self.install()
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual((target / "SKILL.md").read_text(), "official entry")
+            backups = list((Path(other_home) / ".awesome-qa-skills-backups").rglob("local.md"))
+            self.assertEqual(len(backups), 1)
+            self.assertEqual(backups[0].read_text(), "original")
+            self.assertEqual(list(target.parent.iterdir()), [target])
+
+    def test_cross_volume_backup_and_replacement(self):
+        self.force_cross_volume()
+        target = self.destination / "en/testing-types/demo"
+        target.mkdir(parents=True)
+        (target / "local.md").write_text("original")
+        result = self.install()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual((target / "SKILL.md").read_text(), "official entry")
+        backups = list((self.home / ".awesome-qa-skills-backups").rglob("local.md"))
+        self.assertEqual(len(backups), 1)
+        self.assertEqual(backups[0].read_text(), "original")
+        self.assertEqual(list(target.parent.iterdir()), [target])
+
+    def test_cross_volume_failed_backup_verification_preserves_original(self):
+        self.force_cross_volume()
+        target = self.destination / "en/testing-types/demo"
+        target.mkdir(parents=True)
+        (target / "local.md").write_text("original")
+        wrapper = self.root / "corrupt-backup.ps1"
+        wrapper.write_text(r'''
+$ErrorActionPreference = "Stop"
+function Copy-Item {
+    param([string]$LiteralPath, [string]$Destination, [switch]$Recurse, [switch]$Force)
+    Microsoft.PowerShell.Management\Copy-Item -LiteralPath $LiteralPath -Destination $Destination -Recurse:$Recurse -Force:$Force
+    if ((Split-Path -Leaf $Destination) -eq "package") {
+        [IO.File]::WriteAllText((Join-Path $Destination "local.md"), "corrupted")
+    }
+}
+& $env:QA_INSTALLER -Tool cursor -Lang en -Skill demo -Dest $env:QA_DEST
+''')
+        result = subprocess.run([PWSH, "-NoProfile", "-NonInteractive", "-File", str(wrapper)],
+            env={**self.env, "QA_INSTALLER": str(self.repo / "scripts/install-skills-windows.ps1"),
+                 "QA_DEST": str(self.destination)}, text=True, capture_output=True, timeout=60)
+        self.assertNotEqual(result.returncode, 0, result.stdout)
+        self.assertIn("backup", result.stderr.lower())
+        self.assertEqual((target / "local.md").read_text(), "original")
+        self.assertEqual(list(target.parent.iterdir()), [target])
+        self.assertFalse(list((self.home / ".awesome-qa-skills-backups").rglob("package")))
+
+    def test_cross_volume_link_is_preserved_without_replacement(self):
+        self.force_cross_volume()
+        target = self.destination / "en/testing-types/demo"
+        target.mkdir(parents=True)
+        (target / "local.md").write_text("original")
+        outside = self.root / "outside.md"
+        outside.write_text("outside")
+        try:
+            (target / "linked.md").symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f"Creating symlinks requires privileges on this host: {exc}")
+        result = self.install()
+        self.assertNotEqual(result.returncode, 0, result.stdout)
+        self.assertIn("links across volumes", result.stderr)
+        self.assertTrue((target / "linked.md").is_symlink())
+        self.assertEqual((target / "local.md").read_text(), "original")
+        self.assertEqual(outside.read_text(), "outside")
+        self.assertEqual(list(target.parent.iterdir()), [target])
+
+    def test_cross_volume_promotion_failure_restores_original(self):
+        self.force_cross_volume()
+        self.check_failed_promotion_restores_original()
+
     def test_failed_promotion_restores_the_original_package(self):
+        self.check_failed_promotion_restores_original()
+
+    def check_failed_promotion_restores_original(self):
         target = self.destination / "en/testing-types/demo"
         target.mkdir(parents=True)
         (target / "local.md").write_text("original")

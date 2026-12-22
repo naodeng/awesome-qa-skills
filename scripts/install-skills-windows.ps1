@@ -91,6 +91,7 @@ function Sync-SkillDir {
   New-Item -ItemType Directory -Force -Path $targetParent | Out-Null
   $stage = Join-Path $targetParent (".skill-install." + [Guid]::NewGuid().ToString("N"))
   $backup = $null
+  $previous = $null
   New-Item -ItemType Directory -Path $stage | Out-Null
   try {
     Get-ChildItem -LiteralPath $Source -Force | ForEach-Object {
@@ -110,18 +111,63 @@ function Sync-SkillDir {
       $targetManifest = @(Get-PackageManifest -Root $Target)
       if (($sourceManifest -join "`n") -ceq ($targetManifest -join "`n")) { return }
       $backupRoot = Join-Path $HOME ".awesome-qa-skills-backups"
-      $backup = Join-Path (Join-Path $backupRoot ((Split-Path -Leaf $Target) + "." + [Guid]::NewGuid().ToString("N"))) "package"
-      New-Item -ItemType Directory -Force -Path (Split-Path -Parent $backup) | Out-Null
-      Move-Item -LiteralPath $Target -Destination $backup
+      $sameVolume = [IO.Path]::GetPathRoot($item.FullName) -ieq [IO.Path]::GetPathRoot([IO.Path]::GetFullPath($backupRoot))
+      $backupDir = Join-Path $backupRoot ((Split-Path -Leaf $Target) + "." + [Guid]::NewGuid().ToString("N"))
+      $backup = Join-Path $backupDir "package"
+      if (-not $sameVolume) {
+        # 跨卷复制无法可靠保留重解析点，遇到链接时保留原包并停止。
+        $directories = New-Object 'System.Collections.Generic.Stack[string]'
+        $directories.Push($item.FullName)
+        while ($directories.Count -gt 0) {
+          $directory = $directories.Pop()
+          foreach ($entry in Get-ChildItem -LiteralPath $directory -Force) {
+            if ($entry.Attributes -band [IO.FileAttributes]::ReparsePoint) {
+              throw "Cannot safely back up a package containing links across volumes: $($entry.FullName)"
+            }
+            if ($entry.PSIsContainer) { $directories.Push($entry.FullName) }
+          }
+        }
+      }
+      New-Item -ItemType Directory -Force -Path $backupDir | Out-Null
+      if ($sameVolume) {
+        Move-Item -LiteralPath $Target -Destination $backup
+      } else {
+        # 先复制并核对清单，再在目标卷内重命名旧包以便失败时恢复。
+        try {
+          Copy-Item -LiteralPath $Target -Destination $backup -Recurse -Force
+          $backupManifest = @(Get-PackageManifest -Root $backup)
+          if (($targetManifest -join [Environment]::NewLine) -cne ($backupManifest -join [Environment]::NewLine)) {
+            throw "Cross-volume backup verification failed: $backup"
+          }
+        } catch {
+          if (Test-Path -LiteralPath $backupDir) { Remove-Item -LiteralPath $backupDir -Recurse -Force }
+          throw
+        }
+        $previous = Join-Path $targetParent (".skill-previous." + [Guid]::NewGuid().ToString("N"))
+        Move-Item -LiteralPath $Target -Destination $previous
+        try {
+          $previousManifest = @(Get-PackageManifest -Root $previous)
+          if (($previousManifest -join [Environment]::NewLine) -cne ($backupManifest -join [Environment]::NewLine)) {
+            throw "Original package changed during backup: $previous"
+          }
+        } catch {
+          if (-not (Test-Path -LiteralPath $Target)) { Move-Item -LiteralPath $previous -Destination $Target }
+          throw
+        }
+      }
       Write-Host "Backup: $backup (retained until manually removed; restore to $Target)"
     }
     try {
       Move-Item -LiteralPath $stage -Destination $Target
     } catch {
-      if ($backup -and -not (Test-Path -LiteralPath $Target)) {
-        Move-Item -LiteralPath $backup -Destination $Target
+      if (-not (Test-Path -LiteralPath $Target)) {
+        if ($previous) { Move-Item -LiteralPath $previous -Destination $Target }
+        elseif ($backup) { Move-Item -LiteralPath $backup -Destination $Target }
       }
       throw
+    }
+    if ($previous -and (Test-Path -LiteralPath $previous)) {
+      Remove-Item -LiteralPath $previous -Recurse -Force
     }
   } finally {
     if (Test-Path -LiteralPath $stage) { Remove-Item -LiteralPath $stage -Recurse -Force }

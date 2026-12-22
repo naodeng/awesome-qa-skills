@@ -19,6 +19,19 @@ import yaml
 from run_skill_eval_with_evidence import main as run_evidence, package_manifest
 
 
+def write_profile_yaml(package: Path, relative: str, value: dict) -> None:
+    # 先确认父目录位于派生包内，再将叶链接替换为独立文件。
+    relative_path = Path(relative)
+    if relative_path.anchor or ".." in relative_path.parts:
+        raise ValueError("derived path must be relative to the Skill package")
+    path = package / relative_path
+    if not path.parent.resolve(strict=True).is_relative_to(package.resolve(strict=True)):
+        raise ValueError("derived path escapes the Skill package")
+    if path.is_symlink():
+        path.unlink()
+    path.write_text(yaml.safe_dump(value, allow_unicode=True, sort_keys=False))
+
+
 def prepare_profile(source: Path, output: Path, patterns: list[str], model: str, reasoning_effort=None) -> dict:
     # 先验证来源和选例，再创建派生副本；绝不改原包或旧运行目录。
     source = source.resolve(strict=True)
@@ -31,11 +44,16 @@ def prepare_profile(source: Path, output: Path, patterns: list[str], model: str,
         raise ValueError("output already exists; preserve previous evidence")
     if not re.fullmatch(r"[A-Za-z0-9_.-]+", model):
         raise ValueError("--model must be a native OpenAI model ID, without a provider prefix")
-    config_path = source / "evals/eval.yaml"
+    config_path = (source / "evals/eval.yaml").resolve(strict=True)
+    if not config_path.is_relative_to(source):
+        raise ValueError("configuration path escapes the Skill package")
     config = yaml.safe_load(config_path.read_text())
     selected = []
     for relative in config["cases"]["files"]:
-        path = (source / relative).resolve(strict=True)
+        relative_path = Path(relative)
+        if relative_path.anchor or ".." in relative_path.parts:
+            raise ValueError("case path must be relative to the Skill package")
+        path = (source / relative_path).resolve(strict=True)
         if not path.is_relative_to(source):
             raise ValueError("case path escapes the Skill package")
         case = yaml.safe_load(path.read_text())
@@ -51,7 +69,7 @@ def prepare_profile(source: Path, output: Path, patterns: list[str], model: str,
     config["engine"] = {"name": "codex"}
     config["cases"]["files"] = [relative for relative, _ in selected]
     config["benchmark"] = {"enabled": False}
-    (package / "evals/eval.yaml").write_text(yaml.safe_dump(config, allow_unicode=True, sort_keys=False))
+    write_profile_yaml(package, "evals/eval.yaml", config)
     for relative, case in selected:
         # 仅替换模型连接；保留题面、事实、rubric 与阈值，记录派生关系。
         judges = case.get("judges", [case.get("judge", {})])
@@ -59,7 +77,7 @@ def prepare_profile(source: Path, output: Path, patterns: list[str], model: str,
             if judge.get("type") == "agent_judge":
                 judge.pop("engine", None)
                 judge["model"] = "openai/" + model
-        (package / relative).write_text(yaml.safe_dump(case, allow_unicode=True, sort_keys=False))
+        write_profile_yaml(package, relative, case)
     profile = {
         "schema": "codex-eval-profile/v1",
         "created_at": datetime.now(timezone.utc).isoformat(),
