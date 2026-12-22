@@ -1,4 +1,4 @@
-> See the [27-pair business evaluation follow-up](2026-12-20-v22-business-eval-batches_EN.md) for current results. The sections below retain the earlier historical states.
+> See the [27-pair business evaluation follow-up](2026-12-20-v22-business-eval-batches_EN.md) for current results. The sections below retain the earlier historical states. The latest changes are in [PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73), with native Windows tests and remote gates passing.
 
 # v2.2 external audit review and remediation plan
 
@@ -79,3 +79,7 @@ A final correction removes reason-length false rejection for concise Chinese exp
 No commit, push or release. Original untracked reviews in the main workspace remain untouched. Current functional quality domains remain UNASSESSED; local gates and selected model successes do not restore historical L1/E1 automatically.
 
 [Final checks and six-package hashes](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/checks.json) · [20 case statuses](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/final-case-status.json) · [All runs and failure history](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/model-runs-index.json)
+
+## Native Windows CI review
+
+[Project Quality](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999248775) passed at commit `b50448b9`. Windows PowerShell and PowerShell 7 each passed four installer safety tests. The [security scan](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999249131) also passed.

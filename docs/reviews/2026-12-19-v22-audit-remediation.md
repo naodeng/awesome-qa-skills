@@ -1,4 +1,4 @@
-> 后续状态见[27对业务评测整改](2026-12-20-v22-business-eval-batches.md)。下文保留早期历史状态。
+> 后续状态见[27对业务评测整改](2026-12-20-v22-business-eval-batches.md)。下文保留早期历史状态。 最新整改已提交至 [PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73)，Windows 原生测试和远端门禁已通过。
 
 # v2.2 外部审计复核与整改计划
 
@@ -79,3 +79,7 @@ Claude 首例 180 秒超时，旧 OpenAI Judge 模型与 Claude 协议冲突；C
 当前无提交、推送或发布。原主工作区未跟踪审查材料保持原样。当前功能包质量域仍 UNASSESSED，未因本地门禁或选定模型用例 PASS 自动恢复历史 L1/E1。
 
 [最终验证与六包哈希](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/checks.json) · [20 例逐项状态](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/final-case-status.json) · [全部运行及失败历史](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/model-runs-index.json)
+
+## 原生 Windows CI 复核
+
+[Project Quality](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999248775) 在提交 `b50448b9` 上通过。Windows PowerShell 和 PowerShell 7 各通过 4 项安装保护测试。[安全扫描](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999249131) 也已通过。

@@ -52,3 +52,7 @@ Two initial root cause cases failed because runtime-results was omitted from unk
 Model feedback exposed overly strict source requirements for missing records, workload targets, trace hotspots, observed cells and optional unknowns. Earlier failures, quota errors and model attempts remain available. The final index counts Luna Max results for current packages. The agent and Judge use the same model. Independent model and human calibration remain unverified.
 
 [Model runs](../../evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json) · [Original 20 cases](../../evidence/skill-quality/2026-12-20-v22-business-batches/original-20-case-status.json) · [Local gates](../../evidence/skill-quality/2026-12-20-v22-business-batches/final-checks.json)
+
+## Native Windows CI review
+
+[Project Quality](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999248775) passed at commit `b50448b9`. Windows PowerShell and PowerShell 7 each passed four installer safety tests. The [security scan](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999249131) also passed.

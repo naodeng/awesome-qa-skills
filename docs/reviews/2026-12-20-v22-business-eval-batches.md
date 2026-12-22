@@ -52,3 +52,7 @@
 模型反馈发现缺失记录、工作负载目标、调用链热点、观察单元和可选未知项的来源要求过严。修正后保留失败、配额错误和旧模型记录。最终索引只计当前包的 Luna Max 结果。执行与 Judge 使用同一模型，独立模型和人工校准仍待验证。
 
 [模型运行索引](../../evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json) · [原20例](../../evidence/skill-quality/2026-12-20-v22-business-batches/original-20-case-status.json) · [本地门禁](../../evidence/skill-quality/2026-12-20-v22-business-batches/final-checks.json)
+
+## 原生 Windows CI 复核
+
+[Project Quality](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999248775) 在提交 `b50448b9` 上通过。Windows PowerShell 和 PowerShell 7 各通过 4 项安装保护测试。[安全扫描](https://github.com/naodeng/awesome-qa-skills/actions/runs/50999249131) 也已通过。
