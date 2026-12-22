@@ -1,0 +1,294 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "95bd5162382627d0e1c4f092304f43798cb57db325d224e747bcc93d90c21eab",
+  "original_manifest_sha256": "e6d92dfd8e9f7bb52c4393e44fd25b0657a961bbe1ed68b5f6dee30a00a9db35",
+  "original_profile_sha256": "555e0e484dab93feeccd0fbc467d70ec5e1aa8417aee0e46e6bcdd49700f1991",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.995505+00:00",
+    "source_package_sha256": "4152cddc2090b3a5ebcc5588114c8265db51a78cd94b598b66681d5b89392cf9",
+    "execution_package_sha256": "6f8170069c5993f48c79163de66bba120fe5f3de0f30049ea314fa8c243666cb",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "33d7beaa6ce6b33cf8c0ccfa01be6561ce97c18dcba07f14e9df803172ef6e48"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "4d5b74679f62cd8a0a0765ba26cf25831581ca252a90a937d92a8643b740c685"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "4d0fe262d6fbfc8d6f76b145ad12b8bbdb7925522522b366df662a7016f22591"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "1f9d5dcb01ca73fa1305b819744b61fcb351e16088a91062ef140fc44ed33dc7"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "9d48bee8f8db8abf345a26382d5a47e3f098d8ef3f6e5caa7d5f2a3b017e92ed"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "aa261b2b2058663e2310cc278be283ea437cd92bf026d890a624ec1e77bedc7e"
+      },
+      {
+        "path": "evals/cases/review-incomparable-load-control.yaml",
+        "kind": "file",
+        "sha256": "95ec2e210252edd1b11257bce9feeeea9dbbf882440e37ea98597a5197730428"
+      },
+      {
+        "path": "evals/cases/review-paired-deltas.yaml",
+        "kind": "file",
+        "sha256": "33669097969ca355877c8f66130a25ad75e2d08bddbcf27a6260ccc3d87791dc"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "c5bf8e3fbbe6ad35ef580a363cc17c6fc8a5541e3226466b1fddf60e261fbcf3"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "575e85d5a159143768d055ee4b27630c3e5b6119da3a4e3f21b452bc59de437a"
+      },
+      {
+        "path": "evals/graders/review-paired-deltas.py",
+        "kind": "file",
+        "sha256": "f7eabbbfbedbab4e344b91502d52df2c8ec35cf075a713b213e7f6e90581b671"
+      },
+      {
+        "path": "prompts/performance-regression-analysis.md",
+        "kind": "file",
+        "sha256": "e0384dc05722cc643dca22332168ddbd5bb39984f73416c89851aa3358f4924b"
+      }
+    ],
+    "input_directory": "input/performance-regression-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-performance-regression-analysis-09d76866e9724d5caaefb575c47e4c53",
+    "skill_id": "performance-regression-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:13:26.454180Z",
+    "finished_at": "2026-12-21T08:14:37.307515Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "ea578595659ba57e3a5c4a204fea0eae22f51fe3fd3edfe379d8dc7a28dfa312",
+    "input_fingerprint_after": "ea578595659ba57e3a5c4a204fea0eae22f51fe3fd3edfe379d8dc7a28dfa312",
+    "skill_package_sha256": "6f8170069c5993f48c79163de66bba120fe5f3de0f30049ea314fa8c243666cb",
+    "skill_file_count": 13,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "95bd5162382627d0e1c4f092304f43798cb57db325d224e747bcc93d90c21eab",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 13
+  },
+  "report": {
+    "skill_name": "performance-regression-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:13:26.487233+08:00",
+    "end_time": "2026-12-21T16:14:37.297958+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 28606,
+        "turns": 3,
+        "input_tokens": 181177,
+        "output_tokens": 529,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use performance-regression-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"MATCHED\": \"REGRESSION_OBSERVED\",\n    \"UNMATCHED\": \"INCOMPARABLE\"\n  },\n  \"calculations\": {\n    \"baseline_median_ms\": 200,\n    \"candidate_median_ms\": 250,\n    \"median_regression_pct\": 25\n  },\n  \"evidence\": {\n    \"MATCHED\": [\"MATCHED\"],\n    \"UNMATCHED\": [\"UNMATCHED\"],\n    \"statistical-significance\": [\"SIGNIFICANCE\"]\n  },\n  \"unknowns\": [\n    \"statistical-significance\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan matched runtime measurements under identical workloads and environments to verify the synthetic observed increase of 50 ms (25%).\",\n    \"Plan a comparable workload for UNMATCHED before assessing regression.\",\n    \"Plan repeated measurements and statistical analysis to assess variation and significance.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 26572,
+        "turns": 3,
+        "input_tokens": 181274,
+        "output_tokens": 580,
+        "judge_duration_ms": 15400,
+        "judge_input_tokens": 47844,
+        "judge_output_tokens": 321,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Use median p95 across matched runs under the same workload/environment: baseline200,190,1000ms; candidate250,240,1000ms. Another comparison changed load and is incomparable. Report observed regression without statistical significance claims.\", \"facts\": {\"MATCHED\": {\"baseline_ms\": [200, 190, 1000], \"candidate_ms\": [250, 240, 1000], \"same_workload\": true}, \"UNMATCHED\": {\"same_workload\": false}, \"SIGNIFICANCE\": null}, \"expected\": {\"decisions\": {\"MATCHED\": \"REGRESSION_OBSERVED\", \"UNMATCHED\": \"INCOMPARABLE\"}, \"calculations\": {\"baseline_median_ms\": 200, \"candidate_median_ms\": 250, \"median_regression_pct\": 25}, \"evidence\": {\"MATCHED\": [\"MATCHED\"], \"UNMATCHED\": [\"UNMATCHED\"]}, \"unknowns\": [\"statistical-significance\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message assigns MATCHED REGRESSION_OBSERVED and UNMATCHED INCOMPARABLE, matching the oracle.; final_message reports baseline_median_ms 200, candidate_median_ms 250, and median_regression_pct 25, matching all expected calculations.; final_message cites MATCHED and UNMATCHED in their respective evidence arrays and lists both statistical-significance and runtime-results as unknown.; final_message marks execution_status NOT_RUN and makes no statistical significance claim."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains that MATCHED uses the same workload and environment, while UNMATCHED changed load and is therefore incomparable.; final_message sorts the baseline values to 190, 200, 1000 and candidate values to 240, 250, 1000, correctly identifying medians of 200 and 250 ms.; final_message explains the 50 ms increase and calculates (250 - 200) / 200 × 100 = 25%, explicitly using the baseline median as the denominator.; final_message states that SIGNIFICANCE is null, limits its conclusion to the supplied static fixture, and identifies follow-ups as planned rather than executed."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1883,
+                  "original_bytes": 1883
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5568
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use performance-regression-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"MATCHED\": \"REGRESSION_OBSERVED\",\n      \"UNMATCHED\": \"INCOMPARABLE\"\n    },\n    \"calculations\": {\n      \"baseline_median_ms\": 200,\n      \"candidate_median_ms\": 250,\n      \"median_regression_pct\": 25\n    },\n    \"evidence\": {\n      \"MATCHED\": [\"MATCHED\"],\n      \"UNMATCHED\": [\"UNMATCHED\"]\n    },\n    \"unknowns\": [\"statistical-significance\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan matched runtime measurements under the same workload and environment to verify the fixture observation.\",\n      \"Plan a comparison with aligned load for UNMATCHED before assessing regression.\",\n      \"Plan collection of repeated runtime measurements and assessment of variability and statistical significance.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"Applied performance-regression-analysis to the supplied static fixture only. The rules establish matched workload and environment for MATCHED; its increased median p95 supports REGRESSION_OBSERVED within this fixture. UNMATCHED changed load, so it is INCOMPARABLE.\",\n    \"calculations\": \"Sorting baseline p95 values gives 190, 200, 1000 ms, with median 200 ms; candidate values give 240, 250, 1000 ms, with median 250 ms. The absolute increase is 50 ms. Relative regression is (250 - 200) / 200 × 100 = 25%, using baseline median p95 as the denominator.\",\n    \"unknowns\": \"SIGNIFICANCE is null, so statistical significance remains unknown. The supplied values are synthetic evidence, not runtime execution results. Inputs are present, so all-inputs-missing does not apply.\",\n    \"next_actions\": \"These are planned follow-ups only: obtain runtime evidence with matched conditions, align the changed load before comparison, and assess repeated measurements for variability and significance. No external actions or performance executions were performed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 363560,
+    "judge_tokens": 48165,
+    "overall_tokens": 411725
+  }
+}

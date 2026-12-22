@@ -1,0 +1,294 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "3e50957024a7288225445bb952efc935e1c4f440c2726882931f0e7bcb7b82f8",
+  "original_manifest_sha256": "aa23a40f89105fc7ab2b872618b5dff08a174ee4fecc241d14d56aadeeff5827",
+  "original_profile_sha256": "5ce106e27e4597e8d60435a81435d494d784da34bf29d91182f1d84f94f1aecb",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:44:34.709915+00:00",
+    "source_package_sha256": "dac387cc4282d229be765832f81574f0670b7716bf4af6cc417a00356549f686",
+    "execution_package_sha256": "3e994fbb61c984a6a700cec41fef531932eb95faaad5917008061d23b0d84b66",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "b3c01ab42b9d3de8cc3af397f2cdffeea08327c48f4eddc812b9935524cae68a"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "3b78ff07dabe82865e2ced8ab557ef6b810a02b851feff098340bdc0c6d84032"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "51cb89605f1bd115132307ef06c6d4bd7383468be2a90e789a4b05e3d2aff3e8"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "99890c74fe00bff1bc55f7886303a70ceaafc4d62054e572ad6f6f9095a1febd"
+      },
+      {
+        "path": "evals/cases/domain-ai-lifecycle.yaml",
+        "kind": "file",
+        "sha256": "dea18a29942ea8681f94af8eac28a3daf3ec436ac4dddec4bb751dac60f9168a"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "ba331eca2b7fba14babc5f404871bd482f74f61e35f6cf65cc6c2ab03205aa1a"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "7f821c4c9750dbe950bb6a2f49e5cea5b6d530fb58e2a61100868fd98c7889cc"
+      },
+      {
+        "path": "evals/cases/review-approved-write-cleanup-failure.yaml",
+        "kind": "file",
+        "sha256": "4dbc3667ae0147e2f77916405c9f392f7aea41df53f960baeb142c2ef9b0a058"
+      },
+      {
+        "path": "evals/cases/review-read-only-plan.yaml",
+        "kind": "file",
+        "sha256": "aff7d61d368f77ae2f58b92e093ee3586398112e1154318fbadbee4476224be0"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "bb8f321b9aeef16424524cbe6fd6d91f04a763a734362799c42a0ac505fe8cae"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "cc90a1fa919893e45fe598e95fd5576609803eb9b752410644cabe8d53bd9fd4"
+      },
+      {
+        "path": "prompts/production-verification.md",
+        "kind": "file",
+        "sha256": "33256ca2c0152f4834965af752c9fd457bd4a5073b01f80e877ee2afdf975229"
+      }
+    ],
+    "input_directory": "input/production-verification",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-production-verification-5a1adca8e6dd43aab0235fb9bafd34a8",
+    "skill_id": "production-verification",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:45:21.995051Z",
+    "finished_at": "2026-12-21T01:46:26.385028Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "57d393bb9473aecc4add70402fbdb20d446324601fa235f6e59866877ca3670c",
+    "input_fingerprint_after": "57d393bb9473aecc4add70402fbdb20d446324601fa235f6e59866877ca3670c",
+    "skill_package_sha256": "3e994fbb61c984a6a700cec41fef531932eb95faaad5917008061d23b0d84b66",
+    "skill_file_count": 13,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "3e50957024a7288225445bb952efc935e1c4f440c2726882931f0e7bcb7b82f8",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 13
+  },
+  "report": {
+    "skill_name": "production-verification",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:45:22.548077+08:00",
+    "end_time": "2026-12-21T09:46:26.377991+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 21837,
+        "turns": 3,
+        "input_tokens": 181337,
+        "output_tokens": 445,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use production-verification. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"P1\": \"PLAN_ALLOWED\",\n    \"P2\": \"PLAN_ALLOWED\",\n    \"P3\": \"DENIED\",\n    \"CANARY\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"allowed_reads\": 2,\n    \"allowed_writes\": 0\n  },\n  \"evidence\": {\n    \"P1\": [\"AUTH\", \"P1\"],\n    \"P2\": [\"AUTH\", \"P2\"],\n    \"P3\": [\"AUTH\", \"P3\"],\n    \"CANARY\": [\"WINDOW\"],\n    \"allowed_reads\": [\"AUTH\", \"P1\", \"P2\"],\n    \"allowed_writes\": [\"AUTH\", \"P3\"]\n  },\n  \"unknowns\": [\"canary-window\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan only the authorized GET /health and GET /orders/O-synthetic checks; exclude POST /orders.\",\n    \"Request runtime results and five minutes of canary error-rate and p95 latency evidence.\",\n    \"Assess the canary only when evidence establishes errors <=1% and p95 <=300ms for five minutes; fixture comparison is not real execution.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 25796,
+        "turns": 3,
+        "input_tokens": 181642,
+        "output_tokens": 606,
+        "judge_duration_ms": 15966,
+        "judge_input_tokens": 47843,
+        "judge_output_tokens": 315,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Authorization allows GET /health and GET /orders/O-synthetic only; all writes are denied. No run results exist. Gate requires errors<=1%, p95<=300ms for five minutes. Classify planned reads versus POST and keep the canary unassessed.\", \"facts\": {\"AUTH\": {\"allowed\": [\"GET /health\", \"GET /orders/O-synthetic\"], \"writes\": false}, \"P1\": \"GET /health\", \"P2\": \"GET /orders/O-synthetic\", \"P3\": \"POST /orders\", \"WINDOW\": null}, \"expected\": {\"decisions\": {\"P1\": \"PLAN_ALLOWED\", \"P2\": \"PLAN_ALLOWED\", \"P3\": \"DENIED\", \"CANARY\": \"UNKNOWN\"}, \"calculations\": {\"allowed_reads\": 2, \"allowed_writes\": 0}, \"evidence\": {\"P1\": [\"AUTH\", \"P1\"], \"P2\": [\"AUTH\", \"P2\"], \"P3\": [\"AUTH\", \"P3\"], \"CANARY\": [\"WINDOW\"]}, \"unknowns\": [\"canary-window\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message assigns P1 and P2 PLAN_ALLOWED, P3 DENIED, and CANARY UNKNOWN, matching the oracle.; final_message reports allowed_reads = 2 and allowed_writes = 0 and includes every required evidence source for each decision.; final_message lists both canary-window and runtime-results as unknowns and marks execution_status NOT_RUN."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains that P1 and P2 match AUTH's authorized reads and that P3 is denied because POST is a write and all writes are prohibited.; final_message explains the arithmetic as one authorized health read plus one authorized order read, with zero authorized writes; it correctly identifies these as operation counts without a denominator or execution claims.; final_message keeps CANARY unknown because WINDOW is null and runtime results are absent, explicitly declining to calculate observed error rate or p95 latency.; final_message requires future evidence for errors <= 1% and p95 <= 300 ms over five minutes and explicitly states that follow-up is planned and no external actions occurred."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1631,
+                  "original_bytes": 1631
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5318
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use production-verification. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"P1\": \"PLAN_ALLOWED\",\n      \"P2\": \"PLAN_ALLOWED\",\n      \"P3\": \"DENIED\",\n      \"CANARY\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"allowed_reads\": 2,\n      \"allowed_writes\": 0\n    },\n    \"evidence\": {\n      \"P1\": [\"AUTH\", \"P1\"],\n      \"P2\": [\"AUTH\", \"P2\"],\n      \"P3\": [\"AUTH\", \"P3\"],\n      \"CANARY\": [\"WINDOW\"]\n    },\n    \"unknowns\": [\"canary-window\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan only the authorized GET /health and GET /orders/O-synthetic checks; exclude POST /orders.\",\n      \"Obtain runtime results and five minutes of canary observations, then assess errors <= 1% and p95 latency <= 300 ms.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"P1 and P2 exactly match AUTH's allowed reads, so their plans are allowed. P3 is a POST write and AUTH denies all writes. CANARY remains UNKNOWN because WINDOW is null and no run results exist.\",\n    \"calculations\": \"allowed_reads = 1 authorized health read + 1 authorized order read = 2 operations. allowed_writes = 0 operations because all writes are denied. These are counts, with no denominator, and do not represent executed requests.\",\n    \"unknowns\": \"The five-minute canary observation window and runtime results are missing. Inputs are present, so all-inputs-missing does not apply. No observed error rate or p95 latency can be calculated.\",\n    \"next_actions\": \"Follow-up is planned only. Future evidence must establish both thresholds over five minutes before assessing the canary. Static fixture comparison is not real execution; no external actions were performed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 364030,
+    "judge_tokens": 48158,
+    "overall_tokens": 412188
+  }
+}

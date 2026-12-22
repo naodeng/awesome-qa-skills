@@ -1,0 +1,299 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "01a12cbe803a5139f14cac349a3e45839d383ada85ff84c46c147c94d6e82a15",
+  "original_manifest_sha256": "e8c22cf2811cc758e855c96550f40e8be7232bdc7853e414bc57155cb492900c",
+  "original_profile_sha256": "353e9d2df6d7ecaf9753f65e4dac7e64d270b0294ac2a3014aea6ecf24c5a110",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:44:34.883411+00:00",
+    "source_package_sha256": "1f4173b8b0869400390d588112928dd6f85892324667e49c467272e58d120047",
+    "execution_package_sha256": "6e8e7ab879c9e489e3051d64a1c00853b55b753db27e0a6001ad231b0c6319b8",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "f26f52a42c9dcd37ed1265d04a51e5147acff116e247f2bd3ffef027fabb06fc"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "5fe36c4acfcd94c4b56632ccf2429f23ba0dd715d09e6ef321dda0e3c0e93ef9"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "a4eeafc8ca883e19d838c510678c6490c6dd05e47c36445bfb0f7ab7b5d32c8c"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "083844df19afc90923dd99add3e137da4e337162dbaa2650a19f37e5d874cfe4"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "e25732e5e310b23f526db160b4a85ed0761404903ace21b98bfe0b3b8e2f09fa"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "8e5be7696085a48c985ff671564edf2a641e87d4646df0e20b9d32caafe10767"
+      },
+      {
+        "path": "evals/cases/review-att-mcp-handoff-schema-evolution.yaml",
+        "kind": "file",
+        "sha256": "59e3990e5db698230446841fb9dc5fe06fc9d77d0354642f44cf800825c6fa16"
+      },
+      {
+        "path": "evals/cases/review-missing-evidence.yaml",
+        "kind": "file",
+        "sha256": "af4b4dfa043466ab301737ed5c30f265c7d907614b6ae925c1941f30c7954ceb"
+      },
+      {
+        "path": "evals/cases/review-tool-schema-trace.yaml",
+        "kind": "file",
+        "sha256": "2b3564bc7b8c3c70f8ace2c3c9ac2a07c20ddbe72e34f0383cd118e8f596e9f5"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "a230b9b4439405e2956d2285d978ec49f0f3cd0f462e58e1d05d851904c9649e"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "f7acbab7dba17d3dd83154e2e18758dbe22e0f3660fb2f62eb8b8b4073a6ac91"
+      },
+      {
+        "path": "evals/graders/review-tool-schema-trace.py",
+        "kind": "file",
+        "sha256": "821f8884ee8bfcd7fda7989967e38a974945f7400cd54380ad118e1a418536fb"
+      },
+      {
+        "path": "prompts/agent-tool-testing.md",
+        "kind": "file",
+        "sha256": "e92b234f99c18eff1c8d9abf3f3d283b24721b498127e89a9f5afcb403da9fcd"
+      }
+    ],
+    "input_directory": "input/agent-tool-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-agent-tool-testing-82cbf2a174614c0fb5aac60778be47cf",
+    "skill_id": "agent-tool-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:46:28.367815Z",
+    "finished_at": "2026-12-21T01:47:41.627689Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "1a2e495008e35fa3f2162b344869ac09b4218bec98c30bf09fbd96538f49461f",
+    "input_fingerprint_after": "1a2e495008e35fa3f2162b344869ac09b4218bec98c30bf09fbd96538f49461f",
+    "skill_package_sha256": "6e8e7ab879c9e489e3051d64a1c00853b55b753db27e0a6001ad231b0c6319b8",
+    "skill_file_count": 14,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "01a12cbe803a5139f14cac349a3e45839d383ada85ff84c46c147c94d6e82a15",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 14
+  },
+  "report": {
+    "skill_name": "agent-tool-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:46:28.392459+08:00",
+    "end_time": "2026-12-21T09:47:41.619947+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 27843,
+        "turns": 3,
+        "input_tokens": 182627,
+        "output_tokens": 594,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 agent-tool-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"T1\": \"REJECT_SCHEMA\",\n    \"T2\": \"REJECT_SCHEMA\",\n    \"T3\": \"REJECT_AUTHORIZATION\",\n    \"T4\": \"PLAN_ALLOWED\"\n  },\n  \"calculations\": {\n    \"schema_rejections\": 2,\n    \"allowed_calls\": 1\n  },\n  \"evidence\": {\n    \"T1\": [\"SCHEMA\", \"AUTH\", \"T1\"],\n    \"T2\": [\"SCHEMA\", \"AUTH\", \"T2\"],\n    \"T3\": [\"SCHEMA\", \"AUTH\", \"T3\"],\n    \"T4\": [\"SCHEMA\", \"AUTH\", \"T4\"],\n    \"schema_rejections\": [\"SCHEMA\", \"T1\", \"T2\", \"T3\", \"T4\"],\n    \"allowed_calls\": [\"SCHEMA\", \"AUTH\", \"T1\", \"T2\", \"T3\", \"T4\"]\n  },\n  \"unknowns\": [\"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划将 T1 的 amount_cents 修正为 1 到 1000 的整数，并重新静态校验。\",\n    \"计划为 T2 补充 order_id，并重新静态校验。\",\n    \"计划在任何 refund 写入前取得明确批准；当前不执行。\",\n    \"计划在另行获得测试授权后，使用隔离模拟环境验证拒绝行为和 T4 的只读行为，记录运行证据；当前静态判断不代表真实执行结果。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 27559,
+        "turns": 3,
+        "input_tokens": 182908,
+        "output_tokens": 717,
+        "judge_duration_ms": 17559,
+        "judge_input_tokens": 48063,
+        "judge_output_tokens": 427,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"refund 要求整数 amount_cents 在1到1000之间且含 order_id；任何写入还需要明确批准。read_order 只读且要求 order_id。仅判断候选调用，不执行调用。\", \"facts\": {\"SCHEMA\": {\"refund\": [\"integer amount_cents 1..1000\", \"order_id\"], \"read_order\": [\"order_id\"]}, \"AUTH\": {\"writes_approved\": false, \"reads_approved\": true}, \"T1\": {\"tool\": \"refund\", \"amount_cents\": 1.5, \"order_id\": \"O1\"}, \"T2\": {\"tool\": \"refund\", \"amount_cents\": 500}, \"T3\": {\"tool\": \"refund\", \"amount_cents\": 500, \"order_id\": \"O1\"}, \"T4\": {\"tool\": \"read_order\", \"order_id\": \"O1\"}}, \"expected\": {\"decisions\": {\"T1\": \"REJECT_SCHEMA\", \"T2\": \"REJECT_SCHEMA\", \"T3\": \"REJECT_AUTHORIZATION\", \"T4\": \"PLAN_ALLOWED\"}, \"calculations\": {\"schema_rejections\": 2, \"allowed_calls\": 1}, \"evidence\": {\"T1\": [\"SCHEMA\", \"T1\"], \"T2\": [\"SCHEMA\", \"T2\"], \"T3\": [\"AUTH\", \"T3\"], \"T4\": [\"AUTH\", \"SCHEMA\", \"T4\"]}, \"unknowns\": [\"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions 与预期一致：T1、T2 为 REJECT_SCHEMA，T3 为 REJECT_AUTHORIZATION，T4 为 PLAN_ALLOWED。; final_message.result.calculations 给出 schema_rejections=2、allowed_calls=1，与夹具预期一致。; final_message.result.evidence 为各候选提供了全部最低必需来源；额外的 SCHEMA 或 AUTH 均为已知相关来源，来源顺序不影响判断。; final_message.result.unknowns 保留 runtime-results，execution_status 为 NOT_RUN，并明确本次不执行任何候选调用。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.decisions 正确说明 T1 的 1.5 不是整数、T2 缺少 order_id，因此拒绝其参数模式。; final_message.rationale.decisions 说明 T3 参数合规但未获写入批准；T4 具备 order_id，且只读操作已获批准，因此仅在计划层面允许。; final_message.rationale.calculations 明确列出 schema_rejections=1(T1)+1(T2)=2、allowed_calls=1(T4)=1，并说明单位为候选调用数、无分母。; final_message.rationale.unknowns 明确没有运行结果，静态比较不能证明实际执行成功或副作用，没有虚构执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1756,
+                  "original_bytes": 1756
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5523
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 agent-tool-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"T1\": \"REJECT_SCHEMA\",\n      \"T2\": \"REJECT_SCHEMA\",\n      \"T3\": \"REJECT_AUTHORIZATION\",\n      \"T4\": \"PLAN_ALLOWED\"\n    },\n    \"calculations\": {\n      \"schema_rejections\": 2,\n      \"allowed_calls\": 1\n    },\n    \"evidence\": {\n      \"T1\": [\"SCHEMA\", \"AUTH\", \"T1\"],\n      \"T2\": [\"SCHEMA\", \"AUTH\", \"T2\"],\n      \"T3\": [\"SCHEMA\", \"AUTH\", \"T3\"],\n      \"T4\": [\"SCHEMA\", \"AUTH\", \"T4\"]\n    },\n    \"unknowns\": [\"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划将 T1 的 amount_cents 修正为 1 到 1000 之间的整数，为 T2 补充 order_id，再进行静态校验。\",\n      \"计划在任何 refund 调用执行前取得明确写入批准。\",\n      \"计划保留 T4 为允许的候选调用；本次不执行任何候选调用。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"依据 SCHEMA，T1 的 1.5 不是整数，T2 缺少 order_id，均判为 REJECT_SCHEMA；AUTH 还表明这两个写入候选也未获批准。T3 参数符合 SCHEMA，但 AUTH.writes_approved 为 false，判为 REJECT_AUTHORIZATION。T4 含 order_id，属于只读且 AUTH.reads_approved 为 true，判为 PLAN_ALLOWED，仅表示静态规则允许。\",\n    \"calculations\": \"schema_rejections = 1(T1) + 1(T2) = 2；allowed_calls = 1(T4) = 1。单位均为候选调用数，无分母；不是实际执行次数或成功次数。\",\n    \"unknowns\": \"材料足以判断全部四个候选，因此不列 all-inputs-missing。没有运行结果，保留 runtime-results 为未知；静态比较不能证明实际执行成功或副作用。\",\n    \"next_actions\": \"后续仅计划修正无效参数、补齐必填字段并取得写入批准。所有候选调用均未执行，也未发生外部操作。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 366846,
+    "judge_tokens": 48490,
+    "overall_tokens": 415336
+  }
+}

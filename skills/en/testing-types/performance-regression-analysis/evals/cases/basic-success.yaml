@@ -1,29 +1,15 @@
 id: basic-success
-title: "Performance Regression Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Use median p95 across matched runs under the same workload/environment: baseline200,190,1000ms; candidate250,240,1000ms. Another comparison changed load and is incomparable. Report observed regression without statistical significance claims.\",\n  \"facts\": {\n    \"MATCHED\": {\n      \"baseline_ms\": [\n        200,\n        190,\n        1000\n      ],\n      \"candidate_ms\": [\n        250,\n        240,\n        1000\n      ],\n      \"same_workload\": true\n    },\n    \"UNMATCHED\": {\n      \"same_workload\": false\n    },\n    \"SIGNIFICANCE\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"MATCHED\",\n      \"UNMATCHED\"\n    ],\n    \"decision_values\": [\n      \"INCOMPARABLE\",\n      \"REGRESSION_OBSERVED\"\n    ],\n    \"calculation_keys\": [\n      \"baseline_median_ms\",\n      \"candidate_median_ms\",\n      \"median_regression_pct\"\n    ],\n    \"source_ids\": [\n      \"MATCHED\",\n      \"UNMATCHED\"\
+      ,\n      \"SIGNIFICANCE\"\n    ],\n    \"gap_ids\": [\n      \"statistical-significance\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the performance-regression-analysis skill for this scenario: checkout P95 rises from 420 ms to 560 ms, while the load-generator instance type also changed. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use performance-regression-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

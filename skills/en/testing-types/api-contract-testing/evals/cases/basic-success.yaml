@@ -1,29 +1,15 @@
 id: basic-success
-title: "API Contract Testing: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Old amount is USD major units; new amount is integer USD cents. C1 multiplies amount by100. Both schemas accept the response integer1000. C2 ignores unknown fields and only receives an optional memo addition without unit changes. Separate schema from semantics and do not claim a real charge.\",\n  \"facts\": {\n    \"OLD\": \"amount integer USD major units\",\n    \"NEW\": \"amount integer USD cents\",\n    \"CLIENT\": \"C1 computes amount*100\",\n    \"RESPONSE\": {\n      \"amount\": 1000\n    },\n    \"MEMO\": \"C2 ignores optional memo; units unchanged\",\n    \"ROLLOUT\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"SCHEMA\",\n      \"C1\",\n      \"C2\"\n    ],\n    \"decision_values\": [\n      \"COMPATIBLE\",\n      \"SEMANTIC_BREAK\"\n    ],\n    \"calculation_keys\": [\n      \"expected_provider_cents\",\n      \"old_client_provider_cents\",\n      \"overcharge_factor\"\n    ],\n    \"source_ids\": [\n    \
+      \  \"OLD\",\n      \"NEW\",\n      \"CLIENT\",\n      \"RESPONSE\",\n      \"MEMO\",\n      \"ROLLOUT\"\n    ],\n    \"gap_ids\": [\n      \"rollout-adapter\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the api-contract-testing skill for this scenario: an order API changes amount from integer cents to a decimal string and adds new error codes. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use api-contract-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

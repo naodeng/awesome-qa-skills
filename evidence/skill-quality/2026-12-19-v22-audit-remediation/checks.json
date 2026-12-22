@@ -1,0 +1,67 @@
+{
+  "baseline": "9a96b5f3",
+  "branch": "develop",
+  "scope": "Bash installers, bilingual documentation and engineering gates; not a release",
+  "checks": {
+    "quality_py312": {
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 481
+    },
+    "quality_py39_initial": {
+      "status": "BLOCKED",
+      "cause": "Existing Python 3.10+ union syntax; rerun succeeded with Python 3.12"
+    },
+    "cli_compatibility_local_checkout": {
+      "status": "PASS",
+      "version": "1.11.0",
+      "exit_code": 0
+    },
+    "preview_counts": {
+      "status": "PASS",
+      "single_language_single_skill": 1,
+      "two_languages_single_skill": 2,
+      "single_language_all": 307,
+      "two_languages_all": 614
+    },
+    "bilingual_docs": {
+      "status": "PASS",
+      "findings": 0
+    },
+    "diff_check": {
+      "status": "PASS"
+    },
+    "native_windows_linux": {
+      "status": "NOT_RUN"
+    },
+    "host_and_model_evals": {
+      "status": "NOT_RUN"
+    },
+    "remote_ci_event": {
+      "status": "NOT_RUN"
+    }
+  },
+  "sha256": {
+    "scripts/install-skills-mac.sh": "31acd9098cbd114db1e7aa9d0bcc65cac5651696c9617dd9be21426c7c87c985",
+    "scripts/tests/test_install_package_filters_artifacts.py": "2a5c2b247f26ccfcd08c4b241f0a2aa7c19747fccfbf3377b8484cf192b1235c",
+    "scripts/tests/test_validate_skills_integrity.py": "877ae4dae9ade28ba6dd17321b94c851a1635a94cbc4649bb3bc2ce1102b4bb1",
+    ".github/workflows/project-quality.yml": "43cf3d62d6b6a1992bf0720d027e9686ebb1dd093039f00c94c74a7a344ffc9e",
+    "scripts/INSTALL_SKILLS.md": "cb02552b88694caa68e7d4bf4917daec00dadc7e800a2f41c02b8f2ec521c9a2",
+    "scripts/INSTALL_SKILLS_EN.md": "fef0d9158ec6f1cbb91eb73113a44e20d81ec7e903683178c71da83b30acc4df"
+  },
+  "counterexamples": {
+    "keyword_only_basic_success": {
+      "zh_functional": "PASS (defect reproduced)",
+      "en_functional": "PASS (defect reproduced)",
+      "zh_regression_selection": "PASS (defect reproduced)",
+      "en_regression_selection": "PASS (defect reproduced)"
+    },
+    "incorrect_installed_route_rows": {
+      "zh_authz": 0,
+      "en_authz": 0,
+      "zh_retrieval": 0,
+      "en_retrieval": 0
+    },
+    "scope": "debug judge and direct grader probes, not model execution"
+  }
+}

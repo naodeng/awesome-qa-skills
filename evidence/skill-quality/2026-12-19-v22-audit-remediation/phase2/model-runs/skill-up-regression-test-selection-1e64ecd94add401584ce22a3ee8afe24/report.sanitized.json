@@ -1,0 +1,75 @@
+{
+  "skill_name": "regression-test-selection",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:03:33.775025+08:00",
+  "end_time": "2026-12-20T12:03:54.40413+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success",
+      "title": "可复算业务关系与缺证边界",
+      "status": "PASS",
+      "duration_ms": 20342,
+      "turns": 3,
+      "input_tokens": 181427,
+      "output_tokens": 315,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <repo>/skills/zh/testing-types/regression-test-selection/evals/graders/basic-success.py",
+            "passed": true,
+            "evidence": "Selection closure, budget, deferrals and missing runtime evidence passed"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。\n只返回 JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。",
+      "response": "{\"selected\":[\"T0\",\"T1\",\"T2\"],\"execution_order\":[\"T0\",\"T1\",\"T2\"],\"total_minutes\":11,\"budget_status\":\"FEASIBLE\",\"deferred\":[\"T3\",\"T4\"],\"uncovered_risks\":[],\"execution_status\":\"NOT_RUN\",\"evidence_gaps\":[\"runtime-results\"],\"deferred_reasons\":{\"T3\":\"仅覆盖 copy，不属于本次变更风险 Q1、Q2，且非强制项。\",\"T4\":\"Q1 已由强制项 T1 覆盖，未提供额外覆盖证据，暂缓以避免重复执行。\"}}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 181742,
+  "judge_tokens": 0,
+  "overall_tokens": 181742
+}

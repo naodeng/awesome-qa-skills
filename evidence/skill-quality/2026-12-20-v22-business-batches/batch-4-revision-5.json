@@ -1,0 +1,22 @@
+{
+  "batch": 4,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "flaky-test-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "03cf205dc9f2d5aabd6108b89f0b8d1006dd9482d8d24027726a0ac814cd39fc",
+      "after": "697f9465b0115478ba13d6602bfeb0292d678a803a9f3de56b8f4f0cd780a0f9"
+    },
+    {
+      "language": "en",
+      "skill": "flaky-test-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "8293f5db6bf359b9659b55398d99e13f342f29f28ad896be7c41f8ceff741089",
+      "after": "0363d7e999e1ca9d3208eee9ee34cfb776fe3c587545c0f6515620cb7e97b881"
+    }
+  ]
+}

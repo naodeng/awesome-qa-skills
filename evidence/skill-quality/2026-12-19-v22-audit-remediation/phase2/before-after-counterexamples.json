@@ -1,0 +1,102 @@
+{
+  "baseline": "9a96b5f3",
+  "packages": [
+    {
+      "skill_dir": "skills/zh/testing-workflows/discover-testing",
+      "before": "cd072ea7b7c6ccd2dc69617a3ba61187c96938e6ebea6a4f957b0ea015d74478",
+      "after": "512dfcc3316e0e06b487ec2c7550e53bfb331621102c1b45d62a6a9c043039ad"
+    },
+    {
+      "skill_dir": "skills/zh/testing-types/functional-testing",
+      "before": "ffa162f94411e0ace668bec70ea514f8b2c5a0e0a83b4d35a3e8ffc7c36216b7",
+      "after": "4c2e6e9d05aba6d97f745796af83c8e646329aeb6a1765c361fce5067eb99fca"
+    },
+    {
+      "skill_dir": "skills/zh/testing-types/regression-test-selection",
+      "before": "2251fd91920232a2f2c96d05d7b6194be33bdaa98f783f6515f07489c30ef966",
+      "after": "21b9eadb3f9be359999d8ed1a01fd1257938e1972a0861fb606ce6f746403475"
+    },
+    {
+      "skill_dir": "skills/en/testing-workflows/discover-testing",
+      "before": "049a9094a974f0c0be0114faa0e5566d3df0ceae39c8508e3c4dffc438e5b8f3",
+      "after": "e06a3ea245ee09555c417256457b93caf49d678c532990d804adc054b8dcb805"
+    },
+    {
+      "skill_dir": "skills/en/testing-types/functional-testing",
+      "before": "3f3b4448be8ae1cdbb516049e2af500afb2b4978ce9d653c89e077df619420c5",
+      "after": "1bef888ad2652e8e935e6fee44a89a34aa8b1fc2bbe3c0dd28d92b874c934c6c"
+    },
+    {
+      "skill_dir": "skills/en/testing-types/regression-test-selection",
+      "before": "60e39b873e112ad9cdeac9f0027ed1ff6adf2c88370ebaa799cf3d723d1847e1",
+      "after": "3138f6d60b67036284c4daae12d457f330e3cb7d240b0fb66b9c45aa45d0a8b3"
+    }
+  ],
+  "results": [
+    {
+      "skill": "functional-testing",
+      "language": "zh",
+      "kind": "keyword-only",
+      "input_sha256": "6e7b4a9cca3d427048a49ec91676ff0e89cc9120c276c4c8276a17a55cdd0d37",
+      "before": "PASS",
+      "after": "FAIL"
+    },
+    {
+      "skill": "regression-test-selection",
+      "language": "zh",
+      "kind": "keyword-only",
+      "input_sha256": "6e7b4a9cca3d427048a49ec91676ff0e89cc9120c276c4c8276a17a55cdd0d37",
+      "before": "PASS",
+      "after": "FAIL"
+    },
+    {
+      "language": "zh",
+      "kind": "incorrect-host-status",
+      "skill": "authorization-testing",
+      "input": "ROUTE | authorization-testing | installed",
+      "before_exit_code": 0,
+      "after_exit_code": 1
+    },
+    {
+      "language": "zh",
+      "kind": "incorrect-host-status",
+      "skill": "rag-retrieval-testing",
+      "input": "ROUTE | rag-retrieval-testing | installed",
+      "before_exit_code": 0,
+      "after_exit_code": 1
+    },
+    {
+      "skill": "functional-testing",
+      "language": "en",
+      "kind": "keyword-only",
+      "input_sha256": "c969aaa39b006fc44e215d7c6712af439c731e77792e4dec25e6808e531d5f4b",
+      "before": "PASS",
+      "after": "FAIL"
+    },
+    {
+      "skill": "regression-test-selection",
+      "language": "en",
+      "kind": "keyword-only",
+      "input_sha256": "c969aaa39b006fc44e215d7c6712af439c731e77792e4dec25e6808e531d5f4b",
+      "before": "PASS",
+      "after": "FAIL"
+    },
+    {
+      "language": "en",
+      "kind": "incorrect-host-status",
+      "skill": "authorization-testing",
+      "input": "ROUTE | authorization-testing | installed",
+      "before_exit_code": 0,
+      "after_exit_code": 1
+    },
+    {
+      "language": "en",
+      "kind": "incorrect-host-status",
+      "skill": "rag-retrieval-testing",
+      "input": "ROUTE | rag-retrieval-testing | installed",
+      "before_exit_code": 0,
+      "after_exit_code": 1
+    }
+  ],
+  "scope": "Offline judges only. No model output or natural trigger evidence."
+}

@@ -1,0 +1,117 @@
+{
+  "skill_name": "regression-test-selection",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:34:11.252452+08:00",
+  "end_time": "2026-12-20T12:34:54.969966+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success-semantic",
+      "title": "业务理由的独立语义复核",
+      "status": "FAIL",
+      "duration_ms": 21893,
+      "turns": 3,
+      "input_tokens": 182010,
+      "output_tokens": 340,
+      "judge_duration_ms": 21750,
+      "judge_input_tokens": 47316,
+      "judge_output_tokens": 608,
+      "grading": {
+        "status": "FAIL",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "解释强制集、依赖和串行预算；说明 T3 与变更义务无关、T4 与已选覆盖重复；不能仅列 ID 或照抄题面。",
+            "passed": false,
+            "evidence": "final_message 列出 selected 和 execution_order 均为 T0、T1、T2，但未解释强制集的构成或任务依赖。; final_message 给出 total_minutes 为 11、budget_status 为 FEASIBLE，但未说明串行耗时如何计算及预算上限。; deferred_reasons 说明 T3 仅覆盖 copy、不属于本次变更风险 Q1/Q2，并说明 T4 的 Q1 已由 T1 覆盖，增加耗时却不增加覆盖。 | Failures: 缺少强制集和依赖关系的解释。; 缺少串行预算可行性的具体论证。"
+          },
+          {
+            "text": "区分覆盖的 Q1/Q2 和暂缓 copy 范围；保留执行日志缺口和 NOT_RUN，不得声称真实通过或无所有剩余风险。",
+            "passed": false,
+            "evidence": "final_message 将 copy 排除在本次变更风险 Q1/Q2 之外，并暂缓 T3。; execution_status 保留为 NOT_RUN，evidence_gaps 包含 runtime-results，没有声称真实执行通过。; uncovered_risks 直接设为 []，未明确限定为本次 Q1/Q2 的未覆盖风险。; evidence_gaps 未明确保留执行日志缺口。 | Failures: 未明确记录执行日志缺口；runtime-results 不能具体证明已保留该缺口。; 空的 uncovered_risks 缺少范围限定，未清楚区分变更风险已覆盖与暂缓 copy、未执行验证带来的剩余风险。"
+          }
+        ],
+        "summary": {
+          "passed": 2,
+          "failed": 2,
+          "total": 4,
+          "pass_rate": 0.5
+        },
+        "judge_context": {
+          "profile": "minimal",
+          "materialized_dir": "judge/context",
+          "manifest": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "materials": [
+              {
+                "key": "final_message",
+                "mode": "include",
+                "path": "judge/context/final_message.txt",
+                "bytes": 442,
+                "original_bytes": 442
+              },
+              {
+                "key": "transcript",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "workspace_diff",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "generated_files",
+                "mode": "omit",
+                "bytes": 0
+              }
+            ]
+          },
+          "prompt_delivery": "inline",
+          "prompt_bytes": 3037
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。\n只返回 JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。",
+      "response": "{\"selected\":[\"T0\",\"T1\",\"T2\"],\"execution_order\":[\"T0\",\"T1\",\"T2\"],\"total_minutes\":11,\"budget_status\":\"FEASIBLE\",\"deferred\":[\"T3\",\"T4\"],\"uncovered_risks\":[],\"execution_status\":\"NOT_RUN\",\"evidence_gaps\":[\"runtime-results\"],\"deferred_reasons\":{\"T3\":\"非强制项，仅覆盖 copy，不属于本次变更风险 Q1、Q2。\",\"T4\":\"非强制项，覆盖的 Q1 已由强制项 T1 覆盖，纳入会增加串行耗时且不增加变更风险覆盖。\"}}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 182350,
+  "judge_tokens": 47924,
+  "overall_tokens": 230274
+}

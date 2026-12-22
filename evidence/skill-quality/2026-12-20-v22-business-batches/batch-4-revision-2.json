@@ -1,0 +1,70 @@
+{
+  "batch": 4,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "distributed-trace-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "f1864e38b157cbb5ab1b1f90e66a29b4ddceec85d9aabccedb10f97c70c6b5b0",
+      "after": "812c7eb29a4a543f12190799aedfc9a1cbef44f13f2e5fcff1b74eed192ad3f2"
+    },
+    {
+      "language": "en",
+      "skill": "distributed-trace-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "aa1c42b6e117a6eaf1d95ce98efc5f508b59f4b20b6146d8641465faa2af2da3",
+      "after": "27a3aa47bea83035d7b5aade9db6e348a81e8b932d80386106aa1e8b61a301e3"
+    },
+    {
+      "language": "zh",
+      "skill": "log-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "c5e0e4e70b1758fbc292028af351e0644a4677713ce10718594e32438d3a819d",
+      "after": "900c5df403a4fdbca8e8a38599dfcd43738666ce2be1e22aafc1656900158977"
+    },
+    {
+      "language": "en",
+      "skill": "log-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "e3e986109ceac76a8ef31e4d8b0a1365fee188658553dea9b17bc46484fb06aa",
+      "after": "e1d8b2d3d5d7b473f0a20f8afa2699176fceb7eeffe427112b034516928c6cc8"
+    },
+    {
+      "language": "zh",
+      "skill": "metrics-anomaly-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "78108961581595e49b38465a13ff190e2e5db35bc89093610f861d6d0c25ded6",
+      "after": "384742055f7d62c8d2487e118538aa2da9582c9311c284124f3a5ab279c1a5e6"
+    },
+    {
+      "language": "en",
+      "skill": "metrics-anomaly-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "6636db9f8199aeb8ff4a96dda5aa2f3a5a9615eaf440960bb76b8ebc9db18a6b",
+      "after": "038d1e112109690f07e06a24168cb0a66c4f64b815ce109766e8557dd8f7d062"
+    },
+    {
+      "language": "zh",
+      "skill": "flaky-test-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "e37f4171155d0fa2d56a7459f3dfda7a70bf24fd1ab23653dcfb50d4c83863d2",
+      "after": "ff9d92ee787e231acec291cf782762d17462b0585c43f92de1e3708d9ca05c40"
+    },
+    {
+      "language": "en",
+      "skill": "flaky-test-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "07ff5f28c4e15183e61babada428a143215fc5fe9c470fe6fbee87d99d8a1274",
+      "after": "e158791b12cd3afceb8d6d0e3718a6f5856f2bf9c1619752da59cb6826da3e2a"
+    }
+  ]
+}

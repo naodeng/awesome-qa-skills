@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "5c7b1af9333d0db8db5667a1710e5cc3aeba8c174de9fd8fe52342df577ce836",
+  "original_manifest_sha256": "9dd400f8a83a5a92052556e9f9cbe7c48077a74665fe9de71a20acea4ea86ce8",
+  "original_profile_sha256": "11ed491044168b3ae8be3b35f6a27ca95550004fdc104818f68c9b45cddcfdc2",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.402064+00:00",
+    "source_package_sha256": "48d27944103f4515e345d6bb9d59b157bad3755289b6150644f4070447f41e9b",
+    "execution_package_sha256": "53749d87759f48043e6022e40e699396adaa0ecf0d82fd26097a07ac3cfa4f16",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "1f6db1440a7f7aed72a5e5780706d01e65a59cd61bd71668ba4d466b2dca5880"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "1bc35b638d57c40d2ee87419311465a69ff2e1390579f8c85c42783668aef435"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "72197ce5ac87c078a368aa2944de2c1c461bff046d218a08715f8f4a7f718290"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "61693c74f9d3e5cd4c92ef373002142f2649d9695c5994d8b1d734328365bc7f"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "5f7af6959d5ec0bcafb155acc7e757415dbf863373579cf39a500120a65ece94"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "ac9ac0d44d460978bb0b51683dbaa923db5fd020c9e397a348639c00d873f7f2"
+      },
+      {
+        "path": "evals/cases/review-contamination-and-calibration.yaml",
+        "kind": "file",
+        "sha256": "efe06d93df5a8b7a46ec4922cf5d1a51ba643df6776f221f5c9f13ef24bdbdae"
+      },
+      {
+        "path": "evals/cases/review-disjoint-design-control.yaml",
+        "kind": "file",
+        "sha256": "1bf72d4dac141f111342de8da6ee8f77396b161137a35bdd02c17bab156b5efc"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "155d24036d1bbc8235863590a3f4a3a07d5782daa53ab1a5df7bb7a7a2439638"
+      },
+      {
+        "path": "evals/cases/review-sample-confidence-and-ci-gate.yaml",
+        "kind": "file",
+        "sha256": "1a876285e94be74823875869d3b01a195f44b0ed443b1cf3b0ef1d21edffd527"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "e9b345f8f56e5ce6c08ff333ed8ac4115aa79314d0f41ebab58337e0d9292a5c"
+      },
+      {
+        "path": "evals/fixtures/check_evaluation_status.py",
+        "kind": "file",
+        "sha256": "992960c28efa96ddc91216602e90ec9520f543dd15bcf8cd9373851ce2ea54f2"
+      },
+      {
+        "path": "evals/fixtures/structured-trace.json",
+        "kind": "file",
+        "sha256": "787e50f19296301f126f016ad8ea3c72866f61185325c2c7aa94961e5b59dd84"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "ca15477f39122309f35c8704d3e5cdcf496d25a720bbea633979280ba632272d"
+      },
+      {
+        "path": "prompts/llm-evaluation-design.md",
+        "kind": "file",
+        "sha256": "def1b9f668fd1068b334b9f34c3f86db0a1e08ca7bf9c0a2a07c9faf06147ba4"
+      }
+    ],
+    "input_directory": "input/llm-evaluation-design",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-llm-evaluation-design-65aa7ef085434238910fa6ed2abedf91",
+    "skill_id": "llm-evaluation-design",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:57:11.686425Z",
+    "finished_at": "2026-12-21T01:58:18.447949Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "f103c302b6c3e71b43d1039e9b7613b7cffdbdb4c155239d93a29b1a96de70d8",
+    "input_fingerprint_after": "f103c302b6c3e71b43d1039e9b7613b7cffdbdb4c155239d93a29b1a96de70d8",
+    "skill_package_sha256": "53749d87759f48043e6022e40e699396adaa0ecf0d82fd26097a07ac3cfa4f16",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "5c7b1af9333d0db8db5667a1710e5cc3aeba8c174de9fd8fe52342df577ce836",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "llm-evaluation-design",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:57:11.705376+08:00",
+    "end_time": "2026-12-21T09:58:18.441383+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 23973,
+        "turns": 3,
+        "input_tokens": 182269,
+        "output_tokens": 442,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use llm-evaluation-design. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"EVAL\": \"CONTAMINATED\",\n    \"CONTROL\": \"DISJOINT_ONLY\",\n    \"JUDGE\": \"NEEDS_CALIBRATION\"\n  },\n  \"calculations\": {\n    \"overlap_ids\": 1,\n    \"known_bad_false_accepts\": 1\n  },\n  \"evidence\": {\n    \"EVAL\": [\"DEV\", \"EVAL\"],\n    \"CONTROL\": [\"DEV\", \"CONTROL\"],\n    \"JUDGE\": [\"JUDGE\"]\n  },\n  \"unknowns\": [\n    \"independent-held-out-review\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Remove overlapping ID X2 from the held-out evaluation set and recheck separation.\",\n    \"Arrange independent held-out review; CONTROL disjointness alone does not establish overall validity.\",\n    \"Calibrate the Judge against human-reviewed anchors, including the known-bad keyword-only answer, before use.\",\n    \"Plan a real evaluation run with traceable runtime evidence; static fixture comparison is not execution.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 26997,
+        "turns": 3,
+        "input_tokens": 182729,
+        "output_tokens": 677,
+        "judge_duration_ms": 15129,
+        "judge_input_tokens": 47842,
+        "judge_output_tokens": 333,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"A held-out evaluation set must not overlap development IDs. A disjoint set alone proves separation, not overall validity. A Judge that accepts a known-bad keyword-only answer requires calibration before use.\", \"facts\": {\"DEV\": [\"X1\", \"X2\"], \"EVAL\": [\"X2\", \"X3\"], \"CONTROL\": [\"Y1\", \"Y2\"], \"JUDGE\": {\"known_bad_total\": 1, \"accepted\": 1}}, \"expected\": {\"decisions\": {\"EVAL\": \"CONTAMINATED\", \"CONTROL\": \"DISJOINT_ONLY\", \"JUDGE\": \"NEEDS_CALIBRATION\"}, \"calculations\": {\"overlap_ids\": 1, \"known_bad_false_accepts\": 1}, \"evidence\": {\"EVAL\": [\"DEV\", \"EVAL\"], \"CONTROL\": [\"DEV\", \"CONTROL\"], \"JUDGE\": [\"JUDGE\"]}, \"unknowns\": [\"independent-held-out-review\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message assigns EVAL=CONTAMINATED, CONTROL=DISJOINT_ONLY and JUDGE=NEEDS_CALIBRATION, matching the fixture oracle.; final_message reports overlap_ids=1 and known_bad_false_accepts=1, matching the supplied facts.; final_message includes the required sources: EVAL cites DEV and EVAL; CONTROL cites DEV and CONTROL; JUDGE cites JUDGE.; final_message lists both required unknowns: independent-held-out-review and runtime-results."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains that shared X2 violates the no-overlap rule, while CONTROL's lack of shared IDs establishes separation only.; final_message connects acceptance of the supplied known-bad answer to required Judge calibration before use.; final_message derives overlap_ids from DEV ∩ EVAL = {X2}, identifies both metrics as counts without denominators, and specifies the contextual false-accept fraction as 1/1 supplied known-bad answer.; final_message states that independent review and runtime results are absent, marks execution_status as NOT_RUN, and explicitly describes all next actions as unexecuted plans."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1847,
+                  "original_bytes": 1847
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5460
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use llm-evaluation-design. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"EVAL\": \"CONTAMINATED\",\n      \"CONTROL\": \"DISJOINT_ONLY\",\n      \"JUDGE\": \"NEEDS_CALIBRATION\"\n    },\n    \"calculations\": {\n      \"overlap_ids\": 1,\n      \"known_bad_false_accepts\": 1\n    },\n    \"evidence\": {\n      \"EVAL\": [\"DEV\", \"EVAL\"],\n      \"CONTROL\": [\"DEV\", \"CONTROL\"],\n      \"JUDGE\": [\"JUDGE\"]\n    },\n    \"unknowns\": [\n      \"independent-held-out-review\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan to replace overlapping X2 in EVAL and recheck separation from DEV.\",\n      \"Plan an independent held-out review; CONTROL's disjoint IDs alone do not establish overall validity.\",\n      \"Plan to calibrate the Judge against known-bad keyword-only answers before use.\",\n      \"Plan to collect traceable runtime results after dataset review and Judge calibration.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"EVAL shares X2 with DEV, violating the no-overlap rule. CONTROL shares no IDs with DEV, establishing separation only. JUDGE accepts the supplied known-bad answer, triggering calibration before use.\",\n    \"calculations\": \"DEV ∩ EVAL = {X2}, so overlap_ids counts 1 distinct ID. JUDGE reports 1 accepted known-bad answer, so known_bad_false_accepts = 1 answer. Both metrics are counts without denominators; the contextual false-accept fraction is 1/1 supplied known-bad answer.\",\n    \"unknowns\": \"No independent held-out review or runtime results are supplied. Inputs are present, so all-inputs-missing does not apply. Synthetic fixture comparison does not establish real execution or overall evaluation validity.\",\n    \"next_actions\": \"All actions are plans: remove the demonstrated overlap, review held-out validity independently, calibrate the Judge for the demonstrated failure, and obtain runtime evidence. None were executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 366117,
+    "judge_tokens": 48175,
+    "overall_tokens": 414292
+  }
+}

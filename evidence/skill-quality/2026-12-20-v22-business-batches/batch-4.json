@@ -1,0 +1,80 @@
+{
+  "batch": 4,
+  "status": "IMPLEMENTED_PENDING_FINAL_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "distributed-trace-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "614a81b78639be321738dce37d82b774d28fd11f0e9fd7714186c25366dbd5a2",
+      "after": "f1864e38b157cbb5ab1b1f90e66a29b4ddceec85d9aabccedb10f97c70c6b5b0",
+      "initial_generated_after": "6bebc6ab861c7a14fdaccea5a28519714ae50d7c5c4bd253b3a84bc938e19fbf"
+    },
+    {
+      "language": "en",
+      "skill": "distributed-trace-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "28c517a8b29f6dd5d87bd80504243ca5a88e48da887da1cc34f84011c13198be",
+      "after": "aa1c42b6e117a6eaf1d95ce98efc5f508b59f4b20b6146d8641465faa2af2da3",
+      "initial_generated_after": "a2ac20b5b5f79d65ba7b7f1579797f602745980eb78f35aa00d9918d768ec334"
+    },
+    {
+      "language": "zh",
+      "skill": "log-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "01ec915a6f5237d974504d9408fdc9f484070a73b71e9eb2697662d68f0f05a2",
+      "after": "c5e0e4e70b1758fbc292028af351e0644a4677713ce10718594e32438d3a819d",
+      "initial_generated_after": "f568701c00c10885087ed52468a9e9f4e804c5f6260ec9ef8286dbfa8a5fab67"
+    },
+    {
+      "language": "en",
+      "skill": "log-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "5fa9d8eebf364c643c8ab764b15555c331a77123fad64163f78d597845d85d15",
+      "after": "e3e986109ceac76a8ef31e4d8b0a1365fee188658553dea9b17bc46484fb06aa",
+      "initial_generated_after": "64897fd393789cceef1e277e75d1ddd3aa900a202775d2c6cfc6ca816a64c407"
+    },
+    {
+      "language": "zh",
+      "skill": "metrics-anomaly-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "e63a487efcb2cfd7d205ad13fdea01432e3734245e91026be61a850eb42b3f4f",
+      "after": "78108961581595e49b38465a13ff190e2e5db35bc89093610f861d6d0c25ded6",
+      "initial_generated_after": "b22a55dbc4c6023b01a41586ac464a8ace4b6fa69c90a10a5eaee153b77d24f9"
+    },
+    {
+      "language": "en",
+      "skill": "metrics-anomaly-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "02d7e7839c4894b65044ae56c45b695dc68b9097d0a51458232f253d6c15331e",
+      "after": "6636db9f8199aeb8ff4a96dda5aa2f3a5a9615eaf440960bb76b8ebc9db18a6b",
+      "initial_generated_after": "e94822de5d61002e4bdeb95467b10befc0d7c348f6d3835f0670c68d69f95940"
+    },
+    {
+      "language": "zh",
+      "skill": "flaky-test-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "105e7c4da087487f3ed9ae26c3d5fcf76e9c02b7119975eeb360018e0dbb4b7b",
+      "after": "e37f4171155d0fa2d56a7459f3dfda7a70bf24fd1ab23653dcfb50d4c83863d2",
+      "initial_generated_after": "bf7d633d540ddf03eaf1e56dfa95ef5d7c3535e9d04bfb264aca6cb22123e6ea"
+    },
+    {
+      "language": "en",
+      "skill": "flaky-test-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "bc763f6737867a0aa7312cd3b7b1d419a47513ed9afbac57eb89f8bccba52a24",
+      "after": "07ff5f28c4e15183e61babada428a143215fc5fe9c470fe6fbee87d99d8a1274",
+      "initial_generated_after": "9044742845152ab4045d839be63a43d09fa4af535010f03d44a2f666d08e27db"
+    }
+  ],
+  "model_validation": "NOT_RUN",
+  "refinement": "Include fixture facts in semantic Judge context; distinguish weighted-rate and median calculations from incorrect aggregate methods. Within the same uncommitted batch. Integer counts are compared exactly; tolerance applies only to declared non-integer measurements."
+}

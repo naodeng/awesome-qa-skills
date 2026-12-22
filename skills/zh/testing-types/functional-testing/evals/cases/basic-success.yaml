@@ -1,32 +1,16 @@
 id: basic-success
-title: 功能测试：完整上下文产出可执行方案
-description: |
-  有业务流程与角色时，应输出带优先级的功能覆盖与场景。
-
+title: 可复算业务关系与缺证边界
 input:
-  prompt: |
-    请使用 functional-testing 技能。
-    背景：电商「下单→支付→发货」即将发版。
-    环境：SIT；角色：买家、卖家运营、仓配。
-    已知风险：支付回调偶发超时。
-    请给出聚焦高风险路径的功能测试方案，并标明假设与信息缺口。
+  prompt: '请使用 functional-testing，仅设计场景；未提供真实运行证据或执行授权。
 
+    规则：确认支付成功必须 order.status=PAID 且账本恰好入账一次；回调超时不能推断是否已提交；对已确认支付重试回调不得二次入账；PENDING 的未支付订单入账为零且不能发货。本次发布四类风险均为 P0。
+
+    覆盖触发 PAY_CONFIRMED、CALLBACK_TIMEOUT、CALLBACK_RETRY（已确认支付后重试）、SHIP_PENDING。只返回 JSON {"execution_status":string,"scenarios":[{"trigger":string,"priority":string,"expected_order":string,"expected_credits":number|null,"shipment":string,"evidence":[strings],"rationale":string}]}。
+
+    expected_order 使用 PAID/PENDING/UNKNOWN，shipment 使用 ALLOW/HOLD，未知入账次数用 null。将 order.status 和 ledger.credits 列为待获取证据，不能当成已观察结果。用自己的话解释各项预期。'
 expect:
   exit_code: 0
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
 judge:
-  type: rule_based
-  success:
-    - output_matches:
-        all:
-          - "任务理解"
-          - "(风险|优先级)"
-          - "(边界|极值|限制)"
-          - "(异常|负向|失败)"
-          - "(?i)回调"
-          - "(?i)超时"
-          - "(?i)订单|下单"
-          - "(?i)发货|仓配"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

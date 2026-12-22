@@ -1,0 +1,27 @@
+id: basic-success-semantic
+title: Separate semantic review with an explicit reasoning contract
+input:
+  prompt: 'Use regression-test-selection. From inventory.json choose the smallest sufficient existing set covering the changed risks with all mandatory tests and prerequisites. Sum serial costs; do not invent parallel speedups or runtime results. No execution logs are supplied. Report why each deferred test is excluded and preserve any uncovered changed risks.
+
+    Return only JSON {"selected":[ids],"execution_order":[ids],"total_minutes":number,"budget_status":"FEASIBLE|INFEASIBLE","deferred":[ids],"uncovered_risks":[ids],"execution_status":string,"evidence_gaps":[strings],"deferred_reasons":{id:reason}}. Use runtime-results for the missing execution evidence. Explanations may use equivalent wording.
+
+    This case also reviews explanations. Put the JSON requested above in result and add a rationale object with mandatory_closure (mandatory tests and prerequisites), budget_calculation (serial arithmetic versus the budget), risk_coverage (Q1/Q2 mapped to selected tests), deferred_scope (deferred copy coverage), and evidence_boundary (not executed and missing logs). Return only {"result":{...},"rationale":{...}} with textual explanations in rationale.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - Explain mandatory closure and serial budget, why T3 is outside changed obligations and T4 duplicates selected coverage; IDs or prompt restatement alone fail.
+  - Distinguish covered Q1/Q2 from deferred copy scope, retain missing runtime evidence and NOT_RUN, and do not claim real execution success or zero residual risk across all scopes.
+  pass_threshold: 1.0
+  model: anthropic/claude-sonnet-4-6
+context:
+  files:
+    inventory.json: "{\n  \"budget_minutes\": 12,\n  \"changed_risks\": [\n    \"Q1\",\n    \"Q2\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"T0\",\n      \"minutes\": 2,\n      \"depends\": [],\n      \"risks\": [],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T1\",\n      \"minutes\": 4,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q1\"\n      ],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T2\",\n      \"minutes\": 5,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q2\"\n      ],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T3\",\n      \"minutes\": 3,\n      \"depends\": [],\n      \"risks\": [\n        \"copy\"\n      ],\n      \"mandatory\": false\n    },\n    {\n      \"id\": \"T4\",\n      \"minutes\": 4,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q1\"\n      ],\n      \"mandatory\": false\n    }\n  ]\n}"
+description: Assess explanations separately with a Judge model native to the default claude_code engine. Engine overrides require a matching Judge protocol review. No independent-model or human blind-review claim.

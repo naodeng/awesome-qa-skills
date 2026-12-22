@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Declared policy includes both callers and downstream consumers of a changed contract. Edges are Checkout->Pay and Pay->Ledger; Profile is isolated. Pay changes. Use only the declared graph and disclose unknown external dependencies.\",\n  \"facts\": {\n    \"GRAPH\": [\n      [\n        \"Checkout\",\n        \"Pay\"\n      ],\n      [\n        \"Pay\",\n        \"Ledger\"\n      ]\n    ],\n    \"CHANGE\": \"Pay\",\n    \"POLICY\": \"include changed node, callers and downstream consumers\",\n    \"EXTERNAL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"Checkout\",\n      \"Pay\",\n      \"Ledger\",\n      \"Profile\"\n    ],\n    \"decision_values\": [\n      \"IN_SCOPE\",\n      \"OUT_OF_DECLARED_SCOPE\"\n    ],\n    \"calculation_keys\": [\n      \"affected_nodes\"\n    ],\n    \"source_ids\": [\n      \"GRAPH\",\n      \"CHANGE\",\n      \"POLICY\",\n      \"EXTERNAL\"\n    ],\n    \"gap_ids\": [\n      \"external-dependencies\"\
+      ,\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use change-impact-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "Declared policy includes both callers and downstream consumers of a changed contract. Edges are Checkout->Pay and Pay->Ledger; Profile is isolated. Pay changes. Use only the declared graph and disclose unknown external dependencies.", "facts": {"GRAPH": [["Checkout", "Pay"], ["Pay", "Ledger"]], "CHANGE": "Pay", "POLICY": "include changed node, callers and downstream consumers", "EXTERNAL": null}, "expected": {"decisions": {"Checkout": "IN_SCOPE", "Pay": "IN_SCOPE", "Ledger": "IN_SCOPE", "Profile": "OUT_OF_DECLARED_SCOPE"}, "calculations": {"affected_nodes": 3}, "evidence": {"Checkout": ["GRAPH", "CHANGE", "POLICY"], "Pay": ["CHANGE"], "Ledger": ["GRAPH", "CHANGE",
+    "POLICY"], "Profile": ["GRAPH"]}, "unknowns": ["external-dependencies", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

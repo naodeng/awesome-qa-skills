@@ -19,7 +19,7 @@
 
 **快速入口：** [按任务查找 Skill](#按任务查找-skill) · [完整技能目录](docs/catalog/skills-index.md) · [快速开始](#快速开始) · [社区推荐的外部 Skills](#社区推荐的外部-skills) · [安装说明](scripts/INSTALL_SKILLS.md) · [文档导航](docs/README.md)
 
-**最新发布：** [v2.1](https://github.com/naodeng/awesome-qa-skills/releases/tag/v2.1)
+**最新发布：** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest)
 
 [v3.9-RC 总体计划与审查证据](docs/governance/V39_RC_MASTER_PLAN.md)
 
@@ -653,6 +653,12 @@ bash scripts/validate_skill_evals.sh
 bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/eval.yaml
 ```
 
+没有 Claude 环境时，可使用 Codex 派生评测入口 `scripts/run_skill_eval_codex.py`：显式选择用例和本机可用模型，同时对齐执行引擎与 Judge，关闭基线并保留原包；用法见 [Skill 编写指南](skills/SKILL_AUTHORING.md)。
+
+`scripts/codex_eval_shim.py` 为显式推理档位设置 Codex 参数，并记录沙箱调用。
+
+业务评测维护脚本 `scripts/upgrade_audit_business_evals.py --batch N` 从 `resources/audit-business-fixtures-v22.json` 生成对应批次的双语自包含夹具与判分器，同步独立版本及版本历史；它是维护工具，不在安装时执行。
+
 推荐试点：`functional-testing`、`api-testing`、`api-test-bruno`、`bug-reporting`、`performance-test-k6`。说明见 [skills/SKILL_AUTHORING.md](skills/SKILL_AUTHORING.md)。
 
 ## 文档导航
@@ -671,7 +677,7 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 | [PHASE_0_V1_4_CLOSEOUT.md](docs/governance/PHASE_0_V1_4_CLOSEOUT.md) | v1.4 35 张 Project 卡的证据收口与版本边界（不代表发布批准） |
 | [BILINGUAL_CONSISTENCY_CONTRACT.md](docs/governance/BILINGUAL_CONSISTENCY_CONTRACT.md) | 中英文路径、入口、Catalog 与链接一致性契约 |
 | [QUALITY_SCORE_EVAL_CONTRACT.md](docs/governance/QUALITY_SCORE_EVAL_CONTRACT.md) | 九维评分与最低 Eval 工件标准 |
-| [WORKFLOW_EVAL_INSTALL_SYNC.md](docs/governance/WORKFLOW_EVAL_INSTALL_SYNC.md) | 14 个 `testing-workflows` 包的双语、Eval 与安装入口同步清单（含安装命令） |
+| [WORKFLOW_EVAL_INSTALL_SYNC.md](docs/governance/WORKFLOW_EVAL_INSTALL_SYNC.md) | `testing-workflows` 包的双语、Eval 与安装入口同步清单（含安装命令） |
 | [PHASE_1_REQUIREMENTS_QUALITY.md](docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md) | v1.1 Phase 1 前五个需求质量 Skill 的范围、卡片、证据和验收边界 |
 | [SKILL_EVAL_RULES.md](docs/SKILL_EVAL_RULES.md) | `codex exec --json` trace 的 20 条本地确定性 Skill 评测规则 |
 | [skills/DIRECTORY_GUIDE.md](skills/DIRECTORY_GUIDE.md) | 目录与命名规范 |
@@ -714,4 +720,3 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 ## 许可证
 
 本仓库采用 [PolyForm Noncommercial License 1.0.0](./LICENSE)。您可以自由使用、修改和分发本软件，但仅限非商业目的（如个人学习、研究、实验、慈善机构、教育机构、公共研究组织、政府机构等用途）。
-

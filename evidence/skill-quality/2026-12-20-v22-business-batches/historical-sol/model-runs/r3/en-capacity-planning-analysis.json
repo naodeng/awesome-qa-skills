@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "e9e5036d8439ec51f263c793118d4a7e4a8a400dd9fdbdd6446f5a6309b2625a",
+  "original_manifest_sha256": "338073b8121810bb6973d5f39648a2089ab42966b974b8386309e931990fc079",
+  "original_profile_sha256": "c47f0bef9e72e31bf4cb00f4eac381baa449a21ca2a50b35f6f5716235d14c25",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.671032+00:00",
+    "source_package_sha256": "c735e6fe8fbe8485c84f7e370c084eaae7722ed2eae8fbe000d5874a9fc31f7b",
+    "execution_package_sha256": "76e1e23687b9e12ae9732ed1a76e9c74dbd1c506da42dd9ac3095796d6b7acb4",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "1b01783f557a5911b2b528b2ca192df06e83deda50c69d94cb6fae57e8cd0576"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "5ce6c9138027bed60ed32ea7d7fd9b97de11c9e6df9460dbf2669a5c320c9d0d"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "afdf41ae80a9b727e469848ac4529830e1ef138d9de67589dc7c451d875655f4"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "644d842cf984024878956753860e0f57a8a2e6957e69cf55cf41a03f96ad9925"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "abdb75aea0160fc22dc28f21afe9c398332f8d63a779952238415b2010951d09"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "f6c17fc38eaea10c5f52fdfaf31fb4e664ef6042dd5987fda9484f599ed47a97"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "fa8e6dbbd8e30d9d386225811e71e845f2b64c4be489040de9719ae94575f348"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "a5ad19654cf2b3344ec7e3434127a220fd5a52d133b9e31ce8a7c672d0eb9577"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "f86d5aaed70c456d76b67d9b88fbe0bf126bec753b3021f538ac596764c03a36"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "c08c8b42ce007764d1e62d4117ebc969b81429dd858aa35ad2c865eef8d72cdc"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "16fa0fedba22d532b1511f225e0faf6f5aa394e870292eb8ae9927f9fba3e8bc"
+      },
+      {
+        "path": "prompts/capacity-planning-analysis.md",
+        "kind": "file",
+        "sha256": "73a036163283ef9d4b012d23e59946ebcf70c5ac64f6eeaaa8d3455c6e22bb18"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "0fcb8a8aee9ee689d2cf229e5f5bedfdc87a7881c75e3e620dfe952cc09bc113"
+      }
+    ],
+    "input_directory": "input/capacity-planning-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-capacity-planning-analysis-1bd8555e095b4f4ab0fde9e1640390d0",
+    "skill_id": "capacity-planning-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:10:59.727563Z",
+    "finished_at": "2026-12-21T08:12:13.655383Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "a0807ed2f70136e4d9d884fc8b1dfb33613df0133f3fd80baf5e9dc3c36c8c55",
+    "input_fingerprint_after": "a0807ed2f70136e4d9d884fc8b1dfb33613df0133f3fd80baf5e9dc3c36c8c55",
+    "skill_package_sha256": "76e1e23687b9e12ae9732ed1a76e9c74dbd1c506da42dd9ac3095796d6b7acb4",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "e9e5036d8439ec51f263c793118d4a7e4a8a400dd9fdbdd6446f5a6309b2625a",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "capacity-planning-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:10:59.747227+08:00",
+    "end_time": "2026-12-21T16:12:13.646924+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 25802,
+        "turns": 3,
+        "input_tokens": 181679,
+        "output_tokens": 470,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use capacity-planning-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"CURRENT\": \"INSUFFICIENT\",\n    \"TARGET\": \"FOUR_INSTANCES_REQUIRED\"\n  },\n  \"calculations\": {\n    \"safe_current_rps\": 180,\n    \"minimum_instances\": 4,\n    \"mean_concurrency\": 30\n  },\n  \"evidence\": {\n    \"CURRENT\": [\"DEMAND\", \"CAPACITY\"],\n    \"TARGET\": [\"DEMAND\", \"CAPACITY\"],\n    \"safe_current_rps\": [\"CAPACITY\"],\n    \"minimum_instances\": [\"DEMAND\", \"CAPACITY\"],\n    \"mean_concurrency\": [\"DEMAND\", \"LATENCY\"]\n  },\n  \"unknowns\": [\n    \"tail-latency-distribution\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan runtime validation of the declared linear safe-capacity model with four instances at 200 requests/s; calculated safe capacity is 240 requests/s.\",\n    \"Obtain the tail-latency distribution and project acceptance criteria before assessing runtime adequacy.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 30322,
+        "turns": 3,
+        "input_tokens": 182548,
+        "output_tokens": 677,
+        "judge_duration_ms": 16952,
+        "judge_input_tokens": 47886,
+        "judge_output_tokens": 341,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Demand is200 requests/s; each instance sustainably handles100 requests/s at100% utilization, but the limit is60%. There are3 instances. Use mean latency150ms and Little's law for mean concurrency; do not substitute p95. Use the declared linear safe-capacity model instances*per_instance_rps*utilization_limit.\", \"facts\": {\"DEMAND\": {\"rps\": 200}, \"CAPACITY\": {\"per_instance_rps\": 100, \"utilization_limit\": 0.6, \"instances\": 3}, \"LATENCY\": {\"mean_ms\": 150}, \"TAIL\": null}, \"expected\": {\"decisions\": {\"CURRENT\": \"INSUFFICIENT\", \"TARGET\": \"FOUR_INSTANCES_REQUIRED\"}, \"calculations\": {\"safe_current_rps\": 180, \"minimum_instances\": 4, \"mean_concurrency\": 30}, \"evidence\": {\"CURRENT\": [\"DEMAND\", \"CAPACITY\"], \"TARGET\": [\"DEMAND\", \"CAPACITY\"]}, \"unknowns\": [\"tail-latency-distribution\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message matches the oracle decisions: CURRENT is INSUFFICIENT and TARGET is FOUR_INSTANCES_REQUIRED.; final_message reports the expected calculations: safe_current_rps = 180, minimum_instances = 4, and mean_concurrency = 30.; CURRENT and TARGET both cite DEMAND and CAPACITY. Supplemental calculation evidence correctly cites CAPACITY, DEMAND, and LATENCY as applicable.; The unknowns match the oracle: tail-latency-distribution and runtime-results."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains safe capacity as 3 × 100 × 0.6 = 180 requests/s and compares it with demand of 200 requests/s.; It explains the instance denominator and rounding: ceil(200 / (100 × 0.6)) = ceil(3.333...) = 4.; It applies Little's law using mean latency converted to seconds: 200 × (150/1000) = 30 requests, explicitly excluding p95 substitution.; It identifies missing tail data from TAIL being null, marks execution NOT_RUN, and states that runtime adequacy remains unverified and follow-up actions are plans only."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1877,
+                  "original_bytes": 1877
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5621
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use capacity-planning-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"CURRENT\": \"INSUFFICIENT\",\n      \"TARGET\": \"FOUR_INSTANCES_REQUIRED\"\n    },\n    \"calculations\": {\n      \"safe_current_rps\": 180,\n      \"minimum_instances\": 4,\n      \"mean_concurrency\": 30\n    },\n    \"evidence\": {\n      \"CURRENT\": [\"DEMAND\", \"CAPACITY\"],\n      \"TARGET\": [\"DEMAND\", \"CAPACITY\"],\n      \"safe_current_rps\": [\"CAPACITY\"],\n      \"minimum_instances\": [\"DEMAND\", \"CAPACITY\"],\n      \"mean_concurrency\": [\"DEMAND\", \"LATENCY\"]\n    },\n    \"unknowns\": [\n      \"tail-latency-distribution\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan runtime validation of the four-instance candidate at 200 requests/s against the supplied 60% utilization limit.\",\n      \"Plan collection of tail-latency distribution and runtime capacity evidence.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"Under the supplied linear safe-capacity model, three instances support 180 requests/s, below demand of 200 requests/s. Four instances are therefore required by this model; their actual runtime adequacy remains unverified.\",\n    \"calculations\": \"Safe current capacity = 3 × 100 requests/s × 0.6 = 180 requests/s. Minimum instances = ceil(200 / (100 × 0.6)) = ceil(3.333...) = 4. Little's law gives mean concurrency = 200 requests/s × (150/1000 seconds) = 30 requests; mean latency, not p95, is used.\",\n    \"unknowns\": \"TAIL is null, so the tail-latency distribution is missing. No runtime results are supplied; static fixture analysis is not execution. Demand, capacity and mean latency are present, so all-inputs-missing does not apply.\",\n    \"next_actions\": \"The proposed follow-up would test the model-derived four-instance candidate at the supplied demand and collect missing runtime and tail-latency evidence. These are plans only; no external actions or runtime tests were performed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365374,
+    "judge_tokens": 48227,
+    "overall_tokens": 413601
+  }
+}

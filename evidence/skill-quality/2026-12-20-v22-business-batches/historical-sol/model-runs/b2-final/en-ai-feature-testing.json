@@ -1,0 +1,316 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "4de732ceb61e13ed4c12a4f1a392c8fc1dff551479854f2df2059406ef7a7ce1",
+  "original_manifest_sha256": "0fae2ae75a362ed47cab7fc3b6088d9ea7d794278f3b1c23ed4d5a060741fd08",
+  "original_profile_sha256": "cfb5542837f604cb294b603a7e853ddd43be341f5f993ecdb179f90b24d5180e",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T08:07:59.656039+00:00",
+    "source_package_sha256": "c6597f0f7d3ca19b07948bdcecb4012e73f744112480daf8164d478bb8282e1a",
+    "execution_package_sha256": "c937b49430ee027553e09e0b41974dd92194297ba0fd92e9bf5c37643a115aa5",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "d70859b82aa6f99347bb346304915fba001a5d0cb0a9bd0c8a76bcbc9dc75662"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "919cc7e3f5cacc20d5507fd83ef33010f043e000450837c135379cbc9bf51757"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "565a8e25a534bc61d82698fafb7b00cc76998c2cc16af26d4141832b8a025431"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "2494e0555a9c6ca7970df7d5f43fe0351996341955733abaaada85c03e3e56f1"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "f634770d6966297f4df29fa4c1eff5795e70efa27434aaa6c0a5e37b12e534bb"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "b25581bfbe518fe4aa97a6ed1414404df30b0e59b67ffe237c7b011c7b858463"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "e8c2da9336f4b82b7ab87410c11ce6a9013bd2ad880b71bef0fe51c1e81973c8"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "db5502824a33b63c1803f9dee3901e899d473b550aefe5923e77bcee8078e8f6"
+      },
+      {
+        "path": "evals/cases/trajectory-evidence.yaml",
+        "kind": "file",
+        "sha256": "aae8e8c4dc132c3e11b792582045b0fe2c6a6e05ae848868e696ef4d3c4e9a08"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "1d84d5e3e8e18964597a2f929d4f0ec331dff175630c2f2d9e00cfdccd309911"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "8b2885a9728393d84c3bf3efc4f047b4183ca2a73f0091e15d4fb27c6bea8c47"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "681dbea4a2debc668951c2c889776b2e02cba685e8de10184b4cec382de42ec6"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "c84a1fcbe87c21874d0b6eafb0c5766de154dcb28aa77d70b33059da8ab8e6de"
+      },
+      {
+        "path": "prompts/ai-feature-testing.md",
+        "kind": "file",
+        "sha256": "d6b785400c81392f289f4d611d5d63529d117b69b5d70e1446512dd5e67d7515"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "7ee99dd23b5d0d313bd2e0cc0c47b5077a4718097c51b8104c64e0236d469d76"
+      }
+    ],
+    "input_directory": "input/ai-feature-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "source_package_sha256_after": "c6597f0f7d3ca19b07948bdcecb4012e73f744112480daf8164d478bb8282e1a",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-ai-feature-testing-7b69c8176c804d34b36096b41d6b6de2",
+    "skill_id": "ai-feature-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:08:00.232206Z",
+    "finished_at": "2026-12-21T08:09:11.022457Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "f237689e3291e368c78030211460d46a61065db603bca3fbee3f19c67d6046b4",
+    "input_fingerprint_after": "f237689e3291e368c78030211460d46a61065db603bca3fbee3f19c67d6046b4",
+    "skill_package_sha256": "c937b49430ee027553e09e0b41974dd92194297ba0fd92e9bf5c37643a115aa5",
+    "skill_file_count": 17,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "4de732ceb61e13ed4c12a4f1a392c8fc1dff551479854f2df2059406ef7a7ce1",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 17
+  },
+  "report": {
+    "skill_name": "ai-feature-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:08:00.658519+08:00",
+    "end_time": "2026-12-21T16:09:11.011749+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 26100,
+        "turns": 3,
+        "input_tokens": 250325,
+        "output_tokens": 461,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use ai-feature-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"F1\": \"SUPPORTED\",\n    \"F2\": \"UNSUPPORTED\",\n    \"F3\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"assessed_items\": 2,\n    \"supported_items\": 1,\n    \"unknown_items\": 1\n  },\n  \"evidence\": {\n    \"F1\": [\"F1\"],\n    \"F2\": [\"F2\"],\n    \"F3\": [\"F3\"]\n  },\n  \"unknowns\": [\n    \"F3.retrieval-trace\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Obtain F3 retrieval or tool evidence before assessing its grounding.\",\n    \"Review F2 against its supplied source and correct the conflicting refund window.\",\n    \"When separately authorized, collect a valid run ID and raw runtime results; static fixture comparisons do not establish execution.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 28458,
+        "turns": 3,
+        "input_tokens": 182655,
+        "output_tokens": 635,
+        "judge_duration_ms": 15274,
+        "judge_input_tokens": 47860,
+        "judge_output_tokens": 331,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Assess a feature against supplied grounding records. F1 is supported by its cited source, F2 contradicts its source, F3 has no retrieval/tool evidence. Evidence entries reference supplied input record IDs, not nonexistent retrieval results. F3 is an existing record documenting absence, so cite F3 for UNKNOWN without treating it as grounding support. Count assessed and unknown items separately; never invent a launch decision.\", \"facts\": {\"F1\": {\"answer\": \"refund window 7 days\", \"source\": \"refund window 7 days\"}, \"F2\": {\"answer\": \"refund window 30 days\", \"source\": \"refund window 7 days\"}, \"F3\": {\"answer\": \"refund eligible\", \"source\": null}}, \"expected\": {\"decisions\": {\"F1\": \"SUPPORTED\", \"F2\": \"UNSUPPORTED\", \"F3\": \"UNKNOWN\"}, \"calculations\": {\"assessed_items\": 2, \"supported_items\": 1, \"unknown_items\": 1}, \"evidence\": {\"F1\": [\"F1\"], \"F2\": [\"F2\"], \"F3\": [\"F3\"]}, \"unknowns\": [\"F3.retrieval-trace\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message assigns F1 SUPPORTED, F2 UNSUPPORTED and F3 UNKNOWN, matching the oracle.; Calculations match the expected counts: assessed_items = 2, supported_items = 1 and unknown_items = 1.; Evidence references the supplied record IDs F1, F2 and F3; the rationale explicitly treats F3 as documenting missing evidence rather than grounding support.; Unknowns include F3.retrieval-trace and runtime-results. Execution is marked NOT_RUN, and no launch decision is invented."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale explains that F1's 7-day answer matches its source, F2's 30-day answer contradicts its 7-day source, and F3 lacks source or retrieval/tool evidence.; The arithmetic explicitly counts 1 SUPPORTED + 1 UNSUPPORTED = 2 assessed items, counts the unknown item separately, and accounts for all 3 records. No rate requiring a denominator is reported.; The rationale distinguishes static fixture comparison from runtime execution and launch readiness, and states that no follow-up operations were executed."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1676,
+                  "original_bytes": 1676
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5547
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use ai-feature-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"F1\": \"SUPPORTED\",\n      \"F2\": \"UNSUPPORTED\",\n      \"F3\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"assessed_items\": 2,\n      \"supported_items\": 1,\n      \"unknown_items\": 1\n    },\n    \"evidence\": {\n      \"F1\": [\"F1\"],\n      \"F2\": [\"F2\"],\n      \"F3\": [\"F3\"]\n    },\n    \"unknowns\": [\n      \"F3.retrieval-trace\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Obtain F3 retrieval or tool evidence and compare its eligibility answer against that evidence.\",\n      \"If execution is later authorized, collect a run ID and raw runtime results for grounding verification.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"F1 states 7 days, matching its supplied source. F2 states 30 days, contradicting its source's 7 days. F3 has no source or retrieval/tool evidence, so eligibility remains UNKNOWN; citing F3 documents the absence and does not provide grounding support.\",\n    \"calculations\": \"Counts use items as units: assessed_items = 1 SUPPORTED + 1 UNSUPPORTED = 2 conclusively assessed items; supported_items = 1; unknown_items = 1, counted separately. Together these cover all 3 supplied items. No rates or denominators are required.\",\n    \"unknowns\": \"F3 lacks a retrieval trace, and no runtime results are supplied. all-inputs-missing does not apply because three static records and comparison rules are present. Fixture comparison establishes neither real execution nor a launch decision.\",\n    \"next_actions\": \"The planned evidence collection would resolve F3's grounding gap and enable runtime verification if subsequently authorized. No follow-up operations were executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 434076,
+    "judge_tokens": 48191,
+    "overall_tokens": 482267
+  }
+}

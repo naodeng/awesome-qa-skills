@@ -3,7 +3,7 @@ name: discover-testing
 description: Use this skill when you need to route a request to the right testing skill before execution, including 测试用例导入和检索; triggers include 测试技能路由、discover testing and which testing skill.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.3.0"
+  version: "2.3.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -15,6 +15,9 @@ metadata:
 # 测试技能路由（中文版）
 
 **英文版：** 见对应英文技能。
+
+仅在可信宿主清单证明已安装时使用 `INSTALLED`；目录存在不等于安装。路由分析不等于调用，未实际调用时应明确 `NOT_INVOKED`，并给出清单来源或说明无清单。
+
 
 ## 何时使用
 

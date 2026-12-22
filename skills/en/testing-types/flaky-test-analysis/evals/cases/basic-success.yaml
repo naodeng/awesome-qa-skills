@@ -1,29 +1,15 @@
 id: basic-success
-title: "Flaky Test Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"The same seed7/worker2 cell has3 failures and7 passes. Seed7/worker1 has10 passes; seed8/worker2 has10 passes. This supports a conditional flakiness candidate, not a confirmed seed or worker root cause. Observed cells can support the unproven-cause assessment; CONTROL records the missing isolation experiment.\",\n  \"facts\": {\n    \"C1\": {\n      \"seed\": 7,\n      \"worker\": 2,\n      \"fail\": 3,\n      \"pass\": 7\n    },\n    \"C2\": {\n      \"seed\": 7,\n      \"worker\": 1,\n      \"fail\": 0,\n      \"pass\": 10\n    },\n    \"C3\": {\n      \"seed\": 8,\n      \"worker\": 2,\n      \"fail\": 0,\n      \"pass\": 10\n    },\n    \"CONTROL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"C1\",\n      \"C2\",\n      \"C3\",\n      \"CAUSE\"\n    ],\n    \"decision_values\": [\n      \"FLAKY_CANDIDATE\",\n      \"STABLE_IN_SAMPLE\",\n      \"UNPROVEN\"\n    ],\n    \"calculation_keys\": [\n      \"total_samples\"\
+      ,\n      \"total_failures\",\n      \"observed_failure_rate_pct\"\n    ],\n    \"source_ids\": [\n      \"C1\",\n      \"C2\",\n      \"C3\",\n      \"CONTROL\"\n    ],\n    \"gap_ids\": [\n      \"controlled-seed-worker-isolation\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the flaky-test-analysis skill for this scenario: a Playwright login test fails about 8% in CI but is stable locally, around navigation waits and cookie reads. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use flaky-test-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

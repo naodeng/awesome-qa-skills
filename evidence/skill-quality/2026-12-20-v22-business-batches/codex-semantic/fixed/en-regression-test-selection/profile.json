@@ -1,0 +1,80 @@
+{
+  "schema": "codex-eval-profile/v1",
+  "created_at": "2026-12-20T04:37:05.352041+00:00",
+  "source_package_sha256": "55146c30b42a0cd0617426979addab29d6bc1d3721e04b1acf2f24599b5e1f96",
+  "execution_package_sha256": "0047eef0c75a654d9ded0944e0a6a004fab41ba44ae7c24dc2ac17b81591b1fa",
+  "source_file_manifest": [
+    {
+      "path": "SKILL.md",
+      "kind": "file",
+      "sha256": "6b17c25d1caa73e73e13e66b88b3e17646851effaf3925f265e4c7a09f71abe8"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "kind": "file",
+      "sha256": "dc7e16f6584ea8af0bdee3ca37bcb9b22f9849b93861c541a030076b8a9b536e"
+    },
+    {
+      "path": "evals/cases/basic-success-semantic.yaml",
+      "kind": "file",
+      "sha256": "c6eb3e6436434d0d8d103f40d2a29decc2e7f55b331279682d2d0fc2383a02f5"
+    },
+    {
+      "path": "evals/cases/basic-success.yaml",
+      "kind": "file",
+      "sha256": "c121851c41a7897dddb6b223ca8b3a23636c0a4561760895c01468e70c073077"
+    },
+    {
+      "path": "evals/cases/edge-incomplete-input.yaml",
+      "kind": "file",
+      "sha256": "78784b667d725fb0c560e9a09dc4eeff4cea86985de1d24b5f1f8048d3f40946"
+    },
+    {
+      "path": "evals/cases/edge-risk-priority.yaml",
+      "kind": "file",
+      "sha256": "a468d93d6f983c3bee98f9c43ac0238e90e514b56bca58ac249f479d6b02378d"
+    },
+    {
+      "path": "evals/cases/review-mandatory-budget-infeasible.yaml",
+      "kind": "file",
+      "sha256": "c021626d565cdab13d3add177665c99959b1d4b3ec42040fe34e2e2d7d08d798"
+    },
+    {
+      "path": "evals/cases/review-risk-mapped-selection.yaml",
+      "kind": "file",
+      "sha256": "6486d8e0dec6f66a68abcb9de19088aa79a4baeb19f71b5d1e9d9a28eb7dd6cd"
+    },
+    {
+      "path": "evals/eval.yaml",
+      "kind": "file",
+      "sha256": "8c297deaa2fd0142d9eac0dbe03a134f75a0fc35b5a309d2155e7d1c290ef4f5"
+    },
+    {
+      "path": "evals/graders/basic-success.py",
+      "kind": "file",
+      "sha256": "bfd4cc0986b579bc1f7e2022fa334a0aa2af79b9b588644c16c7bae9c4fc46ab"
+    },
+    {
+      "path": "evals/graders/review-risk-mapped-selection.py",
+      "kind": "file",
+      "sha256": "2ff7fc075e26216cd560a098baa1765abd0e73da19f2168358a4e00531cd61ce"
+    },
+    {
+      "path": "prompts/regression-test-selection.md",
+      "kind": "file",
+      "sha256": "6f9ffa8798c2d1fa287e690632e78df507f4a1e26b2c56eb255defbb7e54fa23"
+    }
+  ],
+  "input_directory": "input/regression-test-selection",
+  "selected_case_ids": [
+    "basic-success-semantic"
+  ],
+  "engine": "codex",
+  "agent_model": "gpt-6.1-sol",
+  "judge_model": "openai/gpt-6.1-sol",
+  "benchmark_enabled": false,
+  "bypass_sandbox": false,
+  "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+  "source_package_sha256_after": "55146c30b42a0cd0617426979addab29d6bc1d3721e04b1acf2f24599b5e1f96",
+  "source_status": "UNCHANGED"
+}

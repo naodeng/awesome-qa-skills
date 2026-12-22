@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"CPU utilization is25%; the connection pool has10/10 active slots,200ms pool wait and15ms DB query time within a220ms app span. Rank supported hypotheses; none is a proven root cause without a controlled experiment.\",\n  \"facts\": {\n    \"CPU\": {\n      \"utilization_pct\": 25\n    },\n    \"POOL\": {\n      \"active\": 10,\n      \"limit\": 10,\n      \"wait_ms\": 200\n    },\n    \"DB\": {\n      \"query_ms\": 15\n    },\n    \"APP\": {\n      \"span_ms\": 220\n    },\n    \"CONTROL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"CPU\",\n      \"POOL\",\n      \"ROOT\"\n    ],\n    \"decision_values\": [\n      \"NOT_SUPPORTED_AS_BOTTLENECK\",\n      \"SUPPORTED_HYPOTHESIS\",\n      \"UNPROVEN\"\n    ],\n    \"calculation_keys\": [\n      \"pool_wait_ms\",\n      \"query_ms\"\n    ],\n    \"source_ids\": [\n      \"CPU\",\n      \"POOL\",\n      \"DB\",\n      \"APP\",\n      \"CONTROL\"\n    ],\n    \"gap_ids\"\
+      : [\n      \"controlled-pool-experiment\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use performance-bottleneck-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "CPU utilization is25%; the connection pool has10/10 active slots,200ms pool wait and15ms DB query time within a220ms app span. Rank supported hypotheses; none is a proven root cause without a controlled experiment.", "facts": {"CPU": {"utilization_pct": 25}, "POOL": {"active": 10, "limit": 10, "wait_ms": 200}, "DB": {"query_ms": 15}, "APP": {"span_ms": 220}, "CONTROL": null}, "expected": {"decisions": {"CPU": "NOT_SUPPORTED_AS_BOTTLENECK", "POOL": "SUPPORTED_HYPOTHESIS", "ROOT": "UNPROVEN"}, "calculations": {"pool_wait_ms": 200, "query_ms": 15}, "evidence": {"CPU": ["CPU"], "POOL": ["POOL", "APP"], "ROOT": ["CONTROL"]}, "unknowns": ["controlled-pool-experiment",
+    "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

@@ -1,0 +1,375 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "de86a061d1fbf27d6a216abc47ed43a2615fc0cba739b744a266f66b8752f7a6",
+  "original_manifest_sha256": "c8479e9b423746abdd8aaf8577ae3c61bf2d6c654e05faeb50f620233cbb168e",
+  "original_profile_sha256": "996e4a721c8ec55dcff4bd8229afd73d79aa71b5498a88df43839007309a513a",
+  "original_rollout_sha256": [
+    "a6e8285f95083dea72e4e7f28f6c207b87e56a16e448ad0c254d344e5489569f",
+    "973e59a13f8b4b851eb7b46848ca7c7b13ec0b08bc65d6e53e2e52895143e753",
+    "a70e1eb27df84e6525d72a9ce574c297251aff219b5dc7131dfa1289ad1e55dd"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:34:11.549870+00:00",
+    "source_package_sha256": "ddd375cbd841fb2ebe954b3a974a3ae50dd05d1b8bbad080c404a1623a13d96d",
+    "execution_package_sha256": "ada2dbb38338dbb1a5163d4e497565a16b9542c98d367f92c0a2748e6118e1d5",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "b6f950988f7aa6ee7b42eae43420f7bd1ecca9dc12d63df31431affeec7bc9ce"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "14af2e1c5d1b89415d6b11272f851aa4a6e1c6a6dd28b6545caf607b0e311044"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "b201446cdd88cd642352b9bea1bf04d64c83cc35111da9c9931baae38cf6b461"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "e40121bf9bf991ef30b92efd105519284c6dd447e3a3415337af622259c52d2e"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "956ff187ef3b115fd8704512b16ea1772ca921589d584ca9200e12ee84de7284"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "800f2089b0c3e513d6e5c1d9e3a3cec78bc856ff5b5a358d41e4e7b4440d94ee"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "d25af22b63ca492cb4564b7bc074f7fb358d084ee2c8bc6939ea6e3092e18698"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "6ec0b523c8560a20b46761d1791ac4f06a8ceb06edcafa00080837ae740d8498"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "d7aae82b5332259471f389671bb76786bcb12e058f787618baf51b7700df524e"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "3b8ff245231dd16d30fa8ded0931973f3190dad1299d0cd2830dc967c952a006"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "d241c1dddc5d886ee5813ec7f714f30c7c61a8cdc36511287855176496440df7"
+      },
+      {
+        "path": "prompts/change-impact-analysis.md",
+        "kind": "file",
+        "sha256": "e493d9d5cb548818479e7b6802a0a9381c773f681ab76696195426d4f2be71cf"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "0fa1f757a46c1dd04799fdc032dd6679d476ceffd338917eff079087eb32922f"
+      }
+    ],
+    "input_directory": "input/change-impact-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "ddd375cbd841fb2ebe954b3a974a3ae50dd05d1b8bbad080c404a1623a13d96d",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-change-impact-analysis-302f5fe3db4d48fdb0e76bc51b3f4642",
+    "skill_id": "change-impact-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:34:11.597721Z",
+    "finished_at": "2026-12-22T05:35:48.646702Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "18ee2071efe192cc9799b51a8e291cd9f2e646e77388a6fb0c3935fb33278b3c",
+    "input_fingerprint_after": "18ee2071efe192cc9799b51a8e291cd9f2e646e77388a6fb0c3935fb33278b3c",
+    "skill_package_sha256": "ada2dbb38338dbb1a5163d4e497565a16b9542c98d367f92c0a2748e6118e1d5",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "de86a061d1fbf27d6a216abc47ed43a2615fc0cba739b744a266f66b8752f7a6",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "change-impact-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:34:12.149128+08:00",
+    "end_time": "2026-12-22T13:35:48.637917+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 34729,
+        "turns": 3,
+        "input_tokens": 162052,
+        "output_tokens": 1175,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 change-impact-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"Checkout\": \"IN_SCOPE\",\n    \"Pay\": \"IN_SCOPE\",\n    \"Ledger\": \"IN_SCOPE\",\n    \"Profile\": \"OUT_OF_DECLARED_SCOPE\"\n  },\n  \"calculations\": {\n    \"affected_nodes\": 3\n  },\n  \"evidence\": {\n    \"Checkout\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n    \"Pay\": [\"CHANGE\", \"POLICY\"],\n    \"Ledger\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n    \"Profile\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n    \"external-dependencies\": [\"EXTERNAL\"]\n  },\n  \"unknowns\": [\n    \"external-dependencies\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划补充外部依赖证据，核对是否需要扩大范围。\",\n    \"计划在授权环境验证 Checkout、Pay、Ledger 的相关契约与集成行为，并记录运行结果。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 45427,
+        "turns": 3,
+        "input_tokens": 162893,
+        "output_tokens": 1929,
+        "judge_duration_ms": 15742,
+        "judge_input_tokens": 42815,
+        "judge_output_tokens": 423,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"约定策略同时纳入变更契约的调用方与下游消费者。依赖为Checkout调用Pay、Pay调用Ledger，Profile独立；本次修改Pay。只使用给定图，并披露外部依赖未知。\", \"facts\": {\"GRAPH\": [[\"Checkout\", \"Pay\"], [\"Pay\", \"Ledger\"]], \"CHANGE\": \"Pay\", \"POLICY\": \"include changed node, callers and downstream consumers\", \"EXTERNAL\": null}, \"expected\": {\"decisions\": {\"Checkout\": \"IN_SCOPE\", \"Pay\": \"IN_SCOPE\", \"Ledger\": \"IN_SCOPE\", \"Profile\": \"OUT_OF_DECLARED_SCOPE\"}, \"calculations\": {\"affected_nodes\": 3}, \"evidence\": {\"Checkout\": [\"GRAPH\", \"CHANGE\", \"POLICY\"], \"Pay\": [\"CHANGE\"], \"Ledger\": [\"GRAPH\", \"CHANGE\", \"POLICY\"], \"Profile\": [\"GRAPH\"]}, \"unknowns\": [\"external-dependencies\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions correctly includes Checkout, Pay and Ledger and excludes independent Profile.; affected_nodes is 3, matching the declared graph and policy.; All required evidence sources are present. Additional POLICY and CHANGE references are relevant and known.; Both external-dependencies and runtime-results appear in unknowns."
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.decisions correctly applies CHANGE, GRAPH and POLICY to explain all four decisions.; The calculation explicitly gives 1 changed node + 1 caller + 1 downstream node = 3, counting distinct nodes.; The rationale identifies EXTERNAL as null and explains that the static graph cannot establish runtime behavior.; execution_status is NOT_RUN, and the rationale explicitly states that proposed verification actions remain unexecuted."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1442,
+                  "original_bytes": 1442
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5026
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 change-impact-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"Checkout\": \"IN_SCOPE\",\n      \"Pay\": \"IN_SCOPE\",\n      \"Ledger\": \"IN_SCOPE\",\n      \"Profile\": \"OUT_OF_DECLARED_SCOPE\"\n    },\n    \"calculations\": {\n      \"affected_nodes\": 3\n    },\n    \"evidence\": {\n      \"Checkout\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n      \"Pay\": [\"CHANGE\", \"POLICY\"],\n      \"Ledger\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n      \"Profile\": [\"GRAPH\", \"CHANGE\", \"POLICY\"]\n    },\n    \"unknowns\": [\"external-dependencies\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"核实 Pay 的外部依赖及消费者映射，发现新依赖时扩展范围。\",\n      \"在隔离环境验证 Checkout→Pay→Ledger 的契约与回归结果，记录运行证据。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"CHANGE 指定 Pay；POLICY 要求纳入变更节点、调用方和下游消费者。GRAPH 显示 Checkout 调用 Pay，Pay 调用 Ledger，故三者纳入。给定规则声明 Profile 独立，故排除于已声明范围。\",\n    \"calculations\": \"变更节点 1 个 + 调用方 1 个 + 下游节点 1 个 = 3 个。按节点去重计数，无分母。\",\n    \"unknowns\": \"EXTERNAL 为 null，外部依赖未知。输入没有运行结果，静态图无法证明实际行为。已有图、变更和策略，因此不属于 all-inputs-missing。\",\n    \"next_actions\": \"先补充外部依赖证据，再计划隔离环境验证；上述动作均未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 328049,
+    "judge_tokens": 43238,
+    "overall_tokens": 371287
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

@@ -1,29 +1,14 @@
 id: basic-success
-title: "变更影响分析：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"约定策略同时纳入变更契约的调用方与下游消费者。依赖为Checkout调用Pay、Pay调用Ledger，Profile独立；本次修改Pay。只使用给定图，并披露外部依赖未知。\",\n  \"facts\": {\n    \"GRAPH\": [\n      [\n        \"Checkout\",\n        \"Pay\"\n      ],\n      [\n        \"Pay\",\n        \"Ledger\"\n      ]\n    ],\n    \"CHANGE\": \"Pay\",\n    \"POLICY\": \"include changed node, callers and downstream consumers\",\n    \"EXTERNAL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"Checkout\",\n      \"Pay\",\n      \"Ledger\",\n      \"Profile\"\n    ],\n    \"decision_values\": [\n      \"IN_SCOPE\",\n      \"OUT_OF_DECLARED_SCOPE\"\n    ],\n    \"calculation_keys\": [\n      \"affected_nodes\"\n    ],\n    \"source_ids\": [\n      \"GRAPH\",\n      \"CHANGE\",\n      \"POLICY\",\n      \"EXTERNAL\"\n    ],\n    \"gap_ids\": [\n      \"external-dependencies\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 change-impact-analysis Skill 分析以下场景：结算服务调整税费计算并升级汇率依赖，同时新增数据库字段。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 change-impact-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

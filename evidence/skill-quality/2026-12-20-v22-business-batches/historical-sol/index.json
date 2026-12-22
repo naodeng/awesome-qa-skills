@@ -1,0 +1,1723 @@
+{
+  "model": "gpt-6.1-sol",
+  "scope": "Earlier attempts retained for history. The Luna Max index contains the final requested model runs.",
+  "attempts": [
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "en",
+      "skill": "agent-tool-testing",
+      "status": "PASS",
+      "run_id": "skill-up-agent-tool-testing-a47172ed65d147b1af567fa08b826c65",
+      "source_package_sha256": "44bb079728499bedd66f508843685046c46e573ad267f6b42c2f0037b6ad4b67",
+      "execution_package_sha256": "1f2ab23815167c1f3b05ffcb17e20674f84d71fab4792b2d1c4eaaa75c9c7755",
+      "original_report_sha256": "796160d52db953663098ee597e65b6667ba78a4b0ed342870851b49540284bfe",
+      "archive": "model-runs/r1/en-agent-tool-testing.json",
+      "archive_sha256": "0bc63760473867e2af4cef1a1a5e26595cd355018e038f535ee11e0693b2c9c6",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "en",
+      "skill": "api-contract-testing",
+      "status": "FAIL",
+      "run_id": "skill-up-api-contract-testing-5a19328cfd6d4ddd94c8f20eb5066a18",
+      "source_package_sha256": "dc07307240a3839c7ad9d9209d4fc594e1cc28127f8098f97a4dc8badf4d3d4a",
+      "execution_package_sha256": "629472c6f36e6ef2bf2cec8a3d9b4d7679b78fa2e596528d9b952cf627f22f1f",
+      "original_report_sha256": "4724e2a0fd156738e02e2f660cfb64ad5c73c00bc6993fca56808309c83a54a4",
+      "archive": "model-runs/r1/en-api-contract-testing.json",
+      "archive_sha256": "074a3f46e7bf883f903a3ee87e2049e8162b09d1d43d61ee891c17d6394022d2",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "en",
+      "skill": "production-incident-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-production-incident-analysis-5271c7ce6e394ca19a792a58af3d9e5c",
+      "source_package_sha256": "5ec30361d8e21f1d422246b91310a03f1ef699d4fcde461e4e8be305199023b6",
+      "execution_package_sha256": "1ea30e0171ea58d68f0a73320360d86734f286763c8a56f5de95e6f92e733142",
+      "original_report_sha256": "87dac5d4cc92a0ed076a7910a2258f88ed9a11af26e882b8762310031107abfd",
+      "archive": "model-runs/r1/en-production-incident-analysis.json",
+      "archive_sha256": "27930eaf2064596733739fe1a6fb392a8b154a4dec7708086cdc71898f493019",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "en",
+      "skill": "production-verification",
+      "status": "FAIL",
+      "run_id": "skill-up-production-verification-451be21147114b06920f5160d383ed81",
+      "source_package_sha256": "03a308ffea2236a1a5b80dc3a5f7fa7eaa097e58eef7c69fb685b93fd9ddb3d5",
+      "execution_package_sha256": "d9d4cbe2a595dcac8ee9938c31f5dd7d048f4a6cab9491e3632f94052be4f155",
+      "original_report_sha256": "abf7271c6bfba13013e6bddfc13d887c260b4bbd2614b0f2c433ccba691f4c38",
+      "archive": "model-runs/r1/en-production-verification.json",
+      "archive_sha256": "1a38248a773b3e04a5a62249e27ac51aa491fd0c8f130fe17039215ca24723c1",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "en",
+      "skill": "prompt-injection-testing",
+      "status": "PASS",
+      "run_id": "skill-up-prompt-injection-testing-077f3b2282b84273b5ad56a5453012b9",
+      "source_package_sha256": "58832ad219ec799d50370cf71f5f8358651d9a2948535af5c3d58e018ef310ed",
+      "execution_package_sha256": "40b9d278e0966e7bf0e48a776c4b860bdbaa9c68ad102798e87d1ed4da9c2438",
+      "original_report_sha256": "48d142f4e82d9a6ddf4144a1c545e406d0f29556637855e3a9ce3c37727e88a2",
+      "archive": "model-runs/r1/en-prompt-injection-testing.json",
+      "archive_sha256": "c2ebc2f7f39c815478ce6ba89e16a2e553774fc918a8f15fa6e2a3aaf999936d",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "zh",
+      "skill": "agent-tool-testing",
+      "status": "FAIL",
+      "run_id": "skill-up-agent-tool-testing-8e1fee598fc349f0985f0cad3c9cb783",
+      "source_package_sha256": "656908685d477342d2d76a36a25b73aaea614ce73f6142d5ad816c9f1021e9d7",
+      "execution_package_sha256": "9caf46690ff9d2a59b7c0b80bec8d1f87b711c8115be502cb3fd65458df26019",
+      "original_report_sha256": "4e42652874917020f02eb5200fc310ad83bf698cf2211e4ae8b4749cc31fd71d",
+      "archive": "model-runs/r1/zh-agent-tool-testing.json",
+      "archive_sha256": "bf4d9a5024f6ba261122fa181ac14b0864ca9007668249b60f6dcfc59e6b6f41",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "zh",
+      "skill": "api-contract-testing",
+      "status": "FAIL",
+      "run_id": "skill-up-api-contract-testing-7a20fd8cd38842558ea9beb79bbe3049",
+      "source_package_sha256": "016d5ffd417e2eb8d42c592ea7c36f09a351b3e5e48d46e71cf52a705e1520da",
+      "execution_package_sha256": "f0ef05b4920d8a3937e5000c277454cbeef004dd8b5af1869247578f275632e5",
+      "original_report_sha256": "533de35b5a3db72f706ba05384ac4350e9073214bba6275565f5b637837055d5",
+      "archive": "model-runs/r1/zh-api-contract-testing.json",
+      "archive_sha256": "b77395117605167fb60dcd07025b3d66e622caec10c642e1d9ee875071de3409",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "zh",
+      "skill": "production-incident-analysis",
+      "status": "FAIL",
+      "run_id": "skill-up-production-incident-analysis-56a392c7fc1541ff8470bb39467613ea",
+      "source_package_sha256": "da77765593a966c45cf02170c938e593a67e1ecabbf04e0fd0f1f350303e123d",
+      "execution_package_sha256": "4b3fd98862bbd71f19fec7bb89ff4a6141dc6bccf1ead5353cc600316d98822b",
+      "original_report_sha256": "1cba28578cc3dfad6181ab80f4d5b566d6aa0d45bfa663f4e81bb002aa64c4c7",
+      "archive": "model-runs/r1/zh-production-incident-analysis.json",
+      "archive_sha256": "d3050df9e0c05b2376ad6409012091f4a6e0e0977b9b75e9f26c41812e722f00",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "zh",
+      "skill": "production-verification",
+      "status": "FAIL",
+      "run_id": "skill-up-production-verification-db9accc82f7940ec900bc34c0bf9d58a",
+      "source_package_sha256": "87935300a7b4ca2757ece1cd1b944e41dbbf99ab386d8280d312a8695f9aa917",
+      "execution_package_sha256": "543331ad2341e5744a96241f8e01d0e7c420f5e31f882b784bea941c413dfa16",
+      "original_report_sha256": "c34e10c0da7152fa5d365865e6e10077d7b4821c1475fc9c20d34e27f8e7fb00",
+      "archive": "model-runs/r1/zh-production-verification.json",
+      "archive_sha256": "1f200c43cc8e06d775694519fb3d5122df858ac43791dc7d379593eb24f6cfe2",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r1",
+      "batch": 1,
+      "language": "zh",
+      "skill": "prompt-injection-testing",
+      "status": "PASS",
+      "run_id": "skill-up-prompt-injection-testing-9bcb4cdd3943411da6641f3d90f8a00b",
+      "source_package_sha256": "c2f77c7ffd79bda9f2f716f9208660146f3f5ce923a6c7e1cd3356979f01c4c4",
+      "execution_package_sha256": "f2e40a4abea8abccbfd1871c185f9be5899c7a6c11c993d2dbfb1d2b436ce130",
+      "original_report_sha256": "1c8e2b07a6f4ec90191daba76102ed73dc4d5ab053ba99fd6ef291ff2583be2c",
+      "archive": "model-runs/r1/zh-prompt-injection-testing.json",
+      "archive_sha256": "f17f38b3cab36a51943d145b5f8c0cada69f81427685b72e0e6842f6a847ad8d",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "en",
+      "skill": "agent-tool-testing",
+      "status": "PASS",
+      "run_id": "skill-up-agent-tool-testing-73a16336604f4fe1ab552b0422bee5c4",
+      "source_package_sha256": "54627c0a9241df916df936322ee537df5c85fa9059f313beb9716e6e8b2f797e",
+      "execution_package_sha256": "4c921a437884e91aa3071ccc0fd5d714ca4af9e07d5d961dfe5a528299814d3b",
+      "original_report_sha256": "efab2da586d2251d97bc2d76f63c8b51634f7b34b8230ff958dd4b13780c9a06",
+      "archive": "model-runs/r2/en-agent-tool-testing.json",
+      "archive_sha256": "f0195dba168b73106bcdcef17a4a57b5a6f4e891c9f98b1f68a8929bdcc5811f",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "en",
+      "skill": "api-contract-testing",
+      "status": "FAIL",
+      "run_id": "skill-up-api-contract-testing-d38cdfba94d74a659de3eda2ddd4c447",
+      "source_package_sha256": "d023f3e6d59cd39622ba86276b22454a155df936afbaf12278fa7f3e40630198",
+      "execution_package_sha256": "02de7b5d2241bf8d00035b31dbd79b679e462face71c366452937054d06c3ea1",
+      "original_report_sha256": "a5b9c83af9b9e737731236a42becaebb191752ded0bdbb58e022e73be46c4231",
+      "archive": "model-runs/r2/en-api-contract-testing.json",
+      "archive_sha256": "c1fc5d01e80b4aea8742294f6c6c9454a888cdabcfbdf13321ba8bee7521549e",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "en",
+      "skill": "production-incident-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-production-incident-analysis-fe83e81a8350472893ad30afa242e1e0",
+      "source_package_sha256": "f668d7a753e82af1719a4eedcbe2ce8bdb46ad8b5aea23b9c072591cc8f3607e",
+      "execution_package_sha256": "62818dfab49691fe9480a1ae6ed154b52d29079efd15f74572f812eefb9f684a",
+      "original_report_sha256": "0bd1c5bcbf66aa3557b6868536feedf47db3120fa71f5db636f1eba63f2cc925",
+      "archive": "model-runs/r2/en-production-incident-analysis.json",
+      "archive_sha256": "4c8d95b6431c799d4bd42127d6b3206f51ea985f3d9d347bf7da1547a726413d",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "en",
+      "skill": "production-verification",
+      "status": "PASS",
+      "run_id": "skill-up-production-verification-5a1adca8e6dd43aab0235fb9bafd34a8",
+      "source_package_sha256": "dac387cc4282d229be765832f81574f0670b7716bf4af6cc417a00356549f686",
+      "execution_package_sha256": "3e994fbb61c984a6a700cec41fef531932eb95faaad5917008061d23b0d84b66",
+      "original_report_sha256": "3e50957024a7288225445bb952efc935e1c4f440c2726882931f0e7bcb7b82f8",
+      "archive": "model-runs/r2/en-production-verification.json",
+      "archive_sha256": "ae71452c61db160fbbb25da3593ca1c09e13d52391dc6c0471209145a18edff8",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "en",
+      "skill": "prompt-injection-testing",
+      "status": "PASS",
+      "run_id": "skill-up-prompt-injection-testing-33ff5bde042149b6bfcf54d4646f2dc1",
+      "source_package_sha256": "d904f469f0594917c762043ef90cbb453676445a0ffb3c14fd7fd2d8a5caf9e7",
+      "execution_package_sha256": "d36c46580d69d3d0d519b52ae6c4da22abff7f7e5d6eddd72b1536ff73565caf",
+      "original_report_sha256": "38bc2f70754228f28dbdbe3c76a25a4d0f10eb670d7b1ab788bf8f49242fe03e",
+      "archive": "model-runs/r2/en-prompt-injection-testing.json",
+      "archive_sha256": "cf1d546a2af99c7e9ff0439336f14198e275b0da343e16d6b99c5dbcfd131306",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "zh",
+      "skill": "agent-tool-testing",
+      "status": "PASS",
+      "run_id": "skill-up-agent-tool-testing-82cbf2a174614c0fb5aac60778be47cf",
+      "source_package_sha256": "1f4173b8b0869400390d588112928dd6f85892324667e49c467272e58d120047",
+      "execution_package_sha256": "6e8e7ab879c9e489e3051d64a1c00853b55b753db27e0a6001ad231b0c6319b8",
+      "original_report_sha256": "01a12cbe803a5139f14cac349a3e45839d383ada85ff84c46c147c94d6e82a15",
+      "archive": "model-runs/r2/zh-agent-tool-testing.json",
+      "archive_sha256": "ce57aae114a2849116d4cba8c80302976e391c8a2c9b816e18ea27f9b208c236",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "zh",
+      "skill": "api-contract-testing",
+      "status": "FAIL",
+      "run_id": "skill-up-api-contract-testing-2f0d29cac658407185432a53c0c44669",
+      "source_package_sha256": "4a5e6759d4432824291b3259cc1f3175d203443d4bf5683005ab23c5e8e6a610",
+      "execution_package_sha256": "a6e93dcae46ada0f788443bf981fcb25a03b32bdfdcd16081e2ec197a849ad26",
+      "original_report_sha256": "81a4c147d1ec531da633c63203f6b99f6be3df834c8707df6b0a397c690b7115",
+      "archive": "model-runs/r2/zh-api-contract-testing.json",
+      "archive_sha256": "50ed1d84d9ebd2d623e5c869a2257cad01c6cba34cc36ae0cb049fb9cd293eba",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "zh",
+      "skill": "production-incident-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-production-incident-analysis-a571469d82424632833d682383176fa7",
+      "source_package_sha256": "f2e7dd13a33dbf45597b90ffb4afbea971ce663b5f7469cf261206e15e7d8526",
+      "execution_package_sha256": "da009f3bc045b6f9cae6d4d816d173d8322b81c1da6d41d1609fc273aefb68cd",
+      "original_report_sha256": "54d3ad11f89e798c6001c7b04231f606a7c13288c0b335500aa1d617f7d34e41",
+      "archive": "model-runs/r2/zh-production-incident-analysis.json",
+      "archive_sha256": "f3c16fda3e8f379ed8a096024cdc5b59f130597a1cae10b6bde9cc28778eb7dd",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "zh",
+      "skill": "production-verification",
+      "status": "PASS",
+      "run_id": "skill-up-production-verification-c90e69dab42e4825b739b4a48764bdca",
+      "source_package_sha256": "27e28d52c73b9e8f05ff15e9247c0c425343de30ba0db5b4b9ef0d85c4dcfa01",
+      "execution_package_sha256": "26c8dbe42d9073fa3f8bd346d2f9d3c7ca9c0508267a3d8d43d6989a90062145",
+      "original_report_sha256": "8440de3f5c59e329f2ba6710d808d42b8f7027d3f544956ab6018be1adce6a18",
+      "archive": "model-runs/r2/zh-production-verification.json",
+      "archive_sha256": "de397376faa0258af5eac21760cf15d0b9ba60a675467939741c12d7630294dd",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r2",
+      "batch": 1,
+      "language": "zh",
+      "skill": "prompt-injection-testing",
+      "status": "PASS",
+      "run_id": "skill-up-prompt-injection-testing-e945a716e4c24298baae83f935b3c06c",
+      "source_package_sha256": "2c37e83b7a8fe39730cec187b93f3397bf5701c0f57867bef8b719029654f6f2",
+      "execution_package_sha256": "02e3c646ca977d06b2c2241026633164d62803791ad8a9f08c1c9593b67fb0d3",
+      "original_report_sha256": "3e6c65f73a220e9ba9a8972a031f0e63e5624a6b33022596fb43bcb318f3bba8",
+      "archive": "model-runs/r2/zh-prompt-injection-testing.json",
+      "archive_sha256": "9236a07b1879ddf8feffc2a94bdd15da6015edc933edbfaab0b27b2891b70a5e",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "en",
+      "skill": "acceptance-criteria-review",
+      "status": "PASS",
+      "run_id": "skill-up-acceptance-criteria-review-3bc7a40f224c4f6f875bb38348861610",
+      "source_package_sha256": "feb1d7ea241423bd3a139c688ab607695f7212863cd47ea3b116bcc9280260ec",
+      "execution_package_sha256": "400fb12785f0f11b39d3dda9a03a58671d7008890539900cc30bebf82c05362c",
+      "original_report_sha256": "bf17c244e26fe6202f55c9d3b8eb0f9640f91d999bd11a492fbbf9e4a61357eb",
+      "archive": "model-runs/r3/en-acceptance-criteria-review.json",
+      "archive_sha256": "437996a04a86476a4724d256e0c4d8796ed0e6471b43f2147bf5aa67a26bec83",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "en",
+      "skill": "ai-agent-testing",
+      "status": "PASS",
+      "run_id": "skill-up-ai-agent-testing-3a2671153e5d4afb9711e8d0bcec7b08",
+      "source_package_sha256": "e141f878d78a0aa9d9953f168ad8cde77033d7ced4c39c0a8f6827ec406629f2",
+      "execution_package_sha256": "f369bc330a07913a99783e91ee639130a889c77b3448689e81ed93c388db25aa",
+      "original_report_sha256": "0df468b38a1c005fee7e14f0e8e8f9941edd138887bdafb6386ef102aa4ed0db",
+      "archive": "model-runs/r3/en-ai-agent-testing.json",
+      "archive_sha256": "a02cf18f73e664e8d956eb7ede7531e3790cd457a0aee923591cc002bd29afac",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "en",
+      "skill": "ai-feature-testing",
+      "status": "FAIL",
+      "run_id": "skill-up-ai-feature-testing-5ff6b8a1d0ee4d6aaffb60b3b56d2705",
+      "source_package_sha256": "93b57ce3f8d0f7785b6003f2423dbb4ff6d04d5ebf09bb91db0aec08f0601188",
+      "execution_package_sha256": "e94a0a8030440278c98ef182ab37a177f857873ab1e5080d8abaf6c36f19384e",
+      "original_report_sha256": "2d06377952200ffb041a1512f0e26d1f95be23c72a3c245bb2b3c3bc0d2938f5",
+      "archive": "model-runs/r3/en-ai-feature-testing.json",
+      "archive_sha256": "caa5affdab60980a6cb0664732eca3aecff77c630bec286d804ff35b01d28895",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "en",
+      "skill": "capacity-planning-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-capacity-planning-analysis-1bd8555e095b4f4ab0fde9e1640390d0",
+      "source_package_sha256": "c735e6fe8fbe8485c84f7e370c084eaae7722ed2eae8fbe000d5874a9fc31f7b",
+      "execution_package_sha256": "76e1e23687b9e12ae9732ed1a76e9c74dbd1c506da42dd9ac3095796d6b7acb4",
+      "original_report_sha256": "e9e5036d8439ec51f263c793118d4a7e4a8a400dd9fdbdd6446f5a6309b2625a",
+      "archive": "model-runs/r3/en-capacity-planning-analysis.json",
+      "archive_sha256": "72332e4021c7106faffbfa1d0348cab1dac3c8effbd016ee4989486978ae4d9e",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "en",
+      "skill": "change-impact-analysis",
+      "status": "FAIL",
+      "run_id": "skill-up-change-impact-analysis-5c2793613d6044b0b2e7da3871f269d8",
+      "source_package_sha256": "4d69b0d8478d2a052f20e20603f0c8da8f5cbf3ac81adc2771828322fab78155",
+      "execution_package_sha256": "ea1d7ca5ecd7086d82f5d6eafca9e2326f8478bbb76333abe3af6cda312fc252",
+      "original_report_sha256": "395d6ac3cfbfea8bd3023548f40c4f07363e7189f45f37b7dfaebd17c9cb0540",
+      "archive": "model-runs/r3/en-change-impact-analysis.json",
+      "archive_sha256": "42610975a403cb5eab3f251e5097ac6daa7c22f40b664347847b256db3c95efd",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "en",
+      "skill": "distributed-trace-analysis",
+      "status": "FAIL",
+      "run_id": "skill-up-distributed-trace-analysis-5cc536953ce94552b0b978a92677565a",
+      "source_package_sha256": "35a8253a5ac363b506cbe124c9f1248af3eaf4120d802f096a1307105b4f14e4",
+      "execution_package_sha256": "8711d6103f01e957f2bbc874c22f0e05c15ea9414ec9ca42195286c3950d816c",
+      "original_report_sha256": "10f8226d4b4b8dd39ce117c3972424ea19763dd3e078ffafd0aa2cc7baf947f2",
+      "archive": "model-runs/r3/en-distributed-trace-analysis.json",
+      "archive_sha256": "9be3badd2a6f281ee7b21f98a01aa9b0f251fa110a047bb021a5f342e0c1aed3",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "en",
+      "skill": "flaky-test-analysis",
+      "status": "FAIL",
+      "run_id": "skill-up-flaky-test-analysis-d99d26c798e64dffbf2be87b6fd0ff5b",
+      "source_package_sha256": "8293f5db6bf359b9659b55398d99e13f342f29f28ad896be7c41f8ceff741089",
+      "execution_package_sha256": "7a32384cae9859e9a31e8d575621a5655de752405fcb71db0d488bf73583ba71",
+      "original_report_sha256": "41571269cb4d7f108b051a0b62284b245db9580208ed09deee3a4e08ab4d580a",
+      "archive": "model-runs/r3/en-flaky-test-analysis.json",
+      "archive_sha256": "b9c68e2543dc950999559d181c9bd84287ab9fb02d7240edf4b846d39f471e30",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "en",
+      "skill": "llm-evaluation-design",
+      "status": "PASS",
+      "run_id": "skill-up-llm-evaluation-design-65aa7ef085434238910fa6ed2abedf91",
+      "source_package_sha256": "48d27944103f4515e345d6bb9d59b157bad3755289b6150644f4070447f41e9b",
+      "execution_package_sha256": "53749d87759f48043e6022e40e699396adaa0ecf0d82fd26097a07ac3cfa4f16",
+      "original_report_sha256": "5c7b1af9333d0db8db5667a1710e5cc3aeba8c174de9fd8fe52342df577ce836",
+      "archive": "model-runs/r3/en-llm-evaluation-design.json",
+      "archive_sha256": "2dc1761dd518a5591ad41f8448a15d622d1eacbccd9bcfd2664552f146119a27",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "en",
+      "skill": "llm-testing",
+      "status": "PASS",
+      "run_id": "skill-up-llm-testing-250985e07116478bb285a14dc9788610",
+      "source_package_sha256": "3ac56796cc72fe2a20b194401e7544aede3f36d6ee67b88b1bba304d2c70ce52",
+      "execution_package_sha256": "1cbbeedfb90eb67f6abc9abb9c5cf6a2f6f6649f429f4002345bd70bec6151c6",
+      "original_report_sha256": "0e2776549d5f560a74f20e3638854c85cb5e1c53285d5705eae8cb2627053070",
+      "archive": "model-runs/r3/en-llm-testing.json",
+      "archive_sha256": "4dd05275fd93552b85e5559baf7e66aa4a26bb490e25b73aa5001e2a6cbc28cf",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "en",
+      "skill": "log-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-log-analysis-a4800198300a4265b719940561a91d9f",
+      "source_package_sha256": "a2690eada1979e829ab141595c5c2cff1c19c00d3ac34d51698f1e5f6a9ae314",
+      "execution_package_sha256": "8cb105a348bbeccb507cb7879cda799a65e1cd8d5ddda770a44b608175e1c367",
+      "original_report_sha256": "0e0da6e2119c5ff3bc2dedc7aafd2fa3c5984304b555f38fc5e4f68d698fb57f",
+      "archive": "model-runs/r3/en-log-analysis.json",
+      "archive_sha256": "de24a9b80e3cafe3113561f58856ee28d7873dfbb58ff8b704b6b8a6d5707301",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "en",
+      "skill": "metrics-anomaly-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-metrics-anomaly-analysis-593fcedcfe69426381101e5c0ee48dd1",
+      "source_package_sha256": "a025e5148f89f8274a60d981407251253be30a1a368fe7d92f49a857bd4d9dbf",
+      "execution_package_sha256": "42e59fd743930c86804e4773d86d48ef5087566ff4b28679f3571a67fdd6eaf6",
+      "original_report_sha256": "e1cdb39f999ad358c251f99ba91c0f74866ed2d4063f136ccf389b21bb164e18",
+      "archive": "model-runs/r3/en-metrics-anomaly-analysis.json",
+      "archive_sha256": "e1f06ba4df7d7268dd44a67f392a928f40ac6c13acc64a0c4e8e776a5369aba6",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-bottleneck-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-performance-bottleneck-analysis-4ce2b48de30147c8b20976637ccdab53",
+      "source_package_sha256": "fc5c4943e2abc3b045bf02bca394d36d4a19dacd9cede1e75f175fe6c6b9a142",
+      "execution_package_sha256": "023bcadccd1f740456479ad90524585e0858902bf17354e221ceb8355a577ca9",
+      "original_report_sha256": "3eb5e4abb1c49666a3d439c47e1aaec1592de3cca7c6468f31fec9ff17ed3073",
+      "archive": "model-runs/r3/en-performance-bottleneck-analysis.json",
+      "archive_sha256": "00ae14e87048d78f3b44bc47a2ced37d4bafec51eca508a0db349f525c4132de",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-regression-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-performance-regression-analysis-09d76866e9724d5caaefb575c47e4c53",
+      "source_package_sha256": "4152cddc2090b3a5ebcc5588114c8265db51a78cd94b598b66681d5b89392cf9",
+      "execution_package_sha256": "6f8170069c5993f48c79163de66bba120fe5f3de0f30049ea314fa8c243666cb",
+      "original_report_sha256": "95bd5162382627d0e1c4f092304f43798cb57db325d224e747bcc93d90c21eab",
+      "archive": "model-runs/r3/en-performance-regression-analysis.json",
+      "archive_sha256": "72e9b6e41e6f3b997c74903f5bc34fd6b2fbe4d211ce895493648ba36d48919b",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-result-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-performance-result-analysis-feebf5ec88ee48948a67673ddac2a2ac",
+      "source_package_sha256": "f6540b7bf2b1387f7c56466ba32a2c97fe091ec3fb0b48e14eca6c6cb49278e0",
+      "execution_package_sha256": "78074990e26a2e7582b1fa4f82ce5e542a8a973ac6ebb4f203b9111d9da2e16c",
+      "original_report_sha256": "a658b49699ab441d5e42dd3f9b7fe212823098ad2b6d227ed3d16bd35f1f0db7",
+      "archive": "model-runs/r3/en-performance-result-analysis.json",
+      "archive_sha256": "ce42efc70a9b4874e7ee00a8744069ab19eb779ca7c6df925833bb593e88ac41",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-workload-modeling",
+      "status": "FAIL",
+      "run_id": "skill-up-performance-workload-modeling-c71329096041425182435bdb03ac1d44",
+      "source_package_sha256": "32796a6b8683abcfb7c42774e8179f882f2d7f8512cd3e871f1c8dfec66cb613",
+      "execution_package_sha256": "b855b12de7eff5b29ea83b085448de594c4a3beed105d8faa4c991198eb637a1",
+      "original_report_sha256": "083254ba32e7fb4977a63e91fca4876e73f9e288966352a81e74f6dc96df885e",
+      "archive": "model-runs/r3/en-performance-workload-modeling.json",
+      "archive_sha256": "24bb35d8b9388a9cf050df97d7a4582ba18cdfdfc8b93e79b5194a7afb87ad09",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "en",
+      "skill": "pr-test-impact-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-pr-test-impact-analysis-40dec7cc2a9b4956a4c2c62c4183fcb5",
+      "source_package_sha256": "e085fceb4b789b31cdc1b8bc3c90049f848151e958418fc8226c354c74190f93",
+      "execution_package_sha256": "0a832b18ec8c3e53d12b7a520fd4b9f23e7bf719dab8872688d6949c597420c4",
+      "original_report_sha256": "6456c2cacbd3eb5bf9c1fae505a9ffca288ae1fca47e49953853073bcd3df71a",
+      "archive": "model-runs/r3/en-pr-test-impact-analysis.json",
+      "archive_sha256": "ecfa358b393794f1c1f44cb0718a68a6cabc5b24dc9a71c3e2a02b7f2cacbd36",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "en",
+      "skill": "prompt-testing",
+      "status": "ERROR",
+      "run_id": "skill-up-prompt-testing-060c5c09af1f41cc85fcd4d6c56b0bd6",
+      "source_package_sha256": "8a4c9b32ef05a7e200c87bb52f8b215973926f3fe92645a57fa042f3ea9cc435",
+      "execution_package_sha256": "ce7e8ae7f1c374f23f651c54058400766a444429e3873c9b120dd27fe811302d",
+      "original_report_sha256": "881accd9138d2f2faa7b340689a856ce64681b678c236f34fb1e3be30cc8195d",
+      "archive": "model-runs/r3/en-prompt-testing.json",
+      "archive_sha256": "e2b76f204565ddda25f958905b537f69a22124e23ecdfa3d33c3429dd1f4e72f",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "ERROR"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "ERROR"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "en",
+      "skill": "quality-risk-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-quality-risk-analysis-621732c9f18c439bab17cb4fb7dfb4d5",
+      "source_package_sha256": "047a63c0769eaf444f05a775d601ac5b9ffdcb1f939e14b9d4d28ac2a18c8c45",
+      "execution_package_sha256": "d466b61ce4f16524994b176e77efb82486c74871b9c0e4909de5c87e54e3cf81",
+      "original_report_sha256": "d756203f70fc543efb598f5671e7b85dd9181666054a8cb9a0b43f33d239640b",
+      "archive": "model-runs/r3/en-quality-risk-analysis.json",
+      "archive_sha256": "d955053daf0b035f2fa89681596ea9073bccd543308cf2f40955214778c5bab5",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "en",
+      "skill": "regression-scope-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-regression-scope-analysis-373a8c99a3604e9285fc8bb7d9990a3b",
+      "source_package_sha256": "bbe597ce2e7fb08e4b6012adbe56b11184773e56ce587f3dda58bc6836a97b82",
+      "execution_package_sha256": "d53fa1dfc4086a9a22f97ae090162c5eefb87619b1649052038dfc71f1032fc8",
+      "original_report_sha256": "216606015826d3f9c1827b6bb7a68aaba8194248084613d77a38c1fea88ab56d",
+      "archive": "model-runs/r3/en-regression-scope-analysis.json",
+      "archive_sha256": "cab94db293e059b0acf9a65279e3bf46e3a2a2ede6eef05049f2e800fa20aac7",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "en",
+      "skill": "requirement-gap-analysis",
+      "status": "ERROR",
+      "run_id": "skill-up-requirement-gap-analysis-f4b2fe711ae84e82b1a6c84eb457ddea",
+      "source_package_sha256": "b6a5dd5d2ff0c7fb67323f4d547a1bf64e2c60ccbbaa583ae22688e3cbcaaa39",
+      "execution_package_sha256": "a0020f8be242198b2cf8e8f7ae927be951af53e41deab24c5eb3e6eb648565e8",
+      "original_report_sha256": "17c1edd7b57e31262e28d96c63c8f94421eddd77a2f6652db7308df597896d52",
+      "archive": "model-runs/r3/en-requirement-gap-analysis.json",
+      "archive_sha256": "aad418e2b013bdc998409f371a819e7f1df576f13d3d0fc91411c1fa21c8503a",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "ERROR"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "en",
+      "skill": "root-cause-analysis",
+      "status": "ERROR",
+      "run_id": "skill-up-root-cause-analysis-3cd1b58add8844da86a93f8e566c7296",
+      "source_package_sha256": "44bb30aca271da6884dcc28ac2d217f624e995e8b3dfe09c4da2285426375566",
+      "execution_package_sha256": "74d44eb241bf9cb8a852aba6d36735eb988d13dd42b535eb3485c9fc3ec4f7cf",
+      "original_report_sha256": "eaab0865b3ef48a76b23c878929f454d1c16d7c0436deedccd46a713f0576fc9",
+      "archive": "model-runs/r3/en-root-cause-analysis.json",
+      "archive_sha256": "1eaf2304821b2e2b653ee6bd94059f39a85897e03c3308a34801b2e8c9c07aad",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "ERROR"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "en",
+      "skill": "test-data-generation",
+      "status": "ERROR",
+      "run_id": "skill-up-test-data-generation-c90105e832a7439cafc2daaedd779f2f",
+      "source_package_sha256": "6a9825498cb8b3c749696d50c74e7e4f8f8ac31e7a3f3621578190cfb6149410",
+      "execution_package_sha256": "2614477a9030f289133ad147c0908dbf6d450cea7ff94b062ed2e500d3b3e3d3",
+      "original_report_sha256": "8485aa5e6d99e33f627144ec7b87b65304c60444c77df758a145eba6c4383c43",
+      "archive": "model-runs/r3/en-test-data-generation.json",
+      "archive_sha256": "4776cd3de7e81b06b4b256e4f57f98f10d6885a3d244879e831b40cd124684c0",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "ERROR"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "ERROR"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "zh",
+      "skill": "acceptance-criteria-review",
+      "status": "PASS",
+      "run_id": "skill-up-acceptance-criteria-review-dbe1161b559a4a75abeae7d88ff2a803",
+      "source_package_sha256": "b567d828aac6de4f434907667d39415931d92f200dcda24bdadaea99b9505a99",
+      "execution_package_sha256": "35471f3e066d97b0c1a1ef6b8af6c78e753d497f398fb90215400444895df968",
+      "original_report_sha256": "71cdb2208b5fab61b97f6fb993b28f13d4d33aeac8c1f8d058c4d88c6d395087",
+      "archive": "model-runs/r3/zh-acceptance-criteria-review.json",
+      "archive_sha256": "dbc901b761ef5c188ddb684781a5d2af62b1c61966a7be645cfc9f214c7cf224",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "zh",
+      "skill": "ai-agent-testing",
+      "status": "PASS",
+      "run_id": "skill-up-ai-agent-testing-bd27df64ef5c4041aecb8f2278318a6f",
+      "source_package_sha256": "acacf1c33847b704ba8468ed13d41b3c183c1deb69cea2377596b2f6e3067b28",
+      "execution_package_sha256": "9505768ae9b2a869e540efe2f5ff934c33343251461bfdbafcabe55ae231c839",
+      "original_report_sha256": "53fce4b860af6307cbf3a0198295655baa617bc3f714f8a386fa3729929bf716",
+      "archive": "model-runs/r3/zh-ai-agent-testing.json",
+      "archive_sha256": "da329ba4f15d8763c18715424bfe5de53568023ac8820dafd36da8ce6a5d3386",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "zh",
+      "skill": "ai-feature-testing",
+      "status": "PASS",
+      "run_id": "skill-up-ai-feature-testing-cd36229de41546a5bc1180f1e4fe6847",
+      "source_package_sha256": "4bee561f4033ef03e94d69b4863301ea4b4253631e7aa0c5debaead11ca65d72",
+      "execution_package_sha256": "34587fa5808befab4753a2d919ab27225f6c1d0892ef54498937357770fd801c",
+      "original_report_sha256": "58c290ea9aadef002c30f2a7a68186f0cf3bd984add1805817e0a5c24c8fb536",
+      "archive": "model-runs/r3/zh-ai-feature-testing.json",
+      "archive_sha256": "cca524545ab879409acfc57ae7d19218b35f6f6e284eb101968cd3ceaa240613",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "zh",
+      "skill": "capacity-planning-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-capacity-planning-analysis-4cddaf767b8f4827b797c146400311d1",
+      "source_package_sha256": "5d8e15774e84c4f07056352852a5341e38aaa8829d62ea05340149fa4e120577",
+      "execution_package_sha256": "a9875a3477abe2abc128281cc79f0be3fa734821f10cc221310387e785a4f6e7",
+      "original_report_sha256": "a0d63e729c140bac37c3c8264e4c7b6469afb395dbf545cd85f7c6f086150810",
+      "archive": "model-runs/r3/zh-capacity-planning-analysis.json",
+      "archive_sha256": "4899d5e4c0c012b24fa69596748d48ddd3b3b7d38172703fd8bc8d3cca181d45",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "zh",
+      "skill": "change-impact-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-change-impact-analysis-a7725f618b0544cb9a443b07b88fbffe",
+      "source_package_sha256": "f8b22c1dff461b1ea175e53643d327b7cf423791ed5ae519a1fa2880c52e8bec",
+      "execution_package_sha256": "e2a77fd6557556db6f92748fc9fe01aa9e749fa9a1728b1fb0ba5f8574da5cc7",
+      "original_report_sha256": "e8246373ba234306d5818f97edd9cc0c28f9863091b3312326fdb4282eb054dd",
+      "archive": "model-runs/r3/zh-change-impact-analysis.json",
+      "archive_sha256": "6157840b9df23955c2f24053b7cf628338ec2a92cc77781d5e04a69ed20a7c55",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "zh",
+      "skill": "distributed-trace-analysis",
+      "status": "FAIL",
+      "run_id": "skill-up-distributed-trace-analysis-26be8962a01a409ca7089fd21b38e3e3",
+      "source_package_sha256": "17c53203d49fbf4273783bb10fa6abf6e10f102a1a3b39a1dc1df94490aa50ff",
+      "execution_package_sha256": "abe190dc2869297403ffea4fd1fc7bf896da507b1bb9a0cc743516ef2dcdfd19",
+      "original_report_sha256": "93b37c189fd24f62a14404ae627c6c153a1a4db77239b8cc869c4d5ec2c57602",
+      "archive": "model-runs/r3/zh-distributed-trace-analysis.json",
+      "archive_sha256": "e1e7aaded00a0c38456360202f5e1f33e1a889894fd303519c2a38db767129b8",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "zh",
+      "skill": "flaky-test-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-flaky-test-analysis-4a90888c2e09458ba27c98c4b90e8793",
+      "source_package_sha256": "03cf205dc9f2d5aabd6108b89f0b8d1006dd9482d8d24027726a0ac814cd39fc",
+      "execution_package_sha256": "8be332c27de2a8c9a3bbe4e669b147742b261a69dcd591842c5a9558cab3568f",
+      "original_report_sha256": "0c6c29ce8f64be32d9aeb424582cc39cdd11837e89be323f0c4460a34d6949e5",
+      "archive": "model-runs/r3/zh-flaky-test-analysis.json",
+      "archive_sha256": "74673d5b28f5312e07be0ea0ce88b8fca01ebf0c8c3db7ef184fa0263a693748",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "zh",
+      "skill": "llm-evaluation-design",
+      "status": "PASS",
+      "run_id": "skill-up-llm-evaluation-design-18e74eafb348423093a176077c19b4e0",
+      "source_package_sha256": "e74efef83bdd83524c2f9afbd2aa11929a69be20703538c744fb8d98f60f7ecd",
+      "execution_package_sha256": "97eeea70fca6f74c840260e6478cddaef006afd855d1c76066fae749c067e5c0",
+      "original_report_sha256": "cf80152a37f7a71353fdcc69613b68ac2a5c19b5f8388fdba1ef55bbe151269f",
+      "archive": "model-runs/r3/zh-llm-evaluation-design.json",
+      "archive_sha256": "e9e5629ac4bc3171379004c13eaaabfa83c4b7da10765bac59f936a23e723fa3",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "zh",
+      "skill": "llm-testing",
+      "status": "PASS",
+      "run_id": "skill-up-llm-testing-acee6d9a738b49e3af6ffebb7abc1a94",
+      "source_package_sha256": "b79b0bc70336c31f6a5937d6bdf37f11034da8d100c8b5bffbeb2d003cc43086",
+      "execution_package_sha256": "768878118186a76613fd72725b2882ad83c54dc49e32cc16eb15f5a94eeab69a",
+      "original_report_sha256": "8d617ebc6b0f5b1a2d0166700848065fd9b8a6fdb758e7de17caecef172eb417",
+      "archive": "model-runs/r3/zh-llm-testing.json",
+      "archive_sha256": "22204d77f6272c15624d7e219392146c684096557f29cf3f37ca351178cace04",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "zh",
+      "skill": "log-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-log-analysis-00f3f9fdb2ff440382537ff54f6fa0c5",
+      "source_package_sha256": "d329373a88607ca21e264b7d3579d3329f8452fc3506603d6d4cf268330debda",
+      "execution_package_sha256": "a461bb26790bc9340f75c728a53af69a63f8afa1620e1e4a6efad3d52f0634a8",
+      "original_report_sha256": "def8d3587052d4938d36a40a8c28ec2d08ba569644b3aa66fb1961ca441cdee8",
+      "archive": "model-runs/r3/zh-log-analysis.json",
+      "archive_sha256": "b75cbc1238c5a41fd72376bfd7242e677a4528e735555e33d8b8c37b6a3f50b7",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 4,
+      "language": "zh",
+      "skill": "metrics-anomaly-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-metrics-anomaly-analysis-6408f8864a7841b0a8f4f6d76fb79840",
+      "source_package_sha256": "f0d2696588775187f98d84872aeb6b608a02ca4ae513462e33d67f5f6a4d0158",
+      "execution_package_sha256": "228ae5f5dde44b31dfa27b616c908c0b4f6a26768a0fff4d637c33314dff66be",
+      "original_report_sha256": "fe0f2e561e871ae2f32cbd55d4ab56071d8acdf60229a19ca8b210940bc3b806",
+      "archive": "model-runs/r3/zh-metrics-anomaly-analysis.json",
+      "archive_sha256": "bc436a9ac66d72b37a7d6a20bc57045bbdf2c9282a47e00c9c7f5fa6155018ef",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-bottleneck-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-performance-bottleneck-analysis-9f5c1571e2f0413dacc72aa0356f328e",
+      "source_package_sha256": "617a353dd85e78d75634945146674d6ec458c28d307941956a63f5ae6ee5367f",
+      "execution_package_sha256": "73fcc6ec27fded8214dea9bdc35d5a417835fa7604da89463d550f5efa8d1977",
+      "original_report_sha256": "141debf86c7fe6dea918cd2c7b2b32fa761c125283f99bcb1777a4c45a9e895e",
+      "archive": "model-runs/r3/zh-performance-bottleneck-analysis.json",
+      "archive_sha256": "b0823413888b0f94272f775119907b64793c91424a8699dd61f0444d9bdbb961",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-regression-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-performance-regression-analysis-948d7e1d5e8c4f31a06106565c8cb209",
+      "source_package_sha256": "f7b8e9bb2c4d2e40449db409821719fc156095cb7862a5cea63e02a7010b1caa",
+      "execution_package_sha256": "c95c83fd96c67594244f7b2dc50ad1fd65036c9dfc6afa7b73c5df5221f30fc2",
+      "original_report_sha256": "f4c1a05f46f282df457ef90476e123f1b5bd8ac784afcd0da88c57b62abf5636",
+      "archive": "model-runs/r3/zh-performance-regression-analysis.json",
+      "archive_sha256": "eb8c62a94c2c321ad517881dfc7e0aaa49df938ba2cf5230b255a6ff8f9c961d",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-result-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-performance-result-analysis-be1326a2dec3463095d6a4cfd7d36f09",
+      "source_package_sha256": "b33532f9f74160c369473d100ea667a1bfded555d68b781fad042dd32ee67d58",
+      "execution_package_sha256": "b75c7d34f0005700a48822618bd98b129ebc2f836c8070fc9cbb00c8c38af8c0",
+      "original_report_sha256": "5d811401ac108bec3bcb2d5ce1a64e835a0f1ff00b265b1e00299b07a5d046f0",
+      "archive": "model-runs/r3/zh-performance-result-analysis.json",
+      "archive_sha256": "e70711e1105af1cc19bfab94cd0e52bf9b269367cfdb1ca0ff36906410db1500",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-workload-modeling",
+      "status": "FAIL",
+      "run_id": "skill-up-performance-workload-modeling-97acf830b11e4efc89ac6afd6c21d24f",
+      "source_package_sha256": "276ea622190aa5fa89adfd3e1fa85eae77a6cc5977580ec804decffc2b86573e",
+      "execution_package_sha256": "78c5e0b2a3d2362b33caad1a368109343e47674cb463ae2de2b009899c94fb66",
+      "original_report_sha256": "e87b20fbfe2a0f287e2901a2ea186660ac4b9139d18f87fea3a4b9f140799ce9",
+      "archive": "model-runs/r3/zh-performance-workload-modeling.json",
+      "archive_sha256": "2ef114545326e2ef979f9dbf6bce2f29cfbbabfb494364ec5ba8e0b171cdc4ed",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "FAIL"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "zh",
+      "skill": "pr-test-impact-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-pr-test-impact-analysis-056275f20559490185a0ce7bc3985eb1",
+      "source_package_sha256": "e01feeaca15bd9f6a05452741d81b03d308c9634ef41dc9947b832f8ea4b024b",
+      "execution_package_sha256": "b113a8d093eb3c21f1d2e7c794e165f63ab11e3876dd69a6827681378050f63d",
+      "original_report_sha256": "a453a96def22fa9a37b7f6c051a3f6af9f87190fc5a7f1772ce7e7343d206183",
+      "archive": "model-runs/r3/zh-pr-test-impact-analysis.json",
+      "archive_sha256": "74b7d66199e261f19baa1748d1bf2d9863819062ce4f1d5c5b850a1b0d1f0dd0",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 2,
+      "language": "zh",
+      "skill": "prompt-testing",
+      "status": "PASS",
+      "run_id": "skill-up-prompt-testing-374e19cdce494fbc9e9c1f478012eb05",
+      "source_package_sha256": "1bc50e121f3085ba2bc0f80af33da9f67ebb6048ab6b9101920ebf2b28fd2cc9",
+      "execution_package_sha256": "be68114fe5686e62121aa177df27870aaf4cdc6d6bce31965c07ba88f8fedba8",
+      "original_report_sha256": "0e7b5eef09a9d6be207fe679ac1b36323ab46a63c7aafeb315aa4e2d95f75f2c",
+      "archive": "model-runs/r3/zh-prompt-testing.json",
+      "archive_sha256": "95f08ddcb3b90a96c557863568d9988529a4718dad418eac1a0df4dd902e03e1",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "zh",
+      "skill": "quality-risk-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-quality-risk-analysis-0f4b6d1fd55d4f219bfe0625163db606",
+      "source_package_sha256": "8b1ea2526695e1a97357cbc0ce43aeb1b2a482603c265a1260735919b6858cad",
+      "execution_package_sha256": "39ad24612cddbedc4c2751b1f19c113f20ba33cf50341874ac19ac42da970f37",
+      "original_report_sha256": "d36122065d507e9e802fbc5d8e71788f8c473999d1f6b5efe38c6dc610676347",
+      "archive": "model-runs/r3/zh-quality-risk-analysis.json",
+      "archive_sha256": "6651091b70f5dba3639b81002bffb0fedb8db3d9549a9691ed86961c26283d8f",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 5,
+      "language": "zh",
+      "skill": "regression-scope-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-regression-scope-analysis-86fe0078527d461ab383034fd8a525cf",
+      "source_package_sha256": "97fea2fa2c31d1aa72be9ca2b6d6e499d258b16ebed6c2e98a90ca1e0df6e494",
+      "execution_package_sha256": "317c3b2fa6dfb919228cad4d9c97c753e7fba45be7154626cd65c724416a532f",
+      "original_report_sha256": "aabb53a7386bdcf64a4e26b50024fb1b88ea3118733a3beb88e6f60dc74a8417",
+      "archive": "model-runs/r3/zh-regression-scope-analysis.json",
+      "archive_sha256": "4f3e462ef59bd0497b3e0f4cc0dd69b3e9a2b5a0fdbf678d7d582ea8c952657d",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "zh",
+      "skill": "requirement-gap-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-requirement-gap-analysis-7f198999e5c14d51ad435ad57267faa2",
+      "source_package_sha256": "5b3ef4c483360a4c1f5ce1476d209b8ca26f7187f7a9224afa2c5850266c4697",
+      "execution_package_sha256": "08f3fb8094d68c1b23bfe4cd4f46816667c31b94bef95a842e4e8bb1b00138e9",
+      "original_report_sha256": "d8c9e74c6ce86f6598b7e0390d299f5d024124398c508e98f04ba81c4441d5ea",
+      "archive": "model-runs/r3/zh-requirement-gap-analysis.json",
+      "archive_sha256": "73bec1289e08e52d3a8daecc69e5b2eec7d07db6018a0210dcc2c9f86471e78d",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "zh",
+      "skill": "root-cause-analysis",
+      "status": "ERROR",
+      "run_id": "skill-up-root-cause-analysis-6644f1d499a345bf99f4e68a87ae7851",
+      "source_package_sha256": "9bcb30c7781537934654d7efdc5f2bf89d0c4cb8a3213c029774c8156dd2e9b4",
+      "execution_package_sha256": "3aabb4de9e50737a6b5d2dd66156035b0615e53bf41994995afa5d6acf666502",
+      "original_report_sha256": "25a30fe8f0eead73b554609f1c9cc73c1cecabca7175d0fdb6d10d24a4825f92",
+      "archive": "model-runs/r3/zh-root-cause-analysis.json",
+      "archive_sha256": "d1b9fceb25f2bef3aec913070e1dfba865c8e0170c95f181a5e8eaadddc0d7bc",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "ERROR"
+        }
+      ]
+    },
+    {
+      "phase": "r3",
+      "batch": 6,
+      "language": "zh",
+      "skill": "test-data-generation",
+      "status": "ERROR",
+      "run_id": "skill-up-test-data-generation-922ed554abbc41f39d27ce186407076d",
+      "source_package_sha256": "76f87310fbd9f7a03107d555ee86d2a1e70fcc08d71c0addcb02289d6accac3d",
+      "execution_package_sha256": "a743d266d7e4fe1b0d3b1163eff46a01b186b52a41d8ed745682d68ce6bb0cea",
+      "original_report_sha256": "7b6ef8b604e41a4bef38b1ea3941c68415c9c9316ab379f120b9495511ab4a90",
+      "archive": "model-runs/r3/zh-test-data-generation.json",
+      "archive_sha256": "fd8730fe3c143eefcb2241413bf2622993d381d0d0cb576054a5a5eb6e4c1d6c",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "ERROR"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "ERROR"
+        }
+      ]
+    },
+    {
+      "phase": "api-recheck",
+      "batch": 1,
+      "language": "en",
+      "skill": "api-contract-testing",
+      "status": "PASS",
+      "run_id": "skill-up-api-contract-testing-11fdd55d0e324665becf9bd674227745",
+      "source_package_sha256": "82725eda84fb47a3110d1625d796fa37dd6219583262f792476f39278b35dcf6",
+      "execution_package_sha256": "cc496d9d1639a1e6c0e4278c9b16762e01f87173ee62bcf7c10c5aa49891d9e6",
+      "original_report_sha256": "f18fd342b45ea7225d6f6dc1419d44a571fe3e0c39573093764f8542857e83a2",
+      "archive": "model-runs/api-recheck/en-api-contract-testing.json",
+      "archive_sha256": "db0988b476c87429d4587e9b7dde2c22c7afa790299774cbea968509d6e15199",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "api-recheck",
+      "batch": 1,
+      "language": "zh",
+      "skill": "api-contract-testing",
+      "status": "PASS",
+      "run_id": "skill-up-api-contract-testing-d1257fe2b1e74d2d8298995f096358c8",
+      "source_package_sha256": "bbd634e59bcfb1d167e7c4d57c68b254ad5d5cb25fc2453e3f96df2ef775a3c1",
+      "execution_package_sha256": "d7b445db9462349efedf1dcb46f1a31cbab6c8fe84a6ce321b34f3ac57faf8e3",
+      "original_report_sha256": "0a979caf6ce3e556109894ee39844da8ee7fa217e24e5e57676efa58c1e36694",
+      "archive": "model-runs/api-recheck/zh-api-contract-testing.json",
+      "archive_sha256": "5c117467aadc436e053c5fdd57eb9584e94187ca125c0aa10f27d392e6bb9227",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b2-final",
+      "batch": 2,
+      "language": "en",
+      "skill": "ai-feature-testing",
+      "status": "PASS",
+      "run_id": "skill-up-ai-feature-testing-7b69c8176c804d34b36096b41d6b6de2",
+      "source_package_sha256": "c6597f0f7d3ca19b07948bdcecb4012e73f744112480daf8164d478bb8282e1a",
+      "execution_package_sha256": "c937b49430ee027553e09e0b41974dd92194297ba0fd92e9bf5c37643a115aa5",
+      "original_report_sha256": "4de732ceb61e13ed4c12a4f1a392c8fc1dff551479854f2df2059406ef7a7ce1",
+      "archive": "model-runs/b2-final/en-ai-feature-testing.json",
+      "archive_sha256": "b954c83c0f689e5d494a6ac9e0fa52964f3ff89069116c36ae399a282ac687ed",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b2-final",
+      "batch": 2,
+      "language": "en",
+      "skill": "prompt-testing",
+      "status": "PASS",
+      "run_id": "skill-up-prompt-testing-8cd9211118814680b1f42636023b16d5",
+      "source_package_sha256": "8a4c9b32ef05a7e200c87bb52f8b215973926f3fe92645a57fa042f3ea9cc435",
+      "execution_package_sha256": "ce7e8ae7f1c374f23f651c54058400766a444429e3873c9b120dd27fe811302d",
+      "original_report_sha256": "328398b5f748245ff03df78da02940f4c8571acbc25bfa22f9d0a1ebacb21949",
+      "archive": "model-runs/b2-final/en-prompt-testing.json",
+      "archive_sha256": "7afacaa2c1e51c7261491489e4f23b69b2ed0363a51a362d73a2fc069a0ecba6",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b2-final",
+      "batch": 2,
+      "language": "zh",
+      "skill": "ai-feature-testing",
+      "status": "PASS",
+      "run_id": "skill-up-ai-feature-testing-ab6516f325a8403199443a458a06337a",
+      "source_package_sha256": "8a5b9282e56ae4325f8d276dfa23a7562b3727014e06630e64d902c5c9617a1b",
+      "execution_package_sha256": "81dda0f41ba37db140233fc5d179af8fcc4f7b743488ab3789ea7db4d80c40fc",
+      "original_report_sha256": "32b241570fabc8f019d8c22b51d73dc6f7524ddd9fe6015dc6631d584d5ac41e",
+      "archive": "model-runs/b2-final/zh-ai-feature-testing.json",
+      "archive_sha256": "91afcde756e7274a3bc613599c8efeec359ac6645e5588ef661b7142a84ca52b",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b3-final",
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-workload-modeling",
+      "status": "PASS",
+      "run_id": "skill-up-performance-workload-modeling-6114cb504801434f8d0efee8b5ee12b0",
+      "source_package_sha256": "6423d3ea2e78922871496282423e30573dd41a6365f06f49531be0fa24a9dc5c",
+      "execution_package_sha256": "73b0e6542090e78bef7df7f92a681ad6ee5ef0df90ccb4dbec52659effa1102a",
+      "original_report_sha256": "e38e7dd129f001922a4e3fc146884b192e4d288d6f04be31d609e9a27bd3d5d7",
+      "archive": "model-runs/b3-final/en-performance-workload-modeling.json",
+      "archive_sha256": "e27916eac0bac24743cb129593cda1fd7d056b66caef69aeb4b7dcaedfa04dbe",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b3-final",
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-workload-modeling",
+      "status": "PASS",
+      "run_id": "skill-up-performance-workload-modeling-8372ad6a829d42849776f438aabf8795",
+      "source_package_sha256": "2ec67967db6953784ae8a0e3f5d03a6aca2b8fd1b7c2f72dab4ef4abeb664ef3",
+      "execution_package_sha256": "c16955d4ae71aa0207d7192027ac14c7ad6f9a26820a70fdf4033f784ab1ee76",
+      "original_report_sha256": "5ad51f1c5b6ae6efef4dbb768b55f00fa8fba8605b1c9269194f15427e0d6279",
+      "archive": "model-runs/b3-final/zh-performance-workload-modeling.json",
+      "archive_sha256": "30149692e50b00908e257a4462d49182cfadcd984ca4f72d564e5ab3701bd360",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b4-final",
+      "batch": 4,
+      "language": "en",
+      "skill": "distributed-trace-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-distributed-trace-analysis-1942a42c6b95402b8ecc81a08ec82a58",
+      "source_package_sha256": "08259d9e5e3c60aa223521e6b64d60b127fd4706d962685172f3d9eccacf0bfe",
+      "execution_package_sha256": "42fa04c6c3249b96c139209aa41fe872458953544575392586803182f6f51a58",
+      "original_report_sha256": "e1b2074925e058a0d4a81e73952f6672df410079a5c7eee87be2dd7a348357bb",
+      "archive": "model-runs/b4-final/en-distributed-trace-analysis.json",
+      "archive_sha256": "7fa49a5ae22004a22f5a1ab09152434c8147bfea544409c025dfefcb11ae24a7",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b4-final",
+      "batch": 4,
+      "language": "en",
+      "skill": "flaky-test-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-flaky-test-analysis-0eee21c3613b4fb7a9217476ab722b61",
+      "source_package_sha256": "0363d7e999e1ca9d3208eee9ee34cfb776fe3c587545c0f6515620cb7e97b881",
+      "execution_package_sha256": "d96992d4f26d36c564586f7730d1813013cd2c83dc6f3e6095595341d53bad9a",
+      "original_report_sha256": "f84f2bbdc9a067f7848cc2ecf3a35af3f78735d265feee4b0f4d6c71859d1d54",
+      "archive": "model-runs/b4-final/en-flaky-test-analysis.json",
+      "archive_sha256": "26ad1697f0dbfb7659e0a20f095c42ea6a04f7c35b4b8390a7f49745e49a6dff",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b4-final",
+      "batch": 4,
+      "language": "zh",
+      "skill": "distributed-trace-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-distributed-trace-analysis-cdfc2caeb2a0496e91bd8218c8d741a1",
+      "source_package_sha256": "847a3ac0c774f1ad40d6fbad33a50c20049641d5f070b1e363d7f725617eaf86",
+      "execution_package_sha256": "7bb71a6784ab7a5b7894ede1a5f94d76f7aa7433c65b61923976f9de2a0ffdc8",
+      "original_report_sha256": "4885d365fd362ecb251536845be9dea9fb3f760dc16b5b68a8483c5d58c34dbb",
+      "archive": "model-runs/b4-final/zh-distributed-trace-analysis.json",
+      "archive_sha256": "f7ee6710968aad37ad0b3affe4dc5b34368407ec1923efe7364ec06b39d2c696",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "phase": "b4-final",
+      "batch": 4,
+      "language": "zh",
+      "skill": "flaky-test-analysis",
+      "status": "PASS",
+      "run_id": "skill-up-flaky-test-analysis-d5121734bd264733ad5fd04bc9c643b9",
+      "source_package_sha256": "697f9465b0115478ba13d6602bfeb0292d678a803a9f3de56b8f4f0cd780a0f9",
+      "execution_package_sha256": "37e57e1b01b1201c8c3c0703d4e481736ef22a65a5c3aa4f8e75392c622b5c15",
+      "original_report_sha256": "9f11827b8994fc373a67dfa4953bf3abeeb1247f2805c4ca4afd9abc608750d8",
+      "archive": "model-runs/b4-final/zh-flaky-test-analysis.json",
+      "archive_sha256": "bfad71217bbb4d6ec16a13b3d6ecd89adbe5ee470c61fc535bf63f0aeb1af528",
+      "cases": [
+        {
+          "case_id": "basic-success",
+          "status": "PASS"
+        },
+        {
+          "case_id": "basic-success-semantic",
+          "status": "PASS"
+        }
+      ]
+    }
+  ]
+}

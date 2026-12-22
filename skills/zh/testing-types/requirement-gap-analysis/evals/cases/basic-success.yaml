@@ -1,29 +1,14 @@
 id: basic-success
-title: "需求缺口分析：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"R1要求结算快但无延迟阈值；R2要求算税但缺法域与规则；R3规定购物篮最多10件且超过时拒绝。识别缺口，不能自拟阈值或税务政策。\",\n  \"facts\": {\n    \"R1\": {\n      \"goal\": \"fast checkout\",\n      \"threshold\": null\n    },\n    \"R2\": {\n      \"goal\": \"tax calculation\",\n      \"jurisdiction\": null,\n      \"rules\": null\n    },\n    \"R3\": {\n      \"max_items\": 10,\n      \"above_cap\": \"reject\"\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"decision_values\": [\n      \"GAP\",\n      \"TESTABLE\"\n    ],\n    \"calculation_keys\": [\n      \"R3_max_items\",\n      \"first_rejected_item_count\"\n    ],\n    \"source_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"gap_ids\": [\n      \"R1.latency-threshold\",\n      \"R2.tax-policy\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 requirement-gap-analysis Skill 分析以下场景：积分过期需求只写了每年清理，但未说明时区、通知、退款和账户冻结处理。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 requirement-gap-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

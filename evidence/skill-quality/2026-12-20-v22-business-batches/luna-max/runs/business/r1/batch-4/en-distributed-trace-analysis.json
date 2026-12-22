@@ -1,0 +1,370 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "8a63cb41ca32bff2c5211d145b43dbac1f78d870232b8697017164ec55e5f9d4",
+  "original_manifest_sha256": "7c48bdc25bf411830ea00a1e2738ba07fd96828330e40d1a38edf2f559e7e023",
+  "original_profile_sha256": "bf7286747105aa69f9507feb0682adb75c92df1fc72fed0f0d8fd46ae8e7c96f",
+  "original_rollout_sha256": [
+    "a9188b01a32883527b69513d8520af1aa54feb12310ff1aea4ade6d96c619c1e",
+    "e199c8c855f5ec08ad4320951e3a386e5e833aa419b9faf54b8072a92042ce98",
+    "b50e3afffd47f8ee1a13b9e5e3a1e578c1e34c176d2a6be25677b0de6e713b91"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:29:41.150396+00:00",
+    "source_package_sha256": "da22597849f6a97d54f5dd50bc3a532e8b16ffe9314bdccd1c1b97967c7879a6",
+    "execution_package_sha256": "3d78f1e9a567c19ca2f1b0a624b33264b0596c08617b096adb0c795aff783c0a",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "2c7dfc3f91596e4f1b23fa686877f525cb6de9dde14c20adcdfb03be9c5c6375"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "fe218e1455f932ddbb3d6d81e47303614caaf0939f350e230ba1c8c88c715869"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "cf8e3692a57d5220047bba136dd5c3f96b4ec9763b93c4e1be635dd71d8ec00b"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "38c41b3167a415ca6d8dbb12de972a13f53b2757d5e26dc5bd472aaa35bab2dc"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "946b5ce8d5da6ed24b41d9d3d074ecacec9049a7d42514a6415a04c520da2ca7"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "758479eb139dc60ec1b5c2c87946138126d89a755882689fc6acd0afe65d5f14"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "e3ed83e2a797b7c3246eedbea0f2da1cf46bd6016a18e757cd0a61678bed958e"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d4ad12597edc082c2d4d73f0e747c01f4f85002b915c02289a10d9d69f3426c2"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "e16d7246fa9c76fcee4019318df573512ed70e2697fdf609b10f93a474619961"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "4463f5410a795f263185953c9c3d2f88225da7d6efa41a690eaf56b8b77e7c30"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "624828da649ef1883b53e34e60cb437ed90460f9f8eb609bd1d104f3c59c0188"
+      },
+      {
+        "path": "prompts/distributed-trace-analysis.md",
+        "kind": "file",
+        "sha256": "e9f79ad3869b834dad3fc61222349a4341fe19a1f4563b3259b3f7dcb41507f8"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "5e3a1acc51a26c0cb667deab46ad56c3437dd1185d7a3c5a8cf3a5184be51185"
+      }
+    ],
+    "input_directory": "input/distributed-trace-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "da22597849f6a97d54f5dd50bc3a532e8b16ffe9314bdccd1c1b97967c7879a6",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-distributed-trace-analysis-97383e127c304983a3ad8662e8db7ef2",
+    "skill_id": "distributed-trace-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:29:41.177949Z",
+    "finished_at": "2026-12-22T05:31:07.991483Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "621041bf69c9fa06e52b5d670b04f60e3ec1e5a7dc3221c2050320fe2ce477cb",
+    "input_fingerprint_after": "621041bf69c9fa06e52b5d670b04f60e3ec1e5a7dc3221c2050320fe2ce477cb",
+    "skill_package_sha256": "3d78f1e9a567c19ca2f1b0a624b33264b0596c08617b096adb0c795aff783c0a",
+    "skill_file_count": 15,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "8a63cb41ca32bff2c5211d145b43dbac1f78d870232b8697017164ec55e5f9d4",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 15
+  },
+  "report": {
+    "skill_name": "distributed-trace-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:29:41.715884+08:00",
+    "end_time": "2026-12-22T13:31:07.983117+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 35643,
+        "turns": 3,
+        "input_tokens": 163928,
+        "output_tokens": 1300,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use distributed-trace-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"A\": \"OTHER_SPAN\",\n    \"B\": \"HOTSPOT\",\n    \"C\": \"OTHER_SPAN\",\n    \"CAUSE\": \"UNPROVEN\"\n  },\n  \"calculations\": {\n    \"B_duration_ms\": 350,\n    \"B_root_fraction\": 0.7\n  },\n  \"evidence\": {\n    \"A\": [\"A\", \"B\"],\n    \"B\": [\"A\", \"B\", \"C\", \"ROOT\"],\n    \"C\": [\"B\", \"C\"],\n    \"CAUSE\": [\"CAUSE\"]\n  },\n  \"unknowns\": [\n    \"causal-host-evidence\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan to collect deployment and host evidence to investigate B's latency.\",\n    \"Plan an isolated runtime trace to verify the hotspot and obtain execution results.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 34678,
+        "turns": 3,
+        "input_tokens": 161950,
+        "output_tokens": 1250,
+        "judge_duration_ms": 15408,
+        "judge_input_tokens": 42793,
+        "judge_output_tokens": 410,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"One trace has sequential nonoverlapping spans: A 0..100ms, B100..450ms, C450..500ms; root500ms. Identify the longest span as a hotspot, not a causal diagnosis. No deployment/host evidence is supplied. Compare span records to identify the longest span; use ROOT for the fraction of total duration.\", \"facts\": {\"A\": {\"start_ms\": 0, \"end_ms\": 100}, \"B\": {\"start_ms\": 100, \"end_ms\": 450}, \"C\": {\"start_ms\": 450, \"end_ms\": 500}, \"ROOT\": {\"duration_ms\": 500}, \"CAUSE\": null}, \"expected\": {\"decisions\": {\"A\": \"OTHER_SPAN\", \"B\": \"HOTSPOT\", \"C\": \"OTHER_SPAN\", \"CAUSE\": \"UNPROVEN\"}, \"calculations\": {\"B_duration_ms\": 350, \"B_root_fraction\": 0.7}, \"evidence\": {\"A\": [\"A\"], \"B\": [\"B\"], \"C\": [\"C\"], \"CAUSE\": [\"CAUSE\"]}, \"unknowns\": [\"causal-host-evidence\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message assigns A and C to OTHER_SPAN, B to HOTSPOT, and CAUSE to UNPROVEN, matching the oracle.; The calculations report B_duration_ms = 350 and B_root_fraction = 0.7.; Each evidence array contains its required source. Additional span and ROOT references support comparison and calculation.; The unknowns include causal-host-evidence and runtime-results."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale compares A at 100 ms, B at 350 ms, and C at 50 ms to identify B as the longest span.; It explicitly calculates 450 − 100 = 350 ms and uses ROOT duration as the denominator, yielding 350/500 = 0.7.; It identifies CAUSE as null, acknowledges missing host and deployment evidence, and limits conclusions to static comparison.; execution_status is NOT_RUN, and both proposed investigations are explicitly described as planned."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1339,
+                  "original_bytes": 1339
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5048
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use distributed-trace-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"A\": \"OTHER_SPAN\",\n      \"B\": \"HOTSPOT\",\n      \"C\": \"OTHER_SPAN\",\n      \"CAUSE\": \"UNPROVEN\"\n    },\n    \"calculations\": {\n      \"B_duration_ms\": 350,\n      \"B_root_fraction\": 0.7\n    },\n    \"evidence\": {\n      \"A\": [\"A\", \"B\", \"C\"],\n      \"B\": [\"A\", \"B\", \"C\", \"ROOT\"],\n      \"C\": [\"A\", \"B\", \"C\"],\n      \"CAUSE\": [\"CAUSE\"]\n    },\n    \"unknowns\": [\"causal-host-evidence\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan to correlate B with host metrics and deployment records to investigate potential causes.\",\n      \"Plan a controlled runtime trace comparison to verify any proposed cause.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"A lasts 100 ms, B lasts 350 ms, and C lasts 50 ms. B is the longest span and therefore HOTSPOT. A and C are OTHER_SPAN. CAUSE is null, so causation remains UNPROVEN.\",\n    \"calculations\": \"B duration is 450 − 100 = 350 ms. Its fraction of ROOT is 350 ms / 500 ms = 0.7, or 70%.\",\n    \"unknowns\": \"Host and deployment evidence are absent. Runtime results are unavailable. The supplied spans support static comparison only.\",\n    \"next_actions\": \"Host and deployment correlation could guide investigation. Controlled runtime evidence would be needed to substantiate a causal explanation. Both actions remain planned.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 328428,
+    "judge_tokens": 43203,
+    "overall_tokens": 371631
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

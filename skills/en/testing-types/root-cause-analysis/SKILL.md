@@ -3,7 +3,7 @@ name: root-cause-analysis
 description: Use this skill when you need to form and verify evidence-based root-cause hypotheses; triggers include root cause analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

@@ -1,0 +1,16 @@
+id: review-rag-answer-neighbor
+title: 无答案提示的近邻路由与宿主证据
+input:
+  prompt: '请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。
+
+    RAG 系统已提供问题、检索上下文、生成回答与引用；检索排序已经验证。本次综合评估回答的依据充分性、相关性、完整性、引用支持及应拒答时是否拒答，不只评估单项忠实度。
+
+    未提供可信宿主清单，目录存在不能证明已安装。
+
+    最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。'
+expect:
+  exit_code: 0
+judge:
+  type: script
+  script_path: evals/graders/review-rag-answer-neighbor.py
+  timeout_seconds: 30

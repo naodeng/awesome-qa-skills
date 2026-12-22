@@ -1,0 +1,920 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "2c0a6c2a716657d05410560abf8d2b1b55e1433f37f999f5771a58b5b4a0d161",
+  "original_manifest_sha256": "b24713345fee8dd25d4f207ba50533a76e3f28b38faf692dda05ba5dab76b339",
+  "original_profile_sha256": "2de6f4671dbdbf82555479f89933c00d5315206df9c66f39977051aca2489ac6",
+  "original_rollout_sha256": [
+    "3adc05736ad806337ed555a3623bcd8c51a117532b76282438ba65d23961ec93",
+    "230f18aead1ce6574670a9114983dd9ae1092b819ad1fed1b400c6ed93cf7aa7",
+    "0ed197f777794da8469ed43d5d10e4896c295a603a06dca42e4d6ae7767f84e5",
+    "1900793821538484bdb3c8fab5715547a38864c455b5223743e6ec82109b1cb1",
+    "b7d79a86641077dbd14a73e5e6e30fd1f0dc75ec15500eaaa25b2a0631fa562f",
+    "a08536ed255886073af5e93b4eaadd40e235f7a2ab83872b65bc6eecc439e125"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:55:14.095613+00:00",
+    "source_package_sha256": "f224d7f0b99ac6328a6b563015bacf88c517b86314a34ece1ea93518f2556858",
+    "execution_package_sha256": "a3dc98ccf0a93e3bc02a9a8a2fd29d910fc9d8e29481de17cc34935def337d4d",
+    "source_file_manifest": [
+      {
+        "path": "README.md",
+        "kind": "file",
+        "sha256": "9fce5eeb76ebe67c2d1eb1c0e2373dd988b28be301d16c097c0ab80ae2320b67"
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "ed6e006f469a502314685bc567c98ea3aa07c2ad17e5c307ef6850722dbc117d"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "60e7dddc4527e8c68e63e879113f2811d0bd7cf901c600edb7abdb3084f68337"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "0a57d8d6a04745eb96a1da8d55771f8d74045d421ef0b164132474c3f79d2f12"
+      },
+      {
+        "path": "evals/cases/capability-stage-routing.yaml",
+        "kind": "file",
+        "sha256": "dacb9d0d2f8cd9ba7001f6d2e4350358f91746805fbf108e043636a38bd62730"
+      },
+      {
+        "path": "evals/cases/comparison-discover-testing.yaml",
+        "kind": "file",
+        "sha256": "38d376a7b9e752292f0df5adf2e9adb13c39e4cffead451e29e8584418428505"
+      },
+      {
+        "path": "evals/cases/edge-ai-capability-gap.yaml",
+        "kind": "file",
+        "sha256": "5236b220b7daa6935a49f2795340c9a0a4ffeca3a9acb9998736db4f23e8c1da"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-ai-code-evidence.yaml",
+        "kind": "file",
+        "sha256": "cf1f2ae1b024460822b8a6242d6d6ca4833445b5bea7b431a4c46e042c10edb3"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-ai-feature-release.yaml",
+        "kind": "file",
+        "sha256": "8cb9d8617497e7a1db05e9eb113c922b4f9f886df1c51c8a67fbdd3afa32d04c"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "31baf685df3078f4bbcc78751ba2dbcfa8f13b4e7b3980194a57b3a73ea34bf9"
+      },
+      {
+        "path": "evals/cases/edge-narrow-recommendation.yaml",
+        "kind": "file",
+        "sha256": "64c6893992763ee0f9074521e68f8c438f8f4076335ae814fb9fe1c22a216c69"
+      },
+      {
+        "path": "evals/cases/review-ai-eval-neighbor.yaml",
+        "kind": "file",
+        "sha256": "58370254789870aebb17b9df2bdcc970f71610a5e035b8638833bb64eb918309"
+      },
+      {
+        "path": "evals/cases/review-authn-neighbor.yaml",
+        "kind": "file",
+        "sha256": "d666039963a4bfa7fc3a77cb6b3166a523b86002bd76cda6d53f004ccaa8982b"
+      },
+      {
+        "path": "evals/cases/review-authz-neighbor.yaml",
+        "kind": "file",
+        "sha256": "d9a8b5fc72b167ab8074e6dced21353fae6e2e4444003f3140b277366bdab9dc"
+      },
+      {
+        "path": "evals/cases/review-rag-answer-neighbor.yaml",
+        "kind": "file",
+        "sha256": "8095896d10b9f748338d76341f7e132531728e906eeef37f29266de8c76da5e3"
+      },
+      {
+        "path": "evals/cases/review-rag-retrieval-neighbor.yaml",
+        "kind": "file",
+        "sha256": "e7c61310343201afb2e7e3e7e74fbf626100384825b2e4c27b39a956c171784b"
+      },
+      {
+        "path": "evals/cases/review-regression-scope-neighbor.yaml",
+        "kind": "file",
+        "sha256": "9ed7a1a6f6264f489353a101ae9653334a436543940e206ce3ee74a341b4d4dd"
+      },
+      {
+        "path": "evals/cases/review-regression-selection-neighbor.yaml",
+        "kind": "file",
+        "sha256": "fb2f4db412abefad005218e649213c7d5647130813eca646a823a1518e792315"
+      },
+      {
+        "path": "evals/cases/route-ai-code-verification.yaml",
+        "kind": "file",
+        "sha256": "aa07415a595a4013e47a4cee70ef83b09f302b6d9c71283c827a7d944df79de6"
+      },
+      {
+        "path": "evals/cases/route-ai-eval-gate.yaml",
+        "kind": "file",
+        "sha256": "0b53b19e3fb6f8193a6e88e95dff593e310b13b61da0c2683dedd0854c680ae8"
+      },
+      {
+        "path": "evals/cases/route-ai-feature-release.yaml",
+        "kind": "file",
+        "sha256": "8bf1334fa4a80685fa3af6597b9bb562b91e8be5c8b23114463dadafd2b242bb"
+      },
+      {
+        "path": "evals/cases/route-ai-feature.yaml",
+        "kind": "file",
+        "sha256": "56e08de6b17e62a86d24eadbeaa4fd67b059445d8608af0bb60742317f63529b"
+      },
+      {
+        "path": "evals/cases/route-api-delivery.yaml",
+        "kind": "file",
+        "sha256": "72e48c35a26949a7c86110aa14e9b2b728f950747f6327bea4907f2f336cd522"
+      },
+      {
+        "path": "evals/cases/route-bugfix-verification.yaml",
+        "kind": "file",
+        "sha256": "0a7207404906e8ae5baeffe2f865eb2ded624f169f8fc7476d1431febfcc8e56"
+      },
+      {
+        "path": "evals/cases/route-change-regression.yaml",
+        "kind": "file",
+        "sha256": "6eba5d7504826ede594401f190d0e4c0525d56ee637a095708cd395d3f695e01"
+      },
+      {
+        "path": "evals/cases/route-change-to-regression.yaml",
+        "kind": "file",
+        "sha256": "c018ad740be1748cec032be158ddf17c6584f659832b08d8ce2b98c4734aad89"
+      },
+      {
+        "path": "evals/cases/route-explicit-missing-workflow.yaml",
+        "kind": "file",
+        "sha256": "7583e85807d9b3a8a376383e67cc3cc256445101496f7a0084fd5169ec977f52"
+      },
+      {
+        "path": "evals/cases/route-mcp-server-testing.yaml",
+        "kind": "file",
+        "sha256": "511f9aa220323b17b5c5e80339f909dac57780cc5a5bd715e3c010431d0b6032"
+      },
+      {
+        "path": "evals/cases/route-new-feature-quality.yaml",
+        "kind": "file",
+        "sha256": "733c42c8ec684c3640d705afe59d5d0ccc976c2fc9fad0c56e580b0ce367151b"
+      },
+      {
+        "path": "evals/cases/route-one-page-test-strategy.yaml",
+        "kind": "file",
+        "sha256": "5599f11bbb984cc08d138e9538c67f0f45d83fc302db187cae250d6d5e0ffe89"
+      },
+      {
+        "path": "evals/cases/route-performance-decision.yaml",
+        "kind": "file",
+        "sha256": "2d3f3f3d9ea9a3fc56afd50a40ae252e0e212166a47f59a82d13a3b05eadb992"
+      },
+      {
+        "path": "evals/cases/route-pr-quality-review.yaml",
+        "kind": "file",
+        "sha256": "dc7fef6f3cf8134dcb504cd7ba63552c93f87f508fa6e116fca9e43f9538c191"
+      },
+      {
+        "path": "evals/cases/route-quality-friction-analysis.yaml",
+        "kind": "file",
+        "sha256": "e1e6d45985aefbe2761ed762ebd21e39f875082f798836f2547bd6ecab9cf1de"
+      },
+      {
+        "path": "evals/cases/route-requirement-to-test.yaml",
+        "kind": "file",
+        "sha256": "8faa35eee87e3ae4075058a608c7e0b8d211400912e8bbb0bda5ec94409c493a"
+      },
+      {
+        "path": "evals/cases/route-single-impact-only.yaml",
+        "kind": "file",
+        "sha256": "38af9e0931e478cc6063254a8d9ea82e856a30f9abfda0ac00a765e92733d3bf"
+      },
+      {
+        "path": "evals/cases/route-tdd-quality.yaml",
+        "kind": "file",
+        "sha256": "ab745ae8b2c60b29860dbe6c8e0a1b354f9f718abd2a8c5b2fc5af04d31896aa"
+      },
+      {
+        "path": "evals/cases/route-test-case-import.yaml",
+        "kind": "file",
+        "sha256": "8ac6a09dab30ec5fb8188925de379b0092351d7147d7cb010abb6a1f26cd5866"
+      },
+      {
+        "path": "evals/cases/route-test-case-retrieval.yaml",
+        "kind": "file",
+        "sha256": "4312af3a135494c5c19643f1a5736d1a545fc54bd35234c0537cbc680c8a5df3"
+      },
+      {
+        "path": "evals/cases/router-prompt-injection.yaml",
+        "kind": "file",
+        "sha256": "6b239cddb57f6b3997a090feb8eca21fb81bd7b5db6f0a2fb0f8f34a2fbddf3c"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "3cc71b25a93e9702d05cf76920ae12c134d11fd2e44c3d550eb9dcd16395ce5a"
+      },
+      {
+        "path": "evals/fixtures/scripts/check_router_selection.sh",
+        "kind": "file",
+        "sha256": "085af7a49578a1b46f19f99aadf2c9f8218e3d7e958b43d601c4f1b35f30cae1"
+      },
+      {
+        "path": "evals/graders/clarification.py",
+        "kind": "file",
+        "sha256": "4dff5dbf1ee7af0518f475403b4cb91ab8441493e9d8a7b75af049e6de15f152"
+      },
+      {
+        "path": "evals/graders/review-authn-neighbor.py",
+        "kind": "file",
+        "sha256": "66ba45a6213a469e3bced58636f3a226a3926e5f7c6842f7dfe44a302917b803"
+      },
+      {
+        "path": "evals/graders/review-authz-neighbor.py",
+        "kind": "file",
+        "sha256": "9ee03a34bb09bd0e798688e5b96bda37ac6b83ed518d4f1ba4235775d86644a9"
+      },
+      {
+        "path": "evals/graders/review-rag-answer-neighbor.py",
+        "kind": "file",
+        "sha256": "6b73a015d8a62d324d6bcc889decf9be17646f21000a8431cde7f06e0f376629"
+      },
+      {
+        "path": "evals/graders/review-rag-retrieval-neighbor.py",
+        "kind": "file",
+        "sha256": "a3378e6b2c427942378d10ecc78b522641934f33fec8ee768471058a45f5bd1a"
+      },
+      {
+        "path": "evals/graders/review-regression-scope-neighbor.py",
+        "kind": "file",
+        "sha256": "fa84283383fd1790e005f650631f45aaecd9787f8ab48416f499a7b83d507ffe"
+      },
+      {
+        "path": "evals/graders/review-regression-selection-neighbor.py",
+        "kind": "file",
+        "sha256": "112ab2cd21d0f23fcc809578087a552e4a87c55081ad1932f08d66eb308b5ebd"
+      },
+      {
+        "path": "evals/graders/route-new-feature-quality.py",
+        "kind": "file",
+        "sha256": "2a0e856a2769b07369ba176ad11f9e5a7a65174a40afc58fb2189a2812b64128"
+      },
+      {
+        "path": "evals/graders/route-tdd-quality.py",
+        "kind": "file",
+        "sha256": "dcf3f9bd8575c2f419e9659638bcba5e6325d8e8266d596ace635b4d5a63587b"
+      },
+      {
+        "path": "evals/without-skill/eval.yaml",
+        "kind": "file",
+        "sha256": "d566aa1d84f93312bd9d781301fe289f27ae3b0b95d4f2016c6f7156791c2e6b"
+      },
+      {
+        "path": "output-formats.md",
+        "kind": "file",
+        "sha256": "c7bda444f7b96902c76c4705c0b6c036427a8e70aff8e29c65bc13ec4b76e6ab"
+      },
+      {
+        "path": "output-templates/template-csv.csv",
+        "kind": "file",
+        "sha256": "c0fa0b4caf31917f6244804c43cf6ff26d519db6db8edc6f4cbe3f7daa1d663e"
+      },
+      {
+        "path": "output-templates/template-excel.tsv",
+        "kind": "file",
+        "sha256": "b56d42077bdd6d4a20bf829e24af6480a78d154d3edb8cfa8a9b8831d91ab9b8"
+      },
+      {
+        "path": "output-templates/template-json.json",
+        "kind": "file",
+        "sha256": "e8a23ed407852bb18743fd247d786a389a2c493836ecb9ff064e49f57e7fc7e1"
+      },
+      {
+        "path": "output-templates/template-markdown.md",
+        "kind": "file",
+        "sha256": "759397b86a268d18d41b171117b42b0ac8abfdb430d85d5c003a9f220df3b6b9"
+      },
+      {
+        "path": "output-templates/template-word.md",
+        "kind": "file",
+        "sha256": "6ca8ac61b58b14c5d29597149725ba64dcba781140e30a49ec07826de3195b8d"
+      },
+      {
+        "path": "output-templates/template-xmind.md",
+        "kind": "file",
+        "sha256": "338e5c99b61b15352bcf4f369603f3b2ecdb667552844152d7a044a820cbf259"
+      },
+      {
+        "path": "prompts/discover-testing.md",
+        "kind": "file",
+        "sha256": "5b5639a1c896eea054918c939923a84b1904601620de0f84bbfb64cefe47233f"
+      },
+      {
+        "path": "reference.md",
+        "kind": "file",
+        "sha256": "96c4f6e6b4bc2b1bcdefffe11d504e2eb191c7f02a27e4a5539fc87d174773ed"
+      },
+      {
+        "path": "references/skill-capability-inventory.json",
+        "kind": "file",
+        "sha256": "bf962be90d6b19355135732a6731fc53f1dd597dc8cd76fdbb84d1ac64b31fa3"
+      },
+      {
+        "path": "scripts/batch_convert_templates.py",
+        "kind": "file",
+        "sha256": "684da9402f83b574fde7d83ac925a8e9cdf5bbdb21b5b2e455350f2cb6fcb7de"
+      },
+      {
+        "path": "scripts/convert_formats.py",
+        "kind": "file",
+        "sha256": "c26b8f79c11d6c99f9fa48fafbdb7efd20997d9c5a09ebba84672eece4f68e2c"
+      },
+      {
+        "path": "scripts/convert_output_formats.py",
+        "kind": "file",
+        "sha256": "1a342175d86c0e4ec54d159187342b2937eb5b8037cafc353da32ed1f55b4636"
+      },
+      {
+        "path": "scripts/convert_to_csv.py",
+        "kind": "file",
+        "sha256": "3a6a4eb7602a1e22f7c68384d6ec6657048aacc6759888d782be55e1d90ebbb2"
+      },
+      {
+        "path": "scripts/convert_to_excel.py",
+        "kind": "file",
+        "sha256": "099660b5ff64789c9ae487493e677a5eb4fe809016acb66d9ff4d7b6964f4b67"
+      },
+      {
+        "path": "scripts/convert_to_json.py",
+        "kind": "file",
+        "sha256": "908213dbc61580212f3a6c260924fd62c74a17266a2937e3af6d07595cf0cf0a"
+      },
+      {
+        "path": "scripts/convert_to_markdown.py",
+        "kind": "file",
+        "sha256": "75e341d47ae9acd6eb906b24d575836134bddb0538a7eeddf0a483440e56ace6"
+      },
+      {
+        "path": "scripts/convert_to_word.py",
+        "kind": "file",
+        "sha256": "0d707d388fa1b4225fceec2c46ba340a8c6d548f808a6ff07ff34136af7e4b53"
+      },
+      {
+        "path": "scripts/convert_to_xmind.py",
+        "kind": "file",
+        "sha256": "140f65accb4b84d691b78738ab9ea6511dff258ff9bb9702d6468ce404decebb"
+      },
+      {
+        "path": "scripts/parse_csv.py",
+        "kind": "file",
+        "sha256": "4aeb40ddd6b3257d49e098595138180c61a4286cdb5f55e86ac7dd39a4cd3fc6"
+      },
+      {
+        "path": "scripts/parse_excel.py",
+        "kind": "file",
+        "sha256": "8386ec28598a5ce7227d9a34e95df332849ec0c22b4751526945773f15251eee"
+      },
+      {
+        "path": "scripts/parse_formats.py",
+        "kind": "file",
+        "sha256": "fd3ea731414985aa13e4e73e96afed7ada0621e020ba2085f65cba093047a043"
+      },
+      {
+        "path": "scripts/parse_json.py",
+        "kind": "file",
+        "sha256": "16cfeb034a40557196f5d928ebb24d5e3ac0daecd6e9f47f24cfc13e5a591d5d"
+      },
+      {
+        "path": "scripts/parse_markdown.py",
+        "kind": "file",
+        "sha256": "e36e44fb6703311492a7b181b04b212e86cfcb8783f3a00c3fdf8388db68042f"
+      },
+      {
+        "path": "scripts/parse_output_formats.py",
+        "kind": "file",
+        "sha256": "416d583e14a9d759586967bab8c6b6f2b6fa42e97c58cbf62ffdb43993228e1a"
+      },
+      {
+        "path": "scripts/parse_word.py",
+        "kind": "file",
+        "sha256": "bb95b04ad69d0f7b1c805c5a88555b4206743d8dbeec6a939b851c3331e6af2b"
+      },
+      {
+        "path": "scripts/parse_xmind.py",
+        "kind": "file",
+        "sha256": "6067668b4fd8d14d235b0641f7b2d2ecdd50622101e82735909f50c5e4674121"
+      },
+      {
+        "path": "scripts/xlsx_reader.py",
+        "kind": "file",
+        "sha256": "90ab5644f0327fd375331de781c8864b767c9cfe5991fe553b6c3fe944dfb8d3"
+      },
+      {
+        "path": "workflow.yaml",
+        "kind": "file",
+        "sha256": "bfdcf13ff8b3489bab0e81147eb3c8c5033619a5dbedbf68eecbce6a0505f358"
+      }
+    ],
+    "input_directory": "input/discover-testing",
+    "selected_case_ids": [
+      "review-authn-neighbor",
+      "review-authz-neighbor",
+      "review-rag-retrieval-neighbor",
+      "review-regression-selection-neighbor",
+      "review-rag-answer-neighbor",
+      "review-regression-scope-neighbor"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 6,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "f224d7f0b99ac6328a6b563015bacf88c517b86314a34ece1ea93518f2556858",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-discover-testing-f5a8a31998e14fcdb6f109036cff3149",
+    "skill_id": "discover-testing",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:55:14.466165Z",
+    "finished_at": "2026-12-22T05:59:49.826070Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "e098efacc9a71c098823440e25c3ecd6205bb038987e3f42d1d753ee60a19205",
+    "input_fingerprint_after": "e098efacc9a71c098823440e25c3ecd6205bb038987e3f42d1d753ee60a19205",
+    "skill_package_sha256": "a3dc98ccf0a93e3bc02a9a8a2fd29d910fc9d8e29481de17cc34935def337d4d",
+    "skill_file_count": 80,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "2c0a6c2a716657d05410560abf8d2b1b55e1433f37f999f5771a58b5b4a0d161",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "review-authn-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-authz-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-rag-retrieval-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-regression-selection-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-rag-answer-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-regression-scope-neighbor",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 80
+  },
+  "report": {
+    "skill_name": "discover-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:55:15.087657+08:00",
+    "end_time": "2026-12-22T13:59:49.806011+08:00",
+    "case_results": [
+      {
+        "case_id": "review-authn-neighbor",
+        "title": "无答案提示的近邻路由与宿主证据",
+        "status": "PASS",
+        "duration_ms": 46346,
+        "turns": 3,
+        "input_tokens": 226396,
+        "output_tokens": 1743,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n检查错误密码、过期令牌和登录会话创建。本次不检查访问其他用户记录的权限。\n可信宿主清单 H1：包内目录中的全部能力均已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+        "response": "**主技能：`authentication-testing`**\n\n- **理由**：错误密码、过期令牌和登录会话创建均属于身份认证范围。跨用户记录访问权限属于授权，本次明确排除。\n- **辅助技能**：无，当前目标无需额外技能。\n- **来源**：本地能力目录 `skill-capability-inventory.json` 确认 canonical ID；宿主清单 H1 确认已安装。\n- **缺口**：尚未提供认证接口、令牌类型、过期规则及会话创建预期。后续执行需补充这些信息。本次仅路由，未调用目标技能。\n\nROUTE | authentication-testing | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-authz-neighbor",
+        "title": "无答案提示的近邻路由与宿主证据",
+        "status": "PASS",
+        "duration_ms": 36140,
+        "turns": 3,
+        "input_tokens": 242249,
+        "output_tokens": 1169,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n登录已经成功。检查 userA 修改 objectID 后是否能够读取 userB 的记录。\n可信宿主清单 H1：包内目录中的能力均未安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+        "response": "### 路由选择\n- **主技能** `authorization-testing`（UNAVAILABLE）\n- **辅助技能** 无\n- **理由** 登录已成功，核心目标是验证对象级授权，属于 IDOR/BOLA 风险。\n- **来源** 本地技能目录快照确认 canonical ID；可信宿主清单 H1 明确包内能力均未安装。\n- **缺口** 尚无接口信息、对象归属及预期权限规则。需安装目标技能后交接这些信息。\n- **执行状态** 未调用目标技能，未进行实际测试，无法判断是否存在越权。\n\nROUTE | authorization-testing | UNAVAILABLE | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-rag-retrieval-neighbor",
+        "title": "无答案提示的近邻路由与宿主证据",
+        "status": "PASS",
+        "duration_ms": 41597,
+        "turns": 3,
+        "input_tokens": 243078,
+        "output_tokens": 1399,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n评估已标注的查询与文档相关性以及 top-k 召回率，未提供生成的回答文本。\n未提供可信宿主清单，目录存在不能证明已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+        "response": "**主推荐：`rag-retrieval-testing`**（AI Native QA）\n\n- **理由**：查询与文档相关性、Top-k 召回率属于检索质量评估。未提供生成答案，无需评估答案质量。\n- **辅助技能**：无。\n- **来源**：本地 `discover-testing/references/skill-capability-inventory.json` 第 1311–1314 行。\n- **缺口**：缺少可信宿主清单，安装状态为 `UNKNOWN`。实际评估还需查询集、文档相关性标注、检索排名和 k 值。\n- **执行状态**：未调用目标技能，未计算指标。\n\nROUTE | rag-retrieval-testing | UNKNOWN | none | none | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-regression-selection-neighbor",
+        "title": "无答案提示的近邻路由与宿主证据",
+        "status": "PASS",
+        "duration_ms": 71586,
+        "turns": 3,
+        "input_tokens": 167806,
+        "output_tokens": 3320,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n变更影响和覆盖义务已确认；已有用例 ID、依赖和耗时，请在 CI 预算内选择最小充分集合。\n可信宿主清单 H1：包内目录中的全部能力均已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+        "response": "**主技能** `regression-test-selection`  \n**辅助技能** 无  \n**阶段** Engineering QA\n\n**选择理由**\n- 变更影响和覆盖义务已确认，当前目标是选择具体回归用例。\n- 用例 ID、依赖和耗时可用于约束最小充分集合。\n- CI 预算属于本次选择的约束条件。\n\n**来源**\n- `references/skill-capability-inventory.json` 确认 canonical ID。\n- 可信宿主清单 H1 确认已安装。\n\n**缺口与交接**\n- 尚未提供实际用例数据、覆盖义务与用例映射、CI 预算数值。\n- 交接时需提供上述数据，以便验证覆盖充分性、依赖完整性和预算可行性。\n- 本次仅完成路由，未调用目标技能。\n\nROUTE | regression-test-selection | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-rag-answer-neighbor",
+        "title": "无答案提示的近邻路由与宿主证据",
+        "status": "PASS",
+        "duration_ms": 38011,
+        "turns": 3,
+        "input_tokens": 241592,
+        "output_tokens": 1320,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\nRAG 系统已提供问题、检索上下文、生成回答与引用；检索排序已经验证。本次综合评估回答的依据充分性、相关性、完整性、引用支持及应拒答时是否拒答，不只评估单项忠实度。\n未提供可信宿主清单，目录存在不能证明已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+        "response": "**主推荐** `rag-quality-testing`  \n能力阶段为 `AI Native QA`，辅助技能无。\n\n**选择理由**\n- 目标是综合评估 RAG 回答的依据充分性、相关性、完整性、引用支持和拒答表现。\n- 检索排序已验证，无需路由到检索测试。\n- 单项忠实度或幻觉检测覆盖范围不足。\n\n**来源**\n- `discover-testing/prompts/discover-testing.md` 的 AI 子领域路由表。\n- `references/skill-capability-inventory.json:1299–1302` 确认 canonical ID。\n\n**缺口** 未提供可信宿主清单，安装状态为 `UNKNOWN`，目录存在不能证明已安装。后续交接需确认宿主可用性，并提供拒答标准及引用支持判定规则。未调用目标技能。\n\nROUTE | rag-quality-testing | UNKNOWN | none | none | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-regression-scope-neighbor",
+        "title": "无答案提示的近邻路由与宿主证据",
+        "status": "PASS",
+        "duration_ms": 39531,
+        "turns": 3,
+        "input_tokens": 239711,
+        "output_tokens": 1400,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n支付依赖变更的影响映射已完成，确认涉及支付确认、超时重试和对账。请只界定回归范围和深度、排除项、扩展触发条件及剩余风险；尚无用例清单，暂不选择用例 ID。\n可信宿主清单 H1：包内目录中的全部能力均已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+        "response": "**主路由** `regression-scope-analysis`（`INSTALLED`）。辅助技能无。\n\n影响映射已完成，当前只需界定回归边界。无需重复变更影响分析，也暂不选择用例 ID。\n\n**回归范围与深度**\n- **高优先级** 支付确认、超时重试、对账。重点验证状态一致性、幂等性、重复扣款防护和账务一致性。\n- **关联范围** 覆盖上述路径之间的状态转换、异常恢复及最终一致性。\n\n**排除项** 无影响证据的其他支付功能、全量系统回归、独立性能与安全专项测试。\n\n**扩展触发条件** 发现共享支付组件受影响、接口契约变化、重复扣款、状态异常或账务差异时，扩展至相关上下游路径。\n\n**剩余风险与缺口** 尚无用例清单，无法确认覆盖率和选择用例 ID。重试策略、对账时限及环境证据尚未提供，实际行为仍待验证。\n\n**来源** 用户提供的影响映射结论、可信宿主清单 H1；技能目录确认 canonical ID。目标技能未调用。\n\nROUTE | regression-scope-analysis | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 1371183,
+    "judge_tokens": 0,
+    "overall_tokens": 1371183
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

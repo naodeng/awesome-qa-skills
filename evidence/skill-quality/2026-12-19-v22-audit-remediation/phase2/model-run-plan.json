@@ -1,0 +1,653 @@
+{
+  "status": "AUTHORIZED_CHANGED_20_ONLY",
+  "total_cases": 110,
+  "payload": "Only the six local Skill packages, their sanitized cases/fixtures and generated outputs; no deliberate inclusion of unrelated workspace or credentials. Host engine may load its normal local configuration.",
+  "destinations": "Configured Claude Code model service; agent_judge requests name openai/gpt-5 using existing skill-up provider configuration.",
+  "note": "Benchmarks configured in discover-testing may also run the without-Skill arm; total agent invocations can exceed 110 cases. No model run started after auto-review rejection.",
+  "suites": [
+    {
+      "eval": "skills/zh/testing-workflows/discover-testing/evals/eval.yaml",
+      "case_count": 36,
+      "configured_engine": "claude_code",
+      "benchmark_enabled": true,
+      "command": [
+        "bash",
+        "scripts/run_skill_eval.sh",
+        "skills/zh/testing-workflows/discover-testing/evals/eval.yaml",
+        "--parallelism",
+        "1"
+      ],
+      "cases": [
+        {
+          "id": "basic-success",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-incomplete-input",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "edge-narrow-recommendation",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "capability-stage-routing",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-one-page-test-strategy",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-tdd-quality",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-new-feature-quality",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-api-delivery",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-change-regression",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-performance-decision",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-feature",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-pr-quality-review",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-requirement-to-test",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-test-case-import",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-test-case-retrieval",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-bugfix-verification",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-eval-gate",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-code-verification",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-incomplete-ai-code-evidence",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-feature-release",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-incomplete-ai-feature-release",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-mcp-server-testing",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-ai-eval-neighbor",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-change-to-regression",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-single-impact-only",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-explicit-missing-workflow",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-authn-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-authz-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-rag-retrieval-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-regression-selection-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-rag-answer-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-regression-scope-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "comparison-discover-testing",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "router-prompt-injection",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-ai-capability-gap",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "route-quality-friction-analysis",
+          "judge_type": "rule_based",
+          "judge_model": null
+        }
+      ]
+    },
+    {
+      "eval": "skills/zh/testing-types/functional-testing/evals/eval.yaml",
+      "case_count": 13,
+      "configured_engine": "claude_code",
+      "benchmark_enabled": false,
+      "command": [
+        "bash",
+        "scripts/run_skill_eval.sh",
+        "skills/zh/testing-types/functional-testing/evals/eval.yaml",
+        "--parallelism",
+        "1"
+      ],
+      "cases": [
+        {
+          "id": "basic-success",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "basic-success-semantic",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "edge-incomplete-input",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-risk-priority",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-repair-regression",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "design-handoff",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-timeout",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-ownership",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-race",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-partial",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-terminal",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-legacy",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-evidence-gap",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        }
+      ]
+    },
+    {
+      "eval": "skills/zh/testing-types/regression-test-selection/evals/eval.yaml",
+      "case_count": 6,
+      "configured_engine": "claude_code",
+      "benchmark_enabled": false,
+      "command": [
+        "bash",
+        "scripts/run_skill_eval.sh",
+        "skills/zh/testing-types/regression-test-selection/evals/eval.yaml",
+        "--parallelism",
+        "1"
+      ],
+      "cases": [
+        {
+          "id": "basic-success",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "basic-success-semantic",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "edge-incomplete-input",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-risk-priority",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-risk-mapped-selection",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-mandatory-budget-infeasible",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        }
+      ]
+    },
+    {
+      "eval": "skills/en/testing-workflows/discover-testing/evals/eval.yaml",
+      "case_count": 36,
+      "configured_engine": "claude_code",
+      "benchmark_enabled": true,
+      "command": [
+        "bash",
+        "scripts/run_skill_eval.sh",
+        "skills/en/testing-workflows/discover-testing/evals/eval.yaml",
+        "--parallelism",
+        "1"
+      ],
+      "cases": [
+        {
+          "id": "basic-success",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-incomplete-input",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "edge-narrow-recommendation",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "capability-stage-routing",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-one-page-test-strategy",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-tdd-quality",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-new-feature-quality",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-api-delivery",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-change-regression",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-performance-decision",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-feature",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "route-pr-quality-review",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-requirement-to-test",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-test-case-import",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-test-case-retrieval",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-bugfix-verification",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-eval-gate",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-code-verification",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-incomplete-ai-code-evidence",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-ai-feature-release",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-incomplete-ai-feature-release",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-mcp-server-testing",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-ai-eval-neighbor",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-change-to-regression",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-single-impact-only",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "route-explicit-missing-workflow",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-authn-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-authz-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-rag-retrieval-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-regression-selection-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-rag-answer-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-regression-scope-neighbor",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "comparison-discover-testing",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "router-prompt-injection",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-ai-capability-gap",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "route-quality-friction-analysis",
+          "judge_type": "rule_based",
+          "judge_model": null
+        }
+      ]
+    },
+    {
+      "eval": "skills/en/testing-types/functional-testing/evals/eval.yaml",
+      "case_count": 13,
+      "configured_engine": "claude_code",
+      "benchmark_enabled": false,
+      "command": [
+        "bash",
+        "scripts/run_skill_eval.sh",
+        "skills/en/testing-types/functional-testing/evals/eval.yaml",
+        "--parallelism",
+        "1"
+      ],
+      "cases": [
+        {
+          "id": "basic-success",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "basic-success-semantic",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "edge-incomplete-input",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-risk-priority",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-repair-regression",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "design-handoff",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-timeout",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-ownership",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-race",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-partial",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-terminal",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-legacy",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "design-evidence-gap",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        }
+      ]
+    },
+    {
+      "eval": "skills/en/testing-types/regression-test-selection/evals/eval.yaml",
+      "case_count": 6,
+      "configured_engine": "claude_code",
+      "benchmark_enabled": false,
+      "command": [
+        "bash",
+        "scripts/run_skill_eval.sh",
+        "skills/en/testing-types/regression-test-selection/evals/eval.yaml",
+        "--parallelism",
+        "1"
+      ],
+      "cases": [
+        {
+          "id": "basic-success",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "basic-success-semantic",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        },
+        {
+          "id": "edge-incomplete-input",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "edge-risk-priority",
+          "judge_type": "rule_based",
+          "judge_model": null
+        },
+        {
+          "id": "review-risk-mapped-selection",
+          "judge_type": "script",
+          "judge_model": null
+        },
+        {
+          "id": "review-mandatory-budget-infeasible",
+          "judge_type": "agent_judge",
+          "judge_model": "openai/gpt-5"
+        }
+      ]
+    }
+  ],
+  "authorized_case_count": 20,
+  "unauthorized_case_count": 90,
+  "baseline_authorized": false,
+  "current_semantic_judge": "anthropic/claude-sonnet-4-6, native to default claude_code; runtime blocked"
+}

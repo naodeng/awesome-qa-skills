@@ -1,0 +1,11 @@
+{
+  "language": "en",
+  "skill": "functional-testing",
+  "source_sha256": "1bef888ad2652e8e935e6fee44a89a34aa8b1fc2bbe3c0dd28d92b874c934c6c",
+  "execution_sha256": "31766d064cae2eccaaad28a1716fd1d4d60273e7850a676c1aa8f3ac9e5932ed",
+  "judge_model": "openai/gpt-6.1-sol",
+  "case_id": "basic-success-semantic",
+  "derivation": "Copy only; engine=codex, single authorized case, benchmark=false, matching OpenAI judge model; criteria and fixtures unchanged.",
+  "exit": 1,
+  "results": "results-en-functional-testing"
+}

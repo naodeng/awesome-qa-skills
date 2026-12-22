@@ -1,0 +1,16 @@
+id: review-regression-scope-neighbor
+title: 无答案提示的近邻路由与宿主证据
+input:
+  prompt: '请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。
+
+    支付依赖变更的影响映射已完成，确认涉及支付确认、超时重试和对账。请只界定回归范围和深度、排除项、扩展触发条件及剩余风险；尚无用例清单，暂不选择用例 ID。
+
+    可信宿主清单 H1：包内目录中的全部能力均已安装。
+
+    最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。'
+expect:
+  exit_code: 0
+judge:
+  type: script
+  script_path: evals/graders/review-regression-scope-neighbor.py
+  timeout_seconds: 30

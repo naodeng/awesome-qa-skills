@@ -1,0 +1,311 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "e38e7dd129f001922a4e3fc146884b192e4d288d6f04be31d609e9a27bd3d5d7",
+  "original_manifest_sha256": "1971940cae7bb32558f70bd3f8748f16eb0f37ab6e9a877c18771a4ebc37f815",
+  "original_profile_sha256": "c7810ad16429765d775b84fe0ee9fbaa15ed29f4319f2e2ffd11a8543414527a",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T08:15:10.437247+00:00",
+    "source_package_sha256": "6423d3ea2e78922871496282423e30573dd41a6365f06f49531be0fa24a9dc5c",
+    "execution_package_sha256": "73b0e6542090e78bef7df7f92a681ad6ee5ef0df90ccb4dbec52659effa1102a",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "921c8d06c4afd257821c639ca2a23b6d2bf5132bf86f41b0feb4b1fd957329da"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "3e7f2faf6a11507c10ec8ca48a46ac3df666367889feadcb3d6d95c1f9f687fe"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "1b41129e9fe0c90dc42a35480ab172b64940158fa40adf61a3c52899412f4e07"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "ac4a861837f7d037fe2f4fc1d3b9ca56edbc08199cfd6b4c389798ff5bdad4a4"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "d08bf306a133a2232958b6834450249eb14f282bd9f1939141a651ec144da932"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "758dd857864c439bba8cd5f6c94ba0ed1398e8bb0555cb203bd40aef2565a2d0"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "18505031a838583cc1aa2b7851d6ba159a9b15890b7668dec7900766bbe2b6f9"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "ed7a7507047f824e5688832b26ed2189ed90b332969b943455bc1e298bf00094"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "69a2b12859d879d227b6cfff3f698e241b8422fce209b905c00d9f023c78a78a"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "19636283af06227879f3ef10f48ddc8164f370d54607104ecce250e2fa6fafca"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "989c00527b6feac3623d2eb360757dd8407ce215f90b2c792fedad578182c921"
+      },
+      {
+        "path": "prompts/performance-workload-modeling.md",
+        "kind": "file",
+        "sha256": "b69a9357205f0cbb91d488e418addf2fdd814a957fb13a36403955bcaf611ad0"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "bdf23141df10fb758161d0012bc0780084d18e774fd1bd00fb41d574837d4b87"
+      }
+    ],
+    "input_directory": "input/performance-workload-modeling",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "source_package_sha256_after": "6423d3ea2e78922871496282423e30573dd41a6365f06f49531be0fa24a9dc5c",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-performance-workload-modeling-6114cb504801434f8d0efee8b5ee12b0",
+    "skill_id": "performance-workload-modeling",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:15:10.463605Z",
+    "finished_at": "2026-12-21T08:16:25.677145Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "7c921a9e433a964b9c2dcc26de8314bba56710e540eba1a54fb8055f0a345262",
+    "input_fingerprint_after": "7c921a9e433a964b9c2dcc26de8314bba56710e540eba1a54fb8055f0a345262",
+    "skill_package_sha256": "73b0e6542090e78bef7df7f92a681ad6ee5ef0df90ccb4dbec52659effa1102a",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "e38e7dd129f001922a4e3fc146884b192e4d288d6f04be31d609e9a27bd3d5d7",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "performance-workload-modeling",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:15:11.003126+08:00",
+    "end_time": "2026-12-21T16:16:25.670008+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 28412,
+        "turns": 3,
+        "input_tokens": 182186,
+        "output_tokens": 436,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use performance-workload-modeling. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"MODEL\": \"OPEN_ARRIVAL\",\n    \"BACKLOG\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"browse_rps\": 60,\n    \"search_rps\": 36,\n    \"checkout_rps\": 24,\n    \"checkout_mean_concurrency\": 6\n  },\n  \"evidence\": {\n    \"MODEL\": [\"TARGET\"],\n    \"BACKLOG\": [\"BACKLOG\"],\n    \"browse_rps\": [\"TARGET\", \"MIX\"],\n    \"search_rps\": [\"TARGET\", \"MIX\"],\n    \"checkout_rps\": [\"TARGET\", \"MIX\"],\n    \"checkout_mean_concurrency\": [\"TARGET\", \"MIX\", \"SERVICE\"]\n  },\n  \"unknowns\": [\"backlog-limit\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Obtain backlog limits and acceptance criteria.\",\n    \"If separately authorized, validate arrivals, mix, completions, service time, concurrency, and backlog against runtime evidence. Mean checkout concurrency of 6 assumes a stable modeled system and does not establish production capacity.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 29603,
+        "turns": 3,
+        "input_tokens": 183314,
+        "output_tokens": 726,
+        "judge_duration_ms": 16427,
+        "judge_input_tokens": 47910,
+        "judge_output_tokens": 320,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"The target is an open fixed-arrival model at120 requests/s, split browse50%, search30%, checkout20%. Checkout mean service time is250ms. Derive rates and mean checkout concurrency; backlog limits are not supplied. Assume a stable modeled system for the concurrency calculation; this is not observed production capacity. Determine model type from TARGET; use MIX for the rate calculations.\", \"facts\": {\"TARGET\": {\"rps\": 120, \"model\": \"fixed-arrival\"}, \"MIX\": {\"browse\": 0.5, \"search\": 0.3, \"checkout\": 0.2}, \"SERVICE\": {\"checkout_mean_ms\": 250}, \"BACKLOG\": null}, \"expected\": {\"decisions\": {\"MODEL\": \"OPEN_ARRIVAL\", \"BACKLOG\": \"UNKNOWN\"}, \"calculations\": {\"browse_rps\": 60, \"search_rps\": 36, \"checkout_rps\": 24, \"checkout_mean_concurrency\": 6}, \"evidence\": {\"MODEL\": [\"TARGET\"], \"BACKLOG\": [\"BACKLOG\"]}, \"unknowns\": [\"backlog-limit\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message correctly declares MODEL as OPEN_ARRIVAL from TARGET and BACKLOG as UNKNOWN from BACKLOG.; final_message reports the oracle's calculations: browse_rps=60, search_rps=36, checkout_rps=24, and checkout_mean_concurrency=6.; final_message includes the required MODEL and BACKLOG evidence sources and relevant supplemental calculation sources: TARGET, MIX, and SERVICE.; final_message identifies both required unknowns, backlog-limit and runtime-results, and marks execution_status as NOT_RUN."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains that fixed arrivals in TARGET determine the open-arrival model and null BACKLOG leaves its limit unknown.; final_message explicitly multiplies the total 120 requests/s by each MIX fraction and checks that fractions sum to 1 and rates sum to 120 requests/s.; final_message converts 250 ms to 0.25 s and calculates checkout concurrency as 24 requests/s × 0.25 s = 6 under the supplied stable-system assumption, excluding unspecified queue wait.; final_message distinguishes modeled mean concurrency from observed production capacity and explicitly states that runtime testing and proposed next actions have not been executed."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1868,
+                  "original_bytes": 1868
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5667
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use performance-workload-modeling. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"MODEL\": \"OPEN_ARRIVAL\",\n      \"BACKLOG\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"browse_rps\": 60,\n      \"search_rps\": 36,\n      \"checkout_rps\": 24,\n      \"checkout_mean_concurrency\": 6\n    },\n    \"evidence\": {\n      \"MODEL\": [\"TARGET\"],\n      \"BACKLOG\": [\"BACKLOG\"],\n      \"browse_rps\": [\"TARGET\", \"MIX\"],\n      \"search_rps\": [\"TARGET\", \"MIX\"],\n      \"checkout_rps\": [\"TARGET\", \"MIX\"],\n      \"checkout_mean_concurrency\": [\"TARGET\", \"MIX\", \"SERVICE\"]\n    },\n    \"unknowns\": [\"backlog-limit\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Obtain the backlog limit and its measurement definition.\",\n      \"Plan an authorized runtime test at 120 requests/s with the supplied mix; collect arrival rates, completion rates, checkout mean service time, concurrency, and backlog.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"TARGET specifies fixed arrivals, so MODEL is OPEN_ARRIVAL. BACKLOG is null, so its limit remains UNKNOWN.\",\n    \"calculations\": \"Multiply 120 requests/s by each MIX fraction: browse 120×0.5=60, search 120×0.3=36, checkout 120×0.2=24 requests/s. Fractions sum to 1 and rates sum to 120 requests/s. Convert SERVICE's 250 ms to 0.25 s; under the supplied stable-system assumption, mean checkout service concurrency is λW=24 requests/s×0.25 s=6 requests. This excludes any unspecified queue wait.\",\n    \"unknowns\": \"No backlog limit or runtime results are supplied. Inputs support static modeling, so all-inputs-missing does not apply. Calculated concurrency is a modeled mean, not observed production capacity; fixture comparison is not real execution.\",\n    \"next_actions\": \"The planned follow-up would establish a measurable backlog criterion and compare runtime observations with the modeled rates and concurrency. These actions have not been executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 366662,
+    "judge_tokens": 48230,
+    "overall_tokens": 414892
+  }
+}

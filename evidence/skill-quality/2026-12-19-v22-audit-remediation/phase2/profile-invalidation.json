@@ -1,0 +1,18 @@
+[
+  {
+    "language": "zh",
+    "previous_package_sha256": "ffa162f94411e0ace668bec70ea514f8b2c5a0e0a83b4d35a3e8ffc7c36216b7",
+    "current_package_sha256": "fa1a9b2c32d85399a38920710a2bc3a1e220d03ca81f12ce220203024c7b3817",
+    "previous_profile": "evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/functional-testing-zh-previous-profile.json",
+    "previous_profile_sha256": "5c679f012d448d7d7945a1e6404410d59bc87e219b4b5ec98bc78ee0988d75bf",
+    "decision": "Invalidate active quality claims for changed package; preserve prior L1/E1 record and original review artifacts. Current domains UNASSESSED until a fresh scoped review."
+  },
+  {
+    "language": "en",
+    "previous_package_sha256": "3f3b4448be8ae1cdbb516049e2af500afb2b4978ce9d653c89e077df619420c5",
+    "current_package_sha256": "1d529f763581d8357337f8912084f82eced995c9878b50ef5a24cfbf8dea6ffb",
+    "previous_profile": "evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/functional-testing-en-previous-profile.json",
+    "previous_profile_sha256": "53174dcb6ba3edd3ca89b68450dea8cbdd246e2424f89029c38f9316fd791555",
+    "decision": "Invalidate active quality claims for changed package; preserve prior L1/E1 record and original review artifacts. Current domains UNASSESSED until a fresh scoped review."
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "skill_name": "regression-test-selection",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-19T21:18:10.509058+08:00",
+  "end_time": "2026-12-19T21:18:17.299291+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success",
+      "title": "可复算业务关系与缺证边界",
+      "status": "ERROR",
+      "duration_ms": 6754,
+      "turns": 3,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "error": "agent execution failed: codex run failed (exit 1): warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.\nReading additional input from stdin...\n2026-12-19T13:18:10.647701Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:10.647720Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:10.719815Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n2026-12-19T13:18:10.742768Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:10.743257Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:11.458386Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:11.458401Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:11.469575Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:12.396486Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n2026-12-19T13:18:13.172996Z  WARN codex_core::session::startup_prewarm: startup websocket prewarm setup failed: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 20th, 2026 12:07 AM.\n",
+      "grading": null,
+      "configuration": "with_skill",
+      "prompt": "请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。\n只返回 JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。",
+      "response": "<multi_agent_mode>Any earlier instruction enabling proactive multi-agent delegation no longer applies. Do not spawn sub-agents unless the user or applicable AGENTS.md/skill instructions explicitly ask for sub-agents, delegation, or parallel agent work.</multi_agent_mode>",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 0,
+  "judge_tokens": 0,
+  "overall_tokens": 0
+}

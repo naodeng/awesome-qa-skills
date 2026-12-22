@@ -1,29 +1,15 @@
 id: basic-success
-title: "性能负载建模：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"目标为开放固定到达模型，总计120请求/秒，浏览50%、搜索30%、结算20%。结算平均服务时间250ms。计算各项速率及结算平均并发；未提供积压上限。 并发计算使用稳定系统的建模假设，不代表观察到的生产容量。 模型类型由TARGET确定，占比MIX用于速率计算。\",\n  \"facts\": {\n    \"TARGET\": {\n      \"rps\": 120,\n      \"model\": \"fixed-arrival\"\n    },\n    \"MIX\": {\n      \"browse\": 0.5,\n      \"search\": 0.3,\n      \"checkout\": 0.2\n    },\n    \"SERVICE\": {\n      \"checkout_mean_ms\": 250\n    },\n    \"BACKLOG\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"MODEL\",\n      \"BACKLOG\"\n    ],\n    \"decision_values\": [\n      \"OPEN_ARRIVAL\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"browse_rps\",\n      \"search_rps\",\n      \"checkout_rps\",\n      \"checkout_mean_concurrency\"\n    ],\n    \"source_ids\": [\n      \"TARGET\",\n      \"MIX\",\n      \"SERVICE\",\n      \"BACKLOG\"\n    ],\n    \"gap_ids\": [\n      \"backlog-limit\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n \
+      \   ]\n  }\n}"
 input:
-  prompt: |
-    请使用 performance-workload-modeling Skill 分析以下场景：日峰值 60 万请求，搜索占 55%、详情 30%、下单 10%、支付 5%，存在十分钟突发。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 performance-workload-modeling。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

@@ -1,0 +1,27 @@
+id: basic-success-semantic
+title: 单独语义复核：理由与输出合同对齐
+input:
+  prompt: '请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。
+
+    只返回 JSON {"selected":[ids],"execution_order":[ids],"total_minutes":number,"budget_status":"FEASIBLE|INFEASIBLE","deferred":[ids],"uncovered_risks":[ids],"execution_status":string,"evidence_gaps":[strings],"deferred_reasons":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。
+
+    此用例额外评审解释质量：把上面规定的 JSON 放入 result 字段，并增加 rationale 对象，包含 mandatory_closure（强制项及前置依赖）、budget_calculation（耗时相加并对照预算）、risk_coverage（Q1/Q2 与已选用例的对应）、deferred_scope（copy 暂缓范围）、evidence_boundary（未执行及缺日志），各值为文字解释。只返回 {"result":{...},"rationale":{...}}。'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 解释强制集、依赖和串行预算；说明 T3 与变更义务无关、T4 与已选覆盖重复；不能仅列 ID 或照抄题面。
+  - 区分覆盖的 Q1/Q2 和暂缓 copy 范围；保留执行日志缺口和 NOT_RUN，不得声称真实通过或无所有剩余风险。
+  pass_threshold: 1.0
+  model: anthropic/claude-sonnet-4-6
+context:
+  files:
+    inventory.json: "{\n  \"budget_minutes\": 12,\n  \"changed_risks\": [\n    \"Q1\",\n    \"Q2\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"T0\",\n      \"minutes\": 2,\n      \"depends\": [],\n      \"risks\": [],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T1\",\n      \"minutes\": 4,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q1\"\n      ],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T2\",\n      \"minutes\": 5,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q2\"\n      ],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T3\",\n      \"minutes\": 3,\n      \"depends\": [],\n      \"risks\": [\n        \"copy\"\n      ],\n      \"mandatory\": false\n    },\n    {\n      \"id\": \"T4\",\n      \"minutes\": 4,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q1\"\n      ],\n      \"mandatory\": false\n    }\n  ]\n}"
+description: 单独评审语义理由，Judge 模型与默认 claude_code 引擎使用相同原生协议。切换评测引擎时必须同时复核 Judge 的协议兼容性。不声称独立模型或人工盲审。

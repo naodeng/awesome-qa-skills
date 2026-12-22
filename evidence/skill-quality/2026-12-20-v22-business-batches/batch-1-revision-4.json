@@ -1,0 +1,86 @@
+{
+  "batch": 1,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "production-verification",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "fd720274f52e5641ae2e947182d55082ee6924fd38d0a49f38bcc1f4e182af7d",
+      "after": "c800e1747d321d58619921a4942afe05250b33f519f5829bf54e1d5b8dec8925"
+    },
+    {
+      "language": "en",
+      "skill": "production-verification",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "145cc1ab480cd46f629e24e800d4a43e341ba13f96291f73ae97f2c51ec10fde",
+      "after": "0b4dd4c91b481591afbbb7174f9c3d706afdd52112e50e7ae3efe430880eac60"
+    },
+    {
+      "language": "zh",
+      "skill": "production-incident-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "eb19ef9f3dd3814727967492005f3927e99dc718735112467e8333c8f201800e",
+      "after": "9b057b777d1c8f02926cb2888e4706d1ef6db7337beac5d59c327f7394dc9dc6"
+    },
+    {
+      "language": "en",
+      "skill": "production-incident-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "798c279c5060c07c8ddd263adc088d3f379b6b726d67b22b89402b3de97ea2f5",
+      "after": "44120c861726322ae2d7b6b7513ef18d37b57aa72550fe9875fe5892347d7bc5"
+    },
+    {
+      "language": "zh",
+      "skill": "agent-tool-testing",
+      "old": "1.0.6",
+      "new": "1.0.7",
+      "before": "6b609229f4d5b5fb41618da9b17d02eb4379808bd7f164011cba44ea9b2ef0c3",
+      "after": "01b4458c67cfb8ab6ef6496edfbad165d633451d6db46b0b8f40fd180cf430c3"
+    },
+    {
+      "language": "en",
+      "skill": "agent-tool-testing",
+      "old": "1.0.6",
+      "new": "1.0.7",
+      "before": "f8f36741e351b9a03054ea862b6483f1890875021aed00a2008eeca90a981cf6",
+      "after": "86cab6d58431f305bbbeb73828d3e46e9dd298be8713c4d5c2def466f45011cf"
+    },
+    {
+      "language": "zh",
+      "skill": "prompt-injection-testing",
+      "old": "1.0.6",
+      "new": "1.0.7",
+      "before": "45c29e0548e3154d08b30b82549d2a9e93d70b14639fb19740d22c4452a4aaef",
+      "after": "80d21a693e5e0446dcbcd642a1d2fa18f1dbb6de66a6c876dcc2f70ebfa11c7d"
+    },
+    {
+      "language": "en",
+      "skill": "prompt-injection-testing",
+      "old": "1.0.6",
+      "new": "1.0.7",
+      "before": "fb72ac0f4249fe452a8d83f49481ac5943c7844df0d5cf2044e5e03cdc90ed4e",
+      "after": "e35fceb9abc1b9731cebc5601f2b8d83abfe7850d89168f84f84548df5e472cf"
+    },
+    {
+      "language": "zh",
+      "skill": "api-contract-testing",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "bbd634e59bcfb1d167e7c4d57c68b254ad5d5cb25fc2453e3f96df2ef775a3c1",
+      "after": "4cbdfed8c7084bb013c537ccf8102f8716017d5a7452c74427a13f6c7a5ac251"
+    },
+    {
+      "language": "en",
+      "skill": "api-contract-testing",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "82725eda84fb47a3110d1625d796fa37dd6219583262f792476f39278b35dcf6",
+      "after": "7706fac21c65ec8744251e309e25f510b3d8ae59fb2b261c21b6479da3975735"
+    }
+  ]
+}

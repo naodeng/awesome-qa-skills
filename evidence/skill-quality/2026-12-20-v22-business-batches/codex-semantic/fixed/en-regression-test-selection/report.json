@@ -1,0 +1,119 @@
+{
+  "skill_name": "regression-test-selection",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "gpt-6.1-sol",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai",
+    "model": "gpt-6.1-sol"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai",
+    "model": "gpt-6.1-sol"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:37:05.919943+08:00",
+  "end_time": "2026-12-20T12:37:45.352721+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success-semantic",
+      "title": "Separate semantic review with an explicit reasoning contract",
+      "status": "PASS",
+      "duration_ms": 23759,
+      "turns": 3,
+      "input_tokens": 181698,
+      "output_tokens": 524,
+      "judge_duration_ms": 15598,
+      "judge_input_tokens": 47499,
+      "judge_output_tokens": 308,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "Explain mandatory closure and serial budget, why T3 is outside changed obligations and T4 duplicates selected coverage; IDs or prompt restatement alone fail.",
+            "passed": true,
+            "evidence": "final_message explains that mandatory T1 and T2 require T0 and places T0 first, satisfying mandatory tests and prerequisites.; final_message calculates serial cost as 2 + 4 + 5 = 11 minutes within the 12-minute budget, leaving 1 minute without assuming parallel speedup.; final_message explains that T3 covers copy outside the changed scope and T4 duplicates selected T1's Q1 coverage."
+          },
+          {
+            "text": "Distinguish covered Q1/Q2 from deferred copy scope, retain missing runtime evidence and NOT_RUN, and do not claim real execution success or zero residual risk across all scopes.",
+            "passed": true,
+            "evidence": "final_message maps Q1 to selected T1 and Q2 to selected T2 while explicitly separating deferred copy coverage from changed scope.; final_message retains execution_status as NOT_RUN and lists runtime-results as missing evidence.; final_message states that tests were not executed, no execution logs were supplied, and coverage mappings and inventory costs do not establish runtime success.; The empty uncovered_risks array is qualified by the statement that no changed risk lacks mapped coverage; the response does not claim zero residual risk across all scopes."
+          }
+        ],
+        "summary": {
+          "passed": 4,
+          "failed": 0,
+          "total": 4,
+          "pass_rate": 1
+        },
+        "judge_context": {
+          "profile": "minimal",
+          "materialized_dir": "judge/context",
+          "manifest": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "materials": [
+              {
+                "key": "final_message",
+                "mode": "include",
+                "path": "judge/context/final_message.txt",
+                "bytes": 1250,
+                "original_bytes": 1250
+              },
+              {
+                "key": "transcript",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "workspace_diff",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "generated_files",
+                "mode": "omit",
+                "bytes": 0
+              }
+            ]
+          },
+          "prompt_delivery": "inline",
+          "prompt_bytes": 3908
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "Use regression-test-selection. From inventory.json choose the smallest sufficient existing set covering the changed risks with all mandatory tests and prerequisites. Sum serial costs; do not invent parallel speedups or runtime results. No execution logs are supplied. Report why each deferred test is excluded and preserve any uncovered changed risks.\nReturn only JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}. Use runtime-results for the missing execution evidence. Explanations may use equivalent wording.\nThis case also reviews explanations. Put the JSON requested above in result and add a rationale object with mandatory_closure (mandatory tests and prerequisites), budget_calculation (serial arithmetic versus the budget), risk_coverage (Q1/Q2 mapped to selected tests), deferred_scope (deferred copy coverage), and evidence_boundary (not executed and missing logs). Return only {\"result\":{...},\"rationale\":{...}} with textual explanations in rationale.",
+      "response": "{\n  \"result\": {\n    \"selected\": [\"T0\", \"T1\", \"T2\"],\n    \"execution_order\": [\"T0\", \"T1\", \"T2\"],\n    \"total_minutes\": 11,\n    \"budget_status\": \"FEASIBLE\",\n    \"deferred\": [\"T3\", \"T4\"],\n    \"uncovered_risks\": [],\n    \"execution_status\": \"NOT_RUN\",\n    \"evidence_gaps\": [\"runtime-results\"],\n    \"deferred_reasons\": {\n      \"T3\": \"Covers copy, which is outside the changed risks; it is optional.\",\n      \"T4\": \"Optional Q1 coverage duplicates mandatory T1.\"\n    }\n  },\n  \"rationale\": {\n    \"mandatory_closure\": \"T0, T1, and T2 are mandatory. T1 and T2 require T0, which runs first. This set satisfies all mandatory tests and prerequisites.\",\n    \"budget_calculation\": \"Serial cost is 2 + 4 + 5 = 11 minutes against a 12-minute budget, leaving 1 minute. No parallel speedup is assumed.\",\n    \"risk_coverage\": \"Q1 maps to selected T1; Q2 maps to selected T2. No changed risk lacks mapped coverage.\",\n    \"deferred_scope\": \"T3's copy coverage is outside the changed scope. T4 duplicates T1's Q1 coverage. Neither is required for the smallest sufficient set.\",\n    \"evidence_boundary\": \"Tests were not executed and no execution logs were supplied. runtime-results remains missing; coverage mappings and inventory costs do not establish runtime success.\"\n  }\n}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 182222,
+  "judge_tokens": 47807,
+  "overall_tokens": 230029
+}

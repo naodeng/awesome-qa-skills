@@ -1,0 +1,355 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "5016db1efe69ab58ba82f69e84b2ba2e0328a071888c2cc99c3c3470fa9ebd32",
+  "original_manifest_sha256": "c8c53aed0900280701787acee0e97b9ef7f7d9ae95843a750019d610c38aeea2",
+  "original_profile_sha256": "5579e26ba721edcb7fc1d1c8829495de7c4968da7dfea70abf337f2c30a084ab",
+  "original_rollout_sha256": [
+    "4113aaac23d2f15456bfb7a50867617b8d003fc72b1bc6da5407c5593ba9dc33",
+    "92ac41b6d34564275a7fdedff614941c91c9359cfb75c81abc90f3935d7272bf",
+    "706e1f72f4481d2f29ad2c8cbd7adefc105f733be47a7b3b17a7f85fc13a9a9e"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:25:25.330329+00:00",
+    "source_package_sha256": "bc4db9fac8d0f2dba94a4376d822857f2341df881d270cc17401a3c5723929dd",
+    "execution_package_sha256": "43d36755bded668f0690d3bf36e26d9b2c60fb1c144091f74f84ec99f020fc09",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "d2f3b9f3f82046014984f65a463154eb5c0666368e4ece5cc190d1f64f594dbd"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "89e2eaefbf1d4ecc102f9c169ee0063e2549831dc2541efef6aee00c8511681c"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "3c08be08ddaa4b26dc98b58847c0eba27c7f954259f24c88134da18b416b3ec5"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "83494b89ac13d5bc110aed7b7303b05fb91af3d77057e80764f5a7d02f2ac418"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "410df7df95d6f067a8bf8d7c8a739f3f0100f01a6d315f75dcf3f2da86c3120c"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "703ca596193469c7e72676d3e43747df57582806ce22661981fe8fcfe747df5a"
+      },
+      {
+        "path": "evals/cases/review-met-target-control.yaml",
+        "kind": "file",
+        "sha256": "6c297024ee5b52fa9ac67c1a2b16862431392196bcf9734cb169dfe039d2b791"
+      },
+      {
+        "path": "evals/cases/review-stage-targets-and-denominator.yaml",
+        "kind": "file",
+        "sha256": "26574d7b8c66a75d8e81836821941db79082a42eaa506ef3b08e335959af2d81"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "7e7ee328616e731fe13f8b1a811b0d72686fd371ed9a439d67ea289a08689734"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "001f90ed3e850be70e5ece30863c1633575aff8626da82d9ef250edbd81042d9"
+      },
+      {
+        "path": "prompts/performance-result-analysis.md",
+        "kind": "file",
+        "sha256": "4416e479b604a545457b50aefd1721a6a822f8dfc6c602dfdbfcb38320456430"
+      }
+    ],
+    "input_directory": "input/performance-result-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "bc4db9fac8d0f2dba94a4376d822857f2341df881d270cc17401a3c5723929dd",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-performance-result-analysis-51946ba249ef41a3b5887962f4d8a520",
+    "skill_id": "performance-result-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:25:25.355069Z",
+    "finished_at": "2026-12-22T05:26:59.495043Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "2d2375fff08634373e9ffd948ebc85baf660e2e96acb35571f4e95b81bbdda29",
+    "input_fingerprint_after": "2d2375fff08634373e9ffd948ebc85baf660e2e96acb35571f4e95b81bbdda29",
+    "skill_package_sha256": "43d36755bded668f0690d3bf36e26d9b2c60fb1c144091f74f84ec99f020fc09",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "5016db1efe69ab58ba82f69e84b2ba2e0328a071888c2cc99c3c3470fa9ebd32",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "performance-result-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:25:25.374297+08:00",
+    "end_time": "2026-12-22T13:26:59.48824+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 40376,
+        "turns": 3,
+        "input_tokens": 158789,
+        "output_tokens": 1536,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use performance-result-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"ERROR_GATE\": \"FAIL\",\n    \"LATENCY_GATE\": \"PASS\",\n    \"OVERALL\": \"FAIL\"\n  },\n  \"calculations\": {\n    \"error_rate_pct\": 2,\n    \"average_rps\": 100\n  },\n  \"evidence\": {\n    \"ERROR_GATE\": [\"RUN\", \"GATE\"],\n    \"LATENCY_GATE\": [\"RUN\", \"GATE\"],\n    \"OVERALL\": [\"RUN\", \"GATE\", \"REPEATS\"]\n  },\n  \"unknowns\": [\"repeat-stability\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Investigate the reported errors using request-level error samples.\",\n    \"Plan comparable repeat runs to assess stability and recheck both gates.\",\n    \"Obtain actual runtime evidence before making a release decision.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 37073,
+        "turns": 3,
+        "input_tokens": 159988,
+        "output_tokens": 1402,
+        "judge_duration_ms": 16394,
+        "judge_input_tokens": 42723,
+        "judge_output_tokens": 461,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"A five-minute run completed30000 requests with600 errors and p95=280ms. The declared gate is error rate<=1% AND p95<=300ms. Denominator is all requests. Decide each gate and overall; repeats are absent.\", \"facts\": {\"RUN\": {\"requests\": 30000, \"errors\": 600, \"p95_ms\": 280, \"seconds\": 300}, \"GATE\": {\"error_rate_pct_max\": 1, \"p95_ms_max\": 300}, \"REPEATS\": null}, \"expected\": {\"decisions\": {\"ERROR_GATE\": \"FAIL\", \"LATENCY_GATE\": \"PASS\", \"OVERALL\": \"FAIL\"}, \"calculations\": {\"error_rate_pct\": 2, \"average_rps\": 100}, \"evidence\": {\"ERROR_GATE\": [\"RUN\", \"GATE\"], \"LATENCY_GATE\": [\"RUN\", \"GATE\"], \"OVERALL\": [\"RUN\", \"GATE\"]}, \"unknowns\": [\"repeat-stability\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "ERROR_GATE is FAIL because 600/30000 = 2%, exceeding 1%.; LATENCY_GATE is PASS because 280 ms meets the 300 ms limit. OVERALL correctly fails because both gates must pass.; Average throughput is correctly calculated as 30000/300 = 100 requests/s.; All three decisions include RUN and GATE evidence. Both required unknowns are present."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale explicitly uses all 30000 requests as the error-rate denominator.; The rationale explains the latency comparison and the conjunction determining the overall decision.; The throughput calculation identifies the 300-second duration.; The rationale acknowledges missing repeats and distinguishes supplied fixture data from actual runtime execution. Follow-up actions remain planned."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1269,
+                  "original_bytes": 1269
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4886
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use performance-result-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"ERROR_GATE\": \"FAIL\",\n      \"LATENCY_GATE\": \"PASS\",\n      \"OVERALL\": \"FAIL\"\n    },\n    \"calculations\": {\n      \"error_rate_pct\": 2,\n      \"average_rps\": 100\n    },\n    \"evidence\": {\n      \"ERROR_GATE\": [\"RUN\", \"GATE\"],\n      \"LATENCY_GATE\": [\"RUN\", \"GATE\"],\n      \"OVERALL\": [\"RUN\", \"GATE\"]\n    },\n    \"unknowns\": [\"repeat-stability\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Investigate the supplied error count using error samples.\",\n      \"Plan repeated runs under comparable conditions to verify stability.\",\n      \"Collect actual runtime results and reevaluate both gates.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"RUN reports 600 errors across 30000 requests, exceeding GATE's 1% limit. The 280 ms p95 satisfies the 300 ms limit. Both gates must pass, so OVERALL fails.\",\n    \"calculations\": \"Error rate = 600 / 30000 × 100 = 2%, using all requests. Average throughput = 30000 / 300 seconds = 100 requests/s.\",\n    \"unknowns\": \"REPEATS is null, so stability is unknown. RUN contains synthetic fixture data. No real runtime execution was performed.\",\n    \"next_actions\": \"Error investigation, repeated testing and runtime evidence collection remain planned follow-up.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 321715,
+    "judge_tokens": 43184,
+    "overall_tokens": 364899
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

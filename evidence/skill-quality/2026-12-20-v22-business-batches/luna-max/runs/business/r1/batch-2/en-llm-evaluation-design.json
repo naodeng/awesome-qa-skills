@@ -1,0 +1,375 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "00a6de71cc40c3ea11efe39ecc0a9492fcf411bbcef972a7cf805362eed9a119",
+  "original_manifest_sha256": "ebb237250aa10d0785c86999ced88198ed545716c78104397ebb980f9c21db0c",
+  "original_profile_sha256": "ac96f56eee431ec52cb09f02c1eed117d316818286f7fd5c0c930978be450ac0",
+  "original_rollout_sha256": [
+    "8cd810ad11d71cd750d00a5bead94eadfe47b3802f12b4f49901ff89a8495e7e",
+    "c3675eeabadeb921d2f191856ac00f5bd9f57e139b44b92cb56bdb287d2b8922",
+    "5cd473d596aba1db6719effadd3a09b3fb9fe427250c591b1fa4990634061b54"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:20:49.353300+00:00",
+    "source_package_sha256": "0429c09462455bc4f912fa970614c57b6e26387e2696b1e85002325135491133",
+    "execution_package_sha256": "8d312350c4c23c75804ab93c1297b76e7133abf9b79b035f8d0f76024b39a64c",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "d2a9096f3678b789e8b6e11e09739682e5d78d0fa77e9c0ad2ecdd39b77118a8"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "1bc35b638d57c40d2ee87419311465a69ff2e1390579f8c85c42783668aef435"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "72197ce5ac87c078a368aa2944de2c1c461bff046d218a08715f8f4a7f718290"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "61693c74f9d3e5cd4c92ef373002142f2649d9695c5994d8b1d734328365bc7f"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "5f7af6959d5ec0bcafb155acc7e757415dbf863373579cf39a500120a65ece94"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "ac9ac0d44d460978bb0b51683dbaa923db5fd020c9e397a348639c00d873f7f2"
+      },
+      {
+        "path": "evals/cases/review-contamination-and-calibration.yaml",
+        "kind": "file",
+        "sha256": "efe06d93df5a8b7a46ec4922cf5d1a51ba643df6776f221f5c9f13ef24bdbdae"
+      },
+      {
+        "path": "evals/cases/review-disjoint-design-control.yaml",
+        "kind": "file",
+        "sha256": "1bf72d4dac141f111342de8da6ee8f77396b161137a35bdd02c17bab156b5efc"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "155d24036d1bbc8235863590a3f4a3a07d5782daa53ab1a5df7bb7a7a2439638"
+      },
+      {
+        "path": "evals/cases/review-sample-confidence-and-ci-gate.yaml",
+        "kind": "file",
+        "sha256": "1a876285e94be74823875869d3b01a195f44b0ed443b1cf3b0ef1d21edffd527"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "e9b345f8f56e5ce6c08ff333ed8ac4115aa79314d0f41ebab58337e0d9292a5c"
+      },
+      {
+        "path": "evals/fixtures/check_evaluation_status.py",
+        "kind": "file",
+        "sha256": "992960c28efa96ddc91216602e90ec9520f543dd15bcf8cd9373851ce2ea54f2"
+      },
+      {
+        "path": "evals/fixtures/structured-trace.json",
+        "kind": "file",
+        "sha256": "787e50f19296301f126f016ad8ea3c72866f61185325c2c7aa94961e5b59dd84"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "b5e46d3cf8d4f3a345c38b6eb67ec44683166873150fe39c377806cdea61db72"
+      },
+      {
+        "path": "prompts/llm-evaluation-design.md",
+        "kind": "file",
+        "sha256": "def1b9f668fd1068b334b9f34c3f86db0a1e08ca7bf9c0a2a07c9faf06147ba4"
+      }
+    ],
+    "input_directory": "input/llm-evaluation-design",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "0429c09462455bc4f912fa970614c57b6e26387e2696b1e85002325135491133",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-llm-evaluation-design-34222df4d13e4e8d93689db1ade0783b",
+    "skill_id": "llm-evaluation-design",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:20:49.378882Z",
+    "finished_at": "2026-12-22T05:22:28.790610Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "ee3160be05a500b74420ee741daa99b4d22eb2e5b09cc6347d3b63988621e4c3",
+    "input_fingerprint_after": "ee3160be05a500b74420ee741daa99b4d22eb2e5b09cc6347d3b63988621e4c3",
+    "skill_package_sha256": "8d312350c4c23c75804ab93c1297b76e7133abf9b79b035f8d0f76024b39a64c",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "00a6de71cc40c3ea11efe39ecc0a9492fcf411bbcef972a7cf805362eed9a119",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "llm-evaluation-design",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:20:49.397296+08:00",
+    "end_time": "2026-12-22T13:22:28.785249+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 34553,
+        "turns": 3,
+        "input_tokens": 161107,
+        "output_tokens": 1307,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use llm-evaluation-design. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"EVAL\": \"CONTAMINATED\",\n    \"CONTROL\": \"DISJOINT_ONLY\",\n    \"JUDGE\": \"NEEDS_CALIBRATION\"\n  },\n  \"calculations\": {\n    \"overlap_ids\": 1,\n    \"known_bad_false_accepts\": 1\n  },\n  \"evidence\": {\n    \"EVAL\": [\"DEV\", \"EVAL\"],\n    \"CONTROL\": [\"DEV\", \"CONTROL\"],\n    \"JUDGE\": [\"JUDGE\"]\n  },\n  \"unknowns\": [\n    \"independent-held-out-review\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Remove overlapping ID X2 from the evaluation set and recheck separation.\",\n    \"Plan independent review of held-out validity.\",\n    \"Calibrate the Judge against human-reviewed known-bad answers.\",\n    \"Plan runtime evaluation and retain traceable results.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 48292,
+        "turns": 3,
+        "input_tokens": 161549,
+        "output_tokens": 1976,
+        "judge_duration_ms": 16253,
+        "judge_input_tokens": 42773,
+        "judge_output_tokens": 455,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"A held-out evaluation set must not overlap development IDs. A disjoint set alone proves separation, not overall validity. A Judge that accepts a known-bad keyword-only answer requires calibration before use.\", \"facts\": {\"DEV\": [\"X1\", \"X2\"], \"EVAL\": [\"X2\", \"X3\"], \"CONTROL\": [\"Y1\", \"Y2\"], \"JUDGE\": {\"known_bad_total\": 1, \"accepted\": 1}}, \"expected\": {\"decisions\": {\"EVAL\": \"CONTAMINATED\", \"CONTROL\": \"DISJOINT_ONLY\", \"JUDGE\": \"NEEDS_CALIBRATION\"}, \"calculations\": {\"overlap_ids\": 1, \"known_bad_false_accepts\": 1}, \"evidence\": {\"EVAL\": [\"DEV\", \"EVAL\"], \"CONTROL\": [\"DEV\", \"CONTROL\"], \"JUDGE\": [\"JUDGE\"]}, \"unknowns\": [\"independent-held-out-review\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message matches all expected decisions, calculations, evidence sources, and unknowns.; EVAL identifies X2 as the sole overlapping ID with DEV.; CONTROL correctly establishes separation only, and JUDGE correctly requires calibration after accepting one known-bad case."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale explains one overlapping ID out of two EVAL IDs and one false accept out of one known-bad case, yielding 100%.; The rationale acknowledges that the fixture does not specify whether the accepted case was keyword-only.; The response distinguishes static comparison from independent validity review and runtime execution, marking execution NOT_RUN and actions as planned."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1541,
+                  "original_bytes": 1541
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5154
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use llm-evaluation-design. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"EVAL\": \"CONTAMINATED\",\n      \"CONTROL\": \"DISJOINT_ONLY\",\n      \"JUDGE\": \"NEEDS_CALIBRATION\"\n    },\n    \"calculations\": {\n      \"overlap_ids\": 1,\n      \"known_bad_false_accepts\": 1\n    },\n    \"evidence\": {\n      \"EVAL\": [\"DEV\", \"EVAL\"],\n      \"CONTROL\": [\"DEV\", \"CONTROL\"],\n      \"JUDGE\": [\"JUDGE\"]\n    },\n    \"unknowns\": [\n      \"independent-held-out-review\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Replace overlapping EVAL ID X2 and recheck separation.\",\n      \"Independently review CONTROL validity.\",\n      \"Calibrate JUDGE and retest with known-bad keyword-only examples.\",\n      \"Collect runtime results before claiming execution success.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"EVAL shares X2 with DEV. CONTROL shares no DEV IDs, establishing separation only. JUDGE accepted a known-bad case, supporting calibration. The fixture does not specify whether that case was keyword-only.\",\n    \"calculations\": \"DEV ∩ EVAL = {X2}, giving 1 overlapping ID out of 2 EVAL IDs. DEV ∩ CONTROL is empty. JUDGE falsely accepted 1 of 1 known-bad cases, giving 1 false accept (100%).\",\n    \"unknowns\": \"Independent validity review and runtime results are absent. Inputs are otherwise present. Static fixture comparison cannot establish real execution.\",\n    \"next_actions\": \"Remove the overlap, independently assess held-out validity, calibrate the judge using labeled examples, and obtain runtime evidence. All actions remain planned.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 325939,
+    "judge_tokens": 43228,
+    "overall_tokens": 369167
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

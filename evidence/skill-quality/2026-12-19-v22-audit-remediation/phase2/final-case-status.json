@@ -1,0 +1,164 @@
+{
+  "authorized_case_ids": 20,
+  "pass": 16,
+  "blocked": 4,
+  "scope": "Selected changed cases only; no full-suite, natural-trigger or release claim",
+  "cases": [
+    {
+      "language": "zh",
+      "skill": "discover-testing",
+      "case_id": "review-authn-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-de40c4a2bf72411da4b5e11aea1ec9bb",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "zh",
+      "skill": "discover-testing",
+      "case_id": "review-authz-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-de40c4a2bf72411da4b5e11aea1ec9bb",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "zh",
+      "skill": "discover-testing",
+      "case_id": "review-rag-retrieval-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-de40c4a2bf72411da4b5e11aea1ec9bb",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "zh",
+      "skill": "discover-testing",
+      "case_id": "review-regression-selection-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-de40c4a2bf72411da4b5e11aea1ec9bb",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "zh",
+      "skill": "discover-testing",
+      "case_id": "review-regression-scope-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-de40c4a2bf72411da4b5e11aea1ec9bb",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "zh",
+      "skill": "discover-testing",
+      "case_id": "review-rag-answer-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-aa48b52fa61c47388a7e2dc2de8e60f0",
+      "scope": "Revised comprehensive RAG-answer prompt; original ambiguous-case FAIL preserved."
+    },
+    {
+      "language": "zh",
+      "skill": "functional-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "run_id": "skill-up-functional-testing-7b782519e7574c038cb576885cbbf71d",
+      "scope": "Model run plus offline replay against current grader; reason-length relaxation is not a new model execution."
+    },
+    {
+      "language": "zh",
+      "skill": "functional-testing",
+      "case_id": "basic-success-semantic",
+      "status": "BLOCKED",
+      "reason": "Native Claude runtime failed; same dependency prevents remaining semantic runs. No semantic PASS or calibration claim."
+    },
+    {
+      "language": "zh",
+      "skill": "regression-test-selection",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "run_id": "skill-up-regression-test-selection-1e64ecd94add401584ce22a3ee8afe24",
+      "scope": "Model run plus offline replay against current grader; reason-length relaxation is not a new model execution."
+    },
+    {
+      "language": "zh",
+      "skill": "regression-test-selection",
+      "case_id": "basic-success-semantic",
+      "status": "BLOCKED",
+      "reason": "Native Claude runtime failed; same dependency prevents remaining semantic runs. No semantic PASS or calibration claim."
+    },
+    {
+      "language": "en",
+      "skill": "discover-testing",
+      "case_id": "review-authn-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-e4a6431f7c474db3b35d5de28103dc0b",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "en",
+      "skill": "discover-testing",
+      "case_id": "review-authz-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-e4a6431f7c474db3b35d5de28103dc0b",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "en",
+      "skill": "discover-testing",
+      "case_id": "review-rag-retrieval-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-e4a6431f7c474db3b35d5de28103dc0b",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "en",
+      "skill": "discover-testing",
+      "case_id": "review-regression-selection-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-e4a6431f7c474db3b35d5de28103dc0b",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "en",
+      "skill": "discover-testing",
+      "case_id": "review-regression-scope-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-e4a6431f7c474db3b35d5de28103dc0b",
+      "scope": "Original five routing cases unchanged; source/execution derivation archived. Not natural host discovery."
+    },
+    {
+      "language": "en",
+      "skill": "discover-testing",
+      "case_id": "review-rag-answer-neighbor",
+      "status": "PASS",
+      "run_id": "skill-up-discover-testing-e6f2a644a0e745febb477229f1bc4e61",
+      "scope": "Revised comprehensive RAG-answer prompt; original ambiguous-case FAIL preserved."
+    },
+    {
+      "language": "en",
+      "skill": "functional-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "run_id": "skill-up-functional-testing-ad8f1c3f67934e299ecc659afbf173aa",
+      "scope": "Model run plus offline replay against current grader; reason-length relaxation is not a new model execution."
+    },
+    {
+      "language": "en",
+      "skill": "functional-testing",
+      "case_id": "basic-success-semantic",
+      "status": "BLOCKED",
+      "reason": "Native Claude runtime failed; same dependency prevents remaining semantic runs. No semantic PASS or calibration claim."
+    },
+    {
+      "language": "en",
+      "skill": "regression-test-selection",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "run_id": "skill-up-regression-test-selection-5d896fc7188c41a8b711ec05a9e09065",
+      "scope": "Model run plus offline replay against current grader; reason-length relaxation is not a new model execution."
+    },
+    {
+      "language": "en",
+      "skill": "regression-test-selection",
+      "case_id": "basic-success-semantic",
+      "status": "BLOCKED",
+      "reason": "Native Claude runtime failed; same dependency prevents remaining semantic runs. No semantic PASS or calibration claim."
+    }
+  ]
+}

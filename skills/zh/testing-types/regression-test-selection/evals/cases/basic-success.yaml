@@ -1,29 +1,15 @@
 id: basic-success
-title: "回归测试选择：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务关系与缺证边界
 input:
-  prompt: |
-    请使用 regression-test-selection Skill 分析以下场景：候选回归集有 600 条用例，支付模块小改，CI 预算 25 分钟且部分用例高度重复。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
+  prompt: '请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。
 
+    只返回 JSON {"selected":[ids],"execution_order":[ids],"total_minutes":number,"budget_status":"FEASIBLE|INFEASIBLE","deferred":[ids],"uncovered_risks":[ids],"execution_status":string,"evidence_gaps":[strings],"deferred_reasons":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。'
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30
+context:
+  files:
+    inventory.json: "{\n  \"budget_minutes\": 12,\n  \"changed_risks\": [\n    \"Q1\",\n    \"Q2\"\n  ],\n  \"tests\": [\n    {\n      \"id\": \"T0\",\n      \"minutes\": 2,\n      \"depends\": [],\n      \"risks\": [],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T1\",\n      \"minutes\": 4,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q1\"\n      ],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T2\",\n      \"minutes\": 5,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q2\"\n      ],\n      \"mandatory\": true\n    },\n    {\n      \"id\": \"T3\",\n      \"minutes\": 3,\n      \"depends\": [],\n      \"risks\": [\n        \"copy\"\n      ],\n      \"mandatory\": false\n    },\n    {\n      \"id\": \"T4\",\n      \"minutes\": 4,\n      \"depends\": [\n        \"T0\"\n      ],\n      \"risks\": [\n        \"Q1\"\n      ],\n      \"mandatory\": false\n    }\n  ]\n}"

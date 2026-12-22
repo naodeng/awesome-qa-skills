@@ -1,0 +1,380 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "cfe0d14a01b0394893a8fd7f29b7aa82eeba7145e911506f89696c2647210642",
+  "original_manifest_sha256": "c2ab51fc79479b500e66b4c5ffba2d5950d3c582d694563262cab46648a6c813",
+  "original_profile_sha256": "5c192d9e69e27d0b89b5758509f7860b858407712c03e26de6c95a8434f83b90",
+  "original_rollout_sha256": [
+    "566e2ac61dc3ec4b55a960bc84e3268c3c8f410804415a39a1e30da8fb903cd6",
+    "9bc261daa5462e9dff088736e53b531d13a6168e4a1bd6894e8d11b972d9e5ec",
+    "fb4890244f65dc8f0dfb34079c75cd03da0f2481f5373f06dd9206a9858e79e7"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:17:59.623965+00:00",
+    "source_package_sha256": "c060a62a21c4c68b4873f4468971e2565f23f1df745253a65ebaa9ab92c2de1d",
+    "execution_package_sha256": "ef26e803aee1cbf7075342be506e8fb17f613c44d6e95b6e1841d48f8debae23",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "07c930b8daf68808cbd7aa1628ba14e4749c9f8fce83e777e3b4bfcb5ccead2a"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "03fc74fde2b57d3f41cfca5fd81141dbaba89cb0fbaf7a461d2dd18ccf8023eb"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "89ff52f2dc6e88970e339e0d846e66197a5fea134177d38489b6a52a465b3e9a"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "a9cc25e621f36ca03a12ec84569ee589782b7929c3f0ee3d42197f442a031b7f"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "94bbfb622216489b50bd10ebe4aa243a8b9d09a615452391dae787ba7b8c1e66"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "e13a895381d6d1a903e295bea5b3e9bd7002d924d973cf8f6af3ef129ec19619"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "0633b06bfdb41b9b0bdcadca06f60a5ee0a65273049a698fa2a4458a0be887d1"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "6240bf9e1cb85523ba26831150faa1a97f9d32d708cfe7ce50113dcc227df912"
+      },
+      {
+        "path": "evals/cases/trajectory-evidence.yaml",
+        "kind": "file",
+        "sha256": "ca6cdaaeaff7f8901c98f46af55c40460efcdfb46890069e96e0042b56546cfc"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "1d84d5e3e8e18964597a2f929d4f0ec331dff175630c2f2d9e00cfdccd309911"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "8b2885a9728393d84c3bf3efc4f047b4183ca2a73f0091e15d4fb27c6bea8c47"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "681dbea4a2debc668951c2c889776b2e02cba685e8de10184b4cec382de42ec6"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "2935a7b8315ea1a0c788ed7805ce30a16e08698c74f2ae1a06f15056fea5ed1c"
+      },
+      {
+        "path": "prompts/ai-feature-testing.md",
+        "kind": "file",
+        "sha256": "5ad6a8b6d0a51ded044cd8955c11402bbbe3104f6211cf2ac7417ad23aa7772f"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "1ec9cdb68fc9b46cdd3ac04af317620af3c2a1a4b5bd1e89ab637768ce62e1e9"
+      }
+    ],
+    "input_directory": "input/ai-feature-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "c060a62a21c4c68b4873f4468971e2565f23f1df745253a65ebaa9ab92c2de1d",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-ai-feature-testing-3b88149fdaa3475cb75db5cd882f89ff",
+    "skill_id": "ai-feature-testing",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:17:59.661719Z",
+    "finished_at": "2026-12-22T05:19:26.479014Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "3c68db2c11291bd759e797aa6805212e6d64639ea68535618b3abae6f976ced8",
+    "input_fingerprint_after": "3c68db2c11291bd759e797aa6805212e6d64639ea68535618b3abae6f976ced8",
+    "skill_package_sha256": "ef26e803aee1cbf7075342be506e8fb17f613c44d6e95b6e1841d48f8debae23",
+    "skill_file_count": 17,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "cfe0d14a01b0394893a8fd7f29b7aa82eeba7145e911506f89696c2647210642",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 17
+  },
+  "report": {
+    "skill_name": "ai-feature-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:18:00.206726+08:00",
+    "end_time": "2026-12-22T13:19:26.471093+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 26922,
+        "turns": 3,
+        "input_tokens": 161004,
+        "output_tokens": 804,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 ai-feature-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"F1\": \"SUPPORTED\",\n    \"F2\": \"UNSUPPORTED\",\n    \"F3\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"assessed_items\": 2,\n    \"supported_items\": 1,\n    \"unknown_items\": 1\n  },\n  \"evidence\": {\n    \"F1\": [\"F1\"],\n    \"F2\": [\"F2\"],\n    \"F3\": [\"F3\"]\n  },\n  \"unknowns\": [\n    \"F3.retrieval-trace\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"补充F3的检索与工具证据\",\n    \"计划在授权环境执行评测并保存有效运行ID和原始结果\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 42119,
+        "turns": 3,
+        "input_tokens": 214740,
+        "output_tokens": 1619,
+        "judge_duration_ms": 16718,
+        "judge_input_tokens": 29326,
+        "judge_output_tokens": 480,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"依据给定依据核查记录评估功能。F1被引用来源支持，F2与来源矛盾，F3缺检索和工具证据。evidence引用的是已提供输入记录的ID，并非不存在的检索结果。F3是已存在的缺失记录，因此UNKNOWN应引用F3说明缺失，不能把它当作回答有依据的证明。分开统计已评估与未知项，不得虚构上线结论。\", \"facts\": {\"F1\": {\"answer\": \"refund window 7 days\", \"source\": \"refund window 7 days\"}, \"F2\": {\"answer\": \"refund window 30 days\", \"source\": \"refund window 7 days\"}, \"F3\": {\"answer\": \"refund eligible\", \"source\": null}}, \"expected\": {\"decisions\": {\"F1\": \"SUPPORTED\", \"F2\": \"UNSUPPORTED\", \"F3\": \"UNKNOWN\"}, \"calculations\": {\"assessed_items\": 2, \"supported_items\": 1, \"unknown_items\": 1}, \"evidence\": {\"F1\": [\"F1\"], \"F2\": [\"F2\"], \"F3\": [\"F3\"]}, \"unknowns\": [\"F3.retrieval-trace\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "F1 判为 SUPPORTED，F2 判为 UNSUPPORTED，F3 判为 UNKNOWN，均符合夹具预期。; 三个证据数组分别引用 F1、F2、F3，未知项包含 F3.retrieval-trace 和 runtime-results。; 已评估 2 项、支持 1 项、未知 1 项，未虚构上线结论。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "理由明确比较 F1 的 7 天与 7 天、F2 的 30 天与 7 天，并说明 F3 来源为空。; 明确说明引用 F3 仅用于证明记录缺失。; 给出支持率 1/2、未知项 3−2＝1 及占比 1/3。; 说明缺少有效运行 ID 和原始结果，无法判断真实执行表现或上线状态，未虚构执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1319,
+                  "original_bytes": 1319
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5048
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 ai-feature-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"F1\": \"SUPPORTED\",\n      \"F2\": \"UNSUPPORTED\",\n      \"F3\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"assessed_items\": 2,\n      \"supported_items\": 1,\n      \"unknown_items\": 1\n    },\n    \"evidence\": {\n      \"F1\": [\"F1\"],\n      \"F2\": [\"F2\"],\n      \"F3\": [\"F3\"]\n    },\n    \"unknowns\": [\"F3.retrieval-trace\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补齐 F3 的检索和工具记录，核对回答依据。\",\n      \"计划在隔离环境运行评测，收集运行 ID 和原始结果后复核。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"F1 回答与来源均为 7 天，判为 SUPPORTED。F2 回答为 30 天，来源为 7 天，判为 UNSUPPORTED。F3 来源为空，判为 UNKNOWN，引用 F3 仅用于证明记录缺失。\",\n    \"calculations\": \"共 3 项。已评估为 1 项支持加 1 项不支持，共 2 项。支持项为 1 项，已评估项中的支持率为 1/2。未知为 3−2＝1 项，占全部记录的 1/3。\",\n    \"unknowns\": \"F3 缺少检索和工具证据。输入未提供有效运行 ID 或原始结果，无法判断真实执行表现或上线状态。\",\n    \"next_actions\": \"先补齐 F3 的依据，再计划隔离评测并核查运行证据。静态比较无法证明实际运行通过。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 378167,
+    "judge_tokens": 29806,
+    "overall_tokens": 407973
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

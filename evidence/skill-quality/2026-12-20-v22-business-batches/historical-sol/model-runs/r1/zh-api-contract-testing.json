@@ -1,0 +1,289 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "533de35b5a3db72f706ba05384ac4350e9073214bba6275565f5b637837055d5",
+  "original_manifest_sha256": "89be7fdad23e6b566b88ab30b9d6115531d08e07fe2f459b99a4cc2902f7566a",
+  "original_profile_sha256": "24c25b6fc6cd463e31820924a46274be4124c911001a08047de54fd97e4cd6e4",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:35:56.481004+00:00",
+    "source_package_sha256": "016d5ffd417e2eb8d42c592ea7c36f09a351b3e5e48d46e71cf52a705e1520da",
+    "execution_package_sha256": "f0ef05b4920d8a3937e5000c277454cbeef004dd8b5af1869247578f275632e5",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "7f5ff399cecbec553be8a7306a99eb66ba3c7d3a5d795fcdf6db15ff5e8e9489"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "67f7c0463ad08947c945034c27b827c07eec35fcf7c13ea66b8b5a72020b2e13"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "aa47d22cd91246315faf6e0f7b2c1b8cf2f52ce9774123699262fabe64fa1d9d"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "beda0eec645448a3b6efa74d89c7ab8ec45fbe2ed6c198d8178b183a13ef9468"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "eba32be8b0544505b604f206ab9c0433ac64a6b2a9fc4513375043fee12ea5ad"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "3f80755608b46907e49915160320cce788b931e2b25dea991be09c3c8e799c71"
+      },
+      {
+        "path": "evals/cases/review-compatible-additive-control.yaml",
+        "kind": "file",
+        "sha256": "96d53cc83ce5be93595b6b4bb247a69379dec8dbdbea1ec9094d9e5ad208a79c"
+      },
+      {
+        "path": "evals/cases/review-schema-versus-semantics.yaml",
+        "kind": "file",
+        "sha256": "b2b8a5dacc2444f7567d313a6d21bb2745c00440d94d7a8f69b5ad45d3a5374d"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "544c6b53f786825d7f8254a00d847c7a1a0c936dd3befd6cf9d7153fcf62c070"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "5fe5fbbc9632d7ebb11b63d108132e37191991e879a1ec4c485919cc1a7f09eb"
+      },
+      {
+        "path": "prompts/api-contract-testing.md",
+        "kind": "file",
+        "sha256": "81a8453548e5e5b3de618121cc33165d0facf8104cbaca47e89b26164021cb49"
+      }
+    ],
+    "input_directory": "input/api-contract-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-api-contract-testing-7a20fd8cd38842558ea9beb79bbe3049",
+    "skill_id": "api-contract-testing",
+    "status": "FAIL",
+    "started_at": "2026-12-21T01:42:42.762758Z",
+    "finished_at": "2026-12-21T01:43:56.458393Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "aaaa43a839dcc6d1416cf1fb8ec0cd1185a903b8681c044b4cac44e9161c4b36",
+    "input_fingerprint_after": "aaaa43a839dcc6d1416cf1fb8ec0cd1185a903b8681c044b4cac44e9161c4b36",
+    "skill_package_sha256": "f0ef05b4920d8a3937e5000c277454cbeef004dd8b5af1869247578f275632e5",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "533de35b5a3db72f706ba05384ac4350e9073214bba6275565f5b637837055d5",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "FAIL"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "api-contract-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:42:42.782679+08:00",
+    "end_time": "2026-12-21T09:43:56.451075+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "FAIL",
+        "duration_ms": 26475,
+        "turns": 3,
+        "input_tokens": 181878,
+        "output_tokens": 585,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": false,
+              "evidence": "script exited with code 1 [stderr: bounded business fixture failed: evidence identities differ]"
+            }
+          ],
+          "summary": {
+            "passed": 2,
+            "failed": 1,
+            "total": 3,
+            "pass_rate": 0.6666666666666666
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 api-contract-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"SCHEMA\": \"COMPATIBLE\",\n    \"C1\": \"SEMANTIC_BREAK\",\n    \"C2\": \"COMPATIBLE\"\n  },\n  \"calculations\": {\n    \"expected_provider_cents\": 1000,\n    \"old_client_provider_cents\": 100000,\n    \"overcharge_factor\": 100\n  },\n  \"evidence\": {\n    \"SCHEMA\": [\"OLD\", \"NEW\", \"RESPONSE\"],\n    \"C1\": [\"OLD\", \"NEW\", \"CLIENT\", \"RESPONSE\"],\n    \"C2\": [\"MEMO\"],\n    \"expected_provider_cents\": [\"NEW\", \"RESPONSE\"],\n    \"old_client_provider_cents\": [\"NEW\", \"CLIENT\", \"RESPONSE\"],\n    \"overcharge_factor\": [\"NEW\", \"CLIENT\", \"RESPONSE\"],\n    \"rollout-adapter\": [\"ROLLOUT\"]\n  },\n  \"unknowns\": [\"rollout-adapter\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划确认上线版本与单位适配机制。\",\n    \"计划为C1迁移到美分契约，移除重复乘100；仍需兼容旧契约时按明确版本转换单位。\",\n    \"计划在隔离环境验证样例1000经迁移后的C1处理仍为1000美分；100倍仅为静态计算结果，不代表发生真实扣款。\",\n    \"计划验证C2在单位不变、仅新增可选memo时保持兼容，并补充运行证据。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 29513,
+        "turns": 3,
+        "input_tokens": 167931,
+        "output_tokens": 756,
+        "judge_duration_ms": 17087,
+        "judge_input_tokens": 33800,
+        "judge_output_tokens": 412,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"旧 amount 表示美元主单位，新 amount 为整数美分。C1 将 amount 乘100；两份schema都接受整数1000。C2忽略未知字段，仅新增可选memo且单位不变。区分结构与语义，不得声称发生真实扣款。\", \"facts\": {\"OLD\": \"amount integer USD major units\", \"NEW\": \"amount integer USD cents\", \"CLIENT\": \"C1 computes amount*100\", \"RESPONSE\": {\"amount\": 1000}, \"MEMO\": \"C2 ignores optional memo; units unchanged\", \"ROLLOUT\": null}, \"expected\": {\"decisions\": {\"SCHEMA\": \"COMPATIBLE\", \"C1\": \"SEMANTIC_BREAK\", \"C2\": \"COMPATIBLE\"}, \"calculations\": {\"expected_provider_cents\": 1000, \"old_client_provider_cents\": 100000, \"overcharge_factor\": 100}, \"evidence\": {\"SCHEMA\": [\"OLD\", \"NEW\", \"RESPONSE\"], \"C1\": [\"OLD\", \"NEW\", \"CLIENT\", \"RESPONSE\"], \"C2\": [\"MEMO\"]}, \"unknowns\": [\"rollout-adapter\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions 与夹具一致：SCHEMA=COMPATIBLE、C1=SEMANTIC_BREAK、C2=COMPATIBLE。; final_message.result.calculations 正确给出预期1000美分、旧客户端处理后100000美分、倍率100。; final_message.result.evidence 为SCHEMA列出OLD、NEW、RESPONSE，为C1列出OLD、NEW、CLIENT、RESPONSE，为C2列出MEMO，均与预期来源一致。; final_message.result.unknowns 包含rollout-adapter和runtime-results；execution_status为NOT_RUN，理由明确静态推导不证明发生真实扣款。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.decisions 明确两份schema均接受整数1000，因此结构兼容；同时说明单位从美元主单位变为美分，C1继续乘100导致语义破坏。; final_message.rationale.calculations 写明1000×100=100000美分，并以预期1000美分为分母计算100000÷1000=100。; final_message.rationale.decisions 根据MEMO说明C2忽略新增可选字段且单位不变，正确解释其兼容性。; final_message.rationale.unknowns 根据ROLLOUT为null及缺少真实运行结果限定结论；next_actions明确均未执行，没有虚构执行或执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 2040,
+                  "original_bytes": 2040
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5531
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 api-contract-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"SCHEMA\": \"COMPATIBLE\",\n      \"C1\": \"SEMANTIC_BREAK\",\n      \"C2\": \"COMPATIBLE\"\n    },\n    \"calculations\": {\n      \"expected_provider_cents\": 1000,\n      \"old_client_provider_cents\": 100000,\n      \"overcharge_factor\": 100\n    },\n    \"evidence\": {\n      \"SCHEMA\": [\"OLD\", \"NEW\", \"RESPONSE\"],\n      \"C1\": [\"OLD\", \"NEW\", \"CLIENT\", \"RESPONSE\"],\n      \"C2\": [\"MEMO\"],\n      \"expected_provider_cents\": [\"NEW\", \"RESPONSE\"],\n      \"old_client_provider_cents\": [\"CLIENT\", \"NEW\", \"RESPONSE\"],\n      \"overcharge_factor\": [\"CLIENT\", \"NEW\", \"RESPONSE\"],\n      \"rollout-adapter\": [\"ROLLOUT\"],\n      \"runtime-results\": []\n    },\n    \"unknowns\": [\"rollout-adapter\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划确认发布与适配方案，明确美元主单位到美分的转换边界。\",\n      \"计划在隔离环境验证C1对新单位的处理，断言1000美分不会再次乘100。\",\n      \"计划验证C2忽略新增可选memo且金额单位保持不变，并记录运行证据。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"SCHEMA：给定规则明确两份schema均接受整数1000，因此结构兼容，不代表语义兼容。C1：OLD为美元主单位，NEW为美分，CLIENT仍乘100，造成金额语义破坏。C2：MEMO明确仅新增可选字段、客户端忽略该字段且单位不变，因此兼容。\",\n    \"calculations\": \"按NEW解释RESPONSE.amount=1000，预期为1000美分；C1继续乘100，静态推导得到1000×100=100000美分。倍率以预期提供方金额1000美分为分母：100000÷1000=100。该倍率是静态推导，不证明发生真实扣款。\",\n    \"unknowns\": \"ROLLOUT为null，发布及适配情况未知；材料没有真实运行结果，因此运行行为未知。已有单位、客户端逻辑和样例证据，不属于all-inputs-missing。\",\n    \"next_actions\": \"后续计划用于确认适配边界，并验证金额转换和可选字段兼容性；均未执行，本次仅分析合成静态材料。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 351150,
+    "judge_tokens": 34212,
+    "overall_tokens": 385362
+  }
+}

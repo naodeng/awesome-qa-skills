@@ -4,6 +4,285 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-22 · Routing scope boundary review
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `discover-testing` | `2.3.1` → `2.3.2` / `2.3.1` → `2.3.2` | Distinguish mapped impact from regression scope and clarify bilingual neighbor routing cases. |
+
+## 2026-12-20 · Business eval batch 6
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `root-cause-analysis` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Clarify missing independent runtime results and production replication evidence in root cause analysis. |
+
+## 2026-12-20 · Business eval batch 6
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `requirement-gap-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `root-cause-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `test-data-generation` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+
+## 2026-12-20 · Business eval batch 5
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `change-impact-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `pr-test-impact-analysis` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `regression-scope-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `quality-risk-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+
+## 2026-12-20 · Business eval batch 4
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `distributed-trace-analysis` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `log-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `metrics-anomaly-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `flaky-test-analysis` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+
+## 2026-12-20 · Business eval batch 3
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `capacity-planning-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `performance-workload-modeling` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `performance-result-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `performance-regression-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `performance-bottleneck-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+
+## 2026-12-20 · Business eval batch 2
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `ai-agent-testing` | `1.1.5` → `1.1.6` / `1.1.5` → `1.1.6` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `ai-feature-testing` | `1.1.5` → `1.1.6` / `1.1.5` → `1.1.6` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `llm-testing` | `1.1.5` → `1.1.6` / `1.1.5` → `1.1.6` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `llm-evaluation-design` | `1.1.5` → `1.1.6` / `1.1.5` → `1.1.6` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `prompt-testing` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+
+## 2026-12-20 · Business eval batch 1
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `production-verification` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `production-incident-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `agent-tool-testing` | `1.0.6` → `1.0.7` / `1.0.6` → `1.0.7` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `prompt-injection-testing` | `1.0.6` → `1.0.7` / `1.0.6` → `1.0.7` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+| `api-contract-testing` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow empty sources for declared unknowns while rejecting empty required or fabricated sources. |
+
+## 2026-12-20 · Business eval batch 4
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `flaky-test-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Allow observed cells to support an unproven cause while retaining missing isolation evidence. |
+
+## 2026-12-20 · Business eval batch 4
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `distributed-trace-analysis` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Separate hotspot evidence from root-duration fraction evidence and accept span comparisons. |
+
+## 2026-12-20 · Business eval batch 3
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `performance-workload-modeling` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Separate target model type from request mix provenance; TARGET establishes the model type. |
+
+## 2026-12-20 · Business eval batch 2
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `ai-feature-testing` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Distinguish absence-record IDs from real retrieval evidence; make UNKNOWN traceable without inventing support. |
+
+## 2026-12-20 · Business eval batch 6
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `requirement-gap-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `root-cause-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `test-data-generation` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+
+## 2026-12-20 · Business eval batch 5
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `change-impact-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `pr-test-impact-analysis` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `regression-scope-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `quality-risk-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+
+## 2026-12-20 · Business eval batch 4
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `distributed-trace-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `log-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `metrics-anomaly-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `flaky-test-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+
+## 2026-12-20 · Business eval batch 3
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `capacity-planning-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `performance-workload-modeling` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `performance-result-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `performance-regression-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `performance-bottleneck-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+
+## 2026-12-20 · Business eval batch 2
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `ai-agent-testing` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `ai-feature-testing` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `llm-testing` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `llm-evaluation-design` | `1.1.4` → `1.1.5` / `1.1.4` → `1.1.5` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `prompt-testing` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+
+## 2026-12-20 · Business eval batch 1
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `production-verification` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `production-incident-analysis` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `agent-tool-testing` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `prompt-injection-testing` | `1.0.5` → `1.0.6` / `1.0.5` → `1.0.6` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+| `api-contract-testing` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Allow valid provenance for declared gap IDs; unknown keys, fabricated sources and wrong business values still fail. |
+
+## 2026-12-20 · Business eval batch 6
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `requirement-gap-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `root-cause-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `test-data-generation` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 5
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `change-impact-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `pr-test-impact-analysis` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `regression-scope-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `quality-risk-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 4
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `distributed-trace-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `log-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `metrics-anomaly-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `flaky-test-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 3
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `capacity-planning-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-workload-modeling` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-result-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-regression-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-bottleneck-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 2
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `ai-agent-testing` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `ai-feature-testing` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `llm-testing` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `llm-evaluation-design` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `prompt-testing` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 1
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `production-verification` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `production-incident-analysis` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `agent-tool-testing` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `prompt-injection-testing` | `1.0.4` → `1.0.5` / `1.0.4` → `1.0.5` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `api-contract-testing` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 6
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `requirement-gap-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `root-cause-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `test-data-generation` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 5
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `change-impact-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `pr-test-impact-analysis` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `regression-scope-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `quality-risk-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 4
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `distributed-trace-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `log-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `metrics-anomaly-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `flaky-test-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 3
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `capacity-planning-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-workload-modeling` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-result-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-regression-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `performance-bottleneck-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 2
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `ai-agent-testing` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `ai-feature-testing` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `llm-testing` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `llm-evaluation-design` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `prompt-testing` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20 · Business eval batch 1
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `production-verification` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `production-incident-analysis` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `agent-tool-testing` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `prompt-injection-testing` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+| `api-contract-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately. |
+
+## 2026-12-20
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `functional-testing` | `1.1.2` → `1.1.3` / `1.1.2` → `1.1.3` | Give semantic reasoning an explicit output location, assess supplied-rule application, preserve prior failures and support derived Codex runs. |
+| `regression-test-selection` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Give semantic reasoning an explicit output location, assess supplied-rule application, preserve prior failures and support derived Codex runs. |
+
+## 2026-12-19
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `discover-testing` | `2.3.0` → `2.3.1` / `2.3.0` → `2.3.1` | Validate host status, sources and non-invocation; remove neighbor answer hints and add retrieval/answer and scope/selection pairs. |
+| `functional-testing` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Check payment trigger/outcome/evidence relations and NOT_RUN in success cases, with separate semantic review. |
+| `regression-test-selection` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Reuse budget and dependency assertions; add deferral reasons, execution gaps and separate semantic review. |
+
 ## 2026-12-18
 
 | Skill | Version (zh/en) | Changes |

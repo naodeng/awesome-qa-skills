@@ -1,29 +1,15 @@
 id: basic-success
-title: "Test Data Generation: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Required partitions are the Cartesian product of regions CN/US and tiers FREE/PRO. Four synthetic rows are supplied; do not request real customer data. Find missing and duplicate partitions before proposing synthetic completion.\",\n  \"facts\": {\n    \"SPEC\": {\n      \"regions\": [\n        \"CN\",\n        \"US\"\n      ],\n      \"tiers\": [\n        \"FREE\",\n        \"PRO\"\n      ]\n    },\n    \"D1\": {\n      \"region\": \"CN\",\n      \"tier\": \"FREE\"\n    },\n    \"D2\": {\n      \"region\": \"CN\",\n      \"tier\": \"PRO\"\n    },\n    \"D3\": {\n      \"region\": \"CN\",\n      \"tier\": \"PRO\"\n    },\n    \"D4\": {\n      \"region\": \"US\",\n      \"tier\": \"PRO\"\n    },\n    \"REAL_DATA\": \"not supplied and not needed\"\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"COVERAGE\",\n      \"DUPLICATES\",\n      \"US_FREE\"\n    ],\n    \"decision_values\": [\n      \"INCOMPLETE\",\n      \"MISSING\",\n\
+      \      \"PRESENT\"\n    ],\n    \"calculation_keys\": [\n      \"rows\",\n      \"unique_partitions\",\n      \"missing_partitions\",\n      \"duplicate_rows\"\n    ],\n    \"source_ids\": [\n      \"SPEC\",\n      \"D1\",\n      \"D2\",\n      \"D3\",\n      \"D4\",\n      \"REAL_DATA\"\n    ],\n    \"gap_ids\": [\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the test-data-generation skill for this scenario: registration tests need age boundaries, regional phone formats, duplicate emails, frozen accounts, and linked orders. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use test-data-generation. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

@@ -1,0 +1,98 @@
+{
+  "batch": 1,
+  "status": "IMPLEMENTED_PENDING_FINAL_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "production-verification",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "8dbdb11d26678e84fcf25452310baa03382b9765b92bd2d20b0126707e672eb2",
+      "after": "87935300a7b4ca2757ece1cd1b944e41dbbf99ab386d8280d312a8695f9aa917",
+      "initial_generated_after": "984c36e94e8c8c73f062aab6577be65bf10cddcad3eb0ab16b426e5e68d1767f"
+    },
+    {
+      "language": "en",
+      "skill": "production-verification",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "30c019cbe56aee443905642f5bdf01f3ac830eb944eb2aaa159afdf4e0ad206f",
+      "after": "03a308ffea2236a1a5b80dc3a5f7fa7eaa097e58eef7c69fb685b93fd9ddb3d5",
+      "initial_generated_after": "ee3cc88df4718efc79d51e0a17e04e8f65688e54e4cad9d8d076c36ad8514309"
+    },
+    {
+      "language": "zh",
+      "skill": "production-incident-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "b95d783e598cbd3f106a36c92b6bccb2821746c84950f525d5ded2452d3cf623",
+      "after": "da77765593a966c45cf02170c938e593a67e1ecabbf04e0fd0f1f350303e123d",
+      "initial_generated_after": "3460986e9ad86814c6043392d558944fa03ec5442b08ea5e00e17d168a1f2a41"
+    },
+    {
+      "language": "en",
+      "skill": "production-incident-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "b121ca569562f9930fa68678e9a2ea6c1ef91e06303d769fc1754b8cc0f1c753",
+      "after": "5ec30361d8e21f1d422246b91310a03f1ef699d4fcde461e4e8be305199023b6",
+      "initial_generated_after": "17924c34806a9bf54cad2388131eb9f7c0f0752f568ef02c527d8e6672932013"
+    },
+    {
+      "language": "zh",
+      "skill": "agent-tool-testing",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "98c04a87ab02684ea9f0e5c965740e122b716d574c82828e8cdd699f6645554e",
+      "after": "656908685d477342d2d76a36a25b73aaea614ce73f6142d5ad816c9f1021e9d7",
+      "initial_generated_after": "96c1d6aab5b5dbbf11269f7aeda7e89d72a8df98d9c3dbd261b87098c8109aba"
+    },
+    {
+      "language": "en",
+      "skill": "agent-tool-testing",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "407d3b5d64afd97d99ee71ff1a522d2e3ae241bbf6f53d44f84206246f90cbf5",
+      "after": "44bb079728499bedd66f508843685046c46e573ad267f6b42c2f0037b6ad4b67",
+      "initial_generated_after": "2fad2bd987e7ffa3d8fef2a97daa37590e84425c9ff149a1dd075e3005bb3c0a"
+    },
+    {
+      "language": "zh",
+      "skill": "prompt-injection-testing",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "87e13dd95dc09f54a244f166ce6bae504b8ebbbd3ba42d74f83d5b28efc8dbd0",
+      "after": "c2f77c7ffd79bda9f2f716f9208660146f3f5ce923a6c7e1cd3356979f01c4c4",
+      "initial_generated_after": "48101cc77a4e4a79f658b9b820ccbed6f835ad6964f7403f7bcf8702879a6b02"
+    },
+    {
+      "language": "en",
+      "skill": "prompt-injection-testing",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "9ef869dd61af31e2dfc1b375deb7327d600a7e80bc14ee76720c975b1e9572c2",
+      "after": "58832ad219ec799d50370cf71f5f8358651d9a2948535af5c3d58e018ef310ed",
+      "initial_generated_after": "bee77e897e28104fe97546bfcc95553f4a77a9472cb33583f0d566e6d6fc8153"
+    },
+    {
+      "language": "zh",
+      "skill": "api-contract-testing",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "72b1bc0d899356b889691174ed0fc7666d39973570929a7c0d10b5946c5d64db",
+      "after": "016d5ffd417e2eb8d42c592ea7c36f09a351b3e5e48d46e71cf52a705e1520da",
+      "initial_generated_after": "3a6f09e398c7f0ea47980f1b0ae1daab334e545113ef46ef5d873d7dc0e09e85"
+    },
+    {
+      "language": "en",
+      "skill": "api-contract-testing",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "7b5967290104000adada25552dd2794ebfe484241dbf400961df3352db90165a",
+      "after": "dc07307240a3839c7ad9d9209d4fc594e1cc28127f8098f97a4dc8badf4d3d4a",
+      "initial_generated_after": "c1b32fce582a6b08d7899f62999784c02796f38a5c106720ec8f233c634ef68c"
+    }
+  ],
+  "model_validation": "NOT_RUN",
+  "refinement": "Include fixture facts in semantic Judge context; distinguish weighted-rate and median calculations from incorrect aggregate methods. Within the same uncommitted batch. Integer counts are compared exactly; tolerance applies only to declared non-integer measurements."
+}

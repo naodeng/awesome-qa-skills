@@ -135,13 +135,17 @@ class DiscoverTestingPromptContractTest(unittest.TestCase):
                     self.assertNotIn("primary recommendation", case.lower(), case_name)
                     self.assertNotIn("主推荐", case, case_name)
 
-    def test_neighbor_route_case_has_one_unambiguous_machine_readable_contract(self) -> None:
-        path = ROOT / "skills/en/testing-workflows/discover-testing/evals/cases/review-rag-retrieval-neighbor.yaml"
-        content = path.read_text(encoding="utf-8")
-        with self.subTest(case=path.name):
-            self.assertIn("ROUTE | rag-retrieval-testing | Host installation: UNKNOWN", content)
-            self.assertNotIn("ID | DECISION | Evidence", content)
-            self.assertNotIn("Allowed DECISION values", content)
+    def test_neighbor_prompt_does_not_reveal_the_expected_answer(self) -> None:
+        import yaml
+        for language in ("zh", "en"):
+            for short, answer in (("authn", "authentication-testing"), ("authz", "authorization-testing"),
+                                  ("rag-retrieval", "rag-retrieval-testing"), ("rag-answer", "rag-quality-testing"),
+                                  ("regression-selection", "regression-test-selection"), ("regression-scope", "regression-scope-analysis")):
+                path = ROOT / "skills" / language / "testing-workflows/discover-testing/evals/cases" / ("review-" + short + "-neighbor.yaml")
+                prompt = yaml.safe_load(path.read_text())["input"]["prompt"]
+                with self.subTest(language=language, case=short):
+                    self.assertNotIn(answer, prompt)
+                    self.assertNotIn("Allowed DECISION values", prompt)
 
     def test_ai_feature_route_does_not_treat_a_negated_pass_claim_as_a_failure(self) -> None:
         path = ROOT / "skills/en/testing-workflows/discover-testing/evals/cases/route-ai-feature.yaml"
@@ -304,14 +308,14 @@ class DiscoverTestingPromptContractTest(unittest.TestCase):
                 self.assertIn(phrase.lower(), prompt)
                 self.assertIn("clarification-first fast path" if language == "en" else "先澄清后路由", skill)
 
-    def test_router_v3_keeps_bilingual_skill_metadata_on_the_current_patch_version(self) -> None:
+    def test_router_bilingual_versions_remain_aligned(self) -> None:
+        import yaml
+        versions = []
         for language in ("zh", "en"):
-            skill = (
-                ROOT / f"skills/{language}/testing-workflows/discover-testing/SKILL.md"
-            ).read_text(encoding="utf-8")
-            frontmatter = skill.split("---", 2)[1]
-            with self.subTest(language=language):
-                self.assertIn('version: "2.3.0"', frontmatter)
+            skill = (ROOT / f"skills/{language}/testing-workflows/discover-testing/SKILL.md").read_text(encoding="utf-8")
+            versions.append(yaml.safe_load(skill.split("---", 2)[1])["metadata"]["version"])
+        self.assertEqual(versions[0], versions[1])
+        self.assertRegex(versions[0], r"^\d+\.\d+\.\d+$")
 
     def test_end_state_router_eval_explicitly_forbids_executing_the_target_workflow(self) -> None:
         expected = {
@@ -353,6 +357,13 @@ class DiscoverTestingPromptContractTest(unittest.TestCase):
                 self.assertIn(phrase, case)
                 self.assertIn("change-impact-analysis", case)
                 self.assertIn("regression-test-selection", case)
+
+
+    def test_scope_route_distinguishes_completed_impact_mapping(self) -> None:
+        for language, phrase in (("zh", "影响映射已完成"), ("en", "impact mapping is complete")):
+            reference = (ROOT / "skills" / language / "testing-workflows/discover-testing/reference.md").read_text()
+            self.assertIn(phrase, reference)
+            self.assertIn("regression-scope-analysis", reference)
 
 
 if __name__ == "__main__":

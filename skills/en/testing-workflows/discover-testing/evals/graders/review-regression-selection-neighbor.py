@@ -1,23 +1,28 @@
 #!/usr/bin/env python3
-"""One fixture's exact decision rows; no engine or model is implemented here."""
-import os,re,sys
-EXPECTED = {'ROUTE': 'regression-test-selection'}
+"""Validate this fixture's routing decision and trusted host evidence only."""
+import os
+import sys
 
-def grade(text,exit_code):
-    if str(exit_code) != '0': raise ValueError('engine did not exit successfully')
-    found={key:[] for key in EXPECTED}
+EXPECTED = ('ROUTE', 'regression-test-selection', 'INSTALLED', 'host-inventory', 'H1', 'NOT_INVOKED')
+
+
+def grade(text, exit_code):
+    # 校验路由、宿主状态、来源与未调用声明，不能用非空字符串替代事实。
+    if str(exit_code) != "0":
+        raise ValueError("engine did not exit successfully")
+    rows = []
     for line in text.splitlines():
-        if '|' not in line:continue
-        cells=[c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells)>=3 and cells[0] in found:
-            found[cells[0]].append((cells[1], '|'.join(cells[2:]).strip()))
-    for key,expected in EXPECTED.items():
-        rows=found[key]
-        if len(rows)!=1 or rows[0][0]!=expected or not rows[0][1]:
-            raise ValueError('Missing, duplicate, incorrect, or unsourced decision: '+key)
+        cells = [cell.strip().strip("`") for cell in line.strip().strip("|").split("|")]
+        if cells[0] == "ROUTE":
+            rows.append(cells)
+    if len(rows) != 1 or tuple(rows[0]) != EXPECTED:
+        raise ValueError("Missing, duplicate or incorrect route/status/source/evidence/invocation")
 
-if __name__=='__main__':
-    try:grade(os.environ.get('EVAL_FINAL_MESSAGE',''),os.environ.get('EVAL_EXIT_CODE',''))
+
+if __name__ == "__main__":
+    try:
+        grade(os.environ.get("EVAL_FINAL_MESSAGE", ""), os.environ.get("EVAL_EXIT_CODE", ""))
     except ValueError as exc:
-        print(str(exc),file=sys.stderr);sys.exit(1)
-    print('Exact fixture decisions passed; semantic explanation remains separately reviewable')
+        print(str(exc), file=sys.stderr)
+        sys.exit(1)
+    print("Fixture route and availability passed; semantic explanation requires separate review")

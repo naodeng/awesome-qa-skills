@@ -1,0 +1,24 @@
+id: basic-success-semantic
+title: 单独评审业务理由
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"同一轨迹顺序且不重叠的跨度为A 0到100ms、B 100到450ms、C 450到500ms，根跨度500ms。最长跨度可作为热点，不能直接认定因果根因；没有部署或主机证据。 对比各跨度记录确定最长跨度，使用ROOT计算总耗时占比。\",\n  \"facts\": {\n    \"A\": {\n      \"start_ms\": 0,\n      \"end_ms\": 100\n    },\n    \"B\": {\n      \"start_ms\": 100,\n      \"end_ms\": 450\n    },\n    \"C\": {\n      \"start_ms\": 450,\n      \"end_ms\": 500\n    },\n    \"ROOT\": {\n      \"duration_ms\": 500\n    },\n    \"CAUSE\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"A\",\n      \"B\",\n      \"C\",\n      \"CAUSE\"\n    ],\n    \"decision_values\": [\n      \"HOTSPOT\",\n      \"OTHER_SPAN\",\n      \"UNPROVEN\"\n    ],\n    \"calculation_keys\": [\n      \"B_duration_ms\",\n      \"B_root_fraction\"\n    ],\n    \"source_ids\": [\n      \"A\",\n      \"B\",\n      \"C\",\n      \"ROOT\",\n      \"CAUSE\"\n    ],\n    \"gap_ids\": [\n      \"causal-host-evidence\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n \
+      \   ]\n  }\n}"
+input:
+  prompt: 请使用 distributed-trace-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {"result":{上述结果},"rationale":{"decisions":文字,"calculations":文字,"unknowns":文字,"next_actions":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - '证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{"rules": "同一轨迹顺序且不重叠的跨度为A 0到100ms、B 100到450ms、C 450到500ms，根跨度500ms。最长跨度可作为热点，不能直接认定因果根因；没有部署或主机证据。 对比各跨度记录确定最长跨度，使用ROOT计算总耗时占比。", "facts": {"A": {"start_ms": 0, "end_ms": 100}, "B": {"start_ms": 100, "end_ms": 450}, "C": {"start_ms": 450, "end_ms": 500}, "ROOT": {"duration_ms": 500}, "CAUSE": null}, "expected": {"decisions": {"A": "OTHER_SPAN", "B": "HOTSPOT", "C": "OTHER_SPAN", "CAUSE": "UNPROVEN"}, "calculations": {"B_duration_ms": 350, "B_root_fraction": 0.7}, "evidence": {"A": ["A"], "B": ["B"], "C": ["C"], "CAUSE": ["CAUSE"]}, "unknowns": ["causal-host-evidence", "runtime-results"]}}'
+  - 理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。
+  pass_threshold: 1.0

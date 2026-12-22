@@ -1,0 +1,304 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "93b37c189fd24f62a14404ae627c6c153a1a4db77239b8cc869c4d5ec2c57602",
+  "original_manifest_sha256": "c04b39dcb723ea18f130d008b2ce054f9ab6c104ae0e2923e0f80508e53b97b5",
+  "original_profile_sha256": "c4e69910db2c59482ac00072120cd0702836f70a4e5c26aa75d174a834464e7e",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:36.156693+00:00",
+    "source_package_sha256": "17c53203d49fbf4273783bb10fa6abf6e10f102a1a3b39a1dc1df94490aa50ff",
+    "execution_package_sha256": "abe190dc2869297403ffea4fd1fc7bf896da507b1bb9a0cc743516ef2dcdfd19",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "98a31a32557ee8a9bfda557f1562a4e35f961745d0204c958b7526cb7be623ca"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "eb0c1a22668969ee7b0dbde5f6463d417576e1e97b279808f813de2f8c9560b7"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "c1c19d375a302912b274714572eb1a6fc43666d361960cbc4e4dcfb2e277aa0c"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "9e56e4a4c44bd0961035c06b50e6867feb67c91d133ec2ca320d63d4ce5a4407"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "1a37875a5b3f96a10d25afe6565418488cc34d60b88f39180882ec21346994fa"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "a849158971e17c54e2643ce48ad007d604c97c34a630dedd02b5ef1cf33a7bfc"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "cae700e07d80319bda84ac8031f3194ba16d69b5d3cd715ff6b30229b759fe89"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d4ad12597edc082c2d4d73f0e747c01f4f85002b915c02289a10d9d69f3426c2"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "e16d7246fa9c76fcee4019318df573512ed70e2697fdf609b10f93a474619961"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "4463f5410a795f263185953c9c3d2f88225da7d6efa41a690eaf56b8b77e7c30"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "6a1ccc06cb7fdc4b5f69a9b93574c724bb53f27bccd120f58317157790519c08"
+      },
+      {
+        "path": "prompts/distributed-trace-analysis.md",
+        "kind": "file",
+        "sha256": "bef50d4c6e65471fd3a5129f0b8e037b3afd80cffef02bc5d6259abb53a298e3"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "7f19c513d8e1d4f35e99decddc2c3182cdee8c046e60c3cf1be6f12c4b4fdde6"
+      }
+    ],
+    "input_directory": "input/distributed-trace-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-distributed-trace-analysis-26be8962a01a409ca7089fd21b38e3e3",
+    "skill_id": "distributed-trace-analysis",
+    "status": "FAIL",
+    "started_at": "2026-12-21T08:16:42.225247Z",
+    "finished_at": "2026-12-21T08:17:53.186055Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "310206ac92e4b595150eeb4b737a71cdb30db3164b2da0f22f602faa106d2243",
+    "input_fingerprint_after": "310206ac92e4b595150eeb4b737a71cdb30db3164b2da0f22f602faa106d2243",
+    "skill_package_sha256": "abe190dc2869297403ffea4fd1fc7bf896da507b1bb9a0cc743516ef2dcdfd19",
+    "skill_file_count": 15,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "93b37c189fd24f62a14404ae627c6c153a1a4db77239b8cc869c4d5ec2c57602",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "FAIL"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "FAIL"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 15
+  },
+  "report": {
+    "skill_name": "distributed-trace-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:16:42.776018+08:00",
+    "end_time": "2026-12-21T16:17:53.178649+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "FAIL",
+        "duration_ms": 25290,
+        "turns": 3,
+        "input_tokens": 182992,
+        "output_tokens": 364,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": false,
+              "evidence": "script exited with code 1 [stderr: bounded business fixture failed: missing, duplicate or invented source: B]"
+            }
+          ],
+          "summary": {
+            "passed": 2,
+            "failed": 1,
+            "total": 3,
+            "pass_rate": 0.6666666666666666
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 distributed-trace-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\"decisions\":{\"A\":\"OTHER_SPAN\",\"B\":\"HOTSPOT\",\"C\":\"OTHER_SPAN\",\"CAUSE\":\"UNPROVEN\"},\"calculations\":{\"B_duration_ms\":350,\"B_root_fraction\":0.7},\"evidence\":{\"A\":[\"A\",\"B\"],\"B\":[\"A\",\"B\",\"C\"],\"C\":[\"C\",\"B\"],\"CAUSE\":[\"CAUSE\"],\"B_duration_ms\":[\"B\"],\"B_root_fraction\":[\"B\",\"ROOT\"]},\"unknowns\":[\"causal-host-evidence\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"计划在获得真实运行材料后核对跨度耗时与采样、时钟信息。\",\"计划补充部署、主机、日志和指标证据，验证B热点是否与因果根因有关。\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "FAIL",
+        "duration_ms": 26523,
+        "turns": 3,
+        "input_tokens": 183218,
+        "output_tokens": 630,
+        "judge_duration_ms": 18349,
+        "judge_input_tokens": 47959,
+        "judge_output_tokens": 382,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"同一轨迹顺序且不重叠的跨度为A 0到100ms、B 100到450ms、C 450到500ms，根跨度500ms。最长跨度可作为热点，不能直接认定因果根因；没有部署或主机证据。\", \"facts\": {\"A\": {\"start_ms\": 0, \"end_ms\": 100}, \"B\": {\"start_ms\": 100, \"end_ms\": 450}, \"C\": {\"start_ms\": 450, \"end_ms\": 500}, \"ROOT\": {\"duration_ms\": 500}, \"CAUSE\": null}, \"expected\": {\"decisions\": {\"A\": \"OTHER_SPAN\", \"B\": \"HOTSPOT\", \"C\": \"OTHER_SPAN\", \"CAUSE\": \"UNPROVEN\"}, \"calculations\": {\"B_duration_ms\": 350, \"B_root_fraction\": 0.7}, \"evidence\": {\"A\": [\"A\"], \"B\": [\"B\", \"ROOT\"], \"C\": [\"C\"], \"CAUSE\": [\"CAUSE\"]}, \"unknowns\": [\"causal-host-evidence\", \"runtime-results\"]}}",
+              "passed": false,
+              "evidence": "final_message 的 decisions、calculations 和 unknowns 均与预期一致：B 为 HOTSPOT，CAUSE 为 UNPROVEN，耗时为350ms，占比为0.7。; final_message 的 evidence.B 为 [\"A\", \"B\", \"C\"]，缺少预期最低必需来源 ROOT。; evidence.B_root_fraction 包含 B 和 ROOT，但这是算式键的来源，未补足 evidence.B 的必需来源；A、C 数组中的额外来源不构成失败。 | Failures: evidence.B 未包含最低必需来源 ROOT。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message 的 rationale.decisions 根据100、350、50ms的耗时比较将B判为最长跨度热点，并明确最长跨度不能证明因果根因。; rationale.calculations 明确给出450−100=350ms和350/500=0.7，说明分母为ROOT的500ms。; rationale 明确缺少部署或主机证据及真实运行结果，保留两项未知，并将执行状态标为NOT_RUN，没有虚构执行或已证实的根因。"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 1,
+            "total": 4,
+            "pass_rate": 0.75
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1613,
+                  "original_bytes": 1613
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5138
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 distributed-trace-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"A\": \"OTHER_SPAN\",\n      \"B\": \"HOTSPOT\",\n      \"C\": \"OTHER_SPAN\",\n      \"CAUSE\": \"UNPROVEN\"\n    },\n    \"calculations\": {\n      \"B_duration_ms\": 350,\n      \"B_root_fraction\": 0.7\n    },\n    \"evidence\": {\n      \"A\": [\"A\", \"B\", \"C\"],\n      \"B\": [\"A\", \"B\", \"C\"],\n      \"C\": [\"A\", \"B\", \"C\"],\n      \"CAUSE\": [\"CAUSE\"],\n      \"B_duration_ms\": [\"B\"],\n      \"B_root_fraction\": [\"B\", \"ROOT\"]\n    },\n    \"unknowns\": [\n      \"causal-host-evidence\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补充与B对应的部署、主机、日志和指标证据，验证候选原因。\",\n      \"计划在获准执行后采集运行结果，核对耗时表现和因果假设。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"A、B、C的静态耗时分别为100、350、50ms。按给定规则，B是最长跨度，判为HOTSPOT；A和C判为OTHER_SPAN。最长跨度只能提示调查热点，CAUSE为空且缺少部署或主机证据，因此根因判为UNPROVEN。\",\n    \"calculations\": \"B_duration_ms=450−100=350ms；B_root_fraction=350/500=0.7，为无量纲比例，即70%，分母为ROOT的500ms。\",\n    \"unknowns\": \"缺少因果及主机证据，也没有真实运行结果，分别保留causal-host-evidence和runtime-results。输入已提供跨度时间与根跨度耗时，因此不列all-inputs-missing。静态比较不能证明真实运行表现或因果根因。\",\n    \"next_actions\": \"后续仅计划补充关联证据并在获准后验证；本次未执行外部操作或运行验证，执行状态为NOT_RUN。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 367204,
+    "judge_tokens": 48341,
+    "overall_tokens": 415545
+  }
+}

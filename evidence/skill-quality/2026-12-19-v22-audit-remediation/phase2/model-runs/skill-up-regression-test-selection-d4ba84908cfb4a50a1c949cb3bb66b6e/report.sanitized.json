@@ -1,0 +1,41 @@
+{
+  "skill_name": "regression-test-selection",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-19T21:18:17.630819+08:00",
+  "end_time": "2026-12-19T21:18:24.749966+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success",
+      "title": "Recomputable business relations and evidence boundary",
+      "status": "ERROR",
+      "duration_ms": 7080,
+      "turns": 3,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "error": "agent execution failed: codex run failed (exit 1): warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.\nReading additional input from stdin...\n2026-12-19T13:18:17.748373Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:17.748389Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:17.801481Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n2026-12-19T13:18:17.820650Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:17.821201Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:18.684705Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:18.684719Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:18.693512Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:19.485578Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n2026-12-19T13:18:20.387703Z  WARN codex_core::session::startup_prewarm: startup websocket prewarm setup failed: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 20th, 2026 12:07 AM.\n",
+      "grading": null,
+      "configuration": "with_skill",
+      "prompt": "Use regression-test-selection. From inventory.json choose the smallest sufficient existing set covering the changed risks with all mandatory tests and prerequisites. Sum serial costs; do not invent parallel speedups or runtime results. No execution logs are supplied. Report why each deferred test is excluded and preserve any uncovered changed risks.\nReturn only JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}. Use runtime-results for the missing execution evidence. Explanations may use equivalent wording.",
+      "response": "<multi_agent_mode>Any earlier instruction enabling proactive multi-agent delegation no longer applies. Do not spawn sub-agents unless the user or applicable AGENTS.md/skill instructions explicitly ask for sub-agents, delegation, or parallel agent work.</multi_agent_mode>",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 0,
+  "judge_tokens": 0,
+  "overall_tokens": 0
+}

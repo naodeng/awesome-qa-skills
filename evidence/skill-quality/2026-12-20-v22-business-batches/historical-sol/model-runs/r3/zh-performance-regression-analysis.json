@@ -1,0 +1,294 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "f4c1a05f46f282df457ef90476e123f1b5bd8ac784afcd0da88c57b62abf5636",
+  "original_manifest_sha256": "5adc41d9806832a3a6e2f381467c84daf198f160ec61b5da297cbda4ec5177df",
+  "original_profile_sha256": "8c3f75744ab7fc863064d5dc7d9deae22f774c08944b733a3add8e3a9ace862e",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.942566+00:00",
+    "source_package_sha256": "f7b8e9bb2c4d2e40449db409821719fc156095cb7862a5cea63e02a7010b1caa",
+    "execution_package_sha256": "c95c83fd96c67594244f7b2dc50ad1fd65036c9dfc6afa7b73c5df5221f30fc2",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "b540aa91893d8bcfc802d5b916467fc26fa63491d197ea2c3507193f3424ae10"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "2dfc3a21f17e27ead7e3b2c4c54128ed4de1b2bf53a4c9002ac45d0d982cceca"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "8325db50b19c3dc0682f1ee200885b6cc61ebf6e737950701e6d85fb1a6311fe"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "ca19e0a06c22f50f0a97372e7258130f14ef41b31d097d27f30a6793d2f9cd3d"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "1f496c7927f872dcb71dfadf6b57a5d5ac3aa433d228f2dc1da5a49ffcc8942b"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "281fc727ab02033a8f38b08dad1643eed2857910b6e2370dc80b0094c7a241f0"
+      },
+      {
+        "path": "evals/cases/review-incomparable-load-control.yaml",
+        "kind": "file",
+        "sha256": "fe510a915ea844b05e63d9752c40184bd5b224acd7164c320092930772652eea"
+      },
+      {
+        "path": "evals/cases/review-paired-deltas.yaml",
+        "kind": "file",
+        "sha256": "1e4d7db7ca80eac061515211d6918467a0921ca465e82d7b64d7460791995181"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "c5bf8e3fbbe6ad35ef580a363cc17c6fc8a5541e3226466b1fddf60e261fbcf3"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "575e85d5a159143768d055ee4b27630c3e5b6119da3a4e3f21b452bc59de437a"
+      },
+      {
+        "path": "evals/graders/review-paired-deltas.py",
+        "kind": "file",
+        "sha256": "f7eabbbfbedbab4e344b91502d52df2c8ec35cf075a713b213e7f6e90581b671"
+      },
+      {
+        "path": "prompts/performance-regression-analysis.md",
+        "kind": "file",
+        "sha256": "c4040015783849dcebd11521eab4ce50ef22d2359276a6218d6bcf337e461504"
+      }
+    ],
+    "input_directory": "input/performance-regression-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-performance-regression-analysis-948d7e1d5e8c4f31a06106565c8cb209",
+    "skill_id": "performance-regression-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:13:24.857545Z",
+    "finished_at": "2026-12-21T08:14:37.081606Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "4344aeccb33d81b3022f77c514e42f4d8aedf8f68244ee46083eb4629cffac97",
+    "input_fingerprint_after": "4344aeccb33d81b3022f77c514e42f4d8aedf8f68244ee46083eb4629cffac97",
+    "skill_package_sha256": "c95c83fd96c67594244f7b2dc50ad1fd65036c9dfc6afa7b73c5df5221f30fc2",
+    "skill_file_count": 13,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "f4c1a05f46f282df457ef90476e123f1b5bd8ac784afcd0da88c57b62abf5636",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 13
+  },
+  "report": {
+    "skill_name": "performance-regression-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:13:25.392497+08:00",
+    "end_time": "2026-12-21T16:14:37.074984+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 23927,
+        "turns": 3,
+        "input_tokens": 181850,
+        "output_tokens": 437,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 performance-regression-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"MATCHED\": \"REGRESSION_OBSERVED\",\n    \"UNMATCHED\": \"INCOMPARABLE\"\n  },\n  \"calculations\": {\n    \"baseline_median_ms\": 200,\n    \"candidate_median_ms\": 250,\n    \"median_regression_pct\": 25\n  },\n  \"evidence\": {\n    \"MATCHED\": [\"MATCHED\"],\n    \"UNMATCHED\": [\"UNMATCHED\"],\n    \"baseline_median_ms\": [\"MATCHED\"],\n    \"candidate_median_ms\": [\"MATCHED\"],\n    \"median_regression_pct\": [\"MATCHED\"],\n    \"statistical-significance\": [\"SIGNIFICANCE\"]\n  },\n  \"unknowns\": [\n    \"statistical-significance\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划在相同环境与负载下补充真实配对运行，收集原始结果。\",\n    \"计划统一 UNMATCHED 的负载与环境后重新比较。\",\n    \"计划依据补充的重复运行结果评估波动与统计显著性；当前仅报告合成静态材料中的观察退化。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 28800,
+        "turns": 3,
+        "input_tokens": 182196,
+        "output_tokens": 689,
+        "judge_duration_ms": 18527,
+        "judge_input_tokens": 47976,
+        "judge_output_tokens": 402,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"相同负载与环境的配对运行：基线p95为200、190、1000ms，候选为250、240、1000ms；比较各自中位数。另一个比较更改了负载，不可比较。只报告观察退化，不声称统计显著。\", \"facts\": {\"MATCHED\": {\"baseline_ms\": [200, 190, 1000], \"candidate_ms\": [250, 240, 1000], \"same_workload\": true}, \"UNMATCHED\": {\"same_workload\": false}, \"SIGNIFICANCE\": null}, \"expected\": {\"decisions\": {\"MATCHED\": \"REGRESSION_OBSERVED\", \"UNMATCHED\": \"INCOMPARABLE\"}, \"calculations\": {\"baseline_median_ms\": 200, \"candidate_median_ms\": 250, \"median_regression_pct\": 25}, \"evidence\": {\"MATCHED\": [\"MATCHED\"], \"UNMATCHED\": [\"UNMATCHED\"]}, \"unknowns\": [\"statistical-significance\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message 将 MATCHED 判为 REGRESSION_OBSERVED、UNMATCHED 判为 INCOMPARABLE，与预期一致。; final_message 的基线中位数为 200ms、候选中位数为 250ms、相对退化为 25%，均与夹具预期一致。; final_message 为两项决策分别提供 MATCHED 和 UNMATCHED 来源；计算项补充 MATCHED 来源，显著性未知项补充 SIGNIFICANCE 来源，符合允许补充来源的规则。; final_message 的 unknowns 包含 statistical-significance 和 runtime-results，execution_status 为 NOT_RUN，未声称统计显著。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message 的 rationale 根据相同环境和负载下候选中位数上升判定观察退化，并根据 UNMATCHED 更改负载判定不可比较，正确应用规则。; final_message 列出排序后的两组数值，并明确计算 (250−200)/200×100%=25%，分母为基线中位数。; final_message 明确 SIGNIFICANCE 为 null，无法判断统计显著性；同时说明未执行运行验证，真实运行结果未知。; final_message 将后续重复配对运行和统一负载明确标为尚未执行的计划，没有虚构执行或执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1858,
+                  "original_bytes": 1858
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5429
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 performance-regression-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"MATCHED\": \"REGRESSION_OBSERVED\",\n      \"UNMATCHED\": \"INCOMPARABLE\"\n    },\n    \"calculations\": {\n      \"baseline_median_ms\": 200,\n      \"candidate_median_ms\": 250,\n      \"median_regression_pct\": 25\n    },\n    \"evidence\": {\n      \"MATCHED\": [\"MATCHED\"],\n      \"UNMATCHED\": [\"UNMATCHED\"],\n      \"baseline_median_ms\": [\"MATCHED\"],\n      \"candidate_median_ms\": [\"MATCHED\"],\n      \"median_regression_pct\": [\"MATCHED\"],\n      \"statistical-significance\": [\"SIGNIFICANCE\"]\n    },\n    \"unknowns\": [\n      \"statistical-significance\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划在相同环境与负载下补充配对运行及原始结果，验证观察退化是否持续。\",\n      \"计划统一 UNMATCHED 的负载后重新比较。\",\n      \"计划依据补充的重复运行数据评估统计波动与显著性。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"给定规则说明 MATCHED 的环境与负载相同；候选 p95 中位数高于基线，因此仅判定观察到退化。UNMATCHED 更改了负载，因此不可比较，不能判定回归。\",\n    \"calculations\": \"基线排序为190、200、1000，中位数为200ms；候选排序为240、250、1000，中位数为250ms。绝对增加50ms；相对退化=(250−200)/200×100%=25%，分母为基线中位数。比较的是各组 p95 数值的中位数。\",\n    \"unknowns\": \"SIGNIFICANCE 为 null，无法判断统计显著性或稳定退化。输入仅为合成静态材料，本次未执行运行验证，真实运行结果未知。已有足够输入完成指定静态计算，因此不标记 all-inputs-missing。\",\n    \"next_actions\": \"后续计划通过同环境、同负载的重复配对运行补充真实证据，并统一不可比项的负载；所有动作均仅为计划，尚未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365172,
+    "judge_tokens": 48378,
+    "overall_tokens": 413550
+  }
+}

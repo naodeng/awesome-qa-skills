@@ -1,29 +1,15 @@
 id: basic-success
-title: "性能回归分析：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"相同负载与环境的配对运行：基线p95为200、190、1000ms，候选为250、240、1000ms；比较各自中位数。另一个比较更改了负载，不可比较。只报告观察退化，不声称统计显著。\",\n  \"facts\": {\n    \"MATCHED\": {\n      \"baseline_ms\": [\n        200,\n        190,\n        1000\n      ],\n      \"candidate_ms\": [\n        250,\n        240,\n        1000\n      ],\n      \"same_workload\": true\n    },\n    \"UNMATCHED\": {\n      \"same_workload\": false\n    },\n    \"SIGNIFICANCE\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"MATCHED\",\n      \"UNMATCHED\"\n    ],\n    \"decision_values\": [\n      \"INCOMPARABLE\",\n      \"REGRESSION_OBSERVED\"\n    ],\n    \"calculation_keys\": [\n      \"baseline_median_ms\",\n      \"candidate_median_ms\",\n      \"median_regression_pct\"\n    ],\n    \"source_ids\": [\n      \"MATCHED\",\n      \"UNMATCHED\",\n      \"SIGNIFICANCE\"\n    ],\n    \"gap_ids\": [\n      \"statistical-significance\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\
+      \n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 performance-regression-analysis Skill 分析以下场景：新版本结账接口 P95 从 420ms 升至 560ms，但压测机型也发生变化。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 performance-regression-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

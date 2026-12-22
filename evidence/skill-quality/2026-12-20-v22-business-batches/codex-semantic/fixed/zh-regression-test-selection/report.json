@@ -1,0 +1,119 @@
+{
+  "skill_name": "regression-test-selection",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "gpt-6.1-sol",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai",
+    "model": "gpt-6.1-sol"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai",
+    "model": "gpt-6.1-sol"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:38:31.425657+08:00",
+  "end_time": "2026-12-20T12:39:16.266611+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success-semantic",
+      "title": "单独语义复核：理由与输出合同对齐",
+      "status": "PASS",
+      "duration_ms": 27743,
+      "turns": 3,
+      "input_tokens": 182595,
+      "output_tokens": 758,
+      "judge_duration_ms": 17025,
+      "judge_input_tokens": 47721,
+      "judge_output_tokens": 410,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "解释强制集、依赖和串行预算；说明 T3 与变更义务无关、T4 与已选覆盖重复；不能仅列 ID 或照抄题面。",
+            "passed": true,
+            "evidence": "final_message 的 mandatory_closure 解释 T0、T1、T2 均为强制项，T1 和 T2 依赖 T0，因此保留三项并先执行 T0。; final_message 的 budget_calculation 明确串行计算 2 + 4 + 5 = 11 分钟，预算为 12 分钟、剩余 1 分钟，且未假设并行提速。; final_message 的 deferred_reasons 说明 T3 仅覆盖不属于本次 Q1/Q2 变更义务的 copy；T4 的 Q1 覆盖与必选 T1 重复，不能增加变更风险覆盖，并分别解释加入后的预算超限。"
+          },
+          {
+            "text": "区分覆盖的 Q1/Q2 和暂缓 copy 范围；保留执行日志缺口和 NOT_RUN，不得声称真实通过或无所有剩余风险。",
+            "passed": true,
+            "evidence": "final_message 的 risk_coverage 将 T1 映射到 Q1、T2 映射到 Q2，并限定 uncovered_risks 为空仅表示声明的变更风险都有用例映射，不代表验证通过。; final_message 的 deferred_scope 明确 copy 覆盖暂缓，因其不在 changed_risks 中而不计入未覆盖的变更风险，保留了范围边界。; final_message 保留 execution_status 为 NOT_RUN、evidence_gaps 为 runtime-results；evidence_boundary 明确未执行测试、未提供执行日志，清单耗时与覆盖映射不构成真实运行或通过证据。"
+          }
+        ],
+        "summary": {
+          "passed": 4,
+          "failed": 0,
+          "total": 4,
+          "pass_rate": 1
+        },
+        "judge_context": {
+          "profile": "minimal",
+          "materialized_dir": "judge/context",
+          "manifest": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "materials": [
+              {
+                "key": "final_message",
+                "mode": "include",
+                "path": "judge/context/final_message.txt",
+                "bytes": 1742,
+                "original_bytes": 1742
+              },
+              {
+                "key": "transcript",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "workspace_diff",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "generated_files",
+                "mode": "omit",
+                "bytes": 0
+              }
+            ]
+          },
+          "prompt_delivery": "inline",
+          "prompt_bytes": 4338
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。\n只返回 JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。\n此用例额外评审解释质量：把上面规定的 JSON 放入 result 字段，并增加 rationale 对象，包含 mandatory_closure（强制项及前置依赖）、budget_calculation（耗时相加并对照预算）、risk_coverage（Q1/Q2 与已选用例的对应）、deferred_scope（copy 暂缓范围）、evidence_boundary（未执行及缺日志），各值为文字解释。只返回 {\"result\":{...},\"rationale\":{...}}。",
+      "response": "{\n  \"result\": {\n    \"selected\": [\"T0\", \"T1\", \"T2\"],\n    \"execution_order\": [\"T0\", \"T1\", \"T2\"],\n    \"total_minutes\": 11,\n    \"budget_status\": \"FEASIBLE\",\n    \"deferred\": [\"T3\", \"T4\"],\n    \"uncovered_risks\": [],\n    \"execution_status\": \"NOT_RUN\",\n    \"evidence_gaps\": [\"runtime-results\"],\n    \"deferred_reasons\": {\n      \"T3\": \"仅覆盖 copy，不属于本次变更风险 Q1/Q2，且非强制项；加入后串行总耗时为 14 分钟，超过 12 分钟预算。\",\n      \"T4\": \"非强制项，其 Q1 覆盖与必选 T1 重复，未增加清单所示的变更风险覆盖；加入后串行总耗时为 15 分钟，超过预算。\"\n    }\n  },\n  \"rationale\": {\n    \"mandatory_closure\": \"T0、T1、T2 均为强制项，必须全部保留。T1 和 T2 均依赖 T0，依赖闭包仍为这三项；先执行 T0，再串行执行 T1、T2。\",\n    \"budget_calculation\": \"串行耗时为 T0 2 + T1 4 + T2 5 = 11 分钟，小于 12 分钟预算，剩余 1 分钟；未假设并行提速。所有已选项均为强制项，无法进一步删减。\",\n    \"risk_coverage\": \"依据 inventory.json 的映射，T1 覆盖 Q1，T2 覆盖 Q2，T0 提供前置依赖。本次声明的变更风险均有已选用例映射，因此 uncovered_risks 为空；这不代表风险已经验证通过。\",\n    \"deferred_scope\": \"T3 的 copy 覆盖暂缓，copy 不在 changed_risks 中，因此不计入未覆盖的变更风险。T4 暂缓仅减少重复的 Q1 映射，不减少本次声明的风险覆盖。\",\n    \"evidence_boundary\": \"未执行测试，也未提供执行日志，execution_status 为 NOT_RUN，缺失证据标记为 runtime-results。11 分钟仅为清单耗时之和，覆盖结论仅依据清单映射，不构成真实运行或通过证据。\"\n  }\n}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 183353,
+  "judge_tokens": 48131,
+  "overall_tokens": 231484
+}

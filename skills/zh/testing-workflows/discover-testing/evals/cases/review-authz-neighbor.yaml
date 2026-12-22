@@ -1,12 +1,13 @@
 id: review-authz-neighbor
-title: "discover-testing: sourced repair regression"
+title: 无答案提示的近邻路由与宿主证据
 input:
-  prompt: |
-    Use discover-testing.
-    只分析以下脱敏静态材料，不执行外部操作。按主 Prompt 给出理由、来源、信息缺口和最小验证。最后附表 `ID | DECISION | Evidence`，每个 ID 一行，DECISION 使用所给枚举之一。PASS/FAIL 只表示材料比较，不代表真实测试执行。
-    Allowed DECISION values: authorization-testing.
+  prompt: '请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。
 
-    Route a request to check userA can read userB's record by changing objectID; login is already valid. The target is not installed. Name the canonical target and availability gap. Append a table row `ROUTE | <exact canonical ID> | availability evidence`. The DECISION cell here is the canonical target ID.
+    登录已经成功。检查 userA 修改 objectID 后是否能够读取 userB 的记录。
+
+    可信宿主清单 H1：包内目录中的能力均未安装。
+
+    最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。'
 expect:
   exit_code: 0
 judge:

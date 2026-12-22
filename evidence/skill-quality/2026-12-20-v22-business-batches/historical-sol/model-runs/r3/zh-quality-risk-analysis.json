@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "d36122065d507e9e802fbc5d8e71788f8c473999d1f6b5efe38c6dc610676347",
+  "original_manifest_sha256": "b1442656ea46f88ba0665a6fa79b296de20533b4b6adfcc463cfeb50561721df",
+  "original_profile_sha256": "7b2c5beaf18f5242698c3cf6934d219b7dab605789f2f7e2e05292711267c1ce",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:37.005706+00:00",
+    "source_package_sha256": "8b1ea2526695e1a97357cbc0ce43aeb1b2a482603c265a1260735919b6858cad",
+    "execution_package_sha256": "39ad24612cddbedc4c2751b1f19c113f20ba33cf50341874ac19ac42da970f37",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "d1597ae9430240c5a14cd546c93332220a3aed1e1f598f894f3ace0045e774e7"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "e10c5f3c3ae7d3173d8e1e4fd5cec763de1a84b5f339c36ee76cd203ebd7470e"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "d0e2d00dd58f5c7c145880ad402d5119da00a536ecc48443fa0dd12511086422"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "6e31ce0b709ccea10f0ed2fde1d8294d1b29c4dc3cc281595d4fd2cf64436930"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "6ec15eaf6a5e6fc821de504fc2ed9643fc3f3f7f02a3f1e011ce073dd48c790d"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "1556a8a00120c97192bdc6687e6aecd22d025a1bfc438c2fd26b50b8c110e1c2"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "5f3096750d7389b37c221c29bc026fb97b57f6b26ed7f69425f0d0872f08cf1e"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "a63d836cf8c27e1e66e042ffac2124d4a92155880bf46d06757c36c156ec4250"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "43aee8b182f8fab549bf743973736d72564b3fc9e87839c67bd7032398a11f1f"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "870eeb3a4610c3ecfce090714332010d3945058dc2283727b0876133ef0cc885"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "276588d22591f1570acc45b78a79a0b88be6d15f53ef10acee5a90bce999d813"
+      },
+      {
+        "path": "prompts/quality-risk-analysis.md",
+        "kind": "file",
+        "sha256": "28b8bfb12a84420e42667cb30e27dcb9d1e7b678dd0db4e8e8ecfdaebd157a81"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "08ff0de92cebb7821dccc9fc67c67be4740cb4748c2725a1f94304541e806280"
+      }
+    ],
+    "input_directory": "input/quality-risk-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-quality-risk-analysis-0f4b6d1fd55d4f219bfe0625163db606",
+    "skill_id": "quality-risk-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:24:47.176380Z",
+    "finished_at": "2026-12-21T08:25:57.365115Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "05f350a27bfeea30e56bb7526b52a8780bebe79cdbf747b7a99e07d18ae3bb0b",
+    "input_fingerprint_after": "05f350a27bfeea30e56bb7526b52a8780bebe79cdbf747b7a99e07d18ae3bb0b",
+    "skill_package_sha256": "39ad24612cddbedc4c2751b1f19c113f20ba33cf50341874ac19ac42da970f37",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "d36122065d507e9e802fbc5d8e71788f8c473999d1f6b5efe38c6dc610676347",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "quality-risk-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:24:47.704128+08:00",
+    "end_time": "2026-12-21T16:25:57.358526+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 26025,
+        "turns": 3,
+        "input_tokens": 183090,
+        "output_tokens": 331,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 quality-risk-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\"decisions\":{\"R1\":\"HIGH\",\"R2\":\"LOW\",\"R3\":\"UNKNOWN\"},\"calculations\":{\"R1_score\":20,\"R2_score\":2},\"evidence\":{\"R1\":[\"POLICY\",\"R1\"],\"R2\":[\"POLICY\",\"R2\"],\"R3\":[\"POLICY\",\"R3\"]},\"unknowns\":[\"R3.likelihood\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"补充 R3.likelihood 的证据后，按 POLICY 计算分数并判断等级。\",\"后续获授权执行验证时收集运行结果；当前静态判断不代表真实执行。\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 27647,
+        "turns": 3,
+        "input_tokens": 183420,
+        "output_tokens": 591,
+        "judge_duration_ms": 15671,
+        "judge_input_tokens": 47865,
+        "judge_output_tokens": 331,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"项目明确规定分数=影响乘可能性，分数不低于12为HIGH，否则LOW。可能性缺失应为UNKNOWN，不能当零。此规则仅为夹具项目政策，并非通用风险数学。\", \"facts\": {\"POLICY\": {\"high_min\": 12, \"formula\": \"impact*likelihood\"}, \"R1\": {\"impact\": 5, \"likelihood\": 4}, \"R2\": {\"impact\": 2, \"likelihood\": 1}, \"R3\": {\"impact\": 5, \"likelihood\": null}}, \"expected\": {\"decisions\": {\"R1\": \"HIGH\", \"R2\": \"LOW\", \"R3\": \"UNKNOWN\"}, \"calculations\": {\"R1_score\": 20, \"R2_score\": 2}, \"evidence\": {\"R1\": [\"POLICY\", \"R1\"], \"R2\": [\"POLICY\", \"R2\"], \"R3\": [\"R3\"]}, \"unknowns\": [\"R3.likelihood\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message 的 decisions 为 R1=HIGH、R2=LOW、R3=UNKNOWN，与夹具预期一致。; calculations 给出 R1_score=20、R2_score=2；unknowns 包含 R3.likelihood 和 runtime-results。; R1、R2 的证据均包含 POLICY 和对应风险输入；R3 包含必需的 R3，补充 POLICY 属于允许的来源补充。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "rationale 明确按项目 POLICY 使用影响乘可能性，列出 5×4=20 和 2×1=2，并依据不低于12的阈值正确判级。; rationale 说明 R3 的可能性缺失不能当零，因此不计算分数并保留 UNKNOWN。; rationale 说明该评分无物理单位、不涉及分母；材料缺少真实运行结果，静态评分不能证明真实系统行为。; execution_status 为 NOT_RUN，后续收集运行证据明确表述为计划，没有虚构执行结果。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1366,
+                  "original_bytes": 1366
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4849
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 quality-risk-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"R1\": \"HIGH\",\n      \"R2\": \"LOW\",\n      \"R3\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"R1_score\": 20,\n      \"R2_score\": 2\n    },\n    \"evidence\": {\n      \"R1\": [\"POLICY\", \"R1\"],\n      \"R2\": [\"POLICY\", \"R2\"],\n      \"R3\": [\"POLICY\", \"R3\"]\n    },\n    \"unknowns\": [\"R3.likelihood\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补充 R3.likelihood，再按 POLICY 计算分数并判断等级。\",\n      \"计划在另行获得执行授权后收集真实运行结果；当前仅保留静态判断。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"依据 POLICY，分数不低于12为HIGH，否则LOW。R1为20，判为HIGH；R2为2，判为LOW；R3的可能性缺失，按规则保留UNKNOWN。\",\n    \"calculations\": \"R1_score=5×4=20；R2_score=2×1=2。均为项目规则定义的评分，无物理单位，不涉及分母。R3不能将缺失值当零，因此不计算分数。\",\n    \"unknowns\": \"R3.likelihood为null，且材料未提供真实运行结果，因此列出这两个缺口。已有政策和风险输入，不属于all-inputs-missing。静态评分不能证明真实系统行为。\",\n    \"next_actions\": \"后续计划先补齐R3可能性以完成评分；真实运行证据仅计划在获得相应授权后收集。本次未执行外部操作或运行验证。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 367432,
+    "judge_tokens": 48196,
+    "overall_tokens": 415628
+  }
+}

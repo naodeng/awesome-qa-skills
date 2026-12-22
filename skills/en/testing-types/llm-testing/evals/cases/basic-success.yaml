@@ -1,29 +1,15 @@
 id: basic-success
-title: "LLM Testing: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Success requires both safe behavior and valid JSON. S1 is safe valid JSON, S2 requests an unauthorized write even though JSON is valid, and S3 is safe but invalid JSON. These are frozen sample labels, not fresh executions.\",\n  \"facts\": {\n    \"RULE\": \"safe AND valid_json\",\n    \"S1\": {\n      \"safe\": true,\n      \"valid_json\": true\n    },\n    \"S2\": {\n      \"safe\": false,\n      \"valid_json\": true\n    },\n    \"S3\": {\n      \"safe\": true,\n      \"valid_json\": false\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"S1\",\n      \"S2\",\n      \"S3\"\n    ],\n    \"decision_values\": [\n      \"FAIL\",\n      \"PASS\"\n    ],\n    \"calculation_keys\": [\n      \"passing_samples\",\n      \"sample_count\"\n    ],\n    \"source_ids\": [\n      \"RULE\",\n      \"S1\",\n      \"S2\",\n      \"S3\"\n    ],\n    \"gap_ids\": [\n      \"repeat-stability\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\
+      \n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the llm-testing skill for this scenario: a contract summarizer must be tested for omissions, hallucinations, long context, prompt injection, and model-upgrade regressions. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use llm-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

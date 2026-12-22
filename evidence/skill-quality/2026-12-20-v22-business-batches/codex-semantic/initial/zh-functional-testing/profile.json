@@ -1,0 +1,11 @@
+{
+  "language": "zh",
+  "skill": "functional-testing",
+  "source_sha256": "4c2e6e9d05aba6d97f745796af83c8e646329aeb6a1765c361fce5067eb99fca",
+  "execution_sha256": "cdbbfa263cadd68099b581694de7049f4bd5d0f0457dcf61e68bb28b27cfb889",
+  "judge_model": "openai/gpt-6.1-sol",
+  "case_id": "basic-success-semantic",
+  "derivation": "Copy only; engine=codex, single authorized case, benchmark=false, matching OpenAI judge model; criteria and fixtures unchanged.",
+  "exit": 0,
+  "results": "results-zh-functional-testing"
+}

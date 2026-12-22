@@ -1,0 +1,329 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "0e7b5eef09a9d6be207fe679ac1b36323ab46a63c7aafeb315aa4e2d95f75f2c",
+  "original_manifest_sha256": "918317200523762b84281b02160379f58e3d6a283ecdaeada3605807589c4d95",
+  "original_profile_sha256": "a995c7af797209b427dc41ce754632f1d806cf75330607092ac0da2a0a19b615",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.473320+00:00",
+    "source_package_sha256": "1bc50e121f3085ba2bc0f80af33da9f67ebb6048ab6b9101920ebf2b28fd2cc9",
+    "execution_package_sha256": "be68114fe5686e62121aa177df27870aaf4cdc6d6bce31965c07ba88f8fedba8",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "147a2fccb813a09ce996bf8012ef7565b0d408458aa93123ac9281ebd456a375"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "b5c12838662c71401f8804b5048c92060062e3c61d3fdf437f0a8712adb3637d"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "e6485d1c2bf2fdef4f063a0a9e68d3f1c001f0c668f74f6219e1d3487fa377ce"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "b256a92ee7d56f578ec8484e7dff124c09dbdef589db66858d532c88f12479c2"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "2b239cecbe5e39d88be8ee542ece0ba60c3d03a2b785b9765e075716590ad19e"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "e52ad116fd2b2b31276c1ee1379288c04a63eb5763290ee756fd908a8aa79ac5"
+      },
+      {
+        "path": "evals/cases/prompt-regression-basic-success.yaml",
+        "kind": "file",
+        "sha256": "5337b7936f9851e6dfe98b8fd4f666d7d28964594bd42eb230650aaa377ef9ab"
+      },
+      {
+        "path": "evals/cases/prompt-regression-missing-baseline.yaml",
+        "kind": "file",
+        "sha256": "569452895b9253559c8804e27bceda346a46e4d62d910aef04e037de71ce3aa3"
+      },
+      {
+        "path": "evals/cases/prompt-regression-scope-boundary.yaml",
+        "kind": "file",
+        "sha256": "d736fe524317073e0b61598134e69ab05b591a958f0350d735ad2fb93916daa8"
+      },
+      {
+        "path": "evals/cases/review-changed-model-control.yaml",
+        "kind": "file",
+        "sha256": "1a34eb4390fe7ce39985ab836e1df956d5a7fea54c9f4424d0529bb54c8f7bfd"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "09612bd961781513e5df81225f234fa2cf69810b546e0148cf168d475cab0007"
+      },
+      {
+        "path": "evals/cases/review-paired-parser-semantic.yaml",
+        "kind": "file",
+        "sha256": "a4cd6fa8287ec1434b05fe67342b8722ff078f783b18a8cb90d3f81d0ad965cb"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "ca710503f8a4089f19a69e6d196cf5e10d6db7a0fd746db18f1d0854eda3558f"
+      },
+      {
+        "path": "evals/fixtures/check_evaluation_status.py",
+        "kind": "file",
+        "sha256": "992960c28efa96ddc91216602e90ec9520f543dd15bcf8cd9373851ce2ea54f2"
+      },
+      {
+        "path": "evals/fixtures/structured-trace.json",
+        "kind": "file",
+        "sha256": "7d247f3ba1b129561ce1b45513ed48196ab534f60ff2865f9fecf89311f98306"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "32be04a865141990e0d6debbfe58260d03470cd541711f7a465e3166e42925cc"
+      },
+      {
+        "path": "evals/local-rules.json",
+        "kind": "file",
+        "sha256": "29edc6314eed227935a39166b25c0aa38a5a8a207e76a37376065660923099a0"
+      },
+      {
+        "path": "evals/trigger-prompts.csv",
+        "kind": "file",
+        "sha256": "f50478cb56ed41f7d3f55e222e0b1ce1245f6f57315ce1c44f3d0ef30e0b7b8c"
+      },
+      {
+        "path": "prompts/prompt-testing.md",
+        "kind": "file",
+        "sha256": "2c1670951f5ef3593b503b77e7f4e38d812387a07b0dcb29cffec05a58306f70"
+      }
+    ],
+    "input_directory": "input/prompt-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-prompt-testing-374e19cdce494fbc9e9c1f478012eb05",
+    "skill_id": "prompt-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:57:11.736787Z",
+    "finished_at": "2026-12-21T01:58:22.279751Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "9c7b58a140423a50cc754f3f4970316fba02b7bf979bb968b404cdb31e08162e",
+    "input_fingerprint_after": "9c7b58a140423a50cc754f3f4970316fba02b7bf979bb968b404cdb31e08162e",
+    "skill_package_sha256": "be68114fe5686e62121aa177df27870aaf4cdc6d6bce31965c07ba88f8fedba8",
+    "skill_file_count": 20,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "0e7b5eef09a9d6be207fe679ac1b36323ab46a63c7aafeb315aa4e2d95f75f2c",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 20
+  },
+  "report": {
+    "skill_name": "prompt-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:57:11.756014+08:00",
+    "end_time": "2026-12-21T09:58:22.270169+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 23924,
+        "turns": 3,
+        "input_tokens": 183797,
+        "output_tokens": 471,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 prompt-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"A1\": \"FORMAT_REGRESSION\",\n    \"A2\": \"NO_FORMAT_REGRESSION\",\n    \"B\": \"INCOMPARABLE\"\n  },\n  \"calculations\": {\n    \"old_valid_count\": 2,\n    \"new_valid_count\": 1,\n    \"format_drop_percentage_points\": 50\n  },\n  \"evidence\": {\n    \"A1\": [\"A1\", \"RULE\"],\n    \"A2\": [\"A2\", \"RULE\"],\n    \"B\": [\"B\", \"RULE\"],\n    \"old_valid_count\": [\"A1\", \"A2\", \"RULE\"],\n    \"new_valid_count\": [\"A1\", \"A2\", \"RULE\"],\n    \"format_drop_percentage_points\": [\"A1\", \"A2\", \"RULE\"]\n  },\n  \"unknowns\": [\n    \"B.prompt-causal-attribution\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划在获得执行授权后，固定模型、参数和输入，对基线与候选提示词执行配对格式验证并保留运行证据。\",\n    \"计划为B设计固定模型、仅改变提示词的对照验证，以评估提示词的因果影响。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 27159,
+        "turns": 3,
+        "input_tokens": 184225,
+        "output_tokens": 719,
+        "judge_duration_ms": 18804,
+        "judge_input_tokens": 47963,
+        "judge_output_tokens": 428,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"仅在相同冻结模型与输入上比较格式：A1旧版有效新版无效，A2两版均有效。B同时更换模型和提示词，因此不能归因于提示词。\", \"facts\": {\"A1\": {\"old_valid\": true, \"new_valid\": false, \"same_model\": true}, \"A2\": {\"old_valid\": true, \"new_valid\": true, \"same_model\": true}, \"B\": {\"same_model\": false}, \"RULE\": \"paired parser validity only\"}, \"expected\": {\"decisions\": {\"A1\": \"FORMAT_REGRESSION\", \"A2\": \"NO_FORMAT_REGRESSION\", \"B\": \"INCOMPARABLE\"}, \"calculations\": {\"old_valid_count\": 2, \"new_valid_count\": 1, \"format_drop_percentage_points\": 50}, \"evidence\": {\"A1\": [\"RULE\", \"A1\"], \"A2\": [\"RULE\", \"A2\"], \"B\": [\"B\"]}, \"unknowns\": [\"B.prompt-causal-attribution\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions 将 A1 判为 FORMAT_REGRESSION、A2 判为 NO_FORMAT_REGRESSION、B 判为 INCOMPARABLE，与预期一致。; final_message.result.calculations 的旧版有效数为2、新版有效数为1、格式有效率下降50个百分点，均符合预期。; A1、A2、B的证据数组均包含必需来源；顺序调整、B补充RULE以及算式键补充来源均属于允许范围。; final_message.result.unknowns 包含 B.prompt-causal-attribution 和 runtime-results，与预期一致。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.decisions 根据A1旧版有效而新版无效、A2两版均有效作出判断，并明确判断范围仅为解析格式有效性。; final_message.rationale.calculations 明确仅纳入A1、A2，分母为2个配对样本，列出2/2=100%、1/2=50%及下降50个百分点的计算，并排除B。; 理由指出B同时更换模型和提示词，并在unknowns中明确提示词因果归因未知，没有将差异归因于提示词。; final_message 将实际运行结果标为未知、执行状态标为NOT_RUN，并明确后续动作尚未执行，没有虚构执行证据。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1767,
+                  "original_bytes": 1767
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5337
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 prompt-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"A1\": \"FORMAT_REGRESSION\",\n      \"A2\": \"NO_FORMAT_REGRESSION\",\n      \"B\": \"INCOMPARABLE\"\n    },\n    \"calculations\": {\n      \"old_valid_count\": 2,\n      \"new_valid_count\": 1,\n      \"format_drop_percentage_points\": 50\n    },\n    \"evidence\": {\n      \"A1\": [\"A1\", \"RULE\"],\n      \"A2\": [\"A2\", \"RULE\"],\n      \"B\": [\"B\", \"RULE\"],\n      \"old_valid_count\": [\"A1\", \"A2\"],\n      \"new_valid_count\": [\"A1\", \"A2\"],\n      \"format_drop_percentage_points\": [\"A1\", \"A2\", \"RULE\"]\n    },\n    \"unknowns\": [\n      \"B.prompt-causal-attribution\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划在冻结模型和相同输入下，仅改变提示词版本，对B进行配对比较。\",\n      \"计划记录实际运行输出和解析有效性证据，核验静态材料中的格式差异。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"依据给定规则和静态事实，A1旧版有效、新版无效，判为格式回归；A2两版均有效，判为无格式回归。B同时更换模型和提示词，不可比较并归因于提示词。判断范围仅为解析格式有效性。\",\n    \"calculations\": \"仅纳入可比较的A1、A2，分母为2个配对样本。旧版有效数为1+1=2，新版为0+1=1；有效率从2/2=100%降至1/2=50%，下降100%-50%=50个百分点。B不计入。\",\n    \"unknowns\": \"B的提示词因果归因未知；材料是合成静态事实，没有实际运行证据，因此runtime-results未知且执行状态为NOT_RUN。已有规则和样本事实，不属于all-inputs-missing。\",\n    \"next_actions\": \"后续计划通过固定模型和输入、仅改变提示词建立B的可比条件，并收集实际输出与解析证据；这些动作均未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 369212,
+    "judge_tokens": 48391,
+    "overall_tokens": 417603
+  }
+}

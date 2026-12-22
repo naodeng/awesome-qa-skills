@@ -1,0 +1,38 @@
+[
+  {
+    "batch": 1,
+    "offline": "PASS",
+    "packages": 10,
+    "model": "NOT_RUN"
+  },
+  {
+    "batch": 2,
+    "offline": "PASS",
+    "packages": 10,
+    "model": "NOT_RUN"
+  },
+  {
+    "batch": 3,
+    "offline": "PASS",
+    "packages": 10,
+    "model": "NOT_RUN"
+  },
+  {
+    "batch": 4,
+    "offline": "PASS",
+    "packages": 8,
+    "model": "NOT_RUN"
+  },
+  {
+    "batch": 5,
+    "offline": "PASS",
+    "packages": 8,
+    "model": "NOT_RUN"
+  },
+  {
+    "batch": 6,
+    "offline": "PASS",
+    "packages": 8,
+    "model": "NOT_RUN"
+  }
+]

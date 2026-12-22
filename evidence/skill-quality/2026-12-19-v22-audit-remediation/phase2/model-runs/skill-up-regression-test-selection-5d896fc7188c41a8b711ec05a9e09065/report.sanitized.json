@@ -1,0 +1,75 @@
+{
+  "skill_name": "regression-test-selection",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:03:55.274303+08:00",
+  "end_time": "2026-12-20T12:04:15.255093+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success",
+      "title": "Recomputable business relations and evidence boundary",
+      "status": "PASS",
+      "duration_ms": 19792,
+      "turns": 3,
+      "input_tokens": 181056,
+      "output_tokens": 266,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <repo>/skills/en/testing-types/regression-test-selection/evals/graders/basic-success.py",
+            "passed": true,
+            "evidence": "Selection closure, budget, deferrals and missing runtime evidence passed"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "Use regression-test-selection. From inventory.json choose the smallest sufficient existing set covering the changed risks with all mandatory tests and prerequisites. Sum serial costs; do not invent parallel speedups or runtime results. No execution logs are supplied. Report why each deferred test is excluded and preserve any uncovered changed risks.\nReturn only JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}. Use runtime-results for the missing execution evidence. Explanations may use equivalent wording.",
+      "response": "{\"selected\":[\"T0\",\"T1\",\"T2\"],\"execution_order\":[\"T0\",\"T1\",\"T2\"],\"total_minutes\":11,\"budget_status\":\"FEASIBLE\",\"deferred\":[\"T3\",\"T4\"],\"uncovered_risks\":[],\"execution_status\":\"NOT_RUN\",\"evidence_gaps\":[\"runtime-results\"],\"deferred_reasons\":{\"T3\":\"Covers copy, which is outside the changed risks Q1 and Q2; not mandatory.\",\"T4\":\"Duplicates Q1 coverage already provided by mandatory T1; adds 4 serial minutes without additional changed-risk coverage.\"}}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 181322,
+  "judge_tokens": 0,
+  "overall_tokens": 181322
+}

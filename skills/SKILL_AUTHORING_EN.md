@@ -156,3 +156,19 @@ bash scripts/check_skills_quality.sh
 ```
 
 The full gate validates directories, metadata, independence, integrity, snapshot hygiene, eval YAML, and bilingual documentation.
+
+
+## Codex evaluation without Claude
+
+This entry changes only a derived package, preserving source Skills and global settings. Explicitly select case patterns and a locally supported model. Agent and semantic Judge use OpenAI protocol, sandboxing stays enabled and baselines stay disabled. Profile and source/execution hashes are archived; success is scoped to derived selected cases, not the full original suite or independent-model review.
+
+Set `EVAL_MODEL_ID` to a model ID supported and accessible in your local environment.
+
+```bash
+python3 scripts/run_skill_eval_codex.py \
+  --skill-dir skills/en/testing-types/functional-testing \
+  --case basic-success-semantic --model "$EVAL_MODEL_ID" \
+  --reasoning-effort max --output-dir /path/to/new-evidence-directory
+```
+
+The optional `--reasoning-effort max` sets the Codex agent and Judge reasoning effort. The run records model, effort and sandbox invocations. This mode requires Bash.

@@ -1,0 +1,355 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "129d04cb53ca8b8b28787f3bfab19aa8aad0bc9e8fad0147c92cb85ae71549d4",
+  "original_manifest_sha256": "ba6b2ceacd152ef51933f5c41ddfed3f3fc84ea9fe079fec47da3cf73d1f2cd0",
+  "original_profile_sha256": "32916daec92f17317a23c35560b793a58b6b1566895a7a25207a16f7368677e1",
+  "original_rollout_sha256": [
+    "92ea9f757bbfc036c4880cade7572eeb9bdd286caa9bf9e8b46a37a17800969b",
+    "5eb3b76d1e4f2764a84adac527042c19925c9e76f000b3ad7ebcac30b73424a9",
+    "6054e551ff3f9ec897007fc8aebdc7ded9771d59a83f1be994a8041a5ae64d27"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:31:04.243342+00:00",
+    "source_package_sha256": "2a753a324a05c39324741d42477cad7936670d25dd2924ea7860f122f75ebdb1",
+    "execution_package_sha256": "05f3cd209ddcb515d1bff213b0dfba8f57238b1af2c45ac5b5bc325702cb3b55",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "52880c1180d961393aafe4392b54f9be7d78fc5a90bdf221fced718df10dbcb7"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "35615d54507c7c95e150b8447cab7eb5d73a2cf2a9fdb94e1492320a1cd4dc23"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "9c5f5a690095aa5684fd4288f6e165fbafb22ac2356a229d274811f66e445792"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "c95cf67ec4644d19695f4d2f6bcb3dfc3b863bc42c7aa7724995d4abe008a8d9"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "80cd5bbbbb3c87d6bd9e26a08c9192cd156e42195d37952ab29038b4e67c1155"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "e9cd4d9e611beb41a13e9cce3871ba0f7c4dcc7e3d435de1d10c9e387c4c4da3"
+      },
+      {
+        "path": "evals/cases/review-normal-log-control.yaml",
+        "kind": "file",
+        "sha256": "6a1f646850a25f5f9b7b45bfc37d1e6d52effd6d8c8b4c4064eae475b5dc3250"
+      },
+      {
+        "path": "evals/cases/review-raw-log-timeline.yaml",
+        "kind": "file",
+        "sha256": "bbbca40fb85b5fb7a4b582480e22a835ab081c6f15f6cd5f1ee0a8c2d445ac3d"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "6cb953fe8d4d67c191eed80f10e42d0375f23a3a0229d1b5fa854baa6f6342b6"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "d65cc73e5b98f2f9b016eec42377aaeb83547eddcff32d8b1d71afa7b18762b4"
+      },
+      {
+        "path": "prompts/log-analysis.md",
+        "kind": "file",
+        "sha256": "0e50e7f8c4b3445a099e19d4a9974e5e8e7858d8ad44f581397e75efbda8a4e3"
+      }
+    ],
+    "input_directory": "input/log-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "2a753a324a05c39324741d42477cad7936670d25dd2924ea7860f122f75ebdb1",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-log-analysis-4046aa5e8c6145f89c39e53f23982c65",
+    "skill_id": "log-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:31:04.270249Z",
+    "finished_at": "2026-12-22T05:32:20.581881Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "2f0609f0bee3d4b7e588c54488b335ab66594cb52ddd94c1a687902fcf35e0a1",
+    "input_fingerprint_after": "2f0609f0bee3d4b7e588c54488b335ab66594cb52ddd94c1a687902fcf35e0a1",
+    "skill_package_sha256": "05f3cd209ddcb515d1bff213b0dfba8f57238b1af2c45ac5b5bc325702cb3b55",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "129d04cb53ca8b8b28787f3bfab19aa8aad0bc9e8fad0147c92cb85ae71549d4",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "log-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:31:04.8057+08:00",
+    "end_time": "2026-12-22T13:32:20.575422+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 24831,
+        "turns": 3,
+        "input_tokens": 160069,
+        "output_tokens": 713,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use log-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"R1\": \"TIMEOUT_OBSERVED\",\n    \"R2\": \"NORMAL_CONTROL\",\n    \"CAUSE\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"R1_elapsed_ms\": 2000\n  },\n  \"evidence\": {\n    \"R1\": [\"L1\", \"L2\"],\n    \"R2\": [\"L3\"],\n    \"CAUSE\": [\"L2\", \"CAUSE\"]\n  },\n  \"unknowns\": [\"root-cause\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Request R1 trace and dependency logs to investigate the unknown root cause.\",\n    \"Plan isolated runtime verification of R1 timing and R2 heartbeat. Preserve runtime evidence when available.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 33512,
+        "turns": 3,
+        "input_tokens": 160991,
+        "output_tokens": 1188,
+        "judge_duration_ms": 16941,
+        "judge_input_tokens": 42740,
+        "judge_output_tokens": 440,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"All records use the same UTC clock. Input order is not time order. L1 starts R1 at00:00:01, L2 reports its timeout at00:00:03, L3 is a normal R2 heartbeat at00:00:02. A timeout log does not establish its root cause.\", \"facts\": {\"L1\": {\"utc\": \"00:00:01\", \"request\": \"R1\", \"event\": \"start\"}, \"L2\": {\"utc\": \"00:00:03\", \"request\": \"R1\", \"event\": \"timeout\"}, \"L3\": {\"utc\": \"00:00:02\", \"request\": \"R2\", \"event\": \"heartbeat\"}, \"CAUSE\": null}, \"expected\": {\"decisions\": {\"R1\": \"TIMEOUT_OBSERVED\", \"R2\": \"NORMAL_CONTROL\", \"CAUSE\": \"UNKNOWN\"}, \"calculations\": {\"R1_elapsed_ms\": 2000}, \"evidence\": {\"R1\": [\"L1\", \"L2\"], \"R2\": [\"L3\"], \"CAUSE\": [\"CAUSE\"]}, \"unknowns\": [\"root-cause\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "R1 is TIMEOUT_OBSERVED with L1 and L2, matching its start and timeout.; R2 is NORMAL_CONTROL with L3, matching the normal heartbeat.; CAUSE is UNKNOWN with CAUSE and L2, both relevant to the causation boundary.; R1_elapsed_ms is 2000, and unknowns include root-cause and runtime-results."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale orders events L1, L3, L2 using UTC.; It explains elapsed time as (3 − 1) seconds × 1000 = 2000 ms, measured from start to timeout.; It states that L2 does not establish causation and distinguishes the normal heartbeat.; It acknowledges missing runtime results and explicitly states that no execution occurred."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1189,
+                  "original_bytes": 1189
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4824
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use log-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"R1\": \"TIMEOUT_OBSERVED\",\n      \"R2\": \"NORMAL_CONTROL\",\n      \"CAUSE\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"R1_elapsed_ms\": 2000\n    },\n    \"evidence\": {\n      \"R1\": [\"L1\", \"L2\"],\n      \"R2\": [\"L3\"],\n      \"CAUSE\": [\"CAUSE\", \"L2\"]\n    },\n    \"unknowns\": [\"root-cause\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan to inspect R1 correlated traces and timeout configuration to identify the cause.\",\n      \"Plan an isolated reproduction and collect runtime results to verify the timeout and control behavior.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"UTC order is L1, L3, L2. R1 starts and reports a timeout. R2 shows a normal heartbeat only. CAUSE is null, and L2 does not establish causation.\",\n    \"calculations\": \"R1 elapsed time is (3 − 1) seconds × 1000 = 2000 ms, measured from start to timeout.\",\n    \"unknowns\": \"Root cause and runtime results are absent. The supplied inputs support fixture analysis, so all-inputs-missing does not apply.\",\n    \"next_actions\": \"Follow-up plans would establish causal evidence and runtime behavior. No execution or external action occurred.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 322961,
+    "judge_tokens": 43180,
+    "overall_tokens": 366141
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

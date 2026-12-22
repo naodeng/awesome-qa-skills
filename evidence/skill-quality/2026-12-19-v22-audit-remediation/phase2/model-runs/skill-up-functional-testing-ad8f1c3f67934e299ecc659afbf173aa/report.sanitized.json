@@ -1,0 +1,75 @@
+{
+  "skill_name": "functional-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:02:04.614265+08:00",
+  "end_time": "2026-12-20T12:02:32.486187+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success",
+      "title": "Recomputable business relations and evidence boundary",
+      "status": "PASS",
+      "duration_ms": 27420,
+      "turns": 3,
+      "input_tokens": 181153,
+      "output_tokens": 622,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <repo>/skills/en/testing-types/functional-testing/evals/graders/basic-success.py",
+            "passed": true,
+            "evidence": "Payment scenario relations and unexecuted evidence status passed"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "Use functional-testing. Design scenarios only; no runtime evidence or permission to execute is supplied.\nRules: confirmed payment requires order.status=PAID and exactly one ledger credit; a callback timeout does not reveal whether payment committed; retry of a confirmed callback must not add a second credit; a PENDING unpaid order has zero credits and cannot ship. All four risks are P0 for this release.\nCover triggers PAY_CONFIRMED, CALLBACK_TIMEOUT, CALLBACK_RETRY (after confirmed payment), and SHIP_PENDING. Return only JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}.\nUse PAID/PENDING/UNKNOWN for expected_order, ALLOW/HOLD for shipment, null for an unknown credit count. Name order.status and ledger.credits as evidence to obtain, not observed results. Explain each expected outcome in your own words.",
+      "response": "{\n  \"execution_status\": \"NOT_RUN\",\n  \"scenarios\": [\n    {\n      \"trigger\": \"PAY_CONFIRMED\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"Obtain order.status to verify PAID.\",\n        \"Obtain ledger.credits for this order to verify exactly one credit.\"\n      ],\n      \"rationale\": \"Confirmed payment must persist a paid order and one credit, satisfying the supplied payment condition for shipping.\"\n    },\n    {\n      \"trigger\": \"CALLBACK_TIMEOUT\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"UNKNOWN\",\n      \"expected_credits\": null,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"Obtain order.status to determine whether payment committed.\",\n        \"Obtain ledger.credits for this order to determine the actual credit count.\"\n      ],\n      \"rationale\": \"A timeout leaves the payment outcome unresolved. Hold shipping until business state establishes whether payment committed.\"\n    },\n    {\n      \"trigger\": \"CALLBACK_RETRY\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"Obtain order.status before and after retry to verify it remains PAID.\",\n        \"Obtain ledger.credits for this order before and after retry to verify the count remains exactly one.\"\n      ],\n      \"rationale\": \"Retrying after confirmed payment must preserve the paid state and existing single credit; duplicate delivery must not credit the order again.\"\n    },\n    {\n      \"trigger\": \"SHIP_PENDING\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PENDING\",\n      \"expected_credits\": 0,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"Obtain order.status before and after the shipment attempt to verify PENDING.\",\n        \"Obtain ledger.credits for this order to verify zero credits.\",\n        \"Obtain shipment outcome evidence to verify shipping was blocked.\"\n      ],\n      \"rationale\": \"Attempting to ship an unpaid pending order must leave it pending with zero credits and block shipment.\"\n    }\n  ]\n}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 181775,
+  "judge_tokens": 0,
+  "overall_tokens": 181775
+}

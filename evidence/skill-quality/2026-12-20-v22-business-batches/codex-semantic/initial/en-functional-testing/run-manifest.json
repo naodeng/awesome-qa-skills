@@ -1,0 +1,32 @@
+{
+  "record_version": "skill-up-run-manifest/v1",
+  "run_id": "skill-up-functional-testing-0fdcb277734d48a281843ffc3c02219d",
+  "skill_id": "functional-testing",
+  "status": "FAIL",
+  "started_at": "2026-12-20T04:31:55.553439Z",
+  "finished_at": "2026-12-20T04:32:43.055750Z",
+  "runner": {
+    "name": "skill-up",
+    "version": "skill-up version 0.15.0"
+  },
+  "engine": "codex",
+  "engine_version": "codex-cli 0.171.0",
+  "commit_sha": "unknown",
+  "dirty_path_count": null,
+  "input_fingerprint": "650497539173e66cb262727247daabccbcce0489b04c2d00261641ee587acc1d",
+  "input_fingerprint_after": "650497539173e66cb262727247daabccbcce0489b04c2d00261641ee587acc1d",
+  "skill_package_sha256": "31766d064cae2eccaaad28a1716fd1d4d60273e7850a676c1aa8f3ac9e5932ed",
+  "skill_file_count": 54,
+  "raw_report_path": "iteration-1/report.json",
+  "raw_report_sha256": "cab9d1d5a422c8bc99542274eaaf071e29c7f84779a607d1afbd41f9e104784f",
+  "process_exit_code": 1,
+  "cases": [
+    {
+      "case_id": "basic-success-semantic",
+      "status": "FAIL"
+    }
+  ],
+  "error": null,
+  "stale_reason": null,
+  "skill_file_count_after": 54
+}

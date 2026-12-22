@@ -1,0 +1,289 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "fe0f2e561e871ae2f32cbd55d4ab56071d8acdf60229a19ca8b210940bc3b806",
+  "original_manifest_sha256": "1660882d861fada89200d3065f77273b46e52eed0f6caf8e2e823ff3743c2b91",
+  "original_profile_sha256": "409b74885ca5223de31cce77a4f8eeff57a4eb5d280e33643f0c923458d5fac1",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:36.383850+00:00",
+    "source_package_sha256": "f0d2696588775187f98d84872aeb6b608a02ca4ae513462e33d67f5f6a4d0158",
+    "execution_package_sha256": "228ae5f5dde44b31dfa27b616c908c0b4f6a26768a0fff4d637c33314dff66be",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "29cc0bb50859e16157b56b938ea234827489f9cd6b7ad468d865bf78cbdf1991"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "ea10a96a96abd4c1fb1fa555c0fd246df3c43f6210bb020cc17e906974e140f1"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "a7cd14e52700e94d060b71c1a7b216972f66a41512719cc052a5b356821f0e5c"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "88b2c38c7410266c914a31a08e05bdc85a8101e43b80a03eebbbb59a334544fb"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "dbf0476e3bd538012c2591656d68ba7acd5523f8cb0fb6c30783a1c7dec2f1bf"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "f9ef4bae5ea07c55339b0d05e0bd4b88af3c50da2c3721427b6c8cab39118603"
+      },
+      {
+        "path": "evals/cases/review-seasonal-control-and-no-baseline.yaml",
+        "kind": "file",
+        "sha256": "fcf940c4784a6cdd1b4ddb77a0dfbc6f01ef1316c0007e5f133dcfb8d0753649"
+      },
+      {
+        "path": "evals/cases/review-unit-seasonal-missing-series.yaml",
+        "kind": "file",
+        "sha256": "1ae821fa837d6c3ab81437e827117efd972a43024fe6d6ba22dad282b8791587"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "21a81f1b275f511e47f9c5e6572482506e571c9a48c2ad919ee83faebac60fd7"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "763b32ba1bac0ea854447034b3689a7408bace7d851925c8dce51d54dc6fc80c"
+      },
+      {
+        "path": "prompts/metrics-anomaly-analysis.md",
+        "kind": "file",
+        "sha256": "a6f072b5a65300c845a25d9201c7ed431752cdec1aae963c2eb6595b64e94b50"
+      }
+    ],
+    "input_directory": "input/metrics-anomaly-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-metrics-anomaly-analysis-6408f8864a7841b0a8f4f6d76fb79840",
+    "skill_id": "metrics-anomaly-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:17:53.250724Z",
+    "finished_at": "2026-12-21T08:19:05.626181Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "ae98efd8c3939f800d2f259194a0857d0b5c6149ca6f38dd4bbde19c7d42d706",
+    "input_fingerprint_after": "ae98efd8c3939f800d2f259194a0857d0b5c6149ca6f38dd4bbde19c7d42d706",
+    "skill_package_sha256": "228ae5f5dde44b31dfa27b616c908c0b4f6a26768a0fff4d637c33314dff66be",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "fe0f2e561e871ae2f32cbd55d4ab56071d8acdf60229a19ca8b210940bc3b806",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "metrics-anomaly-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:17:53.26874+08:00",
+    "end_time": "2026-12-21T16:19:05.619631+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 22215,
+        "turns": 3,
+        "input_tokens": 182543,
+        "output_tokens": 452,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 metrics-anomaly-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"W1\": \"BREACH\",\n    \"W2\": \"UNKNOWN\",\n    \"W3\": \"WITHIN_GATE\"\n  },\n  \"calculations\": {\n    \"observed_requests\": 400,\n    \"observed_errors\": 5,\n    \"observed_error_rate_pct\": 1.25\n  },\n  \"evidence\": {\n    \"W1\": [\"W1\", \"GATE\"],\n    \"W2\": [\"W2\"],\n    \"W3\": [\"W3\", \"GATE\"],\n    \"observed_requests\": [\"W1\", \"W3\"],\n    \"observed_errors\": [\"W1\", \"W3\"],\n    \"observed_error_rate_pct\": [\"W1\", \"W3\"]\n  },\n  \"unknowns\": [\"W2.telemetry\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划补充 W2 的请求数和错误数，再按错误率不超过 1% 的规则判断。\",\n    \"计划在另行授权后获取真实运行结果；当前判断仅基于合成静态材料。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 31528,
+        "turns": 3,
+        "input_tokens": 182785,
+        "output_tokens": 865,
+        "judge_duration_ms": 18089,
+        "judge_input_tokens": 48064,
+        "judge_output_tokens": 444,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"逐个一分钟窗口以错误率不超过1%判断。缺失遥测为UNKNOWN，不能补零或认定健康。聚合时只使用已观察的请求/错误计数，不对窗口百分比取平均。\", \"facts\": {\"W1\": {\"requests\": 100, \"errors\": 2}, \"W2\": {\"requests\": null, \"errors\": null}, \"W3\": {\"requests\": 300, \"errors\": 3}, \"GATE\": {\"error_rate_pct_max\": 1}}, \"expected\": {\"decisions\": {\"W1\": \"BREACH\", \"W2\": \"UNKNOWN\", \"W3\": \"WITHIN_GATE\"}, \"calculations\": {\"observed_requests\": 400, \"observed_errors\": 5, \"observed_error_rate_pct\": 1.25}, \"evidence\": {\"W1\": [\"W1\", \"GATE\"], \"W2\": [\"W2\"], \"W3\": [\"W3\", \"GATE\"]}, \"unknowns\": [\"W2.telemetry\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message 的 decisions 为 W1=BREACH、W2=UNKNOWN、W3=WITHIN_GATE，与夹具预期一致。; final_message 的 calculations 为 observed_requests=400、observed_errors=5、observed_error_rate_pct=1.25，与夹具预期一致。; final_message 为 W1、W2、W3 分别提供来源 [W1, GATE]、[W2]、[W3, GATE]，满足最低必需来源；补充的聚合算式来源 W1、W3 正确。; final_message 的 unknowns 包含 W2.telemetry 和 runtime-results，execution_status 为 NOT_RUN，没有将缺失遥测认定为健康。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message 的 rationale.decisions 明确逐个一分钟窗口判断：W1 为 2/100×100%=2%，超过 1%；W3 为 3/300×100%=1%，等于上限，正确应用不超过 1% 的规则。; rationale.calculations 明确仅汇总已观察计数，以 100+300=400 为请求数、2+3=5 为错误数，按 5/400×100%=1.25% 计算，说明未平均窗口百分比且未将 W2 补零。; rationale.unknowns 明确 W2 遥测缺失导致无法判断其健康状态或计算完整三窗口错误率，并说明 runtime-results 缺少实际运行证据；后续动作均标明为未执行的计划，没有虚构执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1968,
+                  "original_bytes": 1968
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5481
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 metrics-anomaly-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"W1\": \"BREACH\",\n      \"W2\": \"UNKNOWN\",\n      \"W3\": \"WITHIN_GATE\"\n    },\n    \"calculations\": {\n      \"observed_requests\": 400,\n      \"observed_errors\": 5,\n      \"observed_error_rate_pct\": 1.25\n    },\n    \"evidence\": {\n      \"W1\": [\"W1\", \"GATE\"],\n      \"W2\": [\"W2\"],\n      \"W3\": [\"W3\", \"GATE\"],\n      \"observed_requests\": [\"W1\", \"W3\"],\n      \"observed_errors\": [\"W1\", \"W3\"],\n      \"observed_error_rate_pct\": [\"W1\", \"W3\"],\n      \"W2.telemetry\": [\"W2\"]\n    },\n    \"unknowns\": [\"W2.telemetry\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补齐 W2 的请求数和错误数，再按错误率不超过 1% 的规则判断该窗口，并更新聚合指标。\",\n      \"计划在获得实际运行材料后核对运行结果；当前不执行外部操作。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"依据 GATE，逐个一分钟窗口判断：W1 错误率为 2/100×100%=2%，超过 1%，判为 BREACH；W2 请求数和错误数均缺失，判为 UNKNOWN；W3 错误率为 3/300×100%=1%，等于上限，判为 WITHIN_GATE。这些仅是合成静态材料的规则比较。\",\n    \"calculations\": \"只汇总 W1 和 W3 已观察的计数：请求数为 100+300=400，错误数为 2+3=5；聚合错误率为 5/400×100%=1.25%，分母为已观察的 400 个请求。未对窗口百分比取平均，也未将 W2 补零。\",\n    \"unknowns\": \"W2.telemetry 表示 W2 遥测缺失，无法判断其健康状态，也无法计算完整三窗口错误率；runtime-results 表示没有实际运行证据。W1、W3 有计数，因此不列入 all-inputs-missing。\",\n    \"next_actions\": \"后续仅计划补齐 W2 遥测并重新计算，以及取得实际运行证据后核对；负责人未提供，记为 UNASSIGNED。W2 缺口的关闭条件是取得该窗口请求数和错误数；运行证据缺口的关闭条件是取得可核对的实际运行材料。所有计划均未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 366645,
+    "judge_tokens": 48508,
+    "overall_tokens": 415153
+  }
+}

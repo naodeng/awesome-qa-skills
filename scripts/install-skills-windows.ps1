@@ -46,26 +46,72 @@ function Get-SkillDirs {
   return $dirs
 }
 
+# 为比较包生成稳定清单，不依赖时间戳。
+function Get-PackageManifest {
+  param([string]$Root)
+  Get-ChildItem -LiteralPath $Root -Recurse -Force | Sort-Object FullName | ForEach-Object {
+    $relative = $_.FullName.Substring($Root.Length).TrimStart([char[]]"\/")
+    if ($_.PSIsContainer) { "D|$relative" }
+    else { "F|$relative|$((Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash)" }
+  }
+}
+
 function Sync-SkillDir {
   param(
     [string]$Source,
     [string]$Target
   )
   if ($DryRun) {
-    Write-Host "[DRY-RUN] copy $Source -> $Target"
+    Write-Host "[DRY-RUN] replace $Source -> $Target; existing content is backed up outside discovery paths"
     return
   }
+  if (Test-Path -LiteralPath $Target) {
+    $item = Get-Item -LiteralPath $Target -Force
+    if (-not $item.PSIsContainer -or ($item.Attributes -band [IO.FileAttributes]::ReparsePoint)) {
+      throw "Refusing non-directory or symlink target: $Target"
+    }
+  }
 
+  # 完成暂存与过滤后才移动旧包；复制异常不能删除原安装。
   $targetParent = Split-Path -Parent $Target
-  if (-not (Test-Path $targetParent)) {
-    New-Item -ItemType Directory -Path $targetParent | Out-Null
-  }
+  New-Item -ItemType Directory -Force -Path $targetParent | Out-Null
+  $stage = Join-Path $targetParent (".skill-install." + [Guid]::NewGuid().ToString("N"))
+  $backup = $null
+  New-Item -ItemType Directory -Path $stage | Out-Null
+  try {
+    Get-ChildItem -LiteralPath $Source -Force | ForEach-Object {
+      Copy-Item -LiteralPath $_.FullName -Destination $stage -Recurse -Force
+    }
+    Get-ChildItem -LiteralPath $stage -Recurse -Force -Directory |
+      Where-Object { $_.Name -eq "__pycache__" } |
+      Sort-Object { $_.FullName.Length } -Descending |
+      ForEach-Object { Remove-Item -LiteralPath $_.FullName -Recurse -Force }
+    Get-ChildItem -LiteralPath $stage -Recurse -Force -File |
+      Where-Object { $_.Name -eq ".DS_Store" -or $_.Extension -eq ".pyc" } |
+      ForEach-Object { Remove-Item -LiteralPath $_.FullName -Force }
 
-  if (Test-Path $Target) {
-    Remove-Item -Recurse -Force $Target
+    if (Test-Path -LiteralPath $Target) {
+      # 内容相同则不制造重复备份；清单同时比较目录、隐藏文件和文件内容。
+      $sourceManifest = @(Get-PackageManifest -Root $stage)
+      $targetManifest = @(Get-PackageManifest -Root $Target)
+      if (($sourceManifest -join "`n") -ceq ($targetManifest -join "`n")) { return }
+      $backupRoot = Join-Path $HOME ".awesome-qa-skills-backups"
+      $backup = Join-Path (Join-Path $backupRoot ((Split-Path -Leaf $Target) + "." + [Guid]::NewGuid().ToString("N"))) "package"
+      New-Item -ItemType Directory -Force -Path (Split-Path -Parent $backup) | Out-Null
+      Move-Item -LiteralPath $Target -Destination $backup
+      Write-Host "Backup: $backup (retained until manually removed; restore to $Target)"
+    }
+    try {
+      Move-Item -LiteralPath $stage -Destination $Target
+    } catch {
+      if ($backup -and -not (Test-Path -LiteralPath $Target)) {
+        Move-Item -LiteralPath $backup -Destination $Target
+      }
+      throw
+    }
+  } finally {
+    if (Test-Path -LiteralPath $stage) { Remove-Item -LiteralPath $stage -Recurse -Force }
   }
-  New-Item -ItemType Directory -Path $Target | Out-Null
-  Copy-Item -Recurse -Force (Join-Path $Source "*") $Target
 }
 
 function Install-ForTool {
@@ -114,6 +160,18 @@ if ($Tool -eq "all") {
 } else {
   $tools = @($Tool)
 }
+
+# 必须在创建目标目录前确认有实际匹配。
+$matchedCount = 0
+foreach ($language in @("zh", "en")) {
+  if ($Lang -ne "all" -and $Lang -ne $language) { continue }
+  foreach ($section in @("testing-types", "testing-workflows", "skill-engineering")) {
+    $sectionDir = Join-Path (Join-Path $SkillsRoot $language) $section
+    $matchedCount += @(Get-SkillDirs -LangName $language -SectionDir $sectionDir -LangFilter $Lang).Count
+  }
+}
+if ($matchedCount -eq 0) { throw "No matching skills: tool=$Tool lang=$Lang skill=$Skill (matches=0)" }
+Write-Host "Matched packages per target: $matchedCount"
 
 foreach ($t in $tools) {
   Install-ForTool -ToolName $t

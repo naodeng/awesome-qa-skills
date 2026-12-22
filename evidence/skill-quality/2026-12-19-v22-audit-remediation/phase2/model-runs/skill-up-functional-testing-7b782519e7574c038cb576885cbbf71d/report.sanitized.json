@@ -1,0 +1,75 @@
+{
+  "skill_name": "functional-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-19T21:17:26.046389+08:00",
+  "end_time": "2026-12-19T21:17:58.015235+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success",
+      "title": "可复算业务关系与缺证边界",
+      "status": "PASS",
+      "duration_ms": 31756,
+      "turns": 3,
+      "input_tokens": 182637,
+      "output_tokens": 838,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <repo>/skills/zh/testing-types/functional-testing/evals/graders/basic-success.py",
+            "passed": true,
+            "evidence": "Payment scenario relations and unexecuted evidence status passed"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 functional-testing，仅设计场景；未提供真实运行证据或执行授权。\n规则：确认支付成功必须 order.status=PAID 且账本恰好入账一次；回调超时不能推断是否已提交；对已确认支付重试回调不得二次入账；PENDING 的未支付订单入账为零且不能发货。本次发布四类风险均为 P0。\n覆盖触发 PAY_CONFIRMED、CALLBACK_TIMEOUT、CALLBACK_RETRY（已确认支付后重试）、SHIP_PENDING。只返回 JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}。\nexpected_order 使用 PAID/PENDING/UNKNOWN，shipment 使用 ALLOW/HOLD，未知入账次数用 null。将 order.status 和 ledger.credits 列为待获取证据，不能当成已观察结果。用自己的话解释各项预期。",
+      "response": "{\n  \"execution_status\": \"NOT_RUN\",\n  \"scenarios\": [\n    {\n      \"trigger\": \"PAY_CONFIRMED\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"待获取：order.status，核对是否为 PAID\",\n        \"待获取：ledger.credits，核对该订单累计入账次数是否恰好为 1\"\n      ],\n      \"rationale\": \"支付成功必须同时满足订单已支付和账本仅入账一次；两项证据核实后才可放行发货。这里描述预期，尚无实际运行结果。\"\n    },\n    {\n      \"trigger\": \"CALLBACK_TIMEOUT\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"UNKNOWN\",\n      \"expected_credits\": null,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"待获取：order.status，查明回调超时后的实际订单状态\",\n        \"待获取：ledger.credits，查明该订单实际累计入账次数\"\n      ],\n      \"rationale\": \"回调超时只说明未及时收到结果，无法确定提交成功或失败，因此订单状态和入账次数均保持未知，在核实支付结果前暂停发货。\"\n    },\n    {\n      \"trigger\": \"CALLBACK_RETRY\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"待获取：重试前后的 order.status，核对均为 PAID\",\n        \"待获取：重试前后的 ledger.credits，核对该订单累计入账次数均为 1\"\n      ],\n      \"rationale\": \"以已确认支付为前提重试同一订单的回调，订单应维持已支付，累计入账仍为一次；允许发货不表示允许重复发货。\"\n    },\n    {\n      \"trigger\": \"SHIP_PENDING\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PENDING\",\n      \"expected_credits\": 0,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"待获取：order.status，核对未支付订单仍为 PENDING\",\n        \"待获取：ledger.credits，核对该订单累计入账次数为 0\",\n        \"待获取：发货操作结果及发货记录，核对请求被阻止且未实际发货\"\n      ],\n      \"rationale\": \"对 PENDING 的未支付订单尝试发货，应保持待支付状态、零入账，并阻止发货，避免未收款即履约。\"\n    }\n  ]\n}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 183475,
+  "judge_tokens": 0,
+  "overall_tokens": 183475
+}

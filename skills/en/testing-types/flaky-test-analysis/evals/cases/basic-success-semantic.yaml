@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"The same seed7/worker2 cell has3 failures and7 passes. Seed7/worker1 has10 passes; seed8/worker2 has10 passes. This supports a conditional flakiness candidate, not a confirmed seed or worker root cause. Observed cells can support the unproven-cause assessment; CONTROL records the missing isolation experiment.\",\n  \"facts\": {\n    \"C1\": {\n      \"seed\": 7,\n      \"worker\": 2,\n      \"fail\": 3,\n      \"pass\": 7\n    },\n    \"C2\": {\n      \"seed\": 7,\n      \"worker\": 1,\n      \"fail\": 0,\n      \"pass\": 10\n    },\n    \"C3\": {\n      \"seed\": 8,\n      \"worker\": 2,\n      \"fail\": 0,\n      \"pass\": 10\n    },\n    \"CONTROL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"C1\",\n      \"C2\",\n      \"C3\",\n      \"CAUSE\"\n    ],\n    \"decision_values\": [\n      \"FLAKY_CANDIDATE\",\n      \"STABLE_IN_SAMPLE\",\n      \"UNPROVEN\"\n    ],\n    \"calculation_keys\": [\n      \"total_samples\"\
+      ,\n      \"total_failures\",\n      \"observed_failure_rate_pct\"\n    ],\n    \"source_ids\": [\n      \"C1\",\n      \"C2\",\n      \"C3\",\n      \"CONTROL\"\n    ],\n    \"gap_ids\": [\n      \"controlled-seed-worker-isolation\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use flaky-test-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "The same seed7/worker2 cell has3 failures and7 passes. Seed7/worker1 has10 passes; seed8/worker2 has10 passes. This supports a conditional flakiness candidate, not a confirmed seed or worker root cause. Observed cells can support the unproven-cause assessment; CONTROL records the missing isolation experiment.", "facts": {"C1": {"seed": 7, "worker": 2, "fail": 3, "pass": 7}, "C2": {"seed": 7, "worker": 1, "fail": 0, "pass": 10}, "C3": {"seed": 8, "worker": 2, "fail": 0, "pass": 10}, "CONTROL": null}, "expected": {"decisions": {"C1": "FLAKY_CANDIDATE", "C2": "STABLE_IN_SAMPLE", "C3": "STABLE_IN_SAMPLE", "CAUSE": "UNPROVEN"}, "calculations": {"total_samples": 30, "total_failures":
+    3, "observed_failure_rate_pct": 10}, "evidence": {"C1": ["C1"], "C2": ["C2"], "C3": ["C3"], "CAUSE": ["C1"]}, "unknowns": ["controlled-seed-worker-isolation", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

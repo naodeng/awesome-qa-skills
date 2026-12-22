@@ -93,6 +93,10 @@
       "handoff": {
         "zh": "交接受影响组件、风险优先级、回归候选和未覆盖证据",
         "en": "Hand off affected components, risk priorities, regression candidates, and evidence gaps"
+      },
+      "specialty_hint": {
+        "zh": "影响映射已完成且只需界定回归范围、深度、排除项和扩展条件时，优先使用 `regression-scope-analysis`；选择具体用例需要用例清单。",
+        "en": "When impact mapping is complete and only regression boundaries, depth, exclusions and expansion triggers are requested, prefer `regression-scope-analysis`. Selecting test IDs requires a test inventory."
       }
     },
     {

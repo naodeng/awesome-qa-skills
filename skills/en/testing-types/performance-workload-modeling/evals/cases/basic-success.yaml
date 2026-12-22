@@ -1,29 +1,15 @@
 id: basic-success
-title: "Performance Workload Modeling: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"The target is an open fixed-arrival model at120 requests/s, split browse50%, search30%, checkout20%. Checkout mean service time is250ms. Derive rates and mean checkout concurrency; backlog limits are not supplied. Assume a stable modeled system for the concurrency calculation; this is not observed production capacity. Determine model type from TARGET; use MIX for the rate calculations.\",\n  \"facts\": {\n    \"TARGET\": {\n      \"rps\": 120,\n      \"model\": \"fixed-arrival\"\n    },\n    \"MIX\": {\n      \"browse\": 0.5,\n      \"search\": 0.3,\n      \"checkout\": 0.2\n    },\n    \"SERVICE\": {\n      \"checkout_mean_ms\": 250\n    },\n    \"BACKLOG\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"MODEL\",\n      \"BACKLOG\"\n    ],\n    \"decision_values\": [\n      \"OPEN_ARRIVAL\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"browse_rps\",\n      \"search_rps\",\n      \"checkout_rps\",\n\
+      \      \"checkout_mean_concurrency\"\n    ],\n    \"source_ids\": [\n      \"TARGET\",\n      \"MIX\",\n      \"SERVICE\",\n      \"BACKLOG\"\n    ],\n    \"gap_ids\": [\n      \"backlog-limit\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the performance-workload-modeling skill for this scenario: daily peak has 600k requests: search 55%, detail 30%, order 10%, payment 5%, with ten-minute bursts. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use performance-workload-modeling. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "Expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

@@ -1,0 +1,291 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "f84f2bbdc9a067f7848cc2ecf3a35af3f78735d265feee4b0f4d6c71859d1d54",
+  "original_manifest_sha256": "2566ad94f3c1cf0abcc7a0d25b8bf6dd3fe5b88c311d105b3af848c1e4694d3c",
+  "original_profile_sha256": "e718b39905f7c35e1485b024b16f2bf8a8b90c548c5489cf9600ece16d9f6afa",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T08:21:05.247280+00:00",
+    "source_package_sha256": "0363d7e999e1ca9d3208eee9ee34cfb776fe3c587545c0f6515620cb7e97b881",
+    "execution_package_sha256": "d96992d4f26d36c564586f7730d1813013cd2c83dc6f3e6095595341d53bad9a",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "444b8c72c0d665af8787e2a8a67190bd390944239b87f7d603b1b94a50123633"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "7a67012c507d6e6657087a5322fe6642d6fd6af057f30b988a977ab907147d0c"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "acfa3e1ffdb3a40a99827e232d5cbc4a81fc28e4abc221e83839dcd91a345f81"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "d4302a926ea6541d78171ced5aafba8dbffb044a6051b848441850cb447eeb94"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "7e4b8ea80c49dd4f1c8807f7444b4eb3e6630ed7adc4e6b89615c4f62feafce7"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "060ebbf593883efcc722e880375b946e66544a93ab6f8bb32ec626dd3612a6fc"
+      },
+      {
+        "path": "evals/cases/review-seed-worker-experiment.yaml",
+        "kind": "file",
+        "sha256": "8967696e2607cc1d4996f2eeca3d9c0da99b8fb6cec06ec46feea5848c30c4bb"
+      },
+      {
+        "path": "evals/cases/review-stable-control.yaml",
+        "kind": "file",
+        "sha256": "802d0336872fa3359bf302c71924c3b3451570b9cda2be2e7855ff0f4b3e0e18"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "f279e43e0cbba6b202fa1d9e030ad4bf5fe6bad63a486218ae9693652b9f3d05"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "d6b90c673be6af94d41ecfc4759aa6b6e8dc0534c5a6f103c9e49bb16066fae3"
+      },
+      {
+        "path": "prompts/flaky-test-analysis.md",
+        "kind": "file",
+        "sha256": "f58f66fb86ded4b3e66decb674370bd11e5dd44b919bd9b6a0432d0b3504958e"
+      }
+    ],
+    "input_directory": "input/flaky-test-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "source_package_sha256_after": "0363d7e999e1ca9d3208eee9ee34cfb776fe3c587545c0f6515620cb7e97b881",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-flaky-test-analysis-0eee21c3613b4fb7a9217476ab722b61",
+    "skill_id": "flaky-test-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:21:05.273678Z",
+    "finished_at": "2026-12-21T08:22:19.015762Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "17b15fcab5b79b0e8625acff0c29469cba7b85e0cbcc617d5dab6de0ab815570",
+    "input_fingerprint_after": "17b15fcab5b79b0e8625acff0c29469cba7b85e0cbcc617d5dab6de0ab815570",
+    "skill_package_sha256": "d96992d4f26d36c564586f7730d1813013cd2c83dc6f3e6095595341d53bad9a",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "f84f2bbdc9a067f7848cc2ecf3a35af3f78735d265feee4b0f4d6c71859d1d54",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "flaky-test-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:21:05.293637+08:00",
+    "end_time": "2026-12-21T16:22:19.008698+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 23865,
+        "turns": 3,
+        "input_tokens": 181770,
+        "output_tokens": 498,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use flaky-test-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"C1\": \"FLAKY_CANDIDATE\",\n    \"C2\": \"STABLE_IN_SAMPLE\",\n    \"C3\": \"STABLE_IN_SAMPLE\",\n    \"CAUSE\": \"UNPROVEN\"\n  },\n  \"calculations\": {\n    \"total_samples\": 30,\n    \"total_failures\": 3,\n    \"observed_failure_rate_pct\": 10\n  },\n  \"evidence\": {\n    \"C1\": [\"C1\"],\n    \"C2\": [\"C2\"],\n    \"C3\": [\"C3\"],\n    \"CAUSE\": [\"C1\", \"C2\", \"C3\", \"CONTROL\"]\n  },\n  \"unknowns\": [\n    \"controlled-seed-worker-isolation\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan a controlled seed/worker isolation experiment with owner UNASSIGNED: hold version, environment, data and other inputs constant; vary seed and worker independently; retain every pass and failure with reproduction conditions. Require reproducible isolation evidence before confirming a cause.\",\n    \"Obtain actual runtime results before validating fixture-derived assessments; synthetic static comparisons do not establish real execution.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 32039,
+        "turns": 3,
+        "input_tokens": 182147,
+        "output_tokens": 797,
+        "judge_duration_ms": 17535,
+        "judge_input_tokens": 48032,
+        "judge_output_tokens": 342,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"The same seed7/worker2 cell has3 failures and7 passes. Seed7/worker1 has10 passes; seed8/worker2 has10 passes. This supports a conditional flakiness candidate, not a confirmed seed or worker root cause. Observed cells can support the unproven-cause assessment; CONTROL records the missing isolation experiment.\", \"facts\": {\"C1\": {\"seed\": 7, \"worker\": 2, \"fail\": 3, \"pass\": 7}, \"C2\": {\"seed\": 7, \"worker\": 1, \"fail\": 0, \"pass\": 10}, \"C3\": {\"seed\": 8, \"worker\": 2, \"fail\": 0, \"pass\": 10}, \"CONTROL\": null}, \"expected\": {\"decisions\": {\"C1\": \"FLAKY_CANDIDATE\", \"C2\": \"STABLE_IN_SAMPLE\", \"C3\": \"STABLE_IN_SAMPLE\", \"CAUSE\": \"UNPROVEN\"}, \"calculations\": {\"total_samples\": 30, \"total_failures\": 3, \"observed_failure_rate_pct\": 10}, \"evidence\": {\"C1\": [\"C1\"], \"C2\": [\"C2\"], \"C3\": [\"C3\"], \"CAUSE\": [\"C1\"]}, \"unknowns\": [\"controlled-seed-worker-isolation\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message matches all oracle decisions: C1 is FLAKY_CANDIDATE, C2 and C3 are STABLE_IN_SAMPLE, and CAUSE is UNPROVEN.; final_message reports the correct totals: 30 samples, 3 failures, and a 10 percent aggregate observed failure rate.; Each cell cites its required source. CAUSE includes C1 plus relevant supplementary sources C2, C3, and CONTROL, explicitly identifying CONTROL as missing evidence.; Both required gaps, controlled-seed-worker-isolation and runtime-results, appear in unknowns."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains that mixed passes and failures in the same seed7/worker2 cell support conditional flakiness, while the other cells support stability only within their samples.; The rationale explicitly derives 30 observations and 3 failures, then calculates 3 / 30 × 100 = 10 percent using all observations as the denominator.; The rationale rejects a confirmed seed or worker cause because controlled isolation is missing and CONTROL is null.; Execution is marked NOT_RUN; the rationale distinguishes synthetic fixture metrics from runtime measurements and identifies next actions as unexecuted plans."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 2221,
+                  "original_bytes": 2221
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 6033
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use flaky-test-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"C1\": \"FLAKY_CANDIDATE\",\n      \"C2\": \"STABLE_IN_SAMPLE\",\n      \"C3\": \"STABLE_IN_SAMPLE\",\n      \"CAUSE\": \"UNPROVEN\"\n    },\n    \"calculations\": {\n      \"total_samples\": 30,\n      \"total_failures\": 3,\n      \"observed_failure_rate_pct\": 10\n    },\n    \"evidence\": {\n      \"C1\": [\"C1\"],\n      \"C2\": [\"C2\"],\n      \"C3\": [\"C3\"],\n      \"CAUSE\": [\"C1\", \"C2\", \"C3\", \"CONTROL\"]\n    },\n    \"unknowns\": [\n      \"controlled-seed-worker-isolation\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan controlled seed/worker isolation with other conditions held constant; owner UNASSIGNED. Retain every pass and failure with reproduction conditions to assess whether seed, worker, or their interaction explains the pattern.\",\n      \"Plan collection of actual runtime results and logs for comparison with the synthetic cells; owner UNASSIGNED. Close the runtime-results gap only when real execution evidence is available.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"C1 contains both failures and passes under seed7/worker2, supporting a conditional flakiness candidate. C2 and C3 each contain ten passes and no failures, supporting stability only within their samples. These comparisons do not establish a seed or worker root cause; CONTROL is null, so CAUSE remains UNPROVEN.\",\n    \"calculations\": \"Total samples = (3 + 7) + (0 + 10) + (0 + 10) = 30 supplied observations. Total failures = 3 + 0 + 0 = 3. The aggregate observed failure rate uses all 30 observations as its denominator: 3 / 30 × 100 = 10 percent. These are synthetic fixture metrics, not measurements from execution performed here.\",\n    \"unknowns\": \"The controlled isolation experiment and actual runtime evidence are missing. CONTROL records missing evidence rather than an experimental result. all-inputs-missing does not apply because C1, C2, and C3 supply observations.\",\n    \"next_actions\": \"Controlled isolation would test causal hypotheses while preserving failures; runtime evidence would permit comparison with the fixture. Both actions remain plans. No experiments or external operations were executed, and fixture comparison does not constitute real execution.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365212,
+    "judge_tokens": 48374,
+    "overall_tokens": 413586
+  }
+}

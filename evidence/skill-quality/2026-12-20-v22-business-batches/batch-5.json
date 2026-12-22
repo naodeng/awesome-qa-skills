@@ -1,0 +1,80 @@
+{
+  "batch": 5,
+  "status": "IMPLEMENTED_PENDING_FINAL_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "change-impact-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "104071e4e4b92a2d078fa687350f90028238f31015d9eac8c26ae45ef19b20d2",
+      "after": "da5a91dbed3486fa30447d2021bfd2a0941eef735567981063e1aa76f439cc04",
+      "initial_generated_after": "974e923d23cc41ef65c30d86f19ad1e205171cedc37723bf5afca78d7d7dbe25"
+    },
+    {
+      "language": "en",
+      "skill": "change-impact-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "ab931481ac349439a57a73e9edebf0d1d67fed6ed23983f24624ccb3e8d8abda",
+      "after": "b95680c6b62fd950fe3ceb21c5d39886fdcbe77f2488a8e57cec4fad07333d79",
+      "initial_generated_after": "f1809f4176f583e91bb347c04398cdd81ea557297f8b4ebb8a3fcd098fb90e3d"
+    },
+    {
+      "language": "zh",
+      "skill": "pr-test-impact-analysis",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "7706aa7f32d54bdb98047805aa2a907cb47cbea8194bdfeab6c24968f0999bd5",
+      "after": "19e6a97e1cf8afbdbbdfa9bf3c836dd8ae2e8a39903f94b079602257be107549",
+      "initial_generated_after": "cdbb2842722fd9a32c6c4b34d5c0acd3939e4748e9361cc734246d0550b666e6"
+    },
+    {
+      "language": "en",
+      "skill": "pr-test-impact-analysis",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "b18482c47ad3be23d7c06aebf3c6f31d72db5bd69a0ed3388f43e96683acb385",
+      "after": "e5ef88798e61d0161a9974195018e698eac17cbbb204fce08304594a38dd49ff",
+      "initial_generated_after": "275273489277b8af06b65ed1a1bc1f4cf81a1608632c772ba59b0e7b2f3d0b05"
+    },
+    {
+      "language": "zh",
+      "skill": "regression-scope-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "3d5f1c8c280f3884eb4b855a0d63dd7eae31f6234fe0c891f95ef420d460fe1c",
+      "after": "44f59659625a78de542c94e621087d986277d1eb36f4e0aa3c92d7e2f42db66d",
+      "initial_generated_after": "30dab04e35660e8f8f244f52c439991b38400bc038ee8a0a4af5b45a7698f0a0"
+    },
+    {
+      "language": "en",
+      "skill": "regression-scope-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "9fcba06e11ec56930bb40fd0ad8641689e2d4c7eb1a4237ca8e40c1065d091f5",
+      "after": "1b6a29cbba1a9d1e5b9d4a4686cd7d513ece98ab39136cc890a39db6b2e5fcc9",
+      "initial_generated_after": "593dc045ae2703083a6c473459ed80837c80b7b8668e97ce24babc6ac195c8e2"
+    },
+    {
+      "language": "zh",
+      "skill": "quality-risk-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "5b83b19d439cfa8aef519a4dc731295e5663ceb104728b43f95b9ff620fa4224",
+      "after": "d272f648cb6ecc63795fc147a340673ec137f07c1de8fe1c68303973052720f5",
+      "initial_generated_after": "3986986e063c3b429b7f2771b1e049a5a3817f92bb34818aae15da18d2e526b5"
+    },
+    {
+      "language": "en",
+      "skill": "quality-risk-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "bfdaa5880031a01e9111dcb4384a06ca6b0abff2d9a71ebcebdd5d9bd83c8a4c",
+      "after": "8161d3e629949aabdfa8e74cd0b1756fac784cf4241068a788006d45c258bed9",
+      "initial_generated_after": "c48bf1711574dbca8f2d19e5613e25faaeaa7685b5b94172cb45515d94eea21c"
+    }
+  ],
+  "model_validation": "NOT_RUN",
+  "refinement": "Include fixture facts in semantic Judge context; distinguish weighted-rate and median calculations from incorrect aggregate methods. Within the same uncommitted batch. Integer counts are compared exactly; tolerance applies only to declared non-integer measurements."
+}

@@ -1,12 +1,13 @@
 id: review-rag-retrieval-neighbor
-title: "discover-testing: sourced repair regression"
+title: 无答案提示的近邻路由与宿主证据
 input:
-  prompt: |
-    Use discover-testing.
-    只分析以下脱敏静态材料，不执行外部操作。按主 Prompt 给出理由、来源、信息缺口和最小验证。最后附表 `ID | DECISION | Evidence`，每个 ID 一行，DECISION 使用所给枚举之一。PASS/FAIL 只表示材料比较，不代表真实测试执行。
-    Allowed DECISION values: rag-retrieval-testing.
+  prompt: '请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。
 
-    Route a request with labeled query->document relevance and top-k recall evidence; no answer text is supplied, target installation is unknown. Select retrieval evaluation, not answer-quality judgment. Append a table row `ROUTE | <exact canonical ID> | availability evidence`. The DECISION cell here is the canonical target ID.
+    评估已标注的查询与文档相关性以及 top-k 召回率，未提供生成的回答文本。
+
+    未提供可信宿主清单，目录存在不能证明已安装。
+
+    最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。'
 expect:
   exit_code: 0
 judge:

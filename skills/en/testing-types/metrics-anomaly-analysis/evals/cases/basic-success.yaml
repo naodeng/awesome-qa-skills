@@ -1,29 +1,15 @@
 id: basic-success
-title: "Metrics Anomaly Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Evaluate each one-minute window against error rate<=1%. Missing telemetry is UNKNOWN, not zero or healthy. Aggregate only observed request/error counts; do not average window percentages.\",\n  \"facts\": {\n    \"W1\": {\n      \"requests\": 100,\n      \"errors\": 2\n    },\n    \"W2\": {\n      \"requests\": null,\n      \"errors\": null\n    },\n    \"W3\": {\n      \"requests\": 300,\n      \"errors\": 3\n    },\n    \"GATE\": {\n      \"error_rate_pct_max\": 1\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"W1\",\n      \"W2\",\n      \"W3\"\n    ],\n    \"decision_values\": [\n      \"BREACH\",\n      \"UNKNOWN\",\n      \"WITHIN_GATE\"\n    ],\n    \"calculation_keys\": [\n      \"observed_requests\",\n      \"observed_errors\",\n      \"observed_error_rate_pct\"\n    ],\n    \"source_ids\": [\n      \"W1\",\n      \"W2\",\n      \"W3\",\n      \"GATE\"\n    ],\n    \"gap_ids\": [\n      \"W2.telemetry\",\n  \
+      \    \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the metrics-anomaly-analysis skill for this scenario: search P95 increases 40% during evening peak; error rate is flat while conversion drops. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use metrics-anomaly-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

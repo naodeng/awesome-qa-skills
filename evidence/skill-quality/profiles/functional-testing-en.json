@@ -1,60 +1,32 @@
 {
   "schema": "skill-quality-profile/v1",
   "skill_dir": "skills/en/testing-types/functional-testing",
-  "package_sha256": "3f3b4448be8ae1cdbb516049e2af500afb2b4978ce9d653c89e077df619420c5",
+  "package_sha256": "2c9f90cc74923b5f97c36e5cd468bfe3231b03892fb4a39788e6c6340e0f6b0c",
   "language": "en",
   "scope": "static package checks only",
   "target_level": "L2",
-  "attained_level": "L1",
-  "level_review": "decision",
-  "highest_evidence_level": "E1",
+  "attained_level": null,
+  "level_review": null,
+  "highest_evidence_level": null,
   "domains": {
-    "Q1": "PASS",
+    "Q1": "UNASSESSED",
     "Q2": "UNASSESSED",
-    "Q3": "PASS",
+    "Q3": "UNASSESSED",
     "Q4": "UNASSESSED",
     "Q5": "UNASSESSED",
     "Q6": "UNASSESSED",
     "Q7": "UNASSESSED"
   },
-  "domain_evidence": {
-    "Q1": [
-      "static"
-    ],
-    "Q3": [
-      "static"
-    ]
-  },
+  "domain_evidence": {},
   "domain_evidence_levels": {
-    "Q1": "E1",
+    "Q1": null,
     "Q2": null,
-    "Q3": "E1",
+    "Q3": null,
     "Q4": null,
     "Q5": null,
     "Q6": null,
     "Q7": null
   },
-  "evidence": [
-    {
-      "id": "static",
-      "path": "evidence/skill-quality/2026-12-18-sqet-static/en-static-review.json",
-      "sha256": "374e3353ffec7225bfdb429f11f15461924bebe257f3f7c0c1e07447725f6719"
-    },
-    {
-      "id": "decision",
-      "path": "evidence/skill-quality/2026-12-18-sqet-static/en-level-review.json",
-      "sha256": "1e1eb31262f8598dcee5ce449ffe4fa4a9660c15157a84a4fa9528cbe742c1e6"
-    }
-  ],
-  "claims": [
-    {
-      "id": "static-conformance",
-      "kind": "conformance",
-      "status": "PASS",
-      "scope": "static package checks only",
-      "evidence_ids": [
-        "static"
-      ]
-    }
-  ]
+  "evidence": [],
+  "claims": []
 }

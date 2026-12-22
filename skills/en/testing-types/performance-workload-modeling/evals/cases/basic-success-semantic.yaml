@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"The target is an open fixed-arrival model at120 requests/s, split browse50%, search30%, checkout20%. Checkout mean service time is250ms. Derive rates and mean checkout concurrency; backlog limits are not supplied. Assume a stable modeled system for the concurrency calculation; this is not observed production capacity. Determine model type from TARGET; use MIX for the rate calculations.\",\n  \"facts\": {\n    \"TARGET\": {\n      \"rps\": 120,\n      \"model\": \"fixed-arrival\"\n    },\n    \"MIX\": {\n      \"browse\": 0.5,\n      \"search\": 0.3,\n      \"checkout\": 0.2\n    },\n    \"SERVICE\": {\n      \"checkout_mean_ms\": 250\n    },\n    \"BACKLOG\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"MODEL\",\n      \"BACKLOG\"\n    ],\n    \"decision_values\": [\n      \"OPEN_ARRIVAL\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"browse_rps\",\n      \"search_rps\",\n      \"checkout_rps\",\n\
+      \      \"checkout_mean_concurrency\"\n    ],\n    \"source_ids\": [\n      \"TARGET\",\n      \"MIX\",\n      \"SERVICE\",\n      \"BACKLOG\"\n    ],\n    \"gap_ids\": [\n      \"backlog-limit\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use performance-workload-modeling. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "The target is an open fixed-arrival model at120 requests/s, split browse50%, search30%, checkout20%. Checkout mean service time is250ms. Derive rates and mean checkout concurrency; backlog limits are not supplied. Assume a stable modeled system for the concurrency calculation; this is not observed production capacity. Determine model type from TARGET; use MIX for the rate calculations.", "facts": {"TARGET": {"rps": 120, "model": "fixed-arrival"}, "MIX": {"browse": 0.5, "search": 0.3, "checkout": 0.2}, "SERVICE": {"checkout_mean_ms": 250}, "BACKLOG": null}, "expected": {"decisions": {"MODEL": "OPEN_ARRIVAL", "BACKLOG": "UNKNOWN"}, "calculations": {"browse_rps": 60,
+    "search_rps": 36, "checkout_rps": 24, "checkout_mean_concurrency": 6}, "evidence": {"MODEL": ["TARGET"], "BACKLOG": ["BACKLOG"]}, "unknowns": ["backlog-limit", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

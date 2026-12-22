@@ -1,29 +1,14 @@
 id: basic-success
-title: "PR Test Impact Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"For this fixture the supplied mapping is complete: src/pay.py maps to Tpay and Tcheckout; src/profile.py maps to Tprofile. Only src/pay.py changed. Select impacted existing tests without claiming execution.\",\n  \"facts\": {\n    \"MAP\": {\n      \"src/pay.py\": [\n        \"Tpay\",\n        \"Tcheckout\"\n      ],\n      \"src/profile.py\": [\n        \"Tprofile\"\n      ]\n    },\n    \"DIFF\": [\n      \"src/pay.py\"\n    ],\n    \"RUN\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"Tpay\",\n      \"Tcheckout\",\n      \"Tprofile\"\n    ],\n    \"decision_values\": [\n      \"DEFER\",\n      \"SELECT\"\n    ],\n    \"calculation_keys\": [\n      \"selected_tests\"\n    ],\n    \"source_ids\": [\n      \"MAP\",\n      \"DIFF\",\n      \"RUN\"\n    ],\n    \"gap_ids\": [\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the pr-test-impact-analysis skill for this scenario: a PR changes a discount calculator, shared money type, and database migration, and removes two old tests. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use pr-test-impact-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task"
-    - "Input"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task"
-          - "Input"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

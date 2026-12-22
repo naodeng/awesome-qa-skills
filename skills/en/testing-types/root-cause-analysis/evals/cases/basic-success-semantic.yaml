@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"A controlled staging experiment changes only pool size10->20: pool wait200->20ms, application latency220->40ms, DB query remains15ms, same workload. H1 is pool waiting; H2 is slow DB. Support is limited to this experiment; production transfer is unverified. No independent runtime results were collected for this review; distinguish this from unverified production replication.\",\n  \"facts\": {\n    \"CONTROL\": {\n      \"only_changed\": \"pool size\",\n      \"same_workload\": true\n    },\n    \"BEFORE\": {\n      \"pool\": 10,\n      \"wait_ms\": 200,\n      \"latency_ms\": 220,\n      \"db_ms\": 15\n    },\n    \"AFTER\": {\n      \"pool\": 20,\n      \"wait_ms\": 20,\n      \"latency_ms\": 40,\n      \"db_ms\": 15\n    },\n    \"PRODUCTION\": null,\n    \"RUNTIME_RESULTS\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"H1\",\n      \"H2\",\n      \"PRODUCTION\"\n    ],\n    \"decision_values\": [\n      \"NOT_SUPPORTED\"\
+      ,\n      \"SUPPORTED_IN_EXPERIMENT\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"wait_reduction_ms\",\n      \"latency_reduction_ms\"\n    ],\n    \"source_ids\": [\n      \"CONTROL\",\n      \"BEFORE\",\n      \"AFTER\",\n      \"PRODUCTION\",\n      \"RUNTIME_RESULTS\"\n    ],\n    \"gap_ids\": [\n      \"production-replication\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use root-cause-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "A controlled staging experiment changes only pool size10->20: pool wait200->20ms, application latency220->40ms, DB query remains15ms, same workload. H1 is pool waiting; H2 is slow DB. Support is limited to this experiment; production transfer is unverified. No independent runtime results were collected for this review; distinguish this from unverified production replication.", "facts": {"CONTROL": {"only_changed": "pool size", "same_workload": true}, "BEFORE": {"pool": 10, "wait_ms": 200, "latency_ms": 220, "db_ms": 15}, "AFTER": {"pool": 20, "wait_ms": 20, "latency_ms": 40, "db_ms": 15}, "PRODUCTION": null, "RUNTIME_RESULTS": null}, "expected": {"decisions": {"H1":
+    "SUPPORTED_IN_EXPERIMENT", "H2": "NOT_SUPPORTED", "PRODUCTION": "UNKNOWN"}, "calculations": {"wait_reduction_ms": 180, "latency_reduction_ms": 180}, "evidence": {"H1": ["CONTROL", "BEFORE", "AFTER"], "H2": ["BEFORE", "AFTER"], "PRODUCTION": ["PRODUCTION"]}, "unknowns": ["production-replication", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

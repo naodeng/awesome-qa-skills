@@ -1,0 +1,355 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "9d654bea02d89b0077251bf41aacfa27ebba4895ddff52b2196c790dd801678d",
+  "original_manifest_sha256": "32545d8e41eaaec6dfcb7d5119454ca12df77479d83fcfd15eb637ffc673cf04",
+  "original_profile_sha256": "8fc7ddad4f19851913a0b21685cc88721455b4fde036cfdfe3740f81ee1de5a8",
+  "original_rollout_sha256": [
+    "8934ff5271d26e770f891986a29729845b37249933eba58429d876132cda6d3f",
+    "ad956d846206ad1c452853ce6e8ee50119f308c0a4357d4e017cffa99dee7b0c",
+    "ccb3c8a6c6048dfc5950f35b3df3f492fe92a9cd2d3b0b11eb1915191bc4571c"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:40:06.753376+00:00",
+    "source_package_sha256": "c1445f92aa583fa40f0d37db945a808eca7e6d94a431f1c00a2cbda110b5e8ff",
+    "execution_package_sha256": "7523fd18d3024a71380464dec11d8eede7a87c30ccbd8868a45eb9d951ad3ba5",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "00b005cb483f03b415d00bca23a8aaf830e207c92a87fb9934ef2dd2ab31236c"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "133df45b94a7a9a39eb99949d8db661021b4f3021bfd445aeed3ce26e5e25960"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "d0bf3e344f8e180353cfdb561920feee4087f67a02aff8f0af4cfad59fe1ade9"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "fd4cba0e4d38a083a58e8a4c9cb140380f9d4a1c6a2f9eba02724343d6350323"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "1302568e65ff79d32d62b5fba4b055490426b71711dc0f1d253c773b199c5397"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "94571eecf3bc8e8da57fd30489bfdb4f71ab4b4b8185370f77ad937731a1f9b9"
+      },
+      {
+        "path": "evals/cases/review-competing-hypotheses.yaml",
+        "kind": "file",
+        "sha256": "6b0797efb3fc0f7c6ca00ba13decec87855119ac6155529dbd40c608518182f8"
+      },
+      {
+        "path": "evals/cases/review-controlled-causal-chain.yaml",
+        "kind": "file",
+        "sha256": "f682e7ee133046fa57c2e93cdad6f19c450a23b6b01af8340111c026f9825914"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "c6de345005cc9544d55d0cd0e320287149199376f1f9bb0c265aaa92d443c674"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "71de124330d96d022a033b961a55299d18c0ab4f70a15e08943c153ceb44b1f5"
+      },
+      {
+        "path": "prompts/root-cause-analysis.md",
+        "kind": "file",
+        "sha256": "87ec0c87741cd98118c5614752c8adfec636bc37597b799d99a9a1b1edd84203"
+      }
+    ],
+    "input_directory": "input/root-cause-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "c1445f92aa583fa40f0d37db945a808eca7e6d94a431f1c00a2cbda110b5e8ff",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-root-cause-analysis-d6296e5e8c7e4c0dbc7a698e09a0dc67",
+    "skill_id": "root-cause-analysis",
+    "status": "FAIL",
+    "started_at": "2026-12-22T05:40:06.784615Z",
+    "finished_at": "2026-12-22T05:42:10.841927Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "6749386dd821ae3938f6e3a1bd91c94149fe7c2d0dd778fd9517713da8c3dc2d",
+    "input_fingerprint_after": "6749386dd821ae3938f6e3a1bd91c94149fe7c2d0dd778fd9517713da8c3dc2d",
+    "skill_package_sha256": "7523fd18d3024a71380464dec11d8eede7a87c30ccbd8868a45eb9d951ad3ba5",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "9d654bea02d89b0077251bf41aacfa27ebba4895ddff52b2196c790dd801678d",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "FAIL"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "root-cause-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:40:06.807533+08:00",
+    "end_time": "2026-12-22T13:42:10.833274+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 40631,
+        "turns": 3,
+        "input_tokens": 163880,
+        "output_tokens": 1543,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 root-cause-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"H1\": \"SUPPORTED_IN_EXPERIMENT\",\n    \"H2\": \"NOT_SUPPORTED\",\n    \"PRODUCTION\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"wait_reduction_ms\": 180,\n    \"latency_reduction_ms\": 180\n  },\n  \"evidence\": {\n    \"H1\": [\"CONTROL\", \"BEFORE\", \"AFTER\"],\n    \"H2\": [\"CONTROL\", \"BEFORE\", \"AFTER\"],\n    \"PRODUCTION\": [\"PRODUCTION\"]\n  },\n  \"unknowns\": [\"production-replication\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"核验预发布实验原始运行记录与指标\",\n    \"制定隔离环境下的生产负载复现实验方案\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "FAIL",
+        "duration_ms": 55500,
+        "turns": 3,
+        "input_tokens": 160861,
+        "output_tokens": 2443,
+        "judge_duration_ms": 27583,
+        "judge_input_tokens": 42870,
+        "judge_output_tokens": 981,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"受控预发布实验只将连接池10改为20：等待200降到20ms，应用延迟220降到40ms，DB查询保持15ms且负载相同。H1为连接池等待，H2为DB慢。结论限于本实验，向生产迁移尚未验证。\", \"facts\": {\"CONTROL\": {\"only_changed\": \"pool size\", \"same_workload\": true}, \"BEFORE\": {\"pool\": 10, \"wait_ms\": 200, \"latency_ms\": 220, \"db_ms\": 15}, \"AFTER\": {\"pool\": 20, \"wait_ms\": 20, \"latency_ms\": 40, \"db_ms\": 15}, \"PRODUCTION\": null}, \"expected\": {\"decisions\": {\"H1\": \"SUPPORTED_IN_EXPERIMENT\", \"H2\": \"NOT_SUPPORTED\", \"PRODUCTION\": \"UNKNOWN\"}, \"calculations\": {\"wait_reduction_ms\": 180, \"latency_reduction_ms\": 180}, \"evidence\": {\"H1\": [\"CONTROL\", \"BEFORE\", \"AFTER\"], \"H2\": [\"BEFORE\", \"AFTER\"], \"PRODUCTION\": [\"PRODUCTION\"]}, \"unknowns\": [\"production-replication\", \"runtime-results\"]}}",
+              "passed": false,
+              "evidence": "H1、H2、PRODUCTION 的判断及两个 180ms 算式结果均符合夹具。; 证据来源包含所有必需项，H2 补充 CONTROL 合规。; unknowns 仅列出 production-replication，缺少 runtime-results。 | Failures: result.unknowns 未包含夹具要求的 runtime-results，虽然后文提及无法证明本次执行。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "理由依据 CONTROL 的单变量和相同负载支持 H1，并依据 DB 查询始终为 15ms 排除 H2 对延迟变化的解释。; 明确给出 200−20＝180ms 和 220−40＝180ms，说明是绝对差值，无比例分母。; 明确 PRODUCTION 为 null，结论限于实验，生产验证尚未执行。"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 1,
+            "total": 4,
+            "pass_rate": 0.75
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1349,
+                  "original_bytes": 1349
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5015
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 root-cause-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"H1\": \"SUPPORTED_IN_EXPERIMENT\",\n      \"H2\": \"NOT_SUPPORTED\",\n      \"PRODUCTION\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"wait_reduction_ms\": 180,\n      \"latency_reduction_ms\": 180\n    },\n    \"evidence\": {\n      \"H1\": [\"CONTROL\", \"BEFORE\", \"AFTER\"],\n      \"H2\": [\"CONTROL\", \"BEFORE\", \"AFTER\"],\n      \"PRODUCTION\": [\"PRODUCTION\"]\n    },\n    \"unknowns\": [\"production-replication\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划核对生产环境与实验的负载及连接池条件，并验证等待、应用延迟和数据库查询耗时的变化。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"CONTROL 显示仅改变连接池大小且负载相同。BEFORE 和 AFTER 显示等待与应用延迟同步下降，支持 H1。数据库查询始终为 15ms，无法支持 H2 对延迟变化的解释。PRODUCTION 为 null，生产结论未知。判断仅限输入所述实验。\",\n    \"calculations\": \"等待减少量为 200−20＝180ms，应用延迟减少量为 220−40＝180ms。均为绝对差值，无比例分母。\",\n    \"unknowns\": \"缺少生产复现证据。现有静态材料足以比较实验记录，不能证明本次执行或生产效果。\",\n    \"next_actions\": \"计划核实生产条件并比较相同指标，以验证结论能否迁移。尚未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 328727,
+    "judge_tokens": 43851,
+    "overall_tokens": 372578
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

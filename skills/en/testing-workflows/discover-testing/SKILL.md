@@ -3,7 +3,7 @@ name: discover-testing
 description: Use this skill when you need to route a request to the right testing skill before execution, including case import and retrieval; triggers include discover testing, testing skill router, and which testing skill.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.3.0"
+  version: "2.3.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -15,6 +15,9 @@ metadata:
 # Testing Skill Discovery (English)
 
 **Chinese version:** See the corresponding Chinese skill.
+
+Use `INSTALLED` only when a trusted host inventory confirms installation. Catalog presence is insufficient. Routing analysis is not invocation: state `NOT_INVOKED` when no invocation occurred, with the inventory source or its absence.
+
 
 ## When to Use
 

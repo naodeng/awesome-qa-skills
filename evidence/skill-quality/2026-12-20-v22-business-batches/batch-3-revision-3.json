@@ -1,0 +1,86 @@
+{
+  "batch": 3,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "capacity-planning-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "24a02589c82b0d29bc83495ee379ac78a399e24b4e742c3bcb04e010a5b5566c",
+      "after": "5d8e15774e84c4f07056352852a5341e38aaa8829d62ea05340149fa4e120577"
+    },
+    {
+      "language": "en",
+      "skill": "capacity-planning-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "38b26c3808cbe9657ee360d4f0c566be34efd72360c9d3e4492e072759fb435f",
+      "after": "c735e6fe8fbe8485c84f7e370c084eaae7722ed2eae8fbe000d5874a9fc31f7b"
+    },
+    {
+      "language": "zh",
+      "skill": "performance-workload-modeling",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "276e742f72a427179787c8377611071df395c3a24f643503da9813bf88fcd484",
+      "after": "276ea622190aa5fa89adfd3e1fa85eae77a6cc5977580ec804decffc2b86573e"
+    },
+    {
+      "language": "en",
+      "skill": "performance-workload-modeling",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "a98fc6768c054071d210f4c3303ec47848633942730a09f242242ae67e56c293",
+      "after": "32796a6b8683abcfb7c42774e8179f882f2d7f8512cd3e871f1c8dfec66cb613"
+    },
+    {
+      "language": "zh",
+      "skill": "performance-result-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "4ecae999962bc548b112be51512ba9762538a08979cda550d6abff91a5137c5d",
+      "after": "b33532f9f74160c369473d100ea667a1bfded555d68b781fad042dd32ee67d58"
+    },
+    {
+      "language": "en",
+      "skill": "performance-result-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "0704f9cd060352ea0249610f55f8e8e425a1fece04f8bf738f495d1568190968",
+      "after": "f6540b7bf2b1387f7c56466ba32a2c97fe091ec3fb0b48e14eca6c6cb49278e0"
+    },
+    {
+      "language": "zh",
+      "skill": "performance-regression-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "da5108c71e4492930a4bb1020ba1eebb2765f963be131cd47f1d22d2950f382d",
+      "after": "f7b8e9bb2c4d2e40449db409821719fc156095cb7862a5cea63e02a7010b1caa"
+    },
+    {
+      "language": "en",
+      "skill": "performance-regression-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "76c31baf68d9872231455af6727c5e1d5c6020181f6768214640a6971dcc7cfc",
+      "after": "4152cddc2090b3a5ebcc5588114c8265db51a78cd94b598b66681d5b89392cf9"
+    },
+    {
+      "language": "zh",
+      "skill": "performance-bottleneck-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "1bc2d420dbbc31b116631e23bc1a6985dbedb239e4bec9189d883adaf3eedcca",
+      "after": "617a353dd85e78d75634945146674d6ec458c28d307941956a63f5ae6ee5367f"
+    },
+    {
+      "language": "en",
+      "skill": "performance-bottleneck-analysis",
+      "old": "1.0.3",
+      "new": "1.0.4",
+      "before": "36058a0c3b698fd866cf93234d2cd26a02934e15d44aaa9b07abd53aa831d795",
+      "after": "fc5c4943e2abc3b045bf02bca394d36d4a19dacd9cede1e75f175fe6c6b9a142"
+    }
+  ]
+}

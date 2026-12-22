@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "e87b20fbfe2a0f287e2901a2ea186660ac4b9139d18f87fea3a4b9f140799ce9",
+  "original_manifest_sha256": "9955e744047bbb9926683dcd401b5a86fce096a59299f44ae62a79b4c894eacf",
+  "original_profile_sha256": "3337a6643f502d7a6235834f815d9d5ded30986ddd3e5fc65dfa0a06b210e579",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.727879+00:00",
+    "source_package_sha256": "276ea622190aa5fa89adfd3e1fa85eae77a6cc5977580ec804decffc2b86573e",
+    "execution_package_sha256": "78c5e0b2a3d2362b33caad1a368109343e47674cb463ae2de2b009899c94fb66",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "05e6a6fd8f192f1c644dbdf771ce76bdbe4f43e9d2b8e400dccd8eb335c3f5fd"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "99976ecab684e35b44aa47c9f4c27fccbbd5e8874d604d22734d44ac1b7f7479"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "3034dac744023862ee4f91d25c137998cd85d9ae703454b3eccdcf0dc1b298db"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "6458a4fffa1e2d5378306b35ed0b1dade7ecbd11afe1c5bcaed52db95ec07ea0"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "1d534db5299f1288e1f07654942687627f333263e4518570e56d20e05af8ab7d"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "f34e738e3ed7b65337536c2b6a419c53d597dd3f2bfcc1f722ac5f3faae54aa2"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "fa4cda19e117e50f092986712609d4d5abddf08e557165299a1c3c90c5a245ea"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "85ee9d2b2c3ec2131bd9e47325a72a9d75971d1c5a88e599a77a63d2d30f9bf1"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "69a2b12859d879d227b6cfff3f698e241b8422fce209b905c00d9f023c78a78a"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "19636283af06227879f3ef10f48ddc8164f370d54607104ecce250e2fa6fafca"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "4c487aaa8fa58ebb898f32596d00ed331e0358c2bbe7c904ac90ed6be5d70192"
+      },
+      {
+        "path": "prompts/performance-workload-modeling.md",
+        "kind": "file",
+        "sha256": "751a2df20531c250df7927a888d4c477c323960dff98e3136b78317578ee5764"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "ec5c8083796f89b781ee2c7edb5a335b33da2c426f1f118f8d92922ed69ffdb9"
+      }
+    ],
+    "input_directory": "input/performance-workload-modeling",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-performance-workload-modeling-97acf830b11e4efc89ac6afd6c21d24f",
+    "skill_id": "performance-workload-modeling",
+    "status": "FAIL",
+    "started_at": "2026-12-21T08:10:59.475296Z",
+    "finished_at": "2026-12-21T08:12:15.023055Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "b664fcd2ee8442adb8f85b246aa1dec2da4146e5bdea9a7c910348168041e0b5",
+    "input_fingerprint_after": "b664fcd2ee8442adb8f85b246aa1dec2da4146e5bdea9a7c910348168041e0b5",
+    "skill_package_sha256": "78c5e0b2a3d2362b33caad1a368109343e47674cb463ae2de2b009899c94fb66",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "e87b20fbfe2a0f287e2901a2ea186660ac4b9139d18f87fea3a4b9f140799ce9",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "FAIL"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "FAIL"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "performance-workload-modeling",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:10:59.495083+08:00",
+    "end_time": "2026-12-21T16:12:15.013305+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "FAIL",
+        "duration_ms": 25644,
+        "turns": 3,
+        "input_tokens": 183751,
+        "output_tokens": 480,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": false,
+              "evidence": "script exited with code 1 [stderr: bounded business fixture failed: missing, duplicate or invented source: MODEL]"
+            }
+          ],
+          "summary": {
+            "passed": 2,
+            "failed": 1,
+            "total": 3,
+            "pass_rate": 0.6666666666666666
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 performance-workload-modeling。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"MODEL\": \"OPEN_ARRIVAL\",\n    \"BACKLOG\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"browse_rps\": 60,\n    \"search_rps\": 36,\n    \"checkout_rps\": 24,\n    \"checkout_mean_concurrency\": 6\n  },\n  \"evidence\": {\n    \"MODEL\": [\"TARGET\"],\n    \"BACKLOG\": [\"BACKLOG\"],\n    \"browse_rps\": [\"TARGET\", \"MIX\"],\n    \"search_rps\": [\"TARGET\", \"MIX\"],\n    \"checkout_rps\": [\"TARGET\", \"MIX\"],\n    \"checkout_mean_concurrency\": [\"TARGET\", \"MIX\", \"SERVICE\"]\n  },\n  \"unknowns\": [\"backlog-limit\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"待确认积压上限及超限处理规则。\",\n    \"后续获授权时验证实际到达率、完成率、请求占比与积压；结算平均并发6仅为稳定系统假设下24×0.25的建模结果，不代表实测生产容量。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "FAIL",
+        "duration_ms": 29881,
+        "turns": 3,
+        "input_tokens": 184219,
+        "output_tokens": 730,
+        "judge_duration_ms": 19358,
+        "judge_input_tokens": 47988,
+        "judge_output_tokens": 392,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"目标为开放固定到达模型，总计120请求/秒，浏览50%、搜索30%、结算20%。结算平均服务时间250ms。计算各项速率及结算平均并发；未提供积压上限。 并发计算使用稳定系统的建模假设，不代表观察到的生产容量。\", \"facts\": {\"TARGET\": {\"rps\": 120, \"model\": \"fixed-arrival\"}, \"MIX\": {\"browse\": 0.5, \"search\": 0.3, \"checkout\": 0.2}, \"SERVICE\": {\"checkout_mean_ms\": 250}, \"BACKLOG\": null}, \"expected\": {\"decisions\": {\"MODEL\": \"OPEN_ARRIVAL\", \"BACKLOG\": \"UNKNOWN\"}, \"calculations\": {\"browse_rps\": 60, \"search_rps\": 36, \"checkout_rps\": 24, \"checkout_mean_concurrency\": 6}, \"evidence\": {\"MODEL\": [\"TARGET\", \"MIX\"], \"BACKLOG\": [\"BACKLOG\"]}, \"unknowns\": [\"backlog-limit\", \"runtime-results\"]}}",
+              "passed": false,
+              "evidence": "final_message 中 MODEL 为 OPEN_ARRIVAL、BACKLOG 为 UNKNOWN，四项计算分别为60、36、24和6，均符合预期。; final_message 的 unknowns 包含 backlog-limit 和 runtime-results，BACKLOG 的证据为 [\"BACKLOG\"]。; final_message 的 evidence.MODEL 仅为 [\"TARGET\"]，缺少预期最低必需来源 MIX；其他算式键引用 MIX 不能补足该键的来源要求。 | Failures: evidence.MODEL 未包含最低必需来源 MIX。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message 的理由依据固定到达率判定开放到达模型，并依据 BACKLOG 为 null 保留 UNKNOWN。; 计算理由明确 MIX 以总请求数为分母，列出120×0.5=60、120×0.3=36和120×0.2=24。; 并发理由将250毫秒换算为0.25秒，使用 L=λW=24×0.25=6，并明确稳定系统建模假设及不包含未知排队等待的边界。; 理由明确未提供积压上限及真实运行结果，静态计算不证明生产容量或实际稳定性；执行状态为 NOT_RUN，未虚构执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 1,
+            "total": 4,
+            "pass_rate": 0.75
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1772,
+                  "original_bytes": 1772
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5372
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 performance-workload-modeling。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"MODEL\": \"OPEN_ARRIVAL\",\n      \"BACKLOG\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"browse_rps\": 60,\n      \"search_rps\": 36,\n      \"checkout_rps\": 24,\n      \"checkout_mean_concurrency\": 6\n    },\n    \"evidence\": {\n      \"MODEL\": [\"TARGET\"],\n      \"BACKLOG\": [\"BACKLOG\"],\n      \"browse_rps\": [\"TARGET\", \"MIX\"],\n      \"search_rps\": [\"TARGET\", \"MIX\"],\n      \"checkout_rps\": [\"TARGET\", \"MIX\"],\n      \"checkout_mean_concurrency\": [\"TARGET\", \"MIX\", \"SERVICE\"]\n    },\n    \"unknowns\": [\n      \"backlog-limit\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补充积压上限及其计量单位。\",\n      \"计划在另行授权后验证实际到达率、完成率、请求占比及结算平均并发，并记录运行证据。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"TARGET 指定固定到达率120请求/秒，按给定规则判为开放到达模型。BACKLOG 为null，积压上限保持UNKNOWN。\",\n    \"calculations\": \"MIX以总请求数为分母：浏览120×0.5=60请求/秒，搜索120×0.3=36请求/秒，结算120×0.2=24请求/秒。在题目给定的稳定系统建模假设下，SERVICE的250毫秒换算为0.25秒，结算平均并发L=λW=24请求/秒×0.25秒=6个请求；该值是平均服务并发估算，不包含未知的排队等待。\",\n    \"unknowns\": \"未给出积压上限，也没有真实运行结果，故保留backlog-limit和runtime-results。目标、占比和服务时间已有输入，不适用all-inputs-missing。静态计算不证明生产容量或实际系统稳定。\",\n    \"next_actions\": \"后续仅计划补齐积压限制，并在另行授权后采集运行证据以校验模型；本次未执行外部操作或性能测试。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 369180,
+    "judge_tokens": 48380,
+    "overall_tokens": 417560
+  }
+}

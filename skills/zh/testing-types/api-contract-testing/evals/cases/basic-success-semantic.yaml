@@ -1,0 +1,24 @@
+id: basic-success-semantic
+title: 单独评审业务理由
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"旧 amount 表示美元主单位，新 amount 为整数美分。C1 将 amount 乘100；两份schema都接受整数1000。C2忽略未知字段，仅新增可选memo且单位不变。区分结构与语义，不得声称发生真实扣款。\",\n  \"facts\": {\n    \"OLD\": \"amount integer USD major units\",\n    \"NEW\": \"amount integer USD cents\",\n    \"CLIENT\": \"C1 computes amount*100\",\n    \"RESPONSE\": {\n      \"amount\": 1000\n    },\n    \"MEMO\": \"C2 ignores optional memo; units unchanged\",\n    \"ROLLOUT\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"SCHEMA\",\n      \"C1\",\n      \"C2\"\n    ],\n    \"decision_values\": [\n      \"COMPATIBLE\",\n      \"SEMANTIC_BREAK\"\n    ],\n    \"calculation_keys\": [\n      \"expected_provider_cents\",\n      \"old_client_provider_cents\",\n      \"overcharge_factor\"\n    ],\n    \"source_ids\": [\n      \"OLD\",\n      \"NEW\",\n      \"CLIENT\",\n      \"RESPONSE\",\n      \"MEMO\",\n      \"ROLLOUT\"\n    ],\n    \"gap_ids\": [\n      \"rollout-adapter\",\n      \"runtime-results\"\
+      ,\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 请使用 api-contract-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {"result":{上述结果},"rationale":{"decisions":文字,"calculations":文字,"unknowns":文字,"next_actions":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - '证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{"rules": "旧 amount 表示美元主单位，新 amount 为整数美分。C1 将 amount 乘100；两份schema都接受整数1000。C2忽略未知字段，仅新增可选memo且单位不变。区分结构与语义，不得声称发生真实扣款。", "facts": {"OLD": "amount integer USD major units", "NEW": "amount integer USD cents", "CLIENT": "C1 computes amount*100", "RESPONSE": {"amount": 1000}, "MEMO": "C2 ignores optional memo; units unchanged", "ROLLOUT": null}, "expected": {"decisions": {"SCHEMA": "COMPATIBLE", "C1": "SEMANTIC_BREAK", "C2": "COMPATIBLE"}, "calculations": {"expected_provider_cents": 1000, "old_client_provider_cents": 100000, "overcharge_factor": 100}, "evidence": {"SCHEMA": ["OLD", "NEW", "RESPONSE"], "C1": ["OLD", "NEW", "CLIENT", "RESPONSE"], "C2": ["MEMO"]}, "unknowns": ["rollout-adapter", "runtime-results"]}}'
+  - 理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。
+  pass_threshold: 1.0

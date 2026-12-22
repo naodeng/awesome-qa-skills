@@ -38,6 +38,7 @@
 - 适用阶段: 变更分析 / 回归规划
 - 主 Skill: `change-impact-analysis`
 - 可选 Skill: `regression-test-selection`
+- 影响映射已完成且只需界定回归范围、深度、排除项和扩展条件时，优先使用 `regression-scope-analysis`；选择具体用例需要用例清单。
 - 交接: 交接受影响组件、风险优先级、回归候选和未覆盖证据
 - 不适用:
   - 不声称已经执行回归测试

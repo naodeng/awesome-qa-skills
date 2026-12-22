@@ -1,0 +1,32 @@
+{
+  "record_version": "skill-up-run-manifest/v1",
+  "run_id": "skill-up-regression-test-selection-d4ba84908cfb4a50a1c949cb3bb66b6e",
+  "skill_id": "regression-test-selection",
+  "status": "ERROR",
+  "started_at": "2026-12-19T13:18:17.611633Z",
+  "finished_at": "2026-12-19T13:18:24.754854Z",
+  "runner": {
+    "name": "skill-up",
+    "version": "skill-up version 0.15.0"
+  },
+  "engine": "codex",
+  "engine_version": "codex-cli 0.171.0",
+  "commit_sha": "9a96b5f3f3a09ae45dad7680028b0791f2738485",
+  "dirty_path_count": 84,
+  "input_fingerprint": "4cf30ce89e939dab631c7e554f1349afdf763f088720ab882a85dae2fb941b44",
+  "input_fingerprint_after": "4cf30ce89e939dab631c7e554f1349afdf763f088720ab882a85dae2fb941b44",
+  "skill_package_sha256": "784d1be1b568116f5182056adb82f2e536625444769a5cb1e65f4938cd692da7",
+  "skill_file_count": 12,
+  "raw_report_path": "iteration-1/report.json",
+  "raw_report_sha256": "1d02f0a8c12231953ffc7ae3d01de0d6d848593f6bcaf829da3cbd2f4535afb2",
+  "process_exit_code": 1,
+  "cases": [
+    {
+      "case_id": "basic-success",
+      "status": "ERROR"
+    }
+  ],
+  "error": "skill-up returned exit code 1 or reported an error",
+  "stale_reason": null,
+  "skill_file_count_after": 12
+}

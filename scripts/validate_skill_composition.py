@@ -20,7 +20,7 @@ ALLOWED_RELATION_TYPES = frozenset(
     {"precedes", "recommended_with", "alternative_to", "conflicts_with"}
 )
 REQUIRED_ROUTE_FIELDS = ("label", "intent", "phase", "not_for", "handoff", "primary", "optional")
-LOCALIZED_FIELDS = ("label", "intent", "phase", "not_for", "handoff")
+LOCALIZED_FIELDS = ("label", "intent", "phase", "not_for", "handoff", "specialty_hint")
 LANGUAGES = ("zh", "en")
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 INTERNAL_SKILL_PATH_PATTERN = re.compile(

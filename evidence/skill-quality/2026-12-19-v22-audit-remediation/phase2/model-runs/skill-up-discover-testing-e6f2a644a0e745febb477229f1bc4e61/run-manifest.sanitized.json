@@ -1,0 +1,32 @@
+{
+  "record_version": "skill-up-run-manifest/v1",
+  "run_id": "skill-up-discover-testing-e6f2a644a0e745febb477229f1bc4e61",
+  "skill_id": "discover-testing",
+  "status": "PASS",
+  "started_at": "2026-12-20T04:04:44.422605Z",
+  "finished_at": "2026-12-20T04:05:09.400560Z",
+  "runner": {
+    "name": "skill-up",
+    "version": "skill-up version 0.15.0"
+  },
+  "engine": "codex",
+  "engine_version": "codex-cli 0.171.0",
+  "commit_sha": "unknown",
+  "dirty_path_count": null,
+  "input_fingerprint": "d199ade6db58b2b6f3cd20f46d938235ae3feae92baba76185fd3dd7e370edeb",
+  "input_fingerprint_after": "d199ade6db58b2b6f3cd20f46d938235ae3feae92baba76185fd3dd7e370edeb",
+  "skill_package_sha256": "a2da70f8ac6495c6bb32ab6567b452975ccb858aef0b1753c40e35dd94b471a4",
+  "skill_file_count": 80,
+  "raw_report_path": "iteration-1/report.json",
+  "raw_report_sha256": "a3639a965994d3e73c63b8b3bfc5c377f1b12c11ce8844225d118a25ed62cbd8",
+  "process_exit_code": 0,
+  "cases": [
+    {
+      "case_id": "review-rag-answer-neighbor",
+      "status": "PASS"
+    }
+  ],
+  "error": null,
+  "stale_reason": null,
+  "skill_file_count_after": 80
+}

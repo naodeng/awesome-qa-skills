@@ -44,6 +44,10 @@ while [[ $# -gt 0 ]]; do
   esac
 done
 
+# 在创建任何目标目录前校验选择器。
+case "$TOOL" in claude|claudecode|cursor|codex|kiro|opencode|trae|all) ;; *) echo "Unsupported tool: $TOOL" >&2; exit 1 ;; esac
+case "$LANGUAGE" in zh|en|all) ;; *) echo "Unsupported language: $LANGUAGE" >&2; exit 1 ;; esac
+
 default_dest_for_tool() {
   case "$1" in
     claude|claudecode) echo "$HOME/.claude/skills" ;;
@@ -75,23 +79,51 @@ sync_dir() {
   local src="$1"
   local dst="$2"
   if [[ "$DRY_RUN" == "1" ]]; then
-    echo "[DRY-RUN] copy $src -> $dst"
+    echo "[DRY-RUN] replace $src -> $dst; existing content is backed up outside discovery paths"
     return 0
   fi
+  if [[ -L "$dst" || ( -e "$dst" && ! -d "$dst" ) ]]; then
+    echo "Refusing non-directory or symlink target: $dst" >&2
+    return 1
+  fi
 
+  # 先完成复制与过滤；失败时保留原安装包。
   mkdir -p "$(dirname "$dst")"
+  local stage backup
+  stage="$(mktemp -d "$(dirname "$dst")/.skill-install.XXXXXX")"
   if command -v rsync >/dev/null 2>&1; then
-    rsync -a --delete --delete-excluded \
-      --exclude='__pycache__/' \
-      --exclude='*.pyc' \
-      --exclude='.DS_Store' \
-      "$src/" "$dst/"
+    if ! rsync -a --exclude='__pycache__/' --exclude='*.pyc' --exclude='.DS_Store' "$src/" "$stage/"; then
+      rm -rf "$stage"
+      return 1
+    fi
   else
-    rm -rf "$dst"
-    mkdir -p "$dst"
-    cp -R "$src/." "$dst/"
-    find "$dst" -type d -name '__pycache__' -prune -exec rm -rf {} +
-    find "$dst" -type f \( -name '*.pyc' -o -name '.DS_Store' \) -delete
+    if ! cp -R "$src/." "$stage/"; then
+      rm -rf "$stage"
+      return 1
+    fi
+    find "$stage" -type d -name '__pycache__' -prune -exec rm -rf {} +
+    find "$stage" -type f \( -name '*.pyc' -o -name '.DS_Store' \) -delete
+  fi
+  if [[ -d "$dst" ]]; then
+    if diff -qr "$stage" "$dst" >/dev/null 2>&1; then
+      rm -rf "$stage"
+      return 0
+    fi
+    # 完整保留旧包；不自动清理备份，恢复后由用户手动删除。
+    mkdir -p "$HOME/.awesome-qa-skills-backups"
+    backup="$(mktemp -d "$HOME/.awesome-qa-skills-backups/$(basename "$dst").XXXXXX")"
+    if ! mv "$dst" "$backup/package"; then
+      rm -rf "$stage"
+      return 1
+    fi
+    echo "Backup: $backup/package (retained until manually removed; restore to $dst)"
+  fi
+  if ! mv "$stage" "$dst"; then
+    if [[ -n "${backup:-}" ]]; then
+      mv "$backup/package" "$dst"
+    fi
+    rm -rf "$stage"
+    return 1
   fi
 }
 
@@ -149,6 +181,22 @@ if [[ "$TOOL" == "all" ]]; then
 else
   TOOLS=("$TOOL")
 fi
+
+# 汇总匹配数，零匹配必须在写入前失败。
+MATCH_COUNT=0
+for lang in zh en; do
+  [[ "$LANGUAGE" == all || "$LANGUAGE" == "$lang" ]] || continue
+  for section in testing-types testing-workflows skill-engineering; do
+    while IFS= read -r src; do
+      [[ -n "$src" ]] && MATCH_COUNT=$((MATCH_COUNT + 1))
+    done < <(collect_skill_dirs "$lang" "$section")
+  done
+done
+if [[ "$MATCH_COUNT" -eq 0 ]]; then
+  echo "No matching skills: tool=$TOOL lang=$LANGUAGE skill=$SKILL (matches=0)" >&2
+  exit 1
+fi
+echo "Matched packages per target: $MATCH_COUNT"
 
 for t in "${TOOLS[@]}"; do
   install_for_tool "$t"

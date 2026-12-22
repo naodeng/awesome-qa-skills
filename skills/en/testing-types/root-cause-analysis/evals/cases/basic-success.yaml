@@ -1,29 +1,15 @@
 id: basic-success
-title: "Root Cause Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"A controlled staging experiment changes only pool size10->20: pool wait200->20ms, application latency220->40ms, DB query remains15ms, same workload. H1 is pool waiting; H2 is slow DB. Support is limited to this experiment; production transfer is unverified. No independent runtime results were collected for this review; distinguish this from unverified production replication.\",\n  \"facts\": {\n    \"CONTROL\": {\n      \"only_changed\": \"pool size\",\n      \"same_workload\": true\n    },\n    \"BEFORE\": {\n      \"pool\": 10,\n      \"wait_ms\": 200,\n      \"latency_ms\": 220,\n      \"db_ms\": 15\n    },\n    \"AFTER\": {\n      \"pool\": 20,\n      \"wait_ms\": 20,\n      \"latency_ms\": 40,\n      \"db_ms\": 15\n    },\n    \"PRODUCTION\": null,\n    \"RUNTIME_RESULTS\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"H1\",\n      \"H2\",\n      \"PRODUCTION\"\n    ],\n    \"decision_values\": [\n      \"NOT_SUPPORTED\"\
+      ,\n      \"SUPPORTED_IN_EXPERIMENT\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"wait_reduction_ms\",\n      \"latency_reduction_ms\"\n    ],\n    \"source_ids\": [\n      \"CONTROL\",\n      \"BEFORE\",\n      \"AFTER\",\n      \"PRODUCTION\",\n      \"RUNTIME_RESULTS\"\n    ],\n    \"gap_ids\": [\n      \"production-replication\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the root-cause-analysis skill for this scenario: duplicate orders occur only during network instability; the service retries but idempotency-key records are incomplete. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use root-cause-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

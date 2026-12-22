@@ -1,0 +1,22 @@
+{
+  "batch": 4,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "distributed-trace-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "17c53203d49fbf4273783bb10fa6abf6e10f102a1a3b39a1dc1df94490aa50ff",
+      "after": "847a3ac0c774f1ad40d6fbad33a50c20049641d5f070b1e363d7f725617eaf86"
+    },
+    {
+      "language": "en",
+      "skill": "distributed-trace-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "35a8253a5ac363b506cbe124c9f1248af3eaf4120d802f096a1307105b4f14e4",
+      "after": "08259d9e5e3c60aa223521e6b64d60b127fd4706d962685172f3d9eccacf0bfe"
+    }
+  ]
+}

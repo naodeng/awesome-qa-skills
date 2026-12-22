@@ -19,7 +19,7 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 **Quick links:** [Find a Skill by task](#find-a-skill-by-task) · [Complete Skill catalog](docs/catalog/skills-index_EN.md) · [Quick start](#quick-start) · [Community-recommended external Skills](#community-recommended-external-skills) · [Installation guide](scripts/INSTALL_SKILLS_EN.md) · [Documentation map](docs/README_EN.md)
 
-**Latest release:** [v2.1](https://github.com/naodeng/awesome-qa-skills/releases/tag/v2.1)
+**Latest release:** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest)
 
 [v3.9-RC plan and review evidence](docs/governance/V39_RC_MASTER_PLAN_EN.md)
 
@@ -653,6 +653,12 @@ bash scripts/validate_skill_evals.sh
 bash scripts/run_skill_eval.sh skills/en/testing-types/functional-testing/evals/eval.yaml
 ```
 
+Without Claude, use `scripts/run_skill_eval_codex.py`: explicitly select cases and a locally supported model, align agent/Judge protocols, disable baselines and preserve the source package. See the [Skill Authoring Guide](skills/SKILL_AUTHORING_EN.md).
+
+`scripts/codex_eval_shim.py` applies explicit reasoning effort and records sandbox invocations.
+
+The maintenance tool `scripts/upgrade_audit_business_evals.py --batch N` builds bilingual self-contained fixtures/graders from `resources/audit-business-fixtures-v22.json`, updating package versions and history. It is not executed during installation.
+
 Suggested pilots: `functional-testing`, `api-testing`, `api-test-bruno`, `bug-reporting`, `performance-test-k6`. See [skills/SKILL_AUTHORING_EN.md](skills/SKILL_AUTHORING_EN.md).
 
 ## Documentation map
@@ -671,7 +677,7 @@ Suggested pilots: `functional-testing`, `api-testing`, `api-test-bruno`, `bug-re
 | [PHASE_0_V1_4_CLOSEOUT_EN.md](docs/governance/PHASE_0_V1_4_CLOSEOUT_EN.md) | Evidence closeout and version boundaries for all 35 v1.4 Project cards (not release approval) |
 | [BILINGUAL_CONSISTENCY_CONTRACT_EN.md](docs/governance/BILINGUAL_CONSISTENCY_CONTRACT_EN.md) | Contract for Chinese/English paths, entry points, Catalog, and links |
 | [QUALITY_SCORE_EVAL_CONTRACT_EN.md](docs/governance/QUALITY_SCORE_EVAL_CONTRACT_EN.md) | Nine-dimension scoring and minimum Eval artifact standard |
-| [WORKFLOW_EVAL_INSTALL_SYNC_EN.md](docs/governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md) | Bilingual, Eval, and installation checklist for 14 `testing-workflows` packages |
+| [WORKFLOW_EVAL_INSTALL_SYNC_EN.md](docs/governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md) | Bilingual, Eval, and installation checklist for `testing-workflows` packages |
 | [PHASE_1_REQUIREMENTS_QUALITY_EN.md](docs/governance/PHASE_1_REQUIREMENTS_QUALITY_EN.md) | v1.1 Phase 1 scope, cards, evidence, and acceptance boundaries for the first five requirement-quality Skills |
 | [SKILL_EVAL_RULES_EN.md](docs/SKILL_EVAL_RULES_EN.md) | Twenty local deterministic evaluation rules for `codex exec --json` Skill traces |
 | [skills/DIRECTORY_GUIDE_EN.md](skills/DIRECTORY_GUIDE_EN.md) | Directory and naming rules |
@@ -714,4 +720,3 @@ Issues and PRs are welcome: new skills, bilingual parity, prompt/evals improveme
 ## License
 
 This repository is licensed under the [PolyForm Noncommercial License 1.0.0](./LICENSE). You may use, modify, and distribute the software for noncommercial purposes only (e.g. personal study, research, experimentation, charitable organizations, educational institutions, public research organizations, or government institutions).
-

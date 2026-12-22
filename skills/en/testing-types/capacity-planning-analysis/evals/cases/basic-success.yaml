@@ -1,29 +1,15 @@
 id: basic-success
-title: "Capacity Planning Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Demand is200 requests/s; each instance sustainably handles100 requests/s at100% utilization, but the limit is60%. There are3 instances. Use mean latency150ms and Little's law for mean concurrency; do not substitute p95. Use the declared linear safe-capacity model instances*per_instance_rps*utilization_limit.\",\n  \"facts\": {\n    \"DEMAND\": {\n      \"rps\": 200\n    },\n    \"CAPACITY\": {\n      \"per_instance_rps\": 100,\n      \"utilization_limit\": 0.6,\n      \"instances\": 3\n    },\n    \"LATENCY\": {\n      \"mean_ms\": 150\n    },\n    \"TAIL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"CURRENT\",\n      \"TARGET\"\n    ],\n    \"decision_values\": [\n      \"FOUR_INSTANCES_REQUIRED\",\n      \"INSUFFICIENT\"\n    ],\n    \"calculation_keys\": [\n      \"safe_current_rps\",\n      \"minimum_instances\",\n      \"mean_concurrency\"\n    ],\n    \"source_ids\": [\n      \"DEMAND\",\n      \"CAPACITY\",\n\
+      \      \"LATENCY\",\n      \"TAIL\"\n    ],\n    \"gap_ids\": [\n      \"tail-latency-distribution\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the capacity-planning-analysis skill for this scenario: a sale may triple order volume; payment CPU currently peaks at 55%, and autoscaling takes five minutes. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use capacity-planning-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "Expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30
