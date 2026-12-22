@@ -4,7 +4,16 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$REPO_ROOT"
 report_dir="$(mktemp -d "${TMPDIR:-/tmp}/qa-skills-quality.XXXXXXXX")"
-trap 'rm -rf -- "$report_dir"' EXIT
+# 失败时保留重定向输出和报告，便于定位错误。
+cleanup_quality_reports() {
+  result_code=$?
+  if [[ "$result_code" -eq 0 ]]; then
+    rm -rf -- "$report_dir"
+  else
+    echo "Quality checks failed. Diagnostics retained at $report_dir" >&2
+  fi
+}
+trap cleanup_quality_reports EXIT
 
 echo "[1/11] Validate project directories"
 python3 scripts/organize_project_dirs.py --check >"$report_dir/skills-organize-check.out"
