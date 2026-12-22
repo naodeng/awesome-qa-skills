@@ -49,10 +49,24 @@ function Get-SkillDirs {
 # 为比较包生成稳定清单，不依赖时间戳。
 function Get-PackageManifest {
   param([string]$Root)
-  Get-ChildItem -LiteralPath $Root -Recurse -Force | Sort-Object FullName | ForEach-Object {
-    $relative = $_.FullName.Substring($Root.Length).TrimStart([char[]]"\/")
+  # 使用同一文件系统提供程序解析根路径，兼容 Windows 的短路径别名。
+  $rootPath = (Get-Item -LiteralPath $Root -Force).FullName.TrimEnd([char[]]"\/")
+  Get-ChildItem -LiteralPath $rootPath -Recurse -Force | Sort-Object FullName | ForEach-Object {
+    $relative = $_.FullName.Substring($rootPath.Length).TrimStart([char[]]"\/")
     if ($_.PSIsContainer) { "D|$relative" }
-    else { "F|$relative|$((Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash)" }
+    else {
+      # Windows PowerShell 5.1 的模块加载可能不可用，直接使用 .NET 计算哈希。
+      $sha = [Security.Cryptography.SHA256]::Create()
+      $stream = $null
+      try {
+        $stream = [IO.File]::OpenRead($_.FullName)
+        $hash = [BitConverter]::ToString($sha.ComputeHash($stream)).Replace("-", "")
+        "F|$relative|$hash"
+      } finally {
+        if ($stream) { $stream.Dispose() }
+        $sha.Dispose()
+      }
+    }
   }
 }
 
