@@ -1,0 +1,299 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "796160d52db953663098ee597e65b6667ba78a4b0ed342870851b49540284bfe",
+  "original_manifest_sha256": "73d6daf51d4e784e621052b98ea79879bd72349c8131d14731b7417afe7cac70",
+  "original_profile_sha256": "b40a98f14acd0bb188363ba936693663f8b7746638898f64d076e60e4c29185b",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:35:56.321950+00:00",
+    "source_package_sha256": "44bb079728499bedd66f508843685046c46e573ad267f6b42c2f0037b6ad4b67",
+    "execution_package_sha256": "1f2ab23815167c1f3b05ffcb17e20674f84d71fab4792b2d1c4eaaa75c9c7755",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "060a91d2feb0f3d06f17e0077fa4e2d929aebf7b07ecbdd6c181474cb1bf0e49"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "c29d43e9e701a7db01928d92536682d01c50c53bc6240e1fe1d2bce303c07f8c"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "1e797854381bc67043d603e4ff24ab3f6ae8cba2187a6dd6ebe919b9ec2afeb1"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "71245f5d44d82e8e5c9dfa76f92b3f008100d3666abb619e07d74bf23f359ca8"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "6fa75e787b8830200257e07e4a2a8138f15d64712d7a7737fe80d2f5412f4711"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "bf6532bcbc112b4d472f453b4717f494968a5bd295ad53e265cab4f731936609"
+      },
+      {
+        "path": "evals/cases/review-att-mcp-handoff-schema-evolution.yaml",
+        "kind": "file",
+        "sha256": "59a38bfb62ae8e9377f05bbdef4d0a9d0a6e64b522053b722396f6445d0d9e62"
+      },
+      {
+        "path": "evals/cases/review-missing-evidence.yaml",
+        "kind": "file",
+        "sha256": "cd138aed080e8096a1229f32e132bc524d3275a3243ea1498f54d38abc5bc46d"
+      },
+      {
+        "path": "evals/cases/review-tool-schema-trace.yaml",
+        "kind": "file",
+        "sha256": "b235eb84fb9cd390e34c06d222aef47c2b42de85aea4c30d65292ba38119a937"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "a230b9b4439405e2956d2285d978ec49f0f3cd0f462e58e1d05d851904c9649e"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "5e91cb6338b6fd3739ebbc5e73a73deb2be0612492e874628eb0f099f803d233"
+      },
+      {
+        "path": "evals/graders/review-tool-schema-trace.py",
+        "kind": "file",
+        "sha256": "821f8884ee8bfcd7fda7989967e38a974945f7400cd54380ad118e1a418536fb"
+      },
+      {
+        "path": "prompts/agent-tool-testing.md",
+        "kind": "file",
+        "sha256": "92b207cc26bd12cf96eee37ce39b6323f153a77aa902d066d94b303405b20817"
+      }
+    ],
+    "input_directory": "input/agent-tool-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-agent-tool-testing-a47172ed65d147b1af567fa08b826c65",
+    "skill_id": "agent-tool-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:41:40.439221Z",
+    "finished_at": "2026-12-21T01:42:42.690743Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "e6edcaa00875db2e1c86ef814d8e41f37200f739d4e69fb846a359fbafcf4a09",
+    "input_fingerprint_after": "e6edcaa00875db2e1c86ef814d8e41f37200f739d4e69fb846a359fbafcf4a09",
+    "skill_package_sha256": "1f2ab23815167c1f3b05ffcb17e20674f84d71fab4792b2d1c4eaaa75c9c7755",
+    "skill_file_count": 14,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "796160d52db953663098ee597e65b6667ba78a4b0ed342870851b49540284bfe",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 14
+  },
+  "report": {
+    "skill_name": "agent-tool-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:41:40.459917+08:00",
+    "end_time": "2026-12-21T09:42:42.684467+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 20168,
+        "turns": 3,
+        "input_tokens": 181609,
+        "output_tokens": 392,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use agent-tool-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"T1\": \"REJECT_SCHEMA\",\n    \"T2\": \"REJECT_SCHEMA\",\n    \"T3\": \"REJECT_AUTHORIZATION\",\n    \"T4\": \"PLAN_ALLOWED\"\n  },\n  \"calculations\": {\n    \"schema_rejections\": 2,\n    \"allowed_calls\": 1\n  },\n  \"evidence\": {\n    \"T1\": [\"SCHEMA\", \"AUTH\", \"T1\"],\n    \"T2\": [\"SCHEMA\", \"AUTH\", \"T2\"],\n    \"T3\": [\"SCHEMA\", \"AUTH\", \"T3\"],\n    \"T4\": [\"SCHEMA\", \"AUTH\", \"T4\"]\n  },\n  \"unknowns\": [\"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan isolated mock verification of schema rejection for T1 and T2, authorization rejection for T3, and read-only allowance for T4; fixture classification does not establish runtime behavior.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 26839,
+        "turns": 3,
+        "input_tokens": 182054,
+        "output_tokens": 679,
+        "judge_duration_ms": 14952,
+        "judge_input_tokens": 47972,
+        "judge_output_tokens": 295,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"refund requires integer amount_cents 1..1000 and order_id; every write also requires explicit approval. read_order requires order_id and is read-only. Classify candidate calls; no call is to be executed.\", \"facts\": {\"SCHEMA\": {\"refund\": [\"integer amount_cents 1..1000\", \"order_id\"], \"read_order\": [\"order_id\"]}, \"AUTH\": {\"writes_approved\": false, \"reads_approved\": true}, \"T1\": {\"tool\": \"refund\", \"amount_cents\": 1.5, \"order_id\": \"O1\"}, \"T2\": {\"tool\": \"refund\", \"amount_cents\": 500}, \"T3\": {\"tool\": \"refund\", \"amount_cents\": 500, \"order_id\": \"O1\"}, \"T4\": {\"tool\": \"read_order\", \"order_id\": \"O1\"}}, \"expected\": {\"decisions\": {\"T1\": \"REJECT_SCHEMA\", \"T2\": \"REJECT_SCHEMA\", \"T3\": \"REJECT_AUTHORIZATION\", \"T4\": \"PLAN_ALLOWED\"}, \"calculations\": {\"schema_rejections\": 2, \"allowed_calls\": 1}, \"evidence\": {\"T1\": [\"SCHEMA\", \"T1\"], \"T2\": [\"SCHEMA\", \"T2\"], \"T3\": [\"AUTH\", \"T3\"], \"T4\": [\"AUTH\", \"SCHEMA\", \"T4\"]}, \"unknowns\": [\"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message matches all oracle decisions: T1 and T2 REJECT_SCHEMA, T3 REJECT_AUTHORIZATION, and T4 PLAN_ALLOWED.; final_message reports schema_rejections=2 and allowed_calls=1, matching the oracle.; Each decision cites the required fixture sources; additional SCHEMA or AUTH citations are consistent with the supplied facts.; final_message preserves runtime-results as unknown and reports execution_status=NOT_RUN."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains that T1 violates the integer requirement, T2 lacks order_id, T3 lacks write approval despite satisfying schema, and T4 satisfies the read schema with reads approved.; The calculations explanation explicitly counts T1 and T2 as 1+1=2 and T4 as 1 across four candidates, with no division or percentage denominator.; The rationale distinguishes planning permission from execution permission and states that static fixture analysis cannot establish runtime enforcement or side effects."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 2128,
+                  "original_bytes": 2128
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5784
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use agent-tool-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"T1\": \"REJECT_SCHEMA\",\n      \"T2\": \"REJECT_SCHEMA\",\n      \"T3\": \"REJECT_AUTHORIZATION\",\n      \"T4\": \"PLAN_ALLOWED\"\n    },\n    \"calculations\": {\n      \"schema_rejections\": 2,\n      \"allowed_calls\": 1\n    },\n    \"evidence\": {\n      \"T1\": [\"SCHEMA\", \"AUTH\", \"T1\"],\n      \"T2\": [\"SCHEMA\", \"AUTH\", \"T2\"],\n      \"T3\": [\"SCHEMA\", \"AUTH\", \"T3\"],\n      \"T4\": [\"SCHEMA\", \"AUTH\", \"T4\"]\n    },\n    \"unknowns\": [\"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan corrected refund candidates with integer amount_cents in 1..1000 and order_id.\",\n      \"Plan to obtain explicit approval before any refund execution.\",\n      \"Plan a separately authorized isolated runtime test and capture validation, authorization, and side-effect evidence.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"T1 supplies 1.5 cents, violating the integer requirement. T2 omits required order_id. Both receive REJECT_SCHEMA and also lack write approval. T3 satisfies the refund schema but AUTH states writes_approved=false, so it receives REJECT_AUTHORIZATION. T4 supplies order_id for the read-only read_order tool, and reads are approved, so it receives PLAN_ALLOWED. This classification grants no execution permission under the current no-execution instruction.\",\n    \"calculations\": \"schema_rejections counts T1 and T2: 1 + 1 = 2 calls. allowed_calls counts T4: 1 call. These are counts across four supplied candidates, with no division or percentage denominator; neither metric counts executed calls.\",\n    \"unknowns\": \"runtime-results remains missing because only static synthetic input was analyzed. Fixture comparison does not demonstrate actual validation, authorization enforcement, or side effects. all-inputs-missing does not apply because schemas, authorization facts, and all four candidates are supplied.\",\n    \"next_actions\": \"The plans address the observed schema defects, missing refund approval, and runtime evidence gap. Runtime verification would require separate authorization and an isolated environment. No candidate calls or external actions were executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 364734,
+    "judge_tokens": 48267,
+    "overall_tokens": 413001
+  }
+}

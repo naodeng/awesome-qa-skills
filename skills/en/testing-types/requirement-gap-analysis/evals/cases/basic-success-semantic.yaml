@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"R1 says checkout must be fast without a latency threshold; R2 requires tax calculation without jurisdiction/rules; R3 limits the basket to10items with rejection above the cap. Classify missing requirements without inventing thresholds or tax policy.\",\n  \"facts\": {\n    \"R1\": {\n      \"goal\": \"fast checkout\",\n      \"threshold\": null\n    },\n    \"R2\": {\n      \"goal\": \"tax calculation\",\n      \"jurisdiction\": null,\n      \"rules\": null\n    },\n    \"R3\": {\n      \"max_items\": 10,\n      \"above_cap\": \"reject\"\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"decision_values\": [\n      \"GAP\",\n      \"TESTABLE\"\n    ],\n    \"calculation_keys\": [\n      \"R3_max_items\",\n      \"first_rejected_item_count\"\n    ],\n    \"source_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"gap_ids\": [\n      \"R1.latency-threshold\"\
+      ,\n      \"R2.tax-policy\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use requirement-gap-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "R1 says checkout must be fast without a latency threshold; R2 requires tax calculation without jurisdiction/rules; R3 limits the basket to10items with rejection above the cap. Classify missing requirements without inventing thresholds or tax policy.", "facts": {"R1": {"goal": "fast checkout", "threshold": null}, "R2": {"goal": "tax calculation", "jurisdiction": null, "rules": null}, "R3": {"max_items": 10, "above_cap": "reject"}}, "expected": {"decisions": {"R1": "GAP", "R2": "GAP", "R3": "TESTABLE"}, "calculations": {"R3_max_items": 10, "first_rejected_item_count": 11}, "evidence": {"R1": ["R1"], "R2": ["R2"], "R3": ["R3"]}, "unknowns": ["R1.latency-threshold",
+    "R2.tax-policy", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

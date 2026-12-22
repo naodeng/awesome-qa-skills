@@ -1,0 +1,22 @@
+{
+  "batch": 3,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "performance-workload-modeling",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "276ea622190aa5fa89adfd3e1fa85eae77a6cc5977580ec804decffc2b86573e",
+      "after": "2ec67967db6953784ae8a0e3f5d03a6aca2b8fd1b7c2f72dab4ef4abeb664ef3"
+    },
+    {
+      "language": "en",
+      "skill": "performance-workload-modeling",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "32796a6b8683abcfb7c42774e8179f882f2d7f8512cd3e871f1c8dfec66cb613",
+      "after": "6423d3ea2e78922871496282423e30573dd41a6365f06f49531be0fa24a9dc5c"
+    }
+  ]
+}

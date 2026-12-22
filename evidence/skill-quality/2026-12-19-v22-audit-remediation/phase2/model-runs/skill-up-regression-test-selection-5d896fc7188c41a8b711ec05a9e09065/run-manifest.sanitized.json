@@ -1,0 +1,32 @@
+{
+  "record_version": "skill-up-run-manifest/v1",
+  "run_id": "skill-up-regression-test-selection-5d896fc7188c41a8b711ec05a9e09065",
+  "skill_id": "regression-test-selection",
+  "status": "PASS",
+  "started_at": "2026-12-20T04:03:54.738446Z",
+  "finished_at": "2026-12-20T04:04:15.259223Z",
+  "runner": {
+    "name": "skill-up",
+    "version": "skill-up version 0.15.0"
+  },
+  "engine": "codex",
+  "engine_version": "codex-cli 0.171.0",
+  "commit_sha": "9a96b5f3f3a09ae45dad7680028b0791f2738485",
+  "dirty_path_count": 114,
+  "input_fingerprint": "4cf30ce89e939dab631c7e554f1349afdf763f088720ab882a85dae2fb941b44",
+  "input_fingerprint_after": "4cf30ce89e939dab631c7e554f1349afdf763f088720ab882a85dae2fb941b44",
+  "skill_package_sha256": "784d1be1b568116f5182056adb82f2e536625444769a5cb1e65f4938cd692da7",
+  "skill_file_count": 12,
+  "raw_report_path": "iteration-1/report.json",
+  "raw_report_sha256": "7f873d96c310a4d8966cb0c97e80983ab783760cd4cbb7d045a0d1d117a454f4",
+  "process_exit_code": 0,
+  "cases": [
+    {
+      "case_id": "basic-success",
+      "status": "PASS"
+    }
+  ],
+  "error": null,
+  "stale_reason": null,
+  "skill_file_count_after": 12
+}

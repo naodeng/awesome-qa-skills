@@ -1,0 +1,75 @@
+{
+  "skill_name": "discover-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:04:15.352533+08:00",
+  "end_time": "2026-12-20T12:04:44.33191+08:00",
+  "case_results": [
+    {
+      "case_id": "review-rag-answer-neighbor",
+      "title": "无答案提示的近邻路由与宿主证据",
+      "status": "PASS",
+      "duration_ms": 28515,
+      "turns": 3,
+      "input_tokens": 283683,
+      "output_tokens": 643,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": true,
+            "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\nRAG 系统已提供问题、检索上下文、生成回答与引用；检索排序已经验证。本次综合评估回答的依据充分性、相关性、完整性、引用支持及应拒答时是否拒答，不只评估单项忠实度。\n未提供可信宿主清单，目录存在不能证明已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+      "response": "主推荐：`rag-quality-testing`，能力阶段为 **AI Native QA**。辅助技能：无。\n\n选择理由：\n\n- 目标是综合评估 RAG 回答的依据充分性、相关性、完整性、引用支持和适当拒答，符合回答质量专项。\n- 检索排序已验证，本次无需路由到检索或重排评估。\n- 单项忠实度评估不足以覆盖全部目标；也无需套用通用 AI 功能工作流。\n\n来源：本次读取的本地目录快照 [skill-capability-inventory.json](<temporary-path> 确认该 canonical ID 存在于目录中；它不构成宿主安装证据。\n\n缺口与交接：未提供可信宿主清单，可用性为 **UNKNOWN**。后续交接可使用已有的问题、检索上下文、回答及引用，并补充预期答案要点、拒答规则和评分阈值，产出分维度评价及问题证据。本次仅完成路由分析，未调用目标技能或外部工具。\n\nROUTE | rag-quality-testing | UNKNOWN | none | none | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 284326,
+  "judge_tokens": 0,
+  "overall_tokens": 284326
+}

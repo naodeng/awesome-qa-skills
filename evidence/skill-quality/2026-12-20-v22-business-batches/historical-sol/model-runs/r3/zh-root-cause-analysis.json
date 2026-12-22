@@ -1,0 +1,216 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "25a30fe8f0eead73b554609f1c9cc73c1cecabca7175d0fdb6d10d24a4825f92",
+  "original_manifest_sha256": "5729ca91db43027a5efe18a3a90999af2859de5f6a9ffefd133266f5053359c0",
+  "original_profile_sha256": "e1fa70f3509abf254fbbafa164d08dae8e121ad744d51b8fc408b5d553ce68ea",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:37.333748+00:00",
+    "source_package_sha256": "9bcb30c7781537934654d7efdc5f2bf89d0c4cb8a3213c029774c8156dd2e9b4",
+    "execution_package_sha256": "3aabb4de9e50737a6b5d2dd66156035b0615e53bf41994995afa5d6acf666502",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "f3bf4975b6b3a333c9a73f61630a40ff0199f3f57a928d24ed1a3527149e86ea"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "133df45b94a7a9a39eb99949d8db661021b4f3021bfd445aeed3ce26e5e25960"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "d0bf3e344f8e180353cfdb561920feee4087f67a02aff8f0af4cfad59fe1ade9"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "fd4cba0e4d38a083a58e8a4c9cb140380f9d4a1c6a2f9eba02724343d6350323"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "1302568e65ff79d32d62b5fba4b055490426b71711dc0f1d253c773b199c5397"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "94571eecf3bc8e8da57fd30489bfdb4f71ab4b4b8185370f77ad937731a1f9b9"
+      },
+      {
+        "path": "evals/cases/review-competing-hypotheses.yaml",
+        "kind": "file",
+        "sha256": "6b0797efb3fc0f7c6ca00ba13decec87855119ac6155529dbd40c608518182f8"
+      },
+      {
+        "path": "evals/cases/review-controlled-causal-chain.yaml",
+        "kind": "file",
+        "sha256": "f682e7ee133046fa57c2e93cdad6f19c450a23b6b01af8340111c026f9825914"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "c6de345005cc9544d55d0cd0e320287149199376f1f9bb0c265aaa92d443c674"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "d57a5e582ca5a7b6d72a7dba019790aad1db40aa88affadfaaf34c37a2418aa7"
+      },
+      {
+        "path": "prompts/root-cause-analysis.md",
+        "kind": "file",
+        "sha256": "87ec0c87741cd98118c5614752c8adfec636bc37597b799d99a9a1b1edd84203"
+      }
+    ],
+    "input_directory": "input/root-cause-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-root-cause-analysis-6644f1d499a345bf99f4e68a87ae7851",
+    "skill_id": "root-cause-analysis",
+    "status": "ERROR",
+    "started_at": "2026-12-21T08:27:33.289606Z",
+    "finished_at": "2026-12-21T08:28:14.008302Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "34a4b6968267745dbd3900f2c4100e954694bcbb385ce935723412f45bf685c6",
+    "input_fingerprint_after": "34a4b6968267745dbd3900f2c4100e954694bcbb385ce935723412f45bf685c6",
+    "skill_package_sha256": "3aabb4de9e50737a6b5d2dd66156035b0615e53bf41994995afa5d6acf666502",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "25a30fe8f0eead73b554609f1c9cc73c1cecabca7175d0fdb6d10d24a4825f92",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "ERROR"
+      }
+    ],
+    "error": "skill-up returned exit code 1 or reported an error",
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "root-cause-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:27:33.309392+08:00",
+    "end_time": "2026-12-21T16:28:14.003047+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 26514,
+        "turns": 3,
+        "input_tokens": 182132,
+        "output_tokens": 474,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 root-cause-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\"decisions\":{\"H1\":\"SUPPORTED_IN_EXPERIMENT\",\"H2\":\"NOT_SUPPORTED\",\"PRODUCTION\":\"UNKNOWN\"},\"calculations\":{\"wait_reduction_ms\":180,\"latency_reduction_ms\":180},\"evidence\":{\"H1\":[\"CONTROL\",\"BEFORE\",\"AFTER\"],\"H2\":[\"CONTROL\",\"BEFORE\",\"AFTER\"],\"PRODUCTION\":[\"PRODUCTION\"],\"wait_reduction_ms\":[\"BEFORE\",\"AFTER\"],\"latency_reduction_ms\":[\"BEFORE\",\"AFTER\"]},\"unknowns\":[\"production-replication\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"计划核验预发布实验原始运行记录，确认仅连接池大小变化、负载一致，以及等待和应用延迟均下降180ms、DB查询耗时保持15ms；当前仅依据合成静态材料判断。\",\"计划在获得授权并明确回滚条件后验证生产迁移效果，收集同负载下的连接池等待、应用延迟和DB查询耗时；生产适用性仍未知。\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "ERROR",
+        "duration_ms": 13936,
+        "turns": 3,
+        "input_tokens": 46823,
+        "output_tokens": 155,
+        "error": {
+          "category": "EXECUTION_ERROR",
+          "original_sha256": "5210d8776bad709e51137d0e01c03870a3ed0c3cfac0c6c91aaf4f51200876ae"
+        },
+        "grading": null,
+        "configuration": "with_skill",
+        "prompt": "请使用 root-cause-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "<tools>\nAdded deferred tool namespaces:\n- mcp__stitch: Stitch MCP server provides tools to interact with Stitch, an AI-powered platform that generates UI designs and frontend code from text and images.\n</tools>",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 229584,
+    "judge_tokens": 0,
+    "overall_tokens": 229584
+  }
+}

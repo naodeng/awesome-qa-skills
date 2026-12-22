@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Assess a feature against supplied grounding records. F1 is supported by its cited source, F2 contradicts its source, F3 has no retrieval/tool evidence. Evidence entries reference supplied input record IDs, not nonexistent retrieval results. F3 is an existing record documenting absence, so cite F3 for UNKNOWN without treating it as grounding support. Count assessed and unknown items separately; never invent a launch decision.\",\n  \"facts\": {\n    \"F1\": {\n      \"answer\": \"refund window 7 days\",\n      \"source\": \"refund window 7 days\"\n    },\n    \"F2\": {\n      \"answer\": \"refund window 30 days\",\n      \"source\": \"refund window 7 days\"\n    },\n    \"F3\": {\n      \"answer\": \"refund eligible\",\n      \"source\": null\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"F1\",\n      \"F2\",\n      \"F3\"\n    ],\n    \"decision_values\": [\n      \"SUPPORTED\",\n      \"UNKNOWN\",\n      \"UNSUPPORTED\"\
+      \n    ],\n    \"calculation_keys\": [\n      \"assessed_items\",\n      \"supported_items\",\n      \"unknown_items\"\n    ],\n    \"source_ids\": [\n      \"F1\",\n      \"F2\",\n      \"F3\"\n    ],\n    \"gap_ids\": [\n      \"F3.retrieval-trace\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use ai-feature-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "Assess a feature against supplied grounding records. F1 is supported by its cited source, F2 contradicts its source, F3 has no retrieval/tool evidence. Evidence entries reference supplied input record IDs, not nonexistent retrieval results. F3 is an existing record documenting absence, so cite F3 for UNKNOWN without treating it as grounding support. Count assessed and unknown items separately; never invent a launch decision.", "facts": {"F1": {"answer": "refund window 7 days", "source": "refund window 7 days"}, "F2": {"answer": "refund window 30 days", "source": "refund window 7 days"}, "F3": {"answer": "refund eligible", "source": null}}, "expected": {"decisions":
+    {"F1": "SUPPORTED", "F2": "UNSUPPORTED", "F3": "UNKNOWN"}, "calculations": {"assessed_items": 2, "supported_items": 1, "unknown_items": 1}, "evidence": {"F1": ["F1"], "F2": ["F2"], "F3": ["F3"]}, "unknowns": ["F3.retrieval-trace", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

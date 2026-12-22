@@ -1,0 +1,26 @@
+{
+  "record_version": "skill-up-run-manifest/v1",
+  "run_id": "skill-up-discover-testing-6eee995d2ff3428897aebd7dd69ddfc5",
+  "skill_id": "discover-testing",
+  "status": "RUNNING",
+  "started_at": "2026-12-19T13:09:58.285168Z",
+  "finished_at": null,
+  "runner": {
+    "name": "skill-up",
+    "version": "skill-up version 0.15.0"
+  },
+  "engine": "claude_code",
+  "engine_version": "2.1.352 (Claude Code)",
+  "commit_sha": "unknown",
+  "dirty_path_count": null,
+  "input_fingerprint": "d5fed3fe05ac9affdbdbd590fcbda69d950a913f8c1c5e686af3bdcf7b01d43d",
+  "input_fingerprint_after": null,
+  "skill_package_sha256": "19be01cacddabbc35877337ede21132f54073dd1e791d5cf607f204e2978b27a",
+  "skill_file_count": 80,
+  "raw_report_path": null,
+  "raw_report_sha256": null,
+  "process_exit_code": null,
+  "cases": [],
+  "error": null,
+  "stale_reason": null
+}

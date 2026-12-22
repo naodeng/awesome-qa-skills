@@ -1,29 +1,15 @@
 id: basic-success
-title: "Change Impact Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"Declared policy includes both callers and downstream consumers of a changed contract. Edges are Checkout->Pay and Pay->Ledger; Profile is isolated. Pay changes. Use only the declared graph and disclose unknown external dependencies.\",\n  \"facts\": {\n    \"GRAPH\": [\n      [\n        \"Checkout\",\n        \"Pay\"\n      ],\n      [\n        \"Pay\",\n        \"Ledger\"\n      ]\n    ],\n    \"CHANGE\": \"Pay\",\n    \"POLICY\": \"include changed node, callers and downstream consumers\",\n    \"EXTERNAL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"Checkout\",\n      \"Pay\",\n      \"Ledger\",\n      \"Profile\"\n    ],\n    \"decision_values\": [\n      \"IN_SCOPE\",\n      \"OUT_OF_DECLARED_SCOPE\"\n    ],\n    \"calculation_keys\": [\n      \"affected_nodes\"\n    ],\n    \"source_ids\": [\n      \"GRAPH\",\n      \"CHANGE\",\n      \"POLICY\",\n      \"EXTERNAL\"\n    ],\n    \"gap_ids\": [\n      \"external-dependencies\"\
+      ,\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the change-impact-analysis skill for this scenario: checkout changes tax calculation, upgrades an exchange-rate dependency, and adds a database field. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use change-impact-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "Expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

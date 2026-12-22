@@ -1,0 +1,22 @@
+{
+  "batch": 6,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "root-cause-analysis",
+      "old": "1.0.5",
+      "new": "1.0.6",
+      "before": "c1445f92aa583fa40f0d37db945a808eca7e6d94a431f1c00a2cbda110b5e8ff",
+      "after": "58e3ed6015a6a25146cb613158798a860f4711b1f9b9646cf5b5b33337b02e25"
+    },
+    {
+      "language": "en",
+      "skill": "root-cause-analysis",
+      "old": "1.0.5",
+      "new": "1.0.6",
+      "before": "5e352ce95a878283695eaf78f7c41793a851a46d9b9d7a597e798275e1e74c68",
+      "after": "bfe0690307055570de714e827f3f97e01aae33af1d53e346cdf1a3100ed953ff"
+    }
+  ]
+}

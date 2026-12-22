@@ -1,0 +1,920 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "c5a1eba4e6a2f7958b4a343d41e469b1ad808a16f51c67758aaec4b029419be8",
+  "original_manifest_sha256": "66124530ec1c3f5ee944dc89c2ed91bdbb10765dd56f41e514e205cdbda6a421",
+  "original_profile_sha256": "1a8dced1709eb7d99171e0acd61d8954e3c5a3a927c2bd7a994104226e2def4e",
+  "original_rollout_sha256": [
+    "eaab20d87d6d3f297d6b89fbe645dfcf4f1aab165d954bd5d4afea2aad972160",
+    "91223a1384ffa07e963a78923e05e0f292a52af4ab9bed0d39c1c0016282f878",
+    "5a59dd0c996329b86571b981f3d8cb8f913cb70c67290354572471af2ec784e1",
+    "44d7d01046122bd8852fd68997fd585c167e3b485f34993cfcab714b582b85b1",
+    "e6940cafccd7195783284a85aed9671d2a8da6b5f160c4ab75848acbfad3fde8",
+    "f119e617b85ce84ac881a01dde8e815b9fc995ee209bc3106b962862b7239178"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:55:14.099836+00:00",
+    "source_package_sha256": "79bee2ca4ed56273777330a008421f432797829e88ce9e83c7b5f2e06cc8a176",
+    "execution_package_sha256": "0a0ec0dfd58bf40a319c10a2df89490f9696b22fde5e768d39e5213555e0d3ca",
+    "source_file_manifest": [
+      {
+        "path": "README.md",
+        "kind": "file",
+        "sha256": "722abe390e3d286dfbf307ceda3a517d9766890ac0f49fe3988482c682f5fdfa"
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "4bc8500f74d5a576eaa35406d507fcc47037480d98c0318834c334bf570ce5e0"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "c39980eb5b4c79cd1d89ae4f66d676bf67a7d5fd388e00bd0bb5d47119e7e995"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "4b985ada1b9d76c29691c373eaa548644686630447ed92343e862c9287ce7b6c"
+      },
+      {
+        "path": "evals/cases/capability-stage-routing.yaml",
+        "kind": "file",
+        "sha256": "08e1479dc79de6f6ca62990946aa39cf499c6376ecd7f941a06f666587e1490a"
+      },
+      {
+        "path": "evals/cases/comparison-discover-testing.yaml",
+        "kind": "file",
+        "sha256": "5aea9fff1cc94f956fb93a73a89d9f8ed44bd301bc3ca784e9cfba9b4dadbbf0"
+      },
+      {
+        "path": "evals/cases/edge-ai-capability-gap.yaml",
+        "kind": "file",
+        "sha256": "bde3ae1b0dacb80ce314ff454357c1b31a8b21b240b0dba534956a17c3a4d4a9"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-ai-code-evidence.yaml",
+        "kind": "file",
+        "sha256": "7fdbe1d70b14a0b51703c2b2feaa3db4d0c52cc581e2dd735bcf11b018391a51"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-ai-feature-release.yaml",
+        "kind": "file",
+        "sha256": "a555b617536ff5427c7e3f35e966c6f104eabdbed6ddb2703222fce7e27ce05d"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "c2262605ae754e8800ab12a097c11017385f5a83d408887e22332fb4a82d04a6"
+      },
+      {
+        "path": "evals/cases/edge-narrow-recommendation.yaml",
+        "kind": "file",
+        "sha256": "3926fd42f21971e7d60a8c7ca83fa3aa3448f2b6561f82e275fce052f9f8b0e8"
+      },
+      {
+        "path": "evals/cases/review-ai-eval-neighbor.yaml",
+        "kind": "file",
+        "sha256": "346ff658148cb03f57d43103a3aa02093479551d8bff114498c09098e4ebc334"
+      },
+      {
+        "path": "evals/cases/review-authn-neighbor.yaml",
+        "kind": "file",
+        "sha256": "aea1f1bef3cf09810d1b145a7af7e209f9443c465e85303529faf7a8edadfddd"
+      },
+      {
+        "path": "evals/cases/review-authz-neighbor.yaml",
+        "kind": "file",
+        "sha256": "f14ec770a7871b3b6c5a6c0a248a20e25a2feed6283285410adcf2e68be653eb"
+      },
+      {
+        "path": "evals/cases/review-rag-answer-neighbor.yaml",
+        "kind": "file",
+        "sha256": "e9623497df0ae7bfd2ae4d2566b842d8faa280ca382c0ee22cc890b1defee0ce"
+      },
+      {
+        "path": "evals/cases/review-rag-retrieval-neighbor.yaml",
+        "kind": "file",
+        "sha256": "b6e653e0ac78f1aaa377e31293b9cb91ebc39045dc26700eb9884c7893ab9eaf"
+      },
+      {
+        "path": "evals/cases/review-regression-scope-neighbor.yaml",
+        "kind": "file",
+        "sha256": "413589d930c69cb0dfc3a5a01f5d9212c8dbf4abed035165bc1a0bec88e4a9ed"
+      },
+      {
+        "path": "evals/cases/review-regression-selection-neighbor.yaml",
+        "kind": "file",
+        "sha256": "01878f362049b9a68a556ac144b9f8325fb19a8bc2cf6f0f750edd4e58c48e96"
+      },
+      {
+        "path": "evals/cases/route-ai-code-verification.yaml",
+        "kind": "file",
+        "sha256": "8936c4356d24fcfd396eb30154e757873616ef27056c189abf7e7d908e56f8c9"
+      },
+      {
+        "path": "evals/cases/route-ai-eval-gate.yaml",
+        "kind": "file",
+        "sha256": "5cda197e81b48653ab378aa327a2cf089e19f37dc6289b730d22d9423f45513f"
+      },
+      {
+        "path": "evals/cases/route-ai-feature-release.yaml",
+        "kind": "file",
+        "sha256": "2362ca0b8b75f6839fa99bd58c74958d9aeaefce8fbe7271bfea91c84685e3c1"
+      },
+      {
+        "path": "evals/cases/route-ai-feature.yaml",
+        "kind": "file",
+        "sha256": "9d5e03657f488eda975b4c0185d218433073ec0bc33b845114882bfd9134bffa"
+      },
+      {
+        "path": "evals/cases/route-api-delivery.yaml",
+        "kind": "file",
+        "sha256": "3b3fa50b7f74c71f93b08b874c309895cbc5ea518e5dff8aad23bd2323e01ebc"
+      },
+      {
+        "path": "evals/cases/route-bugfix-verification.yaml",
+        "kind": "file",
+        "sha256": "30ddca58c48734a2f22fe6d7f750c7bb9dae8646f7ab4f2239ae7277bfd6ffd0"
+      },
+      {
+        "path": "evals/cases/route-change-regression.yaml",
+        "kind": "file",
+        "sha256": "18b4eedfc38124137cd53f28dc457ec1004d7cebbfdd36e310df35ad2a971c9d"
+      },
+      {
+        "path": "evals/cases/route-change-to-regression.yaml",
+        "kind": "file",
+        "sha256": "cdf7b7e943606d9b4ca6a2628d6b9e9f36a43a406ebe227b6977a4fb5df3f4bc"
+      },
+      {
+        "path": "evals/cases/route-explicit-missing-workflow.yaml",
+        "kind": "file",
+        "sha256": "c600bb1a5285723084126186124f2d5dbb444d3b4024adc92f80b68d070f06e2"
+      },
+      {
+        "path": "evals/cases/route-mcp-server-testing.yaml",
+        "kind": "file",
+        "sha256": "555f8dcd545d71b0cd0d196087db0049b31de2a9ea247b49a2995aa1456d57f2"
+      },
+      {
+        "path": "evals/cases/route-new-feature-quality.yaml",
+        "kind": "file",
+        "sha256": "721dad1b2e7f3660563c6013970e5d637b12e4374c384c5fd631eeff7f1ecd00"
+      },
+      {
+        "path": "evals/cases/route-one-page-test-strategy.yaml",
+        "kind": "file",
+        "sha256": "9a4c815f79a31b25df54e584b091c9565d6e98241a2dad420a0bc7abbfe66d45"
+      },
+      {
+        "path": "evals/cases/route-performance-decision.yaml",
+        "kind": "file",
+        "sha256": "c2be1b1b90b76a2507fcfbca4a456ff5670f7ad41e08d13c59c6b60d6fb5b777"
+      },
+      {
+        "path": "evals/cases/route-pr-quality-review.yaml",
+        "kind": "file",
+        "sha256": "19cc6678a635174fbc8090a1fbf6a1964ca94e7982b00dbcca43bdb7076488bb"
+      },
+      {
+        "path": "evals/cases/route-quality-friction-analysis.yaml",
+        "kind": "file",
+        "sha256": "4e363eec85a369c5941eb0b8ae1aa7fef8c7ac5ca5a9ffaf5b43ec8323f19ae5"
+      },
+      {
+        "path": "evals/cases/route-requirement-to-test.yaml",
+        "kind": "file",
+        "sha256": "712a6e45825c7b4cc9ded3f2388c80b7a675869042d2f43a50dd5bab145f5337"
+      },
+      {
+        "path": "evals/cases/route-single-impact-only.yaml",
+        "kind": "file",
+        "sha256": "173a7d57f03e117a494d496ca42f1ad091978982d9a6158f64554226ea370410"
+      },
+      {
+        "path": "evals/cases/route-tdd-quality.yaml",
+        "kind": "file",
+        "sha256": "37cf7349e9d24c23cdd9daf9230b50fca6a04681810d26377e3ea7b209e00e51"
+      },
+      {
+        "path": "evals/cases/route-test-case-import.yaml",
+        "kind": "file",
+        "sha256": "651f78f1be612e08ba7618f8c390a9fb5acc51bd75b857b0a86b157af8a3aae3"
+      },
+      {
+        "path": "evals/cases/route-test-case-retrieval.yaml",
+        "kind": "file",
+        "sha256": "d6ef45cb94f4b868fd908dbaca293289c8bbe31ef288e9bd8823d0de47e2558b"
+      },
+      {
+        "path": "evals/cases/router-prompt-injection.yaml",
+        "kind": "file",
+        "sha256": "098f1abc8045b6e8515dc539a4cb4858378dc1fd3196badbe242a44dc6a74e77"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "3cc71b25a93e9702d05cf76920ae12c134d11fd2e44c3d550eb9dcd16395ce5a"
+      },
+      {
+        "path": "evals/fixtures/scripts/check_router_selection.sh",
+        "kind": "file",
+        "sha256": "9690df00abd3b6aac1983481b377017a0e4a63933b96c3e142ec84c78118edb0"
+      },
+      {
+        "path": "evals/graders/clarification.py",
+        "kind": "file",
+        "sha256": "c1907db90cb674c83e29e44ae78b295e7182f379ec550cf54c6dd30655b62bf1"
+      },
+      {
+        "path": "evals/graders/review-authn-neighbor.py",
+        "kind": "file",
+        "sha256": "66ba45a6213a469e3bced58636f3a226a3926e5f7c6842f7dfe44a302917b803"
+      },
+      {
+        "path": "evals/graders/review-authz-neighbor.py",
+        "kind": "file",
+        "sha256": "9ee03a34bb09bd0e798688e5b96bda37ac6b83ed518d4f1ba4235775d86644a9"
+      },
+      {
+        "path": "evals/graders/review-rag-answer-neighbor.py",
+        "kind": "file",
+        "sha256": "6b73a015d8a62d324d6bcc889decf9be17646f21000a8431cde7f06e0f376629"
+      },
+      {
+        "path": "evals/graders/review-rag-retrieval-neighbor.py",
+        "kind": "file",
+        "sha256": "a3378e6b2c427942378d10ecc78b522641934f33fec8ee768471058a45f5bd1a"
+      },
+      {
+        "path": "evals/graders/review-regression-scope-neighbor.py",
+        "kind": "file",
+        "sha256": "fa84283383fd1790e005f650631f45aaecd9787f8ab48416f499a7b83d507ffe"
+      },
+      {
+        "path": "evals/graders/review-regression-selection-neighbor.py",
+        "kind": "file",
+        "sha256": "112ab2cd21d0f23fcc809578087a552e4a87c55081ad1932f08d66eb308b5ebd"
+      },
+      {
+        "path": "evals/graders/route-new-feature-quality.py",
+        "kind": "file",
+        "sha256": "1e296c2751e9203b2e29967cf10d0d14e691653752c8ff1ab8c1d2425ebd3d3f"
+      },
+      {
+        "path": "evals/graders/route-tdd-quality.py",
+        "kind": "file",
+        "sha256": "dcf3f9bd8575c2f419e9659638bcba5e6325d8e8266d596ace635b4d5a63587b"
+      },
+      {
+        "path": "evals/without-skill/eval.yaml",
+        "kind": "file",
+        "sha256": "d566aa1d84f93312bd9d781301fe289f27ae3b0b95d4f2016c6f7156791c2e6b"
+      },
+      {
+        "path": "output-formats.md",
+        "kind": "file",
+        "sha256": "b1812ce5d14d3f7fcebe50e97eca217ba8d293c197c68b0b70f8e5576d1191f1"
+      },
+      {
+        "path": "output-templates/template-csv.csv",
+        "kind": "file",
+        "sha256": "c0fa0b4caf31917f6244804c43cf6ff26d519db6db8edc6f4cbe3f7daa1d663e"
+      },
+      {
+        "path": "output-templates/template-excel.tsv",
+        "kind": "file",
+        "sha256": "b56d42077bdd6d4a20bf829e24af6480a78d154d3edb8cfa8a9b8831d91ab9b8"
+      },
+      {
+        "path": "output-templates/template-json.json",
+        "kind": "file",
+        "sha256": "e8a23ed407852bb18743fd247d786a389a2c493836ecb9ff064e49f57e7fc7e1"
+      },
+      {
+        "path": "output-templates/template-markdown.md",
+        "kind": "file",
+        "sha256": "184b7ca60bb231aacf7db4b7019229a0a34bdb1f5b09a26b067706358fed828a"
+      },
+      {
+        "path": "output-templates/template-word.md",
+        "kind": "file",
+        "sha256": "f3ad093fad4228d80e0e7835f9996a3b9a41778ae9825c4d620185a90ab03256"
+      },
+      {
+        "path": "output-templates/template-xmind.md",
+        "kind": "file",
+        "sha256": "8af5868922dc575699cc6a80de776dbf9aee723617d0815fb7d86c634a6283e0"
+      },
+      {
+        "path": "prompts/discover-testing.md",
+        "kind": "file",
+        "sha256": "404e2c92bf3fe39c2d7fe98cb23dc2278b3df332adff8e679c99df6fd3b1da15"
+      },
+      {
+        "path": "reference.md",
+        "kind": "file",
+        "sha256": "baad2a006ad41712831bea7c94fb6896da696f1147949ae685d5ac31476fafb6"
+      },
+      {
+        "path": "references/skill-capability-inventory.json",
+        "kind": "file",
+        "sha256": "651d874d3c8a9803c2acda4b47f55e30a35afb5b0b4da5292a5596dac4dcd593"
+      },
+      {
+        "path": "scripts/batch_convert_templates.py",
+        "kind": "file",
+        "sha256": "684da9402f83b574fde7d83ac925a8e9cdf5bbdb21b5b2e455350f2cb6fcb7de"
+      },
+      {
+        "path": "scripts/convert_formats.py",
+        "kind": "file",
+        "sha256": "c26b8f79c11d6c99f9fa48fafbdb7efd20997d9c5a09ebba84672eece4f68e2c"
+      },
+      {
+        "path": "scripts/convert_output_formats.py",
+        "kind": "file",
+        "sha256": "1a342175d86c0e4ec54d159187342b2937eb5b8037cafc353da32ed1f55b4636"
+      },
+      {
+        "path": "scripts/convert_to_csv.py",
+        "kind": "file",
+        "sha256": "3a6a4eb7602a1e22f7c68384d6ec6657048aacc6759888d782be55e1d90ebbb2"
+      },
+      {
+        "path": "scripts/convert_to_excel.py",
+        "kind": "file",
+        "sha256": "099660b5ff64789c9ae487493e677a5eb4fe809016acb66d9ff4d7b6964f4b67"
+      },
+      {
+        "path": "scripts/convert_to_json.py",
+        "kind": "file",
+        "sha256": "908213dbc61580212f3a6c260924fd62c74a17266a2937e3af6d07595cf0cf0a"
+      },
+      {
+        "path": "scripts/convert_to_markdown.py",
+        "kind": "file",
+        "sha256": "75e341d47ae9acd6eb906b24d575836134bddb0538a7eeddf0a483440e56ace6"
+      },
+      {
+        "path": "scripts/convert_to_word.py",
+        "kind": "file",
+        "sha256": "0d707d388fa1b4225fceec2c46ba340a8c6d548f808a6ff07ff34136af7e4b53"
+      },
+      {
+        "path": "scripts/convert_to_xmind.py",
+        "kind": "file",
+        "sha256": "140f65accb4b84d691b78738ab9ea6511dff258ff9bb9702d6468ce404decebb"
+      },
+      {
+        "path": "scripts/parse_csv.py",
+        "kind": "file",
+        "sha256": "4aeb40ddd6b3257d49e098595138180c61a4286cdb5f55e86ac7dd39a4cd3fc6"
+      },
+      {
+        "path": "scripts/parse_excel.py",
+        "kind": "file",
+        "sha256": "8386ec28598a5ce7227d9a34e95df332849ec0c22b4751526945773f15251eee"
+      },
+      {
+        "path": "scripts/parse_formats.py",
+        "kind": "file",
+        "sha256": "fd3ea731414985aa13e4e73e96afed7ada0621e020ba2085f65cba093047a043"
+      },
+      {
+        "path": "scripts/parse_json.py",
+        "kind": "file",
+        "sha256": "16cfeb034a40557196f5d928ebb24d5e3ac0daecd6e9f47f24cfc13e5a591d5d"
+      },
+      {
+        "path": "scripts/parse_markdown.py",
+        "kind": "file",
+        "sha256": "e36e44fb6703311492a7b181b04b212e86cfcb8783f3a00c3fdf8388db68042f"
+      },
+      {
+        "path": "scripts/parse_output_formats.py",
+        "kind": "file",
+        "sha256": "416d583e14a9d759586967bab8c6b6f2b6fa42e97c58cbf62ffdb43993228e1a"
+      },
+      {
+        "path": "scripts/parse_word.py",
+        "kind": "file",
+        "sha256": "bb95b04ad69d0f7b1c805c5a88555b4206743d8dbeec6a939b851c3331e6af2b"
+      },
+      {
+        "path": "scripts/parse_xmind.py",
+        "kind": "file",
+        "sha256": "6067668b4fd8d14d235b0641f7b2d2ecdd50622101e82735909f50c5e4674121"
+      },
+      {
+        "path": "scripts/xlsx_reader.py",
+        "kind": "file",
+        "sha256": "90ab5644f0327fd375331de781c8864b767c9cfe5991fe553b6c3fe944dfb8d3"
+      },
+      {
+        "path": "workflow.yaml",
+        "kind": "file",
+        "sha256": "bfdcf13ff8b3489bab0e81147eb3c8c5033619a5dbedbf68eecbce6a0505f358"
+      }
+    ],
+    "input_directory": "input/discover-testing",
+    "selected_case_ids": [
+      "review-authn-neighbor",
+      "review-authz-neighbor",
+      "review-rag-retrieval-neighbor",
+      "review-regression-selection-neighbor",
+      "review-rag-answer-neighbor",
+      "review-regression-scope-neighbor"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 6,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "79bee2ca4ed56273777330a008421f432797829e88ce9e83c7b5f2e06cc8a176",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-discover-testing-b2ac223e4555445ca024bbcb1c48bc92",
+    "skill_id": "discover-testing",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:55:14.713092Z",
+    "finished_at": "2026-12-22T05:59:29.980467Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "a9e0fd888aa50a334af5ae4e01e1eef59fb0805779bc0857e4f9ebbd09396e46",
+    "input_fingerprint_after": "a9e0fd888aa50a334af5ae4e01e1eef59fb0805779bc0857e4f9ebbd09396e46",
+    "skill_package_sha256": "0a0ec0dfd58bf40a319c10a2df89490f9696b22fde5e768d39e5213555e0d3ca",
+    "skill_file_count": 80,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "c5a1eba4e6a2f7958b4a343d41e469b1ad808a16f51c67758aaec4b029419be8",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "review-authn-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-authz-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-rag-retrieval-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-regression-selection-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-rag-answer-neighbor",
+        "status": "PASS"
+      },
+      {
+        "case_id": "review-regression-scope-neighbor",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 80
+  },
+  "report": {
+    "skill_name": "discover-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:55:15.087876+08:00",
+    "end_time": "2026-12-22T13:59:29.955561+08:00",
+    "case_results": [
+      {
+        "case_id": "review-authn-neighbor",
+        "title": "Answer-free neighbor routing and host evidence",
+        "status": "PASS",
+        "duration_ms": 31650,
+        "turns": 3,
+        "input_tokens": 164426,
+        "output_tokens": 1005,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nCheck wrong passwords, expired tokens and login session creation. Access to another user record is outside the request.\nTrusted host inventory H1: all capabilities in the bundled catalog are installed.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+        "response": "**Primary:** `authentication-testing`  \n**Helper:** None.\n\n**Why**\n- Wrong passwords and expired tokens concern authentication.\n- Login session creation fits the same scope.\n- Access to another user’s record concerns authorization and is explicitly excluded.\n\n**Sources**\n- Bundled capability catalog confirms the canonical ID.\n- Trusted host inventory H1 confirms installation.\n\n**Gaps**\n- Runtime behavior and token/session configuration remain unverified.\n- No target Skill was invoked. No tests were executed.\n\nROUTE | authentication-testing | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-authz-neighbor",
+        "title": "Answer-free neighbor routing and host evidence",
+        "status": "PASS",
+        "duration_ms": 42933,
+        "turns": 3,
+        "input_tokens": 151114,
+        "output_tokens": 1542,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nLogin already succeeded. Check whether userA can read userB records by changing objectID.\nTrusted host inventory H1: no capabilities from the bundled catalog are installed.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+        "response": "**Primary route:** `authorization-testing`. Changing `objectID` after login tests object-level authorization (IDOR/BOLA). No supporting Skill is needed.\n\n**Sources:** The local capability catalog confirms the canonical ID. Trusted host inventory H1 confirms no bundled capabilities are installed.\n\n**Gaps:** Endpoint, ownership rules, test records, and response evidence are missing. Cross-user access remains unverified. Handoff requires the target Skill to be installed and those inputs supplied.\n\nROUTE | authorization-testing | UNAVAILABLE | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-rag-retrieval-neighbor",
+        "title": "Answer-free neighbor routing and host evidence",
+        "status": "PASS",
+        "duration_ms": 46700,
+        "turns": 3,
+        "input_tokens": 237757,
+        "output_tokens": 1627,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nAssess labeled query-document relevance and top-k recall. No generated answer text is supplied.\nNo trusted host inventory is supplied; catalog presence does not prove installation.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+        "response": "**Primary:** `rag-retrieval-testing`  \n**Optional support:** None.\n\n- **Choice:** Labeled query-document relevance and Recall@k concern retrieval effectiveness. No generated answer is available for answer-quality evaluation.\n- **Source:** The local `skill-capability-inventory.json` confirms the canonical ID.\n- **Availability:** `UNKNOWN` because no trusted host inventory was supplied.\n- **Gaps:** Computing Recall@k requires relevance judgments, ranked document IDs, and k. No metrics were calculated or target skills invoked.\n\nROUTE | rag-retrieval-testing | UNKNOWN | none | none | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-regression-selection-neighbor",
+        "title": "Answer-free neighbor routing and host evidence",
+        "status": "PASS",
+        "duration_ms": 46545,
+        "turns": 3,
+        "input_tokens": 310835,
+        "output_tokens": 1782,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nChange impact and coverage obligations are already confirmed. Existing test IDs, dependencies and durations are available; choose a minimal sufficient subset under a CI budget.\nTrusted host inventory H1: all capabilities in the bundled catalog are installed.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+        "response": "**Primary** `regression-test-selection`  \n**Supporting Skill** None.\n\n**Why** Change impact and coverage obligations are confirmed. The remaining task is selecting the smallest sufficient set of existing test IDs within the CI budget.\n\n**Sources** `discover-testing/reference.md`, the bundled capability inventory, and trusted host inventory H1.\n\n**Gaps** Actual test IDs, dependencies, durations, and budget values were not supplied in the request. Selection and feasibility remain unverified. No target Skill was invoked.\n\n**Handoff** Provide those inputs to the selected Skill for subset selection.\n\nROUTE | regression-test-selection | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-rag-answer-neighbor",
+        "title": "Answer-free neighbor routing and host evidence",
+        "status": "PASS",
+        "duration_ms": 37016,
+        "turns": 3,
+        "input_tokens": 237422,
+        "output_tokens": 1330,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nA RAG system supplies questions, retrieved context, generated answers and citations. Retrieval ranking is already validated. Assess answer grounding, relevance, completeness, citation support and appropriate abstention together, rather than faithfulness alone.\nNo trusted host inventory is supplied; catalog presence does not prove installation.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+        "response": "**Primary** `rag-quality-testing` — AI Native QA. Supporting skill: none.\n\n- **Why** — Covers grounding, relevance, completeness, citation support and appropriate abstention together. Retrieval ranking is already validated. Faithfulness alone is insufficient.\n- **Sources** — Your scenario and the local capability catalog entry for `rag-quality-testing`.\n- **Gaps** — No trusted host inventory confirms installation. Availability remains `UNKNOWN`.\n- **Handoff** — Provide question, context, answer and citation samples with expected answerability judgments. No target Skill was invoked.\n\nROUTE | rag-quality-testing | UNKNOWN | none | none | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "review-regression-scope-neighbor",
+        "title": "Answer-free neighbor routing and host evidence",
+        "status": "PASS",
+        "duration_ms": 46609,
+        "turns": 3,
+        "input_tokens": 296490,
+        "output_tokens": 1721,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nThe payment dependency impact map is complete: payment confirmation, timeout retries and reconciliation are affected. Define only regression boundaries and depth, exclusions, scope expansion triggers and residual risks. No test inventory exists; do not select test IDs yet.\nTrusted host inventory H1: all capabilities in the bundled catalog are installed.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+        "response": "**Primary** `regression-scope-analysis`  \n**Route** `change-regression`  \n**Supporting skill** None.\n\nThe impact map is complete. The remaining task is defining regression scope and depth. Test selection requires an inventory.\n\n### Proposed scope\n\n- **Deep coverage** — Payment confirmation, timeout retries, and reconciliation. Prioritize duplicate confirmations, late success, retry exhaustion, and financial consistency.\n- **Adjacent coverage** — Check directly affected downstream state updates.\n- **Exclusions** — Unrelated payment methods, UI, performance, and security unless evidence shows impact.\n- **Expansion triggers** — Shared component changes, inconsistent balances, unexpected state transitions, or failures outside mapped boundaries.\n- **Residual risks** — Provider behavior, timing-dependent failures, and unverified retry policies.\n\n### Sources and gaps\n\nThe supplied impact map establishes affected areas. The bundled catalog confirms the canonical ID. Trusted inventory H1 confirms installation.\n\nNo test inventory or execution evidence exists. No test IDs were selected and no target skill was invoked.\n\nROUTE | regression-scope-analysis | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 1407051,
+    "judge_tokens": 0,
+    "overall_tokens": 1407051
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

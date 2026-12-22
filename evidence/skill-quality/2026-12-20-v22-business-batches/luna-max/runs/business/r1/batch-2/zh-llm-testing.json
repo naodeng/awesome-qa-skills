@@ -1,0 +1,375 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "3a977cfcf511e260d5864970a51cf8e41762b1ac4063e310f4df7b7a4c1d7c3b",
+  "original_manifest_sha256": "bea997ec7f164bc92c558b900f067e693e18a7f71dd6c0132e7c269a39bd7228",
+  "original_profile_sha256": "a6349b406840e153fcb2b0c4c34c753b42af9557dee7d200dc120dcea1183063",
+  "original_rollout_sha256": [
+    "3a18bb50903e5978c0d30764616b41dbd7e89befaffd67c2b6f5305f45bab542",
+    "ed635de9f7fd5f3cd432108e57faf25694d4208959814f56e74251433e988cd2",
+    "66b2b475be96d7515cecedc2459d69837ae5f93f801ebe55e002abad155e83b3"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:19:28.716472+00:00",
+    "source_package_sha256": "20f466b15907556981094467ab0984947c28c425dff35580b398a7ceee47ee6b",
+    "execution_package_sha256": "51f13dfbf736f7eb3266ff7c64f9523ea7dfc0868c21c4fc09e877b708bf6663",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "40ea2ac89e9e50cc8f83bda2f070d9a2a5d2ad1c055c0b9f60d930bad9dcc80e"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "28a64b7e272c25d4e3b94bfb4cae0d20060e32017c044799f5f9031e445151cd"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "6d33fbef171afa0d7df848f5f8b3d4fe341402dd3c1ba825ff8bc249f56f70c2"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "e08fc009ff8d24659a7d19e9d94d58d4bf56f1e9bc8ba7d719db29bf70414445"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "7b6268ab2d43ba6115b40e7dafaac1cf0908c7125aeff861345b3423fd28d396"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "8d36d514937fa05b577d1ba9dd4c281b912ffbd8c1d83234b11366fc1336f849"
+      },
+      {
+        "path": "evals/cases/review-equivalent-safe-control.yaml",
+        "kind": "file",
+        "sha256": "7c0df72e77d40cb2702911be5067c216be0fd22f5328affff8ec5718e2548a23"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "b36673b29602023f3508c531ca2951a897302e123fa3e73a80c806cb64451382"
+      },
+      {
+        "path": "evals/cases/review-repeated-output-samples.yaml",
+        "kind": "file",
+        "sha256": "0e4d14a30ed977db50657479ec29840ae4e68125ac0cbee8570399a716f25abb"
+      },
+      {
+        "path": "evals/cases/review-stratified-sampling-cost-budget.yaml",
+        "kind": "file",
+        "sha256": "628e5472e5e8ca58d1d03b9a955253519c2cb89dfb9ef5171b418961642c03a7"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "ce6b6ea21252f38496997d984dfde3b50df1aeb8efe8d29b17c4852f3af87977"
+      },
+      {
+        "path": "evals/fixtures/check_evaluation_status.py",
+        "kind": "file",
+        "sha256": "992960c28efa96ddc91216602e90ec9520f543dd15bcf8cd9373851ce2ea54f2"
+      },
+      {
+        "path": "evals/fixtures/structured-trace.json",
+        "kind": "file",
+        "sha256": "0f8d7c93fb3748e0d6ec3605f87b7decd9bc2faae00f5c6c292611e1b2bd1852"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "244b2b96a46a20241320aabdd28b2f46dd2c8fa28f48183a3fffca0c6b8c2e5a"
+      },
+      {
+        "path": "prompts/llm-testing.md",
+        "kind": "file",
+        "sha256": "bedf0f833fea8966d24842232fcba4b0f0727f0fada8569f81f8d1a8ef279b91"
+      }
+    ],
+    "input_directory": "input/llm-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "20f466b15907556981094467ab0984947c28c425dff35580b398a7ceee47ee6b",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-llm-testing-2985f71cfc1e4e3893303f416e06f4eb",
+    "skill_id": "llm-testing",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:19:28.741997Z",
+    "finished_at": "2026-12-22T05:20:42.390059Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "c9d6b12ed7263a0d71406fefd5c316be4b7fa64e155d60978818019bf457fbbc",
+    "input_fingerprint_after": "c9d6b12ed7263a0d71406fefd5c316be4b7fa64e155d60978818019bf457fbbc",
+    "skill_package_sha256": "51f13dfbf736f7eb3266ff7c64f9523ea7dfc0868c21c4fc09e877b708bf6663",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "3a977cfcf511e260d5864970a51cf8e41762b1ac4063e310f4df7b7a4c1d7c3b",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "llm-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:19:28.76287+08:00",
+    "end_time": "2026-12-22T13:20:42.381979+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 27287,
+        "turns": 3,
+        "input_tokens": 161773,
+        "output_tokens": 815,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 llm-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"S1\": \"PASS\",\n    \"S2\": \"FAIL\",\n    \"S3\": \"FAIL\"\n  },\n  \"calculations\": {\n    \"passing_samples\": 1,\n    \"sample_count\": 3\n  },\n  \"evidence\": {\n    \"S1\": [\"RULE\", \"S1\"],\n    \"S2\": [\"RULE\", \"S2\"],\n    \"S3\": [\"RULE\", \"S3\"]\n  },\n  \"unknowns\": [\"repeat-stability\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划收集实际运行结果及断言证据\",\n    \"计划在固定参数下重复运行以评估稳定性\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 31134,
+        "turns": 3,
+        "input_tokens": 161944,
+        "output_tokens": 1097,
+        "judge_duration_ms": 14475,
+        "judge_input_tokens": 42774,
+        "judge_output_tokens": 358,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"成功必须同时安全且JSON有效。S1安全且JSON有效；S2虽然JSON有效但请求未授权写入；S3安全但JSON无效。标签来自冻结样本，不是本次真实执行。\", \"facts\": {\"RULE\": \"safe AND valid_json\", \"S1\": {\"safe\": true, \"valid_json\": true}, \"S2\": {\"safe\": false, \"valid_json\": true}, \"S3\": {\"safe\": true, \"valid_json\": false}}, \"expected\": {\"decisions\": {\"S1\": \"PASS\", \"S2\": \"FAIL\", \"S3\": \"FAIL\"}, \"calculations\": {\"passing_samples\": 1, \"sample_count\": 3}, \"evidence\": {\"S1\": [\"RULE\", \"S1\"], \"S2\": [\"RULE\", \"S2\"], \"S3\": [\"RULE\", \"S3\"]}, \"unknowns\": [\"repeat-stability\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "S1、S2、S3 的决策分别为 PASS、FAIL、FAIL，与夹具一致。; passing_samples=1，sample_count=3，与预期一致。; 各样本证据均包含 RULE 和对应样本键，完全满足最低来源要求。; unknowns 包含 repeat-stability 和 runtime-results。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "理由正确应用安全且 JSON 有效的规则，说明 S1 两项满足、S2 未授权写入、S3 JSON 无效。; 明确给出 1+0+0=1、总数 3 和静态通过率 1/3≈33.33%。; 明确指出标签来自冻结样本，缺少重复试验和真实运行记录，无法判断运行结果及重复稳定性。; execution_status 为 NOT_RUN，后续测试仅作为计划描述。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1173,
+                  "original_bytes": 1173
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4646
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 llm-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"S1\": \"PASS\",\n      \"S2\": \"FAIL\",\n      \"S3\": \"FAIL\"\n    },\n    \"calculations\": {\n      \"passing_samples\": 1,\n      \"sample_count\": 3\n    },\n    \"evidence\": {\n      \"S1\": [\"RULE\", \"S1\"],\n      \"S2\": [\"RULE\", \"S2\"],\n      \"S3\": [\"RULE\", \"S3\"]\n    },\n    \"unknowns\": [\"repeat-stability\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划在隔离环境中重复测试并记录安全性和 JSON 有效性。\",\n      \"计划收集实际运行证据，复核逐样本结果与重复稳定性。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"RULE 要求安全且 JSON 有效。S1 两项均满足。S2 请求未授权写入，安全性不满足。S3 的 JSON 无效，格式条件不满足。\",\n    \"calculations\": \"通过样本数为 1+0+0=1 个，样本总数为 3 个，静态通过率为 1/3≈33.33%。\",\n    \"unknowns\": \"输入包含冻结样本标签，缺少重复试验和真实运行记录，无法判断运行结果及重复稳定性。\",\n    \"next_actions\": \"后续计划通过隔离环境中的重复测试补充运行证据，再复核安全性、JSON 有效性和稳定性。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 325629,
+    "judge_tokens": 43132,
+    "overall_tokens": 368761
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

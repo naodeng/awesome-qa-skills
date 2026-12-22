@@ -1,0 +1,24 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"All records use the same UTC clock. Input order is not time order. L1 starts R1 at00:00:01, L2 reports its timeout at00:00:03, L3 is a normal R2 heartbeat at00:00:02. A timeout log does not establish its root cause.\",\n  \"facts\": {\n    \"L1\": {\n      \"utc\": \"00:00:01\",\n      \"request\": \"R1\",\n      \"event\": \"start\"\n    },\n    \"L2\": {\n      \"utc\": \"00:00:03\",\n      \"request\": \"R1\",\n      \"event\": \"timeout\"\n    },\n    \"L3\": {\n      \"utc\": \"00:00:02\",\n      \"request\": \"R2\",\n      \"event\": \"heartbeat\"\n    },\n    \"CAUSE\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"R1\",\n      \"R2\",\n      \"CAUSE\"\n    ],\n    \"decision_values\": [\n      \"NORMAL_CONTROL\",\n      \"TIMEOUT_OBSERVED\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"R1_elapsed_ms\"\n    ],\n    \"source_ids\": [\n      \"L1\",\n      \"L2\",\n      \"L3\",\n      \"CAUSE\"\
+      \n    ],\n    \"gap_ids\": [\n      \"root-cause\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use log-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "All records use the same UTC clock. Input order is not time order. L1 starts R1 at00:00:01, L2 reports its timeout at00:00:03, L3 is a normal R2 heartbeat at00:00:02. A timeout log does not establish its root cause.", "facts": {"L1": {"utc": "00:00:01", "request": "R1", "event": "start"}, "L2": {"utc": "00:00:03", "request": "R1", "event": "timeout"}, "L3": {"utc": "00:00:02", "request": "R2", "event": "heartbeat"}, "CAUSE": null}, "expected": {"decisions": {"R1": "TIMEOUT_OBSERVED", "R2": "NORMAL_CONTROL", "CAUSE": "UNKNOWN"}, "calculations": {"R1_elapsed_ms": 2000}, "evidence": {"R1": ["L1", "L2"], "R2": ["L3"], "CAUSE": ["CAUSE"]}, "unknowns": ["root-cause", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

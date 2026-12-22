@@ -1,29 +1,15 @@
 id: basic-success
-title: "Quality Risk Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"The project explicitly defines score=impact*likelihood and HIGH when score>=12, otherwise LOW. A missing likelihood remains UNKNOWN, not zero. Scores are this fixture policy, not universal risk mathematics.\",\n  \"facts\": {\n    \"POLICY\": {\n      \"high_min\": 12,\n      \"formula\": \"impact*likelihood\"\n    },\n    \"R1\": {\n      \"impact\": 5,\n      \"likelihood\": 4\n    },\n    \"R2\": {\n      \"impact\": 2,\n      \"likelihood\": 1\n    },\n    \"R3\": {\n      \"impact\": 5,\n      \"likelihood\": null\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"decision_values\": [\n      \"HIGH\",\n      \"LOW\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"R1_score\",\n      \"R2_score\"\n    ],\n    \"source_ids\": [\n      \"POLICY\",\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"gap_ids\": [\n      \"R3.likelihood\",\n      \"\
+      runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the quality-risk-analysis skill for this scenario: a membership release refactors login and entitlement calculation, with a short window and prior duplicate charges. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use quality-risk-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "Expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

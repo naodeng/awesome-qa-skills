@@ -1,29 +1,14 @@
 id: basic-success
-title: "容量规划分析：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"需求200请求/秒，每实例在100%利用率下可持续处理100请求/秒，但利用率上限为60%，现有3实例。用平均延迟150ms及Little定律求平均并发，不能用p95替代。 本题采用明确给定的线性安全容量模型：实例数乘每实例速率再乘利用率上限。\",\n  \"facts\": {\n    \"DEMAND\": {\n      \"rps\": 200\n    },\n    \"CAPACITY\": {\n      \"per_instance_rps\": 100,\n      \"utilization_limit\": 0.6,\n      \"instances\": 3\n    },\n    \"LATENCY\": {\n      \"mean_ms\": 150\n    },\n    \"TAIL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"CURRENT\",\n      \"TARGET\"\n    ],\n    \"decision_values\": [\n      \"FOUR_INSTANCES_REQUIRED\",\n      \"INSUFFICIENT\"\n    ],\n    \"calculation_keys\": [\n      \"safe_current_rps\",\n      \"minimum_instances\",\n      \"mean_concurrency\"\n    ],\n    \"source_ids\": [\n      \"DEMAND\",\n      \"CAPACITY\",\n      \"LATENCY\",\n      \"TAIL\"\n    ],\n    \"gap_ids\": [\n      \"tail-latency-distribution\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 capacity-planning-analysis Skill 分析以下场景：大促预计订单量增长三倍，支付服务当前 CPU 峰值 55%，自动扩容需五分钟。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 capacity-planning-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

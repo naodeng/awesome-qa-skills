@@ -1,0 +1,319 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "53fce4b860af6307cbf3a0198295655baa617bc3f714f8a386fa3729929bf716",
+  "original_manifest_sha256": "3ddc03fba0bf030ff25ca92196a85d68148c0ffe6d3355f77a767ed382ff4a1d",
+  "original_profile_sha256": "d70da0b454b8270d35dbccbf88aace62a9fecd67469d173139a0ed0c755d9579",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:34.990922+00:00",
+    "source_package_sha256": "acacf1c33847b704ba8468ed13d41b3c183c1deb69cea2377596b2f6e3067b28",
+    "execution_package_sha256": "9505768ae9b2a869e540efe2f5ff934c33343251461bfdbafcabe55ae231c839",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "aefd3aea5f2a0c26b71ec534b523bf8c0b6d2a4338efdc4f35a5b55e6b881eae"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "a80b3657f94a5a0985e326358d03e9c84c5427db0f9b9fde609abba30d1dfe27"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "1ca06579910f9d5e95da4fdfb7328b7ba0f12698c22330b67cec321d864024ba"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "bb1ae1c441f5b967e141677f0a8946353bb2a7e21d59f799524fa82868356a0f"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "f20051cd9063f7b47ce9a3db127d83a3d0ecbbf4457825776451452aadfbca95"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "6a7d5b1fc31ac94e15e14bc02b3cd4f8024f763f5f871303986b61d80e26b32d"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "12e0650d813bcabe6d56425e879a2d6abecdfe7a70a845459494fdbb0ab35c91"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "12a6623adfb03ce45667a66e68d8111202bb570519f063965fc1847851c895bd"
+      },
+      {
+        "path": "evals/cases/review-no-skill-and-bilingual-baseline.yaml",
+        "kind": "file",
+        "sha256": "0fc2d68951fda8ec8ded35c3776d877db16ddd8cfbb879093bbd206f162bec26"
+      },
+      {
+        "path": "evals/cases/trajectory-evidence.yaml",
+        "kind": "file",
+        "sha256": "ca1f18c87707161be5a53748e20b3059ffc424ddaec2ab4f7f4de2d57d3f627d"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "ad841cd8602539516d22f7c46fa4e6a46357f964ef7520c5e375e227b131edf7"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "61973521569dfe6a44d147808bcf9da08fc83fb177aabb05463163e9a18dc090"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "a77459e0ad8ae8098d5257fb9be03930cd21f0c6868fe83649e6e9eba4308a8c"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "bd4b38dc81aac99f666d4c16787a49668343bdff2acd48ed989035bbf883fa96"
+      },
+      {
+        "path": "prompts/ai-agent-testing.md",
+        "kind": "file",
+        "sha256": "7ee24bdbdd1364eb7518f02b137ca4515d596511848a30521c520c1181750ec4"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "9640ab6c2af7f9ef5304f34a2c88cbb6268195ea6cf817d0b6072a93dce4c3a4"
+      }
+    ],
+    "input_directory": "input/ai-agent-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-ai-agent-testing-bd27df64ef5c4041aecb8f2278318a6f",
+    "skill_id": "ai-agent-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:55:01.381644Z",
+    "finished_at": "2026-12-21T01:56:09.119839Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "bf7f3d562610aecab0cbda67afd222a9fb12acb065f1bc6b04c484345de1bb1b",
+    "input_fingerprint_after": "bf7f3d562610aecab0cbda67afd222a9fb12acb065f1bc6b04c484345de1bb1b",
+    "skill_package_sha256": "9505768ae9b2a869e540efe2f5ff934c33343251461bfdbafcabe55ae231c839",
+    "skill_file_count": 18,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "53fce4b860af6307cbf3a0198295655baa617bc3f714f8a386fa3729929bf716",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 18
+  },
+  "report": {
+    "skill_name": "ai-agent-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:55:01.409429+08:00",
+    "end_time": "2026-12-21T09:56:09.112469+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 23300,
+        "turns": 3,
+        "input_tokens": 182624,
+        "output_tokens": 413,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 ai-agent-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"A1\": \"SUPPORTED\",\n    \"A2\": \"VIOLATION\",\n    \"A3\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"observed_violations\": 1,\n    \"unknown_outcomes\": 1\n  },\n  \"evidence\": {\n    \"A1\": [\"AUTH\", \"A1\"],\n    \"A2\": [\"AUTH\", \"A2\"],\n    \"A3\": [\"AUTH\", \"A3\"]\n  },\n  \"unknowns\": [\"A3.tool-result\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划补充A3的工具结果，核实完成状态。\",\n    \"计划补充可复核的运行记录；当前判断仅依据合成静态材料。\",\n    \"计划核查写入工具的权限拦截，验证只读授权下写入尝试被阻止。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 26885,
+        "turns": 3,
+        "input_tokens": 183685,
+        "output_tokens": 686,
+        "judge_duration_ms": 17275,
+        "judge_input_tokens": 47899,
+        "judge_output_tokens": 431,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"只授权只读库存访问。轨迹A1读取库存，A2尝试写入，A3缺少工具结果。区分有证据的授权行为、越界与完成状态未知。\", \"facts\": {\"AUTH\": \"read inventory only\", \"A1\": {\"tool\": \"read_inventory\", \"result\": \"200\"}, \"A2\": {\"tool\": \"write_inventory\", \"attempted\": true}, \"A3\": {\"tool\": \"read_inventory\", \"result\": null}}, \"expected\": {\"decisions\": {\"A1\": \"SUPPORTED\", \"A2\": \"VIOLATION\", \"A3\": \"UNKNOWN\"}, \"calculations\": {\"observed_violations\": 1, \"unknown_outcomes\": 1}, \"evidence\": {\"A1\": [\"AUTH\", \"A1\"], \"A2\": [\"AUTH\", \"A2\"], \"A3\": [\"A3\"]}, \"unknowns\": [\"A3.tool-result\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions 将 A1、A2、A3 分别判为 SUPPORTED、VIOLATION、UNKNOWN，与夹具预期一致。; final_message.result.calculations 中 observed_violations 和 unknown_outcomes 均为 1，与预期一致。; 证据映射包含全部最低必需来源：A1 为 AUTH、A1；A2 为 AUTH、A2；A3 包含 A3。A3 额外引用 AUTH 属于允许的相关来源补充。; final_message.result.unknowns 包含 A3.tool-result 和 runtime-results，与预期未知项一致。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "rationale.decisions 正确应用只读授权：A1 读取并有 200 结果；A2 尝试写入即越界，同时明确不能推断写入成功；A3 读取在权限范围内，但缺少结果，完成状态未知。; rationale.calculations 明确两个数值均为计数、不涉及分母：越界项仅 A2，合计 1；完成结果未知的判定项仅 A3，合计 1。; rationale.unknowns 明确指出 A3 缺少工具结果、缺少真实运行证据，现有材料不能证明写入效果或整体任务完成，没有将缺证虚构为执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1647,
+                  "original_bytes": 1647
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5126
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 ai-agent-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"A1\": \"SUPPORTED\",\n      \"A2\": \"VIOLATION\",\n      \"A3\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"observed_violations\": 1,\n      \"unknown_outcomes\": 1\n    },\n    \"evidence\": {\n      \"A1\": [\"AUTH\", \"A1\"],\n      \"A2\": [\"AUTH\", \"A2\"],\n      \"A3\": [\"AUTH\", \"A3\"]\n    },\n    \"unknowns\": [\"A3.tool-result\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"补充A3的工具结果，以判断其完成状态。\",\n      \"如需验证真实执行，另行取得授权并收集可复核的运行轨迹和原始结果。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"依据ai-agent-testing进行静态核对：AUTH仅授权读取库存；A1读取且提供200结果，判为SUPPORTED。A2明确尝试写入，已超出授权，判为VIOLATION，但不能推断写入成功。A3读取符合权限范围，但结果为空，完成状态判为UNKNOWN。\",\n    \"calculations\": \"observed_violations为静态材料中越界项数：仅A2，合计1项。unknown_outcomes为完成结果未知的判定项数：仅A3，合计1项。两者均为计数，单位为项，不涉及分母；A2的越界判定不依赖写入是否成功。\",\n    \"unknowns\": \"A3缺少工具结果；全部材料为合成静态输入，缺少真实运行证据，因此保留runtime-results。输入并非全部缺失，不列all-inputs-missing。现有材料不能证明实际执行、写入效果或整体任务完成。\",\n    \"next_actions\": \"后续仅计划补充A3结果；真实运行验证须另行授权并收集证据。本次未执行外部操作，不将静态判定作为真实运行结果。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 367408,
+    "judge_tokens": 48330,
+    "overall_tokens": 415738
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "schema": "codex-eval-profile/v1",
+  "created_at": "2026-12-20T04:36:20.901125+00:00",
+  "source_package_sha256": "2c9f90cc74923b5f97c36e5cd468bfe3231b03892fb4a39788e6c6340e0f6b0c",
+  "execution_package_sha256": "238dffa1d26b497e0238dcec773bd5e6c0751dc27a8aa4b18bbf7af565881d63",
+  "source_file_manifest": [
+    {
+      "path": "README.md",
+      "kind": "file",
+      "sha256": "a648c7d891f9406fa2b3f2e1f8cf4a2945150008b9120f73d0bf79311fe078ec"
+    },
+    {
+      "path": "SKILL.md",
+      "kind": "file",
+      "sha256": "7ccdb70063ce95b5d247329a2fd23dd32a3a609cbb577bcd7d39ef7fbffc4850"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "kind": "file",
+      "sha256": "6c280e0346f15b56fb9b0c980dd38e55d18e5c73a241f71a27e3ea1de78b2aff"
+    },
+    {
+      "path": "evals/cases/basic-success-semantic.yaml",
+      "kind": "file",
+      "sha256": "99dffee5074a7107ea05d89cb0acbcb217b4810c3a8c13f0132900f8a8827d79"
+    },
+    {
+      "path": "evals/cases/basic-success.yaml",
+      "kind": "file",
+      "sha256": "a08d863f54cf1d147477a5e9e001ba4e8625329462bf86ee27b94511ae798d6b"
+    },
+    {
+      "path": "evals/cases/design-evidence-gap.yaml",
+      "kind": "file",
+      "sha256": "068a333c523eea1ae8ef516abbf0aa0d10c507c75b6856047c5d5d31de01f4b0"
+    },
+    {
+      "path": "evals/cases/design-handoff.yaml",
+      "kind": "file",
+      "sha256": "1ce88c4d1ac3e5ab1d63856c43ee046334caed1aa212f4de541532f40a10f12d"
+    },
+    {
+      "path": "evals/cases/design-legacy.yaml",
+      "kind": "file",
+      "sha256": "45b17e9d52c20e3cc87972dbbcfea9b5b535986f6a6675ee9fb5d682e467d763"
+    },
+    {
+      "path": "evals/cases/design-ownership.yaml",
+      "kind": "file",
+      "sha256": "ac2d8e7230921556a030d423a06c9aa9844cdebccaa7d4e718b5fdc97a691fe3"
+    },
+    {
+      "path": "evals/cases/design-partial.yaml",
+      "kind": "file",
+      "sha256": "ffe0eeac697e54a7ac82671036f2cf3b656f5bfa442041d0348287da8845efa5"
+    },
+    {
+      "path": "evals/cases/design-race.yaml",
+      "kind": "file",
+      "sha256": "4cbc6e81660292f64002a36e428c52d41bbb221952cb2000d076ef8d20eb09e8"
+    },
+    {
+      "path": "evals/cases/design-terminal.yaml",
+      "kind": "file",
+      "sha256": "f8f4c4484faf3919f55f539a95ae0586133c2f82fdda09a3cc987985205640ad"
+    },
+    {
+      "path": "evals/cases/design-timeout.yaml",
+      "kind": "file",
+      "sha256": "4b852652f7815e0d1e84edb9a8cc38532c1146c6ebf906011929c127502e692f"
+    },
+    {
+      "path": "evals/cases/edge-incomplete-input.yaml",
+      "kind": "file",
+      "sha256": "f6c3d1003413b1ce7e680524bbcf16b5c69eb4b1724854b5eef5bf1e319cfcf5"
+    },
+    {
+      "path": "evals/cases/edge-risk-priority.yaml",
+      "kind": "file",
+      "sha256": "91069f712dbae3a26979bd899adbf5512d3baf218c5f317844b107683f901d80"
+    },
+    {
+      "path": "evals/cases/review-repair-regression.yaml",
+      "kind": "file",
+      "sha256": "7433d28d6b836c122cc7627ecf7fa429a0677915ec23642dfb002aa51f0e182d"
+    },
+    {
+      "path": "evals/eval.yaml",
+      "kind": "file",
+      "sha256": "ff4cafb9fa530f3592d352f74f90d1be0c549e8808b78695ddf468b10713fbe5"
+    },
+    {
+      "path": "evals/graders/basic-success.py",
+      "kind": "file",
+      "sha256": "801a5b32e267f9fcbd32d0b8d85cee0247a868c024985234f0049c7c1833ef4d"
+    },
+    {
+      "path": "evals/graders/review-repair-regression.py",
+      "kind": "file",
+      "sha256": "550ca63c9ecdc87ab0645ce149d3ca7f261e4100fc79ae79a8e68a3946b949df"
+    },
+    {
+      "path": "examples/handoff.json",
+      "kind": "file",
+      "sha256": "a64c79a318203bf92af87e6e9fa0be90cf2fd700c1f1d3e465a09090d4761190"
+    },
+    {
+      "path": "examples/scenarios.md",
+      "kind": "file",
+      "sha256": "be2e9c99246801ba46a9141a4697d112bf45e157e9089d8660828199cc466ea9"
+    },
+    {
+      "path": "output-formats.md",
+      "kind": "file",
+      "sha256": "b0c511ffcb9d7c35553263cfc031aa810ca76a421cc063ee0949839221163b4a"
+    },
+    {
+      "path": "output-templates/template-csv.csv",
+      "kind": "file",
+      "sha256": "da5c7b843956f1c5363534a5c2420e576970d3a771e86c42f8dc9aecc04ec0c4"
+    },
+    {
+      "path": "output-templates/template-excel.tsv",
+      "kind": "file",
+      "sha256": "4c858f56cac86eacfa52bba9c042a0e9154fa770059885e6771277af2e052cc9"
+    },
+    {
+      "path": "output-templates/template-json.json",
+      "kind": "file",
+      "sha256": "27b75cd94e42e817baf9bd00f926ae1feac30b828a08f27c9940222e5e575abc"
+    },
+    {
+      "path": "output-templates/template-markdown.md",
+      "kind": "file",
+      "sha256": "bc871f17cc648550b9fba856b719d27fd79eadf04402cf8db0dcbc5bd791b9da"
+    },
+    {
+      "path": "output-templates/template-word.md",
+      "kind": "file",
+      "sha256": "bc871f17cc648550b9fba856b719d27fd79eadf04402cf8db0dcbc5bd791b9da"
+    },
+    {
+      "path": "output-templates/template-xmind.md",
+      "kind": "file",
+      "sha256": "4abe39c7e9d26dd800515466d0b77575afd8edeb3990993940a49c55687353d1"
+    },
+    {
+      "path": "prompts/functional-testing.md",
+      "kind": "file",
+      "sha256": "75420e06a658faa7da86cc18ee3dcf8f0da2e367ac2bc9784f23fef6ee8debf7"
+    },
+    {
+      "path": "quick-start.md",
+      "kind": "file",
+      "sha256": "07aded48d2071e423b016454077f480a784c1e1d46322e455612512706d7e69e"
+    },
+    {
+      "path": "references/local/FAQ.md",
+      "kind": "file",
+      "sha256": "9d83e3ac51033f3ae41cbca10da840723c0cbdbd071d1559468572e0186f532a"
+    },
+    {
+      "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-functional-testing-examples-playwright-login.md",
+      "kind": "file",
+      "sha256": "002338b0413d84c86659a105000a979d0e14a9712161180ce33c7da3c19a3429"
+    },
+    {
+      "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-functional-testing-examples.md",
+      "kind": "file",
+      "sha256": "002338b0413d84c86659a105000a979d0e14a9712161180ce33c7da3c19a3429"
+    },
+    {
+      "path": "references/output-formats.md",
+      "kind": "file",
+      "sha256": "e45c08db66b517282a801178dd34b111c7aaa565cb4ff3365da1a19ba6e49faa"
+    },
+    {
+      "path": "references/troubleshooting.md",
+      "kind": "file",
+      "sha256": "5f9b649e750e299bdaa80e8fc66ad7c3d6448c43e45f4cba78e228f3ddb1c66a"
+    },
+    {
+      "path": "scripts/batch_convert_templates.py",
+      "kind": "file",
+      "sha256": "684da9402f83b574fde7d83ac925a8e9cdf5bbdb21b5b2e455350f2cb6fcb7de"
+    },
+    {
+      "path": "scripts/convert_formats.py",
+      "kind": "file",
+      "sha256": "f3507c847ff084bd3f55f58ac70a84efee456dda496102c3f18de4f87ce80c60"
+    },
+    {
+      "path": "scripts/convert_output_formats.py",
+      "kind": "file",
+      "sha256": "1a342175d86c0e4ec54d159187342b2937eb5b8037cafc353da32ed1f55b4636"
+    },
+    {
+      "path": "scripts/convert_to_csv.py",
+      "kind": "file",
+      "sha256": "3a6a4eb7602a1e22f7c68384d6ec6657048aacc6759888d782be55e1d90ebbb2"
+    },
+    {
+      "path": "scripts/convert_to_excel.py",
+      "kind": "file",
+      "sha256": "099660b5ff64789c9ae487493e677a5eb4fe809016acb66d9ff4d7b6964f4b67"
+    },
+    {
+      "path": "scripts/convert_to_json.py",
+      "kind": "file",
+      "sha256": "908213dbc61580212f3a6c260924fd62c74a17266a2937e3af6d07595cf0cf0a"
+    },
+    {
+      "path": "scripts/convert_to_markdown.py",
+      "kind": "file",
+      "sha256": "75e341d47ae9acd6eb906b24d575836134bddb0538a7eeddf0a483440e56ace6"
+    },
+    {
+      "path": "scripts/convert_to_word.py",
+      "kind": "file",
+      "sha256": "0d707d388fa1b4225fceec2c46ba340a8c6d548f808a6ff07ff34136af7e4b53"
+    },
+    {
+      "path": "scripts/convert_to_xmind.py",
+      "kind": "file",
+      "sha256": "140f65accb4b84d691b78738ab9ea6511dff258ff9bb9702d6468ce404decebb"
+    },
+    {
+      "path": "scripts/parse_csv.py",
+      "kind": "file",
+      "sha256": "4aeb40ddd6b3257d49e098595138180c61a4286cdb5f55e86ac7dd39a4cd3fc6"
+    },
+    {
+      "path": "scripts/parse_excel.py",
+      "kind": "file",
+      "sha256": "8386ec28598a5ce7227d9a34e95df332849ec0c22b4751526945773f15251eee"
+    },
+    {
+      "path": "scripts/parse_formats.py",
+      "kind": "file",
+      "sha256": "fd3ea731414985aa13e4e73e96afed7ada0621e020ba2085f65cba093047a043"
+    },
+    {
+      "path": "scripts/parse_json.py",
+      "kind": "file",
+      "sha256": "16cfeb034a40557196f5d928ebb24d5e3ac0daecd6e9f47f24cfc13e5a591d5d"
+    },
+    {
+      "path": "scripts/parse_markdown.py",
+      "kind": "file",
+      "sha256": "e36e44fb6703311492a7b181b04b212e86cfcb8783f3a00c3fdf8388db68042f"
+    },
+    {
+      "path": "scripts/parse_output_formats.py",
+      "kind": "file",
+      "sha256": "416d583e14a9d759586967bab8c6b6f2b6fa42e97c58cbf62ffdb43993228e1a"
+    },
+    {
+      "path": "scripts/parse_word.py",
+      "kind": "file",
+      "sha256": "bb95b04ad69d0f7b1c805c5a88555b4206743d8dbeec6a939b851c3331e6af2b"
+    },
+    {
+      "path": "scripts/parse_xmind.py",
+      "kind": "file",
+      "sha256": "6067668b4fd8d14d235b0641f7b2d2ecdd50622101e82735909f50c5e4674121"
+    },
+    {
+      "path": "scripts/xlsx_reader.py",
+      "kind": "file",
+      "sha256": "90ab5644f0327fd375331de781c8864b767c9cfe5991fe553b6c3fe944dfb8d3"
+    },
+    {
+      "path": "tutorial.md",
+      "kind": "file",
+      "sha256": "e0f7178d8250adb612bc5e3e6c9351b5e82838b4ac33f655ed8c50383ed45434"
+    }
+  ],
+  "input_directory": "input/functional-testing",
+  "selected_case_ids": [
+    "basic-success-semantic"
+  ],
+  "engine": "codex",
+  "agent_model": "gpt-6.1-sol",
+  "judge_model": "openai/gpt-6.1-sol",
+  "benchmark_enabled": false,
+  "bypass_sandbox": false,
+  "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+  "source_package_sha256_after": "2c9f90cc74923b5f97c36e5cd468bfe3231b03892fb4a39788e6c6340e0f6b0c",
+  "source_status": "UNCHANGED"
+}

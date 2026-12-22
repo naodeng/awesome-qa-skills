@@ -1,11 +1,13 @@
 id: review-rag-retrieval-neighbor
-title: "discover-testing: sourced repair regression"
+title: Answer-free neighbor routing and host evidence
 input:
-  prompt: |
-    Use discover-testing.
-    Analyze the sanitized static material only; do not perform external actions. Follow the main prompt with reasons, sources, evidence gaps, and minimal validation. PASS/FAIL is fixture comparison only, not real execution.
+  prompt: 'Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.
 
-    Route a request with labeled query->document relevance and top-k recall evidence; no answer text is supplied, target installation is unknown. Select retrieval evaluation, not answer-quality judgment. End with exactly one decision row: `ROUTE | rag-retrieval-testing | Host installation: UNKNOWN`. Do not emit another machine-readable decision row.
+    Assess labeled query-document relevance and top-k recall. No generated answer text is supplied.
+
+    No trusted host inventory is supplied; catalog presence does not prove installation.
+
+    Append exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.'
 expect:
   exit_code: 0
 judge:

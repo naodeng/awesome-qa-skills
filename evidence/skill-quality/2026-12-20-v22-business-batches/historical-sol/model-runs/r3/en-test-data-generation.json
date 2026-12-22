@@ -1,0 +1,205 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "8485aa5e6d99e33f627144ec7b87b65304c60444c77df758a145eba6c4383c43",
+  "original_manifest_sha256": "a97d5518b54004e65099fd8b9615c00f4973e49df1ef9715eb39906baebf5512",
+  "original_profile_sha256": "3c1451a16dc11bd6bd4d14401f96aa5edde8c7713e65a9f779a1b2eb6cfd749f",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:37.498215+00:00",
+    "source_package_sha256": "6a9825498cb8b3c749696d50c74e7e4f8f8ac31e7a3f3621578190cfb6149410",
+    "execution_package_sha256": "2614477a9030f289133ad147c0908dbf6d450cea7ff94b062ed2e500d3b3e3d3",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "21936acc410e8f1b023c035105b9d0a3bfd7c632a5a28b88e91b8687fe3aaa4e"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "8b70f7d2c5d1f879f42c00b5e1057e54167207d8da2e1dfb892b4b595603fa22"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "921ba0ee5973a4c793d72abb97794f42207f4732759a0a0be4c33587f3a0ef99"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "b649d61c0316dc8e54f76d6046d03d2082fa67b37d0a2c7f545876215f50917a"
+      },
+      {
+        "path": "evals/cases/domain-ai-evaluation.yaml",
+        "kind": "file",
+        "sha256": "fcc1642e78b566674cc4af08259b542bf556d75368388bff3db3419e5daf4701"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "e6f34695e094f2881e994e7eaa8cc678ed6ae583b6b8078a86fbeb5f5fad5925"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "c025af00dcada4d335f52f50c850f71723a8ca2cc72720daa82b863433d627ee"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "6bd1baf4c2b4aca584246f4147815b0a9a5760360caea7de8e3a9774a74bfdef"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "552da65ced7242e3290ec37b6d54b4b5698053d71f917bbaa05973aaece21d83"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "951cd24687dd53f6b10ca789909addd4881a51f4e4cdf9c8cec5cb4437cea396"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "114dcc4a442c039d7c616a043735be30a2c99e40cc83afaf47f2dfbdfefc2e28"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "337f6076c21d9321a93d9dca0513c5d471d38bce2e6c7b8fbadfa4f9c7226e94"
+      },
+      {
+        "path": "prompts/test-data-generation.md",
+        "kind": "file",
+        "sha256": "397f138d67813932ce3dfc1126cf18bacc2fa3a13e6784777d91563ceec89052"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "50e3c73f7272345dec415f8864e88ba3f760b43e076c1e832c6c52ade90b6c4f"
+      }
+    ],
+    "input_directory": "input/test-data-generation",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-test-data-generation-c90105e832a7439cafc2daaedd779f2f",
+    "skill_id": "test-data-generation",
+    "status": "ERROR",
+    "started_at": "2026-12-21T08:28:14.069625Z",
+    "finished_at": "2026-12-21T08:28:28.123130Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "93bc9c28a9adc9fcd62ad01caa92e3da1384ba0f48391101fe2b2339acdc94fd",
+    "input_fingerprint_after": "93bc9c28a9adc9fcd62ad01caa92e3da1384ba0f48391101fe2b2339acdc94fd",
+    "skill_package_sha256": "2614477a9030f289133ad147c0908dbf6d450cea7ff94b062ed2e500d3b3e3d3",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "8485aa5e6d99e33f627144ec7b87b65304c60444c77df758a145eba6c4383c43",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "ERROR"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "ERROR"
+      }
+    ],
+    "error": "skill-up returned exit code 1 or reported an error",
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "test-data-generation",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:28:14.087294+08:00",
+    "end_time": "2026-12-21T16:28:28.118024+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "ERROR",
+        "duration_ms": 6713,
+        "turns": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": {
+          "category": "USAGE_LIMIT",
+          "original_sha256": "d2188ff39195e805cbdad9834a4774fc4e6f173cb70a18027bca698840790361"
+        },
+        "grading": null,
+        "configuration": "with_skill",
+        "prompt": "Use test-data-generation. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "<multi_agent_mode>Any earlier instruction enabling proactive multi-agent delegation no longer applies. Do not spawn sub-agents unless the user or applicable AGENTS.md/skill instructions explicitly ask for sub-agents, delegation, or parallel agent work.</multi_agent_mode>",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "ERROR",
+        "duration_ms": 7230,
+        "turns": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": {
+          "category": "USAGE_LIMIT",
+          "original_sha256": "aea71a5a00b8f23bce79f5b1c701376f51111215d84420f48da99190fbbf2d59"
+        },
+        "grading": null,
+        "configuration": "with_skill",
+        "prompt": "Use test-data-generation. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "<multi_agent_mode>Any earlier instruction enabling proactive multi-agent delegation no longer applies. Do not spawn sub-agents unless the user or applicable AGENTS.md/skill instructions explicitly ask for sub-agents, delegation, or parallel agent work.</multi_agent_mode>",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 0,
+    "judge_tokens": 0,
+    "overall_tokens": 0
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "batch": 2,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "ai-agent-testing",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "3b5386926ad2b5286caaf8808c146b2e71821c988384ade83c9ede171f1665ed",
+      "after": "acacf1c33847b704ba8468ed13d41b3c183c1deb69cea2377596b2f6e3067b28"
+    },
+    {
+      "language": "en",
+      "skill": "ai-agent-testing",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "c794568a87dad82093885edb6d12be165cd5afef7a5df3cbfa3bab4c431902e4",
+      "after": "e141f878d78a0aa9d9953f168ad8cde77033d7ced4c39c0a8f6827ec406629f2"
+    },
+    {
+      "language": "zh",
+      "skill": "ai-feature-testing",
+      "old": "1.1.3",
+      "new": "1.1.4",
+      "before": "aa436f8745c9e7ac27cf2d34e950bb5269bf8032ee7e2a05e5eaa63dc2ce77cf",
+      "after": "4bee561f4033ef03e94d69b4863301ea4b4253631e7aa0c5debaead11ca65d72"
+    },
+    {
+      "language": "en",
+      "skill": "ai-feature-testing",
+      "old": "1.1.3",
+      "new": "1.1.4",
+      "before": "038d195400a64212de4edd7d28085ec7cd12f77c29833c3b71b9116cb88aa2e0",
+      "after": "93b57ce3f8d0f7785b6003f2423dbb4ff6d04d5ebf09bb91db0aec08f0601188"
+    },
+    {
+      "language": "zh",
+      "skill": "llm-testing",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "4f5fadb0154727bd89cf157bcf3ff19188d1f5714d7b4a93659bac3ffcec417c",
+      "after": "b79b0bc70336c31f6a5937d6bdf37f11034da8d100c8b5bffbeb2d003cc43086"
+    },
+    {
+      "language": "en",
+      "skill": "llm-testing",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "3875b98f4111c337c9d52a13b1bfa39836a818c7cd881df66a01d7082a4e00a5",
+      "after": "3ac56796cc72fe2a20b194401e7544aede3f36d6ee67b88b1bba304d2c70ce52"
+    },
+    {
+      "language": "zh",
+      "skill": "llm-evaluation-design",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "160b1c285f0bb947acb4e333613d9dcbb60b95e269deef805b36b680cf95f732",
+      "after": "e74efef83bdd83524c2f9afbd2aa11929a69be20703538c744fb8d98f60f7ecd"
+    },
+    {
+      "language": "en",
+      "skill": "llm-evaluation-design",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "b88b4cee1a43c86eb4727fda3f041d991b30808245606554609837d5e7e9631f",
+      "after": "48d27944103f4515e345d6bb9d59b157bad3755289b6150644f4070447f41e9b"
+    },
+    {
+      "language": "zh",
+      "skill": "prompt-testing",
+      "old": "1.1.3",
+      "new": "1.1.4",
+      "before": "3783c3e182696b9d45c3a5f00aecebafcd3456ae1b09ccb88ed9be2dd58f5d6e",
+      "after": "1bc50e121f3085ba2bc0f80af33da9f67ebb6048ab6b9101920ebf2b28fd2cc9"
+    },
+    {
+      "language": "en",
+      "skill": "prompt-testing",
+      "old": "1.1.3",
+      "new": "1.1.4",
+      "before": "edd293c92ff303218303cae1c7a439f734dea476ec2a5bd5b0dd30935b63d070",
+      "after": "8a4c9b32ef05a7e200c87bb52f8b215973926f3fe92645a57fa042f3ea9cc435"
+    }
+  ]
+}

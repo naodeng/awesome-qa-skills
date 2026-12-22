@@ -1,0 +1,23 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"An acceptance criterion must have a measurable observation and threshold. AC1 only says checkout is fast. AC2 specifies p95<=300ms at100 requests/s for5minutes. Evaluate testability, not whether either system passed.\",\n  \"facts\": {\n    \"AC1\": \"checkout is fast\",\n    \"AC2\": {\n      \"p95_ms_max\": 300,\n      \"rps\": 100,\n      \"duration_minutes\": 5\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"AC1\",\n      \"AC2\"\n    ],\n    \"decision_values\": [\n      \"GAP\",\n      \"TESTABLE\"\n    ],\n    \"calculation_keys\": [\n      \"AC2_limit_ms\",\n      \"AC2_duration_seconds\"\n    ],\n    \"source_ids\": [\n      \"AC1\",\n      \"AC2\"\n    ],\n    \"gap_ids\": [\n      \"AC1.latency-threshold\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use acceptance-criteria-review. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "An acceptance criterion must have a measurable observation and threshold. AC1 only says checkout is fast. AC2 specifies p95<=300ms at100 requests/s for5minutes. Evaluate testability, not whether either system passed.", "facts": {"AC1": "checkout is fast", "AC2": {"p95_ms_max": 300, "rps": 100, "duration_minutes": 5}}, "expected": {"decisions": {"AC1": "GAP", "AC2": "TESTABLE"}, "calculations": {"AC2_limit_ms": 300, "AC2_duration_seconds": 300}, "evidence": {"AC1": ["AC1"], "AC2": ["AC2"]}, "unknowns": ["AC1.latency-threshold", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

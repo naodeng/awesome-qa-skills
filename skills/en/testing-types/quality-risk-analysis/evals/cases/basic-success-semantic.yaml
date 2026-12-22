@@ -1,0 +1,24 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"The project explicitly defines score=impact*likelihood and HIGH when score>=12, otherwise LOW. A missing likelihood remains UNKNOWN, not zero. Scores are this fixture policy, not universal risk mathematics.\",\n  \"facts\": {\n    \"POLICY\": {\n      \"high_min\": 12,\n      \"formula\": \"impact*likelihood\"\n    },\n    \"R1\": {\n      \"impact\": 5,\n      \"likelihood\": 4\n    },\n    \"R2\": {\n      \"impact\": 2,\n      \"likelihood\": 1\n    },\n    \"R3\": {\n      \"impact\": 5,\n      \"likelihood\": null\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"decision_values\": [\n      \"HIGH\",\n      \"LOW\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"R1_score\",\n      \"R2_score\"\n    ],\n    \"source_ids\": [\n      \"POLICY\",\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"gap_ids\": [\n      \"R3.likelihood\",\n      \"\
+      runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use quality-risk-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "The project explicitly defines score=impact*likelihood and HIGH when score>=12, otherwise LOW. A missing likelihood remains UNKNOWN, not zero. Scores are this fixture policy, not universal risk mathematics.", "facts": {"POLICY": {"high_min": 12, "formula": "impact*likelihood"}, "R1": {"impact": 5, "likelihood": 4}, "R2": {"impact": 2, "likelihood": 1}, "R3": {"impact": 5, "likelihood": null}}, "expected": {"decisions": {"R1": "HIGH", "R2": "LOW", "R3": "UNKNOWN"}, "calculations": {"R1_score": 20, "R2_score": 2}, "evidence": {"R1": ["POLICY", "R1"], "R2": ["POLICY", "R2"], "R3": ["R3"]}, "unknowns": ["R3.likelihood", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

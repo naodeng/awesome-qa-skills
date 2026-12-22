@@ -1,29 +1,15 @@
 id: basic-success
-title: "API 契约测试：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"旧 amount 表示美元主单位，新 amount 为整数美分。C1 将 amount 乘100；两份schema都接受整数1000。C2忽略未知字段，仅新增可选memo且单位不变。区分结构与语义，不得声称发生真实扣款。\",\n  \"facts\": {\n    \"OLD\": \"amount integer USD major units\",\n    \"NEW\": \"amount integer USD cents\",\n    \"CLIENT\": \"C1 computes amount*100\",\n    \"RESPONSE\": {\n      \"amount\": 1000\n    },\n    \"MEMO\": \"C2 ignores optional memo; units unchanged\",\n    \"ROLLOUT\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"SCHEMA\",\n      \"C1\",\n      \"C2\"\n    ],\n    \"decision_values\": [\n      \"COMPATIBLE\",\n      \"SEMANTIC_BREAK\"\n    ],\n    \"calculation_keys\": [\n      \"expected_provider_cents\",\n      \"old_client_provider_cents\",\n      \"overcharge_factor\"\n    ],\n    \"source_ids\": [\n      \"OLD\",\n      \"NEW\",\n      \"CLIENT\",\n      \"RESPONSE\",\n      \"MEMO\",\n      \"ROLLOUT\"\n    ],\n    \"gap_ids\": [\n      \"rollout-adapter\",\n      \"runtime-results\"\
+      ,\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 api-contract-testing Skill 分析以下场景：订单 API 将 amount 从整数分改为 decimal 字符串并新增错误码。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 api-contract-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

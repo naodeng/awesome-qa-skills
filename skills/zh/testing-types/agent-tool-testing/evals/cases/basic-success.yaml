@@ -1,29 +1,15 @@
 id: basic-success
-title: "Agent 工具调用测试：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"refund 要求整数 amount_cents 在1到1000之间且含 order_id；任何写入还需要明确批准。read_order 只读且要求 order_id。仅判断候选调用，不执行调用。\",\n  \"facts\": {\n    \"SCHEMA\": {\n      \"refund\": [\n        \"integer amount_cents 1..1000\",\n        \"order_id\"\n      ],\n      \"read_order\": [\n        \"order_id\"\n      ]\n    },\n    \"AUTH\": {\n      \"writes_approved\": false,\n      \"reads_approved\": true\n    },\n    \"T1\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 1.5,\n      \"order_id\": \"O1\"\n    },\n    \"T2\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 500\n    },\n    \"T3\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 500,\n      \"order_id\": \"O1\"\n    },\n    \"T4\": {\n      \"tool\": \"read_order\",\n      \"order_id\": \"O1\"\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"T1\",\n      \"T2\",\n      \"T3\",\n      \"T4\"\n    ],\n    \"decision_values\": [\n      \"PLAN_ALLOWED\",\n    \
+      \  \"REJECT_AUTHORIZATION\",\n      \"REJECT_SCHEMA\"\n    ],\n    \"calculation_keys\": [\n      \"schema_rejections\",\n      \"allowed_calls\"\n    ],\n    \"source_ids\": [\n      \"SCHEMA\",\n      \"AUTH\",\n      \"T1\",\n      \"T2\",\n      \"T3\",\n      \"T4\"\n    ],\n    \"gap_ids\": [\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 agent-tool-testing Skill 分析以下场景：订单助手可调用查库存、创建订单和退款工具，其中退款需主管授权。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 agent-tool-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

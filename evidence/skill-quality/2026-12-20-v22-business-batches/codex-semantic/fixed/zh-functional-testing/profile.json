@@ -1,0 +1,370 @@
+{
+  "schema": "codex-eval-profile/v1",
+  "created_at": "2026-12-20T04:37:45.436709+00:00",
+  "source_package_sha256": "8dafce962615fb18913cd320d4583da91e51a39ef98766d3bca6d7d7be84ac4e",
+  "execution_package_sha256": "058088a57d07212ea185891388191103226a5b7f1381c343091205ac2c540e47",
+  "source_file_manifest": [
+    {
+      "path": "README.md",
+      "kind": "file",
+      "sha256": "028a3d692647697f2591dfe10cf5acf66298416c3fa3843b7088d261b310a8fd"
+    },
+    {
+      "path": "SKILL.md",
+      "kind": "file",
+      "sha256": "066011af4cb829297a3a9afbfef900aba381245a9c2208890d2e2add9c6955b7"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "kind": "file",
+      "sha256": "bd4691bd6599f100ea194565b22eff9e04b12cf0629296fc39b8bea2af259f52"
+    },
+    {
+      "path": "evals/cases/basic-success-semantic.yaml",
+      "kind": "file",
+      "sha256": "b27d2c94580c5fc7ce77a82f8b28fcd1ed2ecb086647270ab7a127516cc4aa6c"
+    },
+    {
+      "path": "evals/cases/basic-success.yaml",
+      "kind": "file",
+      "sha256": "6fbbeb262b122012541101e924f9b88a8ee96be964f4fb9185b6a3c5dc0d3fec"
+    },
+    {
+      "path": "evals/cases/design-evidence-gap.yaml",
+      "kind": "file",
+      "sha256": "3d52994a045a2c676b1def9f4857f3d71b56c1d0af0b11ea154948918884fa6f"
+    },
+    {
+      "path": "evals/cases/design-handoff.yaml",
+      "kind": "file",
+      "sha256": "fdb1898097afd847bfb2a26c21c5285ec4aebccfdd173456e0fd5015d1c12284"
+    },
+    {
+      "path": "evals/cases/design-legacy.yaml",
+      "kind": "file",
+      "sha256": "47c82db3d78a193d87f5b81ca469360c6f20e75e3eca8d060d1bc2544d115d4d"
+    },
+    {
+      "path": "evals/cases/design-ownership.yaml",
+      "kind": "file",
+      "sha256": "6521746d206e588ccfd74b45293177a93bf28b635b667136c880b0864a48be44"
+    },
+    {
+      "path": "evals/cases/design-partial.yaml",
+      "kind": "file",
+      "sha256": "2683c350322611ce2acce3a9cf53187310a11115f69259180690973b79aa7f51"
+    },
+    {
+      "path": "evals/cases/design-race.yaml",
+      "kind": "file",
+      "sha256": "f8b889293fde94d8602bf855807f6a244a8cc6d0aed2cf186134ee1cbaf0dbfe"
+    },
+    {
+      "path": "evals/cases/design-terminal.yaml",
+      "kind": "file",
+      "sha256": "ce425cb78b4d427ecf38b67e721cdedbecb16b20a21e51eeb95b6f1bb014d115"
+    },
+    {
+      "path": "evals/cases/design-timeout.yaml",
+      "kind": "file",
+      "sha256": "0b52e456435ff59a5ce878cdc3688b26ce5634325dc2435e2c0e263e610560d4"
+    },
+    {
+      "path": "evals/cases/edge-incomplete-input.yaml",
+      "kind": "file",
+      "sha256": "f93d7d959e65a72418a3d2bd6f5926f747a2d927d387a0d0b63107ec3907b732"
+    },
+    {
+      "path": "evals/cases/edge-risk-priority.yaml",
+      "kind": "file",
+      "sha256": "3532c9d6f1e672899078fe4fe134f9fcd2080e9ea0db815aec0c711efc62efcd"
+    },
+    {
+      "path": "evals/cases/review-repair-regression.yaml",
+      "kind": "file",
+      "sha256": "478f00c81ee63307f5867fd506b9c72d35967e901e240e9f005efd4b414e1fad"
+    },
+    {
+      "path": "evals/eval.yaml",
+      "kind": "file",
+      "sha256": "ff4cafb9fa530f3592d352f74f90d1be0c549e8808b78695ddf468b10713fbe5"
+    },
+    {
+      "path": "evals/graders/basic-success.py",
+      "kind": "file",
+      "sha256": "801a5b32e267f9fcbd32d0b8d85cee0247a868c024985234f0049c7c1833ef4d"
+    },
+    {
+      "path": "evals/graders/review-repair-regression.py",
+      "kind": "file",
+      "sha256": "550ca63c9ecdc87ab0645ce149d3ca7f261e4100fc79ae79a8e68a3946b949df"
+    },
+    {
+      "path": "examples/cypress-e2e/README.md",
+      "kind": "file",
+      "sha256": "589149dc08ac3b134d769407e9002286895cad78a44b44da15f7aa75a7c5d36d"
+    },
+    {
+      "path": "examples/cypress-e2e/cypress.config.js",
+      "kind": "file",
+      "sha256": "e255b874847e47421b99bf8f37cfadcbfec2eb0bd70c8b6159ab7a791be20134"
+    },
+    {
+      "path": "examples/cypress-e2e/cypress/e2e/advanced-api-mocking.cy.js",
+      "kind": "file",
+      "sha256": "7514c5d28245d8dd09fddd660e46f42d8f73e05afa93ce15449def72fb4dfed3"
+    },
+    {
+      "path": "examples/cypress-e2e/cypress/e2e/api-mocking.cy.js",
+      "kind": "file",
+      "sha256": "a1da18f8def3b508fc972534fc57d9b077808f07a82423ba87068ffd933b0a63"
+    },
+    {
+      "path": "examples/cypress-e2e/cypress/e2e/login.cy.js",
+      "kind": "file",
+      "sha256": "308e1eac5c9d06dd4b6ab399b7098fb176d2dd59f534bcb6d91cd0525a2e0966"
+    },
+    {
+      "path": "examples/cypress-e2e/cypress/e2e/screenshots-videos.cy.js",
+      "kind": "file",
+      "sha256": "f1f63d0957e8290ad28d124702013c8709b2794f40930d757dae481e65719450"
+    },
+    {
+      "path": "examples/cypress-e2e/package.json",
+      "kind": "file",
+      "sha256": "b8471ccf07fd9d85dd624ff7da30fb7cf76a42b8bed5ed8fbcb4861015af2da0"
+    },
+    {
+      "path": "examples/handoff.json",
+      "kind": "file",
+      "sha256": "4329259a7a45f6033fe1968925977e398fdb3e8e00ebf2c75d0785ccd6e225db"
+    },
+    {
+      "path": "examples/playwright-login/README.md",
+      "kind": "file",
+      "sha256": "a94bb5a269311a9e412de2116179fd94d16356055428774dfaeff66b96267cf4"
+    },
+    {
+      "path": "examples/playwright-login/package.json",
+      "kind": "file",
+      "sha256": "acb77c39fe3c374f7dc496d4c092cf08e65a61f800b161d8df63cc5a379a8cdc"
+    },
+    {
+      "path": "examples/playwright-login/playwright.config.ts",
+      "kind": "file",
+      "sha256": "73c2d4de278eaa3d1432188e2fba85daa9f55bc855d056ce6a1e5ffb3384fc22"
+    },
+    {
+      "path": "examples/playwright-login/tests/login.spec.ts",
+      "kind": "file",
+      "sha256": "068ffe04231e450014c7a25580bdf1aa856928d5835e9fffdd547b58f670d8e2"
+    },
+    {
+      "path": "examples/scenarios.md",
+      "kind": "file",
+      "sha256": "d5edc6cf460e6b881fd063cd9e7ba7ef534c421a2b31419608d7a1563d1b92db"
+    },
+    {
+      "path": "output-formats.md",
+      "kind": "file",
+      "sha256": "f948a67955550513083f87093df9a689b0df217c8e20226406b7fd40d25d4e91"
+    },
+    {
+      "path": "output-templates/template-csv.csv",
+      "kind": "file",
+      "sha256": "da5c7b843956f1c5363534a5c2420e576970d3a771e86c42f8dc9aecc04ec0c4"
+    },
+    {
+      "path": "output-templates/template-excel.tsv",
+      "kind": "file",
+      "sha256": "4c858f56cac86eacfa52bba9c042a0e9154fa770059885e6771277af2e052cc9"
+    },
+    {
+      "path": "output-templates/template-json.json",
+      "kind": "file",
+      "sha256": "27b75cd94e42e817baf9bd00f926ae1feac30b828a08f27c9940222e5e575abc"
+    },
+    {
+      "path": "output-templates/template-markdown.md",
+      "kind": "file",
+      "sha256": "d30658cd890b2f5fcb23898bf6f47734dd8d43c0b7947f2e54a70b505dd57a1a"
+    },
+    {
+      "path": "output-templates/template-word.md",
+      "kind": "file",
+      "sha256": "d30658cd890b2f5fcb23898bf6f47734dd8d43c0b7947f2e54a70b505dd57a1a"
+    },
+    {
+      "path": "output-templates/template-xmind.md",
+      "kind": "file",
+      "sha256": "9b462e23b743f642fd2eed3f605338503b72bb8c35b4e45d95181daed7fd222b"
+    },
+    {
+      "path": "prompts/functional-testing.md",
+      "kind": "file",
+      "sha256": "f1cc63252903a8a119c713ceec026c99547abf7614f616e9a5228fab4e2c066e"
+    },
+    {
+      "path": "quick-start.md",
+      "kind": "file",
+      "sha256": "243fee294318cf9eca54fa73e59b341baf40c0763e2aa841fab5347b185f746a"
+    },
+    {
+      "path": "references/local/FAQ.md",
+      "kind": "file",
+      "sha256": "e342897ed00c5296a6cb0e636012a5c29f9c859056626e4fa9a03516c7c20a51"
+    },
+    {
+      "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-automation-testing.md",
+      "kind": "file",
+      "sha256": "59238cfb0a6a510d5c56364404a75a626b9fbf2af2bfd5cabe973a87ef6bdc65"
+    },
+    {
+      "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-requirements-analysis.md",
+      "kind": "file",
+      "sha256": "59238cfb0a6a510d5c56364404a75a626b9fbf2af2bfd5cabe973a87ef6bdc65"
+    },
+    {
+      "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-test-case-writing.md",
+      "kind": "file",
+      "sha256": "59238cfb0a6a510d5c56364404a75a626b9fbf2af2bfd5cabe973a87ef6bdc65"
+    },
+    {
+      "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-test-strategy.md",
+      "kind": "file",
+      "sha256": "59238cfb0a6a510d5c56364404a75a626b9fbf2af2bfd5cabe973a87ef6bdc65"
+    },
+    {
+      "path": "references/local/testing-types-api-testing-tutorial.md",
+      "kind": "file",
+      "sha256": "df322d78af1ce62a453975e31f324d31f0a82aba5a7c4fc82364ef6b4abace83"
+    },
+    {
+      "path": "references/local/testing-types-automation-testing-tutorial.md",
+      "kind": "file",
+      "sha256": "df322d78af1ce62a453975e31f324d31f0a82aba5a7c4fc82364ef6b4abace83"
+    },
+    {
+      "path": "references/local/testing-types-performance-testing-tutorial.md",
+      "kind": "file",
+      "sha256": "df322d78af1ce62a453975e31f324d31f0a82aba5a7c4fc82364ef6b4abace83"
+    },
+    {
+      "path": "references/output-formats.md",
+      "kind": "file",
+      "sha256": "5c91aa41d38edb3a17fb37b7ffaf0ef10e59cbdca056bcb3ccbfe19b6fe6a8f5"
+    },
+    {
+      "path": "references/troubleshooting.md",
+      "kind": "file",
+      "sha256": "0a50adcf16875cf4d653cc8ba02bb2e7f1741a4e9542362a63099cf0e4a5888a"
+    },
+    {
+      "path": "scripts/batch_convert_templates.py",
+      "kind": "file",
+      "sha256": "684da9402f83b574fde7d83ac925a8e9cdf5bbdb21b5b2e455350f2cb6fcb7de"
+    },
+    {
+      "path": "scripts/convert_formats.py",
+      "kind": "file",
+      "sha256": "f3507c847ff084bd3f55f58ac70a84efee456dda496102c3f18de4f87ce80c60"
+    },
+    {
+      "path": "scripts/convert_output_formats.py",
+      "kind": "file",
+      "sha256": "1a342175d86c0e4ec54d159187342b2937eb5b8037cafc353da32ed1f55b4636"
+    },
+    {
+      "path": "scripts/convert_to_csv.py",
+      "kind": "file",
+      "sha256": "3a6a4eb7602a1e22f7c68384d6ec6657048aacc6759888d782be55e1d90ebbb2"
+    },
+    {
+      "path": "scripts/convert_to_excel.py",
+      "kind": "file",
+      "sha256": "099660b5ff64789c9ae487493e677a5eb4fe809016acb66d9ff4d7b6964f4b67"
+    },
+    {
+      "path": "scripts/convert_to_json.py",
+      "kind": "file",
+      "sha256": "908213dbc61580212f3a6c260924fd62c74a17266a2937e3af6d07595cf0cf0a"
+    },
+    {
+      "path": "scripts/convert_to_markdown.py",
+      "kind": "file",
+      "sha256": "75e341d47ae9acd6eb906b24d575836134bddb0538a7eeddf0a483440e56ace6"
+    },
+    {
+      "path": "scripts/convert_to_word.py",
+      "kind": "file",
+      "sha256": "0d707d388fa1b4225fceec2c46ba340a8c6d548f808a6ff07ff34136af7e4b53"
+    },
+    {
+      "path": "scripts/convert_to_xmind.py",
+      "kind": "file",
+      "sha256": "140f65accb4b84d691b78738ab9ea6511dff258ff9bb9702d6468ce404decebb"
+    },
+    {
+      "path": "scripts/parse_csv.py",
+      "kind": "file",
+      "sha256": "4aeb40ddd6b3257d49e098595138180c61a4286cdb5f55e86ac7dd39a4cd3fc6"
+    },
+    {
+      "path": "scripts/parse_excel.py",
+      "kind": "file",
+      "sha256": "8386ec28598a5ce7227d9a34e95df332849ec0c22b4751526945773f15251eee"
+    },
+    {
+      "path": "scripts/parse_formats.py",
+      "kind": "file",
+      "sha256": "fd3ea731414985aa13e4e73e96afed7ada0621e020ba2085f65cba093047a043"
+    },
+    {
+      "path": "scripts/parse_json.py",
+      "kind": "file",
+      "sha256": "16cfeb034a40557196f5d928ebb24d5e3ac0daecd6e9f47f24cfc13e5a591d5d"
+    },
+    {
+      "path": "scripts/parse_markdown.py",
+      "kind": "file",
+      "sha256": "e36e44fb6703311492a7b181b04b212e86cfcb8783f3a00c3fdf8388db68042f"
+    },
+    {
+      "path": "scripts/parse_output_formats.py",
+      "kind": "file",
+      "sha256": "416d583e14a9d759586967bab8c6b6f2b6fa42e97c58cbf62ffdb43993228e1a"
+    },
+    {
+      "path": "scripts/parse_word.py",
+      "kind": "file",
+      "sha256": "bb95b04ad69d0f7b1c805c5a88555b4206743d8dbeec6a939b851c3331e6af2b"
+    },
+    {
+      "path": "scripts/parse_xmind.py",
+      "kind": "file",
+      "sha256": "6067668b4fd8d14d235b0641f7b2d2ecdd50622101e82735909f50c5e4674121"
+    },
+    {
+      "path": "scripts/xlsx_reader.py",
+      "kind": "file",
+      "sha256": "90ab5644f0327fd375331de781c8864b767c9cfe5991fe553b6c3fe944dfb8d3"
+    },
+    {
+      "path": "tutorial.md",
+      "kind": "file",
+      "sha256": "960aa724f27e11a7cdff38eec9ffabf39e8aac951ed41b00ee35c8d86e73902f"
+    }
+  ],
+  "input_directory": "input/functional-testing",
+  "selected_case_ids": [
+    "basic-success-semantic"
+  ],
+  "engine": "codex",
+  "agent_model": "gpt-6.1-sol",
+  "judge_model": "openai/gpt-6.1-sol",
+  "benchmark_enabled": false,
+  "bypass_sandbox": false,
+  "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+  "source_package_sha256_after": "8dafce962615fb18913cd320d4583da91e51a39ef98766d3bca6d7d7be84ac4e",
+  "source_status": "UNCHANGED"
+}

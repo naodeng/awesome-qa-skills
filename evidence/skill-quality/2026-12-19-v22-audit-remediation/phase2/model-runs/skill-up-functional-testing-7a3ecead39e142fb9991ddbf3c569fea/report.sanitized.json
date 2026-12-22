@@ -1,0 +1,44 @@
+{
+  "skill_name": "functional-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "claude_code",
+  "model_name": "anthropic/claude-sonnet-4-6",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "claude_code",
+    "protocol": "anthropic",
+    "provider": "anthropic",
+    "model": "claude-sonnet-4-6"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "claude_code",
+    "protocol": "anthropic",
+    "provider": "anthropic",
+    "model": "claude-sonnet-4-6"
+  },
+  "observed_configuration": {
+    "version": "2.1.352"
+  },
+  "start_time": "2026-12-20T12:06:20.906348+08:00",
+  "end_time": "2026-12-20T12:09:21.110513+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success-semantic",
+      "title": "Independent semantic review of business reasoning",
+      "status": "ERROR",
+      "duration_ms": 179892,
+      "turns": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "error": "agent execution failed: claude-code run failed: context deadline exceeded (case timeout 180s via cases.defaults.timeout_seconds)",
+      "grading": null,
+      "configuration": "with_skill",
+      "prompt": "Use functional-testing. Design scenarios only; no runtime evidence or permission to execute is supplied.\nRules: confirmed payment requires order.status=PAID and exactly one ledger credit; a callback timeout does not reveal whether payment committed; retry of a confirmed callback must not add a second credit; a PENDING unpaid order has zero credits and cannot ship. All four risks are P0 for this release.\nCover triggers PAY_CONFIRMED, CALLBACK_TIMEOUT, CALLBACK_RETRY (after confirmed payment), and SHIP_PENDING. Return only JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}.\nUse PAID/PENDING/UNKNOWN for expected_order, ALLOW/HOLD for shipment, null for an unknown credit count. Name order.status and ledger.credits as evidence to obtain, not observed results. Explain each expected outcome in your own words.",
+      "observed_version": "2.1.352"
+    }
+  ],
+  "total_tokens": 0,
+  "judge_tokens": 0,
+  "overall_tokens": 0
+}

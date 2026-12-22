@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "395d6ac3cfbfea8bd3023548f40c4f07363e7189f45f37b7dfaebd17c9cb0540",
+  "original_manifest_sha256": "94be7807eeade559c8804293f1f1f309d24a91e46438093e9285204c0a42ac04",
+  "original_profile_sha256": "b9025e3e88b6bfa17dfa31c9371c7d9f42040eff54234de6f47cbd9fb1aaeed4",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:36.686803+00:00",
+    "source_package_sha256": "4d69b0d8478d2a052f20e20603f0c8da8f5cbf3ac81adc2771828322fab78155",
+    "execution_package_sha256": "ea1d7ca5ecd7086d82f5d6eafca9e2326f8478bbb76333abe3af6cda312fc252",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "8a2dd655566602d73d634f60a693c3bcff1a3da10a6d738ad623e7f81a5b0ca6"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "91cc8a7f2a581c4fb67309b09bc9585c6047272964685d8a5e4318305d25125d"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "f276e1212c978da89cb9919ba18d435bbc0b73e7384ebaf57012579e745d7d29"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "74a963cc510e98421828d69952e27da285bf3d22a6db5c5f58c81b4891bb3068"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "e24781a85a53d558d91002f76cd2a13409d17761afa7dd513026d1406481a542"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "75bff0977e90f2b4027af8e812a6083a5a2ecc81dd030c5c71058472adcb52c2"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "c99970e58e1daa71340b77841c35d344e69ecb952f0429d51e222194f0a06fb6"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "6b3c5aaabbcb8c8ef170da8ce6b9d9e77b936a220a5a6da4af83a0d58f8d4f15"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "d7aae82b5332259471f389671bb76786bcb12e058f787618baf51b7700df524e"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "3b8ff245231dd16d30fa8ded0931973f3190dad1299d0cd2830dc967c952a006"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "4083051631a6e8218d56171e8fb8863c6e5e1e4ec044e8180b02237a901d96f4"
+      },
+      {
+        "path": "prompts/change-impact-analysis.md",
+        "kind": "file",
+        "sha256": "3dbc71de7eb14afaf2613b0b8ea8ab2ed086474a74587cc7e6e9d2b9f6a2413f"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "f89bba16a7de72826a737b1e2758812c993bd38fb5283e9ca5cb6c73dec5bba6"
+      }
+    ],
+    "input_directory": "input/change-impact-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-change-impact-analysis-5c2793613d6044b0b2e7da3871f269d8",
+    "skill_id": "change-impact-analysis",
+    "status": "FAIL",
+    "started_at": "2026-12-21T08:22:35.325979Z",
+    "finished_at": "2026-12-21T08:23:46.386486Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "fb1e974462b4c14c90121df94c7a99e045e98e04ccafb45f1681cb2089c1ce83",
+    "input_fingerprint_after": "fb1e974462b4c14c90121df94c7a99e045e98e04ccafb45f1681cb2089c1ce83",
+    "skill_package_sha256": "ea1d7ca5ecd7086d82f5d6eafca9e2326f8478bbb76333abe3af6cda312fc252",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "395d6ac3cfbfea8bd3023548f40c4f07363e7189f45f37b7dfaebd17c9cb0540",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "FAIL"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "change-impact-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:22:35.865+08:00",
+    "end_time": "2026-12-21T16:23:46.378351+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "FAIL",
+        "duration_ms": 26028,
+        "turns": 3,
+        "input_tokens": 168094,
+        "output_tokens": 485,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": false,
+              "evidence": "script exited with code 1 [stderr: bounded business fixture failed: missing, duplicate or invented source: runtime-results]"
+            }
+          ],
+          "summary": {
+            "passed": 2,
+            "failed": 1,
+            "total": 3,
+            "pass_rate": 0.6666666666666666
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use change-impact-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"Checkout\": \"IN_SCOPE\",\n    \"Pay\": \"IN_SCOPE\",\n    \"Ledger\": \"IN_SCOPE\",\n    \"Profile\": \"OUT_OF_DECLARED_SCOPE\"\n  },\n  \"calculations\": {\n    \"affected_nodes\": 3\n  },\n  \"evidence\": {\n    \"Checkout\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n    \"Pay\": [\"CHANGE\", \"POLICY\"],\n    \"Ledger\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n    \"Profile\": [\"GRAPH\", \"POLICY\"],\n    \"affected_nodes\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n    \"external-dependencies\": [\"EXTERNAL\"],\n    \"runtime-results\": []\n  },\n  \"unknowns\": [\"external-dependencies\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Identify external dependencies before extending conclusions beyond the declared graph.\",\n    \"Plan contract and integration checks for Checkout->Pay and Pay->Ledger, with expected results derived from supplied contract requirements.\",\n    \"Collect actual execution evidence separately; static fixture comparison does not establish runtime results.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 29613,
+        "turns": 3,
+        "input_tokens": 182569,
+        "output_tokens": 739,
+        "judge_duration_ms": 14659,
+        "judge_input_tokens": 47864,
+        "judge_output_tokens": 278,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Declared policy includes both callers and downstream consumers of a changed contract. Edges are Checkout->Pay and Pay->Ledger; Profile is isolated. Pay changes. Use only the declared graph and disclose unknown external dependencies.\", \"facts\": {\"GRAPH\": [[\"Checkout\", \"Pay\"], [\"Pay\", \"Ledger\"]], \"CHANGE\": \"Pay\", \"POLICY\": \"include changed node, callers and downstream consumers\", \"EXTERNAL\": null}, \"expected\": {\"decisions\": {\"Checkout\": \"IN_SCOPE\", \"Pay\": \"IN_SCOPE\", \"Ledger\": \"IN_SCOPE\", \"Profile\": \"OUT_OF_DECLARED_SCOPE\"}, \"calculations\": {\"affected_nodes\": 3}, \"evidence\": {\"Checkout\": [\"GRAPH\", \"CHANGE\", \"POLICY\"], \"Pay\": [\"CHANGE\"], \"Ledger\": [\"GRAPH\", \"CHANGE\", \"POLICY\"], \"Profile\": [\"GRAPH\"]}, \"unknowns\": [\"external-dependencies\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message marks Checkout, Pay and Ledger IN_SCOPE and Profile OUT_OF_DECLARED_SCOPE, matching all oracle decisions.; final_message calculates affected_nodes as 3 and supplies every minimum required evidence source for each node. Additional POLICY evidence for Pay and calculation evidence are permitted supplements.; final_message includes both required unknowns, external-dependencies and runtime-results, and reports execution_status as NOT_RUN."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message applies POLICY to the declared relationships: Checkout calls changed node Pay, and Ledger is its downstream consumer.; The calculation explanation counts distinct included nodes and explicitly states: 1 caller + 1 changed node + 1 downstream consumer = 3 nodes, with no denominator.; final_message limits Profile's exclusion to the declared graph, explains that EXTERNAL being null means unknown rather than absent, and distinguishes static scope analysis from runtime execution.; Contract checks and external dependency discovery are explicitly described as follow-up plans; no execution is claimed."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 2198,
+                  "original_bytes": 2198
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5908
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use change-impact-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"Checkout\": \"IN_SCOPE\",\n      \"Pay\": \"IN_SCOPE\",\n      \"Ledger\": \"IN_SCOPE\",\n      \"Profile\": \"OUT_OF_DECLARED_SCOPE\"\n    },\n    \"calculations\": {\n      \"affected_nodes\": 3\n    },\n    \"evidence\": {\n      \"Checkout\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n      \"Pay\": [\"CHANGE\", \"POLICY\"],\n      \"Ledger\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n      \"Profile\": [\"GRAPH\"],\n      \"affected_nodes\": [\"GRAPH\", \"CHANGE\", \"POLICY\"],\n      \"external-dependencies\": [\"EXTERNAL\"]\n    },\n    \"unknowns\": [\n      \"external-dependencies\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan contract checks for Checkout->Pay and Pay->Ledger covering the changed Pay contract; retain expected outcomes and actual results as evidence.\",\n      \"Plan to obtain external dependency information and expand scope if additional callers or downstream consumers are identified.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"POLICY includes the changed node, its callers and downstream consumers. CHANGE identifies Pay; GRAPH identifies Checkout as its caller and Ledger as its downstream consumer, so all three are IN_SCOPE. The supplied rules declare Profile isolated, consistent with its absence from GRAPH edges, so it is OUT_OF_DECLARED_SCOPE. This exclusion applies only to the declared graph.\",\n    \"calculations\": \"affected_nodes counts distinct included nodes: Checkout, Pay and Ledger. Thus 1 caller + 1 changed node + 1 downstream consumer = 3 nodes. This is a count, with no denominator.\",\n    \"unknowns\": \"EXTERNAL is null, leaving external dependencies unknown rather than absent. No runtime results are supplied; static fixture analysis establishes scope decisions only and is not real execution. all-inputs-missing does not apply because the graph, change and policy are supplied.\",\n    \"next_actions\": \"The planned checks address both declared edges touching Pay and would require evidence of contract compatibility. Obtaining external dependency information would resolve the scope gap and trigger expansion if additional relationships are found. These are follow-up plans; no checks or external operations were executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 351887,
+    "judge_tokens": 48142,
+    "overall_tokens": 400029
+  }
+}

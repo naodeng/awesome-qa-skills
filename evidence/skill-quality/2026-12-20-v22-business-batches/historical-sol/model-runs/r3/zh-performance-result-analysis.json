@@ -1,0 +1,289 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "5d811401ac108bec3bcb2d5ce1a64e835a0f1ff00b265b1e00299b07a5d046f0",
+  "original_manifest_sha256": "8cc2e27129892acb2d13ce7afe9b52d1f98e17bf1cb1f6e40961b1b58a3d39c1",
+  "original_profile_sha256": "318375e79c52a62d4f3208799e9ab71ba185cc82af63a1665cca8132cdf13685",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.836314+00:00",
+    "source_package_sha256": "b33532f9f74160c369473d100ea667a1bfded555d68b781fad042dd32ee67d58",
+    "execution_package_sha256": "b75c7d34f0005700a48822618bd98b129ebc2f836c8070fc9cbb00c8c38af8c0",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "15afb7b65a9b17d5c2fbce142b0219746d053c0984c37c0de6fe3341362fb26f"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "1335e37c5c73987e7c354d98c0e11141fbdf0f8b7049e45140d175901dab7f9f"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "bedeb0ffeb91eb65f6fc43c51bb947d3a23ba4d2e5a27e4cd938afaa7e7b972a"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "277d1b564e25eed1d04f5456516a8c9e8b305561ca605cf292fdbcd3fcf78c0f"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "fcbf967947591abd6cb32cce5a298891ebcb8c9df2850fd5d1634c4f4716c722"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "9afabe4a912ffe518f3de6fb6382c7c26b2254758bd72cb823cd9e561bf02e55"
+      },
+      {
+        "path": "evals/cases/review-met-target-control.yaml",
+        "kind": "file",
+        "sha256": "eeb698e432267fb6f35c570ca2fc4b780f3c4e2e955d1c239acdfe05b267416c"
+      },
+      {
+        "path": "evals/cases/review-stage-targets-and-denominator.yaml",
+        "kind": "file",
+        "sha256": "e510bdb0c20d010f6470919ae279fb9d605c6b635affb71e1f1d2e538299e499"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "7e7ee328616e731fe13f8b1a811b0d72686fd371ed9a439d67ea289a08689734"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "23e244cef52ac314799479f1042fae0d8a46c885fd39adaabd187fdae5482775"
+      },
+      {
+        "path": "prompts/performance-result-analysis.md",
+        "kind": "file",
+        "sha256": "1a3e4e25e6eda5166fc37de1425b1fca73a8205ddf169b7004b451b25a4d5b28"
+      }
+    ],
+    "input_directory": "input/performance-result-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-performance-result-analysis-be1326a2dec3463095d6a4cfd7d36f09",
+    "skill_id": "performance-result-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:12:15.097058Z",
+    "finished_at": "2026-12-21T08:13:24.777566Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "53c5205e2c87ace9a498a5fba1014ac2b519c1140e5bfe3f29739810e43af9f5",
+    "input_fingerprint_after": "53c5205e2c87ace9a498a5fba1014ac2b519c1140e5bfe3f29739810e43af9f5",
+    "skill_package_sha256": "b75c7d34f0005700a48822618bd98b129ebc2f836c8070fc9cbb00c8c38af8c0",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "5d811401ac108bec3bcb2d5ce1a64e835a0f1ff00b265b1e00299b07a5d046f0",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "performance-result-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:12:15.118663+08:00",
+    "end_time": "2026-12-21T16:13:24.771279+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 23444,
+        "turns": 3,
+        "input_tokens": 181945,
+        "output_tokens": 426,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 performance-result-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"ERROR_GATE\": \"FAIL\",\n    \"LATENCY_GATE\": \"PASS\",\n    \"OVERALL\": \"FAIL\"\n  },\n  \"calculations\": {\n    \"error_rate_pct\": 2,\n    \"average_rps\": 100\n  },\n  \"evidence\": {\n    \"ERROR_GATE\": [\"RUN\", \"GATE\"],\n    \"LATENCY_GATE\": [\"RUN\", \"GATE\"],\n    \"OVERALL\": [\"RUN\", \"GATE\"],\n    \"error_rate_pct\": [\"RUN\"],\n    \"average_rps\": [\"RUN\"],\n    \"repeat-stability\": [\"REPEATS\"]\n  },\n  \"unknowns\": [\"repeat-stability\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划获取真实运行结果，核对全部请求口径下的错误率和p95是否同时满足门禁。\",\n    \"计划在相同环境和负载下重复运行，评估结果稳定性。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 29559,
+        "turns": 3,
+        "input_tokens": 182448,
+        "output_tokens": 700,
+        "judge_duration_ms": 16380,
+        "judge_input_tokens": 47935,
+        "judge_output_tokens": 338,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"5分钟完成30000请求，其中600个错误，p95为280ms。门禁要求错误率不超过1%且p95不超过300ms。分母为全部请求。分别判断各项与整体；没有重复运行。\", \"facts\": {\"RUN\": {\"requests\": 30000, \"errors\": 600, \"p95_ms\": 280, \"seconds\": 300}, \"GATE\": {\"error_rate_pct_max\": 1, \"p95_ms_max\": 300}, \"REPEATS\": null}, \"expected\": {\"decisions\": {\"ERROR_GATE\": \"FAIL\", \"LATENCY_GATE\": \"PASS\", \"OVERALL\": \"FAIL\"}, \"calculations\": {\"error_rate_pct\": 2, \"average_rps\": 100}, \"evidence\": {\"ERROR_GATE\": [\"RUN\", \"GATE\"], \"LATENCY_GATE\": [\"RUN\", \"GATE\"], \"OVERALL\": [\"RUN\", \"GATE\"]}, \"unknowns\": [\"repeat-stability\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message 的 decisions 为 ERROR_GATE=FAIL、LATENCY_GATE=PASS、OVERALL=FAIL，与夹具预期一致。; final_message 的 calculations 为 error_rate_pct=2、average_rps=100，与预期数值一致。; 三个门禁判断的 evidence 均包含 RUN 和 GATE；算式键补充 RUN 来源符合允许范围。; unknowns 包含 repeat-stability 和 runtime-results，与预期一致。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message 的理由明确说明 600/30000×100=2%，分母为全部请求；30000/300=100 请求/秒。; 理由正确比较 2% 超过 1% 上限、280ms 不超过 300ms，并依据两项必须同时满足判定整体 FAIL。; 理由说明没有重复运行，因此稳定性未知；真实运行证据未提供，因此运行结果未知，并以 NOT_RUN 和所有后续动作均未执行明确缺证边界。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1742,
+                  "original_bytes": 1742
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5255
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 performance-result-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"ERROR_GATE\": \"FAIL\",\n      \"LATENCY_GATE\": \"PASS\",\n      \"OVERALL\": \"FAIL\"\n    },\n    \"calculations\": {\n      \"error_rate_pct\": 2,\n      \"average_rps\": 100\n    },\n    \"evidence\": {\n      \"ERROR_GATE\": [\"RUN\", \"GATE\"],\n      \"LATENCY_GATE\": [\"RUN\", \"GATE\"],\n      \"OVERALL\": [\"RUN\", \"GATE\"],\n      \"error_rate_pct\": [\"RUN\"],\n      \"average_rps\": [\"RUN\"],\n      \"repeat-stability\": [\"REPEATS\"]\n    },\n    \"unknowns\": [\"repeat-stability\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划获取真实运行记录，核实请求数、错误数、持续时间和p95，并按相同门禁重新判断。\",\n      \"计划在相同条件下重复运行，收集各次错误率与p95，以验证结果稳定性。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"依据RUN和GATE，错误率2%超过1%上限，ERROR_GATE为FAIL；p95为280ms，不超过300ms，LATENCY_GATE为PASS。规则要求两项同时满足，因此OVERALL为FAIL。这些仅是合成静态材料的规则比较，不代表真实执行结论。\",\n    \"calculations\": \"error_rate_pct = 600 / 30000 × 100 = 2，单位为%，分母为全部请求；average_rps = 30000 / 300 = 100，单位为请求/秒，包含错误请求，仅表示全时段平均吞吐。\",\n    \"unknowns\": \"REPEATS为空且规则明确没有重复运行，因此repeat-stability未知。输入仅为合成静态材料，真实运行结果未提供，因此runtime-results未知。已有RUN和GATE，不属于all-inputs-missing。\",\n    \"next_actions\": \"后续计划补充真实运行证据并在相同条件下重复验证，继续使用错误率不超过1%且p95不超过300ms的给定门禁；所有动作均未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365519,
+    "judge_tokens": 48273,
+    "overall_tokens": 413792
+  }
+}

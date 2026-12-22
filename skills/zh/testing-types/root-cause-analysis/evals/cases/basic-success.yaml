@@ -1,29 +1,15 @@
 id: basic-success
-title: "根因分析：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"受控预发布实验只将连接池10改为20：等待200降到20ms，应用延迟220降到40ms，DB查询保持15ms且负载相同。H1为连接池等待，H2为DB慢。结论限于本实验，向生产迁移尚未验证。 本次审查未采集独立运行结果；将此缺证与尚未验证的生产复现区分。\",\n  \"facts\": {\n    \"CONTROL\": {\n      \"only_changed\": \"pool size\",\n      \"same_workload\": true\n    },\n    \"BEFORE\": {\n      \"pool\": 10,\n      \"wait_ms\": 200,\n      \"latency_ms\": 220,\n      \"db_ms\": 15\n    },\n    \"AFTER\": {\n      \"pool\": 20,\n      \"wait_ms\": 20,\n      \"latency_ms\": 40,\n      \"db_ms\": 15\n    },\n    \"PRODUCTION\": null,\n    \"RUNTIME_RESULTS\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"H1\",\n      \"H2\",\n      \"PRODUCTION\"\n    ],\n    \"decision_values\": [\n      \"NOT_SUPPORTED\",\n      \"SUPPORTED_IN_EXPERIMENT\",\n      \"UNKNOWN\"\n    ],\n    \"calculation_keys\": [\n      \"wait_reduction_ms\",\n      \"latency_reduction_ms\"\n    ],\n    \"source_ids\": [\n      \"CONTROL\",\n      \"BEFORE\",\n      \"AFTER\"\
+      ,\n      \"PRODUCTION\",\n      \"RUNTIME_RESULTS\"\n    ],\n    \"gap_ids\": [\n      \"production-replication\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 root-cause-analysis Skill 分析以下场景：订单重复创建仅在网络抖动时出现，服务有重试但幂等键记录不完整。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 root-cause-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

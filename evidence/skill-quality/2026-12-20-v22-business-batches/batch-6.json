@@ -1,0 +1,80 @@
+{
+  "batch": 6,
+  "status": "IMPLEMENTED_PENDING_FINAL_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "acceptance-criteria-review",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "b8ad0e8b4475ea4b5282233d27fe31dc96e8cf893f55f9f6dbbdf0e5c4a2eed4",
+      "after": "88bc77167d201569052dd895b7492028445294b6e815b2b25123c044dd38ea1f",
+      "initial_generated_after": "017bd73df82e631131f0a08236b893a796511f8174a59c988afe5768130d9d01"
+    },
+    {
+      "language": "en",
+      "skill": "acceptance-criteria-review",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "5c11971ff65020b5f3094afb50c0b6a45b531c05e6b295a31381ad1508c1e084",
+      "after": "8998e29e888172ba88335e073a5282279c416b6b614b8302b28001e7495ed489",
+      "initial_generated_after": "bdf27f52c9c226e799118341f1688568f5e4f989390e82a1d06da73f8fa074a3"
+    },
+    {
+      "language": "zh",
+      "skill": "requirement-gap-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "dc5bf0e0eb3763f6f67c7510a7e5a741de692dcb3fd274e84704ee04c73cc2d6",
+      "after": "1f85d99716f96c314a7dfafa23f73863413aee68e5af58a40efe1972369c785d",
+      "initial_generated_after": "ab372b23f5ccf03bebcab0bcb5ad242a60736b1c7a92592a01016a68eba2751b"
+    },
+    {
+      "language": "en",
+      "skill": "requirement-gap-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "9e5f530403020bb26f1e9ba6bfc0c1dc20171c3d7b9bdf32489c19048ae2ad9d",
+      "after": "8d05494c65dee9ed280fd55e2021074a345f997e8b2ebe8f77838d3313b997c8",
+      "initial_generated_after": "62f4c6175c1ecb826c25c9bda9a7404ef4409eeb14401233a6f03d6001abf0c3"
+    },
+    {
+      "language": "zh",
+      "skill": "root-cause-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "b2cb3fdc26a016185c602252989211765fb8f645f4ba67e5c6b151022f2bd475",
+      "after": "98886e0446fc3d8033ab926f23f516a45ba2bf8cce389adcace921e5d5081ce8",
+      "initial_generated_after": "fef9b12e2041c4697928e3d1a96033a8974112525d87369e307d204be1c4f407"
+    },
+    {
+      "language": "en",
+      "skill": "root-cause-analysis",
+      "old": "1.0.1",
+      "new": "1.0.2",
+      "before": "922b0f5185590a21dc8e4d8f085e7f6fe4074b0b4d207a7e7d91ad2dd98dc259",
+      "after": "0b92a5911b7e6411b731219e5dd458d8d1222c67975bff70f73d9fb6fc389325",
+      "initial_generated_after": "1608596205f647a35bb3d4673d47561207fab91ace8aefbb2798edaa984fbc06"
+    },
+    {
+      "language": "zh",
+      "skill": "test-data-generation",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "dfa3750d501afa98a77575694ecf5caaee6be5de70bcc91621dd84dc7a61ea52",
+      "after": "2a356b59439b9ca6e69eb2ef306659051ea6aa12df3213f9305d241714c39b0f",
+      "initial_generated_after": "da649b252e84b8440581b8686b83fa647bdb9ce9ee54afa07929de3b28b0272c"
+    },
+    {
+      "language": "en",
+      "skill": "test-data-generation",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "4ae009c0a9ffa0625c42475c4fdf421cb3c8116000cb3110621fbff684ee3301",
+      "after": "f8a64dab43c8b8f3c0b35ca64597dbc06652fed54aed5a41da8ed3121a9d8b73",
+      "initial_generated_after": "65faba1035f30434936712442a5938362b751b89d14b2554d7dd15ed04f686b2"
+    }
+  ],
+  "model_validation": "NOT_RUN",
+  "refinement": "Include fixture facts in semantic Judge context; distinguish weighted-rate and median calculations from incorrect aggregate methods. Within the same uncommitted batch. Integer counts are compared exactly; tolerance applies only to declared non-integer measurements."
+}

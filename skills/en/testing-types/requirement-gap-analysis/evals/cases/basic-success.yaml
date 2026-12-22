@@ -1,29 +1,15 @@
 id: basic-success
-title: "Requirement Gap Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"R1 says checkout must be fast without a latency threshold; R2 requires tax calculation without jurisdiction/rules; R3 limits the basket to10items with rejection above the cap. Classify missing requirements without inventing thresholds or tax policy.\",\n  \"facts\": {\n    \"R1\": {\n      \"goal\": \"fast checkout\",\n      \"threshold\": null\n    },\n    \"R2\": {\n      \"goal\": \"tax calculation\",\n      \"jurisdiction\": null,\n      \"rules\": null\n    },\n    \"R3\": {\n      \"max_items\": 10,\n      \"above_cap\": \"reject\"\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"decision_values\": [\n      \"GAP\",\n      \"TESTABLE\"\n    ],\n    \"calculation_keys\": [\n      \"R3_max_items\",\n      \"first_rejected_item_count\"\n    ],\n    \"source_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"gap_ids\": [\n      \"R1.latency-threshold\"\
+      ,\n      \"R2.tax-policy\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the requirement-gap-analysis skill for this scenario: points expiry says only yearly cleanup, omitting timezone, notification, refunds, and frozen-account behavior. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use requirement-gap-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

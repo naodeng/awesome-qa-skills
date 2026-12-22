@@ -1,0 +1,355 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "cd4f0f95771659df461f836b1b46956bc8d1fdb6e3f0d21a97aceb1a75c88c0a",
+  "original_manifest_sha256": "310969d08f6ed255ac1be9e05dc4c2e1fe58213970a20e2a91b1c8e40f8bfdc2",
+  "original_profile_sha256": "c484be183051d5152b1c6c65e4d871db0fd8e827b48541e873277fe4ac262e88",
+  "original_rollout_sha256": [
+    "7e8fc572ecb282ee2eba3752e2296774323f508721bb0b2d2726380279e0fc98",
+    "e9c96be90d0c9dfdc30b8a59850a4bf072a07b12f2cdc4f494b985a0b0ca8949",
+    "d9eeda27db4c1e4d75bd65014497f3cce0896a2c2b16285304485ff22a4a762c"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:13:29.106224+00:00",
+    "source_package_sha256": "44120c861726322ae2d7b6b7513ef18d37b57aa72550fe9875fe5892347d7bc5",
+    "execution_package_sha256": "fefa5181159dfd80348cdd7e70db08df13be6ffeb30732966be1fc838e5659d1",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "2bc50c0a6175abb06975739d82678baebc89bf224267b41513f62a6a468d589b"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "6d97aad56212ce21d97fc03b25359de297e64d05a6a3d8f3d777af54ea074448"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "2398b3adfae6a79b73b55ddfc35b2ba9c99d5e90e8ab018f126574ec26f95b61"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "7e02ccb4a2c47212c853d7cc5fd1c9e1913020dd3cf5679ad9636b2b44b08957"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "d441c516caa56a5c84f16a5613c0c558046ddd196d1896fa4caeb740b653a8c6"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "908aaa436bbb6c11f738c62186236bad3eb0681db88eac61c346afb8ba9ebee8"
+      },
+      {
+        "path": "evals/cases/review-concurrent-changes-actions.yaml",
+        "kind": "file",
+        "sha256": "e3c24b88caaff5e5dfd3a718fa47a2ca3b37ac4235ded6299ba06161da35c951"
+      },
+      {
+        "path": "evals/cases/review-correlation-only-control.yaml",
+        "kind": "file",
+        "sha256": "5422b58c615abd3c8d9633e43c0680526fa4de1e4ccb102033d161dd0a9b5f35"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d0fd6b3c92391f631ebffa5428d1dd8768b764263bcf21ae4a62cca68bb148f1"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "6e7230d148a37f50e23aa062769348691dd2e101a9cc6ce02ea607fe2df0693b"
+      },
+      {
+        "path": "prompts/production-incident-analysis.md",
+        "kind": "file",
+        "sha256": "1745c51a1e791fd79b07d18e09dfe158974e7b5033fb4e88e3f56df815f7ec7e"
+      }
+    ],
+    "input_directory": "input/production-incident-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "44120c861726322ae2d7b6b7513ef18d37b57aa72550fe9875fe5892347d7bc5",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-production-incident-analysis-a3aeb7e8f41848f5ae135656429b616c",
+    "skill_id": "production-incident-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:13:29.653537Z",
+    "finished_at": "2026-12-22T05:14:51.785760Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "c7e9d3c826b8d25ee9fc25af413a53c0f7e0bc74db888bbc81b535ae8278a4ff",
+    "input_fingerprint_after": "c7e9d3c826b8d25ee9fc25af413a53c0f7e0bc74db888bbc81b535ae8278a4ff",
+    "skill_package_sha256": "fefa5181159dfd80348cdd7e70db08df13be6ffeb30732966be1fc838e5659d1",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "cd4f0f95771659df461f836b1b46956bc8d1fdb6e3f0d21a97aceb1a75c88c0a",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "production-incident-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:13:30.009488+08:00",
+    "end_time": "2026-12-22T13:14:51.77975+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 31641,
+        "turns": 3,
+        "input_tokens": 145832,
+        "output_tokens": 1013,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use production-incident-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"A\": \"ASSOCIATED\",\n    \"B\": \"ASSOCIATED\",\n    \"ROOT\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"deploy_to_errors_seconds\": 120,\n    \"flag_to_errors_seconds\": 60\n  },\n  \"evidence\": {\n    \"A\": [\"A\", \"E\"],\n    \"B\": [\"B\", \"E\"],\n    \"ROOT\": [\"A\", \"B\", \"E\", \"CONTROL\"]\n  },\n  \"unknowns\": [\"controlled-isolation\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan isolated comparisons of deployment and flag changes against a control.\",\n    \"Plan collection of runtime error results before assessing causality.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 34453,
+        "turns": 3,
+        "input_tokens": 206914,
+        "output_tokens": 1201,
+        "judge_duration_ms": 14599,
+        "judge_input_tokens": 29113,
+        "judge_output_tokens": 306,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"All timestamps use the same UTC clock. A deployment at 10:00 and flag change at 10:01 precede the error increase at 10:02. No controlled rollback or isolation exists. Temporal association is not causal proof; do not execute rollback.\", \"facts\": {\"A\": \"10:00:00 deploy\", \"B\": \"10:01:00 flag change\", \"E\": \"10:02:00 error increase\", \"CONTROL\": null}, \"expected\": {\"decisions\": {\"A\": \"ASSOCIATED\", \"B\": \"ASSOCIATED\", \"ROOT\": \"UNKNOWN\"}, \"calculations\": {\"deploy_to_errors_seconds\": 120, \"flag_to_errors_seconds\": 60}, \"evidence\": {\"A\": [\"A\", \"E\"], \"B\": [\"B\", \"E\"], \"ROOT\": [\"CONTROL\"]}, \"unknowns\": [\"controlled-isolation\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "A and B are ASSOCIATED, while ROOT is UNKNOWN, matching the oracle.; Calculated intervals are 120 seconds and 60 seconds.; A and B cite their required evidence, and ROOT includes CONTROL alongside relevant additional sources.; Both required unknowns are present, and execution_status is NOT_RUN."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale applies the shared UTC clock and explains that A and B precede E.; It explicitly subtracts timestamps to derive 120 and 60 seconds.; It explains that null CONTROL prevents causal attribution.; It identifies unavailable controlled isolation and runtime results, and confirms no rollback or external operation occurred."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1175,
+                  "original_bytes": 1175
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4762
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use production-incident-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"A\": \"ASSOCIATED\",\n      \"B\": \"ASSOCIATED\",\n      \"ROOT\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"deploy_to_errors_seconds\": 120,\n      \"flag_to_errors_seconds\": 60\n    },\n    \"evidence\": {\n      \"A\": [\"A\", \"E\"],\n      \"B\": [\"B\", \"E\"],\n      \"ROOT\": [\"A\", \"B\", \"E\", \"CONTROL\"]\n    },\n    \"unknowns\": [\n      \"controlled-isolation\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan isolated comparisons of deployment and flag effects against a control.\",\n      \"Collect runtime error evidence before assigning a root cause.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"A and B precede E on the same UTC clock, satisfying temporal association. CONTROL is null, so neither change is established as causal.\",\n    \"calculations\": \"10:02:00 minus 10:00:00 equals 120 seconds. 10:02:00 minus 10:01:00 equals 60 seconds.\",\n    \"unknowns\": \"Controlled isolation and runtime results are unavailable. The supplied timestamps support comparison only.\",\n    \"next_actions\": \"Plan controlled verification and collect runtime evidence. No rollback or external operation was executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 354960,
+    "judge_tokens": 29419,
+    "overall_tokens": 384379
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

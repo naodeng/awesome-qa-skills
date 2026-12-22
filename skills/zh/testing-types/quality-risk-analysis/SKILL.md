@@ -3,7 +3,7 @@ name: quality-risk-analysis
 description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include 质量风险分析 and quality risk analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

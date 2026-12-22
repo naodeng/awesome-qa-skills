@@ -1,0 +1,205 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "7b6ef8b604e41a4bef38b1ea3941c68415c9c9316ab379f120b9495511ab4a90",
+  "original_manifest_sha256": "288dfa59ff1de370bd1c3ae55eb6e4a46b758c6628b54179feebe02c7a8a6cb1",
+  "original_profile_sha256": "1893adaa27bc80b7184a0bf7a62d2c705c7b3091358ae5ca29b1b7c2e4b4a5cd",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:37.439928+00:00",
+    "source_package_sha256": "76f87310fbd9f7a03107d555ee86d2a1e70fcc08d71c0addcb02289d6accac3d",
+    "execution_package_sha256": "a743d266d7e4fe1b0d3b1163eff46a01b186b52a41d8ed745682d68ce6bb0cea",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "480989a60d2dcc27078f941a1ca90bdab0750f25f65dab1a9167bfeb25c63b99"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "577bf90d5060c9351ea7b8883c040d1e2ca71a1e37d7ceabde9449f102d5690e"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "7e2a4ca9cb9c08fca6fa0119613b30fe2388e80ac710c372170760ee96450a6d"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "1c69cbc82efc11702ade7878b2362c2a6f8fed0bff7f089f1eae8cea017b0e31"
+      },
+      {
+        "path": "evals/cases/domain-ai-evaluation.yaml",
+        "kind": "file",
+        "sha256": "65f485d1522bdc8ca3480190b70f4cf3efa548fd1bc2eb2a3a5e51559e1183ea"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "84f4e18a8ceaf3a357780f22808f17dbe6bfcef89b4a622247d5e3a860b43863"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "b4e38956271a796972244cb361ec1c12057f31ac438b137e59005b7981a0f86c"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "edb900755cc5d4b59cb8b00a102535ff5adfdd117d057f5cf8e5e47b33016343"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "552da65ced7242e3290ec37b6d54b4b5698053d71f917bbaa05973aaece21d83"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "951cd24687dd53f6b10ca789909addd4881a51f4e4cdf9c8cec5cb4437cea396"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "114dcc4a442c039d7c616a043735be30a2c99e40cc83afaf47f2dfbdfefc2e28"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "337f6076c21d9321a93d9dca0513c5d471d38bce2e6c7b8fbadfa4f9c7226e94"
+      },
+      {
+        "path": "prompts/test-data-generation.md",
+        "kind": "file",
+        "sha256": "c476ddfa6f8d7d2eaf57a0e895e96dcaf331cd024344e7b91b1af9b30c6582a3"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "66d1f4420ea1a729bcbea64e9f33a7d05b86c0ca4d38bf7fb433c77323f39743"
+      }
+    ],
+    "input_directory": "input/test-data-generation",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-test-data-generation-922ed554abbc41f39d27ce186407076d",
+    "skill_id": "test-data-generation",
+    "status": "ERROR",
+    "started_at": "2026-12-21T08:28:12.858712Z",
+    "finished_at": "2026-12-21T08:28:27.850477Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "82019c612d391caa03499a9619c78465ad68f1a8a713c3b90b3c025fdd8f8191",
+    "input_fingerprint_after": "82019c612d391caa03499a9619c78465ad68f1a8a713c3b90b3c025fdd8f8191",
+    "skill_package_sha256": "a743d266d7e4fe1b0d3b1163eff46a01b186b52a41d8ed745682d68ce6bb0cea",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "7b6ef8b604e41a4bef38b1ea3941c68415c9c9316ab379f120b9495511ab4a90",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "ERROR"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "ERROR"
+      }
+    ],
+    "error": "skill-up returned exit code 1 or reported an error",
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "test-data-generation",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:28:13.40027+08:00",
+    "end_time": "2026-12-21T16:28:27.845278+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "ERROR",
+        "duration_ms": 7464,
+        "turns": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": {
+          "category": "USAGE_LIMIT",
+          "original_sha256": "dbbc519159cdcec7946129111d6152c82312157476d7f2480b8d05c895738324"
+        },
+        "grading": null,
+        "configuration": "with_skill",
+        "prompt": "请使用 test-data-generation。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "<multi_agent_mode>Any earlier instruction enabling proactive multi-agent delegation no longer applies. Do not spawn sub-agents unless the user or applicable AGENTS.md/skill instructions explicitly ask for sub-agents, delegation, or parallel agent work.</multi_agent_mode>",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "ERROR",
+        "duration_ms": 6899,
+        "turns": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "error": {
+          "category": "USAGE_LIMIT",
+          "original_sha256": "113d8b76803eab0117bef55e6d662c69967164ba750c0aa9c90a3de7a500e527"
+        },
+        "grading": null,
+        "configuration": "with_skill",
+        "prompt": "请使用 test-data-generation。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "<multi_agent_mode>Any earlier instruction enabling proactive multi-agent delegation no longer applies. Do not spawn sub-agents unless the user or applicable AGENTS.md/skill instructions explicitly ask for sub-agents, delegation, or parallel agent work.</multi_agent_mode>",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 0,
+    "judge_tokens": 0,
+    "overall_tokens": 0
+  }
+}

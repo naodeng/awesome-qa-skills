@@ -1,0 +1,378 @@
+{
+  "authorization": "20 changed case IDs only; reruns preserved separately; no unauthorized case IDs executed",
+  "runs": [
+    {
+      "run_id": "skill-up-regression-test-selection-ab6daeb402674f41b24834e7dfcd7444",
+      "source": "results-zh-regression",
+      "status": "ERROR",
+      "engine": "codex",
+      "skill_id": "regression-test-selection",
+      "skill_package_sha256": "d6f7547621bc1f6df017d6afba42704c8eb0be684c3731d1bb275f791a125ccc",
+      "original_manifest_sha256": "1cce732024fb64671ca26b27f62b5bc60a74372719bbe40da0c44ab8e573a581",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "ERROR",
+          "cause": "USAGE_LIMIT"
+        }
+      ],
+      "original_report_sha256": "5797d915dea2993aed97ccafff3260cdc70bc8d1077f3720a8041b354ab59aec"
+    },
+    {
+      "run_id": "skill-up-functional-testing-eec3c18283094a3baa8fd940eecbc7b1",
+      "source": "results-en-functional-recheck",
+      "status": "ERROR",
+      "engine": "codex",
+      "skill_id": "functional-testing",
+      "skill_package_sha256": "e62bfc00f6f372140c0b0f4914c33358ce4330bec1c45b2358e969c7f8c2ed42",
+      "original_manifest_sha256": "ff55360fd0dbfed4ad911c5319af4bee1255f06930cf7e41906702fe758ed974",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "ERROR",
+          "cause": "ENGINE_ERROR"
+        }
+      ],
+      "original_report_sha256": "cb3f6cbfb108d45b1ef1fb0826ccc31acd4040a4d671a2a8fe01828ccd414f1a"
+    },
+    {
+      "run_id": "skill-up-functional-testing-7b782519e7574c038cb576885cbbf71d",
+      "source": "results-zh-functional",
+      "status": "PASS",
+      "engine": "codex",
+      "skill_id": "functional-testing",
+      "skill_package_sha256": "91b4bca3080b79130f12aa4735b42159173f56ba8c52497473c992aa48bd19d6",
+      "original_manifest_sha256": "ecf72696b7396a832243afbc4d220810727b0a2bfb26b50427e7526f5b3e1162",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "dbf857895632a889a8f8c41383041a837a6c81226691469d2968a34b6fd1f548"
+    },
+    {
+      "run_id": "skill-up-discover-testing-e4a6431f7c474db3b35d5de28103dc0b",
+      "source": "results-en-router",
+      "status": "FAIL",
+      "engine": "codex",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "ff7d8620c848dd7b678732d189c0775fc2815072c2eb3b945b74c5b19fdd2c15",
+      "original_manifest_sha256": "eb1f244a2d037bdf3093fc341e0976c1c4476ae449bff24b7365d9a4efe9df23",
+      "cases": [
+        {
+          "id": "review-authn-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-authz-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-rag-retrieval-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-regression-selection-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-rag-answer-neighbor",
+          "status": "FAIL",
+          "cause": null
+        },
+        {
+          "id": "review-regression-scope-neighbor",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "2e9312231ae8511f2e6518870c3130384f59e0e9ed6d58b84aa4d3aac3cc49bc"
+    },
+    {
+      "run_id": "skill-up-discover-testing-de40c4a2bf72411da4b5e11aea1ec9bb",
+      "source": "results-zh-codex",
+      "status": "FAIL",
+      "engine": "codex",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "19be01cacddabbc35877337ede21132f54073dd1e791d5cf607f204e2978b27a",
+      "original_manifest_sha256": "5fcf7be644fa56f41d7eeea63c31b34ed8f27db05088858792866d1094780b4a",
+      "cases": [
+        {
+          "id": "review-authn-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-authz-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-rag-retrieval-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-regression-selection-neighbor",
+          "status": "PASS",
+          "cause": null
+        },
+        {
+          "id": "review-rag-answer-neighbor",
+          "status": "FAIL",
+          "cause": null
+        },
+        {
+          "id": "review-regression-scope-neighbor",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "3c86c68a77be7fbd0227e923bf2948bb5376038ec86169301d3424d382950232"
+    },
+    {
+      "run_id": "skill-up-discover-testing-16464b67683e4e8080d70be3058ae554",
+      "source": "results-en-rag-recheck",
+      "status": "ERROR",
+      "engine": "codex",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "a2da70f8ac6495c6bb32ab6567b452975ccb858aef0b1753c40e35dd94b471a4",
+      "original_manifest_sha256": "00114229eba2cb5492efd515ea568de674559d8f54862720d321e3801535411f",
+      "cases": [
+        {
+          "id": "review-rag-answer-neighbor",
+          "status": "ERROR",
+          "cause": "USAGE_LIMIT"
+        }
+      ],
+      "original_report_sha256": "8bb275c5812200dea25b7523943a3615be694437db7d85d7e133ef3d8807a194"
+    },
+    {
+      "run_id": "skill-up-regression-test-selection-d4ba84908cfb4a50a1c949cb3bb66b6e",
+      "source": "results-en-regression",
+      "status": "ERROR",
+      "engine": "codex",
+      "skill_id": "regression-test-selection",
+      "skill_package_sha256": "784d1be1b568116f5182056adb82f2e536625444769a5cb1e65f4938cd692da7",
+      "original_manifest_sha256": "0e094f45e7d8e48b0dee3f5e7d640e634ef4603f41bae6027a70314e11f3bbe6",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "ERROR",
+          "cause": "USAGE_LIMIT"
+        }
+      ],
+      "original_report_sha256": "1d02f0a8c12231953ffc7ae3d01de0d6d848593f6bcaf829da3cbd2f4535afb2"
+    },
+    {
+      "run_id": "skill-up-discover-testing-613ec3ccebcb4145a7747af1aab8ecaf",
+      "source": "results-zh-rag-recheck",
+      "status": "ERROR",
+      "engine": "codex",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "79b593f47274533d9d6d873b7acab6353eb79a3c1b12b445914d5089232e2b5b",
+      "original_manifest_sha256": "f587391db85201c96e099f6e1e1638c19d56b175a9018580610413e6b3f6988e",
+      "cases": [
+        {
+          "id": "review-rag-answer-neighbor",
+          "status": "ERROR",
+          "cause": "USAGE_LIMIT"
+        }
+      ],
+      "original_report_sha256": "11cedc1ec5291db1d31ab34637302987de56c7b5d48086d79435a816966afd2c"
+    },
+    {
+      "run_id": "skill-up-discover-testing-6eee995d2ff3428897aebd7dd69ddfc5",
+      "source": "results-zh",
+      "status": "RUNNING",
+      "engine": "claude_code",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "19be01cacddabbc35877337ede21132f54073dd1e791d5cf607f204e2978b27a",
+      "original_manifest_sha256": "e940e7e5544016bc8230e843df3ef966d6cc279a2282f713369aaeb6c9eda4c6",
+      "cases": [],
+      "archive_status": "INTERRUPTED_NO_REPORT",
+      "note": "Process was explicitly interrupted; original runner manifest left unchanged. Not an active run and never counted as PASS."
+    },
+    {
+      "run_id": "skill-up-regression-test-selection-5d896fc7188c41a8b711ec05a9e09065",
+      "source": "en-regression",
+      "status": "PASS",
+      "engine": "codex",
+      "skill_id": "regression-test-selection",
+      "skill_package_sha256": "784d1be1b568116f5182056adb82f2e536625444769a5cb1e65f4938cd692da7",
+      "original_manifest_sha256": "81a32179615bb06bae7e5c9bcfb8c8394bb42636cd0618e078fafaf053aed83e",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "7f873d96c310a4d8966cb0c97e80983ab783760cd4cbb7d045a0d1d117a454f4"
+    },
+    {
+      "run_id": "skill-up-discover-testing-e6f2a644a0e745febb477229f1bc4e61",
+      "source": "en-rag",
+      "status": "PASS",
+      "engine": "codex",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "a2da70f8ac6495c6bb32ab6567b452975ccb858aef0b1753c40e35dd94b471a4",
+      "original_manifest_sha256": "e3a80eb8f0407cb0b8f8b1177fb7159648f195e6bbc1fd2f54272731464473a6",
+      "cases": [
+        {
+          "id": "review-rag-answer-neighbor",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "a3639a965994d3e73c63b8b3bfc5c377f1b12c11ce8844225d118a25ed62cbd8"
+    },
+    {
+      "run_id": "skill-up-discover-testing-aa48b52fa61c47388a7e2dc2de8e60f0",
+      "source": "zh-rag",
+      "status": "PASS",
+      "engine": "codex",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "79b593f47274533d9d6d873b7acab6353eb79a3c1b12b445914d5089232e2b5b",
+      "original_manifest_sha256": "58685bc2877cf32d8cad1b90da17ceb013349f586bea433dc73b3937033338e3",
+      "cases": [
+        {
+          "id": "review-rag-answer-neighbor",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "ec71e277c2edfa06d8b9aa414369203d649889426f96750c31da01a0313381e5"
+    },
+    {
+      "run_id": "skill-up-regression-test-selection-1e64ecd94add401584ce22a3ee8afe24",
+      "source": "zh-regression",
+      "status": "PASS",
+      "engine": "codex",
+      "skill_id": "regression-test-selection",
+      "skill_package_sha256": "d6f7547621bc1f6df017d6afba42704c8eb0be684c3731d1bb275f791a125ccc",
+      "original_manifest_sha256": "3d87267e072c12180fb86f3e2e00fb27a4b9051ed045da825da99bf17fca3f71",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "651a44952fa8c6fa6d51e79ab1c42ef6c774057a21f7b1e0505713e4104b7bf0"
+    },
+    {
+      "run_id": "skill-up-functional-testing-ad8f1c3f67934e299ecc659afbf173aa",
+      "source": "20261220T040204Z-12067-23615",
+      "status": "PASS",
+      "engine": "codex",
+      "skill_id": "functional-testing",
+      "skill_package_sha256": "e62bfc00f6f372140c0b0f4914c33358ce4330bec1c45b2358e969c7f8c2ed42",
+      "original_manifest_sha256": "65cfbfb342d4f8660a74a3f78756e19c456c3243207707e0e19c231d9df29326",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "PASS",
+          "cause": null
+        }
+      ],
+      "original_report_sha256": "9c9fc93372417181b6f4fb60682329867edd8d628911f20e5d8a31d08bd6f43d"
+    },
+    {
+      "run_id": "skill-up-functional-testing-37f63eb41ead422e88d6486fce363ff9",
+      "source": "20261220T040218Z-19355-15462",
+      "status": "ERROR",
+      "engine": "claude_code",
+      "skill_id": "functional-testing",
+      "skill_package_sha256": "e62bfc00f6f372140c0b0f4914c33358ce4330bec1c45b2358e969c7f8c2ed42",
+      "original_manifest_sha256": "7fd128752e56a3cd43fcefd5a883b41b4929759e4433f9c1379a02dd04f4297f",
+      "cases": [
+        {
+          "id": "basic-success-semantic",
+          "status": "ERROR",
+          "cause": "TIMEOUT"
+        }
+      ],
+      "original_report_sha256": "6a0635494a3ef0bec4f9c0df210ff8d3c460b6f12eeadfa443f3c7bd65511de5"
+    },
+    {
+      "run_id": "skill-up-functional-testing-7a3ecead39e142fb9991ddbf3c569fea",
+      "source": "20261220T040620Z-25129-28825",
+      "status": "ERROR",
+      "engine": "claude_code",
+      "skill_id": "functional-testing",
+      "skill_package_sha256": "1bef888ad2652e8e935e6fee44a89a34aa8b1fc2bbe3c0dd28d92b874c934c6c",
+      "original_manifest_sha256": "49c8c41f4caf9f26d7bcc743ab861ceeeb58fd82d17a3b39aaa5bb84801df51f",
+      "cases": [
+        {
+          "id": "basic-success-semantic",
+          "status": "ERROR",
+          "cause": "TIMEOUT"
+        }
+      ],
+      "original_report_sha256": "05faf2b396c6e12a56b9f6150d49c4d864173b5765aaf2bd042239fea3cc2cd3"
+    },
+    {
+      "run_id": "skill-up-discover-testing-54bbd0eed41e46428350fde2f2686cfa",
+      "source": "20261219T130828Z-64974-29646",
+      "status": "RUNNING",
+      "engine": "claude_code",
+      "skill_id": "discover-testing",
+      "skill_package_sha256": "0a9bc9f06e3c3f767903689f51ae7a8fb9db9ed102206e4355de86ebf9f16943",
+      "original_manifest_sha256": "aee746469ae02da4cbd7e50005e70c6049bd5b62ef0d8fed49050592db124ff7",
+      "cases": [],
+      "archive_status": "INTERRUPTED_NO_REPORT",
+      "note": "Process was explicitly interrupted; original runner manifest left unchanged. Not an active run and never counted as PASS."
+    },
+    {
+      "run_id": "skill-up-functional-testing-6d5d4604e0294bc893b302aca915e83b",
+      "source": "20261219T130740Z-64522-31869",
+      "status": "ERROR",
+      "engine": "claude_code",
+      "skill_id": "functional-testing",
+      "skill_package_sha256": "1d529f763581d8357337f8912084f82eced995c9878b50ef5a24cfbf8dea6ffb",
+      "original_manifest_sha256": "2152892fe056e9ce30d3c2dbad1c5d551171a9b8117f1b00f2a01f05b7172be2",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "ERROR",
+          "cause": "TIMEOUT"
+        },
+        {
+          "id": "basic-success-semantic",
+          "status": "ERROR",
+          "cause": "JUDGE_PROTOCOL"
+        }
+      ],
+      "original_report_sha256": "83763b05ea9d46fd47f5520620c8dbc8d5cb20028e8281dd8027eb91c38f824c"
+    },
+    {
+      "run_id": "skill-up-functional-testing-311eae77a82e42fa96fa35d2ca034f57",
+      "source": "20261219T131137Z-77232-31917",
+      "status": "ERROR",
+      "engine": "codex",
+      "skill_id": "functional-testing",
+      "skill_package_sha256": "1d529f763581d8357337f8912084f82eced995c9878b50ef5a24cfbf8dea6ffb",
+      "original_manifest_sha256": "6ed0c490a5e7cd40e1f0d80c75eb8de242a41368c75a8f9224de8072cfd356ef",
+      "cases": [
+        {
+          "id": "basic-success",
+          "status": "FAIL",
+          "cause": null
+        },
+        {
+          "id": "basic-success-semantic",
+          "status": "ERROR",
+          "cause": "JUDGE_MODEL_UNAVAILABLE"
+        }
+      ],
+      "original_report_sha256": "888553bda3c2bd11b5f2a567b6a34a246d37384924e0b9c1896444978ca52405"
+    }
+  ]
+}

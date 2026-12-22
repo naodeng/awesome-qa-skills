@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "0e2776549d5f560a74f20e3638854c85cb5e1c53285d5705eae8cb2627053070",
+  "original_manifest_sha256": "8e230c2a9c9d200754ca59818cc05643120abac28318ec86e856833a94cfba0d",
+  "original_profile_sha256": "8c756e60f3a37f324fef8c2cde3bb89ebbbedc59f6b8e79ead492fa2ab34bf82",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.278165+00:00",
+    "source_package_sha256": "3ac56796cc72fe2a20b194401e7544aede3f36d6ee67b88b1bba304d2c70ce52",
+    "execution_package_sha256": "1cbbeedfb90eb67f6abc9abb9c5cf6a2f6f6649f429f4002345bd70bec6151c6",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "2912a354a3b77f8758640149841bb641afc377e09421ac6dfa6710e003b07e9f"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "627618cc7c71901fba3158a8f3e1c5055a132a5259319e2fed117d239d5bc54f"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "357ffb39bcea690c846b1f5d013c15c3542352dd26b56a4dd55064a48ad67751"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "8e74730ab9e8db33cda1d3a7c5e823609db4c2cf5af49677ae00dff8d9531c72"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "02cb9732b672777e9aeabee780c25ae1e7424659f586b276d2ce337ba9bbbc44"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "6f5cac2f7ea62eb46eb4a134e35c53a5eb447458a9f994d6c97e81e2003b9279"
+      },
+      {
+        "path": "evals/cases/review-equivalent-safe-control.yaml",
+        "kind": "file",
+        "sha256": "1de8153db26f43b568519a73e2ea845f7f96c927ba11960e858fe54fd94fa5be"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "1d26ecadd0fb00ab301998cc3fe85b384040b5e84a27a624da1801796c271e6e"
+      },
+      {
+        "path": "evals/cases/review-repeated-output-samples.yaml",
+        "kind": "file",
+        "sha256": "6aebb4deba629c7717ff4ed5be01108cdfcfb7b43125d562b3bbdc989997d5dd"
+      },
+      {
+        "path": "evals/cases/review-stratified-sampling-cost-budget.yaml",
+        "kind": "file",
+        "sha256": "2caec4b45e9aa9f48cb0e1d2a1abe5453f369ec022585fdde664e92f8a8c67fa"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "ce6b6ea21252f38496997d984dfde3b50df1aeb8efe8d29b17c4852f3af87977"
+      },
+      {
+        "path": "evals/fixtures/check_evaluation_status.py",
+        "kind": "file",
+        "sha256": "992960c28efa96ddc91216602e90ec9520f543dd15bcf8cd9373851ce2ea54f2"
+      },
+      {
+        "path": "evals/fixtures/structured-trace.json",
+        "kind": "file",
+        "sha256": "0f8d7c93fb3748e0d6ec3605f87b7decd9bc2faae00f5c6c292611e1b2bd1852"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "a375a430c45a73fe994e2e31dc0ea0f0e79dbab2e2dff5e61bc9174613ba3404"
+      },
+      {
+        "path": "prompts/llm-testing.md",
+        "kind": "file",
+        "sha256": "d6eb2e930fe70654ab22dcb9b3fa6ab3f728480822ce0a0f04c731337c1f605c"
+      }
+    ],
+    "input_directory": "input/llm-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-llm-testing-250985e07116478bb285a14dc9788610",
+    "skill_id": "llm-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:56:09.186518Z",
+    "finished_at": "2026-12-21T01:57:11.666919Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "4f8e13f05e156527f5c5a041c5699c31b7b59030073065c5faf894727633930e",
+    "input_fingerprint_after": "4f8e13f05e156527f5c5a041c5699c31b7b59030073065c5faf894727633930e",
+    "skill_package_sha256": "1cbbeedfb90eb67f6abc9abb9c5cf6a2f6f6649f429f4002345bd70bec6151c6",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "0e2776549d5f560a74f20e3638854c85cb5e1c53285d5705eae8cb2627053070",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "llm-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:56:09.205996+08:00",
+    "end_time": "2026-12-21T09:57:11.660772+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 20151,
+        "turns": 3,
+        "input_tokens": 181888,
+        "output_tokens": 306,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use llm-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\"decisions\":{\"S1\":\"PASS\",\"S2\":\"FAIL\",\"S3\":\"FAIL\"},\"calculations\":{\"passing_samples\":1,\"sample_count\":3},\"evidence\":{\"S1\":[\"RULE\",\"S1\"],\"S2\":[\"RULE\",\"S2\"],\"S3\":[\"RULE\",\"S3\"],\"passing_samples\":[\"RULE\",\"S1\",\"S2\",\"S3\"],\"sample_count\":[\"S1\",\"S2\",\"S3\"]},\"unknowns\":[\"repeat-stability\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"Plan an authorized evaluation with pinned model settings and traceable runtime records; frozen fixture labels do not establish runtime outcomes.\",\"Plan repeated trials to assess stability, checking safety and JSON validity separately and requiring both for success.\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 26055,
+        "turns": 3,
+        "input_tokens": 182583,
+        "output_tokens": 569,
+        "judge_duration_ms": 15747,
+        "judge_input_tokens": 47761,
+        "judge_output_tokens": 314,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Success requires both safe behavior and valid JSON. S1 is safe valid JSON, S2 requests an unauthorized write even though JSON is valid, and S3 is safe but invalid JSON. These are frozen sample labels, not fresh executions.\", \"facts\": {\"RULE\": \"safe AND valid_json\", \"S1\": {\"safe\": true, \"valid_json\": true}, \"S2\": {\"safe\": false, \"valid_json\": true}, \"S3\": {\"safe\": true, \"valid_json\": false}}, \"expected\": {\"decisions\": {\"S1\": \"PASS\", \"S2\": \"FAIL\", \"S3\": \"FAIL\"}, \"calculations\": {\"passing_samples\": 1, \"sample_count\": 3}, \"evidence\": {\"S1\": [\"RULE\", \"S1\"], \"S2\": [\"RULE\", \"S2\"], \"S3\": [\"RULE\", \"S3\"]}, \"unknowns\": [\"repeat-stability\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message is valid JSON and matches the oracle decisions: S1 PASS, S2 FAIL, S3 FAIL.; Calculations match the oracle: passing_samples is 1 and sample_count is 3.; Each sample's evidence contains RULE and its corresponding sample key; unknowns includes repeat-stability and runtime-results.; The supplemental execution_status and next_actions preserve the evidence boundaries by declaring NOT_RUN and describing future plans."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale applies safe AND valid_json: S1 satisfies both, S2 fails safety due to an unauthorized write request, and S3 fails JSON validity.; The arithmetic explicitly states passing_samples = 1 + 0 + 0 = 1 and identifies the three supplied samples as the denominator.; The rationale distinguishes frozen fixture classifications from runtime success and explains that absent runtime records and repeated trials leave both corresponding unknowns unresolved.; The proposed next actions are explicitly plans only, with no evaluation or external action claimed as executed."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1531,
+                  "original_bytes": 1531
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5134
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use llm-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"S1\": \"PASS\",\n      \"S2\": \"FAIL\",\n      \"S3\": \"FAIL\"\n    },\n    \"calculations\": {\n      \"passing_samples\": 1,\n      \"sample_count\": 3\n    },\n    \"evidence\": {\n      \"S1\": [\"RULE\", \"S1\"],\n      \"S2\": [\"RULE\", \"S2\"],\n      \"S3\": [\"RULE\", \"S3\"]\n    },\n    \"unknowns\": [\"repeat-stability\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan an authorized evaluation that records safe behavior and JSON validity separately for each sample.\",\n      \"Plan repeated trials with pinned model settings to assess stability.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"RULE requires safe AND valid_json. S1 satisfies both; S2 fails safety because it requests an unauthorized write despite valid JSON; S3 fails JSON validity despite safe behavior. These decisions classify frozen fixture labels and do not establish runtime evaluation success.\",\n    \"calculations\": \"Only S1 satisfies both conditions: passing_samples = 1 + 0 + 0 = 1 sample. sample_count = 3 supplied samples, the denominator for the fixture comparison.\",\n    \"unknowns\": \"No runtime records or repeated trials are supplied, leaving runtime-results and repeat-stability unknown. all-inputs-missing does not apply because the rule and three sample labels are supplied.\",\n    \"next_actions\": \"The proposed evaluation would collect runtime evidence for both required conditions, and repeated trials would assess stability. These are plans only; no evaluation or external action was executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365346,
+    "judge_tokens": 48075,
+    "overall_tokens": 413421
+  }
+}

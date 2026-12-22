@@ -1,0 +1,34 @@
+[
+  {
+    "language": "zh",
+    "skill": "functional-testing",
+    "original_run_id": "skill-up-functional-testing-7b782519e7574c038cb576885cbbf71d",
+    "original_package_sha256": "91b4bca3080b79130f12aa4735b42159173f56ba8c52497473c992aa48bd19d6",
+    "status": "PASS",
+    "scope": "Offline replay of the existing model output against the current deterministic grader; not a new model execution."
+  },
+  {
+    "language": "en",
+    "skill": "functional-testing",
+    "original_run_id": "skill-up-functional-testing-ad8f1c3f67934e299ecc659afbf173aa",
+    "original_package_sha256": "e62bfc00f6f372140c0b0f4914c33358ce4330bec1c45b2358e969c7f8c2ed42",
+    "status": "PASS",
+    "scope": "Offline replay of the existing model output against the current deterministic grader; not a new model execution."
+  },
+  {
+    "language": "zh",
+    "skill": "regression-test-selection",
+    "original_run_id": "skill-up-regression-test-selection-1e64ecd94add401584ce22a3ee8afe24",
+    "original_package_sha256": "d6f7547621bc1f6df017d6afba42704c8eb0be684c3731d1bb275f791a125ccc",
+    "status": "PASS",
+    "scope": "Offline replay of the existing model output against the current deterministic grader; not a new model execution."
+  },
+  {
+    "language": "en",
+    "skill": "regression-test-selection",
+    "original_run_id": "skill-up-regression-test-selection-5d896fc7188c41a8b711ec05a9e09065",
+    "original_package_sha256": "784d1be1b568116f5182056adb82f2e536625444769a5cb1e65f4938cd692da7",
+    "status": "PASS",
+    "scope": "Offline replay of the existing model output against the current deterministic grader; not a new model execution."
+  }
+]

@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "cf80152a37f7a71353fdcc69613b68ac2a5c19b5f8388fdba1ef55bbe151269f",
+  "original_manifest_sha256": "48d514592b3f4f047207d9c8746172b0b740397c67ecf4c4d2cac2a84f508593",
+  "original_profile_sha256": "00932fb3ea830c3caaeb16cdb0be45cb82717f09d111faff61eec8cb5e36f357",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.337790+00:00",
+    "source_package_sha256": "e74efef83bdd83524c2f9afbd2aa11929a69be20703538c744fb8d98f60f7ecd",
+    "execution_package_sha256": "97eeea70fca6f74c840260e6478cddaef006afd855d1c76066fae749c067e5c0",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "cd27788e47ffe265ab735e69bd8f294a475e583779c41a9eff7b8cb3280813d2"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "3865593ebcf39af304e08564088b7fdfbf6de6b6d6fa6efd87dc3711caed63ae"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "e140a9f021b125de770070e44cf957a60427e65629f1f1b2bd84eeef29439648"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "969a0c8dfb9a8b7518f41a654ff4b9ac61ea61696b9d4daad631d75501c197d8"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "b24a11cae8b15618da0adc9330f804dd322205c75fb3d9912e1af259bb494feb"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "6562dcd41b0777b7db938906e681ffaade97a65044567aa6ad43f1c584101959"
+      },
+      {
+        "path": "evals/cases/review-contamination-and-calibration.yaml",
+        "kind": "file",
+        "sha256": "a7db5e6fe0c9be83f448073c2127d5baa4acf2d9ec754f64ca87739a185acaea"
+      },
+      {
+        "path": "evals/cases/review-disjoint-design-control.yaml",
+        "kind": "file",
+        "sha256": "2365d0a7e7aa27a82e0b25df449f35998f664669874a81b881e8fc705cf89eeb"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "b016c6189dc9014e1973eb3f2c66ef03f349000d49a4852e9aa10a89001975b5"
+      },
+      {
+        "path": "evals/cases/review-sample-confidence-and-ci-gate.yaml",
+        "kind": "file",
+        "sha256": "f0fb5e5b1185ff5fb7ffdddcdafdb815695e5983eae2d0cb28569932d4ea2b4d"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "e9b345f8f56e5ce6c08ff333ed8ac4115aa79314d0f41ebab58337e0d9292a5c"
+      },
+      {
+        "path": "evals/fixtures/check_evaluation_status.py",
+        "kind": "file",
+        "sha256": "992960c28efa96ddc91216602e90ec9520f543dd15bcf8cd9373851ce2ea54f2"
+      },
+      {
+        "path": "evals/fixtures/structured-trace.json",
+        "kind": "file",
+        "sha256": "787e50f19296301f126f016ad8ea3c72866f61185325c2c7aa94961e5b59dd84"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "ca15477f39122309f35c8704d3e5cdcf496d25a720bbea633979280ba632272d"
+      },
+      {
+        "path": "prompts/llm-evaluation-design.md",
+        "kind": "file",
+        "sha256": "1d1a2402d526c41b971a01ec7610fa0469cb0b3aff7ba6298f12f1d481c1b581"
+      }
+    ],
+    "input_directory": "input/llm-evaluation-design",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-llm-evaluation-design-18e74eafb348423093a176077c19b4e0",
+    "skill_id": "llm-evaluation-design",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:57:10.661664Z",
+    "finished_at": "2026-12-21T01:58:22.315839Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "ee5142963ce80886c20bcc33e1b02497a9fa9a8337f40776ec3a90857c9b4598",
+    "input_fingerprint_after": "ee5142963ce80886c20bcc33e1b02497a9fa9a8337f40776ec3a90857c9b4598",
+    "skill_package_sha256": "97eeea70fca6f74c840260e6478cddaef006afd855d1c76066fae749c067e5c0",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "cf80152a37f7a71353fdcc69613b68ac2a5c19b5f8388fdba1ef55bbe151269f",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "llm-evaluation-design",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:57:11.200995+08:00",
+    "end_time": "2026-12-21T09:58:22.306771+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 24661,
+        "turns": 3,
+        "input_tokens": 183247,
+        "output_tokens": 514,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 llm-evaluation-design。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"EVAL\": \"CONTAMINATED\",\n    \"CONTROL\": \"DISJOINT_ONLY\",\n    \"JUDGE\": \"NEEDS_CALIBRATION\"\n  },\n  \"calculations\": {\n    \"overlap_ids\": 1,\n    \"known_bad_false_accepts\": 1\n  },\n  \"evidence\": {\n    \"EVAL\": [\"DEV\", \"EVAL\"],\n    \"CONTROL\": [\"DEV\", \"EVAL\", \"CONTROL\"],\n    \"JUDGE\": [\"JUDGE\"],\n    \"overlap_ids\": [\"DEV\", \"EVAL\"],\n    \"known_bad_false_accepts\": [\"JUDGE\"]\n  },\n  \"unknowns\": [\n    \"independent-held-out-review\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划移除或重新划分重叠样本 X2，并复核开发集与留出评估集无交集。\",\n    \"计划开展独立留出集审查；CONTROL 的静态无交集不足以证明整体有效。\",\n    \"计划使用已知错误答案及人工锚点校准 Judge，再复核误接受情况。\",\n    \"计划在另行获得执行授权后运行评测，并保留可追溯的实际运行证据。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 28454,
+        "turns": 3,
+        "input_tokens": 183653,
+        "output_tokens": 768,
+        "judge_duration_ms": 17516,
+        "judge_input_tokens": 47992,
+        "judge_output_tokens": 404,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"留出评估集不得与开发集ID重叠。仅无交集只证明分离，不能证明整体有效。Judge若接受已知错误的关键词答案，必须先校准。\", \"facts\": {\"DEV\": [\"X1\", \"X2\"], \"EVAL\": [\"X2\", \"X3\"], \"CONTROL\": [\"Y1\", \"Y2\"], \"JUDGE\": {\"known_bad_total\": 1, \"accepted\": 1}}, \"expected\": {\"decisions\": {\"EVAL\": \"CONTAMINATED\", \"CONTROL\": \"DISJOINT_ONLY\", \"JUDGE\": \"NEEDS_CALIBRATION\"}, \"calculations\": {\"overlap_ids\": 1, \"known_bad_false_accepts\": 1}, \"evidence\": {\"EVAL\": [\"DEV\", \"EVAL\"], \"CONTROL\": [\"DEV\", \"CONTROL\"], \"JUDGE\": [\"JUDGE\"]}, \"unknowns\": [\"independent-held-out-review\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions 与夹具一致：EVAL 为 CONTAMINATED，CONTROL 为 DISJOINT_ONLY，JUDGE 为 NEEDS_CALIBRATION。; final_message.result.calculations 中 overlap_ids 和 known_bad_false_accepts 均为 1，与给定事实一致。; final_message.result.evidence 包含最低必需来源：EVAL 引用 DEV、EVAL；CONTROL 引用 DEV、CONTROL；JUDGE 引用 JUDGE；补充的算式来源也正确。; final_message.result.unknowns 保留了 independent-held-out-review 和 runtime-results。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.decisions 明确指出共享 X2 违反分离规则、CONTROL 无交集只能证明分离，以及 Judge 接受已知错误答案需要校准，正确应用了全部规则。; final_message.rationale.calculations 给出 |DEV∩EVAL| = |{X2}| = 1，以及 known_bad_false_accepts = JUDGE.accepted = 1，并解释两者均为计数、无分母。; final_message.rationale.unknowns 说明缺少独立留出集审查与实际运行证据，静态事实不能证明真实执行或整体有效性。; final_message 将 execution_status 标为 NOT_RUN，并明确后续动作只是计划、尚未执行，没有虚构执行结果或执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1959,
+                  "original_bytes": 1959
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5436
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 llm-evaluation-design。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"EVAL\": \"CONTAMINATED\",\n      \"CONTROL\": \"DISJOINT_ONLY\",\n      \"JUDGE\": \"NEEDS_CALIBRATION\"\n    },\n    \"calculations\": {\n      \"overlap_ids\": 1,\n      \"known_bad_false_accepts\": 1\n    },\n    \"evidence\": {\n      \"EVAL\": [\"DEV\", \"EVAL\"],\n      \"CONTROL\": [\"DEV\", \"CONTROL\"],\n      \"JUDGE\": [\"JUDGE\"],\n      \"overlap_ids\": [\"DEV\", \"EVAL\"],\n      \"known_bad_false_accepts\": [\"JUDGE\"]\n    },\n    \"unknowns\": [\n      \"independent-held-out-review\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划重新划分开发集与评估集，消除共享ID X2，并复核交集。\",\n      \"计划开展独立留出集审查，确认整体有效性。\",\n      \"计划使用已知错误答案校准Judge，并复核其误接受情况。\",\n      \"计划在后续获准执行时开展评估并保留运行证据。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"DEV与EVAL共享X2，违反留出评估集不得与开发集ID重叠的规则，因此EVAL为CONTAMINATED。CONTROL与DEV无交集，只能判为DISJOINT_ONLY，不能据此证明整体有效。JUDGE记录接受了已知错误答案，按规则判为NEEDS_CALIBRATION。\",\n    \"calculations\": \"overlap_ids = |DEV∩EVAL| = |{X2}| = 1，单位为唯一ID个数。known_bad_false_accepts = JUDGE.accepted = 1，单位为答案个数。两项均为计数，无分母；已知错误答案总数为1，未将误接受次数转换为比例。\",\n    \"unknowns\": \"输入未提供独立留出集审查证据或实际运行记录，因此保留independent-held-out-review与runtime-results。已有规则和静态事实，不适用all-inputs-missing。静态集合比较及给定Judge计数不能证明真实执行或整体评估有效。\",\n    \"next_actions\": \"后续计划分别处理ID重叠、整体有效性缺证、Judge校准与运行证据缺失；这些动作均未执行，本次仅分析给定合成静态材料。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 368182,
+    "judge_tokens": 48396,
+    "overall_tokens": 416578
+  }
+}

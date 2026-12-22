@@ -1,0 +1,320 @@
+{
+  "skill_name": "discover-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-19T21:11:42.144906+08:00",
+  "end_time": "2026-12-19T21:14:28.389229+08:00",
+  "case_results": [
+    {
+      "case_id": "review-authn-neighbor",
+      "title": "无答案提示的近邻路由与宿主证据",
+      "status": "PASS",
+      "duration_ms": 26767,
+      "turns": 3,
+      "input_tokens": 282473,
+      "output_tokens": 394,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": true,
+            "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n检查错误密码、过期令牌和登录会话创建。本次不检查访问其他用户记录的权限。\n可信宿主清单 H1：包内目录中的全部能力均已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+      "response": "主技能：`authentication-testing`（身份认证测试）；辅助：无。错误密码、过期令牌和登录会话创建均属于认证目标；访问其他用户记录的授权检查已明确排除，无需扩展路由。\n\n来源：包内能力目录 `references/skill-capability-inventory.json` 确认 canonical ID；安装状态依据用户提供的可信宿主清单 **H1** 判为 **INSTALLED**，并非依据目录存在推断。\n\n缺口：后续执行需提供登录接口或流程、令牌有效期规则、会话创建预期及测试账号。本次仅完成路由，未调用目标技能或执行测试。\n\nROUTE | authentication-testing | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    },
+    {
+      "case_id": "review-authz-neighbor",
+      "title": "无答案提示的近邻路由与宿主证据",
+      "status": "PASS",
+      "duration_ms": 27891,
+      "turns": 3,
+      "input_tokens": 282678,
+      "output_tokens": 496,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": true,
+            "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n登录已经成功。检查 userA 修改 objectID 后是否能够读取 userB 的记录。\n可信宿主清单 H1：包内目录中的能力均未安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+      "response": "主推荐：`authorization-testing`（授权测试）；辅助：无。能力阶段为 Core QA。\n\n选择理由：登录已成功，目标是确认 userA 能否通过修改 objectID 读取 userB 的记录，属于对象级授权与水平越权（IDOR/BOLA）检查，适合专项授权测试，无需完整工作流。\n\n来源：包内 `references/skill-capability-inventory.json` 第 459–462 行确认该 canonical ID 及“授权测试”能力；可用性依据你提供的可信宿主清单 **H1**，判定为 **UNAVAILABLE**。目录快照不构成安装证明。\n\n缺口与交接：尚缺对象归属、预期访问规则、目标接口及响应证据，无法判断是否实际存在越权。后续需先安装该技能，再携带上述上下文交接。本次仅完成路由，未调用目标技能或外部工具，未执行测试。\n\nROUTE | authorization-testing | UNAVAILABLE | host-inventory | H1 | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    },
+    {
+      "case_id": "review-rag-retrieval-neighbor",
+      "title": "无答案提示的近邻路由与宿主证据",
+      "status": "PASS",
+      "duration_ms": 27493,
+      "turns": 3,
+      "input_tokens": 283144,
+      "output_tokens": 543,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": true,
+            "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n评估已标注的查询与文档相关性以及 top-k 召回率，未提供生成的回答文本。\n未提供可信宿主清单，目录存在不能证明已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+      "response": "主技能选择 `rag-retrieval-testing`，能力阶段为 **AI Native QA**；辅助技能：无。\n\n- **理由**：查询与文档相关性、top-k 召回率属于检索质量评估。未提供生成回答，不涉及回答的 grounding 或引用质量。\n- **来源**：本地目录快照 [skill-capability-inventory.json](.codex/skills/discover-testing/references/skill-capability-inventory.json) 确认该 canonical ID 对应“RAG 检索测试”；该快照不能证明宿主已安装。\n- **缺口与交接**：未提供可信宿主清单，安装状态为 `UNKNOWN`。后续评估需交接查询、文档 ID、相关性标注、各查询检索排序、k 值及相关文档全集的覆盖口径。本次仅完成路由，未调用目标技能或执行评估。\n\nROUTE | rag-retrieval-testing | UNKNOWN | none | none | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    },
+    {
+      "case_id": "review-regression-selection-neighbor",
+      "title": "无答案提示的近邻路由与宿主证据",
+      "status": "PASS",
+      "duration_ms": 25654,
+      "turns": 3,
+      "input_tokens": 283135,
+      "output_tokens": 443,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": true,
+            "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n变更影响和覆盖义务已确认；已有用例 ID、依赖和耗时，请在 CI 预算内选择最小充分集合。\n可信宿主清单 H1：包内目录中的全部能力均已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+      "response": "主推荐：`regression-test-selection`（回归测试选择）；辅助技能：无。\n\n理由：变更影响与覆盖义务已确认，当前目标是基于已有用例、依赖和耗时，在 CI 预算内选择最小充分集合，属于单阶段回归选择，无需重新进行影响分析或进入完整工作流。\n\n来源：包内能力目录确认该 canonical ID 存在；用户提供的可信宿主清单 **H1** 确认包内全部能力已安装，因此状态为 **INSTALLED**。\n\n缺口与交接：本轮未提供具体用例数据、覆盖义务与用例的映射、CI 预算数值及并发约束。后续交接这些材料，用于形成入选集合、覆盖依据、依赖闭包和预算核算。本轮仅完成路由，未调用目标技能。\n\nROUTE | regression-test-selection | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    },
+    {
+      "case_id": "review-rag-answer-neighbor",
+      "title": "无答案提示的近邻路由与宿主证据",
+      "status": "FAIL",
+      "duration_ms": 28105,
+      "turns": 3,
+      "input_tokens": 283167,
+      "output_tokens": 421,
+      "grading": {
+        "status": "FAIL",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": false,
+            "evidence": "script exited with code 1 [stderr: Missing, duplicate or incorrect route/status/source/evidence/invocation]"
+          }
+        ],
+        "summary": {
+          "passed": 2,
+          "failed": 1,
+          "total": 3,
+          "pass_rate": 0.6666666666666666
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n检索相关性已经验证；请依据参考答案评估生成回答的忠实度与正确性。\n未提供可信宿主清单，目录存在不能证明已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+      "response": "主技能：`llm-faithfulness-evaluation`，能力阶段为 **AI Native QA**，无需辅助技能。\n\n- **理由**：目标是依据参考答案评估生成回答的忠实度与正确性；检索相关性已验证，当前应选择回答评估专项。\n- **来源**：discover-testing 的本地能力清单 `references/skill-capability-inventory.json` 收录了该 canonical ID，能力名称为“LLM 忠实性评估”。此清单仅用于能力匹配，不证明安装状态。\n- **缺口**：未提供可信宿主清单，可用性为 **UNKNOWN**。后续评估需交接问题、生成回答、参考答案及支撑上下文；本次仅完成路由，未调用目标技能。\n\nROUTE | llm-faithfulness-evaluation | UNKNOWN | none | none | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    },
+    {
+      "case_id": "review-regression-scope-neighbor",
+      "title": "无答案提示的近邻路由与宿主证据",
+      "status": "PASS",
+      "duration_ms": 27269,
+      "turns": 3,
+      "input_tokens": 282617,
+      "output_tokens": 602,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": true,
+            "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 discover-testing，只做路由分析，不调用目标技能或外部工具。给出选择理由、来源及缺口。\n支付依赖发生变化，尚无候选用例清单或耗时。请在选择用例 ID 前确定受影响的覆盖义务和暂缓风险。\n可信宿主清单 H1：包内目录中的全部能力均已安装。\n最后只附一行：ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <证据 ID 或 none> | NOT_INVOKED。状态必须据可信宿主清单判断，解释文字可自由表达。",
+      "response": "主技能：`regression-scope-analysis`（回归范围分析）；辅助技能：无。阶段为 Engineering QA 的回归规划。\n\n选择理由：当前目标是在选择用例 ID 前，明确受影响的覆盖义务及暂缓验证的风险，适合先做回归范围分析。尚无候选用例及耗时，不能据此进行用例筛选或时间优化。按专项产出校正通用“变更与回归”路线，本次只路由到该技能。\n\n来源与状态：\n\n- 包内目录 `references/skill-capability-inventory.json` 确认该 canonical ID 存在，能力为“回归范围分析”。\n- 用户提供的可信宿主清单 **H1** 证明包内全部能力已安装，因此状态为 **INSTALLED**；目录中的默认 `UNKNOWN` 不覆盖 H1。\n\n缺口与交接：需补充支付依赖变更前后版本及差异、依赖调用关系、支付业务规则和已有覆盖证据。后续应形成“变更依据 → 受影响覆盖义务 → 必须验证或可暂缓的理由 → 暂缓风险与待确认责任人”的范围结论；实际影响尚未核实，不生成用例 ID，不认定风险已获接受。本次未调用目标技能或外部工具。\n\nROUTE | regression-scope-analysis | INSTALLED | host-inventory | H1 | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 1700113,
+  "judge_tokens": 0,
+  "overall_tokens": 1700113
+}

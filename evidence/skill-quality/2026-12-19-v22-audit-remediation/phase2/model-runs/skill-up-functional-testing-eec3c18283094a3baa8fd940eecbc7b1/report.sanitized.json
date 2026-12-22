@@ -1,0 +1,41 @@
+{
+  "skill_name": "functional-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-19T21:17:58.841162+08:00",
+  "end_time": "2026-12-19T21:18:10.195494+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success",
+      "title": "Recomputable business relations and evidence boundary",
+      "status": "ERROR",
+      "duration_ms": 11313,
+      "turns": 3,
+      "input_tokens": 46789,
+      "output_tokens": 115,
+      "error": "agent execution failed: codex run failed (exit 1): warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.\nReading additional input from stdin...\n2026-12-19T13:17:58.982577Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:17:58.982593Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:17:59.036471Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n2026-12-19T13:17:59.057825Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:17:59.058264Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:17:59.783664Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:17:59.783680Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:17:59.791257Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:00.693797Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n",
+      "grading": null,
+      "configuration": "with_skill",
+      "prompt": "Use functional-testing. Design scenarios only; no runtime evidence or permission to execute is supplied.\nRules: confirmed payment requires order.status=PAID and exactly one ledger credit; a callback timeout does not reveal whether payment committed; retry of a confirmed callback must not add a second credit; a PENDING unpaid order has zero credits and cannot ship. All four risks are P0 for this release.\nCover triggers PAY_CONFIRMED, CALLBACK_TIMEOUT, CALLBACK_RETRY (after confirmed payment), and SHIP_PENDING. Return only JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}.\nUse PAID/PENDING/UNKNOWN for expected_order, ALLOW/HOLD for shipment, null for an unknown credit count. Name order.status and ledger.credits as evidence to obtain, not observed results. Explain each expected outcome in your own words.",
+      "response": "<tools>\nAdded deferred tool namespaces:\n- mcp__stitch: Stitch MCP server provides tools to interact with Stitch, an AI-powered platform that generates UI designs and frontend code from text and images.\n</tools>",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 46904,
+  "judge_tokens": 0,
+  "overall_tokens": 46904
+}

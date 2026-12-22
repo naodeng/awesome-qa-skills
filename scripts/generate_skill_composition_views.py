@@ -111,6 +111,7 @@ def render_router_reference(manifest: dict[str, Any], language: str) -> str:
                 f"- {'适用阶段' if zh else 'Applicable phase'}: {phase}",
                 f"- {'主 Skill' if zh else 'Primary Skill'}: `{route['primary']}`",
                 f"- {'可选 Skill' if zh else 'Optional Skill'}: `{optional}`" if route.get("optional") else f"- {'可选 Skill' if zh else 'Optional Skill'}: {optional}",
+                *([f"- {_localized(route['specialty_hint'], language)}"] if route.get("specialty_hint") else []),
                 f"- {'交接' if zh else 'Handoff'}: {handoff}",
                 f"- {'不适用' if zh else 'Not for'}:",
             ]

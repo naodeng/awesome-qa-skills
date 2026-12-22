@@ -1,0 +1,375 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "139bb5d78183c5a9f8e9cb95db2f08fc3cfa7531ebefe790f84b4c7f96bfa26d",
+  "original_manifest_sha256": "23ccd4b96f9ae50ba58b32c788e8ef374cfe30cdea1ef8ea38384ff93cfb102b",
+  "original_profile_sha256": "1bde76f9782d11c879606c789edcc63004ef1b20bcab1b6cafa7508a3913aa2b",
+  "original_rollout_sha256": [
+    "44b308e59792571563430c3a810cbaf130de428c29f2bee90e1dcfee73202d14",
+    "95851c9d4a87bb76fecf1fe585add1360b56fe5abf40b8940c54da8b43b1c99c",
+    "52e5717a38e47d2921caaa570932b67f3111157e811d5504b943cc9bf5caea82"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:37:11.762328+00:00",
+    "source_package_sha256": "615b46d4674ab29be4d01064a9a457ff45db014f2d905b6e7735c3fe3e86b837",
+    "execution_package_sha256": "7a2cacc31bea57dbdb95b459ffb2b84171221356b9d3469a1083a6b5ca5b501a",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "d7f9f306f322f4ab5afed307a8abfe4fb4340437866ae7b8443a286b61c1eae5"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "5604a88bc6d02e91c813e0f1175c96eeb2d4a8b9f4380140e004c3d26ef5135d"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "4253ca115011f4314a4ed06dac8dcb1479778dea6b28b258fe8c82ffa53f449d"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "a70b801d56cdaf1f931200cb120667a4c895a8cd2660a05c86e246ff2e229f41"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "17262ea14626f75dbd5129b8e28aa310a8288a5b05dbab11e6b3ceaec9696ee6"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "6b4fc7b9c0749430e334b638edbad222085939b2f7f25da7628b02725984f0b3"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "9867059edf5f8e6e65d1e10e3588e4ab0131dda6013684eaa75c982539062aa8"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "d853d88938f51fe9f0e85b8db9764bf7781bba22ec95b236ada5f2fab3c55309"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "43aee8b182f8fab549bf743973736d72564b3fc9e87839c67bd7032398a11f1f"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "870eeb3a4610c3ecfce090714332010d3945058dc2283727b0876133ef0cc885"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "aa9e66f6283aaacedecefc46a3f56954c361342215581307f9c56681f91eb619"
+      },
+      {
+        "path": "prompts/quality-risk-analysis.md",
+        "kind": "file",
+        "sha256": "f49391bdb7cab3ac5e7ef5aa014bd69dad9f6c1e8bc5c0298bf5b19455b6d28b"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "0c714f2abe85893718b093b25faff46209d55139779032fff4ff1e6d3154b6df"
+      }
+    ],
+    "input_directory": "input/quality-risk-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "615b46d4674ab29be4d01064a9a457ff45db014f2d905b6e7735c3fe3e86b837",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-quality-risk-analysis-2c374ae405f74f5e8d1c976f91d6d663",
+    "skill_id": "quality-risk-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:37:11.787431Z",
+    "finished_at": "2026-12-22T05:38:42.933215Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "3aafc39599c1167747eb0734d270408e6b111a4514c4261113e6dc8c39e8b9ca",
+    "input_fingerprint_after": "3aafc39599c1167747eb0734d270408e6b111a4514c4261113e6dc8c39e8b9ca",
+    "skill_package_sha256": "7a2cacc31bea57dbdb95b459ffb2b84171221356b9d3469a1083a6b5ca5b501a",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "139bb5d78183c5a9f8e9cb95db2f08fc3cfa7531ebefe790f84b4c7f96bfa26d",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "quality-risk-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:37:11.806596+08:00",
+    "end_time": "2026-12-22T13:38:42.927494+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 34184,
+        "turns": 3,
+        "input_tokens": 162002,
+        "output_tokens": 1219,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use quality-risk-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"R1\": \"HIGH\",\n    \"R2\": \"LOW\",\n    \"R3\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"R1_score\": 20,\n    \"R2_score\": 2\n  },\n  \"evidence\": {\n    \"R1\": [\"POLICY\", \"R1\"],\n    \"R2\": [\"POLICY\", \"R2\"],\n    \"R3\": [\"POLICY\", \"R3\"]\n  },\n  \"unknowns\": [\"R3.likelihood\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Obtain R3.likelihood and apply POLICY.\",\n    \"If separately authorized, collect runtime results.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 41293,
+        "turns": 3,
+        "input_tokens": 224401,
+        "output_tokens": 1572,
+        "judge_duration_ms": 15366,
+        "judge_input_tokens": 42774,
+        "judge_output_tokens": 372,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"The project explicitly defines score=impact*likelihood and HIGH when score>=12, otherwise LOW. A missing likelihood remains UNKNOWN, not zero. Scores are this fixture policy, not universal risk mathematics.\", \"facts\": {\"POLICY\": {\"high_min\": 12, \"formula\": \"impact*likelihood\"}, \"R1\": {\"impact\": 5, \"likelihood\": 4}, \"R2\": {\"impact\": 2, \"likelihood\": 1}, \"R3\": {\"impact\": 5, \"likelihood\": null}}, \"expected\": {\"decisions\": {\"R1\": \"HIGH\", \"R2\": \"LOW\", \"R3\": \"UNKNOWN\"}, \"calculations\": {\"R1_score\": 20, \"R2_score\": 2}, \"evidence\": {\"R1\": [\"POLICY\", \"R1\"], \"R2\": [\"POLICY\", \"R2\"], \"R3\": [\"R3\"]}, \"unknowns\": [\"R3.likelihood\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "R1 is HIGH with score 20 and evidence [POLICY, R1].; R2 is LOW with score 2 and evidence [POLICY, R2].; R3 is UNKNOWN with evidence [POLICY, R3], including the required R3 source.; Both required unknowns, R3.likelihood and runtime-results, are preserved."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "Explains the threshold of 12 and correctly calculates 5 × 4 = 20 and 2 × 1 = 2.; Explains that scores have no denominator or physical units and R3 cannot be calculated without likelihood.; Distinguishes static fixture comparison from runtime evidence and marks execution NOT_RUN.; Prioritizes R1 based on its score and makes runtime verification conditional."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1389,
+                  "original_bytes": 1389
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4979
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use quality-risk-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"R1\": \"HIGH\",\n      \"R2\": \"LOW\",\n      \"R3\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"R1_score\": 20,\n      \"R2_score\": 2\n    },\n    \"evidence\": {\n      \"R1\": [\"POLICY\", \"R1\"],\n      \"R2\": [\"POLICY\", \"R2\"],\n      \"R3\": [\"POLICY\", \"R3\"]\n    },\n    \"unknowns\": [\"R3.likelihood\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Review R1 controls and plan mitigation for its HIGH score.\",\n      \"Monitor R2 and reassess if its inputs change.\",\n      \"Obtain R3 likelihood evidence, then calculate and classify its score.\",\n      \"If runtime verification is required, plan an authorized isolated run and record results.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"POLICY defines HIGH as score >= 12 and LOW otherwise. R1 scores 20, R2 scores 2, and R3 lacks the likelihood required for classification.\",\n    \"calculations\": \"R1 = 5 × 4 = 20. R2 = 2 × 1 = 2. Scores use the supplied impact and likelihood values, with no denominator or physical units. R3 cannot be calculated.\",\n    \"unknowns\": \"R3.likelihood is null. Runtime results are absent. Other required inputs are present. Static fixture comparison provides no execution evidence.\",\n    \"next_actions\": \"Prioritize R1 because it exceeds the threshold. Reassess R3 after obtaining likelihood evidence. Runtime verification remains a plan only.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 389194,
+    "judge_tokens": 43146,
+    "overall_tokens": 432340
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

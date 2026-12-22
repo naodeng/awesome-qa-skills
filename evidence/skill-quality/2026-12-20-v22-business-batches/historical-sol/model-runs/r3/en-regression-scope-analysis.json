@@ -1,0 +1,304 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "216606015826d3f9c1827b6bb7a68aaba8194248084613d77a38c1fea88ab56d",
+  "original_manifest_sha256": "51e07a2d3ae2a2313b7cac06f9606e27018d11302b698ebb9e427f210c5fff4e",
+  "original_profile_sha256": "60b0c389eb187ebe7737b9cc927c3669c57dd6b98c3f385233c2e85b18fdc201",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:36.949805+00:00",
+    "source_package_sha256": "bbe597ce2e7fb08e4b6012adbe56b11184773e56ce587f3dda58bc6836a97b82",
+    "execution_package_sha256": "d53fa1dfc4086a9a22f97ae090162c5eefb87619b1649052038dfc71f1032fc8",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "7b5edf64467740582c25bb99c6f7013627edd6f28d4b78bbb165368080be1e3c"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "cdaf4d48c9fc3d0ab0e10703e19944ee2ba652b055c5045d5b5c14486228bd65"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "42ce09dde5f863ac3777c2dfbad293f5c3d099c2ae08bb71b6e44f7671b2111d"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "190124fe3b72a925bb8e2b2db83181b44f7c76cce23fc7a435bd4807ab86a2e8"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "c8d935fad59f3bb074d6fc45c30953184471fc6c3a02647f66cf52cd1bd36359"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "d855fcc46228af1b63d9d394794fc3aecaee95dc8b427b14324299ea7795dae0"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "cc46bfd3ce40afdf08b30323c1643fb78cc76dfb9f687d04173322c6a8ee5631"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d4ad12597edc082c2d4d73f0e747c01f4f85002b915c02289a10d9d69f3426c2"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "d2c0784d2075ade03543036fb1cede71096d73874676aa60dd57490db3d16db2"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "f6080f71a3d5af48d5e2362196456ac73d0b69c3d84c74fee5a750fab7afeecf"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "1d1aaa0ef4360ed6454ebcb8e06c21b1f0a311538d89cffd1f99d1fbc5394f78"
+      },
+      {
+        "path": "prompts/regression-scope-analysis.md",
+        "kind": "file",
+        "sha256": "f0f885c65aa8363e4f4a43b9d250dfecfc7753397d73848d21c48c72b9f8e758"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "0a879b8e694986f66a016d4ff55a815b1754622131486c6c0a258c9877435507"
+      }
+    ],
+    "input_directory": "input/regression-scope-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-regression-scope-analysis-373a8c99a3604e9285fc8bb7d9990a3b",
+    "skill_id": "regression-scope-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:23:46.451045Z",
+    "finished_at": "2026-12-21T08:24:55.752787Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "868ea0105a3217dd7480434201838b9a82c23e09b796e97fa0001828c660965b",
+    "input_fingerprint_after": "868ea0105a3217dd7480434201838b9a82c23e09b796e97fa0001828c660965b",
+    "skill_package_sha256": "d53fa1dfc4086a9a22f97ae090162c5eefb87619b1649052038dfc71f1032fc8",
+    "skill_file_count": 15,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "216606015826d3f9c1827b6bb7a68aaba8194248084613d77a38c1fea88ab56d",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 15
+  },
+  "report": {
+    "skill_name": "regression-scope-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:23:46.470698+08:00",
+    "end_time": "2026-12-21T16:24:55.745575+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 25587,
+        "turns": 3,
+        "input_tokens": 181930,
+        "output_tokens": 448,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use regression-scope-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"LOGIN\": \"IN_SCOPE\",\n    \"PAYMENT\": \"IN_SCOPE\",\n    \"LEDGER\": \"IN_SCOPE\",\n    \"SEARCH\": \"OUT_OF_DECLARED_SCOPE\"\n  },\n  \"calculations\": {\n    \"scope_obligations\": 3\n  },\n  \"evidence\": {\n    \"LOGIN\": [\"CHANGE\", \"MAP\"],\n    \"PAYMENT\": [\"CHANGE\", \"MAP\"],\n    \"LEDGER\": [\"CHANGE\", \"MAP\"],\n    \"SEARCH\": [\"MAP\"],\n    \"scope_obligations\": [\"CHANGE\", \"MAP\"],\n    \"candidate-tests-and-durations\": [\"TESTS\"]\n  },\n  \"unknowns\": [\n    \"candidate-tests-and-durations\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Obtain candidate-test inventory and durations, then map candidates to login, payment and ledger consistency obligations.\",\n    \"Plan execution and collect runtime evidence; static fixture analysis does not establish passes.\",\n    \"Reassess SEARCH if evidence contradicts the declared isolation; stop scope finalization if any required obligation lacks mapped coverage.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 27768,
+        "turns": 3,
+        "input_tokens": 182414,
+        "output_tokens": 631,
+        "judge_duration_ms": 15703,
+        "judge_input_tokens": 47848,
+        "judge_output_tokens": 285,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Changed login SDK and payment configuration require login, payment and ledger consistency obligations. Search UI is unchanged and isolated by the declared map. There is no candidate-test inventory or duration data, so identify scope rather than invent selected test IDs.\", \"facts\": {\"CHANGE\": [\"login-sdk\", \"payment-config\"], \"MAP\": {\"login-sdk\": [\"login\"], \"payment-config\": [\"payment\", \"ledger\"], \"search-ui\": \"unchanged and isolated\"}, \"TESTS\": null}, \"expected\": {\"decisions\": {\"LOGIN\": \"IN_SCOPE\", \"PAYMENT\": \"IN_SCOPE\", \"LEDGER\": \"IN_SCOPE\", \"SEARCH\": \"OUT_OF_DECLARED_SCOPE\"}, \"calculations\": {\"scope_obligations\": 3}, \"evidence\": {\"LOGIN\": [\"CHANGE\", \"MAP\"], \"PAYMENT\": [\"CHANGE\", \"MAP\"], \"LEDGER\": [\"CHANGE\", \"MAP\"], \"SEARCH\": [\"MAP\"]}, \"unknowns\": [\"candidate-tests-and-durations\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message marks LOGIN, PAYMENT and LEDGER IN_SCOPE and SEARCH OUT_OF_DECLARED_SCOPE, matching the oracle.; final_message cites CHANGE and MAP for each included obligation and MAP for SEARCH; the additional scope_obligations evidence cites relevant sources.; scope_obligations is 3, and unknowns include candidate-tests-and-durations and runtime-results. No selected test IDs or durations are invented."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale connects the login-sdk and payment-config changes through MAP to the three required obligations and explains search exclusion using its declared isolation.; The calculation explicitly adds 1 login + 1 payment + 1 ledger consistency = 3 distinct obligations and explains that this count has no denominator.; The rationale identifies TESTS as null and distinguishes static scope analysis from execution evidence; execution_status is NOT_RUN and follow-up actions are explicitly unexecuted."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1975,
+                  "original_bytes": 1975
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5733
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use regression-scope-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"LOGIN\": \"IN_SCOPE\",\n      \"PAYMENT\": \"IN_SCOPE\",\n      \"LEDGER\": \"IN_SCOPE\",\n      \"SEARCH\": \"OUT_OF_DECLARED_SCOPE\"\n    },\n    \"calculations\": {\n      \"scope_obligations\": 3\n    },\n    \"evidence\": {\n      \"LOGIN\": [\"CHANGE\", \"MAP\"],\n      \"PAYMENT\": [\"CHANGE\", \"MAP\"],\n      \"LEDGER\": [\"CHANGE\", \"MAP\"],\n      \"SEARCH\": [\"MAP\"],\n      \"scope_obligations\": [\"CHANGE\", \"MAP\"]\n    },\n    \"unknowns\": [\n      \"candidate-tests-and-durations\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Obtain candidate tests and durations, then map candidates to login, payment and ledger consistency obligations.\",\n      \"Plan execution of the mapped candidates and collection of runtime results; keep scope selection separate from execution and satisfaction.\",\n      \"Reassess the search exclusion if new dependency evidence contradicts the declared isolation.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"CHANGE identifies login-sdk and payment-config changes. MAP links these to login, payment and ledger, so the supplied rule requires all three obligations in scope. MAP declares search-ui unchanged and isolated, supporting exclusion within the declared boundary.\",\n    \"calculations\": \"scope_obligations = 1 login + 1 payment + 1 ledger consistency = 3 distinct obligations. This is a count with no denominator, not a test count, duration or pass rate.\",\n    \"unknowns\": \"TESTS is null, leaving candidate identities and durations unknown. No runtime results are supplied, and static fixture analysis provides no execution evidence. all-inputs-missing does not apply because CHANGE, MAP and rules are present.\",\n    \"next_actions\": \"The planned follow-up obtains the missing inventory and durations before selecting tests, then gathers runtime evidence through future execution. Search scope would be reconsidered if its isolation is contradicted. No follow-up action has been executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365423,
+    "judge_tokens": 48133,
+    "overall_tokens": 413556
+  }
+}

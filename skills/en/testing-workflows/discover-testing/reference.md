@@ -38,6 +38,7 @@
 - Applicable phase: Change analysis / regression planning
 - Primary Skill: `change-impact-analysis`
 - Optional Skill: `regression-test-selection`
+- When impact mapping is complete and only regression boundaries, depth, exclusions and expansion triggers are requested, prefer `regression-scope-analysis`. Selecting test IDs requires a test inventory.
 - Handoff: Hand off affected components, risk priorities, regression candidates, and evidence gaps
 - Not for:
   - Does not claim that regression tests have been executed

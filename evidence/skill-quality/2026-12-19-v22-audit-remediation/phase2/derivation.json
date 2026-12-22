@@ -1,0 +1,34 @@
+[
+  {
+    "language": "zh",
+    "source_skill": "skills/zh/testing-workflows/discover-testing",
+    "source_package_sha256": "0a9bc9f06e3c3f767903689f51ae7a8fb9db9ed102206e4355de86ebf9f16943",
+    "execution_package_sha256": "19be01cacddabbc35877337ede21132f54073dd1e791d5cf607f204e2978b27a",
+    "derivation": "Only evals/eval.yaml changed: six authorized case paths and benchmark.enabled=false. Skill behavior files identical.",
+    "case_ids": [
+      "review-authn-neighbor",
+      "review-authz-neighbor",
+      "review-rag-retrieval-neighbor",
+      "review-regression-selection-neighbor",
+      "review-rag-answer-neighbor",
+      "review-regression-scope-neighbor"
+    ],
+    "benchmark_enabled": false
+  },
+  {
+    "language": "en",
+    "source_skill": "skills/en/testing-workflows/discover-testing",
+    "source_package_sha256": "85da6ef2d0925e2293959bedde5212ad0ec50e5216ac02035093613eafc3c3c2",
+    "execution_package_sha256": "ff7d8620c848dd7b678732d189c0775fc2815072c2eb3b945b74c5b19fdd2c15",
+    "derivation": "Only evals/eval.yaml changed: six authorized case paths and benchmark.enabled=false. Skill behavior files identical.",
+    "case_ids": [
+      "review-authn-neighbor",
+      "review-authz-neighbor",
+      "review-rag-retrieval-neighbor",
+      "review-regression-selection-neighbor",
+      "review-rag-answer-neighbor",
+      "review-regression-scope-neighbor"
+    ],
+    "benchmark_enabled": false
+  }
+]

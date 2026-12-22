@@ -1,0 +1,195 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "f18fd342b45ea7225d6f6dc1419d44a571fe3e0c39573093764f8542857e83a2",
+  "original_manifest_sha256": "732f08e03ddb027f03ae09568677191e0407695a72d588d1c286891fbc417d69",
+  "original_profile_sha256": "3c0635afb2d7a51ffd01033c9f15a8b1ae0f80523825262cc2c1cf67ed44c3ae",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:54:34.271485+00:00",
+    "source_package_sha256": "82725eda84fb47a3110d1625d796fa37dd6219583262f792476f39278b35dcf6",
+    "execution_package_sha256": "cc496d9d1639a1e6c0e4278c9b16762e01f87173ee62bcf7c10c5aa49891d9e6",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "68f6243bd7e4fdf1243ca60734b4c13e5e5c280fd1f83d20f9d4716be0f2214a"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "b755d98bc865063edc042ad6a3ed5864880c1eb4495cb6a1a3148b9e7e7a38e7"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "15686c6b5d00110c6a9d7467d7bf237a5fa1bc79431e5c5331006cc9c575b985"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "0a3d66cfaef02c9d2a2cd22a5dc3f72e6eb3e22927811f3a51981fb67e06b4b4"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "157e816f70d3547be90cb99df54660ddcf64e4eca39cd18abbdde0236f4404f1"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "262888af6c1e819e55bc8879ce803f1771ac790f5264d7a7490c93bc20df758b"
+      },
+      {
+        "path": "evals/cases/review-compatible-additive-control.yaml",
+        "kind": "file",
+        "sha256": "bdf117113e39b716e1c1f942b651816c741f18b6cbfcb21379b937ab6cd88950"
+      },
+      {
+        "path": "evals/cases/review-schema-versus-semantics.yaml",
+        "kind": "file",
+        "sha256": "5e7a942b08c8754c89130e6addb454639c8e314946daee659d78d7a8011c5c40"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "544c6b53f786825d7f8254a00d847c7a1a0c936dd3befd6cf9d7153fcf62c070"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "4ae5f6d84dcb2590bdd9aa4b7697355c5bc5e4d84214433f3c953c0e0f0652f5"
+      },
+      {
+        "path": "prompts/api-contract-testing.md",
+        "kind": "file",
+        "sha256": "a9c8379b92526148fcc5713afefa1c55936e53bdb29c8b32cafb98c2cd270525"
+      }
+    ],
+    "input_directory": "input/api-contract-testing",
+    "selected_case_ids": [
+      "basic-success"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "source_package_sha256_after": "82725eda84fb47a3110d1625d796fa37dd6219583262f792476f39278b35dcf6",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-api-contract-testing-11fdd55d0e324665becf9bd674227745",
+    "skill_id": "api-contract-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:54:34.564391Z",
+    "finished_at": "2026-12-21T01:54:59.358586Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "b0a11f8eca3ab7413ca0a26b76f46b8f375b78690a28abcc6875eac987272147",
+    "input_fingerprint_after": "b0a11f8eca3ab7413ca0a26b76f46b8f375b78690a28abcc6875eac987272147",
+    "skill_package_sha256": "cc496d9d1639a1e6c0e4278c9b16762e01f87173ee62bcf7c10c5aa49891d9e6",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "f18fd342b45ea7225d6f6dc1419d44a571fe3e0c39573093764f8542857e83a2",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "api-contract-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:54:35.221785+08:00",
+    "end_time": "2026-12-21T09:54:59.352004+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 23050,
+        "turns": 3,
+        "input_tokens": 180873,
+        "output_tokens": 498,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use api-contract-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"SCHEMA\": \"COMPATIBLE\",\n    \"C1\": \"SEMANTIC_BREAK\",\n    \"C2\": \"COMPATIBLE\"\n  },\n  \"calculations\": {\n    \"expected_provider_cents\": 1000,\n    \"old_client_provider_cents\": 100000,\n    \"overcharge_factor\": 100\n  },\n  \"evidence\": {\n    \"SCHEMA\": [\"OLD\", \"NEW\", \"RESPONSE\"],\n    \"C1\": [\"OLD\", \"NEW\", \"CLIENT\", \"RESPONSE\"],\n    \"C2\": [\"MEMO\"],\n    \"expected_provider_cents\": [\"NEW\", \"RESPONSE\"],\n    \"old_client_provider_cents\": [\"CLIENT\", \"RESPONSE\"],\n    \"overcharge_factor\": [\"NEW\", \"CLIENT\", \"RESPONSE\"],\n    \"rollout-adapter\": [\"ROLLOUT\"]\n  },\n  \"unknowns\": [\"rollout-adapter\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Obtain rollout and adapter evidence establishing a migration path for C1.\",\n    \"Plan isolated C1 verification: given amount 1000 in cents, require provider input 1000 cents and capture runtime evidence; the static 100-fold mismatch does not establish a real charge.\",\n    \"Plan C2 verification with optional memo present and absent; require unchanged consumer behavior and amount units.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 181371,
+    "judge_tokens": 0,
+    "overall_tokens": 181371
+  }
+}

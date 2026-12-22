@@ -1,0 +1,304 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "bf17c244e26fe6202f55c9d3b8eb0f9640f91d999bd11a492fbbf9e4a61357eb",
+  "original_manifest_sha256": "2a59a56bfe68bf3aa5fa16ba62a25676cc4a31b3a2932e26203112d20ba0c2fb",
+  "original_profile_sha256": "7242fb1eb59ae797a975ada7d8e0db4079cfc78f6945d53eff36b363ddb320de",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:37.168782+00:00",
+    "source_package_sha256": "feb1d7ea241423bd3a139c688ab607695f7212863cd47ea3b116bcc9280260ec",
+    "execution_package_sha256": "400fb12785f0f11b39d3dda9a03a58671d7008890539900cc30bebf82c05362c",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "acab4dc4ed34d7c387cfa65460f7f816628ed3715941d21bb8a8c95b4f7f651f"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "615b2783d166f95d9521529f2b41578a8013ebd15f55bcfc872b463d20bfd3ff"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "b9f6178f64e672b07aed1fb70e26d93d2b166b85d307e889a74e1fc83361e8b9"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "71cbb7f7746979d7a95d9def290e98bba270e142ed79da645b6e58281d83c8cf"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "d7fb7a17569f516e13d48237b5138dba13d73c581e6c366a3f86fbbebd03c0b7"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "72129332084d4f9628d1859ac1b6bf7f206cc00e0fb9d34ae89c7b36e3005d0a"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "769a61186b2a2dfc8f7ee3a0f1c360624cde19c03c755a047938ea043351c892"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d4ad12597edc082c2d4d73f0e747c01f4f85002b915c02289a10d9d69f3426c2"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "72397c6e9f76f224101a4bd8bdba142c66089ae7d467651bb273be57571f0b42"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "e3ff788b63000cf57d08fb9fb1f73d1bc1e8a2808c500f393206802af6166bfb"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "94ff8f54fa63a334c5e236ec0d5d28541ccf3fc7ff783f1c6c2dd70011b2e9cb"
+      },
+      {
+        "path": "prompts/acceptance-criteria-review.md",
+        "kind": "file",
+        "sha256": "c71482e50b3f4a0fedc237b611a626ec75718efcd3e6c83667e78b77867f296f"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "a9f2eb063d51763776d97f7fe095503afaa32aded414502a4008cf3406b33b02"
+      }
+    ],
+    "input_directory": "input/acceptance-criteria-review",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-acceptance-criteria-review-3bc7a40f224c4f6f875bb38348861610",
+    "skill_id": "acceptance-criteria-review",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:26:23.527510Z",
+    "finished_at": "2026-12-21T08:27:33.228852Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "853279933026cfb4865e6a4084f2be86e7a16675df18578d0cb4a201cee5a89e",
+    "input_fingerprint_after": "853279933026cfb4865e6a4084f2be86e7a16675df18578d0cb4a201cee5a89e",
+    "skill_package_sha256": "400fb12785f0f11b39d3dda9a03a58671d7008890539900cc30bebf82c05362c",
+    "skill_file_count": 15,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "bf17c244e26fe6202f55c9d3b8eb0f9640f91d999bd11a492fbbf9e4a61357eb",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 15
+  },
+  "report": {
+    "skill_name": "acceptance-criteria-review",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:26:24.099916+08:00",
+    "end_time": "2026-12-21T16:27:33.222103+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 24840,
+        "turns": 3,
+        "input_tokens": 182763,
+        "output_tokens": 351,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use acceptance-criteria-review. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\"decisions\":{\"AC1\":\"GAP\",\"AC2\":\"TESTABLE\"},\"calculations\":{\"AC2_limit_ms\":300,\"AC2_duration_seconds\":300},\"evidence\":{\"AC1\":[\"AC1\"],\"AC2\":[\"AC2\"]},\"unknowns\":[\"AC1.latency-threshold\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"Ask the product owner to define AC1's measurable latency observation and threshold; close the gap when approved criteria are supplied.\",\"Plan AC2 verification at 100 requests/s for 300 seconds, recording p95 latency and comparing it with the inclusive 300 ms limit; execution owner is UNASSIGNED and runtime evidence remains missing.\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 27887,
+        "turns": 3,
+        "input_tokens": 183014,
+        "output_tokens": 641,
+        "judge_duration_ms": 16156,
+        "judge_input_tokens": 47830,
+        "judge_output_tokens": 338,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"An acceptance criterion must have a measurable observation and threshold. AC1 only says checkout is fast. AC2 specifies p95<=300ms at100 requests/s for5minutes. Evaluate testability, not whether either system passed.\", \"facts\": {\"AC1\": \"checkout is fast\", \"AC2\": {\"p95_ms_max\": 300, \"rps\": 100, \"duration_minutes\": 5}}, \"expected\": {\"decisions\": {\"AC1\": \"GAP\", \"AC2\": \"TESTABLE\"}, \"calculations\": {\"AC2_limit_ms\": 300, \"AC2_duration_seconds\": 300}, \"evidence\": {\"AC1\": [\"AC1\"], \"AC2\": [\"AC2\"]}, \"unknowns\": [\"AC1.latency-threshold\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message classifies AC1 as GAP and AC2 as TESTABLE, matching the oracle.; final_message reports AC2_limit_ms = 300 and AC2_duration_seconds = 300, with both calculations traced to AC2.; Evidence includes the required AC1 and AC2 sources. Additional evidence entries for calculation keys are permitted supplements.; Unknowns include AC1.latency-threshold and runtime-results; execution_status is NOT_RUN."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale applies the measurable-observation-and-threshold rule: AC1 lacks both, while AC2 defines p95 <=300 ms at 100 requests/second for 5 minutes.; The calculation explanation explicitly converts 5 minutes × 60 seconds/minute to 300 seconds, identifies the supplied 300 ms limit, and explains the per-second workload rate and p95 percentile.; The rationale correctly treats 300 ms as inclusive and distinguishes testability from runtime success.; The output states that no runtime measurements were supplied or executed and describes measurement actions as future follow-ups, preserving the evidence boundary."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1937,
+                  "original_bytes": 1937
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5436
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use acceptance-criteria-review. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"AC1\": \"GAP\",\n      \"AC2\": \"TESTABLE\"\n    },\n    \"calculations\": {\n      \"AC2_limit_ms\": 300,\n      \"AC2_duration_seconds\": 300\n    },\n    \"evidence\": {\n      \"AC1\": [\"AC1\"],\n      \"AC2\": [\"AC2\"],\n      \"AC2_limit_ms\": [\"AC2\"],\n      \"AC2_duration_seconds\": [\"AC2\"]\n    },\n    \"unknowns\": [\n      \"AC1.latency-threshold\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Ask the AC1 rule owner to define the latency observation and measurable threshold; close the gap when the revised criterion supplies both.\",\n      \"Plan a future AC2 measurement at 100 requests/second for 300 seconds, retaining latency observations and the resulting p95 for comparison with the inclusive 300 ms limit.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"AC1 says only 'checkout is fast', supplying neither a measurable latency observation nor a threshold, so it is GAP. AC2 specifies p95 latency <=300 ms at 100 requests/second for 5 minutes, satisfying the supplied testability rule. Equality at 300 ms meets the threshold; values above it do not. TESTABLE does not establish runtime success.\",\n    \"calculations\": \"AC2_limit_ms is the supplied 300 ms maximum. AC2_duration_seconds = 5 minutes × 60 seconds/minute = 300 seconds. The workload rate is 100 requests per second; p95 denotes the 95th percentile of measured request latencies.\",\n    \"unknowns\": \"AC1.latency-threshold preserves the undefined measurable latency requirement. runtime-results remains unknown because no runtime measurements were supplied or executed. all-inputs-missing does not apply because both criteria and the evaluation rule are present.\",\n    \"next_actions\": \"These are planned follow-ups only: obtain the missing AC1 definition from its rule owner and collect AC2 runtime evidence in a future authorized execution. Static fixture analysis provides no real execution evidence.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 366769,
+    "judge_tokens": 48168,
+    "overall_tokens": 414937
+  }
+}

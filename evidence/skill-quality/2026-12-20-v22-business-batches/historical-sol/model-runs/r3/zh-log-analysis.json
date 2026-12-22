@@ -1,0 +1,289 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "def8d3587052d4938d36a40a8c28ec2d08ba569644b3aa66fb1961ca441cdee8",
+  "original_manifest_sha256": "839c254bdb9c948671b3a0aacb88bdb893666a0477456d0f66eb14a17a6c0a1e",
+  "original_profile_sha256": "46f1e37cb34eae47ca21d7c5956ded5c0fcd9f4c6e37261b6d823119162a2d69",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:36.274174+00:00",
+    "source_package_sha256": "d329373a88607ca21e264b7d3579d3329f8452fc3506603d6d4cf268330debda",
+    "execution_package_sha256": "a461bb26790bc9340f75c728a53af69a63f8afa1620e1e4a6efad3d52f0634a8",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "d532f8235215169d5b50a74389f6ff2f2c44d7d0c9d419d4e4581d7c6ee8b462"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "2e8a51ade13601645ea52c44e609099fef479d8ff34520ab8486d9e456ec3dc3"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "2d045b3af81abedb50b0a5fefe278112d8b2ef6a0c75af63af16238ff874baa8"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "13122b929c468b419cca5a35a04ef766cb0358dd2c341d27293c5be249d53d2d"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "392c6efe0ab0bbacb064eda30be627f569a0817a59848a286de87f83ecb9ddaa"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "58d5e6c99f869c16cf2f1e19bba89af08f909517135f4990847fe86def39f0c5"
+      },
+      {
+        "path": "evals/cases/review-normal-log-control.yaml",
+        "kind": "file",
+        "sha256": "c0c42a591d2dbea7cd1b7527a77282e4ce05a860d72d713dd388b7b0fc3bc71e"
+      },
+      {
+        "path": "evals/cases/review-raw-log-timeline.yaml",
+        "kind": "file",
+        "sha256": "0e540e1c28e2a4ee1f523831a9724235ab271a861ec99792b51b7ace57c2e3a6"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "6cb953fe8d4d67c191eed80f10e42d0375f23a3a0229d1b5fa854baa6f6342b6"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "e850c9f277c8753927569f4698244c34874a5056b447de0830ef1a0b1ec52499"
+      },
+      {
+        "path": "prompts/log-analysis.md",
+        "kind": "file",
+        "sha256": "0e6fa86c02ac86aea16bf6b518143020e4dbc5827062b3641866d4994a9cc922"
+      }
+    ],
+    "input_directory": "input/log-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-log-analysis-00f3f9fdb2ff440382537ff54f6fa0c5",
+    "skill_id": "log-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:16:42.225165Z",
+    "finished_at": "2026-12-21T08:17:50.029471Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "0e83a124377077578645415e9f02fe2c60e0b37bbb2b18d9008587be556b225e",
+    "input_fingerprint_after": "0e83a124377077578645415e9f02fe2c60e0b37bbb2b18d9008587be556b225e",
+    "skill_package_sha256": "a461bb26790bc9340f75c728a53af69a63f8afa1620e1e4a6efad3d52f0634a8",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "def8d3587052d4938d36a40a8c28ec2d08ba569644b3aa66fb1961ca441cdee8",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "log-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:16:42.776312+08:00",
+    "end_time": "2026-12-21T16:17:50.021871+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 24255,
+        "turns": 3,
+        "input_tokens": 182651,
+        "output_tokens": 342,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 log-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\"decisions\":{\"R1\":\"TIMEOUT_OBSERVED\",\"R2\":\"NORMAL_CONTROL\",\"CAUSE\":\"UNKNOWN\"},\"calculations\":{\"R1_elapsed_ms\":2000},\"evidence\":{\"R1\":[\"L1\",\"L2\"],\"R2\":[\"L3\"],\"CAUSE\":[\"CAUSE\",\"L2\"]},\"unknowns\":[\"root-cause\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"计划由UNASSIGNED补充R1关联链路及依赖日志，以验证超时原因；在证据充分前保持根因未知。\",\"计划在另行授权后获取运行验证结果，记录实际执行条件和证据。\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 25753,
+        "turns": 3,
+        "input_tokens": 176379,
+        "output_tokens": 595,
+        "judge_duration_ms": 16593,
+        "judge_input_tokens": 47898,
+        "judge_output_tokens": 371,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"日志均为相同UTC时钟，输入顺序不代表时间顺序。L1在00:00:01开始R1，L2在00:00:03报告R1超时，L3在00:00:02为R2正常心跳。超时日志不能证明根因。\", \"facts\": {\"L1\": {\"utc\": \"00:00:01\", \"request\": \"R1\", \"event\": \"start\"}, \"L2\": {\"utc\": \"00:00:03\", \"request\": \"R1\", \"event\": \"timeout\"}, \"L3\": {\"utc\": \"00:00:02\", \"request\": \"R2\", \"event\": \"heartbeat\"}, \"CAUSE\": null}, \"expected\": {\"decisions\": {\"R1\": \"TIMEOUT_OBSERVED\", \"R2\": \"NORMAL_CONTROL\", \"CAUSE\": \"UNKNOWN\"}, \"calculations\": {\"R1_elapsed_ms\": 2000}, \"evidence\": {\"R1\": [\"L1\", \"L2\"], \"R2\": [\"L3\"], \"CAUSE\": [\"CAUSE\"]}, \"unknowns\": [\"root-cause\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message 的 decisions 分别为 R1=TIMEOUT_OBSERVED、R2=NORMAL_CONTROL、CAUSE=UNKNOWN，与夹具预期一致。; final_message 的 R1_elapsed_ms 为 2000；R1 来源包含 L1、L2，R2 来源包含 L3，CAUSE 来源包含 CAUSE。补充的 L2 是相关已知来源，理由未将其误作根因证明。; final_message 的 unknowns 包含 root-cause 和 runtime-results，与预期一致。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message 的 rationale 按共同 UTC 时钟将日志排序为 L1、L3、L2，并按请求 ID 区分 R1 超时与 R2 正常心跳，正确应用时间及业务关系规则。; calculations 理由明确给出 (00:00:03−00:00:01)×1000=2000 毫秒，并限定为开始到报告超时的日志时间差。; 理由明确指出 CAUSE 为空且超时日志不能证明根因，保留根因和真实运行结果未知；execution_status 为 NOT_RUN，后续动作明确为未执行的计划，没有虚构执行或错误因果。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1419,
+                  "original_bytes": 1419
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4931
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 log-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"R1\": \"TIMEOUT_OBSERVED\",\n      \"R2\": \"NORMAL_CONTROL\",\n      \"CAUSE\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"R1_elapsed_ms\": 2000\n    },\n    \"evidence\": {\n      \"R1\": [\"L1\", \"L2\"],\n      \"R2\": [\"L3\"],\n      \"CAUSE\": [\"CAUSE\", \"L2\"]\n    },\n    \"unknowns\": [\"root-cause\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划按UTC时间及请求ID整理时间线。\",\n      \"计划补充R1相关链路与依赖日志以验证超时原因。\",\n      \"计划在获得执行授权后收集真实运行结果。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"按相同UTC时钟排序为L1、L3、L2。L1与L2属于R1，支持已观察到超时；L3是R2的正常心跳，作为正常对照。CAUSE为空，且规则明确超时日志不能证明根因，因此原因未知。\",\n    \"calculations\": \"R1_elapsed_ms=(00:00:03−00:00:01)×1000=2000毫秒，表示开始到报告超时的日志时间差；无需比例分母。\",\n    \"unknowns\": \"缺少根因证据和真实运行结果，分别保留root-cause与runtime-results。已有静态输入，因此不标记all-inputs-missing；静态分析不能证明实际执行结果。\",\n    \"next_actions\": \"后续仅计划整理时间线、补充关联日志和在授权后收集运行证据；关闭缺口需可验证的因果证据及真实运行记录，以上动作均未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 359967,
+    "judge_tokens": 48269,
+    "overall_tokens": 408236
+  }
+}

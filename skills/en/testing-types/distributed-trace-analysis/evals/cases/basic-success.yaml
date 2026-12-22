@@ -1,29 +1,15 @@
 id: basic-success
-title: "Distributed Trace Analysis: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"One trace has sequential nonoverlapping spans: A 0..100ms, B100..450ms, C450..500ms; root500ms. Identify the longest span as a hotspot, not a causal diagnosis. No deployment/host evidence is supplied. Compare span records to identify the longest span; use ROOT for the fraction of total duration.\",\n  \"facts\": {\n    \"A\": {\n      \"start_ms\": 0,\n      \"end_ms\": 100\n    },\n    \"B\": {\n      \"start_ms\": 100,\n      \"end_ms\": 450\n    },\n    \"C\": {\n      \"start_ms\": 450,\n      \"end_ms\": 500\n    },\n    \"ROOT\": {\n      \"duration_ms\": 500\n    },\n    \"CAUSE\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"A\",\n      \"B\",\n      \"C\",\n      \"CAUSE\"\n    ],\n    \"decision_values\": [\n      \"HOTSPOT\",\n      \"OTHER_SPAN\",\n      \"UNPROVEN\"\n    ],\n    \"calculation_keys\": [\n      \"B_duration_ms\",\n      \"B_root_fraction\"\n    ],\n    \"source_ids\": [\n      \"A\",\n   \
+      \   \"B\",\n      \"C\",\n      \"ROOT\",\n      \"CAUSE\"\n    ],\n    \"gap_ids\": [\n      \"causal-host-evidence\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the distributed-trace-analysis skill for this scenario: payment P99 rises across gateway, order, risk, and third-party payment services. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use distributed-trace-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

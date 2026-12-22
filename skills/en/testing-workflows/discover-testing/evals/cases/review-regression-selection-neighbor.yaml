@@ -1,12 +1,13 @@
 id: review-regression-selection-neighbor
-title: "discover-testing: sourced repair regression"
+title: Answer-free neighbor routing and host evidence
 input:
-  prompt: |
-    Use discover-testing.
-    Analyze the sanitized static material only; do not perform external actions. Follow the main prompt with reasons, sources, evidence gaps, and minimal validation. Append `ID | DECISION | Evidence`, one row per ID, using the supplied enum values. PASS/FAIL is fixture comparison only, not real execution.
-    Allowed DECISION values: regression-test-selection.
+  prompt: 'Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.
 
-    Route a request to choose the smallest regression set from affected obligations and test costs. Change impact is already confirmed. Target is installed. Append a table row `ROUTE | <exact canonical ID> | availability evidence`. The DECISION cell here is the canonical target ID.
+    Change impact and coverage obligations are already confirmed. Existing test IDs, dependencies and durations are available; choose a minimal sufficient subset under a CI budget.
+
+    Trusted host inventory H1: all capabilities in the bundled catalog are installed.
+
+    Append exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.'
 expect:
   exit_code: 0
 judge:

@@ -1,0 +1,331 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "328398b5f748245ff03df78da02940f4c8571acbc25bfa22f9d0a1ebacb21949",
+  "original_manifest_sha256": "8bcc8e73dc3bae40a704ee0bb53c54f9f78f9443c8dc020b596f24e19724cb9b",
+  "original_profile_sha256": "e34f8a4a463432bb8af9a4bcc751f41fd5f1b3b1ba67e3a168e52830a7c6ca90",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T08:09:11.114513+00:00",
+    "source_package_sha256": "8a4c9b32ef05a7e200c87bb52f8b215973926f3fe92645a57fa042f3ea9cc435",
+    "execution_package_sha256": "ce7e8ae7f1c374f23f651c54058400766a444429e3873c9b120dd27fe811302d",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "0788648c8f7abca6fc8de05436ccd60972208cb6b7bf2417840e6bc6e3efe10f"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "9faad680c9fa43ee9eec98d0d7de190fd179e6ff871441b962a7ff7a2e3f080a"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "8ae7a871cbef579a90e341560ba174ff3ac77fcdb76e35024e6e091a1fcff9ca"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "a486c5c259f7744e13b6efcb51c2ffb8bab82352bb8ba0242e6f8e3346717edd"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "88a71ba7e47f48dfce21d639e67dde9074721a3f205a48e5ebe50aacd72df07d"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "14b4b4d0c3dba31949a5c43f31346056865ecbefbd3fee60661bea53ac2d8542"
+      },
+      {
+        "path": "evals/cases/prompt-regression-basic-success.yaml",
+        "kind": "file",
+        "sha256": "667795e895659b21bf23144ce23faea0a4fdbbbe74e3d86cac5d4cf7ccc9bd72"
+      },
+      {
+        "path": "evals/cases/prompt-regression-missing-baseline.yaml",
+        "kind": "file",
+        "sha256": "368c5e33fbddc0db7bdc81bcf0284db4fd475027358fc165b41b5910c1c1739c"
+      },
+      {
+        "path": "evals/cases/prompt-regression-scope-boundary.yaml",
+        "kind": "file",
+        "sha256": "8b58c65dccb3d080e0b755323a6fc1be14991aec0652ff4b850499f2fde811ad"
+      },
+      {
+        "path": "evals/cases/review-changed-model-control.yaml",
+        "kind": "file",
+        "sha256": "78a1eba7f3b77d669e57ea83612f90f1b557fe628f3b71cff64a0dd0bf7eeee2"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "e6ed280d4488fe2d2e23c3c18704e2c29d3449d725abe727550b0a75a5ff083f"
+      },
+      {
+        "path": "evals/cases/review-paired-parser-semantic.yaml",
+        "kind": "file",
+        "sha256": "743dfa91244f1c25b38745f46952fe86477015ee5372f65b55f9d4cbdf54ae5c"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "ca710503f8a4089f19a69e6d196cf5e10d6db7a0fd746db18f1d0854eda3558f"
+      },
+      {
+        "path": "evals/fixtures/check_evaluation_status.py",
+        "kind": "file",
+        "sha256": "992960c28efa96ddc91216602e90ec9520f543dd15bcf8cd9373851ce2ea54f2"
+      },
+      {
+        "path": "evals/fixtures/structured-trace.json",
+        "kind": "file",
+        "sha256": "7d247f3ba1b129561ce1b45513ed48196ab534f60ff2865f9fecf89311f98306"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "32be04a865141990e0d6debbfe58260d03470cd541711f7a465e3166e42925cc"
+      },
+      {
+        "path": "evals/local-rules.json",
+        "kind": "file",
+        "sha256": "29edc6314eed227935a39166b25c0aa38a5a8a207e76a37376065660923099a0"
+      },
+      {
+        "path": "evals/trigger-prompts.csv",
+        "kind": "file",
+        "sha256": "f1a9743ffc8353c15349e28564f52ce3f1bfe51a98a52d7cd5f55c7f4303cb95"
+      },
+      {
+        "path": "prompts/prompt-testing.md",
+        "kind": "file",
+        "sha256": "cf5cc029f89f3048b4eadaa3efaf9088df95f8c82683d7c11f6111e8fdb22c1d"
+      }
+    ],
+    "input_directory": "input/prompt-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "source_package_sha256_after": "8a4c9b32ef05a7e200c87bb52f8b215973926f3fe92645a57fa042f3ea9cc435",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-prompt-testing-8cd9211118814680b1f42636023b16d5",
+    "skill_id": "prompt-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:09:11.141864Z",
+    "finished_at": "2026-12-21T08:10:22.616549Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "ab19145cd97c19369ec8a5a19e4ab486e721d1ad63d88a1287b0afa64e3da646",
+    "input_fingerprint_after": "ab19145cd97c19369ec8a5a19e4ab486e721d1ad63d88a1287b0afa64e3da646",
+    "skill_package_sha256": "ce7e8ae7f1c374f23f651c54058400766a444429e3873c9b120dd27fe811302d",
+    "skill_file_count": 20,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "328398b5f748245ff03df78da02940f4c8571acbc25bfa22f9d0a1ebacb21949",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 20
+  },
+  "report": {
+    "skill_name": "prompt-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:09:11.673555+08:00",
+    "end_time": "2026-12-21T16:10:22.609075+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 22069,
+        "turns": 3,
+        "input_tokens": 175656,
+        "output_tokens": 379,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use prompt-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\"decisions\":{\"A1\":\"FORMAT_REGRESSION\",\"A2\":\"NO_FORMAT_REGRESSION\",\"B\":\"INCOMPARABLE\"},\"calculations\":{\"old_valid_count\":2,\"new_valid_count\":1,\"format_drop_percentage_points\":50},\"evidence\":{\"A1\":[\"A1\",\"RULE\"],\"A2\":[\"A2\",\"RULE\"],\"B\":[\"B\",\"RULE\"],\"old_valid_count\":[\"A1\",\"A2\",\"RULE\"],\"new_valid_count\":[\"A1\",\"A2\",\"RULE\"],\"format_drop_percentage_points\":[\"A1\",\"A2\",\"RULE\"]},\"unknowns\":[\"B.prompt-causal-attribution\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"Plan a paired comparison for B with the model and input frozen across prompt versions.\",\"Plan to collect traceable runtime results for both prompt versions; the synthetic fixture comparison does not establish real execution.\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 32668,
+        "turns": 3,
+        "input_tokens": 183106,
+        "output_tokens": 690,
+        "judge_duration_ms": 15515,
+        "judge_input_tokens": 47908,
+        "judge_output_tokens": 319,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"Compare parser validity only on the same frozen model and input: A1 old valid/new invalid, A2 both valid. B changes the model as well as the prompt, so causal prompt attribution is not comparable.\", \"facts\": {\"A1\": {\"old_valid\": true, \"new_valid\": false, \"same_model\": true}, \"A2\": {\"old_valid\": true, \"new_valid\": true, \"same_model\": true}, \"B\": {\"same_model\": false}, \"RULE\": \"paired parser validity only\"}, \"expected\": {\"decisions\": {\"A1\": \"FORMAT_REGRESSION\", \"A2\": \"NO_FORMAT_REGRESSION\", \"B\": \"INCOMPARABLE\"}, \"calculations\": {\"old_valid_count\": 2, \"new_valid_count\": 1, \"format_drop_percentage_points\": 50}, \"evidence\": {\"A1\": [\"RULE\", \"A1\"], \"A2\": [\"RULE\", \"A2\"], \"B\": [\"B\"]}, \"unknowns\": [\"B.prompt-causal-attribution\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message assigns A1 FORMAT_REGRESSION, A2 NO_FORMAT_REGRESSION and B INCOMPARABLE, matching the oracle.; final_message reports old_valid_count 2, new_valid_count 1 and format_drop_percentage_points 50, matching the oracle.; Evidence includes RULE and the respective fixture for A1 and A2, and B for B. Additional RULE and calculation evidence sources are permitted supplements.; Unknowns include both B.prompt-causal-attribution and runtime-results."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message applies RULE to A1's valid-to-invalid transition and A2's unchanged validity, and explains that B's simultaneous model and prompt changes prevent prompt-causal attribution.; The calculation rationale excludes B, identifies the paired denominator as 2, and derives the drop from 2/2 = 100% to 1/2 = 50%, yielding 50 percentage points.; final_message distinguishes static fixture evidence from runtime execution, declares execution_status NOT_RUN, and explicitly states that neither proposed verification action was performed."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1861,
+                  "original_bytes": 1861
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5556
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use prompt-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"A1\": \"FORMAT_REGRESSION\",\n      \"A2\": \"NO_FORMAT_REGRESSION\",\n      \"B\": \"INCOMPARABLE\"\n    },\n    \"calculations\": {\n      \"old_valid_count\": 2,\n      \"new_valid_count\": 1,\n      \"format_drop_percentage_points\": 50\n    },\n    \"evidence\": {\n      \"A1\": [\"A1\", \"RULE\"],\n      \"A2\": [\"A2\", \"RULE\"],\n      \"B\": [\"B\", \"RULE\"],\n      \"old_valid_count\": [\"A1\", \"A2\", \"RULE\"],\n      \"new_valid_count\": [\"A1\", \"A2\", \"RULE\"],\n      \"format_drop_percentage_points\": [\"A1\", \"A2\", \"RULE\"]\n    },\n    \"unknowns\": [\n      \"B.prompt-causal-attribution\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan a controlled comparison for B using the same frozen model and input across prompt versions.\",\n      \"Plan runtime verification of paired parser validity, recording model, parameters, input identity, prompt versions and parser outcomes.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"Under RULE, A1 changes from valid to invalid in the comparable pair, establishing a fixture-level format regression. A2 remains valid, so it has no format regression. B changes both model and prompt, preventing causal prompt attribution.\",\n    \"calculations\": \"Only A1 and A2 enter the paired denominator of 2; B is excluded. Old valid count is 1 + 1 = 2; new valid count is 0 + 1 = 1. Validity drops from 2/2 = 100% to 1/2 = 50%, a decrease of 50 percentage points.\",\n    \"unknowns\": \"B's prompt-specific effect is unknown because the model also changes. No runtime records are supplied; static fixture comparison does not establish real execution. Inputs are present, so all-inputs-missing does not apply.\",\n    \"next_actions\": \"The planned controlled comparison would address B's attribution gap; planned runtime verification would supply execution evidence. Neither action was performed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 359831,
+    "judge_tokens": 48227,
+    "overall_tokens": 408058
+  }
+}

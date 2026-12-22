@@ -1,0 +1,22 @@
+[
+  {
+    "language": "zh",
+    "case_id": "review-rag-answer-neighbor",
+    "source_package_sha256": "512dfcc3316e0e06b487ec2c7550e53bfb331621102c1b45d62a6a9c043039ad",
+    "execution_package_sha256": "79b593f47274533d9d6d873b7acab6353eb79a3c1b12b445914d5089232e2b5b",
+    "derivation": "Only evals/eval.yaml changed: one authorized case and benchmark=false.",
+    "source_skill": "skills/zh/testing-workflows/discover-testing",
+    "exit": 2,
+    "output": "results-zh-rag-recheck"
+  },
+  {
+    "language": "en",
+    "case_id": "review-rag-answer-neighbor",
+    "source_package_sha256": "e06a3ea245ee09555c417256457b93caf49d678c532990d804adc054b8dcb805",
+    "execution_package_sha256": "a2da70f8ac6495c6bb32ab6567b452975ccb858aef0b1753c40e35dd94b471a4",
+    "derivation": "Only evals/eval.yaml changed: one authorized case and benchmark=false.",
+    "source_skill": "skills/en/testing-workflows/discover-testing",
+    "exit": 2,
+    "output": "results-en-rag-recheck"
+  }
+]

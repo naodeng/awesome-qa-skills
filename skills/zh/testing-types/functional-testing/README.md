@@ -25,3 +25,7 @@ bash ./scripts/install-skills-mac.sh --tool codex --lang zh --skill functional-t
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang zh -Skill functional-testing
 ```
+
+## 评测说明
+
+本轮评测将确定性事实检查与开放语义解释分开。`evals/graders/` 校验本用例的业务关系或宿主状态；语义质量以对应 rubric 或单独评审为准，脚本通过不等于真实执行通过。

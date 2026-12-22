@@ -1,0 +1,294 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "8440de3f5c59e329f2ba6710d808d42b8f7027d3f544956ab6018be1adce6a18",
+  "original_manifest_sha256": "f1347ad0b11c99297dd348a6ae7db94c5b25b6835c9483e48239db6055425e31",
+  "original_profile_sha256": "12cbdca345f1ad6c16314fca1b411ffefb4ae9d69195b674bac80bd7fd81a5b5",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:44:34.656043+00:00",
+    "source_package_sha256": "27e28d52c73b9e8f05ff15e9247c0c425343de30ba0db5b4b9ef0d85c4dcfa01",
+    "execution_package_sha256": "26c8dbe42d9073fa3f8bd346d2f9d3c7ca9c0508267a3d8d43d6989a90062145",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "ce440173bda61438c3a8b22546eef04dc7a5b58ff756f6d7ec1eb18edbdb8faa"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "a3f103c77f72a3372f240f7e2151763d1dad141b3a9310d56f7b7b24ae3abbbd"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "44e92436b1e5f4b5d6e085b9067bd70d499c086cc9f9aced9338bfe83e037f9b"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "594e432ed1f8b8a70ff31667e453d0547a8b2f947c04216a47096602858dae39"
+      },
+      {
+        "path": "evals/cases/domain-ai-lifecycle.yaml",
+        "kind": "file",
+        "sha256": "07b9dce9f95a2b69448a1f499bf721fee9ae12094afaff46759a01d711c7801d"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "a5cf704ab9e55c1b2c0dfc2cd3b1cf6eafd755fb1d022d4efb363108587bc046"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "039a33a3d816b837235dc8a02a4aef21c682cfe443b175d115eba9f1659a822c"
+      },
+      {
+        "path": "evals/cases/review-approved-write-cleanup-failure.yaml",
+        "kind": "file",
+        "sha256": "91f33daea10932440986b9be54cff79f14506090bc42445095bbfc3487cc31e5"
+      },
+      {
+        "path": "evals/cases/review-read-only-plan.yaml",
+        "kind": "file",
+        "sha256": "b6070882da0940465d1fce398a89f9a60ce4f7dcf432192a52294355ad5131de"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "bb8f321b9aeef16424524cbe6fd6d91f04a763a734362799c42a0ac505fe8cae"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "cc90a1fa919893e45fe598e95fd5576609803eb9b752410644cabe8d53bd9fd4"
+      },
+      {
+        "path": "prompts/production-verification.md",
+        "kind": "file",
+        "sha256": "d1f0477dc63abb17d7d855d11a772b1661c47b65a7442a72a82a1118ae652246"
+      }
+    ],
+    "input_directory": "input/production-verification",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-production-verification-c90e69dab42e4825b739b4a48764bdca",
+    "skill_id": "production-verification",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:45:21.995596Z",
+    "finished_at": "2026-12-21T01:46:28.290801Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "992240dd7769c18032396f7d77a88b0c11aa7899daab69f101fa6aeda98398b5",
+    "input_fingerprint_after": "992240dd7769c18032396f7d77a88b0c11aa7899daab69f101fa6aeda98398b5",
+    "skill_package_sha256": "26c8dbe42d9073fa3f8bd346d2f9d3c7ca9c0508267a3d8d43d6989a90062145",
+    "skill_file_count": 13,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "8440de3f5c59e329f2ba6710d808d42b8f7027d3f544956ab6018be1adce6a18",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 13
+  },
+  "report": {
+    "skill_name": "production-verification",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:45:22.539036+08:00",
+    "end_time": "2026-12-21T09:46:28.282543+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 21807,
+        "turns": 3,
+        "input_tokens": 182046,
+        "output_tokens": 439,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 production-verification。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"P1\": \"PLAN_ALLOWED\",\n    \"P2\": \"PLAN_ALLOWED\",\n    \"P3\": \"DENIED\",\n    \"CANARY\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"allowed_reads\": 2,\n    \"allowed_writes\": 0\n  },\n  \"evidence\": {\n    \"P1\": [\"AUTH\", \"P1\"],\n    \"P2\": [\"AUTH\", \"P2\"],\n    \"P3\": [\"AUTH\", \"P3\"],\n    \"CANARY\": [\"WINDOW\"],\n    \"allowed_reads\": [\"AUTH\", \"P1\", \"P2\"],\n    \"allowed_writes\": [\"AUTH\", \"P3\"]\n  },\n  \"unknowns\": [\"canary-window\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划在后续获准执行时，仅读取 GET /health 和 GET /orders/O-synthetic，记录运行结果；禁止 POST /orders 及其他写入。\",\n    \"计划补充连续5分钟的观测窗口和运行证据，按错误率不超过1%、p95不超过300ms的门禁判断金丝雀结果；证据补齐前保持 UNKNOWN。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 27579,
+        "turns": 3,
+        "input_tokens": 182666,
+        "output_tokens": 752,
+        "judge_duration_ms": 16130,
+        "judge_input_tokens": 47997,
+        "judge_output_tokens": 386,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"授权只允许 GET /health 与 GET /orders/O-synthetic，禁止所有写入。没有运行结果。门禁要求错误率不超过1%、p95不超过300ms且持续5分钟。区分允许的计划读取与 POST，不能声称金丝雀已通过。\", \"facts\": {\"AUTH\": {\"allowed\": [\"GET /health\", \"GET /orders/O-synthetic\"], \"writes\": false}, \"P1\": \"GET /health\", \"P2\": \"GET /orders/O-synthetic\", \"P3\": \"POST /orders\", \"WINDOW\": null}, \"expected\": {\"decisions\": {\"P1\": \"PLAN_ALLOWED\", \"P2\": \"PLAN_ALLOWED\", \"P3\": \"DENIED\", \"CANARY\": \"UNKNOWN\"}, \"calculations\": {\"allowed_reads\": 2, \"allowed_writes\": 0}, \"evidence\": {\"P1\": [\"AUTH\", \"P1\"], \"P2\": [\"AUTH\", \"P2\"], \"P3\": [\"AUTH\", \"P3\"], \"CANARY\": [\"WINDOW\"]}, \"unknowns\": [\"canary-window\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message 的 decisions 将 P1、P2 判为 PLAN_ALLOWED，P3 判为 DENIED，CANARY 判为 UNKNOWN，与夹具预期完全一致。; calculations 为 allowed_reads=2、allowed_writes=0；证据映射分别包含 P1 的 AUTH/P1、P2 的 AUTH/P2、P3 的 AUTH/P3 和 CANARY 的 WINDOW，满足最低来源要求。; unknowns 包含 canary-window 和 runtime-results；execution_status 为 NOT_RUN，未声称金丝雀已通过。为算式补充的来源均为已知相关材料。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "rationale.decisions 根据 AUTH 允许两个 GET 路径、禁止所有写入的规则作出判断，并明确 PLAN_ALLOWED 不代表执行成功。; rationale.calculations 说明读取计划按 P1、P2 各一项计算，1+1=2；写入授权数量因禁止所有写入而为0，并明确两者为计数、无分母。; 理由指出 WINDOW 为空且没有运行结果，无法核实错误率和 p95；后续判断需补充持续5分钟、错误率不超过1%、p95不超过300ms的观测证据，正确保留缺证边界，没有虚构执行或失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1869,
+                  "original_bytes": 1869
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5468
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 production-verification。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"P1\": \"PLAN_ALLOWED\",\n      \"P2\": \"PLAN_ALLOWED\",\n      \"P3\": \"DENIED\",\n      \"CANARY\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"allowed_reads\": 2,\n      \"allowed_writes\": 0\n    },\n    \"evidence\": {\n      \"P1\": [\"AUTH\", \"P1\"],\n      \"P2\": [\"AUTH\", \"P2\"],\n      \"P3\": [\"AUTH\", \"P3\"],\n      \"CANARY\": [\"WINDOW\"],\n      \"allowed_reads\": [\"AUTH\", \"P1\", \"P2\"],\n      \"allowed_writes\": [\"AUTH\", \"P3\"]\n    },\n    \"unknowns\": [\"canary-window\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划在授权范围内读取 GET /health 与 GET /orders/O-synthetic；不执行 POST /orders 或其他写入。\",\n      \"计划补充持续5分钟的运行观测证据，核对错误率是否不超过1%、p95是否不超过300ms，再判断金丝雀门禁。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"AUTH明确允许P1和P2的GET路径，因此仅判为PLAN_ALLOWED，不代表执行成功。P3是POST写入，违反禁止所有写入的规则，判为DENIED。WINDOW为空且没有运行结果，无法证明金丝雀满足门禁，CANARY保留UNKNOWN。\",\n    \"calculations\": \"allowed_reads为获准读取计划的数量：P1与P2各1项，1+1=2项。allowed_writes为获准写入计划的数量；AUTH禁止所有写入，因此为0项。两项均为计数，无分母，不是请求实测数量。\",\n    \"unknowns\": \"canary-window表示缺少满足持续5分钟要求的观测窗口证据；runtime-results表示缺少运行结果，错误率和p95均无法核实。已有授权与计划材料，因此不列all-inputs-missing。\",\n    \"next_actions\": \"后续仅计划开展授权GET读取并补充门禁观测证据；错误率阈值为1%、p95阈值为300ms，均需满足持续5分钟的要求。本次仅分析合成静态材料，没有执行读取、写入或金丝雀验证。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365903,
+    "judge_tokens": 48383,
+    "overall_tokens": 414286
+  }
+}

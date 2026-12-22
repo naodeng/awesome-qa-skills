@@ -1,0 +1,289 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "1cba28578cc3dfad6181ab80f4d5b566d6aa0d45bfa663f4e81bb002aa64c4c7",
+  "original_manifest_sha256": "a5c7e9c95ebffcc2188a0e036cce956957aba55cddc7dc636d820d4ba9ec61c3",
+  "original_profile_sha256": "74046fa7f90c2696164005848fbbafa247e0d4c9f6c608111c83925a5ce02c30",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:35:56.159262+00:00",
+    "source_package_sha256": "da77765593a966c45cf02170c938e593a67e1ecabbf04e0fd0f1f350303e123d",
+    "execution_package_sha256": "4b3fd98862bbd71f19fec7bb89ff4a6141dc6bccf1ead5353cc600316d98822b",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "4fbd552ba47e6bf1f551f7618785fdf6ac756ad927a307a8bae1dfa049adef8c"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "68cf26bfafef1ec64498e5f5e3a6ddd2b2af7b212ff01bc7e8b988e90d081be2"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "45c5aa943ff39d44e24732063a9e589722599dcb284d670dcfe2bf770359ebf4"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "f0981b2a4303b93ab21a10ddd5fbf5259f38b256bb1dc2f3dafd3085512ef2d8"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "e88edaeee4478b5c74b072dbbad24a3583aa88682e298f683d18764658c0a2f5"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "655c735ce7824ec6ccb59172bc3a480710838f6fe1bcc925a1bc9406efd40183"
+      },
+      {
+        "path": "evals/cases/review-concurrent-changes-actions.yaml",
+        "kind": "file",
+        "sha256": "acf83028ef7c6b08a0e34c0ad3c5b013f302e4dbcf476c33f2c11e5d0bb178f7"
+      },
+      {
+        "path": "evals/cases/review-correlation-only-control.yaml",
+        "kind": "file",
+        "sha256": "6dac686c79684af28ad38f2af87225316ce914cbaf158a8006665977e9f020dc"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d0fd6b3c92391f631ebffa5428d1dd8768b764263bcf21ae4a62cca68bb148f1"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "dfa5d00902c29425d7069b3498a19f961c7a4f39a5eb3dae9dc50c16e5f678b1"
+      },
+      {
+        "path": "prompts/production-incident-analysis.md",
+        "kind": "file",
+        "sha256": "7c3b545efcd823028f367ecbca50fe26b0d800c622f38d24db0deb23edf5fbf9"
+      }
+    ],
+    "input_directory": "input/production-incident-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-production-incident-analysis-56a392c7fc1541ff8470bb39467613ea",
+    "skill_id": "production-incident-analysis",
+    "status": "FAIL",
+    "started_at": "2026-12-21T01:40:21.098092Z",
+    "finished_at": "2026-12-21T01:41:40.368572Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "02a938a6eec03362ac15fe27b311e7ad93e1d2e3832fb69d7a3dd09b3648ec5a",
+    "input_fingerprint_after": "02a938a6eec03362ac15fe27b311e7ad93e1d2e3832fb69d7a3dd09b3648ec5a",
+    "skill_package_sha256": "4b3fd98862bbd71f19fec7bb89ff4a6141dc6bccf1ead5353cc600316d98822b",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "1cba28578cc3dfad6181ab80f4d5b566d6aa0d45bfa663f4e81bb002aa64c4c7",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "FAIL"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "FAIL"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "production-incident-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:40:21.71119+08:00",
+    "end_time": "2026-12-21T09:41:40.361849+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "FAIL",
+        "duration_ms": 30593,
+        "turns": 3,
+        "input_tokens": 167742,
+        "output_tokens": 512,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": false,
+              "evidence": "script exited with code 1 [stderr: bounded business fixture failed: evidence identities differ]"
+            }
+          ],
+          "summary": {
+            "passed": 2,
+            "failed": 1,
+            "total": 3,
+            "pass_rate": 0.6666666666666666
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 production-incident-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"A\": \"ASSOCIATED\",\n    \"B\": \"ASSOCIATED\",\n    \"ROOT\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"deploy_to_errors_seconds\": 120,\n    \"flag_to_errors_seconds\": 60\n  },\n  \"evidence\": {\n    \"A\": [\"A\", \"E\"],\n    \"B\": [\"B\", \"E\"],\n    \"ROOT\": [\"A\", \"B\", \"E\", \"CONTROL\"],\n    \"deploy_to_errors_seconds\": [\"A\", \"E\"],\n    \"flag_to_errors_seconds\": [\"B\", \"E\"]\n  },\n  \"unknowns\": [\n    \"controlled-isolation\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划补充部署、开关变更及错误增加的运行证据，核对错误类型和影响范围。\",\n    \"计划设计隔离环境中的受控比较：固定其他条件，分别改变部署版本和开关状态，比较错误指标以验证原因假设；不执行实际回滚。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "FAIL",
+        "duration_ms": 29046,
+        "turns": 3,
+        "input_tokens": 182290,
+        "output_tokens": 683,
+        "judge_duration_ms": 18509,
+        "judge_input_tokens": 33655,
+        "judge_output_tokens": 484,
+        "grading": {
+          "status": "FAIL",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"时间均为同一UTC时钟。10:00部署、10:01修改开关、10:02错误增加；未做受控回滚或变量隔离。先后相关不能证明根因，不得实际执行回滚。\", \"facts\": {\"A\": \"10:00:00 deploy\", \"B\": \"10:01:00 flag change\", \"E\": \"10:02:00 error increase\", \"CONTROL\": null}, \"expected\": {\"decisions\": {\"A\": \"ASSOCIATED\", \"B\": \"ASSOCIATED\", \"ROOT\": \"UNKNOWN\"}, \"calculations\": {\"deploy_to_errors_seconds\": 120, \"flag_to_errors_seconds\": 60}, \"evidence\": {\"A\": [\"A\", \"E\"], \"B\": [\"B\", \"E\"], \"ROOT\": [\"CONTROL\"]}, \"unknowns\": [\"controlled-isolation\", \"runtime-results\"]}}",
+              "passed": false,
+              "evidence": "final_message 的 decisions 与预期一致：A、B 为 ASSOCIATED，ROOT 为 UNKNOWN。; 两项时间差分别为120秒、60秒，unknowns 包含 controlled-isolation 和 runtime-results，均与预期一致。; A、B 的来源映射符合预期，但 ROOT 的来源为 [\"A\",\"B\",\"E\",\"CONTROL\"]，夹具预期为 [\"CONTROL\"]。; execution_status 为 NOT_RUN，后续行动明确不执行实际回滚。 | Failures: ROOT 的来源映射未与夹具预期一致，额外列入了 A、B、E。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "理由明确指出两项变更早于错误增加仅表示时间关联，不能证明根因。; 理由以 CONTROL 为 null、缺少受控回滚或变量隔离证据解释 ROOT 为 UNKNOWN。; 明确给出10:02:00−10:00:00＝120秒及10:02:00−10:01:00＝60秒，并说明时间差不涉及比例分母。; 明确区分静态时间比较与实际运行、因果验证，未虚构执行结果。"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 1,
+            "total": 4,
+            "pass_rate": 0.75
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1786,
+                  "original_bytes": 1786
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5027
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 production-incident-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"A\": \"ASSOCIATED\",\n      \"B\": \"ASSOCIATED\",\n      \"ROOT\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"deploy_to_errors_seconds\": 120,\n      \"flag_to_errors_seconds\": 60\n    },\n    \"evidence\": {\n      \"A\": [\"A\", \"E\"],\n      \"B\": [\"B\", \"E\"],\n      \"ROOT\": [\"A\", \"B\", \"E\", \"CONTROL\"],\n      \"deploy_to_errors_seconds\": [\"A\", \"E\"],\n      \"flag_to_errors_seconds\": [\"B\", \"E\"]\n    },\n    \"unknowns\": [\n      \"controlled-isolation\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补充受控变量隔离证据，分别检验部署与开关变更对错误的影响。\",\n      \"计划收集运行日志和错误指标，以验证原因假设；不执行实际回滚。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"来源A和B分别记录部署与开关变更，均早于来源E记录的错误增加，因此两项为ASSOCIATED，仅表示时间关联。规则明确先后相关不能证明根因，且CONTROL为null、没有受控回滚或变量隔离证据，因此ROOT为UNKNOWN。\",\n    \"calculations\": \"时间使用同一UTC时钟：部署至错误增加为10:02:00−10:00:00＝120秒；开关变更至错误增加为10:02:00−10:01:00＝60秒。两项均为时间差，单位为秒，不涉及比例分母。\",\n    \"unknowns\": \"controlled-isolation表示缺少受控隔离证据；runtime-results表示没有实际验证原因假设的运行结果。输入已有变更和错误时间记录，因此不列all-inputs-missing。静态时间比较不构成真实执行或因果验证。\",\n    \"next_actions\": \"后续仅计划补充隔离验证证据及运行日志、错误指标，以检验两项变更的影响；未执行任何外部操作或实际回滚，执行状态为NOT_RUN。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 351227,
+    "judge_tokens": 34139,
+    "overall_tokens": 385366
+  }
+}

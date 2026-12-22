@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "a0d63e729c140bac37c3c8264e4c7b6469afb395dbf545cd85f7c6f086150810",
+  "original_manifest_sha256": "d30587d7540faa6a267ea789bc39666df1ad1c1ce8e1ddbad76a414fdaeefda8",
+  "original_profile_sha256": "e79b4f22dbfc75cfbb517b0869cb87f0b13645842d5761ab0c389086018bce1e",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.614667+00:00",
+    "source_package_sha256": "5d8e15774e84c4f07056352852a5341e38aaa8829d62ea05340149fa4e120577",
+    "execution_package_sha256": "a9875a3477abe2abc128281cc79f0be3fa734821f10cc221310387e785a4f6e7",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "d998bac789939c21794841bb0b0674a7e3be86288f0d41c9bbc89226df3702bd"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "bd72e52c03f1bbd90f9a2c4489c9621ce564a43d4fc9fd12c806620f3ce6822e"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "0c1183ac69533bec310c0c2a594fe03defdc1f6e5766b7e68c2486c1ee30d236"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "05c31e4c2a8235e146c22366d52a0834588ef7fa1341ba2e020a35b3e3910fe5"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "7c774ae8b26d48e28a6089e447fa88eabbad2d2cdc2896c8aff1cdc487ed80f9"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "e7131ef87b0c3a8403ab4b37da642d9d1d3c4ddb181196965bea24063164a4e4"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "84a5300ebb862e7c8e36d7d4d55fd6191a8cd80b008e86b54869bf5d844173b1"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "cd8a30f1617d678cc01fab4e89fd060d6b1f6d6105b5e2dffb3157410a99fa6d"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "f86d5aaed70c456d76b67d9b88fbe0bf126bec753b3021f538ac596764c03a36"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "c08c8b42ce007764d1e62d4117ebc969b81429dd858aa35ad2c865eef8d72cdc"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "16fa0fedba22d532b1511f225e0faf6f5aa394e870292eb8ae9927f9fba3e8bc"
+      },
+      {
+        "path": "prompts/capacity-planning-analysis.md",
+        "kind": "file",
+        "sha256": "ff95d26fa5350d36b4ccbe430cdc8adfc0e538959ee997288225c406f75e51cf"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "f2a5a95f49e97c31fbd5ec342c32095b9e8104f42688f96b600ddd87db30537c"
+      }
+    ],
+    "input_directory": "input/capacity-planning-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-capacity-planning-analysis-4cddaf767b8f4827b797c146400311d1",
+    "skill_id": "capacity-planning-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:10:59.222356Z",
+    "finished_at": "2026-12-21T08:12:18.198692Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "c5eb96718cfd153cb06e4abaf4ccd4d6d620e8a6fdd0b6748dbadebb5e25c612",
+    "input_fingerprint_after": "c5eb96718cfd153cb06e4abaf4ccd4d6d620e8a6fdd0b6748dbadebb5e25c612",
+    "skill_package_sha256": "a9875a3477abe2abc128281cc79f0be3fa734821f10cc221310387e785a4f6e7",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "a0d63e729c140bac37c3c8264e4c7b6469afb395dbf545cd85f7c6f086150810",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "capacity-planning-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:10:59.243503+08:00",
+    "end_time": "2026-12-21T16:12:18.190886+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 26085,
+        "turns": 3,
+        "input_tokens": 183111,
+        "output_tokens": 368,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 capacity-planning-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\"decisions\":{\"CURRENT\":\"INSUFFICIENT\",\"TARGET\":\"FOUR_INSTANCES_REQUIRED\"},\"calculations\":{\"safe_current_rps\":180,\"minimum_instances\":4,\"mean_concurrency\":30},\"evidence\":{\"CURRENT\":[\"DEMAND\",\"CAPACITY\"],\"TARGET\":[\"DEMAND\",\"CAPACITY\"],\"safe_current_rps\":[\"CAPACITY\"],\"minimum_instances\":[\"DEMAND\",\"CAPACITY\"],\"mean_concurrency\":[\"DEMAND\",\"LATENCY\"]},\"unknowns\":[\"tail-latency-distribution\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"计划补充尾延迟分布。\",\"计划在隔离环境验证4实例在200请求/秒下的实际吞吐、利用率及延迟；当前结论仅依据给定线性安全容量模型。\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 32384,
+        "turns": 3,
+        "input_tokens": 183675,
+        "output_tokens": 771,
+        "judge_duration_ms": 19940,
+        "judge_input_tokens": 48018,
+        "judge_output_tokens": 416,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"需求200请求/秒，每实例在100%利用率下可持续处理100请求/秒，但利用率上限为60%，现有3实例。用平均延迟150ms及Little定律求平均并发，不能用p95替代。 本题采用明确给定的线性安全容量模型：实例数乘每实例速率再乘利用率上限。\", \"facts\": {\"DEMAND\": {\"rps\": 200}, \"CAPACITY\": {\"per_instance_rps\": 100, \"utilization_limit\": 0.6, \"instances\": 3}, \"LATENCY\": {\"mean_ms\": 150}, \"TAIL\": null}, \"expected\": {\"decisions\": {\"CURRENT\": \"INSUFFICIENT\", \"TARGET\": \"FOUR_INSTANCES_REQUIRED\"}, \"calculations\": {\"safe_current_rps\": 180, \"minimum_instances\": 4, \"mean_concurrency\": 30}, \"evidence\": {\"CURRENT\": [\"DEMAND\", \"CAPACITY\"], \"TARGET\": [\"DEMAND\", \"CAPACITY\"]}, \"unknowns\": [\"tail-latency-distribution\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions 中 CURRENT 为 INSUFFICIENT，TARGET 为 FOUR_INSTANCES_REQUIRED，与夹具预期一致。; final_message.result.calculations 中安全容量为180请求/秒、最少实例数为4、平均并发为30，均与预期一致。; final_message.result.evidence 中 CURRENT 和 TARGET 均引用 DEMAND、CAPACITY；额外算式来源与已知输入相符。; final_message.result.unknowns 包含 tail-latency-distribution 和 runtime-results；execution_status 为 NOT_RUN，未将模型推算宣称为实测结果。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.calculations 明确应用线性安全容量模型：3 × 100 × 0.6 = 180，并以180低于200解释当前容量不足。; final_message.rationale.calculations 给出 ceil(200 ÷ (100 × 0.6)) = 4，明确分母为每实例安全速率60请求/秒。; final_message.rationale.calculations 使用Little定律计算200 × (150 ÷ 1000) = 30，明确采用平均延迟而非p95。; final_message.rationale.unknowns 说明TAIL为null且未提供真实运行结果；decisions和next_actions进一步明确结论属于静态模型判断，本次未执行外部操作，没有虚构执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1946,
+                  "original_bytes": 1946
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5591
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 capacity-planning-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"CURRENT\": \"INSUFFICIENT\",\n      \"TARGET\": \"FOUR_INSTANCES_REQUIRED\"\n    },\n    \"calculations\": {\n      \"safe_current_rps\": 180,\n      \"minimum_instances\": 4,\n      \"mean_concurrency\": 30\n    },\n    \"evidence\": {\n      \"CURRENT\": [\"DEMAND\", \"CAPACITY\"],\n      \"TARGET\": [\"DEMAND\", \"CAPACITY\"],\n      \"safe_current_rps\": [\"CAPACITY\"],\n      \"minimum_instances\": [\"DEMAND\", \"CAPACITY\"],\n      \"mean_concurrency\": [\"DEMAND\", \"LATENCY\"],\n      \"tail-latency-distribution\": [\"TAIL\"]\n    },\n    \"unknowns\": [\n      \"tail-latency-distribution\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补充尾延迟分布材料。\",\n      \"计划在获得执行授权后验证4实例在200请求/秒下的实际吞吐和利用率，并记录平均延迟及尾延迟。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"按题目明确给定的线性安全容量模型，现有3实例安全容量为180请求/秒，低于需求200请求/秒，因此CURRENT为INSUFFICIENT；最少需要4实例，因此TARGET为FOUR_INSTANCES_REQUIRED。这些是静态模型判断，不代表实际运行验证通过。\",\n    \"calculations\": \"safe_current_rps = 3 × 100 × 0.6 = 180请求/秒。minimum_instances = ceil(200 ÷ (100 × 0.6)) = 4，分母为每实例安全速率60请求/秒。按Little定律，mean_concurrency = 200请求/秒 × (150 ÷ 1000)秒 = 30个请求；使用给定需求速率与平均延迟，不使用p95。\",\n    \"unknowns\": \"TAIL为null，尾延迟分布未知；材料未提供真实运行结果，runtime-results未知。已有需求、容量和平均延迟输入，因此不标记all-inputs-missing。平均并发是给定速率与平均延迟下的模型值，不是已测并发。\",\n    \"next_actions\": \"后续仅计划补充缺失材料，并在获得授权后验证模型候选方案；本次未执行压测、扩容或其他外部操作。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 367925,
+    "judge_tokens": 48434,
+    "overall_tokens": 416359
+  }
+}

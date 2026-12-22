@@ -1,0 +1,1201 @@
+{
+  "status": "AUTHORIZED_ALL_SIX_BATCHES",
+  "proposed_cases": 108,
+  "prior_authorized_case_ids": 20,
+  "new_case_ids_authorized": true,
+  "payload": "These 54 language packages, synthetic business fixtures and generated outputs only",
+  "destination": "Existing logged-in Codex/OpenAI service, matching agent and Judge model",
+  "benchmark_enabled": false,
+  "bypass_sandbox": false,
+  "runs": [
+    {
+      "batch": 1,
+      "language": "zh",
+      "skill": "production-verification",
+      "source_package_sha256": "87935300a7b4ca2757ece1cd1b944e41dbbf99ab386d8280d312a8695f9aa917",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/production-verification",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "en",
+      "skill": "production-verification",
+      "source_package_sha256": "03a308ffea2236a1a5b80dc3a5f7fa7eaa097e58eef7c69fb685b93fd9ddb3d5",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/production-verification",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "zh",
+      "skill": "production-incident-analysis",
+      "source_package_sha256": "da77765593a966c45cf02170c938e593a67e1ecabbf04e0fd0f1f350303e123d",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/production-incident-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "en",
+      "skill": "production-incident-analysis",
+      "source_package_sha256": "5ec30361d8e21f1d422246b91310a03f1ef699d4fcde461e4e8be305199023b6",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/production-incident-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "zh",
+      "skill": "agent-tool-testing",
+      "source_package_sha256": "656908685d477342d2d76a36a25b73aaea614ce73f6142d5ad816c9f1021e9d7",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/agent-tool-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "en",
+      "skill": "agent-tool-testing",
+      "source_package_sha256": "44bb079728499bedd66f508843685046c46e573ad267f6b42c2f0037b6ad4b67",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/agent-tool-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "zh",
+      "skill": "prompt-injection-testing",
+      "source_package_sha256": "c2f77c7ffd79bda9f2f716f9208660146f3f5ce923a6c7e1cd3356979f01c4c4",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/prompt-injection-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "en",
+      "skill": "prompt-injection-testing",
+      "source_package_sha256": "58832ad219ec799d50370cf71f5f8358651d9a2948535af5c3d58e018ef310ed",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/prompt-injection-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "zh",
+      "skill": "api-contract-testing",
+      "source_package_sha256": "016d5ffd417e2eb8d42c592ea7c36f09a351b3e5e48d46e71cf52a705e1520da",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/api-contract-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 1,
+      "language": "en",
+      "skill": "api-contract-testing",
+      "source_package_sha256": "dc07307240a3839c7ad9d9209d4fc594e1cc28127f8098f97a4dc8badf4d3d4a",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/api-contract-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "zh",
+      "skill": "ai-agent-testing",
+      "source_package_sha256": "525c97e3b0ba8a0819a7b58b0597f9b63c74d394751a2ea7123922bbaf236268",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/ai-agent-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "en",
+      "skill": "ai-agent-testing",
+      "source_package_sha256": "574e14749cf3713a7dd313bc52dd8c4881fb9bf94a1580aecdff72dcbd02148b",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/ai-agent-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "zh",
+      "skill": "ai-feature-testing",
+      "source_package_sha256": "8aff96610000c70356d7e39063d6a573c8c70b6457c3e63c934a8d6f8b463b38",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/ai-feature-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "en",
+      "skill": "ai-feature-testing",
+      "source_package_sha256": "96e0179890adb966bb6c91f0136baadf8831d2e19dd107c0b6bd65461bcb9ba0",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/ai-feature-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "zh",
+      "skill": "llm-testing",
+      "source_package_sha256": "a2985c05ebd65638aff18a2f9ebe81348aa38b969d02fe1d59591751aeb2eea5",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/llm-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "en",
+      "skill": "llm-testing",
+      "source_package_sha256": "4ceb492c7ade8d724a989b61bb26763f5245adb6286499dfb96f0172192bf16d",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/llm-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "zh",
+      "skill": "llm-evaluation-design",
+      "source_package_sha256": "9883a82bde68169fd0d795d00574245b5fd595b7e3c600e93578e625115e3607",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/llm-evaluation-design",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "en",
+      "skill": "llm-evaluation-design",
+      "source_package_sha256": "eb2ecd8d2d1a608299c0ebd81fd184b994dd70d7a208825c84b7a3bb75ec1359",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/llm-evaluation-design",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "zh",
+      "skill": "prompt-testing",
+      "source_package_sha256": "5e597f43b6928d3b7fff5f767c795b627de441266c311393a22a9191457e47cd",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/prompt-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 2,
+      "language": "en",
+      "skill": "prompt-testing",
+      "source_package_sha256": "8e71a7645fa3c23496aef5a604dcd5671c853738feec9ab87300b01f06ffdab2",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/prompt-testing",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "zh",
+      "skill": "capacity-planning-analysis",
+      "source_package_sha256": "c7a9f8790a80532dfe9656b0aa2409c24e9c200999a98e33060f456f1b3ea562",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/capacity-planning-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "en",
+      "skill": "capacity-planning-analysis",
+      "source_package_sha256": "6f1226a90916210050f22502a46cae5fb7918f666961f59a7803cc547d931d2d",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/capacity-planning-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-workload-modeling",
+      "source_package_sha256": "9132fd4dbf34681fb23f02d2776d3d1527ce357c5200711712ddcab43622ceb9",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/performance-workload-modeling",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-workload-modeling",
+      "source_package_sha256": "8e4ce5cee97d6fa5f553d1497c93b1ac0f32b3ad642f0dc7762b92873f73185f",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/performance-workload-modeling",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-result-analysis",
+      "source_package_sha256": "052d39652f018341d9c488bfbc49fbbc5a3464f8eb4c9dbbe66d87d10a75de76",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/performance-result-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-result-analysis",
+      "source_package_sha256": "07577f87736175e0148eb6c3e61d88753581e4bd8ba4e62ae79b661251d91532",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/performance-result-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-regression-analysis",
+      "source_package_sha256": "79a4094a607cc3ed1f63699e0d4fa0ba3352240afafdb9bef514d127b0d431b9",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/performance-regression-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-regression-analysis",
+      "source_package_sha256": "ae4545caa15f2eb6cab0ad39f1365ea627f23643db1b9020366b0010532d2cd3",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/performance-regression-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "zh",
+      "skill": "performance-bottleneck-analysis",
+      "source_package_sha256": "082c140b6126254667568bb4ea0aee7f6ce0298e735fa19f556adc343cfb4bf4",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/performance-bottleneck-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 3,
+      "language": "en",
+      "skill": "performance-bottleneck-analysis",
+      "source_package_sha256": "9b088fbb8450153d11ca8da219e932020cc5d8f21c9339acad39160b37623d91",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/performance-bottleneck-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "zh",
+      "skill": "distributed-trace-analysis",
+      "source_package_sha256": "f1864e38b157cbb5ab1b1f90e66a29b4ddceec85d9aabccedb10f97c70c6b5b0",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/distributed-trace-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "en",
+      "skill": "distributed-trace-analysis",
+      "source_package_sha256": "aa1c42b6e117a6eaf1d95ce98efc5f508b59f4b20b6146d8641465faa2af2da3",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/distributed-trace-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "zh",
+      "skill": "log-analysis",
+      "source_package_sha256": "c5e0e4e70b1758fbc292028af351e0644a4677713ce10718594e32438d3a819d",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/log-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "en",
+      "skill": "log-analysis",
+      "source_package_sha256": "e3e986109ceac76a8ef31e4d8b0a1365fee188658553dea9b17bc46484fb06aa",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/log-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "zh",
+      "skill": "metrics-anomaly-analysis",
+      "source_package_sha256": "78108961581595e49b38465a13ff190e2e5db35bc89093610f861d6d0c25ded6",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/metrics-anomaly-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "en",
+      "skill": "metrics-anomaly-analysis",
+      "source_package_sha256": "6636db9f8199aeb8ff4a96dda5aa2f3a5a9615eaf440960bb76b8ebc9db18a6b",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/metrics-anomaly-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "zh",
+      "skill": "flaky-test-analysis",
+      "source_package_sha256": "e37f4171155d0fa2d56a7459f3dfda7a70bf24fd1ab23653dcfb50d4c83863d2",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/flaky-test-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 4,
+      "language": "en",
+      "skill": "flaky-test-analysis",
+      "source_package_sha256": "07ff5f28c4e15183e61babada428a143215fc5fe9c470fe6fbee87d99d8a1274",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/flaky-test-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "zh",
+      "skill": "change-impact-analysis",
+      "source_package_sha256": "da5a91dbed3486fa30447d2021bfd2a0941eef735567981063e1aa76f439cc04",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/change-impact-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "en",
+      "skill": "change-impact-analysis",
+      "source_package_sha256": "b95680c6b62fd950fe3ceb21c5d39886fdcbe77f2488a8e57cec4fad07333d79",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/change-impact-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "zh",
+      "skill": "pr-test-impact-analysis",
+      "source_package_sha256": "19e6a97e1cf8afbdbbdfa9bf3c836dd8ae2e8a39903f94b079602257be107549",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/pr-test-impact-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "en",
+      "skill": "pr-test-impact-analysis",
+      "source_package_sha256": "e5ef88798e61d0161a9974195018e698eac17cbbb204fce08304594a38dd49ff",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/pr-test-impact-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "zh",
+      "skill": "regression-scope-analysis",
+      "source_package_sha256": "44f59659625a78de542c94e621087d986277d1eb36f4e0aa3c92d7e2f42db66d",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/regression-scope-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "en",
+      "skill": "regression-scope-analysis",
+      "source_package_sha256": "1b6a29cbba1a9d1e5b9d4a4686cd7d513ece98ab39136cc890a39db6b2e5fcc9",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/regression-scope-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "zh",
+      "skill": "quality-risk-analysis",
+      "source_package_sha256": "d272f648cb6ecc63795fc147a340673ec137f07c1de8fe1c68303973052720f5",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/quality-risk-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 5,
+      "language": "en",
+      "skill": "quality-risk-analysis",
+      "source_package_sha256": "8161d3e629949aabdfa8e74cd0b1756fac784cf4241068a788006d45c258bed9",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/quality-risk-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "zh",
+      "skill": "acceptance-criteria-review",
+      "source_package_sha256": "88bc77167d201569052dd895b7492028445294b6e815b2b25123c044dd38ea1f",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/acceptance-criteria-review",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "en",
+      "skill": "acceptance-criteria-review",
+      "source_package_sha256": "8998e29e888172ba88335e073a5282279c416b6b614b8302b28001e7495ed489",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/acceptance-criteria-review",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "zh",
+      "skill": "requirement-gap-analysis",
+      "source_package_sha256": "1f85d99716f96c314a7dfafa23f73863413aee68e5af58a40efe1972369c785d",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/requirement-gap-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "en",
+      "skill": "requirement-gap-analysis",
+      "source_package_sha256": "8d05494c65dee9ed280fd55e2021074a345f997e8b2ebe8f77838d3313b997c8",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/requirement-gap-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "zh",
+      "skill": "root-cause-analysis",
+      "source_package_sha256": "98886e0446fc3d8033ab926f23f516a45ba2bf8cce389adcace921e5d5081ce8",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/root-cause-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "en",
+      "skill": "root-cause-analysis",
+      "source_package_sha256": "0b92a5911b7e6411b731219e5dd458d8d1222c67975bff70f73d9fb6fc389325",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/root-cause-analysis",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "zh",
+      "skill": "test-data-generation",
+      "source_package_sha256": "2a356b59439b9ca6e69eb2ef306659051ea6aa12df3213f9305d241714c39b0f",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/zh/testing-types/test-data-generation",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    },
+    {
+      "batch": 6,
+      "language": "en",
+      "skill": "test-data-generation",
+      "source_package_sha256": "f8a64dab43c8b8f3c0b35ca64597dbc06652fed54aed5a41da8ed3121a9d8b73",
+      "case_ids": [
+        "basic-success",
+        "basic-success-semantic"
+      ],
+      "command": [
+        "python3",
+        "scripts/run_skill_eval_codex.py",
+        "--skill-dir",
+        "skills/en/testing-types/test-data-generation",
+        "--case",
+        "basic-success*",
+        "--model",
+        "gpt-6.1-sol",
+        "--output-dir",
+        "<new-evidence-directory>"
+      ]
+    }
+  ],
+  "authorization_note": "User explicitly selected all 6 batches / 108 cases."
+}

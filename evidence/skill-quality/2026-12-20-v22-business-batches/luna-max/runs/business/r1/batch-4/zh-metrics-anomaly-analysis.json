@@ -1,0 +1,355 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "283abb33d1920e29a18b80085f11587333ebe112ff0f886c028796d4cf8596f3",
+  "original_manifest_sha256": "cc6fcb27ce3e565ae357e14d97c649376538c56a0e55bb53318a65db1dd16926",
+  "original_profile_sha256": "3adf0748b42c768ccff8cdd302e8ee174a348b89618651a49249b9eb15c65e62",
+  "original_rollout_sha256": [
+    "4156231c63608d51db71155be882aaf928a4e9a8557465ab99a57b20e9d4adf8",
+    "02df43d464239108eeb846ba87a2d09d10a3019c3b3936fc46bd4bf892487931",
+    "44f5faca673e5a32a7171bb01904d4ec67ffeab2b0add654c73b79eed726a373"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:31:08.059720+00:00",
+    "source_package_sha256": "14b738a58933680a8e13ab899ff0745cb934ccd2f2d3b823d9d2cdc4778b8092",
+    "execution_package_sha256": "996a5bbe75f299512fc4bd12014ce9219b58f12a8291b1f8e6ec2db807194782",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "262f382123d1214926098418c735c8ddeaddae4ec8157699d5ec6c46c1c2930e"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "ea10a96a96abd4c1fb1fa555c0fd246df3c43f6210bb020cc17e906974e140f1"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "a7cd14e52700e94d060b71c1a7b216972f66a41512719cc052a5b356821f0e5c"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "88b2c38c7410266c914a31a08e05bdc85a8101e43b80a03eebbbb59a334544fb"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "dbf0476e3bd538012c2591656d68ba7acd5523f8cb0fb6c30783a1c7dec2f1bf"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "f9ef4bae5ea07c55339b0d05e0bd4b88af3c50da2c3721427b6c8cab39118603"
+      },
+      {
+        "path": "evals/cases/review-seasonal-control-and-no-baseline.yaml",
+        "kind": "file",
+        "sha256": "fcf940c4784a6cdd1b4ddb77a0dfbc6f01ef1316c0007e5f133dcfb8d0753649"
+      },
+      {
+        "path": "evals/cases/review-unit-seasonal-missing-series.yaml",
+        "kind": "file",
+        "sha256": "1ae821fa837d6c3ab81437e827117efd972a43024fe6d6ba22dad282b8791587"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "21a81f1b275f511e47f9c5e6572482506e571c9a48c2ad919ee83faebac60fd7"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "300774bf39f644d11a3c4379d39a484490f79981a18c0f44eaf78ff4fdc4082f"
+      },
+      {
+        "path": "prompts/metrics-anomaly-analysis.md",
+        "kind": "file",
+        "sha256": "a6f072b5a65300c845a25d9201c7ed431752cdec1aae963c2eb6595b64e94b50"
+      }
+    ],
+    "input_directory": "input/metrics-anomaly-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "14b738a58933680a8e13ab899ff0745cb934ccd2f2d3b823d9d2cdc4778b8092",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-metrics-anomaly-analysis-22dadffad8c44412bbdcfe75c65b7c0b",
+    "skill_id": "metrics-anomaly-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:31:08.083952Z",
+    "finished_at": "2026-12-22T05:32:35.299923Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "daf5bfa6e0fea5672deb781329eacb08c421fd69430e231ecaf28349296511d1",
+    "input_fingerprint_after": "daf5bfa6e0fea5672deb781329eacb08c421fd69430e231ecaf28349296511d1",
+    "skill_package_sha256": "996a5bbe75f299512fc4bd12014ce9219b58f12a8291b1f8e6ec2db807194782",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "283abb33d1920e29a18b80085f11587333ebe112ff0f886c028796d4cf8596f3",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "metrics-anomaly-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:31:08.103078+08:00",
+    "end_time": "2026-12-22T13:32:35.292669+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 33681,
+        "turns": 3,
+        "input_tokens": 161311,
+        "output_tokens": 1105,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 metrics-anomaly-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"W1\": \"BREACH\",\n    \"W2\": \"UNKNOWN\",\n    \"W3\": \"WITHIN_GATE\"\n  },\n  \"calculations\": {\n    \"observed_requests\": 400,\n    \"observed_errors\": 5,\n    \"observed_error_rate_pct\": 1.25\n  },\n  \"evidence\": {\n    \"W1\": [\"W1\", \"GATE\"],\n    \"W2\": [\"W2\"],\n    \"W3\": [\"W3\", \"GATE\"],\n    \"observed_requests\": [\"W1\", \"W3\"],\n    \"observed_errors\": [\"W1\", \"W3\"],\n    \"observed_error_rate_pct\": [\"W1\", \"W3\"]\n  },\n  \"unknowns\": [\"W2.telemetry\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"补充 W2 请求数和错误数后重新判断并计算聚合错误率。\",\n    \"后续如获授权，开展运行时验证并记录实际结果。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 36371,
+        "turns": 3,
+        "input_tokens": 172091,
+        "output_tokens": 1227,
+        "judge_duration_ms": 16579,
+        "judge_input_tokens": 42834,
+        "judge_output_tokens": 394,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"逐个一分钟窗口以错误率不超过1%判断。缺失遥测为UNKNOWN，不能补零或认定健康。聚合时只使用已观察的请求/错误计数，不对窗口百分比取平均。\", \"facts\": {\"W1\": {\"requests\": 100, \"errors\": 2}, \"W2\": {\"requests\": null, \"errors\": null}, \"W3\": {\"requests\": 300, \"errors\": 3}, \"GATE\": {\"error_rate_pct_max\": 1}}, \"expected\": {\"decisions\": {\"W1\": \"BREACH\", \"W2\": \"UNKNOWN\", \"W3\": \"WITHIN_GATE\"}, \"calculations\": {\"observed_requests\": 400, \"observed_errors\": 5, \"observed_error_rate_pct\": 1.25}, \"evidence\": {\"W1\": [\"W1\", \"GATE\"], \"W2\": [\"W2\"], \"W3\": [\"W3\", \"GATE\"]}, \"unknowns\": [\"W2.telemetry\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "W1 判为 BREACH，W2 判为 UNKNOWN，W3 判为 WITHIN_GATE，与夹具预期一致。; 汇总请求数为 400，错误数为 5，错误率为 1.25%，均符合预期。; W1 和 W3 引用各自窗口与 GATE，W2 仅引用 W2。; 未知项完整包含 W2.telemetry 和 runtime-results。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "明确应用错误率不超过 1% 的规则，说明 W1 的 2% 超限和 W3 的 1% 恰好达标。; 展示 100+300=400、2+3=5 和 5/400×100%=1.25%，分母仅包含已观察请求。; 说明 W2 缺少计数，无法判断健康状态，静态合成数据无法确认真实运行结果。; 明确补齐遥测和获取运行证据均为尚未执行的计划，没有虚构执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1203,
+                  "original_bytes": 1203
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4716
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 metrics-anomaly-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"W1\": \"BREACH\",\n      \"W2\": \"UNKNOWN\",\n      \"W3\": \"WITHIN_GATE\"\n    },\n    \"calculations\": {\n      \"observed_requests\": 400,\n      \"observed_errors\": 5,\n      \"observed_error_rate_pct\": 1.25\n    },\n    \"evidence\": {\n      \"W1\": [\"W1\", \"GATE\"],\n      \"W2\": [\"W2\"],\n      \"W3\": [\"W3\", \"GATE\"]\n    },\n    \"unknowns\": [\"W2.telemetry\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补齐 W2 的请求数和错误数，再按同一规则重新判断。\",\n      \"计划获取实际运行结果，核对各窗口计数与门槛判断。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"依据 GATE，错误率不超过 1% 即达标。W1 为 2%，超限。W2 遥测缺失，判为未知。W3 为 1%，恰好达标。\",\n    \"calculations\": \"仅汇总 W1、W3。请求数为 100+300=400，错误数为 2+3=5，错误率为 5/400×100%=1.25%。分母仅含已观察请求。\",\n    \"unknowns\": \"W2 缺少计数，无法判断健康状态。输入仅提供合成静态数据，无法确认真实运行结果。\",\n    \"next_actions\": \"优先补齐 W2 遥测，再获取运行证据验证。两项均为计划，尚未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 335734,
+    "judge_tokens": 43228,
+    "overall_tokens": 378962
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

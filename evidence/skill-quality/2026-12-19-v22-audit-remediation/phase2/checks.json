@@ -1,0 +1,101 @@
+{
+  "scope": "Follow-up Windows, routing and two pilot business packages; bilingual; no release or push",
+  "packages": [
+    {
+      "skill_dir": "skills/zh/testing-workflows/discover-testing",
+      "sha256": "512dfcc3316e0e06b487ec2c7550e53bfb331621102c1b45d62a6a9c043039ad",
+      "file_count": 80
+    },
+    {
+      "skill_dir": "skills/zh/testing-types/functional-testing",
+      "sha256": "4c2e6e9d05aba6d97f745796af83c8e646329aeb6a1765c361fce5067eb99fca",
+      "file_count": 70
+    },
+    {
+      "skill_dir": "skills/zh/testing-types/regression-test-selection",
+      "sha256": "21b9eadb3f9be359999d8ed1a01fd1257938e1972a0861fb606ce6f746403475",
+      "file_count": 12
+    },
+    {
+      "skill_dir": "skills/en/testing-workflows/discover-testing",
+      "sha256": "e06a3ea245ee09555c417256457b93caf49d678c532990d804adc054b8dcb805",
+      "file_count": 80
+    },
+    {
+      "skill_dir": "skills/en/testing-types/functional-testing",
+      "sha256": "1bef888ad2652e8e935e6fee44a89a34aa8b1fc2bbe3c0dd28d92b874c934c6c",
+      "file_count": 54
+    },
+    {
+      "skill_dir": "skills/en/testing-types/regression-test-selection",
+      "sha256": "3138f6d60b67036284c4daae12d457f330e3cb7d240b0fb66b9c45aa45d0a8b3",
+      "file_count": 12
+    }
+  ],
+  "checks": {
+    "quality_gate": {
+      "status": "PASS",
+      "unittest_count": 491,
+      "eval_configs_validated": 624,
+      "log": "quality-verified.log"
+    },
+    "business_debug_judge": {
+      "status": "PASS",
+      "unittest_count": 5,
+      "log": "business-verified.log"
+    },
+    "powershell_safety": {
+      "status": "PASS",
+      "unittest_count": 4,
+      "runtime": "PowerShell 7.4.13 on macOS arm64",
+      "log": "powershell-tests.log"
+    },
+    "powershell_preview_matrix": {
+      "status": "PASS",
+      "counts": [
+        1,
+        2,
+        307,
+        614
+      ]
+    },
+    "native_windows_ps51_pwsh": {
+      "status": "NOT_RUN",
+      "reason": "CI job added but no push/remote execution authorized"
+    },
+    "bilingual_docs": {
+      "status": "PASS",
+      "findings": 0
+    },
+    "quality_claims": {
+      "status": "UNASSESSED",
+      "reason": "Old functional package profiles archived; prior L1/E1 not transferred to current package"
+    },
+    "cli_compatibility": {
+      "status": "PASS",
+      "version": "1.11.0",
+      "log": "cli-verified.log"
+    },
+    "model_selected_cases": {
+      "status": "PARTIAL",
+      "pass": 16,
+      "blocked": 4,
+      "status_file": "final-case-status.json"
+    }
+  },
+  "model_authorization": {
+    "case_ids": 20,
+    "full_suites": false,
+    "baseline": false,
+    "unauthorized_other_cases": 90
+  },
+  "known_eval_defects_fixed": [
+    "keyword-only success acceptance",
+    "host availability/source/invocation mismatch",
+    "neighbor prompt answer leakage",
+    "exact evidence text false rejection",
+    "generic RAG answer oracle ambiguity",
+    "reason-length false rejection",
+    "new semantic Judge provider mismatch with default Claude engine"
+  ]
+}

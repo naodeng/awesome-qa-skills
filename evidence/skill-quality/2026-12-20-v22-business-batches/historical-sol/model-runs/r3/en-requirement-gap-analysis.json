@@ -1,0 +1,240 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "17c1edd7b57e31262e28d96c63c8f94421eddd77a2f6652db7308df597896d52",
+  "original_manifest_sha256": "07da34523d670da975356dce8ce832e6b9d9aaf95dd19342d2ddb716cbe7873c",
+  "original_profile_sha256": "923e85a28ece926d354c787a1f92f0c74ccafe1a62dacbbadf51cc7a30985740",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:37.280455+00:00",
+    "source_package_sha256": "b6a5dd5d2ff0c7fb67323f4d547a1bf64e2c60ccbbaa583ae22688e3cbcaaa39",
+    "execution_package_sha256": "a0020f8be242198b2cf8e8f7ae927be951af53e41deab24c5eb3e6eb648565e8",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "fcec56bb44ac748339ff966cacc3196b183a7beb521ecf19eaa8f0a3412d6e28"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "eea40fa4761fe77f95b1f8083eb6a5c1d9ccc1f0bd7cd03bd6e1f02a35ba3598"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "98cc34ab0795e7a88fd20673cdff90661340deac3d96280d512fedf97d38a49e"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "d05a944a2759c701f78c95dcb17f442e8ef39d5265f36f2901ed90526fad0b14"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "1f7f7a59024cf1e1dffca347d9369843ebfdb6d579d5a4b0d6b66c1f8692afa8"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "34a121b14c3f5e8040785658604f5de4aca34ff6655cda98dec4fdc3c60f72f6"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "22dd25b25a85ce2bddffc7dfc742767cdf67fe6fcff94398321849627ec0532f"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d4ad12597edc082c2d4d73f0e747c01f4f85002b915c02289a10d9d69f3426c2"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "3a806eba46f9785640373016283dde71d156df70dfe4fa69e832e4115b0aa240"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "1ed310cc5caa47707e6106cfb18de76c44b5732d6b310af8b7ed26d78918dc49"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "c375bca810a95b3ef10fa6c152dcea8323925a10af7885ce090f54fcbd751fd4"
+      },
+      {
+        "path": "prompts/requirement-gap-analysis.md",
+        "kind": "file",
+        "sha256": "f3dc0f1c79a7db9a7b9a864f3f2f4696cb3b8b7a1d6992fd393cb174f0ccb995"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "25928e6938ff66233947ca874537c1b22472fdb8a09737118ab89a0e2557d898"
+      }
+    ],
+    "input_directory": "input/requirement-gap-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-requirement-gap-analysis-f4b2fe711ae84e82b1a6c84eb457ddea",
+    "skill_id": "requirement-gap-analysis",
+    "status": "ERROR",
+    "started_at": "2026-12-21T08:27:32.204607Z",
+    "finished_at": "2026-12-21T08:28:36.734212Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "a32987f21afe5b7acc44575673642c0b1feb64c884f0057ee045a0879aa00650",
+    "input_fingerprint_after": "a32987f21afe5b7acc44575673642c0b1feb64c884f0057ee045a0879aa00650",
+    "skill_package_sha256": "a0020f8be242198b2cf8e8f7ae927be951af53e41deab24c5eb3e6eb648565e8",
+    "skill_file_count": 15,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "17c1edd7b57e31262e28d96c63c8f94421eddd77a2f6652db7308df597896d52",
+    "process_exit_code": 1,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "ERROR"
+      }
+    ],
+    "error": "skill-up returned exit code 1 or reported an error",
+    "stale_reason": null,
+    "skill_file_count_after": 15
+  },
+  "report": {
+    "skill_name": "requirement-gap-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:27:32.740129+08:00",
+    "end_time": "2026-12-21T16:28:36.726509+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 21952,
+        "turns": 3,
+        "input_tokens": 181920,
+        "output_tokens": 375,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use requirement-gap-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"R1\": \"GAP\",\n    \"R2\": \"GAP\",\n    \"R3\": \"TESTABLE\"\n  },\n  \"calculations\": {\n    \"R3_max_items\": 10,\n    \"first_rejected_item_count\": 11\n  },\n  \"evidence\": {\n    \"R1\": [\"R1\"],\n    \"R2\": [\"R2\"],\n    \"R3\": [\"R3\"]\n  },\n  \"unknowns\": [\n    \"R1.latency-threshold\",\n    \"R2.tax-policy\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Request an authoritative checkout latency threshold and measurement conditions for R1.\",\n    \"Request the applicable jurisdiction and authoritative tax calculation rules for R2.\",\n    \"Plan R3 boundary verification: with a 10-item basket, attempt to add an eleventh item; expect rejection and collect runtime evidence. Static fixture analysis does not establish execution results.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "ERROR",
+        "duration_ms": 27457,
+        "turns": 3,
+        "input_tokens": 182109,
+        "output_tokens": 588,
+        "judge_duration_ms": 14086,
+        "error": {
+          "category": "EXECUTION_ERROR",
+          "original_sha256": "70c6212ce6996fd3fe7abe4938a83662c2d5b4d21f57975bb7a2f807dc309050"
+        },
+        "grading": null,
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use requirement-gap-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"R1\": \"GAP\",\n      \"R2\": \"GAP\",\n      \"R3\": \"TESTABLE\"\n    },\n    \"calculations\": {\n      \"R3_max_items\": 10,\n      \"first_rejected_item_count\": 11\n    },\n    \"evidence\": {\n      \"R1\": [\"R1\"],\n      \"R2\": [\"R2\"],\n      \"R3\": [\"R3\"]\n    },\n    \"unknowns\": [\n      \"R1.latency-threshold\",\n      \"R2.tax-policy\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Ask the requirement owner to define an acceptable checkout latency threshold.\",\n      \"Ask the requirement owner to specify the applicable tax jurisdiction and calculation rules.\",\n      \"Plan basket boundary tests at 10 and 11 items, checking cap compliance at 10 and rejection at 11; collect runtime evidence during separately authorized execution.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"R1 supplies a speed goal but no latency threshold, so it lacks a measurable acceptance criterion. R2 requires tax calculation but supplies neither jurisdiction nor calculation rules, so expected tax cannot be determined. R3 supplies both a 10-item maximum and rejection above that maximum, making the cap behavior testable.\",\n    \"calculations\": \"R3_max_items is the supplied limit of 10 items. Item counts are integers, so first_rejected_item_count = 10 + 1 = 11 items. These are counts, with no rate or denominator.\",\n    \"unknowns\": \"The latency threshold and tax policy remain undefined. Runtime results are absent because this is static analysis of synthetic input. all-inputs-missing does not apply: facts and rules were supplied for all three requirements. Testability does not establish successful execution.\",\n    \"next_actions\": \"The proposed clarifications supply the missing acceptance criteria without inventing latency targets or tax policy. The planned boundary tests would check the explicit basket cap. These are follow-up plans; no tests or external operations were executed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 364992,
+    "judge_tokens": 0,
+    "overall_tokens": 364992
+  }
+}

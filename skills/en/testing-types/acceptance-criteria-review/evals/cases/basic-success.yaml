@@ -1,29 +1,14 @@
 id: basic-success
-title: "Acceptance Criteria Review: domain-complete scenario"
-description: |
-  Checks that the skill produces domain-specific, evidence-based, prioritized, executable output.
-
+title: Recomputable business decisions, sources and evidence gaps
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"An acceptance criterion must have a measurable observation and threshold. AC1 only says checkout is fast. AC2 specifies p95<=300ms at100 requests/s for5minutes. Evaluate testability, not whether either system passed.\",\n  \"facts\": {\n    \"AC1\": \"checkout is fast\",\n    \"AC2\": {\n      \"p95_ms_max\": 300,\n      \"rps\": 100,\n      \"duration_minutes\": 5\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"AC1\",\n      \"AC2\"\n    ],\n    \"decision_values\": [\n      \"GAP\",\n      \"TESTABLE\"\n    ],\n    \"calculation_keys\": [\n      \"AC2_limit_ms\",\n      \"AC2_duration_seconds\"\n    ],\n    \"source_ids\": [\n      \"AC1\",\n      \"AC2\"\n    ],\n    \"gap_ids\": [\n      \"AC1.latency-threshold\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    Use the acceptance-criteria-review skill for this scenario: a membership refund feature with partial refunds, coupon restoration, role-based approval, and duplicate submission. The basic scope is available. Provide risk priorities, core execution items, expected results or decision criteria, evidence, and open questions.
-
+  prompt: 'Use acceptance-criteria-review. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.'
 expect:
-  must_contain:
-    - "Task Understanding"
-    - "Input Audit"
-    - "Risks"
-    - "P0"
-    - "expected"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Task Understanding"
-          - "Input Audit"
-          - "Risks"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

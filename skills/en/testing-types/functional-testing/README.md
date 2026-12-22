@@ -25,3 +25,7 @@ bash ./scripts/install-skills-mac.sh --tool codex --lang en --skill functional-t
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang en -Skill functional-testing
 ```
+
+## Evaluation notes
+
+Deterministic facts and open explanations are assessed separately. `evals/graders/` checks fixture business relations or host availability; semantic quality uses the corresponding rubric or independent review. Script success is not runtime success.

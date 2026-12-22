@@ -1,0 +1,66 @@
+{
+  "quality_gate": {
+    "status": "PASS",
+    "unittest_count": 512,
+    "skill_up": "0.12.0",
+    "powershell": "7.4.13 on macOS",
+    "log": "logs/quality-final-luna.log"
+  },
+  "cli_gate": {
+    "status": "PASS",
+    "skills_cli": "1.11.0",
+    "log": "logs/cli-final-luna.log",
+    "additional_compatibility_smoke": {
+      "status": "PASS",
+      "skills_cli": "1.7.0",
+      "scope": "Local discovery and isolated Codex installation using the cached CLI.",
+      "log": "logs/cli-1.7-smoke.log"
+    }
+  },
+  "business_model": {
+    "status": "PASS",
+    "cases": 108,
+    "model": "gpt-6-luna",
+    "effort": "max",
+    "judge": "openai/gpt-6-luna"
+  },
+  "original_model": {
+    "status": "PASS",
+    "cases": 20,
+    "model": "gpt-6-luna",
+    "effort": "max"
+  },
+  "native_windows_ci": {
+    "status": "PASS",
+    "head_sha": "b50448b90d44081c29a7eba1a0b335fa7875bfbc",
+    "workflow_url": "https://github.com/naodeng/awesome-qa-skills/actions/runs/50999248775",
+    "runtimes": {
+      "powershell": {
+        "status": "PASS",
+        "tests": 4
+      },
+      "pwsh": {
+        "status": "PASS",
+        "tests": 4
+      }
+    },
+    "scope": "Isolated installer safety tests on Windows hosted runners."
+  },
+  "natural_host_discovery": {
+    "status": "NOT_RUN"
+  },
+  "independent_model_or_human_review": {
+    "status": "NOT_RUN"
+  },
+  "remote_ci": {
+    "head_sha": "b50448b90d44081c29a7eba1a0b335fa7875bfbc",
+    "project_quality": {
+      "status": "PASS",
+      "url": "https://github.com/naodeng/awesome-qa-skills/actions/runs/50999248775"
+    },
+    "plugin_security_scan": {
+      "status": "PASS",
+      "url": "https://github.com/naodeng/awesome-qa-skills/actions/runs/50999249131"
+    }
+  }
+}

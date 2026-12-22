@@ -1,0 +1,22 @@
+{
+  "batch": 2,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "ai-feature-testing",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "4bee561f4033ef03e94d69b4863301ea4b4253631e7aa0c5debaead11ca65d72",
+      "after": "8a5b9282e56ae4325f8d276dfa23a7562b3727014e06630e64d902c5c9617a1b"
+    },
+    {
+      "language": "en",
+      "skill": "ai-feature-testing",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "93b57ce3f8d0f7785b6003f2423dbb4ff6d04d5ebf09bb91db0aec08f0601188",
+      "after": "c6597f0f7d3ca19b07948bdcecb4012e73f744112480daf8164d478bb8282e1a"
+    }
+  ]
+}

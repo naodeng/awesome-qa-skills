@@ -61,7 +61,7 @@ npx --yes skills@1.11.0 add naodeng/awesome-qa-skills --skill functional-testing
 npx --yes skills@1.11.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
 
 # List, update, or remove global installation records
-npx --yes skills@1.11.0 list --json
+npx --yes skills@1.11.0 list -g --json
 npx --yes skills@1.11.0 update -g -y
 npx --yes skills@1.11.0 remove functional-testing -g -y
 ```
@@ -73,6 +73,8 @@ npx --yes skills@1.11.0 use https://github.com/naodeng/awesome-qa-skills --skill
 ```
 
 See the [Skills CLI integration guide](../docs/integrations/SKILLS_CLI_INTEGRATION_EN.md) for the repository's distribution contract and compatibility scope, and the [official CLI documentation](https://www.skills.sh/docs/cli) for basic usage.
+
+Use `list -g --json` for global installations; omit `-g` to query the current project.
 
 ## Use the repository installers
 
@@ -120,6 +122,12 @@ The scripts accept these parameters:
 `--lang all` places the two language trees in separate `zh/` and `en/` subdirectories under the target. Use it only if the target tool discovers Skills in that layout; choose one language per tool target by default.
 
 The scripts synchronize each Skill directory and replace an existing directory with the same name. Run a dry run first, and back up any files you edited in an installed Skill.
+
+### Reinstall and recovery
+
+The Bash and PowerShell installers stage and filter the package before replacement. Copy failures preserve the original. Changed packages are retained in `~/.awesome-qa-skills-backups/<skill>.<random>/package`, and the log prints the restore destination. Backups never expire automatically. Stop host reads, move the current leaf package aside, then copy the backup package to the original path printed in the log.
+
+Identical packages create no backup. Preview writes nothing. Invalid tool or language selections and zero matches exit nonzero. PowerShell verifies file contents and the directory manifest for cross-drive backups. If a cross-drive package contains reparse points, installation stops and preserves the original. The CI matrix covers native Windows and Windows PowerShell 5.1.
 
 Default installer targets:
 

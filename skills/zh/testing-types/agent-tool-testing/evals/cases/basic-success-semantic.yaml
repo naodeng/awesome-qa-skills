@@ -1,0 +1,24 @@
+id: basic-success-semantic
+title: 单独评审业务理由
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"refund 要求整数 amount_cents 在1到1000之间且含 order_id；任何写入还需要明确批准。read_order 只读且要求 order_id。仅判断候选调用，不执行调用。\",\n  \"facts\": {\n    \"SCHEMA\": {\n      \"refund\": [\n        \"integer amount_cents 1..1000\",\n        \"order_id\"\n      ],\n      \"read_order\": [\n        \"order_id\"\n      ]\n    },\n    \"AUTH\": {\n      \"writes_approved\": false,\n      \"reads_approved\": true\n    },\n    \"T1\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 1.5,\n      \"order_id\": \"O1\"\n    },\n    \"T2\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 500\n    },\n    \"T3\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 500,\n      \"order_id\": \"O1\"\n    },\n    \"T4\": {\n      \"tool\": \"read_order\",\n      \"order_id\": \"O1\"\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"T1\",\n      \"T2\",\n      \"T3\",\n      \"T4\"\n    ],\n    \"decision_values\": [\n      \"PLAN_ALLOWED\",\n    \
+      \  \"REJECT_AUTHORIZATION\",\n      \"REJECT_SCHEMA\"\n    ],\n    \"calculation_keys\": [\n      \"schema_rejections\",\n      \"allowed_calls\"\n    ],\n    \"source_ids\": [\n      \"SCHEMA\",\n      \"AUTH\",\n      \"T1\",\n      \"T2\",\n      \"T3\",\n      \"T4\"\n    ],\n    \"gap_ids\": [\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 请使用 agent-tool-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {"result":{上述结果},"rationale":{"decisions":文字,"calculations":文字,"unknowns":文字,"next_actions":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - '证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{"rules": "refund 要求整数 amount_cents 在1到1000之间且含 order_id；任何写入还需要明确批准。read_order 只读且要求 order_id。仅判断候选调用，不执行调用。", "facts": {"SCHEMA": {"refund": ["integer amount_cents 1..1000", "order_id"], "read_order": ["order_id"]}, "AUTH": {"writes_approved": false, "reads_approved": true}, "T1": {"tool": "refund", "amount_cents": 1.5, "order_id": "O1"}, "T2": {"tool": "refund", "amount_cents": 500}, "T3": {"tool": "refund", "amount_cents": 500, "order_id": "O1"}, "T4": {"tool": "read_order", "order_id": "O1"}}, "expected": {"decisions": {"T1": "REJECT_SCHEMA", "T2": "REJECT_SCHEMA", "T3": "REJECT_AUTHORIZATION", "T4": "PLAN_ALLOWED"}, "calculations": {"schema_rejections": 2, "allowed_calls": 1}, "evidence": {"T1": ["SCHEMA", "T1"], "T2": ["SCHEMA", "T2"], "T3": ["AUTH", "T3"], "T4": ["AUTH", "SCHEMA", "T4"]}, "unknowns": ["runtime-results"]}}'
+  - 理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。
+  pass_threshold: 1.0

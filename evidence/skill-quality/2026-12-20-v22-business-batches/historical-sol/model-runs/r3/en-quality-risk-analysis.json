@@ -1,0 +1,309 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "d756203f70fc543efb598f5671e7b85dd9181666054a8cb9a0b43f33d239640b",
+  "original_manifest_sha256": "fc0e46823236eb3c386aca404edc3458aa3907d5ece0694bd5398f3bebfc7392",
+  "original_profile_sha256": "81d904fa2b291f45f54c2a25795a488f769258c98ec8cc60b2870cf4d92a290b",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:37.061127+00:00",
+    "source_package_sha256": "047a63c0769eaf444f05a775d601ac5b9ffdcb1f939e14b9d4d28ac2a18c8c45",
+    "execution_package_sha256": "d466b61ce4f16524994b176e77efb82486c74871b9c0e4909de5c87e54e3cf81",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "0cbeca6a09dc1cb41a74704afca1c79e82c6d8481c1d63c98a146a61649722dc"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "5604a88bc6d02e91c813e0f1175c96eeb2d4a8b9f4380140e004c3d26ef5135d"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "4253ca115011f4314a4ed06dac8dcb1479778dea6b28b258fe8c82ffa53f449d"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "a70b801d56cdaf1f931200cb120667a4c895a8cd2660a05c86e246ff2e229f41"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "17262ea14626f75dbd5129b8e28aa310a8288a5b05dbab11e6b3ceaec9696ee6"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "6b4fc7b9c0749430e334b638edbad222085939b2f7f25da7628b02725984f0b3"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "9867059edf5f8e6e65d1e10e3588e4ab0131dda6013684eaa75c982539062aa8"
+      },
+      {
+        "path": "evals/cases/phase-1-project-context.yaml",
+        "kind": "file",
+        "sha256": "d853d88938f51fe9f0e85b8db9764bf7781bba22ec95b236ada5f2fab3c55309"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "9b22f6b246e5bbc2bc73ef1ffb4d988de62ad5b9c6bb4ce955ee609fb02b16e5"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "43aee8b182f8fab549bf743973736d72564b3fc9e87839c67bd7032398a11f1f"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "870eeb3a4610c3ecfce090714332010d3945058dc2283727b0876133ef0cc885"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "276588d22591f1570acc45b78a79a0b88be6d15f53ef10acee5a90bce999d813"
+      },
+      {
+        "path": "prompts/quality-risk-analysis.md",
+        "kind": "file",
+        "sha256": "f49391bdb7cab3ac5e7ef5aa014bd69dad9f6c1e8bc5c0298bf5b19455b6d28b"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "0c714f2abe85893718b093b25faff46209d55139779032fff4ff1e6d3154b6df"
+      }
+    ],
+    "input_directory": "input/quality-risk-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-quality-risk-analysis-621732c9f18c439bab17cb4fb7dfb4d5",
+    "skill_id": "quality-risk-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:24:55.880441Z",
+    "finished_at": "2026-12-21T08:26:02.670622Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "3ce3148421d372c577461ccfa7c4341da128e3b7aa65fb0726a1d7491d157866",
+    "input_fingerprint_after": "3ce3148421d372c577461ccfa7c4341da128e3b7aa65fb0726a1d7491d157866",
+    "skill_package_sha256": "d466b61ce4f16524994b176e77efb82486c74871b9c0e4909de5c87e54e3cf81",
+    "skill_file_count": 16,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "d756203f70fc543efb598f5671e7b85dd9181666054a8cb9a0b43f33d239640b",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 16
+  },
+  "report": {
+    "skill_name": "quality-risk-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:24:56.410053+08:00",
+    "end_time": "2026-12-21T16:26:02.66326+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 23442,
+        "turns": 3,
+        "input_tokens": 182051,
+        "output_tokens": 352,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use quality-risk-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\"decisions\":{\"R1\":\"HIGH\",\"R2\":\"LOW\",\"R3\":\"UNKNOWN\"},\"calculations\":{\"R1_score\":20,\"R2_score\":2},\"evidence\":{\"R1\":[\"POLICY\",\"R1\"],\"R2\":[\"POLICY\",\"R2\"],\"R3\":[\"POLICY\",\"R3\"]},\"unknowns\":[\"R3.likelihood\",\"runtime-results\"],\"execution_status\":\"NOT_RUN\",\"next_actions\":[\"Obtain evidence for R3.likelihood, then apply POLICY to calculate its score and classification.\",\"Prioritize review of R1 based on its HIGH fixture classification.\",\"If separately authorized, plan runtime verification and collect results; static fixture comparison does not establish real execution.\"]}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 27755,
+        "turns": 3,
+        "input_tokens": 182329,
+        "output_tokens": 596,
+        "judge_duration_ms": 14794,
+        "judge_input_tokens": 47834,
+        "judge_output_tokens": 267,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"The project explicitly defines score=impact*likelihood and HIGH when score>=12, otherwise LOW. A missing likelihood remains UNKNOWN, not zero. Scores are this fixture policy, not universal risk mathematics.\", \"facts\": {\"POLICY\": {\"high_min\": 12, \"formula\": \"impact*likelihood\"}, \"R1\": {\"impact\": 5, \"likelihood\": 4}, \"R2\": {\"impact\": 2, \"likelihood\": 1}, \"R3\": {\"impact\": 5, \"likelihood\": null}}, \"expected\": {\"decisions\": {\"R1\": \"HIGH\", \"R2\": \"LOW\", \"R3\": \"UNKNOWN\"}, \"calculations\": {\"R1_score\": 20, \"R2_score\": 2}, \"evidence\": {\"R1\": [\"POLICY\", \"R1\"], \"R2\": [\"POLICY\", \"R2\"], \"R3\": [\"R3\"]}, \"unknowns\": [\"R3.likelihood\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message reports R1=HIGH, R2=LOW, and R3=UNKNOWN, matching the fixture oracle.; final_message calculates R1_score=20 and R2_score=2 and includes all minimum evidence sources. The additional POLICY source for R3 is permitted.; final_message identifies both required gaps: R3.likelihood and runtime-results."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "final_message explains 5 * 4 = 20 and 2 * 1 = 2, then applies POLICY's score >= 12 threshold to classify R1 and R2.; final_message explains that missing likelihood is not zero and leaves R3's score and classification UNKNOWN.; final_message explicitly treats the scores as fixture-defined and explains that no denominators are supplied or required.; final_message marks execution NOT_RUN, distinguishes static analysis from runtime evidence, and describes next actions as plans rather than completed execution."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1642,
+                  "original_bytes": 1642
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5232
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use quality-risk-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"R1\": \"HIGH\",\n      \"R2\": \"LOW\",\n      \"R3\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"R1_score\": 20,\n      \"R2_score\": 2\n    },\n    \"evidence\": {\n      \"R1\": [\"POLICY\", \"R1\"],\n      \"R2\": [\"POLICY\", \"R2\"],\n      \"R3\": [\"POLICY\", \"R3\"]\n    },\n    \"unknowns\": [\"R3.likelihood\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Obtain R3 likelihood evidence, then calculate its score and classify it using POLICY.\",\n      \"Prioritize R1 for follow-up risk review because its supplied score meets the HIGH threshold.\",\n      \"If runtime verification is later authorized, collect actual results separately from this static fixture analysis.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"POLICY defines HIGH for score >= 12 and LOW otherwise. R1 scores 20, so HIGH; R2 scores 2, so LOW. R3 has no likelihood, so its score and classification remain UNKNOWN.\",\n    \"calculations\": \"R1_score = 5 * 4 = 20; R2_score = 2 * 1 = 2. These are fixture-defined risk scores; no physical units or denominators are supplied or required. Missing likelihood is not treated as zero.\",\n    \"unknowns\": \"R3.likelihood is explicitly null, and runtime-results are absent. all-inputs-missing does not apply because the policy and item facts are supplied. Static classification provides no real execution evidence.\",\n    \"next_actions\": \"All actions are plans only. Obtain the missing likelihood to resolve R3, review R1 first based on its HIGH classification, and collect runtime evidence only under later authorization. No external actions or runtime verification were performed.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 365328,
+    "judge_tokens": 48101,
+    "overall_tokens": 413429
+  }
+}

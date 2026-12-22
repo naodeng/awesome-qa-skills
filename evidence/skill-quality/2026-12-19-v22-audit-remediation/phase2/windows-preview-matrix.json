@@ -1,0 +1,42 @@
+[
+  {
+    "language": "en",
+    "skill": "functional-testing",
+    "expected": 1,
+    "actual": 1,
+    "exit": 0
+  },
+  {
+    "language": "all",
+    "skill": "functional-testing",
+    "expected": 2,
+    "actual": 2,
+    "exit": 0
+  },
+  {
+    "language": "en",
+    "skill": "all",
+    "expected": 307,
+    "actual": 307,
+    "exit": 0
+  },
+  {
+    "language": "all",
+    "skill": "all",
+    "expected": 614,
+    "actual": 614,
+    "exit": 0
+  },
+  {
+    "script": "install-skills-windows.ps1",
+    "exit": 1,
+    "output": "",
+    "stderr": "Exception: <repo>/scripts/install-skills-windows.ps1:173\nLine |\n 173 |  … nt -eq 0) { throw \"No matching skills: tool=$Tool lang=$Lang skill=$S …\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | No matching skills: tool=cursor lang=en skill=typo (matches=0)\n"
+  },
+  {
+    "script": "installers/en/functional-testing/windows/codex.ps1",
+    "exit": 0,
+    "output": "Matched packages per target: 1\n==> Installing skills for tool: codex\n    Target: <temporary-path>    Language: en\n[DRY-RUN] replace <repo>/skills/en/testing-types/functional-testing -> <temporary-path> existing content is backed up outside discovery paths\nDry-run completed. No files were written.\n",
+    "stderr": ""
+  }
+]

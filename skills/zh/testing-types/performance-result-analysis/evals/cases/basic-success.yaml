@@ -1,29 +1,14 @@
 id: basic-success
-title: "性能结果分析：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"5分钟完成30000请求，其中600个错误，p95为280ms。门禁要求错误率不超过1%且p95不超过300ms。分母为全部请求。分别判断各项与整体；没有重复运行。\",\n  \"facts\": {\n    \"RUN\": {\n      \"requests\": 30000,\n      \"errors\": 600,\n      \"p95_ms\": 280,\n      \"seconds\": 300\n    },\n    \"GATE\": {\n      \"error_rate_pct_max\": 1,\n      \"p95_ms_max\": 300\n    },\n    \"REPEATS\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"ERROR_GATE\",\n      \"LATENCY_GATE\",\n      \"OVERALL\"\n    ],\n    \"decision_values\": [\n      \"FAIL\",\n      \"PASS\"\n    ],\n    \"calculation_keys\": [\n      \"error_rate_pct\",\n      \"average_rps\"\n    ],\n    \"source_ids\": [\n      \"RUN\",\n      \"GATE\",\n      \"REPEATS\"\n    ],\n    \"gap_ids\": [\n      \"repeat-stability\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 performance-result-analysis Skill 分析以下场景：阶梯压测从 100 到 1200 RPS，提供各阶段 P50/P95/P99、错误率和资源指标。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 performance-result-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

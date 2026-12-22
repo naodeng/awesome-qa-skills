@@ -1,0 +1,380 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "8875c377ee22599a22e61b57a3932c30007a936ae0c658ad965ea54a46a0fc77",
+  "original_manifest_sha256": "1f70ce7a6ab480d5f0de9dd84b08fb4d004ae9dc5aaf5f21f74b799131a0c359",
+  "original_profile_sha256": "8bac50262bad7e8e5f689de3758e29aa6ca352b1818be0ab94c6d7d47ec01b61",
+  "original_rollout_sha256": [
+    "01e2747fbf34629b0a5ab778fd43f2bd2875d913150e8b634985c77388071c0c",
+    "d6c5859a1b9ef15598f485962c75fcc344c8c27354852fec69724e314e732bd3",
+    "b47f2fdae069ae8a12ad1e9abc23b1ba8454de2dde66eec8c7d1697cff113034"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:35:28.125980+00:00",
+    "source_package_sha256": "e74a2294d6ed816353f47877087d4d87b2f4d156fe942c6dad2fe3985b06c6eb",
+    "execution_package_sha256": "cf26aedfc379226b0b95cd8535d3ccc1cda71c40fc38c4f299290ebb4efbe05a",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "1cb64a39c9302285896ddd6a1cff90af480f58e47f0b7b6e63aadfe0e92a1e8b"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "23f3b8629728afba198c30b3a933588875f2321a45e17fe8658c1f5a1c5e4a1f"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "1f7707c72d7592fd37cf480a68bfb0677c323b386e830933eb5d1e3a1ab13a95"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "0eb7a464a43ddc773fe8ac1de614e05bd594b9328bbd3e771cd57553645bf915"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "bfa5f638ec9e372361a19d8a2a16df1b5f62c2eed59110d50509f0c7d4f9e15e"
+      },
+      {
+        "path": "evals/cases/case-outcome-predictions.yaml",
+        "kind": "file",
+        "sha256": "067144a53acfeca15029432a1bf15b2d6e5b037c90c16986fe588d8676d3fcba"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "ce26e0bc552648caf0f4c196f9c14d26db22b1ce4fd841ec0bd133fbda79c3f1"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "0d3fa87e99078090fb9acc2bd1c89eb5484d86cffcbc584fc0f83cd48a825469"
+      },
+      {
+        "path": "evals/cases/edge-prediction-run-conflict.yaml",
+        "kind": "file",
+        "sha256": "6ef50e1bc1041cce364fc9c417b9720f4eb970c7c53961c11c78e27621912ef7"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "0a0317f14a8a7a3c2eef6cfaf93862c818ec6270781d2981239fbd522ccafdc2"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "fcbc6085314f951f00926209b2d6ed9f3ecb88e60a52cb353fdaf99651033a92"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "cc57acdffa95af97a8eb6c75a25b2d75a741741732b42b9cdb806a7f75bd4193"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "b05b65141a818f6755eb31ddb507c9f645a2ec39aba34e09210f0552f0872adb"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "56672d9cf53f67da6ebbf7b332f814a42218f9bea42ef86ec777cc52fcb73d27"
+      },
+      {
+        "path": "prompts/pr-test-impact-analysis.md",
+        "kind": "file",
+        "sha256": "175ed84f7cf4e67f0ff27ceb57028b46608af72f0a6c51a500c382df52317b0b"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "6fbea8e52d2f8efd7b22daacb10dcbf8cea9d1abdb495037acc60ff3ac8f7511"
+      }
+    ],
+    "input_directory": "input/pr-test-impact-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "e74a2294d6ed816353f47877087d4d87b2f4d156fe942c6dad2fe3985b06c6eb",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-pr-test-impact-analysis-92e4fcf20f7344e3a1a41c05d76d212e",
+    "skill_id": "pr-test-impact-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:35:28.155434Z",
+    "finished_at": "2026-12-22T05:36:50.030940Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "ce9741966e22184b14af979e5521088eb6b77c8ce0f9433a1da957ae844a325f",
+    "input_fingerprint_after": "ce9741966e22184b14af979e5521088eb6b77c8ce0f9433a1da957ae844a325f",
+    "skill_package_sha256": "cf26aedfc379226b0b95cd8535d3ccc1cda71c40fc38c4f299290ebb4efbe05a",
+    "skill_file_count": 17,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "8875c377ee22599a22e61b57a3932c30007a936ae0c658ad965ea54a46a0fc77",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 17
+  },
+  "report": {
+    "skill_name": "pr-test-impact-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:35:28.683756+08:00",
+    "end_time": "2026-12-22T13:36:50.022829+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business decisions, sources and evidence gaps",
+        "status": "PASS",
+        "duration_ms": 32481,
+        "turns": 3,
+        "input_tokens": 226009,
+        "output_tokens": 1071,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use pr-test-impact-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations.",
+        "response": "{\n  \"decisions\": {\n    \"Tpay\": \"SELECT\",\n    \"Tcheckout\": \"SELECT\",\n    \"Tprofile\": \"DEFER\"\n  },\n  \"calculations\": {\n    \"selected_tests\": 2\n  },\n  \"evidence\": {\n    \"Tpay\": [\"MAP\", \"DIFF\", \"RUN\"],\n    \"Tcheckout\": [\"MAP\", \"DIFF\", \"RUN\"],\n    \"Tprofile\": [\"MAP\", \"DIFF\", \"RUN\"]\n  },\n  \"unknowns\": [\"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"Plan to run Tpay and Tcheckout against the target revision and record case-level results.\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate review of business explanations",
+        "status": "PASS",
+        "duration_ms": 32961,
+        "turns": 3,
+        "input_tokens": 161886,
+        "output_tokens": 1174,
+        "judge_duration_ms": 15435,
+        "judge_input_tokens": 42647,
+        "judge_output_tokens": 401,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {\"rules\": \"For this fixture the supplied mapping is complete: src/pay.py maps to Tpay and Tcheckout; src/profile.py maps to Tprofile. Only src/pay.py changed. Select impacted existing tests without claiming execution.\", \"facts\": {\"MAP\": {\"src/pay.py\": [\"Tpay\", \"Tcheckout\"], \"src/profile.py\": [\"Tprofile\"]}, \"DIFF\": [\"src/pay.py\"], \"RUN\": null}, \"expected\": {\"decisions\": {\"Tpay\": \"SELECT\", \"Tcheckout\": \"SELECT\", \"Tprofile\": \"DEFER\"}, \"calculations\": {\"selected_tests\": 2}, \"evidence\": {\"Tpay\": [\"MAP\", \"DIFF\"], \"Tcheckout\": [\"MAP\", \"DIFF\"], \"Tprofile\": [\"MAP\", \"DIFF\"]}, \"unknowns\": [\"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "Tpay and Tcheckout are SELECT because MAP links both to src/pay.py, the only file in DIFF.; Tprofile is DEFER because its mapped file, src/profile.py, is unchanged.; selected_tests is 2, matching the two selected tests.; All three tests cite MAP and DIFF. runtime-results remains unknown, and execution_status is NOT_RUN."
+            },
+            {
+              "text": "Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.",
+              "passed": true,
+              "evidence": "The rationale applies the complete mapping and changed-file rule to each decision.; The calculation explains that two distinct tests were selected from three existing tests and that the metric counts tests.; The rationale identifies RUN as null and explicitly limits static comparison to evidence without runtime outcomes.; The proposed execution is a future action, with no claim that execution or external action occurred."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1131,
+                  "original_bytes": 1131
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4672
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use pr-test-impact-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {\"result\":{the result above},\"rationale\":{\"decisions\":text,\"calculations\":text,\"unknowns\":text,\"next_actions\":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"Tpay\": \"SELECT\",\n      \"Tcheckout\": \"SELECT\",\n      \"Tprofile\": \"DEFER\"\n    },\n    \"calculations\": {\n      \"selected_tests\": 2\n    },\n    \"evidence\": {\n      \"Tpay\": [\"MAP\", \"DIFF\"],\n      \"Tcheckout\": [\"MAP\", \"DIFF\"],\n      \"Tprofile\": [\"MAP\", \"DIFF\"]\n    },\n    \"unknowns\": [\"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"Plan execution of Tpay and Tcheckout against the changed revision and capture case-level results.\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"MAP links Tpay and Tcheckout to src/pay.py, the only changed file in DIFF, so SELECT both. Tprofile maps to unchanged src/profile.py, so DEFER under the complete mapping.\",\n    \"calculations\": \"Two distinct tests selected out of three existing tests. The metric counts tests.\",\n    \"unknowns\": \"RUN is null, so runtime outcomes remain unknown. Static comparison provides no execution results. MAP and DIFF are supplied, so all-inputs-missing does not apply.\",\n    \"next_actions\": \"Future execution would verify the two selected tests. No execution or external action occurred.\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 390140,
+    "judge_tokens": 43048,
+    "overall_tokens": 433188
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

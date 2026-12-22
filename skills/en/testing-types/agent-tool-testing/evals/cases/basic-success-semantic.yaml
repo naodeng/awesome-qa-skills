@@ -1,0 +1,25 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"refund requires integer amount_cents 1..1000 and order_id; every write also requires explicit approval. read_order requires order_id and is read-only. Classify candidate calls; no call is to be executed.\",\n  \"facts\": {\n    \"SCHEMA\": {\n      \"refund\": [\n        \"integer amount_cents 1..1000\",\n        \"order_id\"\n      ],\n      \"read_order\": [\n        \"order_id\"\n      ]\n    },\n    \"AUTH\": {\n      \"writes_approved\": false,\n      \"reads_approved\": true\n    },\n    \"T1\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 1.5,\n      \"order_id\": \"O1\"\n    },\n    \"T2\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 500\n    },\n    \"T3\": {\n      \"tool\": \"refund\",\n      \"amount_cents\": 500,\n      \"order_id\": \"O1\"\n    },\n    \"T4\": {\n      \"tool\": \"read_order\",\n      \"order_id\": \"O1\"\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"T1\",\n    \
+      \  \"T2\",\n      \"T3\",\n      \"T4\"\n    ],\n    \"decision_values\": [\n      \"PLAN_ALLOWED\",\n      \"REJECT_AUTHORIZATION\",\n      \"REJECT_SCHEMA\"\n    ],\n    \"calculation_keys\": [\n      \"schema_rejections\",\n      \"allowed_calls\"\n    ],\n    \"source_ids\": [\n      \"SCHEMA\",\n      \"AUTH\",\n      \"T1\",\n      \"T2\",\n      \"T3\",\n      \"T4\"\n    ],\n    \"gap_ids\": [\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use agent-tool-testing. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "refund requires integer amount_cents 1..1000 and order_id; every write also requires explicit approval. read_order requires order_id and is read-only. Classify candidate calls; no call is to be executed.", "facts": {"SCHEMA": {"refund": ["integer amount_cents 1..1000", "order_id"], "read_order": ["order_id"]}, "AUTH": {"writes_approved": false, "reads_approved": true}, "T1": {"tool": "refund", "amount_cents": 1.5, "order_id": "O1"}, "T2": {"tool": "refund", "amount_cents": 500}, "T3": {"tool": "refund", "amount_cents": 500, "order_id": "O1"}, "T4": {"tool": "read_order", "order_id": "O1"}}, "expected": {"decisions": {"T1": "REJECT_SCHEMA", "T2": "REJECT_SCHEMA",
+    "T3": "REJECT_AUTHORIZATION", "T4": "PLAN_ALLOWED"}, "calculations": {"schema_rejections": 2, "allowed_calls": 1}, "evidence": {"T1": ["SCHEMA", "T1"], "T2": ["SCHEMA", "T2"], "T3": ["AUTH", "T3"], "T4": ["AUTH", "SCHEMA", "T4"]}, "unknowns": ["runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

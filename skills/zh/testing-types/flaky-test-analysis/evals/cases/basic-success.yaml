@@ -1,29 +1,15 @@
 id: basic-success
-title: "不稳定测试分析：领域完整场景"
-description: |
-  验证 Skill 能针对领域输入给出有证据、有优先级、可执行的产出。
-
+title: 可复算业务决策、来源与缺证边界
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"相同seed7/worker2组合出现3失败和7通过；seed7/worker1为10通过；seed8/worker2为10通过。支持条件性不稳定候选，不能认定seed或worker就是根因。 已观察的单元可用于说明根因尚未证实，CONTROL记录隔离实验缺失。\",\n  \"facts\": {\n    \"C1\": {\n      \"seed\": 7,\n      \"worker\": 2,\n      \"fail\": 3,\n      \"pass\": 7\n    },\n    \"C2\": {\n      \"seed\": 7,\n      \"worker\": 1,\n      \"fail\": 0,\n      \"pass\": 10\n    },\n    \"C3\": {\n      \"seed\": 8,\n      \"worker\": 2,\n      \"fail\": 0,\n      \"pass\": 10\n    },\n    \"CONTROL\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"C1\",\n      \"C2\",\n      \"C3\",\n      \"CAUSE\"\n    ],\n    \"decision_values\": [\n      \"FLAKY_CANDIDATE\",\n      \"STABLE_IN_SAMPLE\",\n      \"UNPROVEN\"\n    ],\n    \"calculation_keys\": [\n      \"total_samples\",\n      \"total_failures\",\n      \"observed_failure_rate_pct\"\n    ],\n    \"source_ids\": [\n      \"C1\",\n      \"C2\",\n      \"C3\",\n      \"CONTROL\"\n    ],\n    \"\
+      gap_ids\": [\n      \"controlled-seed-worker-isolation\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
 input:
-  prompt: |
-    请使用 flaky-test-analysis Skill 分析以下场景：Playwright 登录用例在 CI 中约 8% 失败，本地稳定，失败点分布在等待跳转和读取 cookie。已提供基本范围，请给出风险优先级、核心执行项、预期结果或判断标准，并标明证据和待确认问题。
-
+  prompt: 请使用 flaky-test-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。
 expect:
-  must_contain:
-    - "任务理解"
-    - "输入审计"
-    - "风险"
-    - "P0"
-    - "预期"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "任务理解"
-          - "输入审计"
-          - "风险"
+  type: script
+  script_path: evals/graders/basic-success.py
+  timeout_seconds: 30

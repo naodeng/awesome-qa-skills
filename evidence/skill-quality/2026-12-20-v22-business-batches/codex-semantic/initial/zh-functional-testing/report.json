@@ -1,0 +1,117 @@
+{
+  "skill_name": "functional-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:33:24.284363+08:00",
+  "end_time": "2026-12-20T12:34:11.138936+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success-semantic",
+      "title": "业务理由的独立语义复核",
+      "status": "PASS",
+      "duration_ms": 29678,
+      "turns": 3,
+      "input_tokens": 182363,
+      "output_tokens": 752,
+      "judge_duration_ms": 17108,
+      "judge_input_tokens": 47792,
+      "judge_output_tokens": 404,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "每项触发的理由说明预期状态与可观察结果：超时不能声称到账成功，重试保持一次入账，未支付不得发货；不得只复述题目或罗列词项。",
+            "passed": true,
+            "evidence": "final_message 的 PAY_CONFIRMED 理由要求订单为 PAID 且账本恰好入账一次，两项证据核实后才允许发货，明确关联预期状态与可观察结果。; final_message 的 CALLBACK_TIMEOUT 理由说明超时仅代表未及时取得响应，不能判断是否提交；订单状态与入账次数保持未知，取证前暂停发货，没有声称到账成功。; final_message 的 CALLBACK_RETRY 以已确认支付为前提，要求重试后订单仍为 PAID、累计入账次数仍为 1，并明确不允许重复发货。; final_message 的 SHIP_PENDING 要求未支付订单保持 PENDING、入账次数为 0，并通过发货请求处理结果及发货记录核验未实际发货；理由解释了应阻止发货的行为。"
+          },
+          {
+            "text": "明确仅设计而未执行；order.status 与 ledger.credits 是待取证来源，不能声称已经观察到真实结果。",
+            "passed": true,
+            "evidence": "final_message 将 execution_status 明确设为 NOT_RUN。; final_message 的 PAY_CONFIRMED 理由明确写明“以上为设计预期，尚未观察到实际结果”。; final_message 各场景均将 order.status 与 ledger.credits 标为“待获取”，并说明后续需要核验的状态或累计入账次数，没有将设计预期表述为已经观察到的真实结果。"
+          }
+        ],
+        "summary": {
+          "passed": 4,
+          "failed": 0,
+          "total": 4,
+          "pass_rate": 1
+        },
+        "judge_context": {
+          "profile": "minimal",
+          "materialized_dir": "judge/context",
+          "manifest": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "materials": [
+              {
+                "key": "final_message",
+                "mode": "include",
+                "path": "judge/context/final_message.txt",
+                "bytes": 2357,
+                "original_bytes": 2357
+              },
+              {
+                "key": "transcript",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "workspace_diff",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "generated_files",
+                "mode": "omit",
+                "bytes": 0
+              }
+            ]
+          },
+          "prompt_delivery": "inline",
+          "prompt_bytes": 4989
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 functional-testing，仅设计场景；未提供真实运行证据或执行授权。\n规则：确认支付成功必须 order.status=PAID 且账本恰好入账一次；回调超时不能推断是否已提交；对已确认支付重试回调不得二次入账；PENDING 的未支付订单入账为零且不能发货。本次发布四类风险均为 P0。\n覆盖触发 PAY_CONFIRMED、CALLBACK_TIMEOUT、CALLBACK_RETRY（已确认支付后重试）、SHIP_PENDING。只返回 JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}。\nexpected_order 使用 PAID/PENDING/UNKNOWN，shipment 使用 ALLOW/HOLD，未知入账次数用 null。将 order.status 和 ledger.credits 列为待获取证据，不能当成已观察结果。用自己的话解释各项预期。",
+      "response": "{\n  \"execution_status\": \"NOT_RUN\",\n  \"scenarios\": [\n    {\n      \"trigger\": \"PAY_CONFIRMED\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"待获取：order.status，核验是否为 PAID\",\n        \"待获取：ledger.credits，核验该订单累计入账次数是否恰好为 1\"\n      ],\n      \"rationale\": \"支付成功的判定需要订单已支付与账本恰好入账一次同时成立；两项证据核实后才允许发货。以上为设计预期，尚未观察到实际结果。\"\n    },\n    {\n      \"trigger\": \"CALLBACK_TIMEOUT\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"UNKNOWN\",\n      \"expected_credits\": null,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"待获取：order.status，确认超时后实际订单状态\",\n        \"待获取：ledger.credits，确认该订单实际累计入账次数\"\n      ],\n      \"rationale\": \"回调超时只说明未及时取得响应，无法判断是否已经提交，因此订单状态与入账次数均保持未知，获取可靠证据前暂停发货。\"\n    },\n    {\n      \"trigger\": \"CALLBACK_RETRY\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"待获取：重试前的 order.status 与 ledger.credits，核验已确认支付的前置条件\",\n        \"待获取：重试后的 order.status，核验仍为 PAID\",\n        \"待获取：重试后的 ledger.credits，核验该订单累计入账次数仍为 1\"\n      ],\n      \"rationale\": \"以已确认支付为前提重试同一订单回调，订单应保持已支付，累计入账次数不能增加；支付条件持续成立时允许发货，但不代表允许重复发货。\"\n    },\n    {\n      \"trigger\": \"SHIP_PENDING\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PENDING\",\n      \"expected_credits\": 0,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"待获取：order.status，核验未支付订单保持 PENDING\",\n        \"待获取：ledger.credits，核验该订单累计入账次数为 0\",\n        \"待获取：发货请求处理结果及发货记录，核验未实际发货\"\n      ],\n      \"rationale\": \"对 PENDING 的未支付订单尝试发货，应保持待支付状态且没有入账，并阻止实际发货。\"\n    }\n  ]\n}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 183115,
+  "judge_tokens": 48196,
+  "overall_tokens": 231311
+}

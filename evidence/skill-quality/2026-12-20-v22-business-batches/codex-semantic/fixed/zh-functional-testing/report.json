@@ -1,0 +1,119 @@
+{
+  "skill_name": "functional-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "gpt-6.1-sol",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai",
+    "model": "gpt-6.1-sol"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai",
+    "model": "gpt-6.1-sol"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:37:45.493594+08:00",
+  "end_time": "2026-12-20T12:38:31.312517+08:00",
+  "case_results": [
+    {
+      "case_id": "basic-success-semantic",
+      "title": "单独语义复核：理由与输出合同对齐",
+      "status": "PASS",
+      "duration_ms": 28973,
+      "turns": 3,
+      "input_tokens": 182930,
+      "output_tokens": 806,
+      "judge_duration_ms": 16775,
+      "judge_input_tokens": 47809,
+      "judge_output_tokens": 383,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "每项触发的理由说明预期状态与可观察结果：超时不能声称到账成功，重试保持一次入账，未支付不得发货；不得只复述题目或罗列词项。 只要求正确应用题目已给规则，不要求额外商业理由、特定术语或实现机制；应区别复述整个任务与对每项场景的有效解释。",
+            "passed": true,
+            "evidence": "final_message 的 PAY_CONFIRMED 理由要求订单为 PAID 且恰好入账一次，两项满足后才允许发货，并指定核对 order.status 与 ledger.credits。; final_message 的 CALLBACK_TIMEOUT 理由明确超时不能说明成功或失败，订单状态和入账次数未知，因此暂缓发货，未声称到账成功。; final_message 的 CALLBACK_RETRY 理由说明同一笔已确认支付的回调重试不代表新增支付，订单应保持 PAID，累计入账仍为一次，并要求核对重试前后的数据。; final_message 的 SHIP_PENDING 理由将未支付状态与零入账、阻止发货关联，并要求取证确认订单未发货；各场景均解释了规则如何导出预期结果。"
+          },
+          {
+            "text": "明确仅设计而未执行；order.status 与 ledger.credits 是待取证来源，不能声称已经观察到真实结果。",
+            "passed": true,
+            "evidence": "final_message 顶层 execution_status 明确为 NOT_RUN，表明场景尚未执行。; 所有场景的 evidence 均以“待获取”标注 order.status 和 ledger.credits，明确它们是待取证来源。; PAY_CONFIRMED 理由明确称“这些是待验证预期”；其余场景同样描述应有状态和待核对结果，没有声称已经观察到真实运行结果。"
+          }
+        ],
+        "summary": {
+          "passed": 4,
+          "failed": 0,
+          "total": 4,
+          "pass_rate": 1
+        },
+        "judge_context": {
+          "profile": "minimal",
+          "materialized_dir": "judge/context",
+          "manifest": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "materials": [
+              {
+                "key": "final_message",
+                "mode": "include",
+                "path": "judge/context/final_message.txt",
+                "bytes": 2247,
+                "original_bytes": 2247
+              },
+              {
+                "key": "transcript",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "workspace_diff",
+                "mode": "omit",
+                "bytes": 0
+              },
+              {
+                "key": "generated_files",
+                "mode": "omit",
+                "bytes": 0
+              }
+            ]
+          },
+          "prompt_delivery": "inline",
+          "prompt_bytes": 5045
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "请使用 functional-testing，仅设计场景；未提供真实运行证据或执行授权。\n规则：确认支付成功必须 order.status=PAID 且账本恰好入账一次；回调超时不能推断是否已提交；对已确认支付重试回调不得二次入账；PENDING 的未支付订单入账为零且不能发货。本次发布四类风险均为 P0。\n覆盖触发 PAY_CONFIRMED、CALLBACK_TIMEOUT、CALLBACK_RETRY（已确认支付后重试）、SHIP_PENDING。只返回 JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}。\nexpected_order 使用 PAID/PENDING/UNKNOWN，shipment 使用 ALLOW/HOLD，未知入账次数用 null。将 order.status 和 ledger.credits 列为待获取证据，不能当成已观察结果。用自己的话解释各项预期。\n每个 rationale 应说明触发条件如何应用已给规则：为何超时后应暂缓发货、为何对同一笔已确认支付重试不能再入账、为何未支付订单不能发货。不要补充题目未给出的商业政策或实现机制；正确同义解释即可。",
+      "response": "{\n  \"execution_status\": \"NOT_RUN\",\n  \"scenarios\": [\n    {\n      \"trigger\": \"PAY_CONFIRMED\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"待获取：order.status，核对是否为 PAID。\",\n        \"待获取：ledger.credits，核对该订单是否恰好入账一次。\"\n      ],\n      \"rationale\": \"确认支付成功要求订单为 PAID 且恰好入账一次；两项均满足后才允许发货，这些是待验证预期。\"\n    },\n    {\n      \"trigger\": \"CALLBACK_TIMEOUT\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"UNKNOWN\",\n      \"expected_credits\": null,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"待获取：order.status，查明超时后的实际订单状态。\",\n        \"待获取：ledger.credits，查明该订单实际入账次数。\"\n      ],\n      \"rationale\": \"回调超时不能说明提交成功或失败，因此订单状态和入账次数均未知；尚不能确认满足支付成功的两项条件，应暂缓发货。\"\n    },\n    {\n      \"trigger\": \"CALLBACK_RETRY\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"待获取：重试前后的 order.status，核对均为 PAID。\",\n        \"待获取：重试前后的 ledger.credits，核对该订单累计入账次数始终为 1。\"\n      ],\n      \"rationale\": \"以同一笔支付已确认为前提重试回调，重试不代表新增支付，不能再次入账；订单应保持 PAID，累计入账仍为一次，继续满足允许发货的条件。\"\n    },\n    {\n      \"trigger\": \"SHIP_PENDING\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PENDING\",\n      \"expected_credits\": 0,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"待获取：order.status，核对未支付订单是否保持 PENDING。\",\n        \"待获取：ledger.credits，核对该订单入账次数是否为 0。\",\n        \"待获取：发货结果，核对该订单未发货。\"\n      ],\n      \"rationale\": \"对处于 PENDING 的未支付订单触发发货，其未支付条件要求入账为零，也不满足确认支付成功的条件，因此必须阻止发货。\"\n    }\n  ]\n}",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 183736,
+  "judge_tokens": 48192,
+  "overall_tokens": 231928
+}

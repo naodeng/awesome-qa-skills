@@ -1,0 +1,32 @@
+[
+  {
+    "name": "en-router",
+    "exit": 1,
+    "log": "qa-audit-model-en-router.log",
+    "output": "results-en-router"
+  },
+  {
+    "name": "zh-functional",
+    "exit": 0,
+    "log": "qa-audit-model-zh-functional.log",
+    "output": "results-zh-functional"
+  },
+  {
+    "name": "en-functional-recheck",
+    "exit": 2,
+    "log": "qa-audit-model-en-functional-recheck.log",
+    "output": "results-en-functional-recheck"
+  },
+  {
+    "name": "zh-regression",
+    "exit": 2,
+    "log": "qa-audit-model-zh-regression.log",
+    "output": "results-zh-regression"
+  },
+  {
+    "name": "en-regression",
+    "exit": 2,
+    "log": "qa-audit-model-en-regression.log",
+    "output": "results-en-regression"
+  }
+]

@@ -61,7 +61,7 @@ npx --yes skills@1.11.0 add naodeng/awesome-qa-skills --skill functional-testing
 npx --yes skills@1.11.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
 
 # 查看、更新或移除全局安装记录
-npx --yes skills@1.11.0 list --json
+npx --yes skills@1.11.0 list -g --json
 npx --yes skills@1.11.0 update -g -y
 npx --yes skills@1.11.0 remove functional-testing -g -y
 ```
@@ -73,6 +73,8 @@ npx --yes skills@1.11.0 use https://github.com/naodeng/awesome-qa-skills --skill
 ```
 
 `use`、`update`、`remove` 等命令的参数可能随 CLI 版本变化。更完整的分发约定和兼容性范围见 [Skills CLI 集成指南](../docs/integrations/SKILLS_CLI_INTEGRATION.md)；CLI 基本用法见 [官方 CLI 文档](https://www.skills.sh/docs/cli)。
+
+全局安装使用 `list -g --json`；查询当前项目时省略 `-g`。
 
 ## 使用仓库安装脚本
 
@@ -120,6 +122,12 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -T
 `--lang all` 会把两个语言目录分别放在目标路径的 `zh/` 和 `en/` 子目录中。只有当目标工具能从这种目录结构发现 Skills 时才使用它；默认建议为每个工具目标选择一种语言。
 
 脚本会同步 Skill 目录；目标位置已有同名目录时，目录内容会被替换。先运行 `--dry-run`，并备份你在已安装目录中手动修改过的文件。
+
+### 重装与恢复
+
+Bash 与 PowerShell 安装器先暂存并过滤缓存，复制失败时保留原包。有差异的旧包保存在 `~/.awesome-qa-skills-backups/<skill>.<随机值>/package`，日志会打印恢复目标。备份不会自动过期。恢复前停止宿主读取，将当前叶包移开，再把备份 package 复制回日志中的原路径。
+
+完全相同的包不生成备份。预览不写入文件。错误工具、语言或零匹配均非零退出。PowerShell 跨盘备份会校验文件内容和目录清单。跨盘旧包包含重解析点时会停止安装并保留原包。Windows 原生与 Windows PowerShell 5.1 的回归由 CI 矩阵执行。
 
 脚本默认安装目标：
 

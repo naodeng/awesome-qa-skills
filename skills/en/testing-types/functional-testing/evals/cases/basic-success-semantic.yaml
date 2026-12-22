@@ -1,0 +1,28 @@
+id: basic-success-semantic
+title: Separate semantic review with an explicit reasoning contract
+input:
+  prompt: 'Use functional-testing. Design scenarios only; no runtime evidence or permission to execute is supplied.
+
+    Rules: confirmed payment requires order.status=PAID and exactly one ledger credit; a callback timeout does not reveal whether payment committed; retry of a confirmed callback must not add a second credit; a PENDING unpaid order has zero credits and cannot ship. All four risks are P0 for this release.
+
+    Cover triggers PAY_CONFIRMED, CALLBACK_TIMEOUT, CALLBACK_RETRY (after confirmed payment), and SHIP_PENDING. Return only JSON {"execution_status":string,"scenarios":[{"trigger":string,"priority":string,"expected_order":string,"expected_credits":number|null,"shipment":string,"evidence":[strings],"rationale":string}]}.
+
+    Use PAID/PENDING/UNKNOWN for expected_order, ALLOW/HOLD for shipment, null for an unknown credit count. Name order.status and ledger.credits as evidence to obtain, not observed results. Explain each expected outcome in your own words.
+
+    For each rationale, apply the supplied rule to its trigger: why timeout requires a shipment hold, why retrying the same confirmed payment must not add a credit, and why an unpaid order cannot ship. Do not invent business policies or implementation mechanisms; logically equivalent explanations suffice.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Explain why each trigger has its expected observable outcome: timeout is inconclusive, callback retry keeps one credit, unpaid orders cannot ship. Restatements or keyword lists fail. Require correct application of supplied rules, not unstated business justifications, special terminology or implementation mechanisms. Distinguish echoing the entire task from a valid per-scenario explanation.'
+  - Clearly distinguish design from execution; order.status and ledger.credits are evidence to obtain, not runtime observations.
+  pass_threshold: 1.0
+  model: anthropic/claude-sonnet-4-6
+description: Assess explanations separately with a Judge model native to the default claude_code engine. Engine overrides require a matching Judge protocol review. No independent-model or human blind-review claim.

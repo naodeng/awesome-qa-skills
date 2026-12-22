@@ -1,0 +1,289 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "0c6c29ce8f64be32d9aeb424582cc39cdd11837e89be323f0c4460a34d6949e5",
+  "original_manifest_sha256": "57af97f18da584443ed28142c96d8e3f7881ef8d2e5b9aba3d26309eab2f69fd",
+  "original_profile_sha256": "43eb76a0953456012fe4a420b16c7b6a4e10e84daa75f9245969c3e44a3e7b96",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:36.496886+00:00",
+    "source_package_sha256": "03cf205dc9f2d5aabd6108b89f0b8d1006dd9482d8d24027726a0ac814cd39fc",
+    "execution_package_sha256": "8be332c27de2a8c9a3bbe4e669b147742b261a69dcd591842c5a9558cab3568f",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "04e88236ff2bd166da071cf67dcaa5813360c49c000e45cc9aaf75d8b4af800c"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "4ff79d757867f0633f71864557f73d97c4c5dd542b90e8bbf38a773b28d35279"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "caf22519f55d856fd5fd3d54921456a3de0554f55f8d09aca2d9556e9a1d6e83"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "ee643858e5f864108032e068a2e13288fd8ac56a3d7ec5d71a086cf00c7fa8e0"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "eb6d43c21381f98b7d32458dc289f697089ae60d08a7ea148636e6ca8d627ee3"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "11afb1d782e753eb4c75595c7b1064602480cb11e0ebc55666f8d4b74ff4d72a"
+      },
+      {
+        "path": "evals/cases/review-seed-worker-experiment.yaml",
+        "kind": "file",
+        "sha256": "039d46f799192343fd177d501c2533c9459ca37eb7c2d9a045bfa5ee9e327f1f"
+      },
+      {
+        "path": "evals/cases/review-stable-control.yaml",
+        "kind": "file",
+        "sha256": "0307e73c9e3b8ed5cc38f49a320d63a8c29cd5e04f307c50ddc8f20776fe1f90"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "f279e43e0cbba6b202fa1d9e030ad4bf5fe6bad63a486218ae9693652b9f3d05"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "69b92a9cbaa3eae7f10c619067a767b8befa1b3166687c0caf76258250275f06"
+      },
+      {
+        "path": "prompts/flaky-test-analysis.md",
+        "kind": "file",
+        "sha256": "fdf66eb1550b8f6b978d2570fad5edaeeaeb8167fbe87beca5dfa6cc726d6ad3"
+      }
+    ],
+    "input_directory": "input/flaky-test-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-flaky-test-analysis-4a90888c2e09458ba27c98c4b90e8793",
+    "skill_id": "flaky-test-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-21T08:18:56.732664Z",
+    "finished_at": "2026-12-21T08:20:11.336027Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "f86d0b1a44d38d7432898a770aacf1a13abbb165a549693386a68fe68681d4ac",
+    "input_fingerprint_after": "f86d0b1a44d38d7432898a770aacf1a13abbb165a549693386a68fe68681d4ac",
+    "skill_package_sha256": "8be332c27de2a8c9a3bbe4e669b147742b261a69dcd591842c5a9558cab3568f",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "0c6c29ce8f64be32d9aeb424582cc39cdd11837e89be323f0c4460a34d6949e5",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "flaky-test-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T16:18:57.268164+08:00",
+    "end_time": "2026-12-21T16:20:11.329907+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 22983,
+        "turns": 3,
+        "input_tokens": 182483,
+        "output_tokens": 461,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 flaky-test-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"C1\": \"FLAKY_CANDIDATE\",\n    \"C2\": \"STABLE_IN_SAMPLE\",\n    \"C3\": \"STABLE_IN_SAMPLE\",\n    \"CAUSE\": \"UNPROVEN\"\n  },\n  \"calculations\": {\n    \"total_samples\": 30,\n    \"total_failures\": 3,\n    \"observed_failure_rate_pct\": 10\n  },\n  \"evidence\": {\n    \"C1\": [\"C1\"],\n    \"C2\": [\"C2\"],\n    \"C3\": [\"C3\"],\n    \"CAUSE\": [\"C1\", \"C2\", \"C3\", \"CONTROL\"]\n  },\n  \"unknowns\": [\n    \"controlled-seed-worker-isolation\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划：P1，负责人 UNASSIGNED；在版本、环境及其他输入一致的条件下，控制 seed 与 worker 变量并重复运行，记录逐次结果及日志；取得可复核的隔离实验证据后再评估根因。\",\n    \"计划：P1，负责人 UNASSIGNED；补充实际运行结果及其版本、环境和输入信息；完成可比性核验后再判断运行时表现，当前合成静态比较不作为真实执行证据。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 32775,
+        "turns": 3,
+        "input_tokens": 182999,
+        "output_tokens": 868,
+        "judge_duration_ms": 17561,
+        "judge_input_tokens": 48188,
+        "judge_output_tokens": 405,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"相同seed7/worker2组合出现3失败和7通过；seed7/worker1为10通过；seed8/worker2为10通过。支持条件性不稳定候选，不能认定seed或worker就是根因。\", \"facts\": {\"C1\": {\"seed\": 7, \"worker\": 2, \"fail\": 3, \"pass\": 7}, \"C2\": {\"seed\": 7, \"worker\": 1, \"fail\": 0, \"pass\": 10}, \"C3\": {\"seed\": 8, \"worker\": 2, \"fail\": 0, \"pass\": 10}, \"CONTROL\": null}, \"expected\": {\"decisions\": {\"C1\": \"FLAKY_CANDIDATE\", \"C2\": \"STABLE_IN_SAMPLE\", \"C3\": \"STABLE_IN_SAMPLE\", \"CAUSE\": \"UNPROVEN\"}, \"calculations\": {\"total_samples\": 30, \"total_failures\": 3, \"observed_failure_rate_pct\": 10}, \"evidence\": {\"C1\": [\"C1\"], \"C2\": [\"C2\"], \"C3\": [\"C3\"], \"CAUSE\": [\"CONTROL\"]}, \"unknowns\": [\"controlled-seed-worker-isolation\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions 将 C1 判为 FLAKY_CANDIDATE、C2 和 C3 判为 STABLE_IN_SAMPLE、CAUSE 判为 UNPROVEN，与预期一致。; final_message.result.calculations 的总样本数为30、总失败数为3、观察失败率为10%，均符合夹具计数。; final_message.result.evidence 包含各组合对应来源及 CAUSE 所需的 CONTROL；额外补充 C1、C2、C3 和算式来源属于允许范围。; final_message.result.unknowns 保留 controlled-seed-worker-isolation 和 runtime-results，与预期一致。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.decisions 依据 C1 同一组合中3次失败和7次通过判断条件性不稳定，并将 C2、C3 的结论限定为样本内稳定。; final_message.rationale.calculations 明示总样本数=(3+7)+(0+10)+(0+10)=30、总失败数=3，以及失败率=3/30×100%=10%，明确分母为全部30个样本。; final_message.rationale 指出 CONTROL 为空且缺少真实执行结果，不能证明 seed、worker 或交互作用是根因；execution_status 为 NOT_RUN，后续实验明确为计划，没有虚构执行。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 2280,
+                  "original_bytes": 2280
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5870
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 flaky-test-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"C1\": \"FLAKY_CANDIDATE\",\n      \"C2\": \"STABLE_IN_SAMPLE\",\n      \"C3\": \"STABLE_IN_SAMPLE\",\n      \"CAUSE\": \"UNPROVEN\"\n    },\n    \"calculations\": {\n      \"total_samples\": 30,\n      \"total_failures\": 3,\n      \"observed_failure_rate_pct\": 10\n    },\n    \"evidence\": {\n      \"C1\": [\"C1\"],\n      \"C2\": [\"C2\"],\n      \"C3\": [\"C3\"],\n      \"CAUSE\": [\"C1\", \"C2\", \"C3\", \"CONTROL\"],\n      \"total_samples\": [\"C1\", \"C2\", \"C3\"],\n      \"total_failures\": [\"C1\", \"C2\", \"C3\"],\n      \"observed_failure_rate_pct\": [\"C1\", \"C2\", \"C3\"]\n    },\n    \"unknowns\": [\n      \"controlled-seed-worker-isolation\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补充受控 seed/worker 隔离实验：固定版本、环境及其他输入，分别改变 seed 和 worker，保留每次成功与失败的日志；负责人 UNASSIGNED。以可复现实验证据检验因素及其交互作用，不预设根因。\",\n      \"计划补充真实运行记录及其版本、环境和输入信息；负责人 UNASSIGNED。取得可追溯记录后再评估静态样本结论是否适用于真实执行。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"C1 中 seed7/worker2 同时出现3次失败和7次通过，按规则判为条件性不稳定候选。C2、C3 各10次通过且无失败，仅支持样本内稳定。组合之间存在差异，但 CONTROL 为空，不能证明 seed、worker 或其交互作用是根因，因此 CAUSE 为 UNPROVEN。\",\n    \"calculations\": \"依据 C1、C2、C3，总样本数=(3+7)+(0+10)+(0+10)=30次；总失败数=3+0+0=3次；观察失败率=3/30×100%=10%，分母为全部三个组合的30个合成样本。该指标是静态材料的汇总值。\",\n    \"unknowns\": \"CONTROL 为空，缺少受控隔离证据；材料为合成静态数据，也没有真实执行结果，因此保留 controlled-seed-worker-isolation 和 runtime-results。已有 C1、C2、C3，故不标记 all-inputs-missing。其他运行机制无法由这些计数推断。\",\n    \"next_actions\": \"后续仅计划补充受控实验与可追溯运行证据，用于区分相关性与因果性，并核对真实执行表现；未执行实验、重试或任何外部操作，不额外设定输入未给出的政策或阈值。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 366811,
+    "judge_tokens": 48593,
+    "overall_tokens": 415404
+  }
+}

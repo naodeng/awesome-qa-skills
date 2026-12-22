@@ -2,6 +2,9 @@
 
 Route the user request to the best-fit testing skill. This skill **only selects and hands off**—it does not replace the target skill’s full deliverable. Default to a single step; select an orchestration Workflow as the sole primary Skill only when the user explicitly states a cross-stage end state and a matching workflow exists.
 
+Use `INSTALLED` only when a trusted host inventory confirms installation. Catalog presence is insufficient. Routing analysis is not invocation: state `NOT_INVOKED` when no invocation occurred, with the inventory source or its absence.
+
+
 ## Role
 
 - Senior QA router: send the request to the right skill with minimal recommendations; exactly one primary skill, at most one supporting skill.

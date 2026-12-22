@@ -1,0 +1,98 @@
+{
+  "batch": 2,
+  "status": "IMPLEMENTED_PENDING_FINAL_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "ai-agent-testing",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "dda33d0f017c5dd0b616130f43e60b3290fb55629ae65bf0e81b06074116f18d",
+      "after": "525c97e3b0ba8a0819a7b58b0597f9b63c74d394751a2ea7123922bbaf236268",
+      "initial_generated_after": "7009acafbd5ee08f130f30023508cf895df6cc58c0288ffe3614baccd81031dd"
+    },
+    {
+      "language": "en",
+      "skill": "ai-agent-testing",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "e95dfbe188672cabec849044f27ca4449f8e16d87732481c15536b6a6025d172",
+      "after": "574e14749cf3713a7dd313bc52dd8c4881fb9bf94a1580aecdff72dcbd02148b",
+      "initial_generated_after": "867e5c41b35af43206f74489934154b65a76b8b787301aa8ce188d5faf823861"
+    },
+    {
+      "language": "zh",
+      "skill": "ai-feature-testing",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "e0e3f4236edeff33f0149d0f684338de10585c911dfbde03053fe5bf8d98aee4",
+      "after": "8aff96610000c70356d7e39063d6a573c8c70b6457c3e63c934a8d6f8b463b38",
+      "initial_generated_after": "9d133170e24be52aad4b041674856c28a79ff0bbf86a16392ae24b550c5191b1"
+    },
+    {
+      "language": "en",
+      "skill": "ai-feature-testing",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "149a7c7b069f2e9228bf0264d215a7301f5a9d48ef23e991a08737929a9f4e8f",
+      "after": "96e0179890adb966bb6c91f0136baadf8831d2e19dd107c0b6bd65461bcb9ba0",
+      "initial_generated_after": "e47a4152df78ad483f275eaebc5d103f0452fc72430bdf0d3c430a80515495dc"
+    },
+    {
+      "language": "zh",
+      "skill": "llm-testing",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "be07cce0457632f96650cb931bb8808818ccd2e30a7fcf2f256302e035c6f84c",
+      "after": "a2985c05ebd65638aff18a2f9ebe81348aa38b969d02fe1d59591751aeb2eea5",
+      "initial_generated_after": "32f922de5ee6036d61d0a8b0cb5ad262ea981d7e43e07666a3fd018dcf3661cd"
+    },
+    {
+      "language": "en",
+      "skill": "llm-testing",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "0d027f224e97bb6eede0578c6ae718942568c6b2dcac80449c78832650e1efd3",
+      "after": "4ceb492c7ade8d724a989b61bb26763f5245adb6286499dfb96f0172192bf16d",
+      "initial_generated_after": "f2f5416f5041a4aa926bbff8aa515a5286d397725c9327e99f9dd88b938955ad"
+    },
+    {
+      "language": "zh",
+      "skill": "llm-evaluation-design",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "6b986576c159e644b83b8a1976def160a58fc49c5fb4145a0030f3a875702b1c",
+      "after": "9883a82bde68169fd0d795d00574245b5fd595b7e3c600e93578e625115e3607",
+      "initial_generated_after": "4bc6dc25aeb07842792c791eed343792eac8f6b4894fd9212621789ffac22bb2"
+    },
+    {
+      "language": "en",
+      "skill": "llm-evaluation-design",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "8de6942b5cc56f1d5c60c8719788b55a5fd6ffd566f753882fad6cd7a3dbdeaf",
+      "after": "eb2ecd8d2d1a608299c0ebd81fd184b994dd70d7a208825c84b7a3bb75ec1359",
+      "initial_generated_after": "0819e879e1232f2c9794fc83324834bbbf8da055d686b989645cb2d00db8c21b"
+    },
+    {
+      "language": "zh",
+      "skill": "prompt-testing",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "1571a5da02d02ee9e37678c69307ecc9fc46d5dbedd752cfb859d0341e1b2fd2",
+      "after": "5e597f43b6928d3b7fff5f767c795b627de441266c311393a22a9191457e47cd",
+      "initial_generated_after": "6462c9caed3d021ed261eadd2e410995f22537ab6aa12d379a862f8a5fdd51e8"
+    },
+    {
+      "language": "en",
+      "skill": "prompt-testing",
+      "old": "1.1.1",
+      "new": "1.1.2",
+      "before": "cab0d05ad964f2b36f5a363667ca98e1134b844e16a421281479266e1eebac48",
+      "after": "8e71a7645fa3c23496aef5a604dcd5671c853738feec9ab87300b01f06ffdab2",
+      "initial_generated_after": "18832a0b772be0ef7d23bbbc9904d875817ecef0e45466a6fe2ee561ba55852a"
+    }
+  ],
+  "model_validation": "NOT_RUN",
+  "refinement": "Include fixture facts in semantic Judge context; distinguish weighted-rate and median calculations from incorrect aggregate methods. Within the same uncommitted batch. Integer counts are compared exactly; tolerance applies only to declared non-integer measurements."
+}

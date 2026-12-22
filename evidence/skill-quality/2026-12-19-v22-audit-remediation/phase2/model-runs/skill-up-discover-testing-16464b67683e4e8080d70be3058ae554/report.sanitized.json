@@ -1,0 +1,41 @@
+{
+  "skill_name": "discover-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-19T21:18:17.207939+08:00",
+  "end_time": "2026-12-19T21:18:24.173433+08:00",
+  "case_results": [
+    {
+      "case_id": "review-rag-answer-neighbor",
+      "title": "Answer-free neighbor routing and host evidence",
+      "status": "ERROR",
+      "duration_ms": 6933,
+      "turns": 3,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "error": "agent execution failed: codex run failed (exit 1): warning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.\nReading additional input from stdin...\n2026-12-19T13:18:17.332967Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:17.332982Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:17.395936Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n2026-12-19T13:18:17.408731Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:17.417396Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:18.147116Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:18.147129Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/\n2026-12-19T13:18:18.155169Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind=\"mcp\" store_mode=\"auto\" selected_store=\"direct_keyring\" actual_store=\"file\" operation=\"load\" secure_outcome=\"not_found\" outcome=\"not_found\" fallback_reason=\"secure_entry_missing\" secure_error=\"none\" storage_phase=\"policy\" originator=\"codex_desktop\"\n2026-12-19T13:18:19.158033Z  WARN codex_skills_extension::loader::metadata: ignoring file://<user-home>/.agents/skills/hallmark/agents/openai.yaml: invalid openai.yaml: dependencies: invalid type: sequence, expected struct Dependencies at line 13 column 15\n2026-12-19T13:18:19.934337Z  WARN codex_core::session::startup_prewarm: startup websocket prewarm setup failed: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 20th, 2026 12:07 AM.\n2026-12-19T13:18:22.478356Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf(\"<user-home>/.codex/shell_snapshots/01a28e74-02f0-7f83-80cc-2ad9d1963f44.1797686297333742000.sh\"): Os { code: 2, kind: NotFound, message: \"No such file or directory\" }\n",
+      "grading": null,
+      "configuration": "with_skill",
+      "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nA RAG system supplies questions, retrieved context, generated answers and citations. Retrieval ranking is already validated. Assess answer grounding, relevance, completeness, citation support and appropriate abstention together, rather than faithfulness alone.\nNo trusted host inventory is supplied; catalog presence does not prove installation.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+      "response": "<multi_agent_mode>Any earlier instruction enabling proactive multi-agent delegation no longer applies. Do not spawn sub-agents unless the user or applicable AGENTS.md/skill instructions explicitly ask for sub-agents, delegation, or parallel agent work.</multi_agent_mode>",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 0,
+  "judge_tokens": 0,
+  "overall_tokens": 0
+}

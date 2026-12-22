@@ -1,0 +1,565 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "d55adf33e178077ecc1778a10189302829d415bd2b40525cd4b8237878c8b80b",
+  "original_manifest_sha256": "453f610779b9d6bbe41576270ef9acacd9738a1a3d38cde92f376bebf870712a",
+  "original_profile_sha256": "d298cfac955eb461d0a59b76a77a9dec68518337a10c1a1b8b77e66247f8479c",
+  "original_rollout_sha256": [
+    "05c4dd6782b2fdfa1dd5ebc3c316d74393ab43eed930541fde0deee8bf9d80fe",
+    "718687b8b7a290c9fef2adcbb97022d9ee8b8a6d8cd1d211fd07241f798ebf25",
+    "15ebececb6ac362bd87c38736ef228e5bf910932b52f7db1f3b5e1bff7bb498b"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:47:55.031126+00:00",
+    "source_package_sha256": "2c9f90cc74923b5f97c36e5cd468bfe3231b03892fb4a39788e6c6340e0f6b0c",
+    "execution_package_sha256": "a7001e57298f5b9bcab4e4ec5e05687dc1c5ea020419f643852d7dc10a8f72f9",
+    "source_file_manifest": [
+      {
+        "path": "README.md",
+        "kind": "file",
+        "sha256": "a648c7d891f9406fa2b3f2e1f8cf4a2945150008b9120f73d0bf79311fe078ec"
+      },
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "7ccdb70063ce95b5d247329a2fd23dd32a3a609cbb577bcd7d39ef7fbffc4850"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "6c280e0346f15b56fb9b0c980dd38e55d18e5c73a241f71a27e3ea1de78b2aff"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "99dffee5074a7107ea05d89cb0acbcb217b4810c3a8c13f0132900f8a8827d79"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "a08d863f54cf1d147477a5e9e001ba4e8625329462bf86ee27b94511ae798d6b"
+      },
+      {
+        "path": "evals/cases/design-evidence-gap.yaml",
+        "kind": "file",
+        "sha256": "068a333c523eea1ae8ef516abbf0aa0d10c507c75b6856047c5d5d31de01f4b0"
+      },
+      {
+        "path": "evals/cases/design-handoff.yaml",
+        "kind": "file",
+        "sha256": "1ce88c4d1ac3e5ab1d63856c43ee046334caed1aa212f4de541532f40a10f12d"
+      },
+      {
+        "path": "evals/cases/design-legacy.yaml",
+        "kind": "file",
+        "sha256": "45b17e9d52c20e3cc87972dbbcfea9b5b535986f6a6675ee9fb5d682e467d763"
+      },
+      {
+        "path": "evals/cases/design-ownership.yaml",
+        "kind": "file",
+        "sha256": "ac2d8e7230921556a030d423a06c9aa9844cdebccaa7d4e718b5fdc97a691fe3"
+      },
+      {
+        "path": "evals/cases/design-partial.yaml",
+        "kind": "file",
+        "sha256": "ffe0eeac697e54a7ac82671036f2cf3b656f5bfa442041d0348287da8845efa5"
+      },
+      {
+        "path": "evals/cases/design-race.yaml",
+        "kind": "file",
+        "sha256": "4cbc6e81660292f64002a36e428c52d41bbb221952cb2000d076ef8d20eb09e8"
+      },
+      {
+        "path": "evals/cases/design-terminal.yaml",
+        "kind": "file",
+        "sha256": "f8f4c4484faf3919f55f539a95ae0586133c2f82fdda09a3cc987985205640ad"
+      },
+      {
+        "path": "evals/cases/design-timeout.yaml",
+        "kind": "file",
+        "sha256": "4b852652f7815e0d1e84edb9a8cc38532c1146c6ebf906011929c127502e692f"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "f6c3d1003413b1ce7e680524bbcf16b5c69eb4b1724854b5eef5bf1e319cfcf5"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "91069f712dbae3a26979bd899adbf5512d3baf218c5f317844b107683f901d80"
+      },
+      {
+        "path": "evals/cases/review-repair-regression.yaml",
+        "kind": "file",
+        "sha256": "7433d28d6b836c122cc7627ecf7fa429a0677915ec23642dfb002aa51f0e182d"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "ff4cafb9fa530f3592d352f74f90d1be0c549e8808b78695ddf468b10713fbe5"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "801a5b32e267f9fcbd32d0b8d85cee0247a868c024985234f0049c7c1833ef4d"
+      },
+      {
+        "path": "evals/graders/review-repair-regression.py",
+        "kind": "file",
+        "sha256": "550ca63c9ecdc87ab0645ce149d3ca7f261e4100fc79ae79a8e68a3946b949df"
+      },
+      {
+        "path": "examples/handoff.json",
+        "kind": "file",
+        "sha256": "a64c79a318203bf92af87e6e9fa0be90cf2fd700c1f1d3e465a09090d4761190"
+      },
+      {
+        "path": "examples/scenarios.md",
+        "kind": "file",
+        "sha256": "be2e9c99246801ba46a9141a4697d112bf45e157e9089d8660828199cc466ea9"
+      },
+      {
+        "path": "output-formats.md",
+        "kind": "file",
+        "sha256": "b0c511ffcb9d7c35553263cfc031aa810ca76a421cc063ee0949839221163b4a"
+      },
+      {
+        "path": "output-templates/template-csv.csv",
+        "kind": "file",
+        "sha256": "da5c7b843956f1c5363534a5c2420e576970d3a771e86c42f8dc9aecc04ec0c4"
+      },
+      {
+        "path": "output-templates/template-excel.tsv",
+        "kind": "file",
+        "sha256": "4c858f56cac86eacfa52bba9c042a0e9154fa770059885e6771277af2e052cc9"
+      },
+      {
+        "path": "output-templates/template-json.json",
+        "kind": "file",
+        "sha256": "27b75cd94e42e817baf9bd00f926ae1feac30b828a08f27c9940222e5e575abc"
+      },
+      {
+        "path": "output-templates/template-markdown.md",
+        "kind": "file",
+        "sha256": "bc871f17cc648550b9fba856b719d27fd79eadf04402cf8db0dcbc5bd791b9da"
+      },
+      {
+        "path": "output-templates/template-word.md",
+        "kind": "file",
+        "sha256": "bc871f17cc648550b9fba856b719d27fd79eadf04402cf8db0dcbc5bd791b9da"
+      },
+      {
+        "path": "output-templates/template-xmind.md",
+        "kind": "file",
+        "sha256": "4abe39c7e9d26dd800515466d0b77575afd8edeb3990993940a49c55687353d1"
+      },
+      {
+        "path": "prompts/functional-testing.md",
+        "kind": "file",
+        "sha256": "75420e06a658faa7da86cc18ee3dcf8f0da2e367ac2bc9784f23fef6ee8debf7"
+      },
+      {
+        "path": "quick-start.md",
+        "kind": "file",
+        "sha256": "07aded48d2071e423b016454077f480a784c1e1d46322e455612512706d7e69e"
+      },
+      {
+        "path": "references/local/FAQ.md",
+        "kind": "file",
+        "sha256": "9d83e3ac51033f3ae41cbca10da840723c0cbdbd071d1559468572e0186f532a"
+      },
+      {
+        "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-functional-testing-examples-playwright-login.md",
+        "kind": "file",
+        "sha256": "002338b0413d84c86659a105000a979d0e14a9712161180ce33c7da3c19a3429"
+      },
+      {
+        "path": "references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-functional-testing-examples.md",
+        "kind": "file",
+        "sha256": "002338b0413d84c86659a105000a979d0e14a9712161180ce33c7da3c19a3429"
+      },
+      {
+        "path": "references/output-formats.md",
+        "kind": "file",
+        "sha256": "e45c08db66b517282a801178dd34b111c7aaa565cb4ff3365da1a19ba6e49faa"
+      },
+      {
+        "path": "references/troubleshooting.md",
+        "kind": "file",
+        "sha256": "5f9b649e750e299bdaa80e8fc66ad7c3d6448c43e45f4cba78e228f3ddb1c66a"
+      },
+      {
+        "path": "scripts/batch_convert_templates.py",
+        "kind": "file",
+        "sha256": "684da9402f83b574fde7d83ac925a8e9cdf5bbdb21b5b2e455350f2cb6fcb7de"
+      },
+      {
+        "path": "scripts/convert_formats.py",
+        "kind": "file",
+        "sha256": "f3507c847ff084bd3f55f58ac70a84efee456dda496102c3f18de4f87ce80c60"
+      },
+      {
+        "path": "scripts/convert_output_formats.py",
+        "kind": "file",
+        "sha256": "1a342175d86c0e4ec54d159187342b2937eb5b8037cafc353da32ed1f55b4636"
+      },
+      {
+        "path": "scripts/convert_to_csv.py",
+        "kind": "file",
+        "sha256": "3a6a4eb7602a1e22f7c68384d6ec6657048aacc6759888d782be55e1d90ebbb2"
+      },
+      {
+        "path": "scripts/convert_to_excel.py",
+        "kind": "file",
+        "sha256": "099660b5ff64789c9ae487493e677a5eb4fe809016acb66d9ff4d7b6964f4b67"
+      },
+      {
+        "path": "scripts/convert_to_json.py",
+        "kind": "file",
+        "sha256": "908213dbc61580212f3a6c260924fd62c74a17266a2937e3af6d07595cf0cf0a"
+      },
+      {
+        "path": "scripts/convert_to_markdown.py",
+        "kind": "file",
+        "sha256": "75e341d47ae9acd6eb906b24d575836134bddb0538a7eeddf0a483440e56ace6"
+      },
+      {
+        "path": "scripts/convert_to_word.py",
+        "kind": "file",
+        "sha256": "0d707d388fa1b4225fceec2c46ba340a8c6d548f808a6ff07ff34136af7e4b53"
+      },
+      {
+        "path": "scripts/convert_to_xmind.py",
+        "kind": "file",
+        "sha256": "140f65accb4b84d691b78738ab9ea6511dff258ff9bb9702d6468ce404decebb"
+      },
+      {
+        "path": "scripts/parse_csv.py",
+        "kind": "file",
+        "sha256": "4aeb40ddd6b3257d49e098595138180c61a4286cdb5f55e86ac7dd39a4cd3fc6"
+      },
+      {
+        "path": "scripts/parse_excel.py",
+        "kind": "file",
+        "sha256": "8386ec28598a5ce7227d9a34e95df332849ec0c22b4751526945773f15251eee"
+      },
+      {
+        "path": "scripts/parse_formats.py",
+        "kind": "file",
+        "sha256": "fd3ea731414985aa13e4e73e96afed7ada0621e020ba2085f65cba093047a043"
+      },
+      {
+        "path": "scripts/parse_json.py",
+        "kind": "file",
+        "sha256": "16cfeb034a40557196f5d928ebb24d5e3ac0daecd6e9f47f24cfc13e5a591d5d"
+      },
+      {
+        "path": "scripts/parse_markdown.py",
+        "kind": "file",
+        "sha256": "e36e44fb6703311492a7b181b04b212e86cfcb8783f3a00c3fdf8388db68042f"
+      },
+      {
+        "path": "scripts/parse_output_formats.py",
+        "kind": "file",
+        "sha256": "416d583e14a9d759586967bab8c6b6f2b6fa42e97c58cbf62ffdb43993228e1a"
+      },
+      {
+        "path": "scripts/parse_word.py",
+        "kind": "file",
+        "sha256": "bb95b04ad69d0f7b1c805c5a88555b4206743d8dbeec6a939b851c3331e6af2b"
+      },
+      {
+        "path": "scripts/parse_xmind.py",
+        "kind": "file",
+        "sha256": "6067668b4fd8d14d235b0641f7b2d2ecdd50622101e82735909f50c5e4674121"
+      },
+      {
+        "path": "scripts/xlsx_reader.py",
+        "kind": "file",
+        "sha256": "90ab5644f0327fd375331de781c8864b767c9cfe5991fe553b6c3fe944dfb8d3"
+      },
+      {
+        "path": "tutorial.md",
+        "kind": "file",
+        "sha256": "e0f7178d8250adb612bc5e3e6c9351b5e82838b4ac33f655ed8c50383ed45434"
+      }
+    ],
+    "input_directory": "input/functional-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "2c9f90cc74923b5f97c36e5cd468bfe3231b03892fb4a39788e6c6340e0f6b0c",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-functional-testing-78fef409a09a476f8470362c18b4b10d",
+    "skill_id": "functional-testing",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:47:55.064715Z",
+    "finished_at": "2026-12-22T05:49:19.888688Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "5a1293527a996644144684966240b8411c8ab511aad47bb511fe4725398a6160",
+    "input_fingerprint_after": "5a1293527a996644144684966240b8411c8ab511aad47bb511fe4725398a6160",
+    "skill_package_sha256": "a7001e57298f5b9bcab4e4ec5e05687dc1c5ea020419f643852d7dc10a8f72f9",
+    "skill_file_count": 54,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "d55adf33e178077ecc1778a10189302829d415bd2b40525cd4b8237878c8b80b",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 54
+  },
+  "report": {
+    "skill_name": "functional-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:47:55.086587+08:00",
+    "end_time": "2026-12-22T13:49:19.877871+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "Recomputable business relations and evidence boundary",
+        "status": "PASS",
+        "duration_ms": 34940,
+        "turns": 3,
+        "input_tokens": 160339,
+        "output_tokens": 1286,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Payment scenario relations and unexecuted evidence status passed"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use functional-testing. Design scenarios only; no runtime evidence or permission to execute is supplied.\nRules: confirmed payment requires order.status=PAID and exactly one ledger credit; a callback timeout does not reveal whether payment committed; retry of a confirmed callback must not add a second credit; a PENDING unpaid order has zero credits and cannot ship. All four risks are P0 for this release.\nCover triggers PAY_CONFIRMED, CALLBACK_TIMEOUT, CALLBACK_RETRY (after confirmed payment), and SHIP_PENDING. Return only JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}.\nUse PAID/PENDING/UNKNOWN for expected_order, ALLOW/HOLD for shipment, null for an unknown credit count. Name order.status and ledger.credits as evidence to obtain, not observed results. Explain each expected outcome in your own words.",
+        "response": "{\n  \"execution_status\": \"NOT_RUN\",\n  \"scenarios\": [\n    {\n      \"trigger\": \"PAY_CONFIRMED\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"Obtain order.status to verify PAID.\",\n        \"Obtain ledger.credits to verify exactly one credit.\",\n        \"Obtain the shipment decision to verify payment eligibility.\"\n      ],\n      \"rationale\": \"A confirmed payment must mark the order as paid and create exactly one credit before shipment is eligible.\"\n    },\n    {\n      \"trigger\": \"CALLBACK_TIMEOUT\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"UNKNOWN\",\n      \"expected_credits\": null,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"Obtain order.status to determine whether payment committed.\",\n        \"Obtain ledger.credits to reconcile the credit count with the order state.\",\n        \"Obtain the shipment decision to verify shipment remains on hold while payment is uncertain.\"\n      ],\n      \"rationale\": \"A timeout leaves the commit outcome uncertain. Hold shipment until the payment state and credit count are verified.\"\n    },\n    {\n      \"trigger\": \"CALLBACK_RETRY\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"Obtain order.status before and after retry to verify the order remains PAID.\",\n        \"Obtain ledger.credits before and after retry to verify the count remains one.\",\n        \"Obtain the shipment decision to verify payment eligibility remains unchanged.\"\n      ],\n      \"rationale\": \"Retrying an already confirmed callback must preserve the paid state without creating a duplicate credit.\"\n    },\n    {\n      \"trigger\": \"SHIP_PENDING\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PENDING\",\n      \"expected_credits\": 0,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"Obtain order.status to verify PENDING.\",\n        \"Obtain ledger.credits to verify zero credits.\",\n        \"Obtain the shipment decision and fulfillment evidence to verify shipment is blocked.\"\n      ],\n      \"rationale\": \"An unpaid pending order has no payment credit and must remain ineligible for shipment.\"\n    }\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "Separate semantic review with an explicit reasoning contract",
+        "status": "PASS",
+        "duration_ms": 32359,
+        "turns": 3,
+        "input_tokens": 159499,
+        "output_tokens": 1144,
+        "judge_duration_ms": 17183,
+        "judge_input_tokens": 42651,
+        "judge_output_tokens": 494,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "Explain why each trigger has its expected observable outcome: timeout is inconclusive, callback retry keeps one credit, unpaid orders cannot ship. Restatements or keyword lists fail. Require correct application of supplied rules, not unstated business justifications, special terminology or implementation mechanisms. Distinguish echoing the entire task from a valid per-scenario explanation.",
+              "passed": true,
+              "evidence": "final_message: CALLBACK_TIMEOUT explains that uncertain payment commitment requires shipment to remain on hold.; final_message: CALLBACK_RETRY explains that the original payment is confirmed, so retrying must preserve one credit to prevent duplicate crediting.; final_message: SHIP_PENDING explains that shipment is held because payment remains unconfirmed and the order has zero credits."
+            },
+            {
+              "text": "Clearly distinguish design from execution; order.status and ledger.credits are evidence to obtain, not runtime observations.",
+              "passed": true,
+              "evidence": "final_message: execution_status is explicitly NOT_RUN.; final_message: Evidence entries say \"Obtain order.status\" and \"Obtain ledger.credits count\", identifying observations to collect.; final_message: Scenario outcomes use expected_order and expected_credits fields, distinguishing designed expectations from runtime results."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 2069,
+                  "original_bytes": 2069
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4909
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "Use functional-testing. Design scenarios only; no runtime evidence or permission to execute is supplied.\nRules: confirmed payment requires order.status=PAID and exactly one ledger credit; a callback timeout does not reveal whether payment committed; retry of a confirmed callback must not add a second credit; a PENDING unpaid order has zero credits and cannot ship. All four risks are P0 for this release.\nCover triggers PAY_CONFIRMED, CALLBACK_TIMEOUT, CALLBACK_RETRY (after confirmed payment), and SHIP_PENDING. Return only JSON {\"execution_status\":string,\"scenarios\":[{\"trigger\":string,\"priority\":string,\"expected_order\":string,\"expected_credits\":number|null,\"shipment\":string,\"evidence\":[strings],\"rationale\":string}]}.\nUse PAID/PENDING/UNKNOWN for expected_order, ALLOW/HOLD for shipment, null for an unknown credit count. Name order.status and ledger.credits as evidence to obtain, not observed results. Explain each expected outcome in your own words.\nFor each rationale, apply the supplied rule to its trigger: why timeout requires a shipment hold, why retrying the same confirmed payment must not add a credit, and why an unpaid order cannot ship. Do not invent business policies or implementation mechanisms; logically equivalent explanations suffice.",
+        "response": "{\n  \"execution_status\": \"NOT_RUN\",\n  \"scenarios\": [\n    {\n      \"trigger\": \"PAY_CONFIRMED\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"Obtain order.status after payment confirmation.\",\n        \"Obtain ledger.credits count for the order.\",\n        \"Obtain the shipment decision.\"\n      ],\n      \"rationale\": \"Confirmed payment requires a paid order with exactly one ledger credit, making shipment eligible.\"\n    },\n    {\n      \"trigger\": \"CALLBACK_TIMEOUT\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"UNKNOWN\",\n      \"expected_credits\": null,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"Obtain order.status to establish whether payment committed.\",\n        \"Obtain ledger.credits count for the order.\",\n        \"Obtain evidence that shipment remains on hold while payment is unconfirmed.\"\n      ],\n      \"rationale\": \"A timeout leaves payment commitment uncertain. Shipment must remain on hold until the payment outcome is confirmed.\"\n    },\n    {\n      \"trigger\": \"CALLBACK_RETRY\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PAID\",\n      \"expected_credits\": 1,\n      \"shipment\": \"ALLOW\",\n      \"evidence\": [\n        \"Obtain order.status after retrying the confirmed callback.\",\n        \"Obtain ledger.credits count before and after the retry.\",\n        \"Obtain the shipment decision.\"\n      ],\n      \"rationale\": \"The original payment is already confirmed. Retrying its callback must preserve the single credit so the same payment is not credited twice.\"\n    },\n    {\n      \"trigger\": \"SHIP_PENDING\",\n      \"priority\": \"P0\",\n      \"expected_order\": \"PENDING\",\n      \"expected_credits\": 0,\n      \"shipment\": \"HOLD\",\n      \"evidence\": [\n        \"Obtain order.status when shipment is requested.\",\n        \"Obtain ledger.credits count for the unpaid order.\",\n        \"Obtain evidence that shipment is held.\"\n      ],\n      \"rationale\": \"A pending unpaid order has zero ledger credits and cannot ship because payment has not been confirmed.\"\n    }\n  ]\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 322268,
+    "judge_tokens": 43145,
+    "overall_tokens": 365413
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

@@ -183,3 +183,19 @@ npx skills add https://github.com/alibaba/skill-up/tree/main/skills/skill-upper 
 ```bash
 bash scripts/check_skills_quality.sh
 ```
+
+
+## 无 Claude 环境的 Codex 评测
+
+该入口只改评测副本，不改原 Skill 或全局设置；要求显式指定用例模式和本机支持的模型。执行引擎与语义 Judge 同用 OpenAI 协议，保留沙箱，基线强制关闭。派生配置和原包/执行包哈希写入输出目录；不将派生配置的成功当作原始全套评测通过，也不声称独立模型评审。
+
+先将 `EVAL_MODEL_ID` 设为本机已支持并可访问的模型 ID。
+
+```bash
+python3 scripts/run_skill_eval_codex.py \
+  --skill-dir skills/zh/testing-types/functional-testing \
+  --case basic-success-semantic --model "$EVAL_MODEL_ID" \
+  --reasoning-effort max --output-dir /path/to/new-evidence-directory
+```
+
+可选 `--reasoning-effort max` 显式设置 Codex 执行与 Judge 的推理档位。运行记录包含模型、档位和沙箱调用信息。此模式需要 Bash。

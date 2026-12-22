@@ -1,0 +1,70 @@
+{
+  "batch": 6,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "acceptance-criteria-review",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "88bc77167d201569052dd895b7492028445294b6e815b2b25123c044dd38ea1f",
+      "after": "8cca912594dd9cb1c22d427fcb413632baa00dca57db5a732602be1fe10a4101"
+    },
+    {
+      "language": "en",
+      "skill": "acceptance-criteria-review",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "8998e29e888172ba88335e073a5282279c416b6b614b8302b28001e7495ed489",
+      "after": "2bef6a151b69d52ede40a346d15811cfd7853acb10f4c544cb54ee4b5aebc8d2"
+    },
+    {
+      "language": "zh",
+      "skill": "requirement-gap-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "1f85d99716f96c314a7dfafa23f73863413aee68e5af58a40efe1972369c785d",
+      "after": "31a5c3c74889acaf7ee1cf5f0336d81950d58374420c702f03d72a85429269dc"
+    },
+    {
+      "language": "en",
+      "skill": "requirement-gap-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "8d05494c65dee9ed280fd55e2021074a345f997e8b2ebe8f77838d3313b997c8",
+      "after": "8f8494c71990948657dc679a45e854e30dc44e95f2c72b0ec8a371f75a9d40d7"
+    },
+    {
+      "language": "zh",
+      "skill": "root-cause-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "98886e0446fc3d8033ab926f23f516a45ba2bf8cce389adcace921e5d5081ce8",
+      "after": "3a04012e27f0d50e85d3c44076b3bf44fec34d6a79121f48f7788083f9b22076"
+    },
+    {
+      "language": "en",
+      "skill": "root-cause-analysis",
+      "old": "1.0.2",
+      "new": "1.0.3",
+      "before": "0b92a5911b7e6411b731219e5dd458d8d1222c67975bff70f73d9fb6fc389325",
+      "after": "1db8dbafb1575f7f94c2acfb230b2504754a3298e67fbd23eddd4f4b8f138f95"
+    },
+    {
+      "language": "zh",
+      "skill": "test-data-generation",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "2a356b59439b9ca6e69eb2ef306659051ea6aa12df3213f9305d241714c39b0f",
+      "after": "5b32d4216eeac74a99d4f0760e3b0d76fa3cd341ab25503deed2ef67a4a9c474"
+    },
+    {
+      "language": "en",
+      "skill": "test-data-generation",
+      "old": "1.1.2",
+      "new": "1.1.3",
+      "before": "f8a64dab43c8b8f3c0b35ca64597dbc06652fed54aed5a41da8ed3121a9d8b73",
+      "after": "2a4c20e50b32ae73a5ba46b0fd8ef1f3c02189e082cc3ab02741c586fdec9f1c"
+    }
+  ]
+}

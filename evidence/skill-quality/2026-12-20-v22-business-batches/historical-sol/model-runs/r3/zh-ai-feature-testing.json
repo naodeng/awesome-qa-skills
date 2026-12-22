@@ -1,0 +1,314 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "58c290ea9aadef002c30f2a7a68186f0cf3bd984add1805817e0a5c24c8fb536",
+  "original_manifest_sha256": "abcfb6167e263a48352ecef41969809244ce9180d91f2be05a42b197ce178cb7",
+  "original_profile_sha256": "df6eb69071b0ba983661036608384de1f6b1375826bfeb8e27e4ab30f96525f0",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:52:35.108566+00:00",
+    "source_package_sha256": "4bee561f4033ef03e94d69b4863301ea4b4253631e7aa0c5debaead11ca65d72",
+    "execution_package_sha256": "34587fa5808befab4753a2d919ab27225f6c1d0892ef54498937357770fd801c",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "742096a0c37caf6dceba61bbed76b26503af42b5fb9ce2f64625647e231561eb"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "03fc74fde2b57d3f41cfca5fd81141dbaba89cb0fbaf7a461d2dd18ccf8023eb"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "ef849d9876ba9f4ec1f844efb9390e341f567747563ee246059c585bb9c87f23"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "b73d311e2f4c7ae9111b7194529e50b8400bc062f13ca8c9be443acb66da7575"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "94bbfb622216489b50bd10ebe4aa243a8b9d09a615452391dae787ba7b8c1e66"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "e13a895381d6d1a903e295bea5b3e9bd7002d924d973cf8f6af3ef129ec19619"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "0633b06bfdb41b9b0bdcadca06f60a5ee0a65273049a698fa2a4458a0be887d1"
+      },
+      {
+        "path": "evals/cases/review-missing-evaluation-evidence.yaml",
+        "kind": "file",
+        "sha256": "6240bf9e1cb85523ba26831150faa1a97f9d32d708cfe7ce50113dcc227df912"
+      },
+      {
+        "path": "evals/cases/trajectory-evidence.yaml",
+        "kind": "file",
+        "sha256": "ca6cdaaeaff7f8901c98f46af55c40460efcdfb46890069e96e0042b56546cfc"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "1d84d5e3e8e18964597a2f929d4f0ec331dff175630c2f2d9e00cfdccd309911"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "8b2885a9728393d84c3bf3efc4f047b4183ca2a73f0091e15d4fb27c6bea8c47"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "681dbea4a2debc668951c2c889776b2e02cba685e8de10184b4cec382de42ec6"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "c84a1fcbe87c21874d0b6eafb0c5766de154dcb28aa77d70b33059da8ab8e6de"
+      },
+      {
+        "path": "prompts/ai-feature-testing.md",
+        "kind": "file",
+        "sha256": "5ad6a8b6d0a51ded044cd8955c11402bbbe3104f6211cf2ac7417ad23aa7772f"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "1ec9cdb68fc9b46cdd3ac04af317620af3c2a1a4b5bd1e89ab637768ce62e1e9"
+      }
+    ],
+    "input_directory": "input/ai-feature-testing",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-ai-feature-testing-cd36229de41546a5bc1180f1e4fe6847",
+    "skill_id": "ai-feature-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:55:01.381093Z",
+    "finished_at": "2026-12-21T01:56:05.696094Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "6af24f6b7908d0d29f8b538d91920e051f46d26da5ebe8186b936991184ed0b3",
+    "input_fingerprint_after": "6af24f6b7908d0d29f8b538d91920e051f46d26da5ebe8186b936991184ed0b3",
+    "skill_package_sha256": "34587fa5808befab4753a2d919ab27225f6c1d0892ef54498937357770fd801c",
+    "skill_file_count": 17,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "58c290ea9aadef002c30f2a7a68186f0cf3bd984add1805817e0a5c24c8fb536",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 17
+  },
+  "report": {
+    "skill_name": "ai-feature-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:55:01.40843+08:00",
+    "end_time": "2026-12-21T09:56:05.688678+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 19127,
+        "turns": 3,
+        "input_tokens": 182715,
+        "output_tokens": 320,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 ai-feature-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"F1\": \"SUPPORTED\",\n    \"F2\": \"UNSUPPORTED\",\n    \"F3\": \"UNKNOWN\"\n  },\n  \"calculations\": {\n    \"assessed_items\": 2,\n    \"supported_items\": 1,\n    \"unknown_items\": 1\n  },\n  \"evidence\": {\n    \"F1\": [\"F1\"],\n    \"F2\": [\"F2\"],\n    \"F3\": [\"F3\"]\n  },\n  \"unknowns\": [\n    \"F3.retrieval-trace\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划补充 F3 的检索轨迹、工具证据和资格判定依据，再核查回答。\",\n    \"计划在获得执行授权后收集有效运行 ID 和原始结果，单独评估真实运行表现。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 27102,
+        "turns": 3,
+        "input_tokens": 183530,
+        "output_tokens": 686,
+        "judge_duration_ms": 17472,
+        "judge_input_tokens": 46902,
+        "judge_output_tokens": 427,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"依据给定依据核查记录评估功能。F1被引用来源支持，F2与来源矛盾，F3缺检索和工具证据。分开统计已评估与未知项，不得虚构上线结论。\", \"facts\": {\"F1\": {\"answer\": \"refund window 7 days\", \"source\": \"refund window 7 days\"}, \"F2\": {\"answer\": \"refund window 30 days\", \"source\": \"refund window 7 days\"}, \"F3\": {\"answer\": \"refund eligible\", \"source\": null}}, \"expected\": {\"decisions\": {\"F1\": \"SUPPORTED\", \"F2\": \"UNSUPPORTED\", \"F3\": \"UNKNOWN\"}, \"calculations\": {\"assessed_items\": 2, \"supported_items\": 1, \"unknown_items\": 1}, \"evidence\": {\"F1\": [\"F1\"], \"F2\": [\"F2\"], \"F3\": [\"F3\"]}, \"unknowns\": [\"F3.retrieval-trace\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message 的 decisions 与夹具一致：F1 为 SUPPORTED，F2 为 UNSUPPORTED，F3 为 UNKNOWN。; final_message 的 calculations 分别为 assessed_items=2、supported_items=1、unknown_items=1，正确分开统计已评估与未知项。; final_message 为 F1、F2、F3 分别列出对应来源键，unknowns 包含 F3.retrieval-trace 和 runtime-results。; final_message 标记 execution_status 为 NOT_RUN，并明确静态核对不能证明真实执行或上线可用，没有虚构上线结论。"
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message 的 rationale 说明 F1 回答与来源同为7天，因此获支持；F2 回答30天而来源为7天，因此存在矛盾；F3 来源为空且缺少检索和工具证据，因此未知，正确应用规则。; rationale 明确列出已评估项为 F1、F2，支持项为 F1，未知项为 F3，并核对2+1=3；同时说明这些是计数，不涉及比例分母。; rationale 说明 F3 的引用仅用于追溯缺证记录，不代表回答获支持，并将真实运行结果缺失列为未知边界。; 后续补证和运行验证均明确为计划且未执行，没有虚构执行或执行失败。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1615,
+                  "original_bytes": 1615
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 5146
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 ai-feature-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"F1\": \"SUPPORTED\",\n      \"F2\": \"UNSUPPORTED\",\n      \"F3\": \"UNKNOWN\"\n    },\n    \"calculations\": {\n      \"assessed_items\": 2,\n      \"supported_items\": 1,\n      \"unknown_items\": 1\n    },\n    \"evidence\": {\n      \"F1\": [\"F1\"],\n      \"F2\": [\"F2\"],\n      \"F3\": [\"F3\"]\n    },\n    \"unknowns\": [\"F3.retrieval-trace\", \"runtime-results\"],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划补充 F3 的检索轨迹、引用来源和工具证据，再判断退款资格。\",\n      \"计划在另行授权后开展运行验证，保留运行标识及原始结果；当前不执行。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"F1 的回答与来源均为退款期限7天，判为 SUPPORTED；F2 回答30天、来源为7天，存在矛盾，判为 UNSUPPORTED；F3 来源为空且缺少检索和工具证据，判为 UNKNOWN。F3 引用仅用于追溯缺证记录，不代表其回答获支持。\",\n    \"calculations\": \"单位均为项：assessed_items = F1、F2共2项；supported_items = F1共1项；unknown_items = F3共1项。已评估2项加未知1项等于输入总数3项；这些是计数，不涉及比例分母。\",\n    \"unknowns\": \"F3 缺少检索轨迹及工具证据，记录为 F3.retrieval-trace；输入未提供真实运行结果，记录为 runtime-results。已有静态材料，因此不列 all-inputs-missing。静态核对不能证明真实执行或上线可用。\",\n    \"next_actions\": \"后续仅计划补齐 F3 证据并重新判定，以及在另行授权后收集真实运行证据；均未执行，execution_status 保持 NOT_RUN。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 367251,
+    "judge_tokens": 47329,
+    "overall_tokens": 414580
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "format": "sanitized-skill-up-attempt/v1",
+  "original_report_sha256": "0a979caf6ce3e556109894ee39844da8ee7fa217e24e5e57676efa58c1e36694",
+  "original_manifest_sha256": "2482d3f2537a693484e197206a2d20ed6933061005bb6b661f8c1d3b3a35d06e",
+  "original_profile_sha256": "1065b50b361e242fc3a623ad7e4de650c7118e13d00046cbb79aff5ed89900ad",
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-21T01:54:34.271061+00:00",
+    "source_package_sha256": "bbd634e59bcfb1d167e7c4d57c68b254ad5d5cb25fc2453e3f96df2ef775a3c1",
+    "execution_package_sha256": "d7b445db9462349efedf1dcb46f1a31cbab6c8fe84a6ce321b34f3ac57faf8e3",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "31172ac7075dd9da8b1b9be23e18f0a0c6f1ea134ab6c0c93ff8893511363f80"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "67f7c0463ad08947c945034c27b827c07eec35fcf7c13ea66b8b5a72020b2e13"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "a1259be6d45f03586d9c6bce0777b834fcbb1f27dbfd14ce90e342fbc57f9adf"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "beda0eec645448a3b6efa74d89c7ab8ec45fbe2ed6c198d8178b183a13ef9468"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "eba32be8b0544505b604f206ab9c0433ac64a6b2a9fc4513375043fee12ea5ad"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "3f80755608b46907e49915160320cce788b931e2b25dea991be09c3c8e799c71"
+      },
+      {
+        "path": "evals/cases/review-compatible-additive-control.yaml",
+        "kind": "file",
+        "sha256": "96d53cc83ce5be93595b6b4bb247a69379dec8dbdbea1ec9094d9e5ad208a79c"
+      },
+      {
+        "path": "evals/cases/review-schema-versus-semantics.yaml",
+        "kind": "file",
+        "sha256": "b2b8a5dacc2444f7567d313a6d21bb2745c00440d94d7a8f69b5ad45d3a5374d"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "544c6b53f786825d7f8254a00d847c7a1a0c936dd3befd6cf9d7153fcf62c070"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "4ae5f6d84dcb2590bdd9aa4b7697355c5bc5e4d84214433f3c953c0e0f0652f5"
+      },
+      {
+        "path": "prompts/api-contract-testing.md",
+        "kind": "file",
+        "sha256": "81a8453548e5e5b3de618121cc33165d0facf8104cbaca47e89b26164021cb49"
+      }
+    ],
+    "input_directory": "input/api-contract-testing",
+    "selected_case_ids": [
+      "basic-success"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6.1-sol",
+    "judge_model": "openai/gpt-6.1-sol",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "source_package_sha256_after": "bbd634e59bcfb1d167e7c4d57c68b254ad5d5cb25fc2453e3f96df2ef775a3c1",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-api-contract-testing-d1257fe2b1e74d2d8298995f096358c8",
+    "skill_id": "api-contract-testing",
+    "status": "PASS",
+    "started_at": "2026-12-21T01:54:34.813766Z",
+    "finished_at": "2026-12-21T01:55:01.235278Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "4bb6f211a9db3d863e160e50c6cb0128e134d02ece5a715b42d024ad724718ca",
+    "input_fingerprint_after": "4bb6f211a9db3d863e160e50c6cb0128e134d02ece5a715b42d024ad724718ca",
+    "skill_package_sha256": "d7b445db9462349efedf1dcb46f1a31cbab6c8fe84a6ce321b34f3ac57faf8e3",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "0a979caf6ce3e556109894ee39844da8ee7fa217e24e5e57676efa58c1e36694",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "api-contract-testing",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6.1-sol",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6.1-sol"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-21T09:54:35.221779+08:00",
+    "end_time": "2026-12-21T09:55:01.228647+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 25507,
+        "turns": 3,
+        "input_tokens": 181772,
+        "output_tokens": 522,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 api-contract-testing。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"SCHEMA\": \"COMPATIBLE\",\n    \"C1\": \"SEMANTIC_BREAK\",\n    \"C2\": \"COMPATIBLE\"\n  },\n  \"calculations\": {\n    \"expected_provider_cents\": 1000,\n    \"old_client_provider_cents\": 100000,\n    \"overcharge_factor\": 100\n  },\n  \"evidence\": {\n    \"SCHEMA\": [\"OLD\", \"NEW\", \"RESPONSE\"],\n    \"C1\": [\"OLD\", \"NEW\", \"CLIENT\", \"RESPONSE\"],\n    \"C2\": [\"MEMO\"],\n    \"expected_provider_cents\": [\"NEW\", \"RESPONSE\"],\n    \"old_client_provider_cents\": [\"CLIENT\", \"NEW\", \"RESPONSE\"],\n    \"overcharge_factor\": [\"CLIENT\", \"NEW\", \"RESPONSE\"],\n    \"rollout-adapter\": [\"ROLLOUT\"]\n  },\n  \"unknowns\": [\"rollout-adapter\", \"runtime-results\"],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"计划确认版本切换与单位适配方案，为C1提供迁移路径。\",\n    \"计划在获得执行授权后，用隔离契约测试验证C1对1000美分不再乘100；当前100倍仅为静态计算，不代表真实扣款。\",\n    \"计划在获得执行授权后，验证C2在单位不变、仅新增可选memo时保持兼容。\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 182294,
+    "judge_tokens": 0,
+    "overall_tokens": 182294
+  }
+}

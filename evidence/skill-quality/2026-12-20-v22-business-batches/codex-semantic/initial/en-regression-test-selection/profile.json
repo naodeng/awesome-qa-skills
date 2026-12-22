@@ -1,0 +1,11 @@
+{
+  "language": "en",
+  "skill": "regression-test-selection",
+  "source_sha256": "3138f6d60b67036284c4daae12d457f330e3cb7d240b0fb66b9c45aa45d0a8b3",
+  "execution_sha256": "0d9fc7310042f68c7e9383426461fba84a18a3d94fa20cbecfdc79816e0e663e",
+  "judge_model": "openai/gpt-6.1-sol",
+  "case_id": "basic-success-semantic",
+  "derivation": "Copy only; engine=codex, single authorized case, benchmark=false, matching OpenAI judge model; criteria and fixtures unchanged.",
+  "exit": 1,
+  "results": "results-en-regression-test-selection"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "batch": 1,
+    "offline": "PASS",
+    "model": "PASS",
+    "packages": 10,
+    "selected_cases": 20,
+    "model_id": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  {
+    "batch": 2,
+    "offline": "PASS",
+    "model": "PASS",
+    "packages": 10,
+    "selected_cases": 20,
+    "model_id": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  {
+    "batch": 3,
+    "offline": "PASS",
+    "model": "PASS",
+    "packages": 10,
+    "selected_cases": 20,
+    "model_id": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  {
+    "batch": 4,
+    "offline": "PASS",
+    "model": "PASS",
+    "packages": 8,
+    "selected_cases": 16,
+    "model_id": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  {
+    "batch": 5,
+    "offline": "PASS",
+    "model": "PASS",
+    "packages": 8,
+    "selected_cases": 16,
+    "model_id": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  {
+    "batch": 6,
+    "offline": "PASS",
+    "model": "PASS",
+    "packages": 8,
+    "selected_cases": 16,
+    "model_id": "gpt-6-luna",
+    "reasoning_effort": "max"
+  }
+]

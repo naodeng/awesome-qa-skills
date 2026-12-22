@@ -1,0 +1,52 @@
+{
+  "record_version": "skill-up-run-manifest/v1",
+  "run_id": "skill-up-discover-testing-e4a6431f7c474db3b35d5de28103dc0b",
+  "skill_id": "discover-testing",
+  "status": "FAIL",
+  "started_at": "2026-12-19T13:14:25.099342Z",
+  "finished_at": "2026-12-19T13:17:25.207828Z",
+  "runner": {
+    "name": "skill-up",
+    "version": "skill-up version 0.15.0"
+  },
+  "engine": "codex",
+  "engine_version": "codex-cli 0.171.0",
+  "commit_sha": "unknown",
+  "dirty_path_count": null,
+  "input_fingerprint": "04854b8edb84da075595104b1efcd503a2507b3862e7a0d4272c02e27b673aef",
+  "input_fingerprint_after": "04854b8edb84da075595104b1efcd503a2507b3862e7a0d4272c02e27b673aef",
+  "skill_package_sha256": "ff7d8620c848dd7b678732d189c0775fc2815072c2eb3b945b74c5b19fdd2c15",
+  "skill_file_count": 80,
+  "raw_report_path": "iteration-1/report.json",
+  "raw_report_sha256": "2e9312231ae8511f2e6518870c3130384f59e0e9ed6d58b84aa4d3aac3cc49bc",
+  "process_exit_code": 1,
+  "cases": [
+    {
+      "case_id": "review-authn-neighbor",
+      "status": "PASS"
+    },
+    {
+      "case_id": "review-authz-neighbor",
+      "status": "PASS"
+    },
+    {
+      "case_id": "review-rag-retrieval-neighbor",
+      "status": "PASS"
+    },
+    {
+      "case_id": "review-regression-selection-neighbor",
+      "status": "PASS"
+    },
+    {
+      "case_id": "review-rag-answer-neighbor",
+      "status": "FAIL"
+    },
+    {
+      "case_id": "review-regression-scope-neighbor",
+      "status": "PASS"
+    }
+  ],
+  "error": null,
+  "stale_reason": null,
+  "skill_file_count_after": 80
+}

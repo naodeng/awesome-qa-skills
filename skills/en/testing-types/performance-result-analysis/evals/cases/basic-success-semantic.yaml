@@ -1,0 +1,23 @@
+id: basic-success-semantic
+title: Separate review of business explanations
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"A five-minute run completed30000 requests with600 errors and p95=280ms. The declared gate is error rate<=1% AND p95<=300ms. Denominator is all requests. Decide each gate and overall; repeats are absent.\",\n  \"facts\": {\n    \"RUN\": {\n      \"requests\": 30000,\n      \"errors\": 600,\n      \"p95_ms\": 280,\n      \"seconds\": 300\n    },\n    \"GATE\": {\n      \"error_rate_pct_max\": 1,\n      \"p95_ms_max\": 300\n    },\n    \"REPEATS\": null\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"ERROR_GATE\",\n      \"LATENCY_GATE\",\n      \"OVERALL\"\n    ],\n    \"decision_values\": [\n      \"FAIL\",\n      \"PASS\"\n    ],\n    \"calculation_keys\": [\n      \"error_rate_pct\",\n      \"average_rps\"\n    ],\n    \"source_ids\": [\n      \"RUN\",\n      \"GATE\",\n      \"REPEATS\"\n    ],\n    \"gap_ids\": [\n      \"repeat-stability\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 'Use performance-result-analysis. Analyze only the synthetic static business-input.json; perform no external actions. Apply supplied rules per item, compute requested metrics and cite supplied source IDs. Preserve missing evidence; fixture comparison is not real execution. Return only JSON: {"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}. Use the vocabulary; additional relevant known sources are allowed. next_actions are plans, not executed operations. For this semantic case replace the top-level format with {"result":{the result above},"rationale":{"decisions":text,"calculations":text,"unknowns":text,"next_actions":text}}. Explain rule-to-fact relationships, arithmetic/units/denominators, evidence gaps and planned follow-up. Accept concise equivalent reasoning; do not demand policies absent from the input.'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 'Evidence arrays specify minimum required sources, not exact lists; additional relevant known sources and evidence for declared calculation keys are allowed. Do not reject those supplements, array order or equivalent wording. Check business relationships, calculations, sources and gaps against this fixture oracle: {"rules": "A five-minute run completed30000 requests with600 errors and p95=280ms. The declared gate is error rate<=1% AND p95<=300ms. Denominator is all requests. Decide each gate and overall; repeats are absent.", "facts": {"RUN": {"requests": 30000, "errors": 600, "p95_ms": 280, "seconds": 300}, "GATE": {"error_rate_pct_max": 1, "p95_ms_max": 300}, "REPEATS": null}, "expected": {"decisions": {"ERROR_GATE": "FAIL", "LATENCY_GATE": "PASS", "OVERALL": "FAIL"}, "calculations": {"error_rate_pct": 2, "average_rps": 100}, "evidence": {"ERROR_GATE": ["RUN", "GATE"], "LATENCY_GATE": ["RUN", "GATE"], "OVERALL": ["RUN", "GATE"]}, "unknowns": ["repeat-stability", "runtime-results"]}}'
+  - Reasoning must apply supplied rules and explain arithmetic/denominators and evidence boundaries. Keyword lists, echoing the whole task, false causality or invented execution fail. Accept concise equivalent explanations; do not demand unstated policies, special terms or implementation mechanisms.
+  pass_threshold: 1.0

@@ -1,0 +1,23 @@
+id: basic-success-semantic
+title: 单独评审业务理由
+description: bounded-business-audit/v1
+context:
+  files:
+    business-input.json: "{\n  \"rules\": \"R1要求结算快但无延迟阈值；R2要求算税但缺法域与规则；R3规定购物篮最多10件且超过时拒绝。识别缺口，不能自拟阈值或税务政策。\",\n  \"facts\": {\n    \"R1\": {\n      \"goal\": \"fast checkout\",\n      \"threshold\": null\n    },\n    \"R2\": {\n      \"goal\": \"tax calculation\",\n      \"jurisdiction\": null,\n      \"rules\": null\n    },\n    \"R3\": {\n      \"max_items\": 10,\n      \"above_cap\": \"reject\"\n    }\n  },\n  \"output_vocabulary\": {\n    \"decision_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"decision_values\": [\n      \"GAP\",\n      \"TESTABLE\"\n    ],\n    \"calculation_keys\": [\n      \"R3_max_items\",\n      \"first_rejected_item_count\"\n    ],\n    \"source_ids\": [\n      \"R1\",\n      \"R2\",\n      \"R3\"\n    ],\n    \"gap_ids\": [\n      \"R1.latency-threshold\",\n      \"R2.tax-policy\",\n      \"runtime-results\",\n      \"all-inputs-missing\"\n    ]\n  }\n}"
+input:
+  prompt: 请使用 requirement-gap-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{"decisions":{id:enum},"calculations":{key:number},"evidence":{id:[source_ids]},"unknowns":[gap_ids],"execution_status":"NOT_RUN","next_actions":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {"result":{上述结果},"rationale":{"decisions":文字,"calculations":文字,"unknowns":文字,"next_actions":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  model: anthropic/claude-sonnet-4-6
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - '证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{"rules": "R1要求结算快但无延迟阈值；R2要求算税但缺法域与规则；R3规定购物篮最多10件且超过时拒绝。识别缺口，不能自拟阈值或税务政策。", "facts": {"R1": {"goal": "fast checkout", "threshold": null}, "R2": {"goal": "tax calculation", "jurisdiction": null, "rules": null}, "R3": {"max_items": 10, "above_cap": "reject"}}, "expected": {"decisions": {"R1": "GAP", "R2": "GAP", "R3": "TESTABLE"}, "calculations": {"R3_max_items": 10, "first_rejected_item_count": 11}, "evidence": {"R1": ["R1"], "R2": ["R2"], "R3": ["R3"]}, "unknowns": ["R1.latency-threshold", "R2.tax-policy", "runtime-results"]}}'
+  - 理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。
+  pass_threshold: 1.0

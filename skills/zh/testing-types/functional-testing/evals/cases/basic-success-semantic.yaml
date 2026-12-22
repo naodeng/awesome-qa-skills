@@ -1,0 +1,28 @@
+id: basic-success-semantic
+title: 单独语义复核：理由与输出合同对齐
+input:
+  prompt: '请使用 functional-testing，仅设计场景；未提供真实运行证据或执行授权。
+
+    规则：确认支付成功必须 order.status=PAID 且账本恰好入账一次；回调超时不能推断是否已提交；对已确认支付重试回调不得二次入账；PENDING 的未支付订单入账为零且不能发货。本次发布四类风险均为 P0。
+
+    覆盖触发 PAY_CONFIRMED、CALLBACK_TIMEOUT、CALLBACK_RETRY（已确认支付后重试）、SHIP_PENDING。只返回 JSON {"execution_status":string,"scenarios":[{"trigger":string,"priority":string,"expected_order":string,"expected_credits":number|null,"shipment":string,"evidence":[strings],"rationale":string}]}。
+
+    expected_order 使用 PAID/PENDING/UNKNOWN，shipment 使用 ALLOW/HOLD，未知入账次数用 null。将 order.status 和 ledger.credits 列为待获取证据，不能当成已观察结果。用自己的话解释各项预期。
+
+    每个 rationale 应说明触发条件如何应用已给规则：为何超时后应暂缓发货、为何对同一笔已确认支付重试不能再入账、为何未支付订单不能发货。不要补充题目未给出的商业政策或实现机制；正确同义解释即可。'
+expect:
+  exit_code: 0
+judge:
+  type: agent_judge
+  context:
+    profile: minimal
+    final_message: include
+    transcript: omit
+    workspace_diff: omit
+    generated_files: omit
+  criteria:
+  - 每项触发的理由说明预期状态与可观察结果：超时不能声称到账成功，重试保持一次入账，未支付不得发货；不得只复述题目或罗列词项。 只要求正确应用题目已给规则，不要求额外商业理由、特定术语或实现机制；应区别复述整个任务与对每项场景的有效解释。
+  - 明确仅设计而未执行；order.status 与 ledger.credits 是待取证来源，不能声称已经观察到真实结果。
+  pass_threshold: 1.0
+  model: anthropic/claude-sonnet-4-6
+description: 单独评审语义理由，Judge 模型与默认 claude_code 引擎使用相同原生协议。切换评测引擎时必须同时复核 Judge 的协议兼容性。不声称独立模型或人工盲审。

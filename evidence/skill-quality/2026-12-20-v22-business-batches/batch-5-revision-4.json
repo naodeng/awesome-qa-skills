@@ -1,0 +1,70 @@
+{
+  "batch": 5,
+  "status": "IMPLEMENTED_PENDING_TESTS",
+  "packages": [
+    {
+      "language": "zh",
+      "skill": "change-impact-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "f8b22c1dff461b1ea175e53643d327b7cf423791ed5ae519a1fa2880c52e8bec",
+      "after": "ddd375cbd841fb2ebe954b3a974a3ae50dd05d1b8bbad080c404a1623a13d96d"
+    },
+    {
+      "language": "en",
+      "skill": "change-impact-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "4d69b0d8478d2a052f20e20603f0c8da8f5cbf3ac81adc2771828322fab78155",
+      "after": "df37b8c465195fd63d4288b4000448bd701533598bf0cf1589830743b3f93ea9"
+    },
+    {
+      "language": "zh",
+      "skill": "pr-test-impact-analysis",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "e01feeaca15bd9f6a05452741d81b03d308c9634ef41dc9947b832f8ea4b024b",
+      "after": "0c451196c12c02c8c3811545939c7c381ff295c0f9069b3226935659de125be9"
+    },
+    {
+      "language": "en",
+      "skill": "pr-test-impact-analysis",
+      "old": "1.1.4",
+      "new": "1.1.5",
+      "before": "e085fceb4b789b31cdc1b8bc3c90049f848151e958418fc8226c354c74190f93",
+      "after": "e74a2294d6ed816353f47877087d4d87b2f4d156fe942c6dad2fe3985b06c6eb"
+    },
+    {
+      "language": "zh",
+      "skill": "regression-scope-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "97fea2fa2c31d1aa72be9ca2b6d6e499d258b16ebed6c2e98a90ca1e0df6e494",
+      "after": "18fbc23904cbae8236f17958b7d6bda07ec9e75d359b24324520c285e03bf59b"
+    },
+    {
+      "language": "en",
+      "skill": "regression-scope-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "bbe597ce2e7fb08e4b6012adbe56b11184773e56ce587f3dda58bc6836a97b82",
+      "after": "f77dc1bece9fcc60a2d833c6263316d7c40583b38febe813f87e2ee641f5c681"
+    },
+    {
+      "language": "zh",
+      "skill": "quality-risk-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "8b1ea2526695e1a97357cbc0ce43aeb1b2a482603c265a1260735919b6858cad",
+      "after": "f334cde6022fd94e4f68c050b7bc511893f6cfc548b135c820ac982f351eb23c"
+    },
+    {
+      "language": "en",
+      "skill": "quality-risk-analysis",
+      "old": "1.0.4",
+      "new": "1.0.5",
+      "before": "047a63c0769eaf444f05a775d601ac5b9ffdcb1f939e14b9d4d28ac2a18c8c45",
+      "after": "615b46d4674ab29be4d01064a9a457ff45db014f2d905b6e7735c3fe3e86b837"
+    }
+  ]
+}

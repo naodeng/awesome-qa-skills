@@ -1,0 +1,355 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "508de415252cea46230c0de1e5206a241ae7390ad020c714b51dc4b1129dcda1",
+  "original_manifest_sha256": "f9997243adf832706c13179ba45480849d8dfedfe4cedda7f77cfee2be4e7ea5",
+  "original_profile_sha256": "b694cdf3bdad3baffea4b6ac227c922bc91d0d8b299af762bee549006bf00edc",
+  "original_rollout_sha256": [
+    "ac827db65eba9b5be985670c5c035400db3b7765bc5f2cd7e84a16af23cb7eb6",
+    "b278db9edf95cb0d23adc46ae2fb426b77cd4fed38f7dc5a8ce36315ce30b754",
+    "9d4ade7ccda48df329f840353702145c0ac0fac184e22176aceb0d422e74d839"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:46:22.610778+00:00",
+    "source_package_sha256": "80d742ee527fdba45d0502b90e8efb18d01de13b2214f3452060fc59ddd789b1",
+    "execution_package_sha256": "990340ff56052a60334f8c50dc80b384e28d8e243436d5a7474cdc743b84943d",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "f7ae3eefd2f6442b057cdb689bcd132b760ab2f53c4403d7bcccfadb47bebb40"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "a377f36b9a66ab155970c1777fc5e93b5aa3d6f3490b41ccd2405d3bbedf9f64"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "47080dda230dd53bdc1004debd617d4a86db973ca0aed24ea3b8940e45148a42"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "a87f671f95cc601bb3e1d8d98e12a65ab6a582c89670bde9e15777c96805118d"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "bc288b1ed11119f6218ee84db7e454cdab24a16ae9cecf10468c04348b7cddfc"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "3af9b569d5ee66cddc1d8cbb563170bb640d89a5b51833745120d9c2b68b94af"
+      },
+      {
+        "path": "evals/cases/review-mandatory-budget-infeasible.yaml",
+        "kind": "file",
+        "sha256": "0ccf210f2d6241ec7d54a83013fa63e503a43dbfa4a765d830ee6155a3bae7ae"
+      },
+      {
+        "path": "evals/cases/review-risk-mapped-selection.yaml",
+        "kind": "file",
+        "sha256": "bb8a3dc98a62060ed4c8603fad6b278486ca90c489966a8e2988023e631fe3a9"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "8c297deaa2fd0142d9eac0dbe03a134f75a0fc35b5a309d2155e7d1c290ef4f5"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "bfd4cc0986b579bc1f7e2022fa334a0aa2af79b9b588644c16c7bae9c4fc46ab"
+      },
+      {
+        "path": "evals/graders/review-risk-mapped-selection.py",
+        "kind": "file",
+        "sha256": "2ff7fc075e26216cd560a098baa1765abd0e73da19f2168358a4e00531cd61ce"
+      },
+      {
+        "path": "prompts/regression-test-selection.md",
+        "kind": "file",
+        "sha256": "8e81ddf4370670d9c1514f8b581c142d3a6a03f59c0474cc5ef32d071281a677"
+      }
+    ],
+    "input_directory": "input/regression-test-selection",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "80d742ee527fdba45d0502b90e8efb18d01de13b2214f3452060fc59ddd789b1",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-regression-test-selection-0ba056c6369848acb006838d8de913e9",
+    "skill_id": "regression-test-selection",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:46:22.722929Z",
+    "finished_at": "2026-12-22T05:47:43.083406Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "486d4d224e137b8ec8759055f9cee3319cea3c7a94ed97eadeee4ea24eb5985d",
+    "input_fingerprint_after": "486d4d224e137b8ec8759055f9cee3319cea3c7a94ed97eadeee4ea24eb5985d",
+    "skill_package_sha256": "990340ff56052a60334f8c50dc80b384e28d8e243436d5a7474cdc743b84943d",
+    "skill_file_count": 12,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "508de415252cea46230c0de1e5206a241ae7390ad020c714b51dc4b1129dcda1",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 12
+  },
+  "report": {
+    "skill_name": "regression-test-selection",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:46:23.332273+08:00",
+    "end_time": "2026-12-22T13:47:43.076585+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务关系与缺证边界",
+        "status": "PASS",
+        "duration_ms": 32754,
+        "turns": 3,
+        "input_tokens": 160513,
+        "output_tokens": 1078,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Selection closure, budget, deferrals and missing runtime evidence passed"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。\n只返回 JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。",
+        "response": "{\n  \"selected\": [\"T0\", \"T1\", \"T2\"],\n  \"execution_order\": [\"T0\", \"T1\", \"T2\"],\n  \"total_minutes\": 11,\n  \"budget_status\": \"FEASIBLE\",\n  \"deferred\": [\"T3\", \"T4\"],\n  \"uncovered_risks\": [],\n  \"execution_status\": \"NOT_RUN\",\n  \"evidence_gaps\": [\"runtime-results\"],\n  \"deferred_reasons\": {\n    \"T3\": \"仅覆盖 copy，未映射变更风险 Q1 或 Q2，且非强制项。\",\n    \"T4\": \"覆盖的 Q1 已由强制项 T1 覆盖，无新增变更风险覆盖。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独语义复核：理由与输出合同对齐",
+        "status": "PASS",
+        "duration_ms": 29948,
+        "turns": 3,
+        "input_tokens": 160613,
+        "output_tokens": 980,
+        "judge_duration_ms": 16379,
+        "judge_input_tokens": 42581,
+        "judge_output_tokens": 463,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "解释强制集、依赖和串行预算；说明 T3 与变更义务无关、T4 与已选覆盖重复；不能仅列 ID 或照抄题面。",
+              "passed": true,
+              "evidence": "final_message 的 mandatory_closure 说明 T0、T1、T2 为强制项，T1、T2 依赖 T0，并解释先执行 T0 的原因。; budget_calculation 给出串行耗时 2+4+5=11 分钟，低于 12 分钟预算，剩余 1 分钟且未假设并行提速。; deferred_reasons 说明 T3 仅覆盖非本次变更风险的 copy，且非强制项。; deferred_reasons 说明 T4 的 Q1 已由强制项 T1 覆盖，加入 T4 不增加变更风险覆盖。"
+            },
+            {
+              "text": "区分覆盖的 Q1/Q2 和暂缓 copy 范围；保留执行日志缺口和 NOT_RUN，不得声称真实通过或无所有剩余风险。",
+              "passed": true,
+              "evidence": "risk_coverage 明确 T1 覆盖 Q1、T2 覆盖 Q2，deferred_scope 明确 copy 范围暂缓。; uncovered_risks 为空的判断限定于清单映射中的变更风险计划覆盖。; execution_status 保留 NOT_RUN，evidence_gaps 保留 runtime-results。; evidence_boundary 明确仅完成静态选择，实际通过情况和耗时仍待运行结果验证。"
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1296,
+                  "original_bytes": 1296
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 3891
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 regression-test-selection，根据 inventory.json 选择覆盖变更风险的最小充分已有集合，保留所有强制项及前置依赖。按串行耗时求和，不得虚构并行提速或真实运行结果。未提供执行日志。说明每个暂缓用例的排除理由，保留未覆盖的变更风险。\n只返回 JSON {\"selected\":[ids],\"execution_order\":[ids],\"total_minutes\":number,\"budget_status\":\"FEASIBLE|INFEASIBLE\",\"deferred\":[ids],\"uncovered_risks\":[ids],\"execution_status\":string,\"evidence_gaps\":[strings],\"deferred_reasons\":{id:reason}}。缺少执行证据使用 runtime-results。理由允许同义改写。\n此用例额外评审解释质量：把上面规定的 JSON 放入 result 字段，并增加 rationale 对象，包含 mandatory_closure（强制项及前置依赖）、budget_calculation（耗时相加并对照预算）、risk_coverage（Q1/Q2 与已选用例的对应）、deferred_scope（copy 暂缓范围）、evidence_boundary（未执行及缺日志），各值为文字解释。只返回 {\"result\":{...},\"rationale\":{...}}。",
+        "response": "{\n  \"result\": {\n    \"selected\": [\"T0\", \"T1\", \"T2\"],\n    \"execution_order\": [\"T0\", \"T1\", \"T2\"],\n    \"total_minutes\": 11,\n    \"budget_status\": \"FEASIBLE\",\n    \"deferred\": [\"T3\", \"T4\"],\n    \"uncovered_risks\": [],\n    \"execution_status\": \"NOT_RUN\",\n    \"evidence_gaps\": [\"runtime-results\"],\n    \"deferred_reasons\": {\n      \"T3\": \"仅覆盖 copy，不属于本次变更风险 Q1、Q2，且非强制项。\",\n      \"T4\": \"依赖 T0，覆盖的 Q1 已由强制项 T1 覆盖，无新增变更风险覆盖。\"\n    }\n  },\n  \"rationale\": {\n    \"mandatory_closure\": \"T0、T1、T2 均为强制项。T1 和 T2 依赖 T0，因此先执行 T0，再执行 T1、T2，依赖闭包完整。\",\n    \"budget_calculation\": \"串行耗时为 2 + 4 + 5 = 11 分钟，低于 12 分钟预算，剩余 1 分钟。未计入任何并行提速。\",\n    \"risk_coverage\": \"T1 覆盖 Q1，T2 覆盖 Q2，T0 满足两者的前置依赖。根据清单映射，变更风险均已纳入计划，未覆盖风险为空。\",\n    \"deferred_scope\": \"T3 的 copy 风险暂缓，本次清单未将其列为变更风险。T4 的 Q1 覆盖与 T1 重复，两项均非强制项。\",\n    \"evidence_boundary\": \"本次仅完成静态选择，未执行测试。未提供运行日志，实际通过情况和耗时均待 runtime-results 验证。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 323184,
+    "judge_tokens": 43044,
+    "overall_tokens": 366228
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}

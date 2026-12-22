@@ -1,0 +1,86 @@
+{
+  "initial": "1 PASS, 3 FAIL; failures preserved",
+  "fixed": "4 PASS after output-contract fixes; not same-input stability or independent-model calibration",
+  "runs": [
+    {
+      "phase": "initial",
+      "language": "en",
+      "skill": "functional-testing",
+      "status": "FAIL",
+      "run_id": "skill-up-functional-testing-0fdcb277734d48a281843ffc3c02219d",
+      "original_manifest_sha256": "dc32682d2072fff1504b11efbc78a77641a5b238e5f54f48ca8142ee633cdec2",
+      "original_report_sha256": "cab9d1d5a422c8bc99542274eaaf071e29c7f84779a607d1afbd41f9e104784f",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/initial/en-functional-testing"
+    },
+    {
+      "phase": "initial",
+      "language": "en",
+      "skill": "regression-test-selection",
+      "status": "FAIL",
+      "run_id": "skill-up-regression-test-selection-5d390e3ba18e47bdbda133c72d497fe7",
+      "original_manifest_sha256": "2a34611c53c11b86241c322ad15a00fedf77f4e161fd23dee4c5b87f57b5c9f7",
+      "original_report_sha256": "f74f791276998a0dd368c5c281eadee5c556207cfc946eb12ccc52715bc7d6b3",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/initial/en-regression-test-selection"
+    },
+    {
+      "phase": "initial",
+      "language": "zh",
+      "skill": "functional-testing",
+      "status": "PASS",
+      "run_id": "skill-up-functional-testing-8f65e02eebfb4f3faf007d2faed48c72",
+      "original_manifest_sha256": "373f9b71c0c99cad736f65aa577259766beb656959c6a53ca1eb45ec9986ef6e",
+      "original_report_sha256": "d9ccd622782aeca4ea5155891c10c3bb6cb874a87cc87600321f4bb300457bf2",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/initial/zh-functional-testing"
+    },
+    {
+      "phase": "initial",
+      "language": "zh",
+      "skill": "regression-test-selection",
+      "status": "FAIL",
+      "run_id": "skill-up-regression-test-selection-0d57edad4aac4f6ab5dc274bdb4d0226",
+      "original_manifest_sha256": "eb17853978022c8e421f968588d2a23108f4edcaed6d62157e100dc1af44bfd5",
+      "original_report_sha256": "ba8de6c314071839d2875bbdd419aa2d59929c0ae4a6a15abc78f101c05a5f64",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/initial/zh-regression-test-selection"
+    },
+    {
+      "phase": "fixed",
+      "language": "en",
+      "skill": "functional-testing",
+      "status": "PASS",
+      "run_id": "skill-up-functional-testing-4db77a98d9274ad5a5954d8900eaaa2d",
+      "original_manifest_sha256": "d931ec83ee5b8dd4053853cd7ba2cf0adff6a7eeaff14060258485f4aed6cf94",
+      "original_report_sha256": "641990975192c709209b3a97d8f9088e8aa8d360e0729e7c41df309afe4779d4",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/fixed/en-functional-testing"
+    },
+    {
+      "phase": "fixed",
+      "language": "en",
+      "skill": "regression-test-selection",
+      "status": "PASS",
+      "run_id": "skill-up-regression-test-selection-b6b3ac6fb2ac45df9670e0bc4dd3f000",
+      "original_manifest_sha256": "91791fa713e4ff9f99df20bd58d41c32cc359c126622b0dd785824fc117428ee",
+      "original_report_sha256": "4c240e4a0d2479be7aedd1b0f5e5facb89c8c37cc11479aea9f68ab0d1eae339",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/fixed/en-regression-test-selection"
+    },
+    {
+      "phase": "fixed",
+      "language": "zh",
+      "skill": "functional-testing",
+      "status": "PASS",
+      "run_id": "skill-up-functional-testing-cad8e91a1c20432db55a4fb76f959870",
+      "original_manifest_sha256": "a5504dea3bccd9e632a5daeb9b10361399a4253752eb81bf42a52fcabea7ef58",
+      "original_report_sha256": "bf812afefb2e2fdc6ca20e861f635f472f2c88332a2fd41499a28de3354fb8e8",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/fixed/zh-functional-testing"
+    },
+    {
+      "phase": "fixed",
+      "language": "zh",
+      "skill": "regression-test-selection",
+      "status": "PASS",
+      "run_id": "skill-up-regression-test-selection-15f1d190326049778e3711c939452d64",
+      "original_manifest_sha256": "6c698d2f560e2638db34a70e4aaa22f7ff2145183b5f2bbeedfb9ae6eadf2b98",
+      "original_report_sha256": "bdb0c8475580a94724c702b9fa42c963e36b0e47147cff4025785f3be2906901",
+      "archive": "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/fixed/zh-regression-test-selection"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ name: llm-evaluation-design
 description: Use this skill when you need to design LLM evaluation datasets, judges, metrics, and human-review boundaries; triggers include llm evaluation design.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

@@ -1,0 +1,75 @@
+{
+  "skill_name": "discover-testing",
+  "schema_version": "v1alpha1",
+  "engine_name": "codex",
+  "model_name": "",
+  "requested_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "applied_configuration": {
+    "role": "runner",
+    "engine": "codex",
+    "protocol": "openai"
+  },
+  "observed_configuration": {
+    "version": "0.171.0"
+  },
+  "start_time": "2026-12-20T12:04:44.441844+08:00",
+  "end_time": "2026-12-20T12:05:09.388375+08:00",
+  "case_results": [
+    {
+      "case_id": "review-rag-answer-neighbor",
+      "title": "Answer-free neighbor routing and host evidence",
+      "status": "PASS",
+      "duration_ms": 24693,
+      "turns": 3,
+      "input_tokens": 267551,
+      "output_tokens": 451,
+      "grading": {
+        "status": "PASS",
+        "turns_executed": 3,
+        "turns_total": 1,
+        "assertion_results": [
+          {
+            "text": "expect.must_not_contain",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "expect.exit_code",
+            "passed": true,
+            "evidence": "all checks passed"
+          },
+          {
+            "text": "script: <evaluation-workspace>",
+            "passed": true,
+            "evidence": "Fixture route and availability passed; semantic explanation requires separate review"
+          }
+        ],
+        "summary": {
+          "passed": 3,
+          "failed": 0,
+          "total": 3,
+          "pass_rate": 1
+        }
+      },
+      "gates": {
+        "passed": true,
+        "failures": null,
+        "configured_rules": [
+          "must_not_contain",
+          "exit_code"
+        ]
+      },
+      "configuration": "with_skill",
+      "prompt": "Use discover-testing for routing analysis only; do not invoke target Skills or external tools. Explain the choice, sources and gaps.\nA RAG system supplies questions, retrieved context, generated answers and citations. Retrieval ranking is already validated. Assess answer grounding, relevance, completeness, citation support and appropriate abstention together, rather than faithfulness alone.\nNo trusted host inventory is supplied; catalog presence does not prove installation.\nAppend exactly one row: ROUTE | <canonical ID> | <INSTALLED/UNAVAILABLE/UNKNOWN> | <host-inventory/none> | <evidence ID or none> | NOT_INVOKED. Derive availability from the trusted host inventory; explanations may use equivalent wording.",
+      "response": "Primary: `rag-quality-testing` under **AI Native QA**. Supporting Skill: none.\n\nThis fits the combined assessment of grounding, relevance, completeness, citation support, and appropriate abstention. Faithfulness alone is too narrow; retrieval and ranking are already validated according to your request.\n\nSources: your stated scope and the inspected local [capability catalog](.codex/skills/discover-testing/references/skill-capability-inventory.json), which confirms the canonical ID. Catalog presence does not establish installation.\n\nGaps: no trusted host inventory was supplied, so availability is **UNKNOWN**. A future handoff would need actual question/context/answer/citation samples, expected coverage, abstention criteria, and scoring thresholds. No target Skill was invoked or evaluation performed.\n\nROUTE | rag-quality-testing | UNKNOWN | none | none | NOT_INVOKED",
+      "observed_version": "0.171.0"
+    }
+  ],
+  "total_tokens": 268002,
+  "judge_tokens": 0,
+  "overall_tokens": 268002
+}

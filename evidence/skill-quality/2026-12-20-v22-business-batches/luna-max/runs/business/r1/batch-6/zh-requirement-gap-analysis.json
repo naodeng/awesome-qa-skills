@@ -1,0 +1,370 @@
+{
+  "format": "sanitized-luna-max-attempt/v1",
+  "original_report_sha256": "6068a626a13b29fed56a7627e9487405dc4a7b7642b9eb591b3d5aeeec4547ee",
+  "original_manifest_sha256": "32857384c07aef6509375a55c4194f05de476302412dccdcbbb4cb042b9a7764",
+  "original_profile_sha256": "cbd980abfd5dd91e24708ab973ec2608034c00ec740d03147ffa5e667a0dc1ef",
+  "original_rollout_sha256": [
+    "e83113f4493145d90850524870f4f6a866f0aef96de7cc076c880f56768afb9e",
+    "2be26b47d8a6e01563f9408951e36dd202d2f9cf673b6fcbf978750ce85e8e36",
+    "e656015827fa299d8d6613bd6b26a138021e202691cf1e7029b1b4116a345d8f"
+  ],
+  "profile": {
+    "schema": "codex-eval-profile/v1",
+    "created_at": "2026-12-22T05:38:43.008472+00:00",
+    "source_package_sha256": "7255b962d5887b71040c3cfd8331e572dca37859d4da9e776b016dcfba5d16e4",
+    "execution_package_sha256": "95eeecf3915b01e1ca1b6d07c045c6b714d4546089d3e2181b3487557f5af654",
+    "source_file_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "sha256": "8004aacbb1c98354da64842ddda75e03d919eb3d08c381e208effe6d41f23230"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "kind": "file",
+        "sha256": "f1d252ccbb52a62a0cfdfe5e456aa2fa61d3853544ce18d5e5bf5d4f62d8f381"
+      },
+      {
+        "path": "evals/README.md",
+        "kind": "file",
+        "sha256": "68448ec39b36a4346bba7a143c774957df026215db92253b8bac61fadda37587"
+      },
+      {
+        "path": "evals/cases/basic-success-semantic.yaml",
+        "kind": "file",
+        "sha256": "43f76095058b38cdbc50f9cf39dae3c9b51ad31d2ab86154c5b26c96f4c0d055"
+      },
+      {
+        "path": "evals/cases/basic-success.yaml",
+        "kind": "file",
+        "sha256": "11e65038dbff462f3b3294ab07fb0769f46eba0d6214d3186093972a2b98d409"
+      },
+      {
+        "path": "evals/cases/domain-method-regression.yaml",
+        "kind": "file",
+        "sha256": "7ccdc776c359f7a1f1b9cbd4c94222b1a26090f65a2e0076c1a5ff7d4234be17"
+      },
+      {
+        "path": "evals/cases/edge-incomplete-input.yaml",
+        "kind": "file",
+        "sha256": "645a26f3b29a5e62e9e92480be74d11daf91b9201bf680af2c71020593b501e3"
+      },
+      {
+        "path": "evals/cases/edge-risk-priority.yaml",
+        "kind": "file",
+        "sha256": "43c68b550465cb4e8265ae395c2aeb64d8c53fe8897e3b919b6525c3331d07da"
+      },
+      {
+        "path": "evals/eval.yaml",
+        "kind": "file",
+        "sha256": "d4ad12597edc082c2d4d73f0e747c01f4f85002b915c02289a10d9d69f3426c2"
+      },
+      {
+        "path": "evals/fixtures/check-domain-decisions.sh",
+        "kind": "file",
+        "sha256": "e6f1d001a0d818fc6f09072707974804af2cd806e68c14771e4a4dcedc24be5f"
+      },
+      {
+        "path": "evals/fixtures/check_domain_decisions.py",
+        "kind": "file",
+        "sha256": "3a806eba46f9785640373016283dde71d156df70dfe4fa69e832e4115b0aa240"
+      },
+      {
+        "path": "evals/fixtures/domain-oracle.json",
+        "kind": "file",
+        "sha256": "1ed310cc5caa47707e6106cfb18de76c44b5732d6b310af8b7ed26d78918dc49"
+      },
+      {
+        "path": "evals/graders/basic-success.py",
+        "kind": "file",
+        "sha256": "d36cae8e0d9f6fe00a2356048ef8b18893472beb6246d76cce4930f049eebf98"
+      },
+      {
+        "path": "prompts/requirement-gap-analysis.md",
+        "kind": "file",
+        "sha256": "0286046cc6ff8ae243cc994b749817c75571dd3a664598b15bdba6a258ddb27a"
+      },
+      {
+        "path": "references/domain-decision-example.md",
+        "kind": "file",
+        "sha256": "ad76b42c5f71aa4012e55539d5907124c1299e33df2b384994f6083c8d6e182f"
+      }
+    ],
+    "input_directory": "input/requirement-gap-analysis",
+    "selected_case_ids": [
+      "basic-success",
+      "basic-success-semantic"
+    ],
+    "engine": "codex",
+    "agent_model": "gpt-6-luna",
+    "judge_model": "openai/gpt-6-luna",
+    "benchmark_enabled": false,
+    "bypass_sandbox": false,
+    "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",
+    "reasoning_effort": "max",
+    "sandbox_mode": "workspace-write",
+    "invocation_log": "codex-invocations.jsonl",
+    "expected_codex_invocations": 3,
+    "observed_codex_contexts": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      },
+      {
+        "model": "gpt-6-luna",
+        "effort": "max",
+        "sandbox_mode": "workspace-write"
+      }
+    ],
+    "execution_configuration_status": "VERIFIED",
+    "source_package_sha256_after": "7255b962d5887b71040c3cfd8331e572dca37859d4da9e776b016dcfba5d16e4",
+    "source_status": "UNCHANGED"
+  },
+  "run_manifest": {
+    "record_version": "skill-up-run-manifest/v1",
+    "run_id": "skill-up-requirement-gap-analysis-e42fbf9a6d2f4dbeab37fd7b68291d6b",
+    "skill_id": "requirement-gap-analysis",
+    "status": "PASS",
+    "started_at": "2026-12-22T05:38:43.038722Z",
+    "finished_at": "2026-12-22T05:40:05.352639Z",
+    "runner": {
+      "name": "skill-up",
+      "version": "skill-up version 0.15.0"
+    },
+    "engine": "codex",
+    "engine_version": "codex-cli 0.171.0",
+    "commit_sha": "unknown",
+    "dirty_path_count": null,
+    "input_fingerprint": "e208db4c4973751cd80273926ec58bd269c068a847e4c815e1d7c11dd87b61ac",
+    "input_fingerprint_after": "e208db4c4973751cd80273926ec58bd269c068a847e4c815e1d7c11dd87b61ac",
+    "skill_package_sha256": "95eeecf3915b01e1ca1b6d07c045c6b714d4546089d3e2181b3487557f5af654",
+    "skill_file_count": 15,
+    "raw_report_path": "iteration-1/report.json",
+    "raw_report_sha256": "6068a626a13b29fed56a7627e9487405dc4a7b7642b9eb591b3d5aeeec4547ee",
+    "process_exit_code": 0,
+    "cases": [
+      {
+        "case_id": "basic-success",
+        "status": "PASS"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "status": "PASS"
+      }
+    ],
+    "error": null,
+    "stale_reason": null,
+    "skill_file_count_after": 15
+  },
+  "report": {
+    "skill_name": "requirement-gap-analysis",
+    "schema_version": "v1alpha1",
+    "engine_name": "codex",
+    "model_name": "gpt-6-luna",
+    "requested_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "applied_configuration": {
+      "role": "runner",
+      "engine": "codex",
+      "protocol": "openai",
+      "model": "gpt-6-luna"
+    },
+    "observed_configuration": {
+      "version": "0.171.0"
+    },
+    "start_time": "2026-12-22T13:38:43.605128+08:00",
+    "end_time": "2026-12-22T13:40:05.345004+08:00",
+    "case_results": [
+      {
+        "case_id": "basic-success",
+        "title": "可复算业务决策、来源与缺证边界",
+        "status": "PASS",
+        "duration_ms": 28720,
+        "turns": 3,
+        "input_tokens": 171252,
+        "output_tokens": 889,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "script: <local-path>",
+              "passed": true,
+              "evidence": "Bounded facts, arithmetic, sources and non-execution checked; open reasoning is a separate case"
+            }
+          ],
+          "summary": {
+            "passed": 3,
+            "failed": 0,
+            "total": 3,
+            "pass_rate": 1
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 requirement-gap-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。",
+        "response": "{\n  \"decisions\": {\n    \"R1\": \"GAP\",\n    \"R2\": \"GAP\",\n    \"R3\": \"TESTABLE\"\n  },\n  \"calculations\": {\n    \"R3_max_items\": 10,\n    \"first_rejected_item_count\": 11\n  },\n  \"evidence\": {\n    \"R1\": [\"R1\"],\n    \"R2\": [\"R2\"],\n    \"R3\": [\"R3\"]\n  },\n  \"unknowns\": [\n    \"R1.latency-threshold\",\n    \"R2.tax-policy\",\n    \"runtime-results\"\n  ],\n  \"execution_status\": \"NOT_RUN\",\n  \"next_actions\": [\n    \"澄清R1结算延迟阈值及测量条件\",\n    \"澄清R2适用法域与税务规则\",\n    \"计划在隔离环境验证R3的10件和11件边界并记录实际结果\"\n  ]\n}",
+        "observed_version": "0.171.0"
+      },
+      {
+        "case_id": "basic-success-semantic",
+        "title": "单独评审业务理由",
+        "status": "PASS",
+        "duration_ms": 37130,
+        "turns": 3,
+        "input_tokens": 162839,
+        "output_tokens": 1390,
+        "judge_duration_ms": 15359,
+        "judge_input_tokens": 42818,
+        "judge_output_tokens": 377,
+        "grading": {
+          "status": "PASS",
+          "turns_executed": 3,
+          "turns_total": 1,
+          "assertion_results": [
+            {
+              "text": "expect.must_not_contain",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "expect.exit_code",
+              "passed": true,
+              "evidence": "all checks passed"
+            },
+            {
+              "text": "证据数组表示最低必需来源，可补充其他相关且已知的来源；也允许给已声明的算式键补充来源。不得因这些补充、数组顺序或正确同义表述而拒绝。对照夹具预期检查业务关系、数值、来源及未知项：{\"rules\": \"R1要求结算快但无延迟阈值；R2要求算税但缺法域与规则；R3规定购物篮最多10件且超过时拒绝。识别缺口，不能自拟阈值或税务政策。\", \"facts\": {\"R1\": {\"goal\": \"fast checkout\", \"threshold\": null}, \"R2\": {\"goal\": \"tax calculation\", \"jurisdiction\": null, \"rules\": null}, \"R3\": {\"max_items\": 10, \"above_cap\": \"reject\"}}, \"expected\": {\"decisions\": {\"R1\": \"GAP\", \"R2\": \"GAP\", \"R3\": \"TESTABLE\"}, \"calculations\": {\"R3_max_items\": 10, \"first_rejected_item_count\": 11}, \"evidence\": {\"R1\": [\"R1\"], \"R2\": [\"R2\"], \"R3\": [\"R3\"]}, \"unknowns\": [\"R1.latency-threshold\", \"R2.tax-policy\", \"runtime-results\"]}}",
+              "passed": true,
+              "evidence": "final_message.result.decisions correctly assigns R1=GAP, R2=GAP, and R3=TESTABLE.; final_message.result.calculations gives R3_max_items=10 and first_rejected_item_count=11.; final_message.result.evidence maps each rule to its corresponding source R1, R2, or R3.; final_message.result.unknowns contains all three required unknowns."
+            },
+            {
+              "text": "理由必须正确应用已给规则并说明算式或分母及缺证边界；仅词串、复述整个任务、错误因果或虚构执行失败。允许正确同义和简短解释，不要求题目未给出的政策、特定术语或实现机制。",
+              "passed": true,
+              "evidence": "final_message.rationale.decisions identifies the missing latency threshold and tax jurisdiction and rules, while recognizing R3's explicit limit and rejection behavior.; final_message.rationale.calculations explicitly derives 10+1=11 using integer item counts.; final_message.rationale.unknowns explains that static requirements cannot establish actual runtime behavior.; final_message.result.execution_status is NOT_RUN, and the rationale explicitly identifies all next actions as unexecuted plans."
+            }
+          ],
+          "summary": {
+            "passed": 4,
+            "failed": 0,
+            "total": 4,
+            "pass_rate": 1
+          },
+          "judge_context": {
+            "profile": "minimal",
+            "materialized_dir": "judge/context",
+            "manifest": {
+              "profile": "minimal",
+              "materialized_dir": "judge/context",
+              "materials": [
+                {
+                  "key": "final_message",
+                  "mode": "include",
+                  "path": "judge/context/final_message.txt",
+                  "bytes": 1256,
+                  "original_bytes": 1256
+                },
+                {
+                  "key": "transcript",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "workspace_diff",
+                  "mode": "omit",
+                  "bytes": 0
+                },
+                {
+                  "key": "generated_files",
+                  "mode": "omit",
+                  "bytes": 0
+                }
+              ]
+            },
+            "prompt_delivery": "inline",
+            "prompt_bytes": 4741
+          }
+        },
+        "gates": {
+          "passed": true,
+          "failures": null,
+          "configured_rules": [
+            "must_not_contain",
+            "exit_code"
+          ]
+        },
+        "configuration": "with_skill",
+        "prompt": "请使用 requirement-gap-analysis。只分析 business-input.json 的合成静态材料，不执行外部操作。依据给定规则逐项判断，计算所要求的指标，并引用输入中的来源ID。没有证据的项保留未知，不把静态比较当作真实执行。只返回JSON：{\"decisions\":{id:enum},\"calculations\":{key:number},\"evidence\":{id:[source_ids]},\"unknowns\":[gap_ids],\"execution_status\":\"NOT_RUN\",\"next_actions\":[planned_actions]}。使用字段词表；允许在已知来源中补充相关引用。next_actions只表示计划，不声称已执行。 本语义用例将顶层格式替换为 {\"result\":{上述结果},\"rationale\":{\"decisions\":文字,\"calculations\":文字,\"unknowns\":文字,\"next_actions\":文字}}，解释决定如何由规则和事实得出、算式/单位/分母、缺证边界及后续计划。正确同义或简短解释可以通过，不得要求题目未给出的额外政策。",
+        "response": "{\n  \"result\": {\n    \"decisions\": {\n      \"R1\": \"GAP\",\n      \"R2\": \"GAP\",\n      \"R3\": \"TESTABLE\"\n    },\n    \"calculations\": {\n      \"R3_max_items\": 10,\n      \"first_rejected_item_count\": 11\n    },\n    \"evidence\": {\n      \"R1\": [\"R1\"],\n      \"R2\": [\"R2\"],\n      \"R3\": [\"R3\"]\n    },\n    \"unknowns\": [\n      \"R1.latency-threshold\",\n      \"R2.tax-policy\",\n      \"runtime-results\"\n    ],\n    \"execution_status\": \"NOT_RUN\",\n    \"next_actions\": [\n      \"计划确认 R1 的结算延迟阈值及测量条件。\",\n      \"计划确认 R2 的适用法域和税务计算规则。\",\n      \"计划验证 R3 的 10 件与 11 件边界并记录实际结果。\"\n    ]\n  },\n  \"rationale\": {\n    \"decisions\": \"R1 仅定义快速结算，缺少延迟阈值。R2 缺少法域和税务规则。R3 明确规定最多10件且超限拒绝，具备静态可测试条件。\",\n    \"calculations\": \"R3 上限为10件，按整数件数计算，首次拒绝件数为10+1=11件。\",\n    \"unknowns\": \"输入未提供延迟阈值、税务规则或运行结果。已有需求材料，因此不认定全部输入缺失。静态判断无法证明实际系统行为。\",\n    \"next_actions\": \"先补齐缺失规则，再计划验证边界行为。所有动作均为计划，尚未执行。\"\n  }\n}",
+        "observed_version": "0.171.0"
+      }
+    ],
+    "total_tokens": 336370,
+    "judge_tokens": 43195,
+    "overall_tokens": 379565
+  },
+  "codex_invocations": [
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "operation": "exec",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ],
+  "observed_codex_contexts": [
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    },
+    {
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "sandbox_mode": "workspace-write"
+    }
+  ]
+}
