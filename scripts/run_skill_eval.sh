@@ -7,7 +7,7 @@ cd "$REPO_ROOT"
 
 if ! command -v skill-up >/dev/null 2>&1; then
   echo "skill-up not found. Install:"
-  echo "  curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/main/install.sh | bash"
+  echo "  curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash"
   exit 1
 fi
 

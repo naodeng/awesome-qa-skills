@@ -102,22 +102,16 @@ Closes #123
 
 提交前请检查：
 
-- [ ] Skill 符合目录结构规范（见 [skills/DIRECTORY_GUIDE.md](skills/DIRECTORY_GUIDE.md)、[skills/SKILL_AUTHORING.md](skills/SKILL_AUTHORING.md)）
-- [ ] `SKILL.md` 的名称、描述、许可证与版本等元数据完整，`description` 包含触发词
-- [ ] 中英文版本同步（目录名一致；除非明确只要单语）
-- [ ] 提示词清晰易懂；无真实 token/密钥
-- [ ] 文档链接有效；不跨 skill 硬链内部文件
-- [ ] **若改了 skill / evals：** 本地通过 `bash scripts/check_skills_quality.sh`（含 `skill-up validate`；需已安装 [skill-up](https://github.com/alibaba/skill-up)）
-- [ ] 推荐用 `bash scripts/run_skill_eval.sh <skill>/evals/eval.yaml` 实跑关键 case（产物写入 `.skill-up-workspaces/`）
+- [ ] 按[编写指南](skills/SKILL_AUTHORING.md)检查元数据、许可、触发词、独立链接、示例脱敏与中英文同名目录。
+- [ ] 仅改夹具也要同步升版，并更新双语[版本历史](docs/governance/SKILL_VERSION_HISTORY.md)。
+- [ ] 对齐 [CI](.github/workflows/project-quality.yml) 的 Python 3.12、Node 22 和 skill-up 0.12.0。分发改动运行 CLI 检查。行为改动用 `bash scripts/run_skill_eval.sh <skill>/evals/eval.yaml` 运行授权用例，单列跳过或受阻项。
 
 ```bash
-# 改 skill 后最低要求
-bash scripts/check_skills_quality.sh
-
-# 可选：安装 skill-up / skill-upper 后实跑与演进
-curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/main/install.sh | bash
-# Codex：npx skills add https://github.com/alibaba/skill-up/tree/main/skills/skill-upper -g -a codex -y
-bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/eval.yaml --include-case-name "basic-success"
+python3 -m pip install -r requirements-dev.txt
+# 增删包时先重新生成库存并检查差异。
+# python3 scripts/generate_skill_inventory.py
+REQUIRE_SKILL_UP=1 bash scripts/check_skills_quality.sh
+SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh
 ```
 
 ### 行为准则

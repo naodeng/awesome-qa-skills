@@ -599,8 +599,7 @@ awesome-qa-skills/
 │   └── en/                      # English skills (same shape)
 ├── scripts/                     # Install, validate, and eval helpers
 ├── installers/                  # Generated per-skill / per-tool shortcuts
-├── resources/                   # Shared reference materials, not an install source
-├── legacy-prompts/              # Legacy root prompts; official prompts live inside skills
+├── resources/                   # Business evaluation fixtures and workflow contracts
 ├── AGENTS.md                    # Conventions for coding agents
 ├── docs/catalog/                # Full index and relationship graph
 ├── README.md / README_EN.md
@@ -648,7 +647,7 @@ For local deterministic checks over a `codex exec --json` run, use [Local Skill 
 Optional validate / run with [skill-up](https://github.com/alibaba/skill-up):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash
 bash scripts/validate_skill_evals.sh
 bash scripts/run_skill_eval.sh skills/en/testing-types/functional-testing/evals/eval.yaml
 ```

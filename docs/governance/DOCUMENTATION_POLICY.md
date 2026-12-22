@@ -23,7 +23,7 @@ Skill 内部文档不使用 `_EN` 文件，也不增加逐文件语言切换；�
 
 - `docs/archive/` 中的归档记录
 - `docs/superpowers/plans/` 与 `specs/` 中明确作为历史追溯的设计和实施记录；仍在执行或影响当前决策的方案必须提供双语镜像
-- `legacy-prompts/` 兼容内容
+- 不同语言共用的机器可读 Schema 与合成数据
 - examples、references、output templates、评测 fixtures 等语言专属辅助材料
 - `docs/generated/` 下的关系图、metadata 报告和评测运行产物
 - `docs/archive/internal/` 下的内部草稿、Agent 交接上下文和第三方许可文本
@@ -40,3 +40,9 @@ bash scripts/check_skills_quality.sh
 校验覆盖项目级文档镜像、双向切换、Skill 维护文档路径对齐、README 分类完整性，以及中英文 testing-type 目录一致性。
 
 当前版本的可执行字段和验收项见[中英文一致性质量契约](./BILINGUAL_CONSISTENCY_CONTRACT.md)。
+
+## 维护责任和退役
+
+- README 和[目录](../catalog/skills-index.md)负责发现。包文件和 Registry 驱动生成视图。CI 与脚本定义可执行门禁。[GitHub Releases](https://github.com/naodeng/awesome-qa-skills/releases) 是仓库变更记录，包级变动单独写入[版本历史](SKILL_VERSION_HISTORY.md)。
+- 优先级与收尾条件维护在[路线图](SKILL_GOVERNANCE_ROADMAP.md)，详细任务沿用原 ID。当前文档对登记到 scripts/check_docs_bilingual.py 的 PROJECT_PAIRS，同步修改双语导航。
+- 审查按 YYYY-MM-DD-topic.md 命名并配英文镜像。结束后原位标记快照，链接后继结论，保留证据和未决项。删除前核对链接、脚本消费者与替代来源，存疑保留。

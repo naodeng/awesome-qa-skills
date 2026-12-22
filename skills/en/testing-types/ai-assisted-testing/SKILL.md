@@ -3,7 +3,7 @@ name: ai-assisted-testing
 description: Use this skill when you want AI to draft, analyze, review, or prioritize ordinary QA work under human verification; triggers include AI-assisted testing and AI for QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.0.1"
+  version: "2.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -40,6 +40,8 @@ metadata:
 - Do not invent endpoints, fields, test results, token costs, or a manual baseline; report version conflicts as gaps.
 
 ## Progressive Disclosure
+
+- For examples and checks on measure selection value, read the [scenario guide](references/scenario-guide.md).
 
 - Before producing output, follow `prompts/ai-assisted-testing.md` for delegation, provenance, output contract, and human gates.
 - For artifact-by-stage ownership, read [references/ai-delegation-matrix.md](references/ai-delegation-matrix.md).

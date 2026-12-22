@@ -2,6 +2,42 @@
 
 # Repository process-document cleanup
 
+## 2026-12-22 follow-up · ec0ba6d8
+
+Scanned 18,833 tracked paths and 3,195 Markdown files with git ls-files and the repository relative-link checker. No byte-identical Markdown groups among 468 files under docs. This checks local paths, not external URLs, anchors or semantic equivalence.
+
+| Decision | Scope and outcome |
+| --- | --- |
+| Keep | Retain 27 plans, 26 designs, generated views, shared contracts and historical evidence. |
+| Update | Align contributor gates, installation guidance, document policy, navigation and coverage references. Register four more bilingual pairs. |
+| Merge | Consolidate QA-01–09 and v3.9-RC priorities in the [roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md). Keep the original acceptance criteria. |
+| Archive | Mark the Dec 19 audit and Dec 20 business batches as dated snapshots in both languages. Preserve paths and hashes of evidence. |
+| Delete | Remove seven superseded plans and one handoff copy, totaling 66,940 bytes. Also remove the unused zero-byte bug-report-formats.txt placeholder. |
+| Pending | Retired the 26 template links with consolidation. Preserve 15 run-local paths in historical outputs. |
+
+Candidate reconciliation counted 266 exact, 35 alias and 40 unknown among 341 entries. The 12 P1 unknowns have [defer decisions](2026-12-05-v39-rc-p1-unknown-semantic-review_EN.md). R01 tracks evidence gaps. Unknown names alone do not authorize new packages.
+
+[EV-01 replay](../../evidence/skill-quality/2026-12-22-rule-echo.json) covered only explicit single rule_based judges with a prompt in primary suites. Echoes passed 207 ZH and 187 EN cases. Two numeric YAML tokens failed JSON decoding. Converting 120 to a string only in debug input yielded two rejections. This tests checkers, not model behavior. The existing 128 selected model cases have a different denominator.
+
+### Retired steps and surviving evidence
+
+Recover the originals from commit `ec0ba6d8` under `docs/superpowers/plans/` by date and subject. No historical run files were removed.
+
+- Aug 3 and 20, 2026 · The original baseline had 58 upgraded entries and ten pilot suites. [Authoring](../../skills/SKILL_AUTHORING_EN.md) and the installed skill-prose-review, skill-change-verification and skill-prose-trim packages supersede the setup instructions. E01/E02 retain outstanding model work.
+- Sep 13 and 16 · The original 79-pair inventory, 16 virtual domains and 20 match/merge relationships are traceable through the [registry](../governance/skill-governance-registry.yaml), [domain definitions](../governance/virtual-domains.yaml) and [review](../governance/PHASE_0_MATCH_MERGE_REVIEW_EN.md). Static coverage does not prove runtime quality.
+- Sep 19 · The [roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md) preserves the board changes and gate counts.
+- Nov 6 · The [Project #4 closeout](../governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md) tracks 23 cards and 21 candidates (9 EXISTING, 2 MATCH, 10 MERGE). Only status changed. The plan recorded 412 passing tests and the generated closeout 414. Both recorded 348/348 Eval files. The reason for the count difference is unknown. No behavior change or model run was claimed.
+- The standalone handoff moved into [AGENTS.md](../../AGENTS.md). Both navigation pages now link there.
+- Consolidated methods and checks from 15 prompt pairs into their namesake packages. Removed the old directory, redundant role text and execution directives. See the [scenario index](../README_EN.md). Original files remain available at ec0ba6d8.
+- Retained one [generator fixture](../../scripts/upgrade_audit_business_evals.py) and six [workflow inputs](../../scripts/validate_workflow_contracts.py) in place. Consolidated the remaining 69 files into package scenarios, format samples and offline examples. Retired obsolete launch commands and external demo sites.
+
+This consolidation retired 100 files (30 prompts, one index and 69 resources). Earlier retention decisions below describe those snapshots only. After patching 23 package pairs, 120 of the original 128 Luna Max selections still match their source hashes. Four cases each for functional-testing and regression-test-selection remain historical. No models were rerun.
+
+[Source mapping](../../evidence/skill-quality/2026-12-22-content-migration.json) records original SHA-256 hashes, decisions and destinations for 100 consolidated and seven retained files. Quality checks passed 526 of 527 tests with one Windows-specific skip. CLI, six JSON examples with empty-record negative controls, four XML examples and JavaScript syntax passed. Selenium browser, Cucumber, cloud CI and new model evaluations were not run.
+
+## Previous baseline
+
+
 Reviewed 18412 tracked paths at `b42f89b01b3ac315d9c1452436c484fbabb9fe1b` across the entire repository: filename/path mentions in tracked text, identical-content groups, consumers in scripts/CI, and current package/contract replacements. This is a static dependency inventory, not proof that every historical plan has completed. Unreferenced files alone were not treated as disposable.
 
 ## Removed obsolete implementation recipes

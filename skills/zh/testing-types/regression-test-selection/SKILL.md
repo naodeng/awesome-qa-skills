@@ -3,7 +3,7 @@ name: regression-test-selection
 description: Use this skill when you need to select an executable regression test set from known test assets; triggers include 回归测试选择 and regression test selection.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -35,6 +35,8 @@ metadata:
 5. 信息不足时不要停在提问：先交付受限初版，并说明哪些结论暂不能成立。
 
 ## 参考文件
+
+- 需要回归工作流示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 每次执行必须读取 `prompts/regression-test-selection.md`；它是本 Skill 的完整执行规范。
 - 需要评测或回归本 Skill 时，读取 `evals/eval.yaml` 与匹配的 `evals/cases/` 用例。

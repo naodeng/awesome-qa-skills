@@ -71,6 +71,7 @@ bash scripts/check_skills_cli_compatibility.sh
 - 本地静态契约：`SKILL.md`、frontmatter、`name`、目录一致性、同语言重复、EN/ZH canonical name 对齐。
 - 代表性发现：`requirements-analysis`、`functional-testing`、`api-testing`、`performance-testing`、`ai-agent-testing`、`release-testing-workflow`、`skill-change-verification`。
 - 固定 `skills@1.11.0` 的 repository-level `--list` discovery。
+- 在空项目与临时 HOME 中检查安装后仅全局列表包含 functional-testing，移除后全局列表为空。此检查不覆盖更新与宿主激活。
 - English-first 的 `functional-testing` 全局 Codex smoke，并验证安装后的 `SKILL.md`、canonical name 和 English 标题。
 
 YAML frontmatter 静态校验使用 `requirements-dev.txt` 中固定版本的 PyYAML。它只供仓库校验脚本使用，不是 Skill 安装或运行依赖。CI 在现有 `project-quality.yml` 中使用一个 `skills-cli-compatibility` job，并将 `SKILLS_CLI_PACKAGE` 指向当前 checkout，确保 PR 验证的是本次变更而不是固定远程默认分支。手动运行未设置该变量时，默认使用 `naodeng/awesome-qa-skills`；要对本地 checkout 复现 CI，可运行 `SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh`。对于本地目录源，gate 会将安装后的 `functional-testing` metadata 与该目录中的同一 Skill 比对；远程源没有本地权威副本可供比对，因此只执行发现与安装 smoke。不会运行 latest Canary，也不把 Skill 总数作为契约。该 gate 不声称完成全量真实安装、模型 replay、浏览器运行时、业务验收或发布证据。

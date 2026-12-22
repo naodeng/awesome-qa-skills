@@ -1,0 +1,962 @@
+{
+  "baseline": "ec0ba6d878a8d7686056e3bb4f5160e7366b439f",
+  "scope": "Legacy methods and checks consolidated. Redundant role, execution and changelog sections retired. Resource scenarios and formats adapted to self-contained examples. External demo environments and obsolete entrypoints retired. This is a source-to-guide mapping, not byte equivalence.",
+  "sources": [
+    {
+      "source": "legacy-prompts/README.md",
+      "source_sha256": "eeaaf7a460d2c2a8ced4ad0e297ebf64deb93dc7648e6784124cdf0bfd7da888",
+      "disposition": "MERGED",
+      "targets": [
+        "docs/README.md",
+        "docs/README_EN.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/accessibility-testing.md",
+      "source_sha256": "a6d43a148298b10998c002fdfa1f80d904ae84d3276655c9abf5a450c240166f",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/accessibility-testing/references/scenario-guide.md",
+        "skills/en/testing-types/accessibility-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/ai-assisted-testing.md",
+      "source_sha256": "4875bdd90c1f99352b45243034e0ff153b79c11a072b01e9884f4f65736e2291",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ai-assisted-testing/references/scenario-guide.md",
+        "skills/en/testing-types/ai-assisted-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/api-testing.md",
+      "source_sha256": "66778ce054533f5753087407d36755efbe6bf43e1420e2210ec78be64b15523e",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/api-testing/references/scenario-guide.md",
+        "skills/en/testing-types/api-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/automation-testing.md",
+      "source_sha256": "7bac23d3ffd5cca755fa1a40a4330584240b3992574b49b4eb68dddf1ee8d34c",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/bug-reporting.md",
+      "source_sha256": "81134b5351c4a5b247d4c0fc503f5cbf4a8c2edabc0fcadb425121a34323b1b9",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/functional-testing.md",
+      "source_sha256": "32c62bbcdb11001606111834784f55236d065631551ec5b745bd3538ef93a671",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/functional-testing/references/scenario-guide.md",
+        "skills/en/testing-types/functional-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/manual-testing.md",
+      "source_sha256": "1e4d675d94e00f55ece8212b666315e2798f4740785f4bb4ce81ae04541928b2",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/manual-testing/references/scenario-guide.md",
+        "skills/en/testing-types/manual-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/mobile-testing.md",
+      "source_sha256": "76a9d504879695b1b599b7e5eeb05c1b59c8ba2fe7a298d298db9d451f61a006",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/mobile-testing/references/scenario-guide.md",
+        "skills/en/testing-types/mobile-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/performance-testing.md",
+      "source_sha256": "d8d5a5c67bbecd788d52dc82dcad3787abe57928cceda378320a0a35b55863fe",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/performance-testing/references/scenario-guide.md",
+        "skills/en/testing-types/performance-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/requirements-analysis.md",
+      "source_sha256": "7d04c897b074bb7c28f0cfbba807f414d69d280dae5179d17707721d7809c0e1",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/requirements-analysis/references/scenario-guide.md",
+        "skills/en/testing-types/requirements-analysis/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/security-testing.md",
+      "source_sha256": "6dc93e8fa69a568428b1aac96d2eb420a4cb3d1ba8c3f0c7eedd0607f301d6de",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/security-testing/references/scenario-guide.md",
+        "skills/en/testing-types/security-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/test-case-reviewer.md",
+      "source_sha256": "07dee6a68b3ad626734c32a5dc8938ff0ab9b47bde22faa548d3067bbcddcaf0",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-reviewer/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-reviewer/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/test-case-writing.md",
+      "source_sha256": "9c433cdb6dcf34d5c393b705223cb147100014ba6a61f6afd845668b52a3bf38",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/test-reporting.md",
+      "source_sha256": "66fb6645ef2d7f79acd036da168a19b406107bf39161eaf81a3a780117218b16",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/test-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/en/test-strategy.md",
+      "source_sha256": "cd27bb791cb07dc3d73b8ae9a11f652f4387795df5265b42727bef0a39f1d977",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-strategy/references/scenario-guide.md",
+        "skills/en/testing-types/test-strategy/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/accessibility-testing.md",
+      "source_sha256": "6864f96b07cc6215c459cbf15a3de42d71462c0b4caaf51637c809db0d313cd4",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/accessibility-testing/references/scenario-guide.md",
+        "skills/en/testing-types/accessibility-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/ai-assisted-testing.md",
+      "source_sha256": "4ab7db01920212f3af0a9a9985097589551149277331dbfe8e7c3931a2cf9368",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ai-assisted-testing/references/scenario-guide.md",
+        "skills/en/testing-types/ai-assisted-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/api-testing.md",
+      "source_sha256": "c579cdb6b1314958521c9acd272246a4e4ae2b38a0a4aab48b94878241e26e1b",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/api-testing/references/scenario-guide.md",
+        "skills/en/testing-types/api-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/automation-testing.md",
+      "source_sha256": "f41ea373b03ae43844e47d38895d5543b73f55c591d3ad6b1358c99cbffa0e36",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/bug-reporting.md",
+      "source_sha256": "4b579e99b23497f8318f9fab9c62620c660d71019d34619c162baf4c1c415a6e",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/functional-testing.md",
+      "source_sha256": "78a31b207eb55bf5c2d20b08ab323a6ec5c41439d4f14b46263c9bf2e30b10d7",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/functional-testing/references/scenario-guide.md",
+        "skills/en/testing-types/functional-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/manual-testing.md",
+      "source_sha256": "0aeec0f4d44f6f29e6913fdb512c90b82a374824331527f071f1d2801413d88c",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/manual-testing/references/scenario-guide.md",
+        "skills/en/testing-types/manual-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/mobile-testing.md",
+      "source_sha256": "639c872e34f139ecd7e0997e8e4eaf80aa141e352992f034cc4def88cc42c721",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/mobile-testing/references/scenario-guide.md",
+        "skills/en/testing-types/mobile-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/performance-testing.md",
+      "source_sha256": "baeccd4caea7e4651e63b2238149d72a84eb48697049cfb29a14cfcce0d30e1d",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/performance-testing/references/scenario-guide.md",
+        "skills/en/testing-types/performance-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/requirements-analysis.md",
+      "source_sha256": "c92ed52d4a8b5319e08fbb2077275bb7f7768d3fb0afe745a4c795d7db1ce90e",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/requirements-analysis/references/scenario-guide.md",
+        "skills/en/testing-types/requirements-analysis/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/security-testing.md",
+      "source_sha256": "9606a6a2903beedd30842c257d17aa505b68523c88b6ecf2f94a5794c4de020f",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/security-testing/references/scenario-guide.md",
+        "skills/en/testing-types/security-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/test-case-reviewer.md",
+      "source_sha256": "08b674c71ae37d5d3aa14f1dcacd5e348e84c44378b23afa0bfc541230d30f84",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-reviewer/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-reviewer/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/test-case-writing.md",
+      "source_sha256": "3167bd37be45f67c8cadd0d9a15a71cc4ecf5a92e0846b78bcb9dfd623361e46",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/test-reporting.md",
+      "source_sha256": "87f2c1844e089645eceda7715557c440a609254d5d833181fe9cd71f3fb2638e",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/test-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "legacy-prompts/zh/test-strategy.md",
+      "source_sha256": "5909ffed9542aa4c0e4378c753f4fa88e3a338bac017469bbb9ec5b23d64acb3",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-strategy/references/scenario-guide.md",
+        "skills/en/testing-types/test-strategy/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/audit-business-fixtures-v22.json",
+      "source_sha256": "8cbe6f2dd66241629a93ce5c39b9eb2bd47f71f8e8e64559346ef6eb70ff0bfc",
+      "disposition": "KEEP",
+      "targets": [
+        "resources/audit-business-fixtures-v22.json"
+      ]
+    },
+    {
+      "source": "resources/ci-cd/azure-pipelines/azure-pipelines.yml",
+      "source_sha256": "c954772caa60d62f46ec18143985870a4e3128cdeaa547cde8812c1d9411e703",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/ci-cd/circleci/config.yml",
+      "source_sha256": "8c8057ece528b0ffce7dfea3b5314c1795248c015e4e6beedb54981a004703cc",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/ci-cd/github-actions/test-workflow.yml",
+      "source_sha256": "dc561a60864a2d2b83f0e48bd79454c9cbbac6cabcc824c16e7dc2bfb56efb5c",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/ci-cd/gitlab-ci/.gitlab-ci.yml",
+      "source_sha256": "3c47a8938fad38cc28fceea5033193915d4d43ccb9726abecea4a7bc37aea1ce",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/ci-cd/jenkins/Jenkinsfile",
+      "source_sha256": "aecf96fef9c95da063c8ba2b4acc7a81a5a5979433f199b905e08d35fb4998ce",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/README.md",
+      "source_sha256": "322058b8bdcba24c1dd25fb51af52a0c48c87bb8c496742aaa563428718421ff",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/cucumber.js",
+      "source_sha256": "51078f54971658a49fadfcf8abbf847d43ea7afca99202c1bfcc06c4f856ea8c",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/features/login.feature",
+      "source_sha256": "07ba5c532886c423cbfe65c7b99aff127206f01678111289ecfc3810c3bbd230",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/features/shopping-cart.feature",
+      "source_sha256": "96d31e913e346f72ff665b87116f847f993aac89e6e13cd27e5c846b442e6ab0",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/package.json",
+      "source_sha256": "5494a580a5b877b883dcff53e82e1fab3bbcf5bf9f15e2181a22fdc3c7da8ad4",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/step-definitions/cart-steps.js",
+      "source_sha256": "32dd5335fc275057b67fc5d97e40692a99e2e7c857afcff2e6432fd2e096cc59",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/step-definitions/login-steps.js",
+      "source_sha256": "564e16cc77a32caea22cb48dacebed5646eb4e0e60158b18302d44dd6c065c0d",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/support/hooks.js",
+      "source_sha256": "7b1aa0e661628169f18752f48854a91ffe0d082f91cae9e795e6170520bbe1bd",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/bdd-cucumber/support/world.js",
+      "source_sha256": "5d41f9617981671105186eff84cbd6fd53ce5ad87d1d76e82c4b8249701906c1",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/data-driven-testing/README.md",
+      "source_sha256": "07d60b6727c6c6faeff33ccfbc6394bb78f17ba732efbb4b8e33323e9dac65e0",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/data-driven-testing/data/test-data.csv",
+      "source_sha256": "3fb6daf33a4c7bee3854041c36b81f62228de36262acc6f031a4c2dbc61e088b",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/data-driven-testing/data/test-data.json",
+      "source_sha256": "14d4b056d20f8ace6c794ff7b92fa50f772bd43cffef6dcefe33df841549d806",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/data-driven-testing/package.json",
+      "source_sha256": "f05e930499080502fa38ab38e4646643eaa0eb8db7c890efbdfd8db1966e11bf",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/data-driven-testing/tests/csv-driven.test.js",
+      "source_sha256": "29c17e5ac38343f80039c6e505b10f713bb6c68d13d9b5b6b92f019f16676e35",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/data-driven-testing/tests/json-driven.test.js",
+      "source_sha256": "db887f6c73a554e948845fd6ae48132d02cd061dff9306ffceed83f93b61ed08",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/data-driven-testing/utils/data-generator.js",
+      "source_sha256": "366e5640918a029c35170aeda2fe8205d940c5eeb75186293ef597d21828aadf",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/keyword-driven-testing/README.md",
+      "source_sha256": "d1e5ed71b056dc82c11d8a644b226d2fdf81bbdd9f2420f6a3f14482630e8a0e",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/keyword-driven-testing/engine/KeywordEngine.js",
+      "source_sha256": "91f92a78c518ef963440e3bc742713849cdacd09aa33ced0183dc8ab711f7abb",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/keyword-driven-testing/keywords/WebKeywords.js",
+      "source_sha256": "fb4d05d0dc497469f2028377229f3fb6d1cdf8131ae31b986a0bc917b1e48365",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/keyword-driven-testing/package.json",
+      "source_sha256": "b39f85d29c8075fc7177cbb4034f8d21dc7ef2ba424886bae8018a86f81d1e55",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/keyword-driven-testing/test-cases/login-tests.json",
+      "source_sha256": "3965f9a34133a85012515ed1394db35efe484eca37a473d3c04d3279222e4650",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/keyword-driven-testing/test-cases/shopping-tests.json",
+      "source_sha256": "a8713845d6060e300b92a060be28da6c6af267b8a75ead70fe81026b54d3f83c",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/selenium-webdriver/README.md",
+      "source_sha256": "c0b63a47cb9a004fac4b79a3651d3ce4a20202000f18c7c5df009ff6231d25c7",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ui-test-selenium/references/scenario-guide.md",
+        "skills/en/testing-types/ui-test-selenium/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/selenium-webdriver/package.json",
+      "source_sha256": "d5a85183dc3b2cde823c64595ee33df7f0973f8975a08970541dac14f2c8047f",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ui-test-selenium/references/scenario-guide.md",
+        "skills/en/testing-types/ui-test-selenium/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/selenium-webdriver/tests/advanced.test.js",
+      "source_sha256": "7004a91be3a8d5d9de491d436b4104891eebb946483d75a5ba995aaa9dde13c0",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ui-test-selenium/references/scenario-guide.md",
+        "skills/en/testing-types/ui-test-selenium/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/selenium-webdriver/tests/interactions.test.js",
+      "source_sha256": "3a5a25ea4d42fe4296615ff259286bbe2b68d7dc4e3f9c04bbe25088e739f732",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ui-test-selenium/references/scenario-guide.md",
+        "skills/en/testing-types/ui-test-selenium/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/selenium-webdriver/tests/locators.test.js",
+      "source_sha256": "b0cfea5319804c052ac5ff674d872837644773da08c87aa025798d038f3a5211",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ui-test-selenium/references/scenario-guide.md",
+        "skills/en/testing-types/ui-test-selenium/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/examples/selenium-webdriver/tests/waits.test.js",
+      "source_sha256": "462f71f5aa0b7568478e8afdc2731cd8a58b76ba5dac3c6b28b0d8a47da9d0cf",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/ui-test-selenium/references/scenario-guide.md",
+        "skills/en/testing-types/ui-test-selenium/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-config.yaml",
+      "source_sha256": "7defdc0e0dc32f44d3f6ca8a2245df57c9fa241a247a941fb492b1cd975d9657",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/azure-devops-template.txt",
+      "source_sha256": "ca95bc8cea0d12820c7181b71f453790937f35d991c3ac66590efdd6b176b0da",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/bug-report-github.txt",
+      "source_sha256": "4bc4f0025823cdd5d978f293d96f9c24ceb6fd3e472ec39834c963f357bd70ab",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/bug-report-jira.txt",
+      "source_sha256": "46f275bf4308c53d7d68ecc57c429bfaa13b8c85ac6cc7ebfbb4f4cd2f02709e",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/bug-report-json.txt",
+      "source_sha256": "b245a791514df0bd7954f8882a342cd92abfea9ffd6469f7bf78bb0d0b895510",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/bug-report-markdown.txt",
+      "source_sha256": "0cfa376369a96fcb5ebb5ed44c73e576efd745c569914e8a6559355f7f9ef651",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/bug-report-xml.txt",
+      "source_sha256": "da7214c39b33883d5ca74f225093b28037f14a4c9656b13d6a6e27f8ae0a0274",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/jira-template.txt",
+      "source_sha256": "0b3cbf8b4d3c960746bbe009ef517c186a2b841a6f14b7ee1973e9736c6c3bb2",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/test-case-excel.txt",
+      "source_sha256": "242c85a9b696f1ca722b8e18290989f3f5d3acb948d1a6732db948e676e0a0f4",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/test-case-json.txt",
+      "source_sha256": "c590887ab4006a9827cc0f4fd9d1ec8770b4cc36cdb3259535697f03f88b7642",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/test-case-markdown.txt",
+      "source_sha256": "e3d2b8ed4c0b7e35b1341bb03e163209082e860de12e868b6b0edbb47a7279bd",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/test-case-xml.txt",
+      "source_sha256": "a7f54b2e96b920dba46c7e2e19253307c1881cde497fb79373eded63ff7ce78d",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/test-case-yaml.txt",
+      "source_sha256": "66ffae54e26ad6ee4cb79351bac9bfa21c8bd2269c73b7ede0293977eb993930",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/test-report-formats.txt",
+      "source_sha256": "aaa9ce953cc8a3d479619f0faccde5e1b95f73c15d6b9c8d8e8b34b223a350c4",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/test-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/test-report-html.txt",
+      "source_sha256": "58ccfe724cf36ca13d8f07754876e23b76bd76299a0e93c3103e172661a1ac61",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/test-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/output-formats/testrail-template.txt",
+      "source_sha256": "8b378a98b5d0b448ef9004dc90a9cada31ee2843fd826e4fa5dac757c3864b42",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-case-writing/references/scenario-guide.md",
+        "skills/en/testing-types/test-case-writing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/skill-templates/troubleshooting-template.md",
+      "source_sha256": "f860186ee95d52009d6d960fc7d7c5bc2261971bccfdd297f9040de668ac54e8",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/skill-engineering/skill-prose-review/references/scenario-guide.md",
+        "skills/en/skill-engineering/skill-prose-review/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/skill-templates/tutorial-template.md",
+      "source_sha256": "4edc83301f8e74e340fb57285635afad277b816c315da9c5263fa959fa41406e",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/skill-engineering/skill-prose-review/references/scenario-guide.md",
+        "skills/en/skill-engineering/skill-prose-review/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/test-plan-excel.md",
+      "source_sha256": "3b71855a0da4aed9efe74a3f3b2a052534ec7560acf27e7bb2276791de2826e5",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-strategy/references/scenario-guide.md",
+        "skills/en/testing-types/test-strategy/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/test-plan-json.md",
+      "source_sha256": "e8d6f8738ca3a5513f6113623188bcbb0441b25ea112aa8a76326b913eab6bdc",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-strategy/references/scenario-guide.md",
+        "skills/en/testing-types/test-strategy/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/test-plan-markdown.md",
+      "source_sha256": "06f44ae3a49464d0d8ec496ba40e2c28710f552ab97c1b1e8a52b5b8241d1955",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-strategy/references/scenario-guide.md",
+        "skills/en/testing-types/test-strategy/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/test-strategy-templates.md",
+      "source_sha256": "5407f673e7fe2552cabdfe2613f006273cbb5ae3830bea83a9ee55a35c2eb94b",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/test-strategy/references/scenario-guide.md",
+        "skills/en/testing-types/test-strategy/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/01-new-feature-testing.md",
+      "source_sha256": "10c522c760e35cec12f4f8e8f2a7d05518c72e0f770447396b92c44440c0ba7c",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-workflows/requirement-to-test/references/scenario-guide.md",
+        "skills/en/testing-workflows/requirement-to-test/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/02-bug-fix-verification.md",
+      "source_sha256": "3b2c31a08978d165e85d4497656dac29da715332756e32eae21b705ce95a8b30",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/bug-reporting/references/scenario-guide.md",
+        "skills/en/testing-types/bug-reporting/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/03-regression-testing.md",
+      "source_sha256": "cfe43631b697e892db08c7b135715f835ed11d3590cd95aaca13c5b2211fb745",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/regression-test-selection/references/scenario-guide.md",
+        "skills/en/testing-types/regression-test-selection/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/04-api-testing-workflow.md",
+      "source_sha256": "97a727af7c915d89bd62265622b51bc4d63c5282cb8a7ec09377e6f00389de07",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/api-testing/references/scenario-guide.md",
+        "skills/en/testing-types/api-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/05-exploratory-testing.md",
+      "source_sha256": "5cb537903e46366542604a5584a1a30f479f1bccb0865e827423383dd99092cb",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/manual-testing/references/scenario-guide.md",
+        "skills/en/testing-types/manual-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/06-performance-testing-workflow.md",
+      "source_sha256": "363eda9976820dbcb234c4d6a26c638c0750a5b166d42f32fbb22a5a60e86909",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/performance-testing/references/scenario-guide.md",
+        "skills/en/testing-types/performance-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/07-security-testing-workflow.md",
+      "source_sha256": "4fdd303f505200b580f1734ceae363e5c37e6732521548a2113ea103ee50aa7a",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/security-testing/references/scenario-guide.md",
+        "skills/en/testing-types/security-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/08-mobile-testing-workflow.md",
+      "source_sha256": "61a8e5e01811ff429251776507bd6d54cb44e85abb7f5ef82f54816f6d758d66",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/mobile-testing/references/scenario-guide.md",
+        "skills/en/testing-types/mobile-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/09-e2e-testing-workflow.md",
+      "source_sha256": "83c76379f5e68ffd4c48963ed9c1fda8db6f71a143baa018a3c5306a9b2f33cc",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/cross-system-e2e-testing/references/scenario-guide.md",
+        "skills/en/testing-types/cross-system-e2e-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/10-automation-development-workflow.md",
+      "source_sha256": "c97fdeadcc97a4e59c7f2b3188d9fbb792b82066a5fce95cc0f92f96f1d3e1f9",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-types/automation-testing/references/scenario-guide.md",
+        "skills/en/testing-types/automation-testing/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/README.md",
+      "source_sha256": "cd8c575068c7b09907362c0f22732432b43df064f03351c158ae3416d0092ed8",
+      "disposition": "MERGED",
+      "targets": [
+        "docs/README.md",
+        "docs/README_EN.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/daily-testing-workflow.md",
+      "source_sha256": "af38f0599c101c564c944305bfa0e336f616ecd66a9d1f8c376993ea873f7d63",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-workflows/daily-testing-workflow/references/scenario-guide.md",
+        "skills/en/testing-workflows/daily-testing-workflow/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/release-testing-workflow.md",
+      "source_sha256": "8a5dcd357323f3b9bd4d219b4d9f15ec98d83fb90ffda4daccdea29037a7450c",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-workflows/release-testing-workflow/references/scenario-guide.md",
+        "skills/en/testing-workflows/release-testing-workflow/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/templates/workflow-templates/sprint-testing-workflow.md",
+      "source_sha256": "088f3a2b718be40fe5552c329346418edfef5157ff7cc0e0d655cf8c53dd551f",
+      "disposition": "MERGED",
+      "targets": [
+        "skills/zh/testing-workflows/sprint-testing-workflow/references/scenario-guide.md",
+        "skills/en/testing-workflows/sprint-testing-workflow/references/scenario-guide.md"
+      ]
+    },
+    {
+      "source": "resources/workflows/examples/evidence.example.json",
+      "source_sha256": "951c916204de7f389a53323d4b8b2003ecfdfd2fab99f052c5cd586c7333d89b",
+      "disposition": "KEEP",
+      "targets": [
+        "resources/workflows/examples/evidence.example.json"
+      ]
+    },
+    {
+      "source": "resources/workflows/examples/run-state.example.json",
+      "source_sha256": "c70df782a27d7ce36af3a4cc07fff475a218362f58d83acb2709c1f3684ba3e6",
+      "disposition": "KEEP",
+      "targets": [
+        "resources/workflows/examples/run-state.example.json"
+      ]
+    },
+    {
+      "source": "resources/workflows/schemas/evidence.schema.json",
+      "source_sha256": "b7e0a21026a21b724950848f8912b50bd8e15678e2717341ea8308ad05e834ab",
+      "disposition": "KEEP",
+      "targets": [
+        "resources/workflows/schemas/evidence.schema.json"
+      ]
+    },
+    {
+      "source": "resources/workflows/schemas/run-state.schema.json",
+      "source_sha256": "1424dfe146c8cdc5a5025ff25a005a1c8e51133b36ade190f42c9ba393daa5e3",
+      "disposition": "KEEP",
+      "targets": [
+        "resources/workflows/schemas/run-state.schema.json"
+      ]
+    },
+    {
+      "source": "resources/workflows/schemas/workflow.schema.json",
+      "source_sha256": "7439119cccba30ec81cc7ed9b0ab59fd04ff0132ac263e66fffc4ed8486f954f",
+      "disposition": "KEEP",
+      "targets": [
+        "resources/workflows/schemas/workflow.schema.json"
+      ]
+    },
+    {
+      "source": "resources/workflows/templates/workflow.template.json",
+      "source_sha256": "2e7a12328fad730d37641e2d440fbe4b1fb52d11f52c6003164008c805b8c26a",
+      "disposition": "KEEP",
+      "targets": [
+        "resources/workflows/templates/workflow.template.json"
+      ]
+    }
+  ]
+}

@@ -100,14 +100,17 @@ To recommend an upstream-maintained Skill for the community external Skills tabl
 
 ### Quality Checklist
 
-Before submitting, check:
+- [ ] Follow the [authoring guide](skills/SKILL_AUTHORING_EN.md). Check metadata, license, triggers, standalone links, anonymized examples and matching EN/ZH directories.
+- [ ] Bump both package versions even for fixture-only changes and update both [histories](docs/governance/SKILL_VERSION_HISTORY_EN.md).
+- [ ] Use Python 3.12, Node 22 and skill-up 0.12.0 as in [CI](.github/workflows/project-quality.yml). Run the CLI check for distribution changes. For behavior changes, run authorized cases via `bash scripts/run_skill_eval.sh <skill>/evals/eval.yaml` and record skipped or blocked cases separately.
 
-- [ ] Skill follows directory structure standards
-- [ ] SKILL.md name, description, license, and version metadata are complete; description includes trigger phrases
-- [ ] Chinese and English versions are in sync (if applicable)
-- [ ] Prompts are clear and understandable
-- [ ] Documentation links are valid
-- [ ] No spelling errors
+```bash
+python3 -m pip install -r requirements-dev.txt
+# After adding or removing packages, regenerate and review the inventory first.
+# python3 scripts/generate_skill_inventory.py
+REQUIRE_SKILL_UP=1 bash scripts/check_skills_quality.sh
+SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh
+```
 
 ### Code of Conduct
 

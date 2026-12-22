@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "bug": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "status",
+        "priority",
+        "severity"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "open",
+            "in_progress",
+            "fixed",
+            "verified",
+            "closed",
+            "wont_fix"
+          ]
+        },
+        "priority": {
+          "enum": [
+            "blocker",
+            "critical",
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "severity": {
+          "enum": [
+            "critical",
+            "major",
+            "minor",
+            "trivial"
+          ]
+        }
+      }
+    }
+  },
+  "required": [
+    "bug"
+  ]
+}

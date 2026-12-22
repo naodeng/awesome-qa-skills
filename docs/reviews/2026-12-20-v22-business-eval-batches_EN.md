@@ -1,3 +1,7 @@
+<a href="./2026-12-20-v22-business-eval-batches.md">中文</a>
+
+> Historical snapshot. [PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73) merged. See the [current decisions](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
+
 # Remediation of the remaining 27 business-evaluation pairs
 
 This work addresses the confirmed keyword-only success weakness in six batches across 54 language packages. Preserve original failures/evidence and bump package versions at least patch. Deterministic graders check bounded fixtures; separate semantic cases do not establish runtime success, library-wide capability or a higher quality level.

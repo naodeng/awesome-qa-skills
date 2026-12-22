@@ -12,6 +12,22 @@ from scripts.check_docs_bilingual import (
 
 
 class DocsBilingualCheckTest(unittest.TestCase):
+    def test_active_governance_and_remediation_have_checked_mirrors(self):
+        for stem in (
+            "docs/governance/SKILL_GOVERNANCE_ROADMAP",
+            "docs/governance/V39_RC_FOLLOWUP_PLAN",
+            "docs/reviews/2026-12-19-v22-audit-remediation",
+            "docs/reviews/2026-12-20-v22-business-eval-batches",
+        ):
+            self.assertIn((stem + ".md", stem + "_EN.md"), PROJECT_PAIRS)
+
+    def test_empty_link_reports_a_finding_instead_of_crashing(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "guide.md").write_text("[missing]() [empty](  )", encoding="utf-8")
+            self.assertEqual(check_relative_links(root, ("guide.md",)),
+                             ["empty relative link in guide.md"] * 2)
+
     def test_docs_and_language_skill_indexes_are_registered_as_bilingual_pairs(self):
         self.assertIn(("docs/README.md", "docs/README_EN.md"), PROJECT_PAIRS)
         self.assertIn(("skills/zh/README.md", "skills/en/README.md"), PROJECT_PAIRS)

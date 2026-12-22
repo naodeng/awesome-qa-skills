@@ -3,7 +3,7 @@ name: ui-test-selenium
 description: Use this skill when you need to design Selenium WebDriver UI automation plans with stable locators, waits, Page Objects, Grid, and CI execution; triggers include Selenium UI testing, UI automation testing, and ui-test-selenium.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -32,6 +32,8 @@ metadata:
 3. 如果输入不完整，先返回可用的第一版，并标出缺失信息和假设。
 
 ## 参考文件
+
+- 需要定位、等待与交互示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 校准领域结果、正确对照或证据缺口时，读取 [references/domain-decision-example.md](references/domain-decision-example.md) 的脱敏输入、逐项预期与复算依据。
 

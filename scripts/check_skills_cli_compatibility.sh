@@ -82,4 +82,24 @@ PY
 else
   echo "[skills-cli] Installed metadata comparison skipped for remote package source"
 fi
+# 在独立项目中核对全局与项目作用域，移除操作仅针对临时 HOME。
+(
+  export HOME="${SMOKE_HOME}" XDG_CONFIG_HOME="${SMOKE_HOME}/.config"
+  mkdir "${SMOKE_HOME}/project"
+  cd "${SMOKE_HOME}/project"
+  run_cli list --json > project.json
+  run_cli list -g --json > global.json
+  run_cli remove functional-testing -g -y
+  run_cli list -g --json > after.json
+  python3 - <<'PY_SCOPE'
+import json
+from pathlib import Path
+
+for name, expected in (("project", []), ("global", ["functional-testing"]), ("after", [])):
+    actual = [item["name"] for item in json.loads(Path(name + ".json").read_text())]
+    if actual != expected:
+        raise SystemExit(f"{name} scope mismatch, expected {expected}, got {actual}")
+PY_SCOPE
+  test ! -e "${INSTALLED_SKILL}"
+)
 echo "[skills-cli] English functional-testing smoke passed"

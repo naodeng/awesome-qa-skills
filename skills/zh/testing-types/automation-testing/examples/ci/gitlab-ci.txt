@@ -1,0 +1,6 @@
+stages: [test]
+cart:
+  image: node:22
+  stage: test
+  script:
+    - node --test examples/cart.test.cjs

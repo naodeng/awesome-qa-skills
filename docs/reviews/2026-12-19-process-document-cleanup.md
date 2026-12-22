@@ -2,6 +2,42 @@
 
 # 全项目过程文档与过程文件清理
 
+## 2026-12-22 复核 · ec0ba6d8
+
+按 git ls-files 和仓库相对链接检查器扫描 18,833 个跟踪路径、3,195 份 Markdown。docs 下 468 份 Markdown 无字节相同组。检查范围为本地路径，未验证外部网址、页内锚点或逐篇语义等价。
+
+| 处理 | 范围与结论 |
+| --- | --- |
+| Keep | 保留 27 份计划、26 份设计、生成视图、共享契约和历史证据。 |
+| Update | 对齐贡献门禁、安装指引、维护规则、导航和覆盖引用。新增四对双语门禁登记。 |
+| Merge | QA-01–09 与 v3.9-RC 优先级汇入[路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)，保留原验收细节。 |
+| Archive | 12 月 19 日审计与 20 日业务批次的中英文记录均原位标注历史快照，保留证据路径与哈希。 |
+| Delete | 移除 7 份已替代的实施计划和 1 份交接副本，共 66,940 字节。另移除无引用的零字节占位文件 bug-report-formats.txt。 |
+| Pending | 资源模板的 26 处旧链接随合并退役。历史运行输出的 15 处运行时路径按原样保留。 |
+
+341 项候选对账得到 266 个精确匹配、35 个别名、40 个未知。12 个 P1 未知项已有[延期决定](2026-12-05-v39-rc-p1-unknown-semantic-review.md)。由 R01 追踪证据缺口，不因名称未知直接新增包。
+
+[EV-01 回放](../../evidence/skill-quality/2026-12-22-rule-echo.json)仅覆盖主套件中显式单 judge、类型为 rule_based 且有 prompt 的用例。中文 207、英文 187 条接受回显。两条 YAML 数字令牌导致 JSON 解码失败，仅在调试输入中将 120 转为字符串后两条均拒绝回显。本次验证判分器，和此前 128 条模型选例分母不同。
+
+### 退役步骤与证据去向
+
+原文件可按日期和主题从提交 `ec0ba6d8` 的 `docs/superpowers/plans/` 追溯。未删除历史运行文件。
+
+- 2026 年 8 月 3 日和 20 日 · 初期有 58 个入口已升级、10 套试点评测。[编写指南](../../skills/SKILL_AUTHORING.md)及现行 skill-prose-review、skill-change-verification、skill-prose-trim 包替代创建步骤。后续模型验证归入 E01/E02。
+- 9 月 13 日和 16 日 · 初始 79 对盘点、16 个虚拟域、20 条匹配与合并关系分别追溯到 [Registry](../governance/skill-governance-registry.yaml)、[域定义](../governance/virtual-domains.yaml)与[复核视图](../governance/PHASE_0_MATCH_MERGE_REVIEW.md)。静态覆盖不能证明运行质量。
+- 9 月 19 日 · [路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)保留排期调整和门禁计数。
+- 11 月 6 日 · [Project #4 收口记录](../governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md)覆盖 23 张卡和 21 个候选（EXISTING 9、MATCH 2、MERGE 10），只改状态。实施计划记载测试通过 412 项，生成的收口记录为 414 项，两者均记载 Eval 348/348。数量差异原因未核实。本批未变更行为，也未声称运行模型。
+- 独立交接说明并入 [AGENTS.md](../../AGENTS.md)，双语导航直接指向该入口。
+- 二次整合将 15 对旧提示词的方法和检查清单并入同名包，按领域提供可选示例，移除旧角色设定、重复指令和旧目录。见[场景索引](../README.md)。原稿可按 ec0ba6d8 追溯。
+- [生成器](../../scripts/upgrade_audit_business_evals.py)的 1 份源夹具和[工作流校验器](../../scripts/validate_workflow_contracts.py)的 6 份输入原位保留。其余 69 份资源按用途整合为包内场景、格式样例和离线示例，旧示例的外站依赖和失效入口不延续。
+
+本次整合共移除 100 份旧文件（30 份旧提示词、1 份旧索引、69 份资源）。下方早期快照中的保留决定仅适用于当时版本。23 对包同步升版后，原 128 条 Luna Max 选例中 120 条源包哈希仍匹配。functional-testing 和 regression-test-selection 各 4 条仅作旧版记录，未重跑模型。
+
+[逐项迁移记录](../../evidence/skill-quality/2026-12-22-content-migration.json)保存 100 份已合并文件与 7 份保留文件的原始 SHA-256、处理决定和目标路径。完整门禁 527 项中 526 通过、1 项 Windows 专属测试跳过。CLI、6 份 JSON 示例及空记录反例、4 份 XML、JavaScript 语法通过。未运行 Selenium 浏览器、Cucumber、云 CI 平台或新的模型评测。
+
+## 早期基线
+
+
 在 `b42f89b01b3ac315d9c1452436c484fbabb9fe1b` 对全仓 18412 个已跟踪路径盘点：检查文本中的文件名/路径引用、内容完全重复组、脚本/CI 消费者及现行包和契约替代关系。这是静态依赖盘点，不代表逐项证明所有历史计划已完成；不能仅因无引用就删除。
 
 ## 删除已过期的实施步骤

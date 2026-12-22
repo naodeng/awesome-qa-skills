@@ -1,0 +1,29 @@
+{
+  "testPlan": {
+    "metadata": {
+      "id": "TP-1",
+      "projectName": "Cart",
+      "version": "1",
+      "status": "draft"
+    },
+    "testScope": {
+      "inScope": [
+        "quantities"
+      ],
+      "outOfScope": [
+        "payment"
+      ]
+    },
+    "testStrategy": {
+      "risk": "incorrect total",
+      "control": "TC-1"
+    },
+    "schedule": [
+      {
+        "phase": "smoke",
+        "owner": "QA",
+        "exit": "TC-1 passes"
+      }
+    ]
+  }
+}

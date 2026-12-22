@@ -14,8 +14,7 @@
 | 测试类型 | `skills/{zh,en}/testing-types/`（功能、API、性能、安全等） |
 | Skill Engineering | `skills/{zh,en}/skill-engineering/`（Skill 编写与仓库治理） |
 | 安装脚本 | 根目录 `install-skills-*.sh` + `scripts/` + `installers/` |
-| 参考素材 | `resources/`（公共素材池，勿与 skill 内 `references/` 混淆） |
-| 旧版提示词 | `legacy-prompts/`（兼容旧根级提示词；正式入口以 skill 内 `prompts/` 为准） |
+| 共享契约 | `resources/` 只保留业务评测源夹具与工作流契约。场景、示例与模板随所属 Skill 安装。 |
 
 在线站点：https://inaodeng.com/qaskills/
 
@@ -88,7 +87,7 @@ metadata:
 - 默认输出 Markdown；需要 Excel/CSV/JSON/Word 时指向 `output-formats.md`。
 - 每个新增或修改的 skill 都必须配置并维护 `evals/`（skill-up：`eval.yaml` + `cases/*.yaml`）；至少覆盖成功路径、信息不完整、范围/风险边界三类用例。详见 [skills/SKILL_AUTHORING.md](skills/SKILL_AUTHORING.md)。
 
-参考现有 skill（如 `skills/zh/testing-types/functional-testing/`），不要照搬 [CONTRIBUTING.md](CONTRIBUTING.md) 里较旧的「basic/intermediate/advanced」三层 prompt 结构——当前以单主 prompt + 可选增强版 skill 为准。
+参考现有 Skill（如 `skills/zh/testing-types/functional-testing/`），采用单主 prompt，按需提供独立增强版。目录与验证要求见 [贡献指南](CONTRIBUTING.md)。
 
 批量优化 / eval 脚手架：
 
@@ -139,7 +138,8 @@ bash scripts/check_skills_quality.sh
 分步等价于：
 
 ```bash
-python3 scripts/organize_project_dirs.py
+python3 scripts/organize_project_dirs.py --check
+python3 scripts/generate_skill_inventory.py --check
 python3 scripts/validate_agents_metadata.py
 python3 scripts/validate_skills_independence.py --skills-root skills --fail-on-findings
 python3 scripts/check_skills_cli_compatibility.py --skills-root skills --fail-on-findings
@@ -213,6 +213,10 @@ bash scripts/setup-git-hooks.sh
 | 贡献流程 | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | 常见问题 | [FAQ.md](FAQ.md) |
 | 技能总览 | [docs/catalog/skills-index.md](docs/catalog/skills-index.md) |
+
+## 工作交接
+
+先检查工作区、暂存区与最近的目录说明，保留其他人的改动。交接时列明变更范围、原因、实际执行的检查、失败或未运行项和剩余风险。目录入口见[文档导航](docs/README.md)，不另建共享上下文副本。
 
 ## Nested AGENTS.md
 

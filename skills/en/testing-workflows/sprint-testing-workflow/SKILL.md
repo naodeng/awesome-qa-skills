@@ -3,7 +3,7 @@ name: sprint-testing-workflow
 description: Use this skill when you need a sprint-based QA workflow from planning through review and retrospective; triggers include sprint testing workflow and iteration QA workflow.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -36,6 +36,8 @@ metadata:
 - No relative-path links to other skill files.
 
 ## Progressive Disclosure
+
+- For examples and checks on sprint cadence and retrospective, read the [scenario guide](references/scenario-guide.md).
 
 - Before producing output, read and follow `prompts/sprint-testing-workflow.md`.
 - For step ↔ handoff mapping: read `reference.md`.

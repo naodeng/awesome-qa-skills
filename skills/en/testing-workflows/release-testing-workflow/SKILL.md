@@ -3,7 +3,7 @@ name: release-testing-workflow
 description: Use this skill when you need release-phase QA workflow from T-14 planning to go/no-go and post-release monitoring; triggers include release testing workflow and go/no-go QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.2.1"
+  version: "1.2.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -40,6 +40,8 @@ Provide a release recommendation; formal approval requires an authorized owner a
 - No relative-path links to other skill files.
 
 ## Progressive Disclosure
+
+- For examples and checks on release and rollback rehearsal, read the [scenario guide](references/scenario-guide.md).
 
 - Before producing output, read and follow `prompts/release-testing-workflow.md`.
 - For step ↔ handoff mapping: read `reference.md`.

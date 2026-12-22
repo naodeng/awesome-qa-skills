@@ -3,7 +3,7 @@ name: cross-system-e2e-testing
 description: Use this skill when a multi-system end-to-end flow must be verified across contracts, identity propagation, data handoff, timing, compensation, and observability, with per-hop evidence and a blocking verdict; triggers include 跨系统端到端测试, 多系统链路验证, 跨系统契约与数据交接, cross-system e2e testing, and multi-system end-to-end testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -37,6 +37,8 @@ metadata:
 5. 只做端到端测试设计与证据评审，不替代单系统测试、安全测试或发布审批。
 
 ## 参考文件
+
+- 需要跨系统旅程示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 每次执行必须读取 `prompts/cross-system-e2e-testing.md`。
 - 需要评测时读取 `evals/eval.yaml` 和 `evals/cases/` 下匹配的用例。

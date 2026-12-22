@@ -1,0 +1,1 @@
+<testSuite><id>TS-1</id><name>Cart</name><caseId>TC-1</caseId><action>Add 2 units</action><expected>Count equals 2</expected><status>not_run</status></testSuite>

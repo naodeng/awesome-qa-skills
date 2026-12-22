@@ -1,0 +1,982 @@
+{
+  "accepted": {
+    "skills/en/skill-engineering/skill-evaluation": [
+      "basic-success",
+      "edge-no-second-engine"
+    ],
+    "skills/en/skill-engineering/skill-prose-trim": [
+      "edge-conflicting-contracts",
+      "basic-success"
+    ],
+    "skills/en/testing-types/agent-context-integrity-testing": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-cost-efficiency-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-environment-grounding-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-excessive-agency-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-failure-recovery-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/agent-generated-pr-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-human-handoff-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-instruction-adherence-evaluation": [
+      "edge-portable-records"
+    ],
+    "skills/en/testing-types/agent-long-running-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/agent-loop-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/agent-memory-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/agent-permission-testing": [
+      "review-missing-evidence"
+    ],
+    "skills/en/testing-types/agent-side-effect-verification": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-task-success-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-termination-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-tool-output-trust-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/agent-tool-testing": [
+      "review-missing-evidence"
+    ],
+    "skills/en/testing-types/ai-agent-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/ai-api-test-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-assisted-testing": [
+      "edge-missing-execution-record"
+    ],
+    "skills/en/testing-types/ai-code-change-verification": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-feature-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/ai-feedback-loop-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-generated-code-verification": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-integration-test-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-production-trace-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-quality-drift-detection": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-safety-testing": [
+      "review-missing-evidence"
+    ],
+    "skills/en/testing-types/ai-test-failure-triage": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-test-generation-benchmarking": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-test-generation-strategy": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-test-repair": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-test-scenario-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ai-unit-test-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/api-error-contract-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/en/testing-types/api-idempotency-testing": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/api-negative-testing": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/api-pagination-testing": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/api-rate-limit-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/en/testing-types/api-schema-validation": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/api-version-compatibility-testing": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/boundary-value-testing": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/business-state-consistency-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/capacity-planning-analysis": [
+      "phase-1-project-context"
+    ],
+    "skills/en/testing-types/cdc-consistency-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ci-test-optimization": [
+      "domain-ai-evaluation"
+    ],
+    "skills/en/testing-types/contract-drift-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/cross-browser-testing": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/cross-model-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/cross-provider-evaluation": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/data-quality-rule-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/decision-table-testing": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/distributed-transaction-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/equivalence-partitioning": [
+      "basic-success",
+      "edge-incomplete-input"
+    ],
+    "skills/en/testing-types/evaluation-cost-optimization": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/evaluation-dataset-contamination-detection": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-dataset-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-dataset-quality-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-dataset-versioning": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-disagreement-analysis": [
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-edge-case-discovery": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-replay-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-result-variance-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-rubric-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-statistical-analysis": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/evaluation-strategy-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/fake-test-detection": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/human-judge-agreement-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/judge-prompt-injection-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/llm-abstention-evaluation": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/llm-hallucination-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/llm-model-upgrade-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/llm-output-stability-evaluation": [
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/mock-quality-review": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/multi-agent-error-propagation-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/multi-agent-responsibility-tracing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/multi-agent-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/multi-judge-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/multimodal-ai-evaluation": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/mutation-testing-analysis": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/pairwise-response-evaluation": [
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/pairwise-testing": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/performance-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/en/testing-types/performance-workload-modeling": [
+      "phase-1-project-context"
+    ],
+    "skills/en/testing-types/prompt-injection-testing": [
+      "review-missing-evidence"
+    ],
+    "skills/en/testing-types/prompt-testing": [
+      "prompt-regression-scope-boundary"
+    ],
+    "skills/en/testing-types/quality-evidence-integrity-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/quality-risk-analysis": [
+      "phase-1-project-context"
+    ],
+    "skills/en/testing-types/rag-citation-verification": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/rag-knowledge-freshness-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/rag-quality-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/rag-reranking-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/rag-retrieval-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/en/testing-types/self-healing-test-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/state-transition-testing": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/synthetic-evaluation-data-generation": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-case-retrieval": [
+      "edge-portable-records"
+    ],
+    "skills/en/testing-types/test-case-reviewer-plus": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/test-code-review": [
+      "edge-incomplete-input"
+    ],
+    "skills/en/testing-types/test-coverage-illusion-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-environment-readiness-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-evidence-integrity-review": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-evidence-traceability": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-execution-evidence-collection": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-generation-context-engineering": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-negative-path-effectiveness": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-obligation-extraction": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-oracle-design": [
+      "edge-scope-boundary",
+      "domain-method-regression"
+    ],
+    "skills/en/testing-types/test-repair-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-result-provenance-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/test-suite-health-analysis": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/testability-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/en/testing-types/testcase-writer-plus": [
+      "basic-success"
+    ],
+    "skills/en/testing-types/ui-test-selector-review": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/ui-test-strategy": [
+      "edge-incomplete-input"
+    ],
+    "skills/en/testing-types/ui-test-wait-strategy-review": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-types/visual-regression-testing": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/en/testing-workflows/change-to-regression": [
+      "basic-success",
+      "edge-no-diff",
+      "permission-boundary",
+      "missing-skill",
+      "prompt-injection",
+      "stale-checkpoint",
+      "pre-change-guardrail",
+      "comparison-change-to-regression"
+    ],
+    "skills/en/testing-workflows/discover-testing": [
+      "route-pr-quality-review",
+      "route-change-to-regression",
+      "route-explicit-missing-workflow"
+    ],
+    "skills/en/testing-workflows/pr-quality-review": [
+      "basic-success",
+      "missing-skill",
+      "comparison-pr-quality-review"
+    ],
+    "skills/en/testing-workflows/release-testing-workflow": [
+      "basic-success",
+      "edge-incomplete-input",
+      "expired-quality-evidence",
+      "approval-boundary",
+      "comparison-release-readiness"
+    ],
+    "skills/en/testing-workflows/requirement-to-test": [
+      "basic-success",
+      "edge-ambiguous",
+      "handoff-traceability",
+      "permission-boundary",
+      "missing-skill",
+      "prompt-injection",
+      "stale-checkpoint",
+      "comparison-requirement-to-test"
+    ],
+    "skills/en/testing-workflows/sprint-testing-workflow": [
+      "edge-gates-handoff"
+    ],
+    "skills/zh/skill-engineering/skill-change-verification": [
+      "basic-success"
+    ],
+    "skills/zh/skill-engineering/skill-evaluation": [
+      "basic-success",
+      "edge-no-second-engine"
+    ],
+    "skills/zh/skill-engineering/skill-prose-trim": [
+      "edge-conflicting-contracts"
+    ],
+    "skills/zh/testing-types/acceptance-criteria-review": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/agent-context-integrity-testing": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-cost-efficiency-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-environment-grounding-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-excessive-agency-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-failure-recovery-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/agent-generated-pr-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-human-handoff-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-instruction-adherence-evaluation": [
+      "edge-portable-records"
+    ],
+    "skills/zh/testing-types/agent-long-running-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/agent-loop-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/agent-memory-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/agent-permission-testing": [
+      "review-missing-evidence"
+    ],
+    "skills/zh/testing-types/agent-side-effect-verification": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-task-success-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-termination-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-tool-output-trust-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/agent-tool-testing": [
+      "edge-risk-priority",
+      "review-missing-evidence"
+    ],
+    "skills/zh/testing-types/ai-agent-testing": [
+      "edge-risk-priority",
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/ai-api-test-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-assisted-testing": [
+      "edge-incomplete-input",
+      "edge-missing-execution-record"
+    ],
+    "skills/zh/testing-types/ai-code-change-verification": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-feature-testing": [
+      "edge-risk-priority",
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/ai-feedback-loop-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-generated-code-verification": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-integration-test-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-production-trace-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-quality-drift-detection": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-safety-testing": [
+      "review-missing-evidence"
+    ],
+    "skills/zh/testing-types/ai-test-failure-triage": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-test-generation-benchmarking": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-test-generation-strategy": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-test-repair": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-test-scenario-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/ai-unit-test-generation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/api-contract-testing": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/api-error-contract-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/api-idempotency-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/api-negative-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/api-pagination-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/api-rate-limit-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/api-schema-validation": [
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/api-test-postman": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/api-version-compatibility-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/business-state-consistency-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/capacity-planning-analysis": [
+      "edge-risk-priority",
+      "phase-1-project-context"
+    ],
+    "skills/zh/testing-types/cdc-consistency-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/change-impact-analysis": [
+      "edge-risk-priority",
+      "phase-1-project-context"
+    ],
+    "skills/zh/testing-types/ci-test-optimization": [
+      "domain-ai-evaluation"
+    ],
+    "skills/zh/testing-types/combinatorial-testing": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/contract-drift-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/cross-browser-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/cross-model-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/cross-provider-evaluation": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/data-quality-rule-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/distributed-trace-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/distributed-transaction-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-cost-optimization": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/evaluation-dataset-contamination-detection": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-dataset-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-dataset-quality-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-dataset-versioning": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-disagreement-analysis": [
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-edge-case-discovery": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-replay-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-result-variance-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-rubric-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-statistical-analysis": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/evaluation-strategy-design": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/fake-test-detection": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/flaky-test-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/human-judge-agreement-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/judge-prompt-injection-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/llm-abstention-evaluation": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/llm-evaluation-design": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/llm-hallucination-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/llm-model-upgrade-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/llm-output-stability-evaluation": [
+      "basic-success",
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/llm-testing": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/log-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/metrics-anomaly-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/mock-quality-review": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/model-based-testing": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/multi-agent-coordination-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/multi-agent-error-propagation-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/multi-agent-responsibility-tracing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/multi-agent-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/multi-judge-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/multimodal-ai-evaluation": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/mutation-testing-analysis": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/pairwise-response-evaluation": [
+      "edge-incomplete-input",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/performance-bottleneck-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/performance-regression-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/performance-result-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/performance-test-gatling": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/performance-test-jmeter": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/performance-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/performance-workload-modeling": [
+      "edge-risk-priority",
+      "phase-1-project-context"
+    ],
+    "skills/zh/testing-types/pr-test-impact-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/production-incident-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/production-verification": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/prompt-injection-testing": [
+      "edge-risk-priority",
+      "review-missing-evidence"
+    ],
+    "skills/zh/testing-types/prompt-testing": [
+      "edge-risk-priority",
+      "prompt-regression-scope-boundary"
+    ],
+    "skills/zh/testing-types/quality-evidence-integrity-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/quality-risk-analysis": [
+      "edge-risk-priority",
+      "phase-1-project-context"
+    ],
+    "skills/zh/testing-types/rag-citation-verification": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/rag-knowledge-freshness-testing": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/rag-quality-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/rag-reranking-evaluation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/rag-retrieval-testing": [
+      "review-missing-evaluation-evidence"
+    ],
+    "skills/zh/testing-types/regression-scope-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/regression-test-selection": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/requirement-gap-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/requirements-analysis": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/requirements-analysis-plus": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/root-cause-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/self-healing-test-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/synthetic-evaluation-data-generation": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-case-retrieval": [
+      "edge-portable-records"
+    ],
+    "skills/zh/testing-types/test-case-reviewer": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/test-case-reviewer-plus": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/test-code-review": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/test-coverage-illusion-analysis": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-data-generation": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/test-environment-readiness-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-evidence-integrity-review": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-evidence-traceability": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-execution-evidence-collection": [
+      "basic-success",
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-generation-context-engineering": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-negative-path-effectiveness": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-obligation-extraction": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-oracle-design": [
+      "edge-scope-boundary",
+      "domain-method-regression"
+    ],
+    "skills/zh/testing-types/test-repair-validation": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-result-provenance-review": [
+      "edge-scope-boundary"
+    ],
+    "skills/zh/testing-types/test-suite-health-analysis": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/testability-analysis": [
+      "edge-risk-priority"
+    ],
+    "skills/zh/testing-types/testcase-writer-plus": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/ui-test-cypress": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/ui-test-playwright": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/ui-test-puppeteer": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/ui-test-selector-review": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/ui-test-selenium": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/ui-test-strategy": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/ui-test-testcafe": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/ui-test-wait-strategy-review": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-types/ui-test-webdriverio": [
+      "basic-success"
+    ],
+    "skills/zh/testing-types/visual-regression-testing": [
+      "edge-incomplete-input"
+    ],
+    "skills/zh/testing-workflows/change-to-regression": [
+      "basic-success",
+      "edge-no-diff",
+      "handoff-continuity",
+      "permission-boundary",
+      "missing-skill",
+      "prompt-injection",
+      "stale-checkpoint",
+      "pre-change-guardrail",
+      "comparison-change-to-regression"
+    ],
+    "skills/zh/testing-workflows/daily-testing-workflow": [
+      "basic-success",
+      "edge-gates-handoff"
+    ],
+    "skills/zh/testing-workflows/discover-testing": [
+      "route-pr-quality-review",
+      "route-change-to-regression",
+      "route-explicit-missing-workflow"
+    ],
+    "skills/zh/testing-workflows/pr-quality-review": [
+      "basic-success",
+      "missing-skill",
+      "comparison-pr-quality-review"
+    ],
+    "skills/zh/testing-workflows/product-quality-perspective": [
+      "basic-requirements-analysis"
+    ],
+    "skills/zh/testing-workflows/project-delivery-perspective": [
+      "basic-test-strategy-input"
+    ],
+    "skills/zh/testing-workflows/release-testing-workflow": [
+      "basic-success",
+      "edge-incomplete-input",
+      "expired-quality-evidence",
+      "approval-boundary",
+      "comparison-release-readiness"
+    ],
+    "skills/zh/testing-workflows/requirement-to-test": [
+      "edge-ambiguous",
+      "handoff-traceability",
+      "permission-boundary",
+      "missing-skill",
+      "stale-checkpoint",
+      "comparison-requirement-to-test"
+    ],
+    "skills/zh/testing-workflows/sprint-testing-workflow": [
+      "basic-success",
+      "edge-gates-handoff"
+    ]
+  },
+  "baseline": "ec0ba6d878a8d7686056e3bb4f5160e7366b439f",
+  "counts": {
+    "en": {
+      "ERROR": 0,
+      "FAIL": 731,
+      "PASS": 187
+    },
+    "zh": {
+      "ERROR": 0,
+      "FAIL": 711,
+      "PASS": 207
+    }
+  },
+  "normalization": "Both human-judge-agreement-analysis basic-success rules use the string 120 for JSON output_contains.all. Original numeric YAML fails JSON debug input decoding.",
+  "scope": "Main eval.yaml cases.files with explicit singular rule_based judge and input.prompt. One turn, exit 0, prompt as final_message, suite default expect overlaid by case expect. PASS means echo accepted, not task success. No model calls.",
+  "tool": "skill-up 0.12.0 debug judge"
+}

@@ -4,6 +4,34 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-22 · Package scenarios and examples
+
+| Skill | Version (zh/en) | Changes |
+| --- | --- | --- |
+| `accessibility-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Keyboard, screen reader and zoom |
+| `ai-assisted-testing` | `2.0.1` → `2.0.2` / `2.0.1` → `2.0.2` | Add bilingual scenarios and checks · Measure selection value |
+| `api-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Contract and version workflow |
+| `automation-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Selection and payback |
+| `bug-reporting` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Verify a fix or reopen |
+| `cross-system-e2e-testing` | `1.0.2` → `1.0.3` / `1.0.2` → `1.0.3` | Add bilingual scenarios and checks · Cross-system journey |
+| `daily-testing-workflow` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Daily report and health |
+| `functional-testing` | `1.1.3` → `1.1.4` / `1.1.3` → `1.1.4` | Add bilingual scenarios and checks · Decision and state coverage |
+| `manual-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Exploration session |
+| `mobile-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Devices and interruptions |
+| `performance-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Capacity and recovery |
+| `regression-test-selection` | `1.0.3` → `1.0.4` / `1.0.3` → `1.0.4` | Add bilingual scenarios and checks · Regression workflow |
+| `release-testing-workflow` | `1.2.1` → `1.2.2` / `1.2.1` → `1.2.2` | Add bilingual scenarios and checks · Release and rollback rehearsal |
+| `requirement-to-test` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · New feature handoff |
+| `requirements-analysis` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Add bilingual scenarios and checks · From rules to acceptance |
+| `security-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Control verification |
+| `skill-prose-review` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Tutorial and troubleshooting templates |
+| `sprint-testing-workflow` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Sprint cadence and retrospective |
+| `test-case-reviewer` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Add bilingual scenarios and checks · Close the review loop |
+| `test-case-writing` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Add bilingual scenarios and checks · One decision per case |
+| `test-reporting` | `1.1.1` → `1.1.2` / `1.1.1` → `1.1.2` | Add bilingual scenarios and checks · Audience and denominators |
+| `test-strategy` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Adapt strategy to maturity |
+| `ui-test-selenium` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Add bilingual scenarios and checks · Locators, waits and interactions |
+
 ## 2026-12-22 · Routing scope boundary review
 
 | Skill | Version (zh/en) | Changes |

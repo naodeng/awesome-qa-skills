@@ -3,7 +3,7 @@ name: test-reporting
 description: Use this skill when you need to generate test reports with summary, metrics, defect analysis, and risk assessment; triggers include test reporting and QA status report.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -40,6 +40,8 @@ metadata:
 - Without traceable execution evidence, `execution_state` is only `BLOCKED` or `NOT_RUN`; report version conflicts instead of merging them silently.
 
 ## Progressive Disclosure
+
+- For examples and checks on audience and denominators, read the [scenario guide](references/scenario-guide.md).
 
 - Before producing output, read and follow `prompts/test-reporting.md` (minimum coverage, output structure, quality bar).
 - When Excel/CSV/JSON/Word is requested: read `output-formats.md` and honor the format.

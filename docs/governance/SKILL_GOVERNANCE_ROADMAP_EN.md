@@ -18,6 +18,38 @@ Phase 0 establishes inventory, 16 virtual Domains, matching, lifecycle, quality 
 
 For every lifecycle change, check the Matrix, bilingual entry READMEs, Catalog/Graph, Workflows, Evals, `agents/openai.yaml`, and installation/contribution documents. Mark non-applicable work explicitly as `N/A`.
 
+## Current decisions and backlog · 2026-12-22
+
+[v2.3](https://github.com/naodeng/awesome-qa-skills/releases/tag/v2.3) is the published baseline. [PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73) merged into main. The files at `f18de24d` match develop `ec0ba6d8`. The iterations below are proposals. The internal v3.9-RC governance work retains its [detailed tasks](V39_RC_FOLLOWUP_PLAN_EN.md) and IDs.
+
+- **Verified** · [Audit](../reviews/2026-12-19-v22-audit-remediation_EN.md) QA-01/02/08/09. The [PR checks](https://github.com/naodeng/awesome-qa-skills/actions/runs/51006328353) cover installer safety, empty matches and test collection. Both Windows runtimes passed nine tests each including real cross-drive replacement. The [develop push](https://github.com/naodeng/awesome-qa-skills/actions/runs/51006325400) triggered CI. QA-06/07 global scope and release entry verified. With CLI 1.11.0 the isolated project list stayed empty, the global list showed only functional-testing and removal cleared it.
+- **Verified within scope** · QA-03/04/05 [business batches](../reviews/2026-12-20-v22-business-eval-batches_EN.md) and [run index](../../evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json). All 108+20 selected cases recorded PASS with matching pre-migration source hashes and existing archives. Three failures remain among 64 attempts. Same-model judging and explicit routing only support selected cases. The Claude path remains blocked by the environment. No retry planned. After the scenario migration, prior runs for changed packages are historical. Current-version claims require new runs.
+- **Retired** · CLI 1.7.0 as the current gate, a full W3 rerun and single-round stability estimates are out of scope. No new P0 identified. Reproducible package loss, source mutation or false acceptance blocks affected delivery until failing tests and bilingual regression checks are addressed.
+
+| ID · priority · iteration | Need, source and value | State and dependency | Scope, acceptance and tests |
+| --- | --- | --- | --- |
+| R01 · P1 · A | M0-03 package traceability to prevent omissions | Partial, needs Registry and candidate reconciliation | Map packages, prompts, cases and versions, explain gaps and recheck generated views |
+| R02 · P1 · A | Reliable W3 judgments | Partial, needs frozen records and independent reviewer | Recalculate 57/61 and κ, reconcile disagreements, retain unknown independence without evidence |
+| R05/E01 · P1 · A | Deduplicate W1 failures to limit reruns | Partial, needs raw reports | Reconcile by hash, language and cause, retain failures and justify sample selection and exclusions |
+| H01 · P1 · A | QA-04 natural discovery to prevent misrouting | Implemented, insufficient verification, needs available host | Isolate each language, use paraphrases and near misses without IDs, log host version, selections and non-invocation, regress misroutes |
+| EV-01 · P1 · A | [Prompt replay](../../evidence/skill-quality/2026-12-22-rule-echo.json) accepted by 394 of 1,836 rules across 164 Skills | Reproduced, needs bilingual controls | Exclude affected cases from capability claims. Start with agent-loop-testing and agent-context-integrity-testing. Reject echoes and contradictions, accept supported equivalents, bump both versions and retest authorized cases. Track remaining cases by mechanism |
+| BI-04 · P2 · B | llm-multi-turn-evaluation timeout differs (ZH 600s, EN 900s) | Rationale unclear, needs timing evidence | Compare equivalent inputs, document a justified difference or align defaults and retest timeouts |
+| BI/IS-05 · P2 · B | Portability of localized references | Local paths found in six Chinese reference copies, pending source review | Map canonical sources, replace machine paths, check standalone copies and paired versions |
+| E02/E03 · P1 · B | High-risk W1 behavior | Unstarted, needs E01 and authorization | Sample once by mechanism and language, log denominators, hashes, failures and missing reports, limit claims to sample |
+| D01/E04/E05 · P1 · B | Correct failures and regress graders | Triggered by reproducible failures | Demonstrate failure then success on same input, reject wrong answers, accept equivalent answers, separate replay from model runs |
+| E06/R03/R04 · P1 · B | M6 scoring and release review | Partial, needs R01/R02 and evaluation reconciliation | Verify current evidence per dimension, retain PARTIALLY_SCORED for gaps, check CI, risks and release decision |
+| S01 · P2 · B | [Distribution fallback](../reviews/2026-12-19-skill-distribution-performance-review_EN.md) increases install time | Probe implemented, upstream fix unverified | Compare leaf and repository under matched source, version and network, keep traces, failures and duration, separate clone from install |
+| D02 · P2 · C | Eight W2 MERGE decisions to prevent duplicates | Pending R01 | Record each target or deferral, test bilingual routing and standalone install for approved changes |
+| X01 · P3 · C | External listings #62, #68, #72 to reduce overlap | Needs clarification, license and maintenance evidence | Apply [submission rules](../contributing/EXTERNAL_SKILL_SUBMISSION_EN.md) to provenance, license, overlap and links, explain decisions, defer dependencies |
+
+**Exit criteria and dependencies** · Close post-v2.3 fixes with passing quality, CLI, security and Windows checks on the target commit, no unaddressed P0 and documented limits. A defines the next version. Require traceability, disagreements, risk samples and bilingual host results. Keep blocked items visible. B uses A’s samples and disagreements, closes failures and requires R04 before a release decision. C starts per dependency and closes each item with a decision and applicable regressions. Version and dates remain open.
+
+E01/E02 carry forward the original priority samples for API tools, performance and advanced case writing/review. D01/E04 distinguish prompt defects from weak or overly strict graders. Keep regression assertions and record unrun model cases separately.
+
+## Historical phases
+
+Each “current” statement below refers to its section date. Card history, counts and limitations remain intact.
+
 ## v1.5 closed (2026-09-20)
 
 `Done`: the `v1.5｜迭代｜Skills CLI / Agent Skills Ecosystem Integration` Project card is complete, covering all 15 documents in the supplied `awesome-qa-skills-skills-cli-integration-pack (1)`: architecture and ADR, portable compatibility contract, repository changes, CLI distribution, CI quality gates, authoring/DX, migration, tests, rollback and risk, DoD, implementation Epics A–H, final structure, and README changes. The attachment's Iteration 0–7, PR slicing, Later, and Optional sections are source recommendations only; per the user request they are consolidated into one v1.5 iteration, with no separate follow-up integration cards.
@@ -25,6 +57,8 @@ For every lifecycle change, check the Matrix, bilingual entry READMEs, Catalog/G
 After inserting v1.5, the existing Project target versions shift exactly once: former `v1.5` → `v1.6`, former `v1.6` → `v1.7`, former `v1.7` → `v1.8`, and former `v1.8` → `v1.9`. Existing card themes, priorities, and current statuses are preserved; the new card was initially created as `Todo` / `P1` / `v1.5`. This schedule change does not alter the historical v1.4 closeout evidence or treat Project status as release approval or runtime proof.
 
 Development and closeout completed (2026-09-20): the v1.5 card is now `Done` / `P1` / `v1.5`; the shifted existing cards retain their individual statuses.
+
+On 2026-09-19 the v1.5–v1.9 insertion snapshot recorded 1/19/15/3/2 Todo cards. Only v1.5 card `PVTI_lAHOAHP1as4BjBhVzg7ufKI` moved to In Progress at development start. The recorded gates covered 324 packages, 324 valid Eval files and 135 passing tests, with zero bilingual findings and a clean diff check.
 
 ## v1.5.1 current work item (2026-09-20)
 

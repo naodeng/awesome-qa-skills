@@ -3,7 +3,7 @@ name: sprint-testing-workflow
 description: Use this skill when you need a sprint-based QA workflow from planning through review and retrospective; triggers include 迭代测试工作流程 and sprint testing workflow.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -36,6 +36,8 @@ metadata:
 - 禁止相对路径链到其他 skill 文件。
 
 ## 按需加载
+
+- 需要迭代节奏与复盘示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 产出前必须阅读并遵循 `prompts/sprint-testing-workflow.md`。
 - 步骤与交接对照：读 `reference.md`。

@@ -1,0 +1,1 @@
+<bug><id>BUG-1</id><title>Cart count mismatch</title><status>open</status><priority>high</priority><severity>major</severity><build>demo-1</build><expected>2</expected><actual>1</actual><case>TC-1</case><step>Add 2 units to empty cart</step></bug>

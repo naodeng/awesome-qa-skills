@@ -1,0 +1,122 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "testSuite": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "testCases"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "author": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "testCases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "title",
+              "priority",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "priority": {
+                "enum": [
+                  "critical",
+                  "high",
+                  "medium",
+                  "low"
+                ]
+              },
+              "category": {
+                "enum": [
+                  "functional",
+                  "negative",
+                  "security",
+                  "performance",
+                  "ui",
+                  "integration"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "not_run",
+                  "pass",
+                  "fail",
+                  "blocked",
+                  "skip"
+                ]
+              },
+              "assignedTo": {
+                "type": "string"
+              },
+              "tags": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "estimatedTime": {
+                "type": "integer"
+              },
+              "automationStatus": {
+                "enum": [
+                  "manual",
+                  "automated",
+                  "in_progress",
+                  "not_feasible"
+                ]
+              },
+              "automationScript": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "testSuite"
+  ]
+}

@@ -8,6 +8,22 @@ from scripts import generate_skill_governance_inventory as inventory
 
 
 class GovernanceInventoryTest(unittest.TestCase):
+    def test_physical_inventory_check_reports_drift_without_overwriting(self):
+        from scripts import generate_skill_inventory as physical
+        with TemporaryDirectory() as temp, patch.object(physical, "ROOT", Path(temp)):
+            snapshot = Path(temp) / "docs/generated/skill-inventory.md"
+            snapshot.parent.mkdir(parents=True)
+            snapshot.write_text("stale", encoding="utf-8")
+            with patch("sys.argv", ["generate_skill_inventory.py", "--check"]):
+                with self.assertRaises(SystemExit) as error:
+                    physical.main()
+                self.assertNotEqual(error.exception.code, 0)
+                self.assertEqual(snapshot.read_text(encoding="utf-8"), "stale")
+            with patch("sys.argv", ["generate_skill_inventory.py"]):
+                physical.main()
+            with patch("sys.argv", ["generate_skill_inventory.py", "--check"]):
+                physical.main()
+
     def write_package(self, root: Path, lang: str, slug: str, *, skill: bool = True, inline_cases: bool = False) -> None:
         package = root / "skills" / lang / "testing-workflows" / slug
         (package / "agents").mkdir(parents=True)

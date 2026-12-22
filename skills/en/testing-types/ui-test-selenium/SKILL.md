@@ -3,7 +3,7 @@ name: ui-test-selenium
 description: Use this skill when you need to design Selenium WebDriver UI automation plans with stable locators, waits, Page Objects, Grid, and CI execution; triggers include Selenium UI testing, UI automation testing, and ui-test-selenium.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -32,6 +32,8 @@ Markdown by default unless the request explicitly asks for another format.
 3. If the input is incomplete, return a usable first version and mark missing information and assumptions.
 
 ## Reference Files
+
+- For examples and checks on locators, waits and interactions, read the [scenario guide](references/scenario-guide.md).
 
 - When calibrating domain outcomes, valid controls, or evidence gaps, read [references/domain-decision-example.md](references/domain-decision-example.md) for sanitized input, per-item oracles, and reproducible calculations.
 

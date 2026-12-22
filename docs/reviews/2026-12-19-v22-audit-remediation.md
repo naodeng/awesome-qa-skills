@@ -1,3 +1,7 @@
+<a href="./2026-12-19-v22-audit-remediation_EN.md">English</a>
+
+> 历史快照。[PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73) 已合并，见[现行结论](../governance/SKILL_GOVERNANCE_ROADMAP.md)
+
 > 后续状态见[27对业务评测整改](2026-12-20-v22-business-eval-batches.md)。下文保留早期历史状态。 最新整改已提交至 [PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73)，Windows 原生测试和远端门禁已通过。
 
 # v2.2 外部审计复核与整改计划

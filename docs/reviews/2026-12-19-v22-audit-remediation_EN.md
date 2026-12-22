@@ -1,3 +1,7 @@
+<a href="./2026-12-19-v22-audit-remediation.md">中文</a>
+
+> Historical snapshot. [PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73) merged. See the [current decisions](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
+
 > See the [27-pair business evaluation follow-up](2026-12-20-v22-business-eval-batches_EN.md) for current results. The sections below retain the earlier historical states. The latest changes are in [PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73), with native Windows tests and remote gates passing.
 
 # v2.2 external audit review and remediation plan

@@ -104,7 +104,7 @@ python3 scripts/scaffold_skill_evals.py --all-missing --lang zh
 
 ```bash
 # 安装 CLI
-curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash
 
 # 仅校验 YAML（不消耗模型，已接入 check_skills_quality.sh）
 bash scripts/validate_skill_evals.sh
