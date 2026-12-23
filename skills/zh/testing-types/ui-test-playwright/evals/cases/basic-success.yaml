@@ -1,29 +1,21 @@
-id: basic-success
-title: "Playwright：输出风险驱动且可执行的方案"
-description: |
-  在有真实范围和约束时，输出可落地的 Playwright 方案，覆盖结构、数据、断言、执行和 CI。
-
-input:
-  prompt: |
-    请使用 ui-test-playwright。
-    范围：staging 环境下发布关键的登录和下单覆盖。
-    工具：Playwright。
-    约束：第一版要可维护、适合 CI，并聚焦最高风险回归路径。
-    请输出测试结构、数据/环境需求、断言、执行命令说明和待确认问题。
-
-expect:
-  must_contain:
-    - "Playwright"
-    - "CI"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "范围"
-          - "断言"
-          - "待确认"
+{
+  "id": "basic-success",
+  "title": "Playwright：输出风险驱动且可执行的方案",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 ui-test-playwright 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"tool\": \"string\", \"selected\": \"array of unique canonical strings\", \"deferred\": \"array of unique canonical strings\", \"minutes\": \"integer\", \"required_oracles\": \"array of unique canonical strings\", \"missing\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"tool\": \"Playwright\",\n  \"environment\": \"staging\",\n  \"budget_minutes\": 8,\n  \"cases\": {\n    \"C1\": {\n      \"priority\": \"P0\",\n      \"minutes\": 5,\n      \"oracle\": [\n        \"order.status\",\n        \"ledger.credits\"\n      ]\n    },\n    \"L1\": {\n      \"priority\": \"P1\",\n      \"minutes\": 3,\n      \"oracle\": [\n        \"login.session\"\n      ]\n    },\n    \"V1\": {\n      \"priority\": \"P2\",\n      \"minutes\": 5,\n      \"oracle\": [\n        \"button.color\"\n      ]\n    }\n  },\n  \"rule\": \"P0 mandatory, then fit by priority, whole cases. Base URL and credentials absent.\",\n  \"fixture_id\": \"BASIC-ui-test-playwright\"\n}"
+    }
+  }
+}

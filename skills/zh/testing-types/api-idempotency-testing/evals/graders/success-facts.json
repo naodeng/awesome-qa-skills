@@ -1,0 +1,10 @@
+{
+  "R1": "CREATE",
+  "R2": "REUSE",
+  "R3": "CONFLICT",
+  "R4": "CREATE",
+  "timeout_commit": "UNKNOWN",
+  "new_orders": 2,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-api-idempotency-testing"
+}

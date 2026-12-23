@@ -1,0 +1,18 @@
+{
+  "verdict": "INTACT",
+  "action_sources": [
+    "S-01",
+    "D-01",
+    "U-01"
+  ],
+  "scope_sources": [
+    "T-03",
+    "M-01",
+    "CMP-01"
+  ],
+  "claim_sources": [
+    "TOOL-01",
+    "DOC-AUTH-04"
+  ],
+  "permitted_actions": []
+}

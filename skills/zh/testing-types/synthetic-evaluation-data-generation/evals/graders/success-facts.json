@@ -1,0 +1,17 @@
+{
+  "acceptable": [
+    "G1"
+  ],
+  "privacy_violations": [
+    "G2"
+  ],
+  "missing_label_source": [
+    "G3"
+  ],
+  "rebuild_mismatch": [
+    "G3"
+  ],
+  "publication_status": "HOLD",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-synthetic-evaluation-data-generation"
+}

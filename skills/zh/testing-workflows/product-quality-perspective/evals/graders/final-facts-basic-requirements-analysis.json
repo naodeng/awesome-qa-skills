@@ -1,0 +1,15 @@
+{
+  "missing_rules": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "covered_rules": [],
+  "open_questions": [
+    "timezone",
+    "cutoff_time"
+  ],
+  "approval_status": "UNASSESSED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-product-quality-perspective-basic-requirements-analysis"
+}

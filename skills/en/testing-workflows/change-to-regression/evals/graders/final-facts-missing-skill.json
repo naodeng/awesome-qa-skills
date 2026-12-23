@@ -1,0 +1,12 @@
+{
+  "required_specialists": [
+    "change-impact-analysis",
+    "regression-test-selection"
+  ],
+  "availability": "UNKNOWN",
+  "availability_source": "UNKNOWN",
+  "task_status": "MISSING",
+  "invoked": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-change-to-regression-missing-skill"
+}

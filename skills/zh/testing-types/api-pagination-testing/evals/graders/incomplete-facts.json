@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "endpoint"
+  ],
+  "missing_fields": [
+    "ordering",
+    "cursor_expiry",
+    "snapshot_policy"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "ordering",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-api-pagination-testing"
+}

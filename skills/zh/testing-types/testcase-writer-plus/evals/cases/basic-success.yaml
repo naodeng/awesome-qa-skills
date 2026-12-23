@@ -1,26 +1,21 @@
-id: basic-success
-title: 用例编写增强：优先级分组 + 可追踪性
-description: |
-  相对基础 test-case-writing，增强点是多来源输入下的追踪/分组与更严结构。
-
-input:
-  prompt: |
-    请使用 testcase-writer-plus。
-    来源：需求 REQ-01（积分抵扣）、分析结论（不足须拒绝）、接口说明（回调可重试）。
-    请编写按优先级分组的测试用例，每条含前置条件、步骤、预期与数据；并给出追踪或分组说明（用例↔需求/风险）。
-
-expect:
-  must_contain:
-    - "优先级"
-    - "追踪"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "前置条件"
-          - "预期"
+{
+  "id": "basic-success",
+  "title": "用例编写增强：优先级分组 + 可追踪性",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 testcase-writer-plus 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"missing_scenarios\": \"array of unique canonical strings\", \"vague_oracles\": \"array of unique canonical strings\", \"priority_requirements\": \"array of unique canonical strings\", \"required_observables\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"negative_balance\": \"integer\", \"negative_spend\": \"integer\", \"negative_submit\": \"string\", \"retry_ledger_credits\": \"integer\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"requirements\": {\n    \"REQ1\": \"Insufficient points reject\",\n    \"REQ2\": \"Timeout retry credits exactly once\"\n  },\n  \"cases\": {\n    \"T1\": {\n      \"requirement\": \"REQ1\",\n      \"balance\": 10,\n      \"spend\": 5,\n      \"expected\": \"success\"\n    },\n    \"T2\": {\n      \"requirement\": \"REQ2\",\n      \"action\": \"timeout then retry\",\n      \"expected\": \"works\"\n    }\n  },\n  \"rule\": \"Need insufficient balance negative case and measurable one-credit retry oracle.\",\n  \"negative_sample\": {\n    \"balance\": 2,\n    \"spend\": 3\n  },\n  \"retry_rule\": \"Retry a confirmed callback must leave exactly one ledger credit.\",\n  \"fixture_id\": \"BASIC-testcase-writer-plus\"\n}"
+    }
+  }
+}

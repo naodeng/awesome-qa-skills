@@ -1,26 +1,21 @@
-id: edge-gates-handoff
-title: "Sprint workflow: entry/exit gates and handoff"
-description: |
-  Define sprint-phase entry/exit criteria and handoff to execution skills by name (no hard links).
-
-input:
-  prompt: |
-    Use sprint-testing-workflow.
-    Scenario: no broad execution until planning gate passes; do not claim sprint testing done without a quality summary on review day.
-    Write clear entry/exit criteria (gates) and how to hand off to execution skills (e.g. test-strategy, test-case-writing, bug-reporting, test-reporting—names and handoff points only; no file-path links to other skills).
-
-expect:
-  must_contain:
-    - "entry"
-    - "handoff"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "gate"
-          - "handoff"
+{
+  "id": "edge-gates-handoff",
+  "title": "Sprint workflow: entry/exit gates and handoff",
+  "description": "Define sprint-phase entry/exit criteria and handoff to execution skills by name (no hard links).\n",
+  "input": {
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use sprint-testing-workflow to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"execution_allowed\": \"unique string array\", \"execution_blocked\": \"unique string array\", \"completion_blocked\": \"unique string array\", \"handoff\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-edge-gates-handoff.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"checkpoints\": {\n    \"S1\": {\n      \"planning_gate\": \"FAIL\",\n      \"summary\": null\n    },\n    \"S2\": {\n      \"planning_gate\": \"PASS\",\n      \"summary\": null\n    }\n  },\n  \"rule\": \"Execution only after planning PASS; completion requires quality summary.\",\n  \"fixture_id\": \"FINAL-sprint-testing-workflow-edge-gates-handoff\",\n  \"handoff_contract\": [\n    \"test-strategy\",\n    \"test-case-writing\",\n    \"bug-reporting\",\n    \"test-reporting\"\n  ]\n}"
+    }
+  }
+}

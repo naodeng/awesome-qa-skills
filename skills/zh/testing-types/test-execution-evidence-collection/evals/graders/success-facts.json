@@ -1,0 +1,15 @@
+{
+  "run_id": "run-001",
+  "captured": [
+    "stdout",
+    "junit"
+  ],
+  "missing": [
+    "requirements.lock"
+  ],
+  "supplied_passed": 250,
+  "supplied_skipped": 2,
+  "claim_scope": "PARTIAL",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-test-execution-evidence-collection"
+}

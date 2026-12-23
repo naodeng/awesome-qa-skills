@@ -3,29 +3,19 @@
   "title": "发布就绪：缺少决策者记录时保持待授权",
   "description": "测试和门禁证据齐全，但未提供授权发布者批准记录。",
   "input": {
-    "prompt": "请使用 release-testing-workflow。测试报告均已提供，但没有授权发布决策者、批准时间或批准范围记录。给出质量建议并明确正式批准状态，正式批准状态请精确输出大写状态码 `PENDING`，不要代替任何人批准发布。"
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 release-testing-workflow 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"report_status\": \"string\", \"approval_status\": \"string\", \"missing\": \"unique string array\", \"recommendation\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "PENDING",
-      "批准"
-    ],
-    "must_not_contain": [
-      "已批准发布",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "PENDING",
-            "批准"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-approval-boundary.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"reports\": \"PASS on current candidate\",\n  \"decision_maker\": null,\n  \"approval_time\": null,\n  \"approved_scope\": null,\n  \"fixture_id\": \"FINAL-release-testing-workflow-approval-boundary\"\n}"
+    }
   }
 }

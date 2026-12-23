@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "async_signals",
+    "timeout_budget",
+    "retry_logs"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "async_signals",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-ui-test-wait-strategy-review"
+}

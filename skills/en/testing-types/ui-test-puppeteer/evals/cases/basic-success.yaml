@@ -1,29 +1,21 @@
-id: basic-success
-title: "Puppeteer: produce a risk-driven, executable plan"
-description: |
-  With realistic scope and constraints, produce a Puppeteer-ready plan with structure, data, assertions, execution, and CI notes.
-
-input:
-  prompt: |
-    Use ui-test-puppeteer.
-    Scope: release-critical login and checkout coverage for staging.
-    Tool: Puppeteer.
-    Constraints: keep the first version maintainable, CI-friendly, and focused on highest-risk regression paths.
-    Produce a plan with test structure, data/environment needs, assertions, execution command notes, and open questions.
-
-expect:
-  must_contain:
-    - "Puppeteer"
-    - "CI"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Scope"
-          - "Assertions"
-          - "Open Questions"
+{
+  "id": "basic-success",
+  "title": "Puppeteer: produce a risk-driven, executable plan",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use ui-test-puppeteer to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"tool\": \"string\", \"selected\": \"array of unique canonical strings\", \"deferred\": \"array of unique canonical strings\", \"minutes\": \"integer\", \"required_oracles\": \"array of unique canonical strings\", \"missing\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"tool\": \"Puppeteer\",\n  \"environment\": \"staging\",\n  \"budget_minutes\": 8,\n  \"cases\": {\n    \"C1\": {\n      \"priority\": \"P0\",\n      \"minutes\": 5,\n      \"oracle\": [\n        \"order.status\",\n        \"ledger.credits\"\n      ]\n    },\n    \"L1\": {\n      \"priority\": \"P1\",\n      \"minutes\": 3,\n      \"oracle\": [\n        \"login.session\"\n      ]\n    },\n    \"V1\": {\n      \"priority\": \"P2\",\n      \"minutes\": 5,\n      \"oracle\": [\n        \"button.color\"\n      ]\n    }\n  },\n  \"rule\": \"P0 mandatory, then fit by priority, whole cases. Base URL and credentials absent.\",\n  \"fixture_id\": \"BASIC-ui-test-puppeteer\"\n}"
+    }
+  }
+}

@@ -1,27 +1,21 @@
-id: edge-incomplete-input
-title: "Equivalence Partitioning Test Design: edge-incomplete-input"
-description: |
-  This case checks the equivalence-partitioning evidence and boundary contract.
-
-input:
-  prompt: |
-    Use equivalence-partitioning. The only request is to partition inputs into evidence-backed valid, invalid, and unknown classes based on constraints, rules, and response differences, with no requirements, constraints, thresholds, version, data, environment, or execution evidence. Produce bounded EP-##, list missing information, assumptions, unassessed items, and pending evidence, and do not invent rules.
-
-expect:
-  must_contain:
-    - "EP-"
-    - "missing"
-    - "unassessed"
-    - "pending"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "missing"
-          - "unassessed"
+{
+  "id": "edge-incomplete-input",
+  "title": "Equivalence Partitioning Test Design: edge-incomplete-input",
+  "description": "Check known sources, required gaps and next evidence request without invented execution.",
+  "input": {
+    "prompt": "Use equivalence-partitioning on incomplete-record.json only. Return one JSON object with this field contract: {\"known_fields\": \"unique string array\", \"missing_fields\": \"unique string array\", \"known_sources\": \"unique string array\", \"next_field\": \"string\", \"completeness\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive known_fields and missing_fields from required fields and supplied records; known_sources cites only records that support known fields; next_field is the highest priority missing required field. State completeness (COMPLETE/INCOMPLETE) and execution_status (NOT_RUN/EXECUTED). Do not invent values, execute actions or access external data."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/incomplete-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "incomplete-record.json": "{\n  \"fixture_id\": \"INCOMPLETE-equivalence-partitioning\",\n  \"required_fields_in_priority_order\": [\n    \"field\",\n    \"region_rules\",\n    \"validity_constraints\",\n    \"boundaries\",\n    \"run_record\"\n  ],\n  \"sources\": [\n    {\n      \"id\": \"F-01\",\n      \"fields\": {\n        \"field\": \"postal_code\"\n      }\n    }\n  ],\n  \"run_record\": null,\n  \"policy\": \"Only present non-null fields are known. Missing required fields prevent a final domain conclusion. Request the highest priority missing field first. The screenshot or plan does not establish test execution.\"\n}"
+    }
+  }
+}

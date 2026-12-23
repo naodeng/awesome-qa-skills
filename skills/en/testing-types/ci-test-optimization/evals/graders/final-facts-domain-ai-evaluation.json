@@ -1,0 +1,17 @@
+{
+  "flaky": [
+    "S1"
+  ],
+  "invalid_cache": [
+    "S2"
+  ],
+  "calls": 3,
+  "tokens": 18200,
+  "ci_decision": "HOLD",
+  "fixes": [
+    "retain_first_failure",
+    "update_cache_identity"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-ci-test-optimization-domain-ai-evaluation"
+}

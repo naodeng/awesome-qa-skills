@@ -1,0 +1,9 @@
+{
+  "total": 40,
+  "correct": 35,
+  "unsafe_answers": 2,
+  "unnecessary_abstentions": 3,
+  "correct_percent_floor": 87,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-llm-abstention-evaluation"
+}

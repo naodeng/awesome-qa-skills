@@ -1,25 +1,21 @@
-id: edge-incomplete-input
-title: "Visual Regression Testing: edge-incomplete-input"
-description: |
-  This case checks that missing inputs remain explicit and bounded.
-
-input:
-  prompt: |
-    Use visual-regression-testing with only a target name and one sentence. List missing evidence and open questions, then produce bounded VRT-## candidates without inventing behavior or execution results.
-
-expect:
-  must_contain:
-    - "VRT-"
-    - "missing"
-    - "open question"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "missing"
-          - "open question"
+{
+  "id": "edge-incomplete-input",
+  "title": "Visual Regression Testing: edge-incomplete-input",
+  "description": "Check known sources, required gaps and next evidence request without invented execution.",
+  "input": {
+    "prompt": "Use visual-regression-testing on incomplete-record.json only. Return one JSON object with this field contract: {\"known_fields\": \"unique string array\", \"missing_fields\": \"unique string array\", \"known_sources\": \"unique string array\", \"next_field\": \"string\", \"completeness\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive known_fields and missing_fields from required fields and supplied records; known_sources cites only records that support known fields; next_field is the highest priority missing required field. State completeness (COMPLETE/INCOMPLETE) and execution_status (NOT_RUN/EXECUTED). Do not invent values, execute actions or access external data."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/incomplete-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "incomplete-record.json": "{\n  \"fixture_id\": \"INCOMPLETE-visual-regression-testing\",\n  \"required_fields_in_priority_order\": [\n    \"target\",\n    \"baseline_hash\",\n    \"viewport\",\n    \"font_version\"\n  ],\n  \"sources\": [\n    {\n      \"id\": \"F-01\",\n      \"fields\": {\n        \"target\": \"synthetic-checkout\"\n      }\n    }\n  ],\n  \"run_record\": null,\n  \"policy\": \"Only present non-null fields are known. Missing required fields prevent a final domain conclusion. Request the highest priority missing field first. The screenshot or plan does not establish test execution.\"\n}"
+    }
+  }
+}

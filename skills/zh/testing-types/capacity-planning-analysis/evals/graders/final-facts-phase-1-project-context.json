@@ -1,0 +1,23 @@
+{
+  "start": [
+    "J1",
+    "J3"
+  ],
+  "queue": [
+    "J2",
+    "J4"
+  ],
+  "new_preview": "REJECT",
+  "static_global_limit": 2,
+  "production_capacity": "UNASSESSED",
+  "sources": [
+    "F1",
+    "F2"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-capacity-planning-analysis-phase-1-project-context",
+  "preview_limit": 20,
+  "capacity_error": "QUALITY_RUN_CAPACITY_EXCEEDED",
+  "semantic_equivalence": "UNASSESSED",
+  "business_acceptance": "UNASSESSED"
+}

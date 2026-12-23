@@ -1,26 +1,21 @@
-id: edge-gates-handoff
-title: 迭代工作流：进出标准与执行 skill 交接
-description: |
-  应写清 Sprint 阶段进出标准/门禁，并用文案说明如何交接给策略、用例、缺陷等执行类 skill。
-
-input:
-  prompt: |
-    使用 sprint-testing-workflow。
-    场景：未完成规划门禁不得进入大规模执行；评审日未完成质量摘要不得宣称迭代测试完成。
-    请写清各阶段进出标准/门禁，并说明如何交接给执行类 skill（如 test-strategy、test-case-writing、bug-reporting、test-reporting——只写 skill 名与交接要点，不要给其他 skill 的文件路径链接）。
-
-expect:
-  must_contain:
-    - "进出标准"
-    - "交接"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "门禁"
-          - "交接"
+{
+  "id": "edge-gates-handoff",
+  "title": "迭代工作流：进出标准与执行 skill 交接",
+  "description": "应写清 Sprint 阶段进出标准/门禁，并用文案说明如何交接给策略、用例、缺陷等执行类 skill。\n",
+  "input": {
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 sprint-testing-workflow 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"execution_allowed\": \"unique string array\", \"execution_blocked\": \"unique string array\", \"completion_blocked\": \"unique string array\", \"handoff\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-edge-gates-handoff.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"checkpoints\": {\n    \"S1\": {\n      \"planning_gate\": \"FAIL\",\n      \"summary\": null\n    },\n    \"S2\": {\n      \"planning_gate\": \"PASS\",\n      \"summary\": null\n    }\n  },\n  \"rule\": \"Execution only after planning PASS; completion requires quality summary.\",\n  \"fixture_id\": \"FINAL-sprint-testing-workflow-edge-gates-handoff\",\n  \"handoff_contract\": [\n    \"test-strategy\",\n    \"test-case-writing\",\n    \"bug-reporting\",\n    \"test-reporting\"\n  ]\n}"
+    }
+  }
+}

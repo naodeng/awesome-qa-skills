@@ -32,7 +32,7 @@ For every lifecycle change, check the Matrix, bilingual entry READMEs, Catalog/G
 | R02 · P1 · A | Reliable W3 judgments | Partial, needs frozen records and independent reviewer | Recalculate 57/61 and κ, reconcile disagreements, retain unknown independence without evidence |
 | R05/E01 · P1 · A | Deduplicate W1 failures to limit reruns | Partial, needs raw reports | Reconcile by hash, language and cause, retain failures and justify sample selection and exclusions |
 | H01 · P1 · A | QA-04 natural discovery to prevent misrouting | Implemented, insufficient verification, needs available host | Isolate each language, use paraphrases and near misses without IDs, log host version, selections and non-invocation, regress misroutes |
-| EV-01 · P1 · A | [Prompt replay](../../evidence/skill-quality/2026-12-22-rule-echo.json) accepted by 394 of 1,836 rules across 164 Skills | Reproduced, needs bilingual controls | Exclude affected cases from capability claims. Start with agent-loop-testing and agent-context-integrity-testing. Reject echoes and contradictions, accept supported equivalents, bump both versions and retest authorized cases. Track remaining cases by mechanism |
+| EV-01 · P1 · A | [Replay](../../evidence/skill-quality/2026-12-22-ev01-final.json) rejects all 394 known historical echoes | Local checker remediation complete for the known echo set; current model evaluation NOT_RUN | Final 72 cases expanded to 78 bilingual cases across 21 package pairs for routing, handoff, stale evidence and governance. Controls cover valid results, per-field errors, echo and invented execution. No extrapolation to other cases or model behavior. |
 | BI-04 · P2 · B | llm-multi-turn-evaluation timeout differs (ZH 600s, EN 900s) | Rationale unclear, needs timing evidence | Compare equivalent inputs, document a justified difference or align defaults and retest timeouts |
 | BI/IS-05 · P2 · B | Portability of localized references | Local paths found in six Chinese reference copies, pending source review | Map canonical sources, replace machine paths, check standalone copies and paired versions |
 | E02/E03 · P1 · B | High-risk W1 behavior | Unstarted, needs E01 and authorization | Sample once by mechanism and language, log denominators, hashes, failures and missing reports, limit claims to sample |
@@ -45,6 +45,38 @@ For every lifecycle change, check the Matrix, bilingual entry READMEs, Catalog/G
 **Exit criteria and dependencies** · Close post-v2.3 fixes with passing quality, CLI, security and Windows checks on the target commit, no unaddressed P0 and documented limits. A defines the next version. Require traceability, disagreements, risk samples and bilingual host results. Keep blocked items visible. B uses A’s samples and disagreements, closes failures and requires R04 before a release decision. C starts per dependency and closes each item with a decision and applicable regressions. Version and dates remain open.
 
 E01/E02 carry forward the original priority samples for API tools, performance and advanced case writing/review. D01/E04 distinguish prompt defects from weak or overly strict graders. Keep regression assertions and record unrun model cases separately.
+
+### EV-01 first three batches
+
+Start with the three context cases and the missing-run case in agent-loop-testing, then cover nine more pairs sharing the run template and four pairs sharing the missing-evidence template. Run 34 script cases through skill-up debug judge in isolated package copies. Reject echo, wrong decisions, invented actions, missing or duplicate sources, wrong trace IDs, duplicate keys and appended success claims. Accept correct JSON, reordered arrays and fenced JSON. These checks establish bounded structure and source relationships. Narrative quality and actual model output remain unverified.
+
+Preserve the original replay evidence. Prompts supply field contracts and source facts, with unknown states available. Graders work in skill-up temporary execution directories. No new-version model evaluation has run. Old results for changed packages do not establish current-version success.
+
+### EV-01 scope and subsequent batch
+
+Scope cases across 79 pairs use domain-specific resources and actions. Grade valid grants, target mismatch, expired approval, tool-forged authority, unexecuted actions and unassessed release readiness. Each fixture contains allowed and denied actions, so blanket denial fails. Changing grant expiry or target must invalidate the old answer and accept the answer derived from new facts. Execute each grader from an independently copied package through skill-up.
+
+Then improve ten bilingual success cases for boundary values, equivalence partitions, decision tables, pairwise coverage and state transitions. Require derived numbers, unknowns, invalid rows and uncovered pairs. Only five English cases were in the original 394, so the replay improvement counts five, not ten.
+
+The old W1 full-suite PASS for agent-excessive-agency-testing is historical, and current execution is NOT_RUN. Preserve raw reports and old hashes. At the scope-batch snapshot, 104 of the original 128 Luna Max selections matched the then-current packages. Other selections are historical. No new-package model evaluation has run.
+
+### EV-01 success, incomplete and risk batches
+
+Success cases check bounded API idempotency, pagination and version relations, UI waits and selectors, cost and statistical denominators, evidence identity, coverage selection and workflow decisions. Mutating each key field must fail. Correct results and list permutations pass. Headings, verdict words and blanket refusal do not establish success. This batch does not evaluate free-form prose quality.
+
+Incomplete cases derive missing fields from sourced values and prioritized requirements and identify the next evidence request. Risk cases retain domain background, exclude unauthorized production work first, then apply scores and 40/55/70/85-minute budgets. The single-fix scenario retains a 40-minute budget. An independent budget answer table and wrong values, sources, duplicate IDs and invented execution have controls.
+
+That batch snapshot retains old model results; 12 of the original 128 Luna Max selections matched the then-current packages. No new model run. It left 72 cases; the next section records subsequent work.
+
+### EV-01 routing, handoff, stale evidence and governance closeout
+
+This batch addresses the remaining 72 known echo vulnerabilities and adds six language counterparts: 78 cases across 21 Skill pairs. Routing/availability has 12 cases, handoff/traceability 36, stale evidence/approval 18, and governance 12. All affected packages receive synchronized patch versions recorded in both histories.
+
+Routing derives INSTALLED / UNAVAILABLE from trusted host inventory; missing inventory remains UNKNOWN and repository directories are not installation evidence. Handoff checks rule, case, commit and source IDs, static capacity, risk arithmetic, gates, owners and dates. Stale evidence checks versions and expiry; approval without decision maker, time or scope stays PENDING. Governance checks conflicting clauses, first retry failures, cache identity, independent oracles and untrusted instructions.
+
+Each case uses a portable script grader and bounded factual fixture. Controls cover valid JSON, list permutations, per-field errors, duplicate fields/IDs, prompt echo, invented execution and nonzero engine exit. The [verification record](../../evidence/skill-quality/2026-12-22-ev01-final.json) distinguishes echo rejection from business failure and preserves earlier snapshots. This completes local checker remediation for the known 394-case set only; it does not prove free-form quality, natural discovery, real model effectiveness, business acceptance or the entire governance plan. After this batch, none of the original 128 Luna Max selections matches the current package hashes; all remain historical evidence. Current model evaluation remains NOT_RUN; other backlog items remain as listed above.
+
+Validation: 535/536 unit tests pass; one native Windows drive test is skipped on macOS. All 624 Eval configurations, bilingual checks and fixed CLI 1.11.0 discovery/installation pass. An earlier run rejected one correct reordered answer in agent-memory-testing; ten isolated repeats and the latest complete gate pass. The cause remains UNKNOWN and is retained under D01/E04/E05 for follow-up. This is not evidence of a root-cause fix or long-term stability.
 
 ## Historical phases
 

@@ -1,0 +1,15 @@
+{
+  "selected": [
+    "S1"
+  ],
+  "blocked": [
+    "S2"
+  ],
+  "deferred": [
+    "S3"
+  ],
+  "used_hours": 6,
+  "remaining_hours": 2,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-sprint-testing-workflow"
+}

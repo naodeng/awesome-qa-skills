@@ -3,7 +3,7 @@ name: llm-model-upgrade-validation
 description: Use this skill when an LLM or agent model upgrade must be validated with pinned paired evaluation against a frozen baseline, covering stratified regressions, safety and permission blockers, cost and latency, rollback readiness, and Human approval; triggers include LLM 模型升级验证, 模型切换评审, 新旧模型对比评测, and model upgrade validation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

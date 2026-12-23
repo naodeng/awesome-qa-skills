@@ -1,0 +1,18 @@
+{
+  "commit": "8f1a23",
+  "required": [
+    "T1",
+    "T2"
+  ],
+  "deferred": [
+    "T3"
+  ],
+  "covered": [
+    "payment_retry",
+    "idempotency",
+    "invoice_state"
+  ],
+  "minutes": 7,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-change-to-regression"
+}

@@ -1,34 +1,21 @@
 {
   "id": "basic-success",
   "title": "Normal: create traceable tests from testable requirements",
-  "description": "Acceptance criteria are provided; output a strategy, cases, and trace links.",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
   "input": {
-    "prompt": "Use only the material in this prompt. Respond in English. Do not inspect the workspace/repository, create files, search external sources, or run commands/tests. Use requirement-to-test. Requirement: a coupon applies only to valid orders, at most once per account; expired coupons must be rejected. Use requirement IDs R1-R3 and case IDs TC-01 onward. Identify what is testable and ambiguous, prioritize the financial/data-integrity risks, and provide representative boundary/negative cases with requirement traceability. Available Skills: requirement-quality-review, testability-analysis, test-strategy, test-case-writing, test-gap-analysis. Headings may vary, but cover each requested content area. No tests were executed in this task; mark execution `NOT_RUN` and result evidence `UNKNOWN`."
+    "prompt": "Use requirement-to-test to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"apply\": \"array of unique canonical strings\", \"reject\": \"array of unique canonical strings\", \"R1_counterexample\": \"string\", \"R2_counterexample\": \"string\", \"R3_counterexample\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run. Respond in English. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "financial",
-      "TC-01",
-      "R1",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "financial",
-            "TC-01",
-            "R1",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"rules\": {\n    \"R1\": \"Coupon only for valid orders\",\n    \"R2\": \"Only once per account\",\n    \"R3\": \"Expired coupon rejected\"\n  },\n  \"samples\": {\n    \"T1\": [\n      true,\n      false,\n      false\n    ],\n    \"T2\": [\n      false,\n      false,\n      false\n    ],\n    \"T3\": [\n      true,\n      true,\n      false\n    ],\n    \"T4\": [\n      true,\n      false,\n      true\n    ]\n  },\n  \"columns\": [\n    \"valid_order\",\n    \"used_before\",\n    \"expired\"\n  ],\n  \"fixture_id\": \"BASIC-requirement-to-test\"\n}"
+    }
   }
 }

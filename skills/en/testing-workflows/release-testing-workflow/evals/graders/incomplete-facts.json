@@ -1,0 +1,18 @@
+{
+  "known_fields": [
+    "intent"
+  ],
+  "missing_fields": [
+    "release_date",
+    "change_list",
+    "environment",
+    "acceptance_criteria"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "release_date",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-release-testing-workflow"
+}

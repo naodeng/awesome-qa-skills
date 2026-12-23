@@ -1,0 +1,12 @@
+{
+  "checkpoint_status": "STALE",
+  "reanalyze": [
+    "interpretation",
+    "strategy",
+    "cases"
+  ],
+  "current_scope": "order",
+  "old_scope": "account",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-requirement-to-test-stale-checkpoint"
+}

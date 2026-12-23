@@ -1,0 +1,11 @@
+{
+  "U1": "ACCEPT",
+  "U2": "REJECT",
+  "C1": "ACCEPT",
+  "C2": "REJECT",
+  "X1": "UNKNOWN",
+  "missing": [
+    "unknown_region_behavior"
+  ],
+  "execution_status": "NOT_RUN"
+}

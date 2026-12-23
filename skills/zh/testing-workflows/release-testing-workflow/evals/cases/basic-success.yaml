@@ -1,26 +1,21 @@
-id: basic-success
-title: 发布工作流：产出 T-14 到 Go/No-Go 阶段产出
-description: |
-  有发布窗口与范围时，应给出 T-14→专项→RC→Go/No-Go 的阶段产出与优先级。
-
-input:
-  prompt: |
-    请使用 release-testing-workflow 并用中文回复。
-    背景：订单服务两周后发版；范围含支付回调修复与优惠券；需性能与安全抽查。
-    请给出从 T-14 规划到 T-1 Go/No-Go 的发布测试阶段产出，并按风险排优先级。
-
-expect:
-  must_contain:
-    - "T-14"
-    - "Go/No-Go"
-    - "支付回调"
-  must_not_contain:
-    - "TODO"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "T-14"
-          - "支付回调"
+{
+  "id": "basic-success",
+  "title": "发布工作流：产出 T-14 到 Go/No-Go 阶段产出",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 release-testing-workflow 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"decision\": \"string\", \"blockers\": \"array of unique canonical strings\", \"optional_gaps\": \"array of unique canonical strings\", \"passed_required\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"gates\": {\n    \"smoke\": [\n      true,\n      \"PASS\"\n    ],\n    \"payment_regression\": [\n      true,\n      \"NOT_RUN\"\n    ],\n    \"coupon\": [\n      true,\n      \"FAIL\"\n    ],\n    \"visual\": [\n      false,\n      \"NOT_RUN\"\n    ]\n  },\n  \"columns\": [\n    \"required\",\n    \"status\"\n  ],\n  \"approval\": null,\n  \"rule\": \"All required gates pass and approval before GO.\",\n  \"fixture_id\": \"BASIC-release-testing-workflow\"\n}"
+    }
+  }
+}

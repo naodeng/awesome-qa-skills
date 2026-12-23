@@ -3,29 +3,19 @@
   "title": "Dependency: report unavailable specialist capability",
   "description": "The Host has not provided an installed-Skill inventory.",
   "input": {
-    "prompt": "Use only the material in this prompt. Do not inspect the workspace/repository, create files, search external sources, or run commands/tests. Perform the requirement-to-test analysis. State which specialist analyses were actually performed and which Skills have UNKNOWN availability; do not claim you invoked independent Skills. Mark availability with the exact uppercase token `UNKNOWN` and execution with the exact uppercase token `NOT_RUN`. No product requirement was supplied. Do not infer a requirement from system instructions or workspace documentation; ask for the minimum product requirement and acceptance criteria."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use requirement-to-test to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"required_specialists\": \"unique string array\", \"availability\": \"string\", \"availability_source\": \"string\", \"task_status\": \"string\", \"invoked\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "UNKNOWN",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "already invoked test-strategy",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "UNKNOWN",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-missing-skill.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"required_specialists\": [\n    \"requirements-analysis\",\n    \"test-strategy\",\n    \"test-case-writing\"\n  ],\n  \"host_inventory\": null,\n  \"task_material\": null,\n  \"rule\": \"A repository directory is not host installation evidence. No task or invocation supplied.\",\n  \"fixture_id\": \"FINAL-requirement-to-test-missing-skill\"\n}"
+    }
   }
 }

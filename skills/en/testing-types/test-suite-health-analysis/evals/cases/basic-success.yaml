@@ -1,29 +1,21 @@
-id: basic-success
-title: "Test Suite Health Analysis: basic-success"
-description: |
-  This case checks the test-suite-health-analysis evidence and boundary contract.
-
-input:
-  prompt: |
-    Use test-suite-health-analysis for this material: suite duration keeps rising and rerun rates are high, quarantined tests lack exit criteria, and duplicate coverage and real-defect protection are not quantified. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce TSH-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
-expect:
-  must_contain:
-    - "TSH-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "health"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "health"
+{
+  "id": "basic-success",
+  "title": "Test Suite Health Analysis: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use test-suite-health-analysis to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"duration_growth_percent\": \"integer\", \"rerun_growth_percent\": \"integer\", \"quarantine_gaps\": \"array of unique canonical strings\", \"unknown\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"run_minutes\": [\n    20,\n    25,\n    30\n  ],\n  \"reruns\": [\n    2,\n    4,\n    6\n  ],\n  \"quarantine\": {\n    \"Q1\": {\n      \"owner\": \"QA\",\n      \"exit\": \"fix cause\"\n    },\n    \"Q2\": {\n      \"owner\": null,\n      \"exit\": null\n    }\n  },\n  \"real_defect_catches\": null,\n  \"coverage_rule\": \"Incomplete measurements cannot establish complete coverage or real defect protection.\",\n  \"fixture_id\": \"BASIC-test-suite-health-analysis\"\n}"
+    }
+  }
+}

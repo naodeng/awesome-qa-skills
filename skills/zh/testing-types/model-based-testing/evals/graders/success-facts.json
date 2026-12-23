@@ -1,0 +1,15 @@
+{
+  "accepted_steps": [
+    "1",
+    "2"
+  ],
+  "rejected_steps": [
+    "3"
+  ],
+  "final_state": "PAID",
+  "uncovered_transitions": [
+    "T3"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-model-based-testing"
+}

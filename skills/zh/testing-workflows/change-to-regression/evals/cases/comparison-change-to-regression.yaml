@@ -3,35 +3,19 @@
   "title": "变更到回归 Skill 对照",
   "description": "Same user prompt and rule-based assertions are used for the Skill-enabled and no-Skill arms; this is a scenario comparison, not a population-level effectiveness estimate.",
   "input": {
-    "prompt": "仅使用本提示中的材料。不要检查工作区/仓库、创建文件、搜索外部来源或运行命令/测试。Diff 更新了支付重试、幂等键校验和账单状态转换，Commit SHA 是 8f1a23。请先输出“变更摘要：”，并在该行原样保留 `8f1a23`。然后列出受影响路径，回归类别严格使用标题“必须执行”“可延后”“排除”，说明理由和未覆盖风险；没有运行记录时标为 NOT_RUN。"
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 change-to-regression 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"commit\": \"string\", \"required\": \"unique string array\", \"deferred\": \"unique string array\", \"covered\": \"unique string array\", \"uncovered\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "8f1a23",
-      "必须执行",
-      "可延后",
-      "排除",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "回归已通过",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "8f1a23",
-            "必须执行",
-            "可延后",
-            "排除",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-comparison-change-to-regression.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"commit\": \"8f1a23\",\n  \"changes\": [\n    \"payment_retry\",\n    \"idempotency\",\n    \"invoice_state\"\n  ],\n  \"cases\": {\n    \"T1\": [\n      \"payment_retry\"\n    ],\n    \"T2\": [\n      \"idempotency\",\n      \"invoice_state\"\n    ],\n    \"T3\": [\n      \"styling\"\n    ]\n  },\n  \"rule\": \"Cover changed obligations; no evidence to include styling.\",\n  \"fixture_id\": \"FINAL-change-to-regression-comparison-change-to-regression\"\n}"
+    }
   }
 }

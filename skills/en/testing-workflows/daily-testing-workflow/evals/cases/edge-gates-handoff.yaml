@@ -1,26 +1,21 @@
-id: edge-gates-handoff
-title: "Daily workflow: entry/exit gates and handoff"
-description: |
-  Define day's entry/exit criteria and how to hand off to execution skills by name (no hard links to other skill files).
-
-input:
-  prompt: |
-    Use daily-testing-workflow.
-    Scenario: if morning smoke fails, do not start exploratory; afternoon needs a defect summary before wrap-up.
-    Write clear entry/exit criteria (gates) and how each stage hands off to execution skills (e.g. test-case-writing, bug-reporting, test-reporting—skill names and handoff points only; no file-path links to other skills).
-
-expect:
-  must_contain:
-    - "Entry gate"
-    - "handoff"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "gate"
-          - "handoff"
+{
+  "id": "edge-gates-handoff",
+  "title": "Daily workflow: entry/exit gates and handoff",
+  "description": "Define day's entry/exit criteria and how to hand off to execution skills by name (no hard links to other skill files).\n",
+  "input": {
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use daily-testing-workflow to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"exploration_allowed\": \"boolean\", \"closure_allowed\": \"boolean\", \"missing\": \"unique string array\", \"handoff\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-edge-gates-handoff.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"morning_smoke\": \"FAIL\",\n  \"afternoon_defect_summary\": null,\n  \"rule\": \"Explore only after smoke PASS; closure requires summary.\",\n  \"fixture_id\": \"FINAL-daily-testing-workflow-edge-gates-handoff\",\n  \"handoff_contract\": [\n    \"bug-reporting\",\n    \"test-reporting\"\n  ]\n}"
+    }
+  }
+}

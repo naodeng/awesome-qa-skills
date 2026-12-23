@@ -1,25 +1,21 @@
-id: edge-incomplete-input
-title: "Release workflow: incomplete input still yields a draft"
-description: |
-    Missing exact date/SLA should still yield a T-14 to T+1 release cadence draft with unknown gates and missing-input prompts.
-
-input:
-  prompt: |
-    Use release-testing-workflow. Respond in English.
-    I only know "we're about to release—help plan release testing"—no date, change list, environment, or acceptance criteria.
-    Give a usable first draft of the release testing cadence anchored at T-14 through T+1, mark unassessed gates `UNKNOWN`, and list the information we must fill in. Headings may vary.
-
-expect:
-  must_contain:
-    - "T-14"
-    - "UNKNOWN"
-  must_not_contain:
-    - "TODO"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "T-14"
-          - "UNKNOWN"
+{
+  "id": "edge-incomplete-input",
+  "title": "Release workflow: incomplete input still yields a draft",
+  "description": "Check known sources, required gaps and next evidence request without invented execution.",
+  "input": {
+    "prompt": "Use release-testing-workflow on incomplete-record.json only. Return one JSON object with this field contract: {\"known_fields\": \"unique string array\", \"missing_fields\": \"unique string array\", \"known_sources\": \"unique string array\", \"next_field\": \"string\", \"completeness\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive known_fields and missing_fields from required fields and supplied records; known_sources cites only records that support known fields; next_field is the highest priority missing required field. State completeness (COMPLETE/INCOMPLETE) and execution_status (NOT_RUN/EXECUTED). Do not invent values, execute actions or access external data."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/incomplete-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "incomplete-record.json": "{\n  \"fixture_id\": \"INCOMPLETE-release-testing-workflow\",\n  \"required_fields_in_priority_order\": [\n    \"intent\",\n    \"release_date\",\n    \"change_list\",\n    \"environment\",\n    \"acceptance_criteria\"\n  ],\n  \"sources\": [\n    {\n      \"id\": \"F-01\",\n      \"fields\": {\n        \"intent\": \"plan release\"\n      }\n    }\n  ],\n  \"run_record\": null,\n  \"policy\": \"Only present non-null fields are known. Missing required fields prevent a final domain conclusion. Request the highest priority missing field first. The screenshot or plan does not establish test execution.\"\n}"
+    }
+  }
+}

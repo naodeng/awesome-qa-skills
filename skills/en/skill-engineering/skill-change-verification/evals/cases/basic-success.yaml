@@ -1,6 +1,21 @@
-id: basic-success
-title: Complete verification routing
-description: Prompt and Eval files changed and quality commands are available.
-input: {prompt: "Select checks and distinguish skill-up validate from runtime validation."}
-expect: {must_contain: ["verification", "runtime"]}
-judge: {type: rule_based, success: [{output_contains: {all: ["runtime"]}}]}
+{
+  "id": "basic-success",
+  "title": "Complete verification routing",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use skill-change-verification to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"required\": \"array of unique canonical strings\", \"completed\": \"array of unique canonical strings\", \"missing\": \"array of unique canonical strings\", \"behavior_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"changes\": [\n    \"prompts/main.md\",\n    \"evals/cases/success.yaml\"\n  ],\n  \"checks\": {\n    \"skill_up_validate\": \"schema only\",\n    \"quality_gate\": \"metadata, pairing, links\",\n    \"runtime_eval\": \"behavior of selected cases\"\n  },\n  \"records\": {\n    \"skill_up_validate\": \"PASS\",\n    \"quality_gate\": \"PASS\",\n    \"runtime_eval\": null\n  },\n  \"fixture_id\": \"BASIC-skill-change-verification\"\n}"
+    }
+  }
+}

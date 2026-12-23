@@ -3,7 +3,7 @@ name: cross-model-evaluation
 description: Use this skill when two or more models must be compared under pinned prompts, tools, parameters, budgets, and evaluator, reporting quality, cost, latency, fairness, missing cells, and incomparability; triggers include cross-model evaluation, model comparison fairness, 跨模型评估, and 模型对比评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

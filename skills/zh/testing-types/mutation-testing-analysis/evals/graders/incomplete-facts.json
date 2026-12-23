@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "mutant_inventory",
+    "kill_results",
+    "equivalent_review"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "mutant_inventory",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-mutation-testing-analysis"
+}

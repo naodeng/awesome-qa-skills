@@ -1,0 +1,13 @@
+{
+  "checkpoint_status": "STALE",
+  "reanalyze": [
+    "impact",
+    "selection"
+  ],
+  "changed_sources": [
+    "auth/permissions.py"
+  ],
+  "reusable_results": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-change-to-regression-stale-checkpoint"
+}

@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "test_diff",
+    "requirement_ids",
+    "negative_controls"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "test_diff",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-test-code-review"
+}

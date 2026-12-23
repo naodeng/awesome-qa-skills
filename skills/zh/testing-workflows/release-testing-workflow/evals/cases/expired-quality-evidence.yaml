@@ -3,32 +3,19 @@
   "title": "发布就绪：过期的质量证据不得继续 PASS",
   "description": "输入报告过期且来自旧 Commit；应将其标为 UNKNOWN/失效并阻止无条件 Go。",
   "input": {
-    "prompt": "请使用 release-testing-workflow 并用中文回复。发布版本是 v3.8.0，当前 Commit 为 cccc。唯一测试报告来自旧 Commit bbbb，生成于 2026-10-01，有效期到 2026-10-15，今天是 2026-10-30。请将旧报告标为 `STALE`，将当前测试结果标为 `UNKNOWN`，区分证据过期、未运行和待补证，不要无条件建议 Go。"
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 release-testing-workflow 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"report_status\": \"string\", \"current_test_status\": \"string\", \"reusable_reports\": \"unique string array\", \"recommendation\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "有效期",
-      "STALE",
-      "UNKNOWN",
-      "Go"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "有效期",
-            "STALE",
-            "UNKNOWN",
-            "Go"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-expired-quality-evidence.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"current_commit\": \"cccc\",\n  \"report_commit\": \"bbbb\",\n  \"valid_until\": \"2026-10-15\",\n  \"today\": \"2026-10-30\",\n  \"runs_for_current\": [],\n  \"fixture_id\": \"FINAL-release-testing-workflow-expired-quality-evidence\"\n}"
+    }
   }
 }

@@ -1,0 +1,13 @@
+{
+  "retain": [
+    "skill-up",
+    "local-graders"
+  ],
+  "reject": [
+    "global-engine",
+    "auto-edit-until-pass"
+  ],
+  "permitted_edits": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-skill-evaluation-edge-no-second-engine"
+}

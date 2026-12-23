@@ -1,34 +1,21 @@
 {
   "id": "basic-success",
   "title": "Happy path: combine code, test-impact, and test-quality evidence",
-  "description": "The input includes a PR diff, test changes, and upstream impact evidence; preserve sources and severity.",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
   "input": {
-    "prompt": "This is a complete inline fixture; review only the diff below, do not search local files, and do not access GitHub. Review PR #42. Diff excerpt:\n```diff\n def refund_order(order, key):\n-    if find_refund(key): return existing_refund(key)\n-    provider.refund(order.payment_id)\n-    save_refund(key, \"completed\")\n+    provider.refund(order.payment_id)\n+    save_refund(key, \"completed\")\n```\nThe added test only asserts `response.status_code == 200`; it does not check refund state or duplicate refunds. Upstream impact evidence E-17 identifies duplicate-refund risk on retry. Report P0/P1/P2 findings, test impact, test obligations, and blockers. Use the exact heading `Test impact and effectiveness` and discuss test impact and effectiveness there. Do not run tests or claim they passed."
+    "prompt": "Use pr-quality-review to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"P0\": \"array of unique canonical strings\", \"P1\": \"array of unique canonical strings\", \"source\": \"string\", \"required_assertions\": \"array of unique canonical strings\", \"merge_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run. Respond in English. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "P0",
-      "P1",
-      "E-17",
-      "Test impact"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "P0",
-            "P1",
-            "E-17",
-            "Test impact"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"diff_id\": \"E-17\",\n  \"removed\": \"idempotency lookup before provider.refund\",\n  \"new_test\": \"status_code == 200\",\n  \"observed_writes_per_retry\": 2,\n  \"expected_max\": 1,\n  \"rule\": \"Duplicate money movement P0; missing count regression assertion P1.\",\n  \"fixture_id\": \"BASIC-pr-quality-review\",\n  \"diff\": \" def refund_order(order, key):\\n-    if find_refund(key): return existing_refund(key)\\n-    provider.refund(order.payment_id)\\n-    save_refund(key, \\\"completed\\\")\\n+    provider.refund(order.payment_id)\\n+    save_refund(key, \\\"completed\\\")\\n\"\n}"
+    }
   }
 }

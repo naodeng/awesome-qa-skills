@@ -3,7 +3,7 @@ name: business-state-consistency-testing
 description: Use this skill when business state machines, invariants, state snapshots, concurrent transitions, and reconciliation must be analyzed or tested, including detection of balance-versus-ledger inconsistency and false-positive control; triggers include business state consistency testing, business invariant testing, 业务状态一致性测试, and 业务不变量验证.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

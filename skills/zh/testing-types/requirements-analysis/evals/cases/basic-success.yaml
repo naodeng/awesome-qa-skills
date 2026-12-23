@@ -1,27 +1,21 @@
-id: basic-success
-title: 需求分析：从用户故事提炼缺口与风险
-description: |
-  有验收标准时，应输出需求理解、缺口/歧义与测试影响，而不是复述原文。
-
-input:
-  prompt: |
-    请使用 requirements-analysis。
-    用户故事：买家下单可用积分抵扣；积分不足不可提交；支付回调失败需可重试。
-    验收标准只写了「积分抵扣成功」，未写不足与回调失败。
-    请从 QA 角度做需求分析，标出缺口、可测性风险与待澄清问题。
-
-expect:
-  exit_code: 0
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_matches:
-        all:
-          - "(?i)不足"
-          - "(?i)回调"
-          - "(?i)重试"
-          - "(?i)待澄清问题"
+{
+  "id": "basic-success",
+  "title": "需求分析：从用户故事提炼缺口与风险",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 requirements-analysis 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"covered\": \"array of unique canonical strings\", \"gaps\": \"array of unique canonical strings\", \"open_questions\": \"array of unique canonical strings\", \"highest_risk\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"clauses\": {\n    \"R1\": \"Sufficient points redeem\",\n    \"R2\": \"Insufficient points reject\",\n    \"R3\": \"Callback failure retryable\"\n  },\n  \"acceptance_criteria\": [\n    \"R1\"\n  ],\n  \"retry_limit\": null,\n  \"rollback_rule\": null,\n  \"priority_rule\": \"Uncovered rejection and retry paths outrank the covered happy path.\",\n  \"fixture_id\": \"BASIC-requirements-analysis\"\n}"
+    }
+  }
+}

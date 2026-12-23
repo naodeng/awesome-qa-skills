@@ -1,0 +1,18 @@
+{
+  "known_fields": [
+    "observed_runs",
+    "output"
+  ],
+  "missing_fields": [
+    "repeated_outputs",
+    "model_version",
+    "parameters"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "repeated_outputs",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-llm-output-stability-evaluation"
+}

@@ -3,7 +3,7 @@ name: evaluation-dataset-design
 description: Use this skill when you must design an evaluation dataset from a declared target population, task strata, and authorized sources into a sampling frame, quotas, dev/holdout split, and data card; triggers include evaluation dataset design, evaluation sampling frame design, 评估数据集设计, and 数据集采样设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

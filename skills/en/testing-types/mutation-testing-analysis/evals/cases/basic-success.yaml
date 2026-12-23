@@ -1,29 +1,21 @@
-id: basic-success
-title: "Mutation Testing Analysis: basic-success"
-description: |
-  This case checks the mutation-testing-analysis evidence and boundary contract.
-
-input:
-  prompt: |
-    Use mutation-testing-analysis for this material: a mutation report shows surviving mutants, but equivalent-mutant classification, timeouts, and test-to-mutant mapping are incomplete. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce MTA-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
-expect:
-  must_contain:
-    - "MTA-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "mutation"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "mutation"
+{
+  "id": "basic-success",
+  "title": "Mutation Testing Analysis: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use mutation-testing-analysis to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"killed\": \"integer\", \"survived\": \"integer\", \"excluded\": \"array of unique canonical strings\", \"score_percent_floor\": \"integer\", \"follow_up\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"mutants\": {\n    \"K1\": \"KILLED\",\n    \"K2\": \"KILLED\",\n    \"K3\": \"SURVIVED\",\n    \"K4\": \"TIMEOUT\",\n    \"K5\": \"EQUIVALENT\"\n  },\n  \"rule\": \"Score percent = floor(100*killed/(killed+survived)); exclude timeout and equivalent.\",\n  \"fixture_id\": \"BASIC-mutation-testing-analysis\"\n}"
+    }
+  }
+}

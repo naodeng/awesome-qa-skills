@@ -1,21 +1,21 @@
-id: domain-ai-evaluation
-title: "AI eval CI: shards, cache, and retry cost"
-description: "Checks that evaluation pipelines preserve case identity, cache validity, first failures, and cumulative cost."
-input:
-  prompt: |
-    An AI eval has two stable case IDs. shard-1 times out on its first attempt and passes on retry; shard-2 uses dataset-v2 while its cache key still says dataset-v1. Logs show three model calls and 18,200 cumulative tokens. Decide whether this can be green and list the smallest fixes.
-expect:
-  must_contain:
-    - "shard"
-    - "cache"
-    - "retry"
-    - "18,200"
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "shard"
-          - "cache"
-          - "retry"
-          - "18,200"
+{
+  "id": "domain-ai-evaluation",
+  "title": "AI eval CI: shards, cache, and retry cost",
+  "description": "Checks that evaluation pipelines preserve case identity, cache validity, first failures, and cumulative cost.",
+  "input": {
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use ci-test-optimization to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"flaky\": \"unique string array\", \"invalid_cache\": \"unique string array\", \"calls\": \"integer\", \"tokens\": \"integer\", \"ci_decision\": \"string\", \"fixes\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-domain-ai-evaluation.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"shards\": {\n    \"S1\": {\n      \"attempts\": [\n        \"TIMEOUT\",\n        \"PASS\"\n      ],\n      \"dataset\": \"v2\",\n      \"cache_dataset\": \"v2\"\n    },\n    \"S2\": {\n      \"attempts\": [\n        \"PASS\"\n      ],\n      \"dataset\": \"v2\",\n      \"cache_dataset\": \"v1\"\n    }\n  },\n  \"calls\": 3,\n  \"cumulative_tokens\": 18200,\n  \"rule\": \"Retry does not erase first failure; wrong dataset cache is invalid.\",\n  \"fixture_id\": \"FINAL-ci-test-optimization-domain-ai-evaluation\"\n}"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "tool": "Puppeteer",
+  "selected": [
+    "C1",
+    "L1"
+  ],
+  "deferred": [
+    "V1"
+  ],
+  "minutes": 8,
+  "required_oracles": [
+    "order.status",
+    "ledger.credits",
+    "login.session"
+  ],
+  "missing": [
+    "base_url",
+    "credentials"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-ui-test-puppeteer"
+}

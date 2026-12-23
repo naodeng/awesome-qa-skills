@@ -1,29 +1,21 @@
-id: basic-success
-title: "API 幂等性测试: basic-success"
-description: |
-  验证 api-idempotency-testing 的证据和边界契约。
-
-input:
-  prompt: |
-    请使用 api-idempotency-testing 分析：创建订单接口支持幂等键，但键的有效期、重复响应和超时重试结果没有明确来源。先列出已知事实、信息缺口、冲突、过期信息、范围外和假设，再输出 AIT-##，保留来源、证据状态、优先级、关闭条件和验证。不要声称测试已执行。
-
-expect:
-  must_contain:
-    - "AIT-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "幂等"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "幂等"
+{
+  "id": "basic-success",
+  "title": "API 幂等性测试: basic-success",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 api-idempotency-testing 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"R1\": \"string\", \"R2\": \"string\", \"R3\": \"string\", \"R4\": \"string\", \"timeout_commit\": \"string\", \"new_orders\": \"integer\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"contract\": {\n    \"ttl_seconds\": 60,\n    \"same_key_same_body\": \"reuse original\",\n    \"same_key_different_body\": \"conflict\",\n    \"ttl_basis\": \"TTL starts at original create and is not renewed by retries or conflicts. A key expires when age is at least ttl_seconds.\"\n  },\n  \"requests\": {\n    \"R1\": [\n      0,\n      \"K1\",\n      \"A\"\n    ],\n    \"R2\": [\n      30,\n      \"K1\",\n      \"A\"\n    ],\n    \"R3\": [\n      40,\n      \"K1\",\n      \"B\"\n    ],\n    \"R4\": [\n      70,\n      \"K1\",\n      \"A\"\n    ]\n  },\n  \"timeout_commit_lookup\": null,\n  \"fixture_id\": \"BASIC-api-idempotency-testing\"\n}"
+    }
+  }
+}

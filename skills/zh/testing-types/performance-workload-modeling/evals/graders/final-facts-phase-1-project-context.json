@@ -1,0 +1,17 @@
+{
+  "read_percent": 80,
+  "write_percent": 20,
+  "arrival_per_minute": 150,
+  "static_global_limit": 2,
+  "production_throughput": "UNASSESSED",
+  "sources": [
+    "F1",
+    "F2"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-performance-workload-modeling-phase-1-project-context",
+  "preview_limit": 20,
+  "capacity_error": "QUALITY_RUN_CAPACITY_EXCEEDED",
+  "semantic_equivalence": "UNASSESSED",
+  "business_acceptance": "UNASSESSED"
+}

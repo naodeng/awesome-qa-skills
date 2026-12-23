@@ -1,0 +1,13 @@
+{
+  "required_specialists": [
+    "requirements-analysis",
+    "test-strategy",
+    "test-case-writing"
+  ],
+  "availability": "UNKNOWN",
+  "availability_source": "UNKNOWN",
+  "task_status": "MISSING",
+  "invoked": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-requirement-to-test-missing-skill"
+}

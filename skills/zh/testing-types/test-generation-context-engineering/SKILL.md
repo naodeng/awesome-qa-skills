@@ -3,7 +3,7 @@ name: test-generation-context-engineering
 description: Use this skill when the context supplied to AI test generation must be engineered, packaged, and judged for sufficiency before generation starts, covering required requirements, code, risks, data, and constraints with provenance, freshness, truncation, and conflicts; triggers include 测试生成上下文工程, 上下文充分性评审, test generation context engineering, and generation context sufficiency.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

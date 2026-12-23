@@ -3,7 +3,7 @@ name: agent-environment-grounding-evaluation
 description: Use this skill when an agent's claims about files, services, versions, configuration, test results, or runtime state must be judged against environment observations, tool results, freshness, and source authority; triggers include agent environment grounding evaluation, environment claim verification, Agent 环境接地评估, and 环境证据核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

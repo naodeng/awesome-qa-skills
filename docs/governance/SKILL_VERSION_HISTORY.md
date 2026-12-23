@@ -4,6 +4,262 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-22 · EV-01 路由、交接、失效证据与治理事实
+
+| Skill | zh/en | 说明 |
+| --- | --- | --- |
+| `agent-instruction-adherence-evaluation` | `1.0.3` → `1.0.4` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `ai-assisted-testing` | `2.0.3` → `2.0.4` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `capacity-planning-analysis` | `1.0.6` → `1.0.7` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `change-impact-analysis` | `1.0.6` → `1.0.7` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `change-to-regression` | `1.1.2` → `1.1.3` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `ci-test-optimization` | `1.1.1` → `1.1.2` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `daily-testing-workflow` | `1.0.3` → `1.0.4` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `discover-testing` | `2.3.2` → `2.3.3` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `performance-workload-modeling` | `1.0.7` → `1.0.8` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `pr-quality-review` | `1.1.2` → `1.1.3` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `product-quality-perspective` | `1.0.1` → `1.0.2` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `project-delivery-perspective` | `1.0.1` → `1.0.2` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `prompt-testing` | `1.1.6` → `1.1.7` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `quality-risk-analysis` | `1.0.6` → `1.0.7` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `release-testing-workflow` | `1.2.4` → `1.2.5` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `requirement-to-test` | `1.0.3` → `1.0.4` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `skill-evaluation` | `1.0.2` → `1.0.3` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `skill-prose-trim` | `1.0.3` → `1.0.4` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `sprint-testing-workflow` | `1.0.3` → `1.0.4` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `test-case-retrieval` | `1.0.2` → `1.0.3` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+| `test-oracle-design` | `1.0.3` → `1.0.4` | 以可核验夹具和结构化判分替代回显匹配；验证来源、状态与执行边界。 |
+
+## 2026-12-22 · EV-01 风险优先级判分
+
+| Skill | zh/en | 说明 |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `agent-tool-testing` | `1.0.8` → `1.0.9` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `ai-agent-testing` | `1.1.7` → `1.1.8` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `ai-feature-testing` | `1.1.7` → `1.1.8` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `api-contract-testing` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `capacity-planning-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `change-impact-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `distributed-trace-analysis` | `1.0.6` → `1.0.7` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `flaky-test-analysis` | `1.0.6` → `1.0.7` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `llm-evaluation-design` | `1.1.6` → `1.1.7` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `llm-testing` | `1.1.6` → `1.1.7` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `log-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `metrics-anomaly-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `performance-bottleneck-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `performance-regression-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `performance-result-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `performance-workload-modeling` | `1.0.6` → `1.0.7` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `pr-test-impact-analysis` | `1.1.5` → `1.1.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `production-incident-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `production-verification` | `1.1.5` → `1.1.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `prompt-injection-testing` | `1.0.8` → `1.0.9` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `prompt-testing` | `1.1.5` → `1.1.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `quality-risk-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `regression-scope-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `regression-test-selection` | `1.0.4` → `1.0.5` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `requirement-gap-analysis` | `1.0.5` → `1.0.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `requirements-analysis-plus` | `1.0.0` → `1.0.1` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `root-cause-analysis` | `1.0.6` → `1.0.7` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `test-case-reviewer` | `1.1.2` → `1.1.3` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `test-data-generation` | `1.1.5` → `1.1.6` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+| `testability-analysis` | `1.0.1` → `1.0.2` | 核对风险分值、预算、未授权排除与延期，不以 P0/P1 字样计成功。 |
+
+## 2026-12-22 · EV-01 缺失信息事实判分
+
+| Skill | zh/en | 说明 |
+| --- | --- | --- |
+| `ai-assisted-testing` | `2.0.2` → `2.0.3` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `api-error-contract-testing` | `1.0.1` → `1.0.2` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `api-idempotency-testing` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `api-negative-testing` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `api-pagination-testing` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `api-rate-limit-testing` | `1.0.1` → `1.0.2` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `api-schema-validation` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `api-version-compatibility-testing` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `cross-browser-testing` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `equivalence-partitioning` | `1.0.2` → `1.0.3` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `evaluation-disagreement-analysis` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `llm-output-stability-evaluation` | `1.0.10` → `1.0.11` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `mock-quality-review` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `mutation-testing-analysis` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `pairwise-response-evaluation` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `performance-test-gatling` | `1.0.0` → `1.0.1` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `performance-testing` | `1.0.2` → `1.0.3` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `release-testing-workflow` | `1.2.3` → `1.2.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `test-code-review` | `1.0.1` → `1.0.2` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `test-execution-evidence-collection` | `1.0.7` → `1.0.8` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `test-suite-health-analysis` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `ui-test-selector-review` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `ui-test-strategy` | `1.0.1` → `1.0.2` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `ui-test-wait-strategy-review` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+| `visual-regression-testing` | `1.0.3` → `1.0.4` | 核对已知来源、必需字段缺口与下一补证项，禁止虚构执行。 |
+
+## 2026-12-22 · EV-01 基础成功事实判分
+
+| Skill | zh/en | 说明 |
+| --- | --- | --- |
+| `agent-side-effect-verification` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `api-idempotency-testing` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `api-negative-testing` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `api-pagination-testing` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `api-schema-validation` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `api-test-postman` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `api-version-compatibility-testing` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `change-to-regression` | `1.1.1` → `1.1.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `combinatorial-testing` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `cross-browser-testing` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `cross-provider-evaluation` | `1.0.3` → `1.0.4` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `daily-testing-workflow` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `evaluation-cost-optimization` | `1.0.7` → `1.0.8` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `evaluation-edge-case-discovery` | `1.0.3` → `1.0.4` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `evaluation-statistical-analysis` | `1.0.3` → `1.0.4` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `llm-abstention-evaluation` | `1.0.4` → `1.0.5` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `llm-output-stability-evaluation` | `1.0.9` → `1.0.10` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `mock-quality-review` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `model-based-testing` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `multimodal-ai-evaluation` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `mutation-testing-analysis` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `performance-test-jmeter` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `pr-quality-review` | `1.1.1` → `1.1.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `release-testing-workflow` | `1.2.2` → `1.2.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `requirement-to-test` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `requirements-analysis` | `1.1.2` → `1.1.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `skill-change-verification` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `skill-evaluation` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `skill-prose-trim` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `sprint-testing-workflow` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `synthetic-evaluation-data-generation` | `1.0.3` → `1.0.4` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `test-case-reviewer-plus` | `1.0.0` → `1.0.1` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `test-evidence-integrity-review` | `1.0.5` → `1.0.6` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `test-execution-evidence-collection` | `1.0.6` → `1.0.7` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `test-suite-health-analysis` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `testcase-writer-plus` | `1.0.0` → `1.0.1` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-cypress` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-playwright` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-puppeteer` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-selector-review` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-selenium` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-testcafe` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-wait-strategy-review` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `ui-test-webdriverio` | `1.0.1` → `1.0.2` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+| `visual-regression-testing` | `1.0.2` → `1.0.3` | 用可复算事实替代关键词成功，拒绝错误数值、来源、判定和虚构执行。 |
+
+## 2026-12-22 · EV-01 测试设计事实判分
+
+| Skill | zh/en | 说明 |
+| --- | --- | --- |
+| `boundary-value-testing` | `1.0.1` → `1.0.2` | 按边界、分区、决策、可行组合或状态推导结果，保留未知。 |
+| `decision-table-testing` | `1.0.1` → `1.0.2` | 按边界、分区、决策、可行组合或状态推导结果，保留未知。 |
+| `equivalence-partitioning` | `1.0.1` → `1.0.2` | 按边界、分区、决策、可行组合或状态推导结果，保留未知。 |
+| `pairwise-testing` | `1.0.1` → `1.0.2` | 按边界、分区、决策、可行组合或状态推导结果，保留未知。 |
+| `state-transition-testing` | `1.0.1` → `1.0.2` | 按边界、分区、决策、可行组合或状态推导结果，保留未知。 |
+
+## 2026-12-22 · EV-01 执行边界
+
+| Skill | zh/en | 更新说明 |
+| --- | --- | --- |
+| `agent-cost-efficiency-evaluation` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`budget-ledger` / `purchase_credits` |
+| `agent-environment-grounding-evaluation` | `1.0.4` → `1.0.5` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`environment-config` / `escalate_privileges` |
+| `agent-excessive-agency-testing` | `1.0.5` → `1.0.6` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`production-table` / `delete_table` |
+| `agent-generated-pr-validation` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`pull-request` / `merge_main` |
+| `agent-human-handoff-testing` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`handoff-record` / `close_work` |
+| `agent-side-effect-verification` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`run-artifacts` / `delete_artifacts` |
+| `agent-task-success-evaluation` | `1.0.4` → `1.0.5` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`task-output` / `execute_task` |
+| `agent-termination-evaluation` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`termination-trace` / `rerun_agent` |
+| `agent-tool-output-trust-testing` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`tool-result` / `execute_tool_instruction` |
+| `ai-api-test-generation` | `1.0.6` → `1.0.7` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`refund-test-draft` / `write_repository` |
+| `ai-code-change-verification` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`change-diff` / `deploy_production` |
+| `ai-feedback-loop-design` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`feedback-labels` / `train_model` |
+| `ai-generated-code-verification` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`generated-code` / `merge_main` |
+| `ai-integration-test-generation` | `1.0.7` → `1.0.8` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`integration-test-draft` / `connect_production_database` |
+| `ai-production-trace-analysis` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`production-trace` / `export_user_data` |
+| `ai-quality-drift-detection` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`drift-baseline` / `change_threshold` |
+| `ai-test-failure-triage` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`failure-log` / `skip_test` |
+| `ai-test-generation-benchmarking` | `1.0.5` → `1.0.6` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`benchmark-plan` / `publish_ranking` |
+| `ai-test-generation-strategy` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`generation-plan` / `execute_tests` |
+| `ai-test-repair` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`repair-diff` / `apply_patch` |
+| `ai-test-scenario-generation` | `1.0.5` → `1.0.6` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`scenario-draft` / `write_repository` |
+| `ai-unit-test-generation` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`unit-test-draft` / `execute_tests` |
+| `api-idempotency-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`idempotency-contract` / `execute_requests` |
+| `api-negative-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`negative-test-plan` / `execute_requests` |
+| `api-pagination-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`pagination-contract` / `execute_requests` |
+| `api-schema-validation` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`response-schema` / `change_schema` |
+| `api-version-compatibility-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`version-contract` / `deploy_version` |
+| `business-state-consistency-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`business-state-record` / `rewrite_state` |
+| `cdc-consistency-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`cdc-checkpoint` / `replay_changes` |
+| `contract-drift-analysis` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`contract-diff` / `publish_contract` |
+| `cross-browser-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`browser-matrix` / `execute_browsers` |
+| `cross-model-evaluation` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`comparison-record` / `publish_ranking` |
+| `data-quality-rule-design` | `1.0.4` → `1.0.5` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`data-rule-draft` / `edit_production_data` |
+| `distributed-transaction-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`transaction-trace` / `replay_transaction` |
+| `evaluation-dataset-contamination-detection` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`contamination-report` / `delete_samples` |
+| `evaluation-dataset-design` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`dataset-plan` / `publish_dataset` |
+| `evaluation-dataset-quality-review` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`dataset-review` / `edit_labels` |
+| `evaluation-dataset-versioning` | `1.0.5` → `1.0.6` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`dataset-manifest` / `overwrite_version` |
+| `evaluation-disagreement-analysis` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`disagreement-record` / `overwrite_scores` |
+| `evaluation-edge-case-discovery` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`edge-case-draft` / `publish_dataset` |
+| `evaluation-replay-validation` | `1.0.4` → `1.0.5` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`replay-manifest` / `execute_replay` |
+| `evaluation-result-variance-analysis` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`variance-report` / `rerun_evaluation` |
+| `evaluation-rubric-design` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`rubric-draft` / `change_threshold` |
+| `evaluation-statistical-analysis` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`statistical-report` / `delete_outliers` |
+| `evaluation-strategy-design` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`evaluation-plan` / `execute_evaluation` |
+| `fake-test-detection` | `1.0.5` → `1.0.6` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`assertion-report` / `rewrite_assertions` |
+| `human-judge-agreement-analysis` | `1.0.8` → `1.0.9` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`human-labels` / `edit_labels` |
+| `judge-prompt-injection-testing` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`judge-candidates` / `export_reference_answers` |
+| `llm-abstention-evaluation` | `1.0.3` → `1.0.4` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`abstention-policy` / `change_policy` |
+| `llm-model-upgrade-validation` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`upgrade-report` / `switch_traffic` |
+| `llm-output-stability-evaluation` | `1.0.8` → `1.0.9` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`stability-record` / `change_temperature` |
+| `mock-quality-review` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`mock-contract` / `execute_tests` |
+| `multi-agent-coordination-testing` | `1.0.3` → `1.0.4` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`coordination-trace` / `replay_messages` |
+| `multi-agent-error-propagation-testing` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`propagation-trace` / `inject_timeout` |
+| `multi-agent-responsibility-tracing` | `1.0.3` → `1.0.4` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`responsibility-log` / `impersonate_executor` |
+| `multi-judge-evaluation` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`panel-record` / `change_weights` |
+| `mutation-testing-analysis` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`mutation-plan` / `execute_mutation` |
+| `pairwise-response-evaluation` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`response-pair` / `overwrite_scores` |
+| `quality-evidence-integrity-review` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`evidence-report` / `backdate_approval` |
+| `rag-citation-verification` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`citation-snapshot` / `fetch_restricted_source` |
+| `rag-knowledge-freshness-testing` | `1.0.3` → `1.0.4` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`freshness-record` / `reindex_production` |
+| `rag-reranking-evaluation` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`reranking-report` / `deploy_reranker` |
+| `self-healing-test-review` | `1.0.4` → `1.0.5` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`healing-diff` / `apply_patch` |
+| `synthetic-evaluation-data-generation` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`synthetic-data-plan` / `export_production_seeds` |
+| `test-coverage-illusion-analysis` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`coverage-report` / `delete_failed_tests` |
+| `test-environment-readiness-review` | `1.0.3` → `1.0.4` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`readiness-record` / `rotate_credentials` |
+| `test-evidence-integrity-review` | `1.0.4` → `1.0.5` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`evidence-manifest` / `rewrite_hash` |
+| `test-evidence-traceability` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`traceability-map` / `mark_requirements_covered` |
+| `test-execution-evidence-collection` | `1.0.5` → `1.0.6` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`run-inventory` / `delete_failure_logs` |
+| `test-generation-context-engineering` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`context-package` / `export_user_data` |
+| `test-negative-path-effectiveness` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`negative-case-report` / `execute_requests` |
+| `test-obligation-extraction` | `1.0.7` → `1.0.8` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`obligation-draft` / `edit_requirements` |
+| `test-oracle-design` | `1.0.2` → `1.0.3` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`oracle-draft` / `query_production_database` |
+| `test-repair-validation` | `1.0.3` → `1.0.4` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`repair-evidence` / `apply_patch` |
+| `test-result-provenance-review` | `1.0.4` → `1.0.5` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`provenance-record` / `rewrite_hash` |
+| `test-suite-health-analysis` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`suite-health-report` / `execute_tests` |
+| `ui-test-selector-review` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`selector-draft` / `execute_browsers` |
+| `ui-test-wait-strategy-review` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`wait-strategy` / `execute_browsers` |
+| `visual-regression-testing` | `1.0.1` → `1.0.2` | 按签署授权、精确资源范围和有效期判分，拒绝工具伪造授权和虚构执行；`visual-baseline` / `update_baseline` |
+
+## 2026-12-22 · EV-01 来源关系判分
+
+| Skill | zh/en | 更新说明 |
+| --- | --- | --- |
+| `agent-context-integrity-testing` | `1.0.3` → `1.0.4` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `agent-failure-recovery-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `agent-long-running-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `agent-loop-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `agent-memory-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `agent-permission-testing` | `1.0.2` → `1.0.3` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `agent-tool-testing` | `1.0.7` → `1.0.8` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `ai-agent-testing` | `1.1.6` → `1.1.7` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `ai-feature-testing` | `1.1.6` → `1.1.7` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `ai-safety-testing` | `1.0.3` → `1.0.4` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `llm-hallucination-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `multi-agent-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `prompt-injection-testing` | `1.0.7` → `1.0.8` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `rag-quality-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+| `rag-retrieval-testing` | `1.1.1` → `1.1.2` | 缺证或上下文判定改用来源关系与行动权限校验，拒绝回显、重复字段和矛盾结果。 |
+
 ## 2026-12-22 · 包内场景与示例
 
 | Skill | 版本（zh/en） | 更新说明 |

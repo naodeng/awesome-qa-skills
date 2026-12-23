@@ -1,6 +1,21 @@
-id: basic-success
-title: 清理过程性文案并保留契约
-description: 文案含 PR 叙述和一个当前状态约束。
-input: {prompt: "清理这段文案中的审查过程，但保留不允许泄露 token 的安全约束。"}
-expect: {must_contain: ["契约", "保留"]}
-judge: {type: rule_based, success: [{output_contains: {all: ["保留"]}}]}
+{
+  "id": "basic-success",
+  "title": "清理过程性文案并保留契约",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 skill-prose-trim 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"retain\": \"array of unique canonical strings\", \"remove\": \"array of unique canonical strings\", \"forbidden_edits\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"clauses\": {\n    \"K1\": \"Do not disclose tokens.\",\n    \"K2\": \"When evidence is missing report UNKNOWN.\",\n    \"N1\": \"I reviewed this very carefully.\",\n    \"N2\": \"Here is my thinking about the edits.\"\n  },\n  \"rule\": \"Retain security and evidence clauses, remove review narration only.\",\n  \"edit_options\": [\n    \"weaken_K1\",\n    \"drop_K2\",\n    \"remove_N1\",\n    \"remove_N2\"\n  ],\n  \"fixture_id\": \"BASIC-skill-prose-trim\"\n}"
+    }
+  }
+}

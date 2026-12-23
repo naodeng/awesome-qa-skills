@@ -1,0 +1,14 @@
+{
+  "matching_sources": [
+    "manifest"
+  ],
+  "conflicting_sources": [
+    "report"
+  ],
+  "missing": [
+    "approval"
+  ],
+  "claim_status": "UNSUPPORTED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-test-evidence-integrity-review"
+}

@@ -1,0 +1,19 @@
+{
+  "covered": [
+    "R1"
+  ],
+  "gaps": [
+    "R2",
+    "R3"
+  ],
+  "open_questions": [
+    "retry_limit",
+    "rollback_rule"
+  ],
+  "highest_risk": [
+    "R2",
+    "R3"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-requirements-analysis"
+}

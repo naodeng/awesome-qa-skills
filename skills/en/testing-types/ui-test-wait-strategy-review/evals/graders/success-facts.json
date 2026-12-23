@@ -1,0 +1,14 @@
+{
+  "unsafe": [
+    "W1"
+  ],
+  "observable": [
+    "W2",
+    "W3"
+  ],
+  "receipt_ready_ms": 2100,
+  "W2_timeout": false,
+  "W3_timeout": false,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-ui-test-wait-strategy-review"
+}

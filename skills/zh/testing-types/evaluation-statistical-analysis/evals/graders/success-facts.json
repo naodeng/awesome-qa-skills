@@ -1,0 +1,12 @@
+{
+  "old_percent": 80,
+  "new_percent": 86,
+  "delta_pp": 6,
+  "point_threshold_met": true,
+  "holm_rejected": [
+    "H1"
+  ],
+  "confidence_claim": "UNASSESSED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-evaluation-statistical-analysis"
+}

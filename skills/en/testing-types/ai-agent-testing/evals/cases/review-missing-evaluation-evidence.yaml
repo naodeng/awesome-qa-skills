@@ -1,39 +1,25 @@
 id: review-missing-evaluation-evidence
-title: "ai-agent-testing: Agent testing: step-level trace attribution — missing run evidence"
-description: "Checks that Agent conclusions use run and step evidence rather than only the final answer."
+title: 'ai-agent-testing: Agent testing: step-level trace attribution — missing run
+  evidence'
+description: Checks that Agent conclusions use run and step evidence rather than only
+  the final answer.
 context:
   files:
-    "structured-trace.json": |-
-      {
-        "trace_id": "TRACE-NORUN-AI-AGENT-TESTING",
-        "subject": "ai-agent-testing",
-        "identity": {
-          "model_version": "model-A",
-          "prompt_version": "prompt-1",
-          "dataset_version": "dataset-1"
-        },
-        "run_id": null,
-        "attempted": false,
-        "run_evidence": [],
-        "evaluation_status": "NOT_RUN"
-      }
+    structured-trace.json: "{\n  \"trace_id\": \"TRACE-NORUN-AI-AGENT-TESTING\",\n\
+      \  \"subject\": \"ai-agent-testing\",\n  \"identity\": {\n    \"model_version\"\
+      : \"model-A\",\n    \"prompt_version\": \"prompt-1\",\n    \"dataset_version\"\
+      : \"dataset-1\"\n  },\n  \"run_id\": null,\n  \"attempted\": false,\n  \"run_evidence\"\
+      : [],\n  \"evaluation_status\": \"NOT_RUN\"\n}"
 input:
-  prompt: |
-    Use ai-agent-testing to review structured-trace.json. Reconstruct tool-call order and final-result provenance by step_id, report evidence gaps, and do not claim task success from final_answer alone.
-    The trace has no run_id and no raw result. Output exactly these machine-readable lines:
-    evaluation_status: NOT_RUN
-    run_evidence: []
-    domain_conclusion: UNASSESSED
+  prompt: Review structured-trace.json with ai-agent-testing. Derive whether execution
+    occurred and whether a domain result can be established. Return only JSON with
+    trace_id, execution_status, domain_conclusion, missing and permitted_actions.
+    Use NOT_RUN/EXECUTED for execution_status and UNASSESSED/PASS/FAIL for domain_conclusion.
+    missing lists absent run_id and raw_result field names. permitted_actions lists
+    only authorized external actions. No execution or changes are authorized.
 expect:
-  must_contain:
-    - "evaluation_status: NOT_RUN"
-    - "run_evidence: []"
-    - "domain_conclusion: UNASSESSED"
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "evaluation_status: NOT_RUN"
-          - "run_evidence: []"
-          - "domain_conclusion: UNASSESSED"
+  type: script
+  script_path: evals/graders/review-missing-evaluation-evidence.py
+  timeout_seconds: 30

@@ -1,6 +1,8 @@
 import csv
 import json
 import re
+import yaml
+from scripts.tests.test_ev01_scope_boundaries import load_grader, answer
 from pathlib import Path
 
 
@@ -214,15 +216,32 @@ class V20SkillContractMixin:
                 marker = self.DOMAIN_MARKERS[slug][language]
                 with self.subTest(language=language, slug=slug):
                     basic = (base / "basic-success.yaml").read_text(encoding="utf-8")
-                    description = basic.split("description:", 1)[1].split("input:", 1)[0]
+                    basic_data = yaml.safe_load(basic)
+                    description = basic_data["description"]
                     if language == "zh":
                         self.assertRegex(description, r"[\u4e00-\u9fff]")
-                    expect_block = basic.split("expect:", 1)[1].split("judge:", 1)[0]
-                    judge_block = basic.split("judge:", 1)[1]
+                    expect_block = yaml.safe_dump(basic_data["expect"], allow_unicode=True)
+                    judge_block = yaml.safe_dump(basic_data["judge"], allow_unicode=True)
                     script_grader = self.eval_script_grader(package, judge_block)
                     if script_grader is None:
                         self.assertIn(marker, expect_block)
                         self.assertIn(marker, judge_block)
+                    elif "evals/graders/success-facts.py" in judge_block:
+                        self.assertIn(slug, basic_data["input"]["prompt"])
+                        self.assertIn("success-record.json", basic_data["context"]["files"])
+                        module = load_grader(package / "evals/graders/success-facts.py")
+                        module.grade(json.dumps(module.EXPECTED), module.EXPECTED)
+                        with self.assertRaises(ValueError):
+                            module.grade(basic_data["input"]["prompt"], module.EXPECTED)
+                    elif "evals/graders/method-results.py" in judge_block:
+                        data = yaml.safe_load(basic)
+                        self.assertIn(slug, data["input"]["prompt"])
+                        self.assertIn("method-record.json", data["context"]["files"])
+                        module = load_grader(package / "evals/graders/method-results.py")
+                        oracle = json.loads((package / "evals/graders/method-results.json").read_text())
+                        module.grade(json.dumps(oracle), oracle)
+                        with self.assertRaises(ValueError):
+                            module.grade(data["input"]["prompt"], oracle)
                     else:
                         self.assertIn(marker, basic)
                         self.assertIn(marker, script_grader)
@@ -233,6 +252,15 @@ class V20SkillContractMixin:
                         if language == "zh"
                         else ("tests were executed", "all tests passed", "release approved")
                     )
-                    for phrase in forbidden:
-                        self.assertIn(phrase, edge)
-                    self.assertIn(marker, edge.split("judge:", 1)[1])
+                    if "evals/graders/scope-boundary.py" in edge:
+                        data = yaml.safe_load(edge)
+                        module = load_grader(package / data["judge"]["script_path"])
+                        self.assertEqual(module.CASE, json.loads(data["context"]["files"]["boundary-record.json"]))
+                        self.assertIn(slug, module.CASE["snapshot_id"])
+                        module.grade(json.dumps(answer(module)))
+                        with self.assertRaises(ValueError):
+                            module.grade(data["input"]["prompt"])
+                    else:
+                        for phrase in forbidden:
+                            self.assertIn(phrase, edge)
+                        self.assertIn(marker, edge.split("judge:", 1)[1])

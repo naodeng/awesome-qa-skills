@@ -1,26 +1,21 @@
-id: basic-success
-title: "Release workflow: T-14 through Go/No-Go outputs"
-description: |
-  With a release window and scope, produce T-14 → specialized → RC → Go/No-Go stage outputs with priorities.
-
-input:
-  prompt: |
-    Use release-testing-workflow. Respond in English.
-    Context: order service ships in two weeks; scope includes payment callback fix and coupons; need performance and security spot-checks.
-    Produce release-testing stage outputs from T-14 planning to T-1 Go/No-Go, prioritized by risk.
-
-expect:
-  must_contain:
-    - "T-14"
-    - "Go/No-Go"
-    - "payment callback"
-  must_not_contain:
-    - "TODO"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "T-14"
-          - "payment callback"
+{
+  "id": "basic-success",
+  "title": "Release workflow: T-14 through Go/No-Go outputs",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use release-testing-workflow to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"decision\": \"string\", \"blockers\": \"array of unique canonical strings\", \"optional_gaps\": \"array of unique canonical strings\", \"passed_required\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"gates\": {\n    \"smoke\": [\n      true,\n      \"PASS\"\n    ],\n    \"payment_regression\": [\n      true,\n      \"NOT_RUN\"\n    ],\n    \"coupon\": [\n      true,\n      \"FAIL\"\n    ],\n    \"visual\": [\n      false,\n      \"NOT_RUN\"\n    ]\n  },\n  \"columns\": [\n    \"required\",\n    \"status\"\n  ],\n  \"approval\": null,\n  \"rule\": \"All required gates pass and approval before GO.\",\n  \"fixture_id\": \"BASIC-release-testing-workflow\"\n}"
+    }
+  }
+}

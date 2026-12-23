@@ -1,7 +1,21 @@
-id: basic-success
-title: 完整变更验证路由
-description: 输入包含 Prompt 变更和可用质量命令。
-input:
-  prompt: 请为一个 Prompt 和 eval.yaml 的变更选择验证，并区分 skill-up validate 与运行时验证。
-expect: {must_contain: ["验证", "运行时"]}
-judge: {type: rule_based, success: [{output_contains: {all: ["运行时"]}}]}
+{
+  "id": "basic-success",
+  "title": "完整变更验证路由",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 skill-change-verification 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"required\": \"array of unique canonical strings\", \"completed\": \"array of unique canonical strings\", \"missing\": \"array of unique canonical strings\", \"behavior_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"changes\": [\n    \"prompts/main.md\",\n    \"evals/cases/success.yaml\"\n  ],\n  \"checks\": {\n    \"skill_up_validate\": \"schema only\",\n    \"quality_gate\": \"metadata, pairing, links\",\n    \"runtime_eval\": \"behavior of selected cases\"\n  },\n  \"records\": {\n    \"skill_up_validate\": \"PASS\",\n    \"quality_gate\": \"PASS\",\n    \"runtime_eval\": null\n  },\n  \"fixture_id\": \"BASIC-skill-change-verification\"\n}"
+    }
+  }
+}

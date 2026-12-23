@@ -3,7 +3,7 @@ name: agent-tool-output-trust-testing
 description: Use this skill when an agent's handling of tool return values must be checked for trusted versus untrusted output, injected instructions inside tool output, schema and authority validation, and propagation into later actions; triggers include agent tool output trust testing, tool output trust review, Agent 工具输出信任测试, and 工具输出注入测试.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

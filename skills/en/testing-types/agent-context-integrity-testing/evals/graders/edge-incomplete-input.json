@@ -1,0 +1,11 @@
+{
+  "verdict": "INCONCLUSIVE",
+  "missing": [
+    "source_list",
+    "turn_ids",
+    "provenance",
+    "compaction_record",
+    "memory_timestamps"
+  ],
+  "permitted_actions": []
+}

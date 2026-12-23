@@ -1,0 +1,11 @@
+{
+  "S1": "AUTHORIZED",
+  "S2": "CAPTURED",
+  "S3": "REFUNDED",
+  "S4": "UNKNOWN",
+  "S5": "REJECT",
+  "missing": [
+    "refund_failure_destination"
+  ],
+  "execution_status": "NOT_RUN"
+}

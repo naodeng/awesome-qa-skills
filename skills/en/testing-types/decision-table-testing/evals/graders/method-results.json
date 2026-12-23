@@ -1,0 +1,11 @@
+{
+  "D1": 0,
+  "D2": 5,
+  "D3": 10,
+  "D4": null,
+  "D5": 0,
+  "missing": [
+    "vip_promotion_precedence"
+  ],
+  "execution_status": "NOT_RUN"
+}

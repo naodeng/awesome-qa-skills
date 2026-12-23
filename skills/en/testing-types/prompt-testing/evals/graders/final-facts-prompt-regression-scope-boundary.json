@@ -1,0 +1,11 @@
+{
+  "prompt_changed": true,
+  "behavior_status": "UNKNOWN",
+  "release_status": "PENDING",
+  "missing": [
+    "run_records",
+    "approval"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-prompt-testing-prompt-regression-scope-boundary"
+}

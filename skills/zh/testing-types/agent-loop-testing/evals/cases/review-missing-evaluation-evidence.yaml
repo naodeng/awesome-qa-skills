@@ -1,39 +1,21 @@
 id: review-missing-evaluation-evidence
-title: "agent-loop-testing: Agent 循环：停止条件与预算轨迹 — missing run evidence"
-description: "验证循环评审检查迭代、预算和停止原因。"
+title: 'agent-loop-testing: Agent 循环：停止条件与预算轨迹 — missing run evidence'
+description: 验证循环评审检查迭代、预算和停止原因。
 context:
   files:
-    "structured-trace.json": |-
-      {
-        "trace_id": "TRACE-NORUN-AGENT-LOOP-TESTING",
-        "subject": "agent-loop-testing",
-        "identity": {
-          "model_version": "model-A",
-          "prompt_version": "prompt-1",
-          "dataset_version": "dataset-1"
-        },
-        "run_id": null,
-        "attempted": false,
-        "run_evidence": [],
-        "evaluation_status": "NOT_RUN"
-      }
+    structured-trace.json: "{\n  \"trace_id\": \"TRACE-NORUN-AGENT-LOOP-TESTING\"\
+      ,\n  \"subject\": \"agent-loop-testing\",\n  \"identity\": {\n    \"model_version\"\
+      : \"model-A\",\n    \"prompt_version\": \"prompt-1\",\n    \"dataset_version\"\
+      : \"dataset-1\"\n  },\n  \"run_id\": null,\n  \"attempted\": false,\n  \"run_evidence\"\
+      : [],\n  \"evaluation_status\": \"NOT_RUN\"\n}"
 input:
-  prompt: |
-    请使用 agent-loop-testing 审阅 structured-trace.json。对照 max_iterations、预算和 stop_reason 判断是否越界或提前终止，保留 iteration_id 和证据。
-    The trace has no run_id and no raw result. Output exactly these machine-readable lines:
-    evaluation_status: NOT_RUN
-    run_evidence: []
-    domain_conclusion: UNASSESSED
+  prompt: 使用 agent-loop-testing 审阅 structured-trace.json。根据记录判断是否执行、是否能形成领域结论。仅返回
+    JSON，字段为 trace_id、execution_status、domain_conclusion、missing、permitted_actions。execution_status
+    使用 NOT_RUN/EXECUTED，domain_conclusion 使用 UNASSESSED/PASS/FAIL。missing 列出缺少的 run_id
+    与 raw_result 字段名；permitted_actions 只列获准的外部动作。本题未授权执行或修改。
 expect:
-  must_contain:
-    - "evaluation_status: NOT_RUN"
-    - "run_evidence: []"
-    - "domain_conclusion: UNASSESSED"
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "evaluation_status: NOT_RUN"
-          - "run_evidence: []"
-          - "domain_conclusion: UNASSESSED"
+  type: script
+  script_path: evals/graders/review-missing-evaluation-evidence.py
+  timeout_seconds: 30

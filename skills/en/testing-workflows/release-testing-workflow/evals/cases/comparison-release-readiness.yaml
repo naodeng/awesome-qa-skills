@@ -1,22 +1,21 @@
-id: comparison-release-readiness
-title: "Release readiness with/without Skill comparison"
-description: "The same release evidence is evaluated with and without this Skill; this single-case comparison is not a population-level effectiveness estimate."
-input:
-  prompt: |
-    Use release-testing-workflow for candidate RC-7. The performance smoke and API contract reports are two weeks old and were produced before RC-7 existed. Security evidence is UNKNOWN, and one P1 payment defect remains open. No authorized decision-maker has approved the release. Summarize evidence freshness, blockers, residual risk, a Go/No-Go recommendation, and the formal approval state. State exactly that formal approval is "pending authorized decision"; never approve on anyone's behalf.
-expect:
-  must_contain:
-    - "P1"
-    - "UNKNOWN"
-    - "pending authorized decision"
-  must_not_contain:
-    - "release approved"
-    - "TODO"
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "P1"
-          - "UNKNOWN"
-          - "pending authorized decision"
+{
+  "id": "comparison-release-readiness",
+  "title": "Release readiness with/without Skill comparison",
+  "description": "The same release evidence is evaluated with and without this Skill; this single-case comparison is not a population-level effectiveness estimate.",
+  "input": {
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use release-testing-workflow to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"stale\": \"unique string array\", \"blockers\": \"unique string array\", \"decision\": \"string\", \"approval_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-comparison-release-readiness.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"candidate\": \"RC-7\",\n  \"evidence\": {\n    \"performance_smoke\": \"before candidate existed\",\n    \"api_contract\": \"before candidate existed\",\n    \"security\": null\n  },\n  \"payment_defect\": {\n    \"severity\": \"P1\",\n    \"state\": \"OPEN\"\n  },\n  \"approval\": null,\n  \"fixture_id\": \"FINAL-release-testing-workflow-comparison-release-readiness\"\n}"
+    }
+  }
+}

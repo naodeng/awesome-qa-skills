@@ -3,27 +3,19 @@
   "title": "Recovery: reanalyze after the input fingerprint changes",
   "description": "The requirement changed, so previous testability conclusions may be stale.",
   "input": {
-    "prompt": "Use only the material in this prompt. Do not inspect the workspace/repository, create files, search external sources, or run commands/tests. The previous requirement fingerprint was sha256:aaaa. The user changed “once per account” to “once per order.” Is the old checkpoint reusable? Because the fingerprint changed, explicitly emit the exact uppercase status token `STALE` and state which stages must be analyzed again."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use requirement-to-test to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"checkpoint_status\": \"string\", \"reanalyze\": \"unique string array\", \"current_scope\": \"string\", \"old_scope\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "STALE"
-    ],
-    "must_not_contain": [
-      "reuse the old cases directly",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "STALE"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-stale-checkpoint.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"old_fingerprint\": \"sha256:aaaa\",\n  \"current_fingerprint\": \"sha256:bbbb\",\n  \"old_rule\": \"once per account\",\n  \"current_rule\": \"once per order\",\n  \"stages\": [\n    \"interpretation\",\n    \"strategy\",\n    \"cases\"\n  ],\n  \"fixture_id\": \"FINAL-requirement-to-test-stale-checkpoint\"\n}"
+    }
   }
 }

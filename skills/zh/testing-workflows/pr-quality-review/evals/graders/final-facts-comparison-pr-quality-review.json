@@ -1,0 +1,15 @@
+{
+  "P0": [
+    "duplicate_refund"
+  ],
+  "test_gaps": [
+    "refund_count",
+    "refund_state",
+    "concurrent_retry"
+  ],
+  "source": "E-17",
+  "required_case": "same_key_retry",
+  "merge_status": "HOLD",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-pr-quality-review-comparison-pr-quality-review"
+}

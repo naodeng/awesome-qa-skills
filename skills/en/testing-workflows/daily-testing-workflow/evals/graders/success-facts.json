@@ -1,0 +1,17 @@
+{
+  "morning": [
+    "D1"
+  ],
+  "afternoon": [
+    "D2"
+  ],
+  "deferred": [
+    "D3"
+  ],
+  "handoff": [
+    "D1_result"
+  ],
+  "release_status": "UNASSESSED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-daily-testing-workflow"
+}

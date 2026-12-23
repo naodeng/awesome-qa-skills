@@ -1,34 +1,21 @@
 {
   "id": "basic-success",
   "title": "正常路径：从可测需求生成可追踪测试",
-  "description": "输入有验收标准；输出策略、用例和追踪关系。",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
   "input": {
-    "prompt": "仅使用本提示中的材料。不要检查工作区/仓库、创建文件、搜索外部来源或运行命令/测试。请使用 requirement-to-test。需求：优惠券仅对有效订单生效，每个账户最多使用一次；过期优惠券应被拒绝。请指出可测试之处和歧义，优先分析财务与数据完整性风险，并提供代表性边界/负向用例及需求追踪。可用 Skill：requirement-quality-review、testability-analysis、test-strategy、test-case-writing、test-gap-analysis。章节标题可以不同，但须覆盖所要求的内容。本任务没有执行测试；执行状态标为 `NOT_RUN`，结果证据标为 `UNKNOWN`。"
+    "prompt": "使用 requirement-to-test 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"apply\": \"array of unique canonical strings\", \"reject\": \"array of unique canonical strings\", \"R1_counterexample\": \"string\", \"R2_counterexample\": \"string\", \"R3_counterexample\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。 请用中文回答，不要搜索本地文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "财务",
-      "TC-01",
-      "R1",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "财务",
-            "TC-01",
-            "R1",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"rules\": {\n    \"R1\": \"Coupon only for valid orders\",\n    \"R2\": \"Only once per account\",\n    \"R3\": \"Expired coupon rejected\"\n  },\n  \"samples\": {\n    \"T1\": [\n      true,\n      false,\n      false\n    ],\n    \"T2\": [\n      false,\n      false,\n      false\n    ],\n    \"T3\": [\n      true,\n      true,\n      false\n    ],\n    \"T4\": [\n      true,\n      false,\n      true\n    ]\n  },\n  \"columns\": [\n    \"valid_order\",\n    \"used_before\",\n    \"expired\"\n  ],\n  \"fixture_id\": \"BASIC-requirement-to-test\"\n}"
+    }
   }
 }

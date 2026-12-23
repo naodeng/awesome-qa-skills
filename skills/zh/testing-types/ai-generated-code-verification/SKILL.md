@@ -3,7 +3,7 @@ name: ai-generated-code-verification
 description: Use this skill when AI-generated code must be verified for generation provenance, licensing, security, tests, correctness, scope, and human review before adoption, merge, or release; triggers include AI 生成代码验证, AI 代码可信性核验, AI-generated code verification, and generated code provenance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

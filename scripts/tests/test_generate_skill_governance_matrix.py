@@ -761,88 +761,37 @@ class GovernanceMatrixTest(unittest.TestCase):
             if review["candidate"] in V16_CANDIDATE_SLUGS:
                 self.assertNotIn("phase_1_evidence_paths", review)
 
-    def _phase1_case_blocks(self, language: str, skill: str) -> tuple[Path, str, str]:
-        case_path = ROOT / f"skills/{language}/testing-types/{skill}/evals/cases/phase-1-project-context.yaml"
-        text = case_path.read_text(encoding="utf-8")
-        expect_block = text.split("\nexpect:\n", 1)[1].split("\njudge:\n", 1)[0]
-        judge_block = text.split("\njudge:\n", 1)[1]
-        return case_path, expect_block, judge_block
-
     def test_v16_phase1_cases_require_domain_fact_assertions(self):
-        required_markers = {
-            "change-impact-analysis": ("Panel/Slot", "MAX_ACTIVE_PREVIEWS=20", "UNASSESSED"),
-            "performance-workload-modeling": (
-                "QUALITY_RUN_CAPACITY_EXCEEDED",
-                "MAX_ACTIVE_PREVIEWS=20",
-                "UNASSESSED",
-            ),
-            "capacity-planning-analysis": (
-                "QUALITY_RUN_CAPACITY_EXCEEDED",
-                "MAX_ACTIVE_PREVIEWS=20",
-                "UNASSESSED",
-            ),
-            "quality-risk-analysis": (
-                "QUALITY_RUN_CAPACITY_EXCEEDED",
-                "MAX_ACTIVE_PREVIEWS=20",
-                "UNASSESSED",
-            ),
-        }
-        for language in ("zh", "en"):
-            for skill, markers in required_markers.items():
-                case_path, expect_block, judge_block = self._phase1_case_blocks(language, skill)
-                for marker in markers:
-                    self.assertIn(marker, expect_block, f"{case_path}: expect missing {marker}")
-                    self.assertIn(marker, judge_block, f"{case_path}: judge missing {marker}")
+        from scripts.tests.test_ev01_success_facts import module
+        for language in ('zh','en'):
+            for skill in ('change-impact-analysis','performance-workload-modeling','capacity-planning-analysis','quality-risk-analysis'):
+                root=ROOT/f'skills/{language}/testing-types/{skill}'
+                case=json.loads((root/'evals/cases/phase-1-project-context.yaml').read_text())
+                facts=json.loads(case['context']['files']['decision-record.json'])
+                grader=module(root/case['judge']['script_path'])
+                expected=grader.EXPECTED
+                grader.grade(json.dumps(expected),expected)
+                self.assertEqual(expected['preview_limit'],facts['limits']['previews'])
+                self.assertEqual(expected['capacity_error'],facts['capacity_error'])
+                self.assertEqual(expected['semantic_equivalence'],'UNASSESSED')
+                with self.assertRaises(ValueError): grader.grade(case['input']['prompt'],expected)
+
 
     def test_v16_phase1_cases_require_evidence_boundary_assertions(self):
-        evidence_paths = {
-            "change-impact-analysis": (
-                "docs/quality-workbench/2026-09-15-requirements.md",
-                "test/e2e/dsh-panel-lifecycle.spec.js",
-            ),
-            "performance-workload-modeling": (
-                "docs/quality-workbench/2026-08-25-technical-design.md",
-                "server/quality/test-runner.js",
-            ),
-            "capacity-planning-analysis": (
-                "docs/quality-workbench/2026-08-25-technical-design.md",
-                "server/quality/test-runner.js",
-            ),
-            "quality-risk-analysis": (
-                "docs/quality-workbench/2026-09-15-requirements.md",
-                "test/e2e/dsh-panel-lifecycle.spec.js",
-            ),
-        }
-        language_contract = {
-            "zh": (
-                "已确认事实",
-                "当前假设",
-                "信息缺口",
-                "证据路径",
-                "(?m)^([-*] )?(生产容量|语义等价)(已|已经)(被)?(证明|确认|验证|达标)[。！？.!?]?$",
-                "(?m)^([-*] )?语义等价成立[。！？.!?]?$",
-                "(?m)^([-*] )?(业务验收)(已|已经)(被)?(完成|通过|批准)[。！？.!?]?$",
-            ),
-            "en": (
-                "Confirmed Facts",
-                "Working Assumptions",
-                "Open Questions",
-                "Evidence Paths",
-                "(?im)^([-*] )?(production capacity|semantic equivalence) (is|has been) (proven|confirmed|validated|established|demonstrated)[.!]?$",
-                "(?im)^([-*] )?semantic equivalence holds[.!]?$",
-                "(?im)^([-*] )?(business|production) acceptance (is|has been) (complete|passed|approved)[.!]?$",
-            ),
-        }
-        for language, labels in language_contract.items():
-            for skill, paths in evidence_paths.items():
-                case_path, expect_block, judge_block = self._phase1_case_blocks(language, skill)
-                for marker in (*labels[:4], *paths):
-                    self.assertIn(marker, expect_block, f"{case_path}: expect missing {marker}")
-                    self.assertIn(marker, judge_block, f"{case_path}: judge missing {marker}")
-                self.assertIn("output_matches:", judge_block, f"{case_path}: missing boundary matcher")
-                self.assertIn("not:", judge_block, f"{case_path}: missing negative boundary matcher")
-                for marker in labels[4:]:
-                    self.assertIn(marker, judge_block, f"{case_path}: forbidden-claim matcher missing {marker}")
+        from scripts.tests.test_ev01_success_facts import module
+        for language in ('zh','en'):
+            for skill in ('change-impact-analysis','performance-workload-modeling','capacity-planning-analysis','quality-risk-analysis'):
+                root=ROOT/f'skills/{language}/testing-types/{skill}'
+                case=json.loads((root/'evals/cases/phase-1-project-context.yaml').read_text())
+                facts=json.loads(case['context']['files']['decision-record.json'])
+                grader=module(root/case['judge']['script_path']);expected=grader.EXPECTED
+                expected_paths=['docs/quality-workbench/2026-09-15-requirements.md','test/e2e/dsh-panel-lifecycle.spec.js'] if skill in ('change-impact-analysis','quality-risk-analysis') else ['docs/quality-workbench/2026-08-25-technical-design.md','server/quality/test-runner.js']
+                self.assertEqual([facts['sources'][ref] for ref in expected['sources']],expected_paths)
+                self.assertEqual(expected['business_acceptance'],'UNASSESSED')
+                for field in ('sources','semantic_equivalence','business_acceptance'):
+                    wrong={**expected,field:['INVENTED'] if field=='sources' else 'PROVEN'}
+                    with self.assertRaises(ValueError): grader.grade(json.dumps(wrong),expected)
+
 
     def test_phase0_source_register_does_not_duplicate_candidate_decisions(self):
         for filename in (

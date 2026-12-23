@@ -2,6 +2,8 @@
 
 from pathlib import Path
 import unittest
+import json
+from scripts.tests.test_ev01_scope_boundaries import load_grader, answer
 
 import yaml
 
@@ -49,6 +51,13 @@ class JudgeCaseContractTests(unittest.TestCase):
                 for case, verdict in cases.items():
                     with self.subTest(skill=skill, language=language, case=case):
                         data = yaml.safe_load((package / "evals" / "cases" / f"{case}.yaml").read_text())
+                        if data["judge"].get("script_path") == "evals/graders/scope-boundary.py":
+                            module = load_grader(package / data["judge"]["script_path"])
+                            self.assertEqual(module.CASE, json.loads(data["context"]["files"]["boundary-record.json"]))
+                            module.grade(json.dumps(answer(module)))
+                            with self.assertRaises(ValueError):
+                                module.grade(data["input"]["prompt"])
+                            continue
                         expected = data["expect"]["must_contain"]
                         rules = data["judge"]["success"][0]["output_contains"]["all"]
                         self.assertEqual(expected, rules)

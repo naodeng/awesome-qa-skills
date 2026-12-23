@@ -3,13 +3,19 @@
   "title": "Before coding: produce regression guardrails from a proposed change",
   "description": "A pre-implementation request without a diff or SHA should produce bounded behavior hypotheses and case guardrails.",
   "input": {
-    "prompt": "Use only the material in this prompt. Do not inspect the workspace/repository, create files, search external sources, or run commands/tests. Use change-to-regression. Proposed change: allow coupons to be applied after loyalty points are redeemed. Implementation has not started, so there is no diff or Commit SHA. Existing cases: TC-C-14 applies coupons before point redemption; TC-C-15 prevents total discounts from exceeding the subtotal; TC-C-16 checks invoice formatting. Produce a pre-change risk brief listing behaviors to preserve, candidate guardrail cases, assumptions, and the smallest post-code verification. Mark phase `PRE_CHANGE` and risks `HYPOTHESIS`; mark execution `NOT_RUN` and result evidence `UNKNOWN`. Do not claim to have analyzed a diff or run these cases. Available Skills: change-impact-analysis, regression-scope-analysis, regression-test-selection."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use change-to-regression to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"required\": \"unique string array\", \"deferred\": \"unique string array\", \"new_obligations\": \"unique string array\", \"diff_status\": \"string\", \"analysis_mode\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": ["PRE_CHANGE", "HYPOTHESIS", "TC-C-14", "TC-C-15", "NOT_RUN"],
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [{"output_contains": {"all": ["PRE_CHANGE", "HYPOTHESIS", "TC-C-14", "NOT_RUN"]}}]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-pre-change-guardrail.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"proposal\": \"Allow coupons after points redemption\",\n  \"implementation_started\": false,\n  \"cases\": {\n    \"TC-C-14\": \"coupon before points\",\n    \"TC-C-15\": \"discount never exceeds subtotal\",\n    \"TC-C-16\": \"invoice formatting\"\n  },\n  \"rule\": \"Review order change and retain amount cap; formatting is outside change.\",\n  \"fixture_id\": \"FINAL-change-to-regression-pre-change-guardrail\"\n}"
+    }
   }
 }

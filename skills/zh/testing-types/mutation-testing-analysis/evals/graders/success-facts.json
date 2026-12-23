@@ -1,0 +1,14 @@
+{
+  "killed": 2,
+  "survived": 1,
+  "excluded": [
+    "K4",
+    "K5"
+  ],
+  "score_percent_floor": 66,
+  "follow_up": [
+    "K3"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-mutation-testing-analysis"
+}

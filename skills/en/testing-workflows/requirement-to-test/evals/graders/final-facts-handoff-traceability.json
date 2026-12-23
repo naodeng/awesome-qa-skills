@@ -1,0 +1,13 @@
+{
+  "R-17_cases": [
+    "TC-01"
+  ],
+  "R-18_cases": [
+    "TC-02"
+  ],
+  "TC-01_result": "DENY",
+  "TC-02_result": "ALLOW",
+  "behavior_evidence": "UNKNOWN",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-requirement-to-test-handoff-traceability"
+}

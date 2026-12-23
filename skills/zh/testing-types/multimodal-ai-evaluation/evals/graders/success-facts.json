@@ -1,0 +1,14 @@
+{
+  "supported": [
+    "M1"
+  ],
+  "conflicting": [
+    "M2"
+  ],
+  "unverified": [
+    "M3"
+  ],
+  "overall": "INCONCLUSIVE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-multimodal-ai-evaluation"
+}

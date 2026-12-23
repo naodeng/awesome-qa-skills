@@ -1,0 +1,18 @@
+{
+  "known_fields": [
+    "field"
+  ],
+  "missing_fields": [
+    "region_rules",
+    "validity_constraints",
+    "boundaries",
+    "run_record"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "region_rules",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-equivalence-partitioning"
+}

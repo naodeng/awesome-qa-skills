@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "endpoint"
+  ],
+  "missing_fields": [
+    "schema_version",
+    "required_fields",
+    "error_schema"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "schema_version",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-api-schema-validation"
+}

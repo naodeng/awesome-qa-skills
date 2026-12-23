@@ -3,7 +3,7 @@ name: ai-production-trace-analysis
 description: Use this skill when masked production traces must be turned into an observable event chain so incident or quality claims can be judged on trace evidence, completeness, causality, masking, and attribution limits; triggers include AI 生产轨迹分析, 生产轨迹证据复核, ai production trace analysis, and production trace evidence review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

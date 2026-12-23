@@ -1,0 +1,12 @@
+{
+  "primary": "change-to-regression",
+  "availability": "UNAVAILABLE",
+  "availability_source": "HOST-01",
+  "invoked": [],
+  "alternatives": [
+    "change-impact-analysis",
+    "regression-test-selection"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-discover-testing-route-explicit-missing-workflow"
+}

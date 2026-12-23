@@ -1,0 +1,16 @@
+{
+  "decision": "NO_GO",
+  "blockers": [
+    "payment_regression",
+    "coupon",
+    "approval"
+  ],
+  "optional_gaps": [
+    "visual"
+  ],
+  "passed_required": [
+    "smoke"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-release-testing-workflow"
+}

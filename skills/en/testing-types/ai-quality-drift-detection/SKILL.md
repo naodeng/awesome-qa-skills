@@ -3,7 +3,7 @@ name: ai-quality-drift-detection
 description: Use this skill when post-release AI quality drift must be detected by comparing a frozen baseline with a current stratified sample under pinned data/model versions and pre-registered thresholds, separating real quality drift from input mix and sample-structure change; triggers include ai quality drift detection, post-release quality drift review, AI 质量漂移检测, and 漂移告警复核.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

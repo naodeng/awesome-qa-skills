@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "endpoint"
+  ],
+  "missing_fields": [
+    "key_lifetime",
+    "duplicate_response",
+    "timeout_commit_lookup"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "key_lifetime",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-api-idempotency-testing"
+}

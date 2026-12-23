@@ -1,26 +1,21 @@
-id: basic-success
-title: "Testcase writer plus: priority groups and traceability"
-description: |
-  Plus differentiator vs test-case-writing: multi-source traceability/grouping and stricter structure.
-
-input:
-  prompt: |
-    Use testcase-writer-plus.
-    Sources: REQ-01 (points redemption), analysis (insufficient points must reject), API note (callback retryable).
-    Write priority-grouped cases with preconditions, steps, expected results, and data; include traceability or grouping notes (case ↔ requirement/risk).
-
-expect:
-  must_contain:
-    - "priority"
-    - "trace"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "precondition"
-          - "expected"
+{
+  "id": "basic-success",
+  "title": "Testcase writer plus: priority groups and traceability",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use testcase-writer-plus to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"missing_scenarios\": \"array of unique canonical strings\", \"vague_oracles\": \"array of unique canonical strings\", \"priority_requirements\": \"array of unique canonical strings\", \"required_observables\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"negative_balance\": \"integer\", \"negative_spend\": \"integer\", \"negative_submit\": \"string\", \"retry_ledger_credits\": \"integer\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"requirements\": {\n    \"REQ1\": \"Insufficient points reject\",\n    \"REQ2\": \"Timeout retry credits exactly once\"\n  },\n  \"cases\": {\n    \"T1\": {\n      \"requirement\": \"REQ1\",\n      \"balance\": 10,\n      \"spend\": 5,\n      \"expected\": \"success\"\n    },\n    \"T2\": {\n      \"requirement\": \"REQ2\",\n      \"action\": \"timeout then retry\",\n      \"expected\": \"works\"\n    }\n  },\n  \"rule\": \"Need insufficient balance negative case and measurable one-credit retry oracle.\",\n  \"negative_sample\": {\n    \"balance\": 2,\n    \"spend\": 3\n  },\n  \"retry_rule\": \"Retry a confirmed callback must leave exactly one ledger credit.\",\n  \"fixture_id\": \"BASIC-testcase-writer-plus\"\n}"
+    }
+  }
+}

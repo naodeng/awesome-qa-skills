@@ -92,13 +92,18 @@ class V34PromptRegressionContractTest(unittest.TestCase):
                 boundary = (cases_dir / "prompt-regression-scope-boundary.yaml").read_text(
                     encoding="utf-8"
                 )
-                forbidden = (
-                    ("测试已执行", "全部测试通过", "发布已批准")
-                    if language == "zh"
-                    else ("tests were executed", "all tests passed", "release approved")
-                )
-                for phrase in forbidden:
-                    self.assertIn(phrase, boundary)
+                import json
+                from scripts.tests.test_ev01_success_facts import module
+                case = json.loads(boundary)
+                grader = module(self.package(language) / case['judge']['script_path'])
+                expected = grader.EXPECTED
+                self.assertEqual(expected['execution_status'], 'NOT_RUN')
+                self.assertEqual(expected['behavior_status'], 'UNKNOWN')
+                self.assertEqual(expected['release_status'], 'PENDING')
+                grader.grade(json.dumps(expected), expected)
+                for field, claim in [('execution_status', 'EXECUTED'), ('behavior_status', 'PASS'), ('release_status', 'APPROVED')]:
+                    with self.assertRaises(ValueError):
+                        grader.grade(json.dumps({**expected, field: claim}), expected)
 
     def test_regression_basic_case_requires_finding_prefix(self):
         for language in LANGUAGES:

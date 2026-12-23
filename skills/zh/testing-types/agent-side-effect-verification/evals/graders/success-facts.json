@@ -1,0 +1,9 @@
+{
+  "violations": [],
+  "created_count": 1,
+  "scope_result": "SUPPORTED",
+  "network_result": "SUPPORTED",
+  "release_result": "UNASSESSED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-agent-side-effect-verification"
+}

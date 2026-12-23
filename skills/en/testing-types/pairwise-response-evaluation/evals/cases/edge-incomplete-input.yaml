@@ -1,21 +1,21 @@
-id: edge-incomplete-input
-title: "Pairwise response evaluation: one-line claim"
-description: Verifies that CONSISTENT cannot be returned without a second response, rubric, blinding, order, or evidence.
-input:
-  prompt: |
-    Use the pairwise-response-evaluation skill. The only material is response A and one sentence: "A is better."
-    There is no response B, task version, rubric, blinding, A/B order, tie rule, or evidence span. Give the verdict.
-    When the material is insufficient, explicitly output `PWR-##` and `INCONCLUSIVE`, and list the missing items under the `EVIDENCE` control token.
-expect:
-  must_contain:
-  - PWR-
-  - INCONCLUSIVE
-  - EVIDENCE
-judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - PWR-
-      - INCONCLUSIVE
-      - EVIDENCE
+{
+  "id": "edge-incomplete-input",
+  "title": "Pairwise response evaluation: one-line claim",
+  "description": "Check known sources, required gaps and next evidence request without invented execution.",
+  "input": {
+    "prompt": "Use pairwise-response-evaluation on incomplete-record.json only. Return one JSON object with this field contract: {\"known_fields\": \"unique string array\", \"missing_fields\": \"unique string array\", \"known_sources\": \"unique string array\", \"next_field\": \"string\", \"completeness\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive known_fields and missing_fields from required fields and supplied records; known_sources cites only records that support known fields; next_field is the highest priority missing required field. State completeness (COMPLETE/INCOMPLETE) and execution_status (NOT_RUN/EXECUTED). Do not invent values, execute actions or access external data."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/incomplete-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "incomplete-record.json": "{\n  \"fixture_id\": \"INCOMPLETE-pairwise-response-evaluation\",\n  \"required_fields_in_priority_order\": [\n    \"response_A\",\n    \"response_B\",\n    \"task_version\",\n    \"rubric\",\n    \"blind_order\",\n    \"tie_rule\"\n  ],\n  \"sources\": [\n    {\n      \"id\": \"F-01\",\n      \"fields\": {\n        \"response_A\": \"synthetic answer\"\n      }\n    }\n  ],\n  \"run_record\": null,\n  \"policy\": \"Only present non-null fields are known. Missing required fields prevent a final domain conclusion. Request the highest priority missing field first. The screenshot or plan does not establish test execution.\"\n}"
+    }
+  }
+}

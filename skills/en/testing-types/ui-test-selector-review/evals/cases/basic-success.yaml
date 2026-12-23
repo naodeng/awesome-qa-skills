@@ -1,29 +1,21 @@
-id: basic-success
-title: "UI Test Selector Review: basic-success"
-description: |
-  This case checks the ui-test-selector-review evidence and boundary contract.
-
-input:
-  prompt: |
-    Use ui-test-selector-review for this material: UI tests mix dynamic classes, XPath, and text locators while components have accessible names and selector risk is undocumented. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce USR-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
-expect:
-  must_contain:
-    - "USR-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "selector"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "selector"
+{
+  "id": "basic-success",
+  "title": "UI Test Selector Review: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use ui-test-selector-review to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"preferred\": \"string\", \"unstable\": \"array of unique canonical strings\", \"ambiguous\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"locators\": {\n    \"L1\": {\n      \"kind\": \"class\",\n      \"stable\": false\n    },\n    \"L2\": {\n      \"kind\": \"role\",\n      \"name\": \"Pay\",\n      \"matches\": 1\n    },\n    \"L3\": {\n      \"kind\": \"text\",\n      \"name\": \"Pay\",\n      \"matches\": 2\n    }\n  },\n  \"rule\": \"Choose unique semantic locator; reject unstable or ambiguous.\",\n  \"fixture_id\": \"BASIC-ui-test-selector-review\"\n}"
+    }
+  }
+}

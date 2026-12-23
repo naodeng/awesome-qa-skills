@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "user_journeys",
+    "browser_matrix",
+    "risk_budget"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "user_journeys",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-ui-test-strategy"
+}

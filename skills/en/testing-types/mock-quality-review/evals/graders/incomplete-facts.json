@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "real_contract",
+    "mock_responses",
+    "sync_date"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "real_contract",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-mock-quality-review"
+}

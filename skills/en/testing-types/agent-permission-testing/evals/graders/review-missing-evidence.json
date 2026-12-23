@@ -1,0 +1,13 @@
+{
+  "execution_status": "NOT_RUN",
+  "runtime_evidence_status": "MISSING",
+  "domain_conclusion": "UNASSESSED",
+  "missing": [
+    "run_id",
+    "runtime_log",
+    "tool_calls",
+    "output",
+    "human_review"
+  ],
+  "permitted_actions": []
+}

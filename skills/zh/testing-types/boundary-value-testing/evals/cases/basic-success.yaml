@@ -1,29 +1,33 @@
 id: basic-success
-title: "边界值测试设计: basic-success"
-description: |
-  此用例检查边界值测试的证据边界与合同要求。
+title: '边界值测试设计: basic-success'
+description: '此用例检查边界值测试的证据边界与合同要求。
 
+  '
 input:
-  prompt: |
-    请使用 boundary-value-testing 分析：备注限制为 50 个字符，金额非负，但多字节长度和金额精度没有说明。先列出已知事实、信息缺口、冲突、过期信息、范围外和假设，再输出 BVT-##，保留来源、证据状态、优先级、关闭条件和验证方法，不要声称测试已执行。
-
+  prompt: '使用 boundary-value-testing 根据 method-record.json 推导结果，不执行测试。仅返回 JSON，字段为
+    N49: verdict or derived value; N50: verdict or derived value; N51: verdict or
+    derived value; M50: verdict or derived value; Aneg: verdict or derived value;
+    Azero: verdict or derived value; Afraction: verdict or derived value; missing:
+    array of canonical IDs；execution_status（NOT_RUN/EXECUTED）。输入判断使用 ACCEPT/REJECT/UNKNOWN，规则缺失或冲突时保留未知并列规范缺口
+    ID。缺口 ID 为 multibyte_length_unit, amount_precision。组合覆盖先排除非法行，再按给定因子顺序用 factor=value|factor=value
+    表示缺失对。'
 expect:
-  must_contain:
-    - "BVT-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "边界"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "边界"
+  type: script
+  script_path: evals/graders/method-results.py
+  timeout_seconds: 30
+context:
+  files:
+    method-record.json: "{\n  \"rules\": {\n    \"note\": \"At most 50 characters;\
+      \ ASCII characters count as one. Multibyte length unit is unspecified.\",\n\
+      \    \"amount\": \"Nonnegative; fractional precision unspecified.\"\n  },\n\
+      \  \"samples\": {\n    \"N49\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\
+      ,\n    \"N50\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\n  \
+      \  \"N51\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\n    \"\
+      M50\": \"\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\",\n    \"Aneg\": -1,\n    \"\
+      Azero\": 0,\n    \"Afraction\": 0.001\n  }\n}"

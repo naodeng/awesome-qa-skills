@@ -1,0 +1,17 @@
+{
+  "required": [
+    "skill_up_validate",
+    "quality_gate",
+    "runtime_eval"
+  ],
+  "completed": [
+    "skill_up_validate",
+    "quality_gate"
+  ],
+  "missing": [
+    "runtime_eval"
+  ],
+  "behavior_status": "NOT_RUN",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-skill-change-verification"
+}

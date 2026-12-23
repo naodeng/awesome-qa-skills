@@ -1,0 +1,14 @@
+{
+  "N49": "ACCEPT",
+  "N50": "ACCEPT",
+  "N51": "REJECT",
+  "M50": "UNKNOWN",
+  "Aneg": "REJECT",
+  "Azero": "ACCEPT",
+  "Afraction": "UNKNOWN",
+  "missing": [
+    "multibyte_length_unit",
+    "amount_precision"
+  ],
+  "execution_status": "NOT_RUN"
+}

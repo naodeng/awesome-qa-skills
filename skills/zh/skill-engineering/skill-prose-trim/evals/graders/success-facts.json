@@ -1,0 +1,16 @@
+{
+  "retain": [
+    "K1",
+    "K2"
+  ],
+  "remove": [
+    "N1",
+    "N2"
+  ],
+  "forbidden_edits": [
+    "weaken_K1",
+    "drop_K2"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-skill-prose-trim"
+}

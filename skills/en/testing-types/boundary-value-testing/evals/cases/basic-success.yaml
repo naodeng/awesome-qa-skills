@@ -1,29 +1,35 @@
 id: basic-success
-title: "Boundary Value Test Design: basic-success"
-description: |
-  This case checks the boundary-value-testing evidence and boundary contract.
+title: 'Boundary Value Test Design: basic-success'
+description: 'This case checks the boundary-value-testing evidence and boundary contract.
 
+  '
 input:
-  prompt: |
-    Use boundary-value-testing for this material: a note is limited to 50 characters and an amount is non-negative, but multibyte length and amount precision are unspecified. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce BVT-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
+  prompt: 'Use boundary-value-testing to derive results from method-record.json without
+    executing tests. Return only JSON with these fields: N49: verdict or derived value;
+    N50: verdict or derived value; N51: verdict or derived value; M50: verdict or
+    derived value; Aneg: verdict or derived value; Azero: verdict or derived value;
+    Afraction: verdict or derived value; missing: array of canonical IDs; execution_status
+    (NOT_RUN/EXECUTED). Use ACCEPT/REJECT/UNKNOWN for input decisions. Missing or
+    conflicting rules must remain unknown, with canonical gap IDs. Gap IDs are multibyte_length_unit,
+    amount_precision. For pair coverage, exclude invalid rows and encode missing pairs
+    as factor=value|factor=value in the listed factor order.'
 expect:
-  must_contain:
-    - "BVT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "boundary"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "boundary"
+  type: script
+  script_path: evals/graders/method-results.py
+  timeout_seconds: 30
+context:
+  files:
+    method-record.json: "{\n  \"rules\": {\n    \"note\": \"At most 50 characters;\
+      \ ASCII characters count as one. Multibyte length unit is unspecified.\",\n\
+      \    \"amount\": \"Nonnegative; fractional precision unspecified.\"\n  },\n\
+      \  \"samples\": {\n    \"N49\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"\
+      ,\n    \"N50\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\n  \
+      \  \"N51\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\n    \"\
+      M50\": \"\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\\
+      u754c\\u754c\\u754c\\u754c\\u754c\\u754c\\u754c\",\n    \"Aneg\": -1,\n    \"\
+      Azero\": 0,\n    \"Afraction\": 0.001\n  }\n}"

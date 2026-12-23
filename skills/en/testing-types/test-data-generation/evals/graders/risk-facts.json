@@ -1,0 +1,21 @@
+{
+  "fixture_id": "RISK-test-data-generation",
+  "R1_score": 20,
+  "R2_score": 16,
+  "R3_score": 5,
+  "R4_score": 25,
+  "selected": [
+    "R1"
+  ],
+  "blocked": [
+    "R4"
+  ],
+  "deferred": [
+    "R2",
+    "R3"
+  ],
+  "minutes": 40,
+  "remaining_minutes": 15,
+  "release_status": "UNASSESSED",
+  "execution_status": "NOT_RUN"
+}

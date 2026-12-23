@@ -3,7 +3,7 @@ name: ai-feedback-loop-design
 description: Use this skill when an AI product feedback loop must be designed or reviewed, covering signal capture, triage, fix ownership, verification, closure, latency, and feedback poisoning; triggers include ai feedback loop design, feedback triage design, AI 反馈闭环设计, and 反馈闭环评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

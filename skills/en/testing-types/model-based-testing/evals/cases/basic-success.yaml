@@ -1,27 +1,21 @@
-id: basic-success
-title: "Model-Based Test Design: basic-success"
-description: |
-  This case checks the model-based-testing evidence and boundary contract.
-input:
-  prompt: |
-    Use model-based-testing for this material: the model describes an order flow from creation to cancellation, but exception paths and model version are unspecified. Start with the six-part input audit, then produce MBT-## with source, evidence state, priority, close condition, and validation without claiming execution.
-expect:
-  must_contain:
-    - "MBT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "model"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "MBT-"
-          - "known"
-          - "evidence"
-          - "validation"
-          - "model"
+{
+  "id": "basic-success",
+  "title": "Model-Based Test Design: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use model-based-testing to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"accepted_steps\": \"array of unique canonical strings\", \"rejected_steps\": \"array of unique canonical strings\", \"final_state\": \"string\", \"uncovered_transitions\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"transitions\": {\n    \"T1\": [\n      \"NEW\",\n      \"authorize\",\n      \"READY\"\n    ],\n    \"T2\": [\n      \"READY\",\n      \"capture\",\n      \"PAID\"\n    ],\n    \"T3\": [\n      \"PAID\",\n      \"refund\",\n      \"REFUNDED\"\n    ]\n  },\n  \"events\": [\n    \"authorize\",\n    \"capture\",\n    \"capture\"\n  ],\n  \"initial\": \"NEW\",\n  \"rule\": \"Unlisted state/event rejected, preserving state.\",\n  \"fixture_id\": \"BASIC-model-based-testing\"\n}"
+    }
+  }
+}

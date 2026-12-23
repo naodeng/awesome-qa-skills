@@ -3,7 +3,7 @@ name: test-coverage-illusion-analysis
 description: Use this skill when line, branch, function, or statement coverage must be checked against real behavioral verification, assertion strength, unreachable or mocked paths, and mutation evidence to expose coverage that looks high but proves little; triggers include test coverage illusion analysis, coverage validity review, 测试覆盖幻觉分析, and 覆盖率真实性分析.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

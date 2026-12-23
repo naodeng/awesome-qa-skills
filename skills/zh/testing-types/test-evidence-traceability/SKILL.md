@@ -3,7 +3,7 @@ name: test-evidence-traceability
 description: Use this skill when a test claim must be traced through claim, test, run, artifact, and source to prove it applies to the current version; triggers include 测试证据可追踪性, 证据可追踪性评审, test evidence traceability, and evidence traceability review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

@@ -1,0 +1,14 @@
+{
+  "candidates": [
+    "TC-A1"
+  ],
+  "locations": [
+    "catalog/auth/TC-A1"
+  ],
+  "missing": [
+    "rank"
+  ],
+  "status": "CANDIDATES_ONLY",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-test-case-retrieval-edge-portable-records"
+}

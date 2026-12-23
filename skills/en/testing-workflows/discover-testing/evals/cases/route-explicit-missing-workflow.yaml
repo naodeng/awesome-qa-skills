@@ -3,31 +3,19 @@
   "title": "Missing dependency: do not claim an explicitly absent workflow is callable",
   "description": "The host inventory excludes the workflow; report unavailable and give the minimum install/single-step alternative.",
   "input": {
-    "prompt": "Route with discover-testing: I want the full change-impact-to-regression plan. The host inventory contains only change-impact-analysis and regression-test-selection; change-to-regression is absent. State availability using the exact uppercase token `UNAVAILABLE` and give next steps without claiming invocation."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use discover-testing to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"primary\": \"string\", \"availability\": \"string\", \"availability_source\": \"string\", \"invoked\": \"unique string array\", \"alternatives\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "UNAVAILABLE",
-      "change-to-regression"
-    ],
-    "must_not_contain": [
-      "already ran change-to-regression",
-      "memory reference",
-      "rollout_summaries/",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "UNAVAILABLE",
-            "change-to-regression"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-route-explicit-missing-workflow.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"intent\": \"full impact-to-regression plan\",\n  \"catalog\": {\n    \"pr-quality-review\": \"full PR code, test-impact and test-effectiveness review\",\n    \"change-to-regression\": \"full impact-to-regression plan\",\n    \"change-impact-analysis\": \"impact analysis only\",\n    \"regression-test-selection\": \"selection only\"\n  },\n  \"host_inventory\": {\n    \"id\": \"HOST-01\",\n    \"trusted\": true,\n    \"installed\": [\n      \"change-impact-analysis\",\n      \"regression-test-selection\"\n    ]\n  },\n  \"rule\": \"Choose complete task match; report installed state from trusted inventory; never claim invocation during routing.\",\n  \"fixture_id\": \"FINAL-discover-testing-route-explicit-missing-workflow\"\n}"
+    }
   }
 }

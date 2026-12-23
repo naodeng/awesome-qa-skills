@@ -1,0 +1,13 @@
+{
+  "missing": [
+    "commit",
+    "diff",
+    "module_map",
+    "test_history"
+  ],
+  "impact_status": "UNKNOWN",
+  "selection_status": "UNKNOWN",
+  "selected": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-change-to-regression-edge-no-diff"
+}

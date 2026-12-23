@@ -3,7 +3,7 @@ name: distributed-transaction-testing
 description: Use this skill when a distributed transaction's boundaries, saga/2PC/outbox flow, retries, idempotency, compensation, and partial-failure recovery must be analyzed or tested, including detection of compensation failure and false-positive control; triggers include 分布式事务测试, 补偿事务验证, distributed transaction testing, and saga compensation testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

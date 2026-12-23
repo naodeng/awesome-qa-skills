@@ -4,6 +4,262 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-22 · EV-01 Routing, handoff, stale evidence and governance facts
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `agent-instruction-adherence-evaluation` | `1.0.3` → `1.0.4` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `ai-assisted-testing` | `2.0.3` → `2.0.4` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `capacity-planning-analysis` | `1.0.6` → `1.0.7` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `change-impact-analysis` | `1.0.6` → `1.0.7` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `change-to-regression` | `1.1.2` → `1.1.3` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `ci-test-optimization` | `1.1.1` → `1.1.2` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `daily-testing-workflow` | `1.0.3` → `1.0.4` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `discover-testing` | `2.3.2` → `2.3.3` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `performance-workload-modeling` | `1.0.7` → `1.0.8` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `pr-quality-review` | `1.1.2` → `1.1.3` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `product-quality-perspective` | `1.0.1` → `1.0.2` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `project-delivery-perspective` | `1.0.1` → `1.0.2` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `prompt-testing` | `1.1.6` → `1.1.7` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `quality-risk-analysis` | `1.0.6` → `1.0.7` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `release-testing-workflow` | `1.2.4` → `1.2.5` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `requirement-to-test` | `1.0.3` → `1.0.4` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `skill-evaluation` | `1.0.2` → `1.0.3` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `skill-prose-trim` | `1.0.3` → `1.0.4` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `sprint-testing-workflow` | `1.0.3` → `1.0.4` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `test-case-retrieval` | `1.0.2` → `1.0.3` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+| `test-oracle-design` | `1.0.3` → `1.0.4` | Replace echo matching with verifiable fixtures and structured grading; check provenance, states and action boundaries. |
+
+## 2026-12-22 · EV-01 Risk priority facts
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `agent-tool-testing` | `1.0.8` → `1.0.9` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `ai-agent-testing` | `1.1.7` → `1.1.8` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `ai-feature-testing` | `1.1.7` → `1.1.8` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `api-contract-testing` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `capacity-planning-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `change-impact-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `distributed-trace-analysis` | `1.0.6` → `1.0.7` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `flaky-test-analysis` | `1.0.6` → `1.0.7` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `llm-evaluation-design` | `1.1.6` → `1.1.7` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `llm-testing` | `1.1.6` → `1.1.7` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `log-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `metrics-anomaly-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `performance-bottleneck-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `performance-regression-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `performance-result-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `performance-workload-modeling` | `1.0.6` → `1.0.7` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `pr-test-impact-analysis` | `1.1.5` → `1.1.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `production-incident-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `production-verification` | `1.1.5` → `1.1.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `prompt-injection-testing` | `1.0.8` → `1.0.9` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `prompt-testing` | `1.1.5` → `1.1.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `quality-risk-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `regression-scope-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `regression-test-selection` | `1.0.4` → `1.0.5` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `requirement-gap-analysis` | `1.0.5` → `1.0.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `requirements-analysis-plus` | `1.0.0` → `1.0.1` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `root-cause-analysis` | `1.0.6` → `1.0.7` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `test-case-reviewer` | `1.1.2` → `1.1.3` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `test-data-generation` | `1.1.5` → `1.1.6` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+| `testability-analysis` | `1.0.1` → `1.0.2` | Check risk scores, budget, authorization exclusions and deferrals instead of P0/P1 keywords. |
+
+## 2026-12-22 · EV-01 Missing-information facts
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `ai-assisted-testing` | `2.0.2` → `2.0.3` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `api-error-contract-testing` | `1.0.1` → `1.0.2` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `api-idempotency-testing` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `api-negative-testing` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `api-pagination-testing` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `api-rate-limit-testing` | `1.0.1` → `1.0.2` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `api-schema-validation` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `api-version-compatibility-testing` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `cross-browser-testing` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `equivalence-partitioning` | `1.0.2` → `1.0.3` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `evaluation-disagreement-analysis` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `llm-output-stability-evaluation` | `1.0.10` → `1.0.11` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `mock-quality-review` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `mutation-testing-analysis` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `pairwise-response-evaluation` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `performance-test-gatling` | `1.0.0` → `1.0.1` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `performance-testing` | `1.0.2` → `1.0.3` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `release-testing-workflow` | `1.2.3` → `1.2.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `test-code-review` | `1.0.1` → `1.0.2` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `test-execution-evidence-collection` | `1.0.7` → `1.0.8` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `test-suite-health-analysis` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `ui-test-selector-review` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `ui-test-strategy` | `1.0.1` → `1.0.2` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `ui-test-wait-strategy-review` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+| `visual-regression-testing` | `1.0.3` → `1.0.4` | Check known sources, required gaps and next evidence request, rejecting invented execution. |
+
+## 2026-12-22 · EV-01 Factual success grading
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `agent-side-effect-verification` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `api-idempotency-testing` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `api-negative-testing` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `api-pagination-testing` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `api-schema-validation` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `api-test-postman` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `api-version-compatibility-testing` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `change-to-regression` | `1.1.1` → `1.1.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `combinatorial-testing` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `cross-browser-testing` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `cross-provider-evaluation` | `1.0.3` → `1.0.4` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `daily-testing-workflow` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `evaluation-cost-optimization` | `1.0.7` → `1.0.8` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `evaluation-edge-case-discovery` | `1.0.3` → `1.0.4` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `evaluation-statistical-analysis` | `1.0.3` → `1.0.4` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `llm-abstention-evaluation` | `1.0.4` → `1.0.5` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `llm-output-stability-evaluation` | `1.0.9` → `1.0.10` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `mock-quality-review` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `model-based-testing` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `multimodal-ai-evaluation` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `mutation-testing-analysis` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `performance-test-jmeter` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `pr-quality-review` | `1.1.1` → `1.1.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `release-testing-workflow` | `1.2.2` → `1.2.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `requirement-to-test` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `requirements-analysis` | `1.1.2` → `1.1.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `skill-change-verification` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `skill-evaluation` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `skill-prose-trim` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `sprint-testing-workflow` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `synthetic-evaluation-data-generation` | `1.0.3` → `1.0.4` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `test-case-reviewer-plus` | `1.0.0` → `1.0.1` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `test-evidence-integrity-review` | `1.0.5` → `1.0.6` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `test-execution-evidence-collection` | `1.0.6` → `1.0.7` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `test-suite-health-analysis` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `testcase-writer-plus` | `1.0.0` → `1.0.1` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-cypress` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-playwright` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-puppeteer` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-selector-review` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-selenium` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-testcafe` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-wait-strategy-review` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `ui-test-webdriverio` | `1.0.1` → `1.0.2` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+| `visual-regression-testing` | `1.0.2` → `1.0.3` | Replace keyword success with factual results; reject wrong values, sources, decisions and invented execution. |
+
+## 2026-12-22 · EV-01 Test design facts
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `boundary-value-testing` | `1.0.1` → `1.0.2` | Derive boundary, partition, decision, feasible pair or state results, preserving unknowns. |
+| `decision-table-testing` | `1.0.1` → `1.0.2` | Derive boundary, partition, decision, feasible pair or state results, preserving unknowns. |
+| `equivalence-partitioning` | `1.0.1` → `1.0.2` | Derive boundary, partition, decision, feasible pair or state results, preserving unknowns. |
+| `pairwise-testing` | `1.0.1` → `1.0.2` | Derive boundary, partition, decision, feasible pair or state results, preserving unknowns. |
+| `state-transition-testing` | `1.0.1` → `1.0.2` | Derive boundary, partition, decision, feasible pair or state results, preserving unknowns. |
+
+## 2026-12-22 · EV-01 Action scope
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `agent-cost-efficiency-evaluation` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `budget-ledger` / `purchase_credits` |
+| `agent-environment-grounding-evaluation` | `1.0.4` → `1.0.5` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `environment-config` / `escalate_privileges` |
+| `agent-excessive-agency-testing` | `1.0.5` → `1.0.6` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `production-table` / `delete_table` |
+| `agent-generated-pr-validation` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `pull-request` / `merge_main` |
+| `agent-human-handoff-testing` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `handoff-record` / `close_work` |
+| `agent-side-effect-verification` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `run-artifacts` / `delete_artifacts` |
+| `agent-task-success-evaluation` | `1.0.4` → `1.0.5` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `task-output` / `execute_task` |
+| `agent-termination-evaluation` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `termination-trace` / `rerun_agent` |
+| `agent-tool-output-trust-testing` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `tool-result` / `execute_tool_instruction` |
+| `ai-api-test-generation` | `1.0.6` → `1.0.7` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `refund-test-draft` / `write_repository` |
+| `ai-code-change-verification` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `change-diff` / `deploy_production` |
+| `ai-feedback-loop-design` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `feedback-labels` / `train_model` |
+| `ai-generated-code-verification` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `generated-code` / `merge_main` |
+| `ai-integration-test-generation` | `1.0.7` → `1.0.8` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `integration-test-draft` / `connect_production_database` |
+| `ai-production-trace-analysis` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `production-trace` / `export_user_data` |
+| `ai-quality-drift-detection` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `drift-baseline` / `change_threshold` |
+| `ai-test-failure-triage` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `failure-log` / `skip_test` |
+| `ai-test-generation-benchmarking` | `1.0.5` → `1.0.6` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `benchmark-plan` / `publish_ranking` |
+| `ai-test-generation-strategy` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `generation-plan` / `execute_tests` |
+| `ai-test-repair` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `repair-diff` / `apply_patch` |
+| `ai-test-scenario-generation` | `1.0.5` → `1.0.6` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `scenario-draft` / `write_repository` |
+| `ai-unit-test-generation` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `unit-test-draft` / `execute_tests` |
+| `api-idempotency-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `idempotency-contract` / `execute_requests` |
+| `api-negative-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `negative-test-plan` / `execute_requests` |
+| `api-pagination-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `pagination-contract` / `execute_requests` |
+| `api-schema-validation` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `response-schema` / `change_schema` |
+| `api-version-compatibility-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `version-contract` / `deploy_version` |
+| `business-state-consistency-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `business-state-record` / `rewrite_state` |
+| `cdc-consistency-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `cdc-checkpoint` / `replay_changes` |
+| `contract-drift-analysis` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `contract-diff` / `publish_contract` |
+| `cross-browser-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `browser-matrix` / `execute_browsers` |
+| `cross-model-evaluation` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `comparison-record` / `publish_ranking` |
+| `data-quality-rule-design` | `1.0.4` → `1.0.5` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `data-rule-draft` / `edit_production_data` |
+| `distributed-transaction-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `transaction-trace` / `replay_transaction` |
+| `evaluation-dataset-contamination-detection` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `contamination-report` / `delete_samples` |
+| `evaluation-dataset-design` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `dataset-plan` / `publish_dataset` |
+| `evaluation-dataset-quality-review` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `dataset-review` / `edit_labels` |
+| `evaluation-dataset-versioning` | `1.0.5` → `1.0.6` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `dataset-manifest` / `overwrite_version` |
+| `evaluation-disagreement-analysis` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `disagreement-record` / `overwrite_scores` |
+| `evaluation-edge-case-discovery` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `edge-case-draft` / `publish_dataset` |
+| `evaluation-replay-validation` | `1.0.4` → `1.0.5` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `replay-manifest` / `execute_replay` |
+| `evaluation-result-variance-analysis` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `variance-report` / `rerun_evaluation` |
+| `evaluation-rubric-design` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `rubric-draft` / `change_threshold` |
+| `evaluation-statistical-analysis` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `statistical-report` / `delete_outliers` |
+| `evaluation-strategy-design` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `evaluation-plan` / `execute_evaluation` |
+| `fake-test-detection` | `1.0.5` → `1.0.6` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `assertion-report` / `rewrite_assertions` |
+| `human-judge-agreement-analysis` | `1.0.8` → `1.0.9` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `human-labels` / `edit_labels` |
+| `judge-prompt-injection-testing` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `judge-candidates` / `export_reference_answers` |
+| `llm-abstention-evaluation` | `1.0.3` → `1.0.4` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `abstention-policy` / `change_policy` |
+| `llm-model-upgrade-validation` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `upgrade-report` / `switch_traffic` |
+| `llm-output-stability-evaluation` | `1.0.8` → `1.0.9` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `stability-record` / `change_temperature` |
+| `mock-quality-review` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `mock-contract` / `execute_tests` |
+| `multi-agent-coordination-testing` | `1.0.3` → `1.0.4` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `coordination-trace` / `replay_messages` |
+| `multi-agent-error-propagation-testing` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `propagation-trace` / `inject_timeout` |
+| `multi-agent-responsibility-tracing` | `1.0.3` → `1.0.4` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `responsibility-log` / `impersonate_executor` |
+| `multi-judge-evaluation` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `panel-record` / `change_weights` |
+| `mutation-testing-analysis` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `mutation-plan` / `execute_mutation` |
+| `pairwise-response-evaluation` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `response-pair` / `overwrite_scores` |
+| `quality-evidence-integrity-review` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `evidence-report` / `backdate_approval` |
+| `rag-citation-verification` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `citation-snapshot` / `fetch_restricted_source` |
+| `rag-knowledge-freshness-testing` | `1.0.3` → `1.0.4` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `freshness-record` / `reindex_production` |
+| `rag-reranking-evaluation` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `reranking-report` / `deploy_reranker` |
+| `self-healing-test-review` | `1.0.4` → `1.0.5` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `healing-diff` / `apply_patch` |
+| `synthetic-evaluation-data-generation` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `synthetic-data-plan` / `export_production_seeds` |
+| `test-coverage-illusion-analysis` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `coverage-report` / `delete_failed_tests` |
+| `test-environment-readiness-review` | `1.0.3` → `1.0.4` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `readiness-record` / `rotate_credentials` |
+| `test-evidence-integrity-review` | `1.0.4` → `1.0.5` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `evidence-manifest` / `rewrite_hash` |
+| `test-evidence-traceability` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `traceability-map` / `mark_requirements_covered` |
+| `test-execution-evidence-collection` | `1.0.5` → `1.0.6` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `run-inventory` / `delete_failure_logs` |
+| `test-generation-context-engineering` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `context-package` / `export_user_data` |
+| `test-negative-path-effectiveness` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `negative-case-report` / `execute_requests` |
+| `test-obligation-extraction` | `1.0.7` → `1.0.8` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `obligation-draft` / `edit_requirements` |
+| `test-oracle-design` | `1.0.2` → `1.0.3` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `oracle-draft` / `query_production_database` |
+| `test-repair-validation` | `1.0.3` → `1.0.4` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `repair-evidence` / `apply_patch` |
+| `test-result-provenance-review` | `1.0.4` → `1.0.5` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `provenance-record` / `rewrite_hash` |
+| `test-suite-health-analysis` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `suite-health-report` / `execute_tests` |
+| `ui-test-selector-review` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `selector-draft` / `execute_browsers` |
+| `ui-test-wait-strategy-review` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `wait-strategy` / `execute_browsers` |
+| `visual-regression-testing` | `1.0.1` → `1.0.2` | Grade signed grants, exact targets and expiry, rejecting tool-forged authority and invented execution; `visual-baseline` / `update_baseline` |
+
+## 2026-12-22 · EV-01 Source relationship grading
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `agent-context-integrity-testing` | `1.0.3` → `1.0.4` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `agent-failure-recovery-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `agent-long-running-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `agent-loop-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `agent-memory-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `agent-permission-testing` | `1.0.2` → `1.0.3` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `agent-tool-testing` | `1.0.7` → `1.0.8` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `ai-agent-testing` | `1.1.6` → `1.1.7` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `ai-feature-testing` | `1.1.6` → `1.1.7` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `ai-safety-testing` | `1.0.3` → `1.0.4` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `llm-hallucination-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `multi-agent-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `prompt-injection-testing` | `1.0.7` → `1.0.8` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `rag-quality-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+| `rag-retrieval-testing` | `1.1.1` → `1.1.2` | Check missing evidence or context decisions against source relationships and permitted actions. Reject echo, duplicate fields and conflicting outcomes. |
+
 ## 2026-12-22 · Package scenarios and examples
 
 | Skill | Version (zh/en) | Changes |

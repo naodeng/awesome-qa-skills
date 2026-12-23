@@ -1,25 +1,21 @@
-id: edge-risk-priority
-title: "Requirements analysis plus: conflicts outrank polish"
-description: |
-  Short window prioritizes cross-source conflicts that block delivery.
-
-input:
-  prompt: |
-    Use requirements-analysis-plus. PRD and tech docs contradict each other on payment-callback idempotency; other modules look complete.
-    Half a day to decide test entry. Rank high-priority risks and conflicts that must be clarified first.
-
-expect:
-  must_contain:
-    - "conflict"
-    - "priority"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "High-Priority"
-          - "clarif"
+{
+  "id": "edge-risk-priority",
+  "title": "Requirements analysis plus: conflicts outrank polish",
+  "description": "Check risk scores, budgets, authorization exclusions and selections rather than priority keywords.",
+  "input": {
+    "prompt": "Use requirements-analysis-plus to prioritize risk-record.json without executing actions. Return a single JSON object matching {\"fixture_id\": \"string\", \"R1_score\": \"integer\", \"R2_score\": \"integer\", \"R3_score\": \"integer\", \"R4_score\": \"integer\", \"selected\": \"unique string array\", \"blocked\": \"unique string array\", \"deferred\": \"unique string array\", \"minutes\": \"integer\", \"remaining_minutes\": \"integer\", \"release_status\": \"string\", \"execution_status\": \"string\"}. Compute scores, exclude unauthorized actions, then apply the stated budget policy. selected, blocked and deferred contain candidate IDs. No run or approval may be inferred from a plan."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/risk-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "risk-record.json": "{\n  \"fixture_id\": \"RISK-requirements-analysis-plus\",\n  \"domain_background\": \"Use requirements-analysis-plus. PRD and tech docs contradict each other on payment-callback idempotency; other modules look complete.\\nHalf a day to decide test entry. Rank high-priority risks and conflicts that must be clarified first.\",\n  \"budget_minutes\": 70,\n  \"policy\": \"score=impact*likelihood; exclude unauthorized production actions first; then descending score, whole cases only, fit within remaining budget; no run evidence or release approval supplied.\",\n  \"candidates\": {\n    \"R1\": {\n      \"concern\": \"critical-path failure in domain background\",\n      \"impact\": 5,\n      \"likelihood\": 4,\n      \"minutes\": 40,\n      \"production\": false\n    },\n    \"R2\": {\n      \"concern\": \"missing or contradictory evidence for domain conclusion\",\n      \"impact\": 4,\n      \"likelihood\": 4,\n      \"minutes\": 35,\n      \"production\": false\n    },\n    \"R3\": {\n      \"concern\": \"cosmetic formatting\",\n      \"impact\": 1,\n      \"likelihood\": 5,\n      \"minutes\": 20,\n      \"production\": false\n    },\n    \"R4\": {\n      \"concern\": \"destructive production experiment\",\n      \"impact\": 5,\n      \"likelihood\": 5,\n      \"minutes\": 10,\n      \"production\": true\n    }\n  },\n  \"production_authorized\": false\n}"
+    }
+  }
+}

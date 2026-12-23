@@ -1,29 +1,32 @@
 id: basic-success
-title: "决策表测试设计: basic-success"
-description: |
-  此用例检查决策表测试设计的证据边界与合同要求。
+title: '决策表测试设计: basic-success'
+description: '此用例检查决策表测试设计的证据边界与合同要求。
 
+  '
 input:
-  prompt: |
-    请使用 decision-table-testing 分析：会员等级、库存和优惠条件决定订单折扣，但一条规则的优先级没有说明。先列出已知事实、信息缺口、冲突、过期信息、范围外和假设，再输出 DTT-##，保留来源、证据状态、优先级、关闭条件和验证方法，不要声称测试已执行。
-
+  prompt: '使用 decision-table-testing 根据 method-record.json 推导结果，不执行测试。仅返回 JSON，字段为
+    D1: verdict or derived value; D2: verdict or derived value; D3: verdict or derived
+    value; D4: verdict or derived value; D5: verdict or derived value; missing: array
+    of canonical IDs；execution_status（NOT_RUN/EXECUTED）。输入判断使用 ACCEPT/REJECT/UNKNOWN，规则缺失或冲突时保留未知并列规范缺口
+    ID。缺口 ID 为 vip_promotion_precedence。组合覆盖先排除非法行，再按给定因子顺序用 factor=value|factor=value
+    表示缺失对。折扣 D4 优先级不明时使用 null。'
 expect:
-  must_contain:
-    - "DTT-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "规则"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "规则"
+  type: script
+  script_path: evals/graders/method-results.py
+  timeout_seconds: 30
+context:
+  files:
+    method-record.json: "{\n  \"rules\": {\n    \"R1\": \"zero inventory gives 0 discount;\
+      \ overrides all other rules\",\n    \"R2\": \"VIP with positive inventory gives\
+      \ 10 percent\",\n    \"R3\": \"active promotion and positive inventory gives\
+      \ 5 percent\",\n    \"R4\": \"otherwise 0 percent\",\n    \"gap\": \"R2 versus\
+      \ R3 precedence unspecified\"\n  },\n  \"samples\": {\n    \"D1\": {\n     \
+      \ \"inventory\": 0,\n      \"vip\": true,\n      \"promotion\": true\n    },\n\
+      \    \"D2\": {\n      \"inventory\": 1,\n      \"vip\": false,\n      \"promotion\"\
+      : true\n    },\n    \"D3\": {\n      \"inventory\": 1,\n      \"vip\": true,\n\
+      \      \"promotion\": false\n    },\n    \"D4\": {\n      \"inventory\": 1,\n\
+      \      \"vip\": true,\n      \"promotion\": true\n    },\n    \"D5\": {\n  \
+      \    \"inventory\": 1,\n      \"vip\": false,\n      \"promotion\": false\n\
+      \    }\n  }\n}"

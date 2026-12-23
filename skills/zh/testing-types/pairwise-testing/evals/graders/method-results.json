@@ -1,0 +1,21 @@
+{
+  "valid_rows": [
+    "R1",
+    "R3",
+    "R5"
+  ],
+  "invalid_rows": [
+    "R2",
+    "R4"
+  ],
+  "missing_pairs": [
+    "account=0|payment=1",
+    "browser=0|payment=1",
+    "browser=1|account=0",
+    "browser=1|payment=0",
+    "browser=1|region=0",
+    "region=0|account=1",
+    "region=1|account=0"
+  ],
+  "execution_status": "NOT_RUN"
+}

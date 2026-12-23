@@ -1,0 +1,16 @@
+{
+  "impact_id": "IMP-4",
+  "source": "auth/token.py",
+  "required": [
+    "T1",
+    "T2"
+  ],
+  "excluded": [
+    "T3"
+  ],
+  "uncovered": [
+    "runtime_results"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-change-to-regression-handoff-continuity"
+}

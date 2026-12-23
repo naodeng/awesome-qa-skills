@@ -1,31 +1,21 @@
-id: basic-requirements-analysis
-title: 产品视角：需求分析覆盖价值、规则、范围和验收标准
-description: |
-  在需求分析阶段，产品质量视角应从用户价值和业务规则出发，明确范围与验收标准，形成可行动的质量报告。
-
-input:
-  prompt: |
-    请使用 product-quality-perspective。
-    stage: requirements-analysis
-    项目材料：会员续费页新增“自动续费”开关。已知：仅已绑定支付方式的会员可开启；开启后每月到期前 24 小时扣款；用户可以在到期前关闭。验收标准草案只写了“用户可开启或关闭自动续费”。
-    请输出产品质量报告，重点说明用户价值、业务规则、范围和验收标准，并列出风险、缺口、问题与下一步动作。
-
-expect:
-  must_contain:
-    - "用户价值"
-    - "业务规则"
-    - "范围"
-    - "验收标准"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "用户价值"
-          - "业务规则"
-          - "范围"
-          - "验收标准"
+{
+  "id": "basic-requirements-analysis",
+  "title": "产品视角：需求分析覆盖价值、规则、范围和验收标准",
+  "description": "在需求分析阶段，产品质量视角应从用户价值和业务规则出发，明确范围与验收标准，形成可行动的质量报告。\n",
+  "input": {
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 product-quality-perspective 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"missing_rules\": \"unique string array\", \"covered_rules\": \"unique string array\", \"open_questions\": \"unique string array\", \"approval_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-basic-requirements-analysis.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"rules\": {\n    \"R1\": \"Only linked payment members enable auto-renew\",\n    \"R2\": \"Charge 24 hours before due date\",\n    \"R3\": \"Disable before due date\"\n  },\n  \"acceptance_criteria\": [\n    \"toggle enable/disable\"\n  ],\n  \"timezone\": null,\n  \"cutoff_time\": null,\n  \"fixture_id\": \"FINAL-product-quality-perspective-basic-requirements-analysis\"\n}"
+    }
+  }
+}

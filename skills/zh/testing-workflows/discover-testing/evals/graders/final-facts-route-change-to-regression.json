@@ -1,0 +1,9 @@
+{
+  "primary": "change-to-regression",
+  "availability": "INSTALLED",
+  "availability_source": "HOST-01",
+  "invoked": [],
+  "alternatives": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-discover-testing-route-change-to-regression"
+}

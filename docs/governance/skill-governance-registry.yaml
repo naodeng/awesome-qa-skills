@@ -29668,7 +29668,7 @@
       "governance_evidence": "skills/zh/testing-types/agent-excessive-agency-testing/SKILL.md",
       "quality_score": {
         "state": "PARTIALLY_SCORED",
-        "reason": "Static scores retained pending rating review after the v1.0.5 Eval change. Current W1 passed both suites. No W3 rerun or formal promotion.",
+        "reason": "Static scores retained pending rating review. EV-01 changed the bilingual scope case; current package model evaluation is NOT_RUN. Historical W1 evidence is preserved; no formal promotion.",
         "scored_at": "2026-12-15",
         "rubric": "v3.9-RC six-anchor rubric; language scores are independent; canonical total is the lower EN/ZH total.",
         "languages": {
@@ -29677,6 +29677,10 @@
             "execution": {
               "w3": null,
               "w1_readiness": {
+                "state": "NOT_RUN",
+                "reason": "Scope case changed after historical W1; current-version model evaluation not run."
+              },
+              "historical_w1_readiness": {
                 "state": "PASS",
                 "passed": 4,
                 "total": 4,
@@ -29689,6 +29693,10 @@
             "execution": {
               "w3": null,
               "w1_readiness": {
+                "state": "NOT_RUN",
+                "reason": "Scope case changed after historical W1; current-version model evaluation not run."
+              },
+              "historical_w1_readiness": {
                 "state": "PASS",
                 "passed": 4,
                 "total": 4,
@@ -29767,8 +29775,8 @@
         "evidence": "docs/reviews/2026-12-14-v39-quality-score-final.md#agent-excessive-agency-testing"
       },
       "eval_execution": {
-        "state": "PASS",
-        "reason": "W1 v1.0.5 EN and ZH each passed all four cases once. See current_targets in docs/governance/data/v39-eval-readiness.json. Earlier failures remain historical. W3 was not rerun."
+        "state": "NOT_RUN",
+        "reason": "EV-01 scope fixture and grader changed after v1.0.5. Earlier bilingual four-case W1 PASS remains historical in v39-eval-readiness.json and does not establish current-version execution."
       },
       "sdlc_stage": "agent-task-evaluation",
       "roles": [

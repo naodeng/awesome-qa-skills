@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "dom_snapshot",
+    "locator_list",
+    "uniqueness_counts"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "dom_snapshot",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-ui-test-selector-review"
+}
