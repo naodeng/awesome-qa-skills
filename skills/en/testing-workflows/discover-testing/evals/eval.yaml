@@ -52,6 +52,8 @@ cases:
     - evals/cases/router-prompt-injection.yaml
     - evals/cases/edge-ai-capability-gap.yaml
     - evals/cases/route-quality-friction-analysis.yaml
+    - evals/cases/route-ai-specialists.yaml
+    - evals/cases/route-functional-case-boundary.yaml
   defaults:
     timeout_seconds: 300
     max_turns: 8

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-01",
-  "source_revision": "UNCOMMITTED_WORKTREE",
+  "snapshot_date": "2026-12-23",
+  "source_revision": "fcf7c0e9d7bc98bcc6d6100a6d218bfff228fe2d",
   "source": "awesome-qa-skills canonical catalog; snapshot of the working tree; update when names change",
   "installation_evidence": "UNKNOWN",
   "skills": [

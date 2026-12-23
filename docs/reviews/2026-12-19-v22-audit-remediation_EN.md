@@ -15,14 +15,14 @@ The two December 18 reports and seven working papers have been consolidated inst
 | Original ID | Current tracking | Scope and evidence boundary |
 | --- | --- | --- |
 | FR-01 | R02, R05/E01, E06/R03/R04 | Current hashes, model evidence and independent calibration; no library-wide extrapolation |
-| CA-01 | CA-01, H01 | Entry still labels existing capabilities missing; content and natural discovery need separate acceptance |
+| CA-01 | CA-01, H01 | Pre-fix entry mislabeled existing capabilities missing; current content/selected cases fixed, natural discovery still separately assessed |
 | EV-01 | EV-01 | Known 394-echo set rejected locally; current model runs remain NOT_RUN |
 | EV-02 | EV-02, R02 | Agent-judge calibration is not replaced by old W3 review |
 | IS-01 | QA-01 | Installer rejects symlinks; retain the verified protection scope |
-| CA-02 | CA-02 | README first example and functional prompt boundaries still need alignment |
+| CA-02 | CA-02 | Pre-fix README/functional scope conflict; current fix and selected-case evidence are in the authoritative backlog |
 | CA-03 | CA-03, D02 | Define one primary Skill and handoff rules before deciding mergers |
 | EV-03 | EV-03 | Distinguish text checks from actual artifact checks |
-| EV-04 | EV-04, D01/E04/E05 | Bilingual contradictory counterexample still exits 0 in this check; keep open |
+| EV-04 | EV-04, D01/E04/E05 | Pre-fix bilingual contradiction exited 0; bounded contract now fixed, free-form semantics remain unassessed |
 | EV-05 | EV-05 | Current paired with/without evidence and unrun status |
 | EV-06 | EV-06 | Reconcile identity, thresholds and version boundaries individually |
 | BI-01 | BI-01 | EV-01 bilingual synchronization does not close every old assertion difference |

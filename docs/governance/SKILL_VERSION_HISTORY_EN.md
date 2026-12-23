@@ -4,6 +4,13 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-23 · CA-01 / EV-04 / CA-02
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `discover-testing` | `2.3.3` → `2.3.4` | 83-intent AI catalog, separate catalog/host evidence, multimodal and neighboring route controls. |
+| `functional-testing` | `1.1.4` → `1.1.5` | Reject contradictory pre-table prose while accepting correct tables and checked explanations; hand detailed cases to test-case-writing. |
+
 ## 2026-12-22 · EV-01 Routing, handoff, stale evidence and governance facts
 
 | Skill | zh/en | Changes |

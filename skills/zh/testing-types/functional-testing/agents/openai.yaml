@@ -1,9 +1,10 @@
 version: 1
 metadata:
-  key: "functional-testing"
+  key: functional-testing
 interface:
-  display_name: "功能测试（中文版）"
-  short_description: "Use this skill when you need to design functional test plans or cases for business flows, UI, data, and integrations; triggers include 功能测试 and functional test…"
-  default_prompt: "请使用 functional-testing 技能处理当前任务：设计覆盖业务流程、UI、数据和集成的功能测试计划或用例；按技能要求提供结构清晰、可执行的结果和后续建议。"
+  display_name: 功能测试（中文版）
+  short_description: 按业务流程与风险设计功能覆盖和场景方案；逐步用例交接 test-case-writing。
+  default_prompt: 请使用 functional-testing 技能设计功能覆盖、风险场景与验证点；若任务是详细逐步用例，交接 test-case-writing，保留已有来源与
+    Trace，不代写详细操作步骤。
 policy:
   allow_implicit_invocation: true

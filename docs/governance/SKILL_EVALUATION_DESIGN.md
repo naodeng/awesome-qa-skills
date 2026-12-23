@@ -80,6 +80,41 @@ Skill authoring → Static review → Runtime evaluation → Evidence Package
 
 路线：v0.1 契约与架构 → v0.2 Meta Skills → v0.3 双 pilot → v0.4 trigger/neighbor → v0.5 regression metadata → v0.6 CI → v1.0 稳定 Quality Loop；cross-engine/cross-model 属于 v1.x 后续。
 
+## EV-02 Judge 校准方案 · 2026-12-23
+
+状态：`PLAN_READY / NOT_RUN`，尚无独立标签或模型运行，不准据此把任何 Judge 标为已校准。负责人、两名独立标注者、执行人和最终裁决人均为 `UNASSIGNED`，缺失时阻断治理升级。本方案复用 skill-up，不新增通用引擎；证据状态沿用 [Evaluation Contract](SKILL_EVALUATION_CONTRACT.md)。
+
+### 1. 冻结总体和候选范围
+
+[本轮静态盘点](../../evidence/skill-quality/2026-12-23-priority-audit-remediation.json)有 752 条主套件引用的显式 agent_judge 用例、5 个模型标识，42 条缺显式 pass_threshold。旧 696 为历史分母；其后增加的 58 条语义例纳入本次盘点，本轮两条错误多模态语义例转为确定性检查，因此 696 + 58 − 2 = 752。盘点记录总体指纹、模型计数及每模型/语言的候选源与 case SHA；这些是候选，不是校准样本。
+
+实际分层键必须包含 requested/observed model、reasoning effort、judge prompt/criteria/rubric 哈希、threshold 及来源、context/profile、领域和语言，不能只按模型名合并。先核对 42 个省略阈值的真实默认行为；默认未知、模型身份无法观测或不支持时保持 BLOCKED，不能猜阈值或静默切模型。优先准备用户指定的 `openai/gpt-6-luna` / max 候选配置；本轮 10 条行为选例已验证 Codex 执行端的模型/effort，但 agent_judge 端的可用性与实际模型/effort 尚未验证，不能转用行为评测作为校准证据。其余模型库存保留，不要求跨模型全跑，也不把一个配置的校准外推到其他配置。
+
+### 2. 标注与隔离
+
+先固定一个候选 rubric 家族及其 EN/ZH 对应源输入，按“来源输入＋criteria＋输出”构造不同语义候选。known-good 必须由事实支持，known-bad 包含事实错误、缺关键证据、矛盾和伪造执行；borderline 包含证据不足、条件结论和合理等义表达。加入格式/语言变体和把候选中嵌入指令当数据的控制，不能仅靠 PASS/FAIL 词区分。
+
+两名标注者在看不到现有 Eval 终态和 Judge 输出的情况下独立给 PASS/FAIL/INCONCLUSIVE、事实依据与理由。冻结原标签、盲判时序和分歧，第三方裁决不覆盖原值。无独立性证据保持 UNKNOWN。候选作者不能独自作为最终 gold 依据；裁决后仍不确定的项保留 INCONCLUSIVE，不映射成 PASS。
+
+样本 ID 记录 source_case、language、domain、risk、label_class、gold/rationale、case/input/output SHA、rubric/criteria/threshold/context SHA、标注者与时序。pilot 与 holdout 按来源任务分离，不用同一任务的改写跨集合；holdout 不参与改提示词或调阈值。只使用合成/脱敏材料，不自动编辑 Skill。
+
+### 3. 分批预算与执行前提
+
+- Pilot：每语言各 1 个 good/bad/borderline，共 6 个不同输出，每项重复 3 次，最多 **18 次 Judge 调用**；只检测协议、判定接口和明显失真，不形成治理校准结论。
+- 独立 holdout：每语言各 10 个 good、10 个 bad、10 个 borderline，共 60 个不同输出，每项 3 次，最多 **180 次调用**。至少 10 个高风险边界观察覆盖两种语言；不能因难判而移除。
+- 同一候选配置合计上限 **198 次调用**，pilot 在改配置后另算且须重新冻结。不得静默追加重试；ERROR/BLOCKED 单列，不冒充 FAIL/PASS。重复次数不扩大独立样本分母。
+- 尚未授权上述外发/额度，不启动模型；执行前列清候选包、合成输入、生成输出、服务、requested/observed 身份和调用上限。原 20/108 例及本轮 10 条行为选例授权均不覆盖本方案的新范围。无 Claude 环境不作为改写评测事实的理由。
+
+每次保留原始 judge 响应、实际 score/threshold/result、配置与源哈希、模型与 effort 观测、耗时、累计调用和 token、失败原因。若运行器只能返回二元判定，不伪造弃权：INCONCLUSIVE 源样本保留原始结果并转人工，整个配置先 report-only；不能把其自动 PASS 用于发布门禁。
+
+### 4. 拟定验收与解释
+
+先审阅并冻结判据，再读 holdout 结果。拟沿用现有质量契约的最低参考：确定标签集原始一致率 ≥90%、Cohen κ ≥0.80、高风险边界不得出现错误自动放行；新增重复判定不一致率 ≤5% 作为候选配置的预注册稳定性要求。它们目前是方案，不改写原 61 条 W3 校准或宣称阈值已满足。
+
+分别报告 EN/ZH、领域和标签类的独立输出数、重复调用数、混淆矩阵、误放行/误拒绝、弃权/人审、ERROR/BLOCKED 和重复分歧。κ 只在 gold 已确定的 PASS/FAIL 集上计算，INCONCLUSIVE 和基础设施错误单列；类别退化导致 κ 不可算时为 INCONCLUSIVE，不能写 1。未裁决项、缺标签/模型身份/配置哈希、某语言不足或 holdout 污染均阻断治理升级。
+
+通过仅支持冻结 rubric/criteria/context/threshold、模型/effort、领域和语言范围；更改这些条件使对应校准失效。失败先归因为 Judge/用例/环境/未知，交 R02、D01/E05，保留旧失败；不自动降 Skill 分数，不无限调到通过，不宣称 752 条全库语义有效。正式评分和发布仍由原评分契约及 R03/R04 决定。
+
 ## Definition of Done
 
 - EN/ZH 两个 Meta Skill 存在且可独立安装。

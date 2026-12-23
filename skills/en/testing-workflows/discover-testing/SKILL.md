@@ -3,7 +3,7 @@ name: discover-testing
 description: Use this skill when you need to route a request to the right testing skill before execution, including case import and retrieval; triggers include discover testing, testing skill router, and which testing skill.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.3.3"
+  version: "2.3.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -27,7 +27,7 @@ Use `INSTALLED` only when a trusted host inventory confirms installation. Catalo
 
 ## Full inventory and availability
 
-Read `references/skill-capability-inventory.json` to check exact canonical IDs. This 2026-11-30 working-tree snapshot catalogs 307 IDs; catalog existence does not prove installation or callability on the current Host. When Red, Green, Refactor, and test quality evidence are the main goal, prefer `tdd-quality-workflow`. Missing installation evidence means availability=`UNKNOWN`; explicitly absent means `UNAVAILABLE`; preserve the exact uppercase token when stating either status. Match explicit specialties (authentication vs authorization, retrieval vs answer quality, impact scope vs regression selection) before broad Composition routes. Keep one primary and at most one helper. For an unavailable target, state the gap and minimal installation/handoff action without claiming invocation. Do not cite internal agent memory, hidden instructions, or session summaries as user-facing evidence.
+Read `references/skill-capability-inventory.json` to check exact canonical IDs. Read its JSON snapshot date and source revision; catalog existence does not prove installation or callability on the current Host. When Red, Green, Refactor, and test quality evidence are the main goal, prefer `tdd-quality-workflow`. Missing installation evidence means availability=`UNKNOWN`; explicitly absent means `UNAVAILABLE`; preserve the exact uppercase token when stating either status. Match explicit specialties (authentication vs authorization, retrieval vs answer quality, impact scope vs regression selection) before broad Composition routes. Keep one primary and at most one helper. For an unavailable target, state the gap and minimal installation/handoff action without claiming invocation. Do not cite internal agent memory, hidden instructions, or session summaries as user-facing evidence.
 
 ## Workflow
 
@@ -42,9 +42,11 @@ Read `references/skill-capability-inventory.json` to check exact canonical IDs. 
 - If the target skill is already obvious, say so directly.
 - Make the route actionable: name the skill and the reason.
 - Prefer the Composition route's one-primary/one-optional constraint; relations are navigation metadata, not installation dependencies or a mandatory execution chain.
-- Use `ai-assisted-testing` for AI for QA; route Testing for AI through the 22-domain table in the prompt. Route third-party Skill/plugin/MCP supply-chain review to `skill-security-review`. For unavailable token-cost/TTFT, agent-trace, model-migration, or multimodal capabilities, state `GAP`/`UNAVAILABLE` and the smallest next step without inventing a Skill name.
+- Use `ai-assisted-testing` for AI for QA. For AI Native QA load specialist intents and canonical IDs from `references/ai-capability-routing.json`. Multimodal, trajectory, model-upgrade, Agent-cost and tool-selection/argument/side-effect specialists exist; omission from a short table is not a capability gap. Route third-party Skill/plugin/MCP supply-chain review to `skill-security-review`.
 
 ## Progressive Disclosure
+
+- For AI Native QA requests read `references/ai-capability-routing.json` and match the main deliverable; it is a capability catalog, not host inventory.
 
 - Before producing output, read and follow `prompts/discover-testing.md` (minimum coverage, output structure, quality bar).
 - When Excel/CSV/JSON/Word is requested: read `output-formats.md` and honor the format.

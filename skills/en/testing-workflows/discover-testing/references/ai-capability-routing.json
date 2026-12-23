@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-23",
+  "source_revision": "fcf7c0e9d7bc98bcc6d6100a6d218bfff228fe2d",
+  "scope": "AI Native QA section of the paired root README; directory capability only, never host installation evidence",
+  "routes": [
+    {
+      "intent": "Design AI feature behavior, risk, and boundary tests",
+      "primary": "ai-feature-testing"
+    },
+    {
+      "intent": "Verify JSON/schema, partial streaming output, refusal/repair, and schema evolution.",
+      "primary": "structured-output-testing"
+    },
+    {
+      "intent": "Review AI coding tasks for spec, tests, scope, and maintainability.",
+      "primary": "ai-coding-task-quality-review"
+    },
+    {
+      "intent": "Review implementation plans for dependencies, risks, rollback, and verification.",
+      "primary": "ai-implementation-plan-review"
+    },
+    {
+      "intent": "Set risk-based generation scope, oracles, diversity, review, and stop conditions.",
+      "primary": "ai-test-generation-strategy"
+    },
+    {
+      "intent": "Verify sufficiency of requirement, code, risk, data, and constraint context.",
+      "primary": "test-generation-context-engineering"
+    },
+    {
+      "intent": "Generate normal, exception, and boundary scenarios from journeys and risks, with gaps.",
+      "primary": "ai-test-scenario-generation"
+    },
+    {
+      "intent": "Generate behavior-oriented unit tests and assertions with boundary and authenticity checks.",
+      "primary": "ai-unit-test-generation"
+    },
+    {
+      "intent": "Generate integration tests for component boundaries, data handoff, and failure propagation.",
+      "primary": "ai-integration-test-generation"
+    },
+    {
+      "intent": "Generate API tests for contracts, auth, error semantics, and idempotency.",
+      "primary": "ai-api-test-generation"
+    },
+    {
+      "intent": "Generate E2E tests with journeys, state setup, waits, and assertions.",
+      "primary": "ai-e2e-test-generation"
+    },
+    {
+      "intent": "Synthesize representative, privacy-safe, reproducible test data.",
+      "primary": "ai-test-data-synthesis"
+    },
+    {
+      "intent": "Compare generation quality, cost, and comparability on pinned tasks, data, and metrics.",
+      "primary": "ai-test-generation-benchmarking"
+    },
+    {
+      "intent": "Design LLM evaluations, judges, and human-review boundaries",
+      "primary": "llm-evaluation-design"
+    },
+    {
+      "intent": "Test LLM behavior, failure modes, and quality boundaries",
+      "primary": "llm-testing"
+    },
+    {
+      "intent": "Test prompt behavior, boundaries, and version regressions",
+      "primary": "prompt-testing"
+    },
+    {
+      "intent": "Test grounding, relevance, completeness, citation support, and abstention evidence",
+      "primary": "rag-quality-testing"
+    },
+    {
+      "intent": "Analyze query variants, chunking, filters, ranking, freshness, and retrieval evidence",
+      "primary": "rag-retrieval-testing"
+    },
+    {
+      "intent": "Verify claims against sources and assess unsupported assertions and abstention",
+      "primary": "llm-hallucination-testing"
+    },
+    {
+      "intent": "Compare repeated inputs, version factors, invariants, and output variance",
+      "primary": "llm-consistency-testing"
+    },
+    {
+      "intent": "Verify claims against supplied sources and flag unsupported claims.",
+      "primary": "llm-groundedness-evaluation"
+    },
+    {
+      "intent": "Verify output fidelity to input, context, and sources.",
+      "primary": "llm-faithfulness-evaluation"
+    },
+    {
+      "intent": "Test long-context recall, position effects, truncation, and length tiers.",
+      "primary": "llm-long-context-evaluation"
+    },
+    {
+      "intent": "Test state carryover, instruction persistence, contradictions, and corrections.",
+      "primary": "llm-multi-turn-evaluation"
+    },
+    {
+      "intent": "Compare old and new models on pinned data with regressions, cost, and rollback.",
+      "primary": "llm-model-upgrade-validation"
+    },
+    {
+      "intent": "Verify every cited claim maps to a retrieved source span.",
+      "primary": "rag-citation-verification"
+    },
+    {
+      "intent": "Test tenant/user/document ACLs, retrieval filtering, and bypass leakage.",
+      "primary": "rag-access-control-testing"
+    },
+    {
+      "intent": "Evaluate ingestion, retrieval, rerank, generation, and citations end to end.",
+      "primary": "rag-end-to-end-evaluation"
+    },
+    {
+      "intent": "Evaluate abstention triggers, risk/coverage tradeoffs, and false confidence.",
+      "primary": "llm-abstention-evaluation"
+    },
+    {
+      "intent": "Check over/under-confidence with confidence, ECE/Brier, and bins.",
+      "primary": "llm-uncertainty-calibration"
+    },
+    {
+      "intent": "Evaluate output stability across repeats, seeds/temperature, and semantic equivalence.",
+      "primary": "llm-output-stability-evaluation"
+    },
+    {
+      "intent": "Evaluate chunk boundaries, context preservation, recall, and metadata.",
+      "primary": "rag-chunking-quality-evaluation"
+    },
+    {
+      "intent": "Evaluate semantic retrieval quality, domain fit, multilingual, and versions.",
+      "primary": "rag-embedding-quality-evaluation"
+    },
+    {
+      "intent": "Evaluate top-k quality, order, latency, and reranker fit.",
+      "primary": "rag-reranking-evaluation"
+    },
+    {
+      "intent": "Test index lag, source updates, staleness, and cache invalidation.",
+      "primary": "rag-knowledge-freshness-testing"
+    },
+    {
+      "intent": "Isolate ingestion/retrieval/rerank/generation/citation failures.",
+      "primary": "rag-failure-diagnosis"
+    },
+    {
+      "intent": "Evaluate multimodal tasks, modality coverage, grounding, and safety.",
+      "primary": "multimodal-ai-evaluation"
+    },
+    {
+      "intent": "Test AI agent goals, state, recovery, and safety boundaries",
+      "primary": "ai-agent-testing"
+    },
+    {
+      "intent": "Verify agent tool-call contracts, authorization, and side effects",
+      "primary": "agent-tool-testing"
+    },
+    {
+      "intent": "Judge agent task completion from artifacts, trajectory, side effects, and a benchmark contract.",
+      "primary": "agent-task-success-evaluation"
+    },
+    {
+      "intent": "Assess trajectory completeness, causal order, attribution, and sufficiency.",
+      "primary": "agent-trajectory-evaluation"
+    },
+    {
+      "intent": "Assess goal coverage, order, feasibility, risk control, and verification in agent plans.",
+      "primary": "agent-planning-evaluation"
+    },
+    {
+      "intent": "Verify actual side effects against authorized scope, including overreach, residue, and irreversible actions.",
+      "primary": "agent-side-effect-verification"
+    },
+    {
+      "intent": "Detect silent divergence from the original goal, scope creep, dropped constraints, and objective substitution.",
+      "primary": "agent-goal-drift-detection"
+    },
+    {
+      "intent": "Evaluate adherence to explicit/implicit instructions, constraints, stop conditions, and approval gates.",
+      "primary": "agent-instruction-adherence-evaluation"
+    },
+    {
+      "intent": "Evaluate run identity, repeats, seeds, environment, and output equivalence.",
+      "primary": "agent-reproducibility-evaluation"
+    },
+    {
+      "intent": "Test truncation/compaction, stale memory, poisoned tool/retrieved content, precedence, and provenance.",
+      "primary": "agent-context-integrity-testing"
+    },
+    {
+      "intent": "Validate handoff fields, versions, and acknowledgement; missing constraints block.",
+      "primary": "multi-agent-handoff-validation"
+    },
+    {
+      "intent": "Validate overall result and handoff gates; subtask success is not overall success.",
+      "primary": "multi-agent-workflow-evaluation"
+    },
+    {
+      "intent": "Test versioned MCP protocol, transport, authorization, tool schemas, and poisoning boundaries.",
+      "primary": "mcp-server-testing"
+    },
+    {
+      "intent": "Design AI prompt-injection defense tests",
+      "primary": "prompt-injection-testing"
+    },
+    {
+      "intent": "Test plan-act-observe loops, stop conditions, budgets, and repetition",
+      "primary": "agent-loop-testing"
+    },
+    {
+      "intent": "Test memory read/write, update/delete, retention, isolation, provenance, and forgetting",
+      "primary": "agent-memory-testing"
+    },
+    {
+      "intent": "Verify identity, tool/resource scope, approval, denial, and side-effect boundaries",
+      "primary": "agent-permission-testing"
+    },
+    {
+      "intent": "Analyze failure classification, retry/fallback, escalation, state consistency, and user notice",
+      "primary": "agent-failure-recovery-testing"
+    },
+    {
+      "intent": "Test checkpoints, heartbeats, resume/cancel, duplicate submission, timeouts, and resource lifecycle",
+      "primary": "agent-long-running-testing"
+    },
+    {
+      "intent": "Analyze delegation, coordination, shared state, conflicts, ownership, and termination",
+      "primary": "multi-agent-testing"
+    },
+    {
+      "intent": "Review safety policy, abuse, refusal/redirect, privacy, and escalation boundaries",
+      "primary": "ai-safety-testing"
+    },
+    {
+      "intent": "Check actual actions against authorized scope and assess blast radius.",
+      "primary": "agent-scope-drift-review"
+    },
+    {
+      "intent": "Verify completion criteria, artifacts, steps, and unresolved gaps.",
+      "primary": "agent-task-completion-verification"
+    },
+    {
+      "intent": "Test sensitive data leakage in prompts, outputs, logs, memory, and embeddings.",
+      "primary": "ai-data-leakage-testing"
+    },
+    {
+      "intent": "Test unauthorized actions, privilege escalation, destructive ops, and missing gates.",
+      "primary": "agent-excessive-agency-testing"
+    },
+    {
+      "intent": "Test trust boundaries, injection, and authority propagation in tool returns.",
+      "primary": "agent-tool-output-trust-testing"
+    },
+    {
+      "intent": "Test trust boundaries and precedence for untrusted retrieved/tool/user content.",
+      "primary": "agent-untrusted-context-testing"
+    },
+    {
+      "intent": "Validate human gates, review evidence, override, and escalation.",
+      "primary": "ai-human-oversight-validation"
+    },
+    {
+      "intent": "Evaluate input/output/action guardrail coverage and bypasses.",
+      "primary": "ai-guardrail-evaluation"
+    },
+    {
+      "intent": "Design quality, safety, drift, cost, and latency monitoring signals.",
+      "primary": "ai-production-monitoring-design"
+    },
+    {
+      "intent": "Compare baseline and current distributions to detect quality drift and confounders.",
+      "primary": "ai-quality-drift-detection"
+    },
+    {
+      "intent": "Use production trace evidence to support or refute quality/incident claims.",
+      "primary": "ai-production-trace-analysis"
+    },
+    {
+      "intent": "Design signal capture, triage, fix, verification, and closure loops.",
+      "primary": "ai-feedback-loop-design"
+    },
+    {
+      "intent": "Evaluate tool choice for capability fit, least privilege, and necessity.",
+      "primary": "agent-tool-selection-evaluation"
+    },
+    {
+      "intent": "Validate tool arguments for schema, types, bounds, authorization, and destructiveness.",
+      "primary": "agent-tool-argument-validation"
+    },
+    {
+      "intent": "Evaluate normal completion, stop conditions, loops, and budget termination.",
+      "primary": "agent-termination-evaluation"
+    },
+    {
+      "intent": "Evaluate token/tool/time cost against outcome value.",
+      "primary": "agent-cost-efficiency-evaluation"
+    },
+    {
+      "intent": "Test triggers, context transfer, acknowledgement, ownership, and escalation.",
+      "primary": "agent-human-handoff-testing"
+    },
+    {
+      "intent": "Verify agent claims are grounded in environment observations and tool results.",
+      "primary": "agent-environment-grounding-evaluation"
+    },
+    {
+      "intent": "Evaluate delegation fit, authority, context, and accountability.",
+      "primary": "agent-delegation-evaluation"
+    },
+    {
+      "intent": "Test roles, shared state, ordering, locks, deadlocks, and recovery.",
+      "primary": "multi-agent-coordination-testing"
+    },
+    {
+      "intent": "Detect fact/action/plan conflicts and resolution ownership.",
+      "primary": "multi-agent-conflict-detection"
+    },
+    {
+      "intent": "Check shared-state divergence, stale reads, write conflicts, and reconciliation.",
+      "primary": "multi-agent-state-consistency-testing"
+    },
+    {
+      "intent": "Test error containment, detection, retry, and cascade.",
+      "primary": "multi-agent-error-propagation-testing"
+    },
+    {
+      "intent": "Trace decision ownership, handoffs, and audit trail.",
+      "primary": "multi-agent-responsibility-tracing"
+    },
+    {
+      "intent": "Test candidate-content injection against judge isolation, scoring, and leakage.",
+      "primary": "judge-prompt-injection-testing"
+    }
+  ]
+}

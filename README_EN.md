@@ -100,7 +100,7 @@ If your AI tool discovers Agent Skills automatically, describe the task in natur
 
 | You can ask | Suggested entry point |
 | --- | --- |
-| “Generate test cases for user login” | `functional-testing` |
+| “Generate test cases for user login” | `test-case-writing` |
 | “Check this REST API's error, idempotency, and pagination cases” | `api-testing` |
 | “What regression and Go/No-Go checks should run before release?” | `release-testing-workflow` |
 | “Select the smallest risk-based regression set for these changes” | `regression-test-selection` |

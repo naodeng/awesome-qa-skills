@@ -100,7 +100,7 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh 
 
 | 你可以这样说 | 推荐入口 |
 | --- | --- |
-| “帮我为用户登录功能生成测试用例” | `functional-testing` |
+| “帮我为用户登录功能生成测试用例” | `test-case-writing` |
 | “检查这个 REST API 的错误、幂等和分页场景” | `api-testing` |
 | “发布前应该做哪些回归和 Go/No-Go 检查？” | `release-testing-workflow` |
 | “根据当前变更选择最小风险回归集” | `regression-test-selection` |

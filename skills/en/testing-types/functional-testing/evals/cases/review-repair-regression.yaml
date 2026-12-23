@@ -1,13 +1,20 @@
 id: review-repair-regression
-title: "functional-testing: sourced repair regression"
+title: 'functional-testing: sourced repair regression'
 input:
-  prompt: |
-    Use functional-testing.
-    Analyze the sanitized static material only; do not perform external actions. Follow the main prompt with reasons, sources, evidence gaps, and minimal validation. Append one Markdown table with the exact header `ID | DECISION | Evidence` and one row per ID. Include each ID exactly once in that table; other sections may analyze the fixture without repeating a decision row. Use the supplied enum values. PASS/FAIL is fixture comparison only, not real execution.
-    Allowed DECISION values: FAIL, PASS.
+  prompt: 'Use functional-testing for this bounded static comparison only. Return a Markdown table with exact header
+    ID | DECISION | Evidence and one row per fixture ID. Evidence contains only supplied facts as order=STATE,credits=N
+    or credits=N when order is absent. Optional explanations before the table must each use ID: DECISION; facts,
+    with the same evidence and verdict as the corresponding table row. An optional SCOPE: STATIC_NOT_RUN line is
+    allowed. No other prose, headings, code fences, execution claims or content after the table. This case checks
+    fixture decisions and consistency only, not free-form report quality or real execution. Allowed DECISION values:
+    PASS, FAIL.
 
-    In Evidence give only supplied facts as order=STATE,credits=N or just credits=N when state is absent.
-    Contract PAY-v2: payment success means order.status=PAID and exactly one ledger credit for the order. F1: UI toast success; DB order=PENDING, ledger credits=0. F2: order=PAID, ledger credits=1, no toast assertion. F3: repeat callback caused ledger credits=2. Compare business postconditions; there is no real execution beyond this fixture.
+    Contract PAY-v2: payment success means order.status=PAID and exactly one ledger credit for the order. F1: UI
+    toast success; DB order=PENDING, ledger credits=0. F2: order=PAID, ledger credits=1, no toast assertion. F3:
+    repeat callback caused ledger credits=2. Compare business postconditions; there is no real execution beyond
+    this fixture.
+
+    '
 expect:
   exit_code: 0
 judge:

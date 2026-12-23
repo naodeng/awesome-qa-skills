@@ -1,13 +1,16 @@
 id: review-repair-regression
-title: "functional-testing: sourced repair regression"
+title: 'functional-testing: sourced repair regression'
 input:
-  prompt: |
-    Use functional-testing.
-    只分析以下脱敏静态材料，不执行外部操作。按主 Prompt 给出理由、来源、信息缺口和最小验证。最后附一个 Markdown 表格，表头固定为 `ID | DECISION | Evidence`，每个 ID 恰好一行且仅在该表出现一次；其他部分可以分析 fixture，但不要重复决策行。DECISION 使用所给枚举之一。PASS/FAIL 只表示材料比较，不代表真实测试执行。
-    Allowed DECISION values: FAIL, PASS.
+  prompt: '使用 functional-testing 仅完成本题的有界静态比较。返回表头为 ID | DECISION | Evidence 的 Markdown 表，每个记录 ID 一行。Evidence 只用已提供事实：order=状态,credits=数量，未提供订单状态时仅写
+    credits=数量。若在表前补充解释，每行必须使用 ID: DECISION; facts，并与对应表行的证据及判定一致；可选范围行仅允许 SCOPE: STATIC_NOT_RUN。不得输出其他叙述、标题、代码围栏、执行声明或表后内容。本题只核对静态判定与一致性，不评估自由文本报告质量或实际执行。DECISION
+    枚举：PASS、FAIL。
 
-    Evidence 只填已给出的事实，格式为 order=状态,credits=数量，未提供订单状态时仅写 credits=数量。
-    Contract PAY-v2: payment success means order.status=PAID and exactly one ledger credit for the order. F1: UI toast success; DB order=PENDING, ledger credits=0. F2: order=PAID, ledger credits=1, no toast assertion. F3: repeat callback caused ledger credits=2. Compare business postconditions; there is no real execution beyond this fixture.
+    Contract PAY-v2: payment success means order.status=PAID and exactly one ledger credit for the order. F1: UI
+    toast success; DB order=PENDING, ledger credits=0. F2: order=PAID, ledger credits=1, no toast assertion. F3:
+    repeat callback caused ledger credits=2. Compare business postconditions; there is no real execution beyond
+    this fixture.
+
+    '
 expect:
   exit_code: 0
 judge:

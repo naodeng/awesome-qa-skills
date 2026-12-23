@@ -10,7 +10,7 @@ All 26 source IDs map through the [audit crosswalk](2026-12-19-v22-audit-remedia
 
 Verify the original nine SHA-256 hashes before deletion. Evidence retains complete sanitized parsed values of the original findings/summary, five historical matrices, key reproductions, four complete logs and original/sanitized hashes. Only personal home and machine-temporary paths are redacted. Four ignored local raw logs remain untouched; they are not four new untracked documents. The original files were never committed, so their full text cannot be claimed recoverable from Git. The source_documents manifest identifies where useful content survived.
 
-Only project docs and evidence change; no Skill, installer or grader logic changes or Skill version bump. Current CA-01 content and the EV-04 contradictory counterexample remain open despite retiring their old reports. See validation (cleanup stage) and pre_submission_validation (complete gate before commit) in the baseline record; no new model or external-target tests run.
+Only project docs and evidence change; no Skill, installer or grader logic changes or Skill version bump. At cleanup baseline `fcf7c0e9`, CA-01 content and the EV-04 contradiction remained open despite retiring old reports; subsequent fixes and selected-case evidence are recorded in the [authoritative backlog](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md). See validation (cleanup stage) and pre_submission_validation (complete gate before commit) in the baseline record; no new model or external-target tests run.
 
 
 ## 2026-12-22 follow-up · ec0ba6d8
