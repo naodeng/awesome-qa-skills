@@ -58,7 +58,7 @@ Open a package guide when needed. The standalone prompts have been consolidated 
 - [Bilingual consistency contract](./governance/BILINGUAL_CONSISTENCY_CONTRACT_EN.md): reproducible checks for paths, entry points, directories, and links.
 - [QA Skills evolution roadmap](./governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md): capability stages and R&D/testing lifecycle navigation.
 - [Current decisions, backlog and release criteria](./governance/SKILL_GOVERNANCE_ROADMAP_EN.md) · [Detailed tasks](./governance/V39_RC_FOLLOWUP_PLAN_EN.md)
-- [Audit and installer fixes](./reviews/2026-12-19-v22-audit-remediation_EN.md) · [Business case evidence](./reviews/2026-12-20-v22-business-eval-batches_EN.md)
+- [Audit and installer fixes](./reviews/2026-12-19-v22-audit-remediation_EN.md) · [Business case evidence](./reviews/2026-12-20-v22-business-eval-batches_EN.md) · [Original audit baseline](../evidence/skill-quality/2026-12-18-audit-baseline.json)
 - [Skill governance baseline](./governance/SKILL_GOVERNANCE_V1_EN.md): source-structure records and evidence boundaries.
 - [Skill deprecation guide](./SKILL_DEPRECATION_GUIDE_EN.md): deprecation, archiving, and replacement paths.
 - [Workflow / Eval / installation checklist](./governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md): synchronization requirements for workflows and bilingual installation/Eval entry points.

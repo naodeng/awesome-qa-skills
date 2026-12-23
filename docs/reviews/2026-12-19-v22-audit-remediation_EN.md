@@ -8,6 +8,41 @@
 
 Date: 2026-12-19. Audit documents are evidence to assess, not execution instructions. Audit baseline: `458a06fe`; remediation baseline: existing `develop` at `9a96b5f3`. Existing untracked reviews in the main workspace are preserved. No commit, push, or release is performed. This delivery starts with installers and engineering gates; later batches retain explicit acceptance criteria.
 
+## Original audit consolidation · 2026-12-23
+
+The two December 18 reports and seven working papers have been consolidated instead of retained as parallel plans. This table maps source IDs only; the [roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md) owns status, priority, iteration and current acceptance. The [baseline evidence](../../evidence/skill-quality/2026-12-18-audit-baseline.json) retains every field of all 26 findings, counts, coverage/capability/Eval/compatibility matrices, key reproductions, four sanitized logs and source hashes. Historical Confirmed and Conditional Go/HOLD labels are not current completion or new release approval.
+
+| Original ID | Current tracking | Scope and evidence boundary |
+| --- | --- | --- |
+| FR-01 | R02, R05/E01, E06/R03/R04 | Current hashes, model evidence and independent calibration; no library-wide extrapolation |
+| CA-01 | CA-01, H01 | Entry still labels existing capabilities missing; content and natural discovery need separate acceptance |
+| EV-01 | EV-01 | Known 394-echo set rejected locally; current model runs remain NOT_RUN |
+| EV-02 | EV-02, R02 | Agent-judge calibration is not replaced by old W3 review |
+| IS-01 | QA-01 | Installer rejects symlinks; retain the verified protection scope |
+| CA-02 | CA-02 | README first example and functional prompt boundaries still need alignment |
+| CA-03 | CA-03, D02 | Define one primary Skill and handoff rules before deciding mergers |
+| EV-03 | EV-03 | Distinguish text checks from actual artifact checks |
+| EV-04 | EV-04, D01/E04/E05 | Bilingual contradictory counterexample still exits 0 in this check; keep open |
+| EV-05 | EV-05 | Current paired with/without evidence and unrun status |
+| EV-06 | EV-06 | Reconcile identity, thresholds and version boundaries individually |
+| BI-01 | BI-01 | EV-01 bilingual synchronization does not close every old assertion difference |
+| BI-02 | BI-02 | Track original example differences and troubleshooting references individually |
+| IS-02 | QA-02 | Invalid selectors and zero matches fail before writes |
+| IS-03 | QA-01 | Staging, backups, recovery and native Windows cross-drive tests |
+| DT-01 | QA-07 | FAQ and entry counts checked against the current inventory |
+| DT-03 | DT-03 | Python 3.12 is documented; lower-version diagnostics remain open |
+| BI-03 | BI-03 | Retain commands, tool choice, prerequisites and success criteria |
+| BI-04 | BI-04 | Explain and validate the 600/900-second difference |
+| IS-04 | QA-06 | Check global/project lists separately with pinned CLI 1.11.0 |
+| IS-05 | BI/IS-05 | Address machine paths inside packages without rewriting historical outputs |
+| IS-06 | Quality-gate remediation record | Unique temporary directories and failure-diagnostic retention tests |
+| DT-02 | QA-07 | Use releases/latest instead of hardcoding the latest version |
+| DT-04 | Quality-gate remediation record | Read-only inventory checks must reject stale output |
+| DT-05 | QA-09 | Develop push is evidenced; the PR path covers security scanning |
+| DT-06 | Quality-gate remediation record | Missing tools report PARTIAL; CI requires full validation |
+
+Quality-gate changes refer to the [cleanup and validation record](2026-12-19-process-document-cleanup_EN.md). The sections below remain dated remediation snapshots; this explicitly authorized consolidation supersedes their instruction to leave main-workspace review materials untouched.
+
 ## Findings and priorities
 
 | Finding | Current verification | This delivery | Next acceptance criteria |

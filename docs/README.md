@@ -58,7 +58,7 @@
 - [中英文一致性契约](./governance/BILINGUAL_CONSISTENCY_CONTRACT.md)：路径、入口、目录和链接的可复现检查。
 - [QA Skills 演进路线图](./governance/QA_SKILLS_EVOLUTION_ROADMAP.md)：能力层与研发测试阶段导航。
 - [当前决策、需求池与发布条件](./governance/SKILL_GOVERNANCE_ROADMAP.md) · [详细任务](./governance/V39_RC_FOLLOWUP_PLAN.md)
-- [审计与安装整改](./reviews/2026-12-19-v22-audit-remediation.md) · [业务用例证据](./reviews/2026-12-20-v22-business-eval-batches.md)
+- [审计与安装整改](./reviews/2026-12-19-v22-audit-remediation.md) · [业务用例证据](./reviews/2026-12-20-v22-business-eval-batches.md) · [原审计基线](../evidence/skill-quality/2026-12-18-audit-baseline.json)
 - [Skill 治理基线](./governance/SKILL_GOVERNANCE_V1.md)：源代码结构记录和证据边界。
 - [Skill 弃用指南](./SKILL_DEPRECATION_GUIDE.md)：弃用、归档和替代路径。
 - [Workflow / Eval / 安装同步清单](./governance/WORKFLOW_EVAL_INSTALL_SYNC.md)：工作流与双语安装、评测入口的同步要求。

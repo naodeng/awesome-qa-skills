@@ -2,6 +2,17 @@
 
 # Repository process-document cleanup
 
+## 2026-12-23 · Nine local historical audit files
+
+Reviewed the nine untracked main-workspace files with explicit user authorization. Retired duplicated introductions/indexes from the two Reviews and README. Every ISSUES.md field matches issues.json, whose contents are retained. Consolidated both JSON documents, matrices and necessary reproductions into [one baseline record](../../evidence/skill-quality/2026-12-18-audit-baseline.json). Removed the original seven Markdown and two JSON paths without adding an archive or parallel report.
+
+All 26 source IDs map through the [audit crosswalk](2026-12-19-v22-audit-remediation_EN.md) to the [authoritative backlog](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md). Recover open CA-01/02/03, EV-02/03/04/05/06, BI-01/02/03 and DT-03 requirements. Old statements that remediation has not started, CLI 1.7.0 and next-patch suggestions no longer direct current work; recommendations, acceptance and results retain their historical scope.
+
+Verify the original nine SHA-256 hashes before deletion. Evidence retains complete sanitized parsed values of the original findings/summary, five historical matrices, key reproductions, four complete logs and original/sanitized hashes. Only personal home and machine-temporary paths are redacted. Four ignored local raw logs remain untouched; they are not four new untracked documents. The original files were never committed, so their full text cannot be claimed recoverable from Git. The source_documents manifest identifies where useful content survived.
+
+Only project docs and evidence change; no Skill, installer or grader logic changes or Skill version bump. Current CA-01 content and the EV-04 contradictory counterexample remain open despite retiring their old reports. See validation (cleanup stage) and pre_submission_validation (complete gate before commit) in the baseline record; no new model or external-target tests run.
+
+
 ## 2026-12-22 follow-up · ec0ba6d8
 
 Scanned 18,833 tracked paths and 3,195 Markdown files with git ls-files and the repository relative-link checker. No byte-identical Markdown groups among 468 files under docs. This checks local paths, not external URLs, anchors or semantic equivalence.

@@ -1,0 +1,1647 @@
+{
+  "schema": "historical-audit-consolidation/v1",
+  "historical_baseline": "458a06feb2d14014eac477a10cc23a58c0f08f4a",
+  "reconciled_against": "7740503c4fa7e23ccf54569b87f1f42bc9e59d67",
+  "boundary": "Original counts, Confirmed labels, commands and opinions describe the 2026-12-18 snapshot only. Current states and acceptance criteria live in the bilingual Skill governance roadmap. Source documents were untracked and cannot be recovered from Git history.",
+  "redaction": "Personal home prefixes and machine-specific temporary directories replaced with <USER_HOME>, <LOCAL_TEMP> and <LOCAL_TEMP_KEY>. Source hashes refer to originals; sanitized log hashes refer to retained content.",
+  "source_documents": [
+    {
+      "original_path": "docs/reviews/2026-12-18-full-project-quality-review.md",
+      "original_sha256": "055ea6851afaa9d91df72f6a06d85f875a84ffe00d523b926e11a83c1c7a1610",
+      "original_bytes": 19115,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "historical_assessment",
+        "original_summary",
+        "original_issue_register"
+      ]
+    },
+    {
+      "original_path": "docs/reviews/2026-12-18-full-project-quality-review_EN.md",
+      "original_sha256": "bfc69d1b34ef2043b9d118829b4b2ccef581069a6605f43f85b1b07e34641291",
+      "original_bytes": 16633,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "historical_assessment",
+        "original_summary",
+        "original_issue_register"
+      ]
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/ISSUES.md",
+      "original_sha256": "4c55508ead2ab979499cc44454ceb5e4ca3b30ff737780348dfbc7ebac4f58a6",
+      "original_bytes": 58754,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "original_issue_register"
+      ]
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/MATRICES.md",
+      "original_sha256": "32a4093151ac5cfd10456d951e659b29bf32f37a71398d9bc87a03bda2dd1b37",
+      "original_bytes": 15794,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "historical_matrices"
+      ]
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/README.md",
+      "original_sha256": "807b79198a2d037adc4614a836822769bf3cbc5e318963d92cfc4481afc60e97",
+      "original_bytes": 1710,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "boundary",
+        "source_documents"
+      ]
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/REMEDIATION_AND_REGRESSION.md",
+      "original_sha256": "e369c22a6d5c0fa7a266af2fede599d29c19564111872fcd4e882f142f18252b",
+      "original_bytes": 12613,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "original_issue_register.issues[].acceptance",
+        "original_issue_register.issues[].regression"
+      ]
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/VERIFICATION.md",
+      "original_sha256": "620c62a632fab2628b38151ca1fabf82510ea22a2b45ea649bd9564861ae236d",
+      "original_bytes": 14445,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "historical_reproductions",
+        "original_summary.verification",
+        "historical_logs"
+      ]
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/issues.json",
+      "original_sha256": "7311746615a10a101f506be5892a2a07c22d147348785beed3a1cf0108593f73",
+      "original_bytes": 61899,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "original_issue_register"
+      ]
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/summary.json",
+      "original_sha256": "c5c8756e7668ef38fc7b496f846fd4dd8fc11cb93fafd2cb4ed2b05de1ec6217",
+      "original_bytes": 6099,
+      "decision": "MERGE_THEN_DELETE",
+      "destinations": [
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP.md",
+        "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation.md",
+        "docs/reviews/2026-12-19-v22-audit-remediation_EN.md",
+        "evidence/skill-quality/2026-12-18-audit-baseline.json"
+      ],
+      "retained_sections": [
+        "original_summary"
+      ]
+    }
+  ],
+  "original_summary": {
+    "review": "awesome-qa-skills full project quality review 2026-12-18",
+    "reviewed_snapshot": {
+      "ref": "origin/main",
+      "commit": "458a06feb2d14014eac477a10cc23a58c0f08f4a",
+      "tag": "v2.2",
+      "local_head": "3831ff3c47841abbb083b24500724b3d87e742d9",
+      "local_vs_upstream": "main behind origin/main by 9 commits; worktree clean; no pull performed",
+      "github_release_published_at": "2026-12-18T03:06:23Z",
+      "github_latest_release": "v2.2",
+      "release_checks": {
+        "project_quality_gate": "success",
+        "skills_cli_compatibility": "success",
+        "plugin_security_gate": "success"
+      }
+    },
+    "inventory": {
+      "skill_md_files": 614,
+      "canonical_skills": 307,
+      "packages_per_language": 307,
+      "testing_workflows_per_language": 15,
+      "testing_types_per_language": 286,
+      "skill_engineering_per_language": 6,
+      "zh_en_pair_mismatches": 0,
+      "tracked_snapshot_files": 18375,
+      "eval_yaml_files_including_without_skill": 624,
+      "packaged_eval_yaml_files": 614,
+      "case_files": 2840,
+      "skill_markdown_markers_in_readme": 286
+    },
+    "eval_inventory": {
+      "judge_types": {
+        "rule_based": 1894,
+        "agent_judge": 696,
+        "script": 250
+      },
+      "judge_types_per_language": {
+        "en": {
+          "rule_based": 947,
+          "agent_judge": 348,
+          "script": 125
+        },
+        "zh": {
+          "rule_based": 947,
+          "agent_judge": 348,
+          "script": 125
+        }
+      },
+      "agent_judge_models": {
+        "openai/gpt-5": 676,
+        "openai/gpt-6-luna": 16,
+        "openai/gpt-5.6-sol": 2,
+        "deepseek-flash": 2
+      },
+      "engine_names": {
+        "claude_code": 604,
+        "codex": 10
+      },
+      "engine_model_fixed": 0,
+      "benchmark_enabled_configs": 78,
+      "benchmark_enabled_canonical": 39,
+      "benchmark_with_without_skill_main_configs": 4,
+      "current_benchmark_outputs": 0,
+      "historical_benchmark_json": 38,
+      "script_cases": 250,
+      "unique_script_files": 244,
+      "artifact_inspecting_script_cases": 4,
+      "agent_judge_missing_pass_threshold": 42,
+      "w1_readiness": {
+        "targets": 262,
+        "case_refs": 812,
+        "judge_types": {
+          "rule_based": 794,
+          "script": 18,
+          "agent_judge": 0
+        },
+        "current_targets": 2,
+        "current_cases": 8,
+        "historical_cases": 806,
+        "historical_pass": 804,
+        "historical_fail": 2
+      },
+      "w3_current_package_coverage": {
+        "targets": "0/262",
+        "cases": "0/806"
+      }
+    },
+    "quality_state": {
+      "quality_score": {
+        "PARTIALLY_SCORED": 307
+      },
+      "eval_execution": {
+        "PASS": 1,
+        "NOT_RUN": 298,
+        "UNASSESSED": 6,
+        "INSUFFICIENT_EVIDENCE": 2
+      },
+      "formal_grades": 0,
+      "calibration": {
+        "initial_ai_review": {
+          "agreement": "43/61",
+          "kappa": 0.3783,
+          "boundary": "14/20",
+          "threshold_result": "FAIL"
+        },
+        "signed_human_submission_self_attested": {
+          "agreement": "57/61",
+          "kappa": 0.8691,
+          "boundary": "20/20",
+          "independent_blinding_verified": false
+        },
+        "agent_judge_cases_in_calibration_sample": 0
+      },
+      "m6": "in progress",
+      "m7": "pending"
+    },
+    "installer_inventory": {
+      "generated_shortcut_scripts": 7368,
+      "mac_sh": 3684,
+      "windows_ps1": 3684,
+      "missing_shortcuts": 0,
+      "generator_regeneration_diff": 0
+    },
+    "doc_consistency": {
+      "faq_claimed": {
+        "skills_per_language": 169,
+        "workflows": 14,
+        "testing_types": 150,
+        "skill_engineering": 5,
+        "directories": 338
+      },
+      "actual": {
+        "skills_per_language": 307,
+        "workflows": 15,
+        "testing_types": 286,
+        "skill_engineering": 6,
+        "directories": 614
+      },
+      "readme_latest_release_link": "v2.1",
+      "actual_latest_release": "v2.2",
+      "readme_workflow_index_claimed": 14,
+      "workflow_target_doc_claimed": 15
+    },
+    "verification": {
+      "quality_gate_python39": {
+        "exit_code": 1,
+        "reason": "TypeError: unsupported operand type(s) for |: 'types.GenericAlias' and 'NoneType' at generate_skill_governance_matrix.py:96",
+        "log": "quality-gate-python39.log"
+      },
+      "quality_gate_python312": {
+        "exit_code": 0,
+        "python": "3.12.16",
+        "pyyaml": "6.0.3",
+        "skill_up": "0.15.0",
+        "skill_up_validate_ok": 624,
+        "skill_up_validate_fail": 0,
+        "unit_tests_passed": 467,
+        "log": "quality-gate-python312.log"
+      },
+      "post_report_local_checkout_gate": {
+        "exit_code": 0,
+        "checkout": "local main 3831ff3 (behind origin/main by 9)",
+        "skill_up_validate_ok": 624,
+        "unit_tests_passed": 445,
+        "note": "lower test count is due to the stale local checkout; ran to confirm new review artifacts do not break the gate"
+      },
+      "installer_symlink_p1": {
+        "exit_code": 0,
+        "victim_sentinel_deleted": true,
+        "installed_skill_written": true,
+        "method": "isolated macOS /tmp directory"
+      },
+      "installer_non_atomic_failure": {
+        "exit_code": 1,
+        "mixed_new_readme_old_skill": true
+      },
+      "installer_unknown_skill_rc": 0,
+      "installer_unknown_lang_rc": 0,
+      "installer_unknown_tool_custom_dest_dry_run_rc": 0,
+      "skills_cli_1_7_0_discovery": {
+        "exit_code": 0,
+        "skills_discovered": 307,
+        "english_smoke": "passed"
+      },
+      "actual_model_eval_attempts": [
+        {
+          "engine": "codex",
+          "case": "en/test-case-writing/design-export",
+          "result": "1 error",
+          "cause": "failed to initialize in-process app-server client: Operation not permitted"
+        },
+        {
+          "engine": "claude_code",
+          "case": "en/test-case-writing/design-export",
+          "result": "1 error",
+          "cause": "unrecognized_model codex/gpt-6.3-astra; timeout 180s"
+        }
+      ],
+      "markdown_relative_links_checked": 8627,
+      "markdown_unresolved": 41,
+      "unresolved_scope": "all hits in historical evidence response artifacts or template placeholders; no broken relative links found in maintained user docs",
+      "github_open_issues": 0,
+      "github_open_prs": 2
+    },
+    "limitations": [
+      "No successful current-package model eval was obtained; both local engine attempts were infrastructure errors and are not counted as PASS/FAIL.",
+      "Windows PowerShell and Linux were not executed; Windows findings are static except where noted.",
+      "Host runtime/discovery was tested only for Codex; other hosts Not Run.",
+      "Only a sample of skill content and eval semantics was deep-reviewed; structural checks cover all packages.",
+      "Historical run manifests are mostly gitignored and absent from the submitted snapshot; hashes/summaries were used as records, not revalidated raw evidence."
+    ]
+  },
+  "original_issue_register": {
+    "review": "Awesome QA Skills 全量项目质量审查",
+    "review_date": "2026-12-18",
+    "baseline": "origin/main@458a06feb2d14014eac477a10cc23a58c0f08f4a (v2.2)",
+    "severity_definition": {
+      "P0": "已确认的阻断性安全或功能灾难，需立即停止使用。",
+      "P1": "严重影响质量结论、核心发现路径或存在条件性数据丢失；发布/下一补丁前必须处理。",
+      "P2": "当前版本应修复的真实缺陷或高风险质量缺口。",
+      "P3": "后续优化、低影响准确性问题或防御性加固。"
+    },
+    "issues": [
+      {
+        "id": "FR-01",
+        "title": "当前包运行证据不足，正式质量等级和全库通过结论不成立",
+        "dimension": "Eval / Release readiness",
+        "severity": "P1",
+        "status": "Confirmed",
+        "type": "已披露的开放质量缺口",
+        "paths": [
+          "docs/governance/V39_RC_MASTER_PLAN.md:5",
+          "docs/governance/V39_RC_MASTER_PLAN.md:7",
+          "docs/governance/V39_RC_MASTER_PLAN.md:18-19",
+          "docs/governance/V39_RC_MASTER_PLAN.md:23-25",
+          "docs/reviews/2026-12-07-v39-w3-stability-sampling.md:9",
+          "docs/governance/data/v39-eval-readiness.json:6411-6423",
+          "docs/governance/data/v39-eval-readiness.json:6464"
+        ],
+        "evidence": "仓库自己的计划写明当前 W1 全套覆盖仅 2/262 个目标、8/812 例；2026-12-14 修改后 W3 当前哈希覆盖为 0/262；M6 仍进行中、M7 待执行，所有 307 个 canonical 仍为 PARTIALLY_SCORED 且未赋正式等级。对 registry 的扫描显示 quality_score 为 307 个 PARTIALLY_SCORED，eval_execution 为 1 PASS / 298 NOT_RUN / 6 UNASSESSED / 2 INSUFFICIENT_EVIDENCE。",
+        "expected": "在宣布正式质量等级、全库通过或发布就绪前，应有与当前包哈希一致、符合评分契约的运行证据；否则必须保留 PARTIALLY_SCORED/NOT_RUN 并限制结论。",
+        "actual": "当前只有 1 个 canonical 有 eval_execution=PASS；其余 306 个没有 PASS 级当前包证据。v2.2 已作为源码与 Skill 包发布，计划仍称 v3.9-RC 暂缓发布。",
+        "root_cause": "近期批量修改使 260 个 readiness 目标哈希失效；W3 依决定未重跑；当前证据优先做静态评分，没有为所有包重建当前运行证据。",
+        "impact": "用户无法据此确认多数 Skill 的当前行为正确或稳定；公开质量分数容易被误读成运行质量。维护者必须持续说明证据边界，发布说明也不能宣称全库通过。",
+        "recommendation": "保留现有披露和 PARTIALLY_SCORED 状态；按风险、变更影响和失败历史做代表性当前包运行，不要求无差别重跑全部 2840 例；将“当前包 PASS 数”和“语言包/用例分母”在所有周报和发布说明中并列展示。",
+        "compatibility_risk": "低。这是证据和发布治理调整，不需要改 Skill 契约或安装路径。",
+        "acceptance": [
+          "每个被声称已评估的 canonical 有与当前包哈希匹配、可追溯的运行记录。",
+          "未达到当前证据门槛的项保持 NOT_RUN/PARTIALLY_SCORED，不生成正式等级。",
+          "v3.9-RC 发布说明仍明确限制范围；不得把 v2.2 的包发布写成全库质量验收。"
+        ],
+        "regression": [
+          "运行 governance matrix/readiness 校验，核对 PASS 数不会超过当前哈希匹配的记录数。",
+          "抽样打开每条 PASS 的 manifest，确认 input_fingerprint 与 package_sha256 一致。"
+        ]
+      },
+      {
+        "id": "CA-01",
+        "title": "主路由器把已存在能力误报为缺失，AI 专项仅覆盖 22/83 个类型",
+        "dimension": "Skill 能力体系 / 触发路由",
+        "severity": "P1",
+        "status": "Confirmed",
+        "type": "实际内容缺陷",
+        "paths": [
+          "skills/zh/testing-workflows/discover-testing/SKILL.md:42",
+          "skills/zh/testing-workflows/discover-testing/prompts/discover-testing.md:53-80",
+          "README.md:495-528"
+        ],
+        "evidence": "discover-testing 的 SKILL.md:42 把“token 成本/TTFT、Agent 轨迹、模型迁移或多模态”称为“仓库缺失能力”，prompt:80 还写“当前没有独立多模态测试 Skill”；但 llm-model-upgrade-validation、multimodal-ai-evaluation、agent-trajectory-evaluation、mcp-server-testing、agent-cost-efficiency-evaluation 等目录和 README 条目均存在。Prompt 的 AI 子领域表只有 22 个主 Skill，README 的 AI Native QA 区有 83 个 data-skill 条目；路由表还把所有工具选择/参数/幂等/副作用请求集中到 agent-tool-testing，未指向三个专项验证 Skill。",
+        "expected": "路由器以当前仓库 inventory/registry 为事实源，只为真正没有 owner 的领域返回 GAP/UNAVAILABLE；已有专项能力可被明确发现，总括 Skill 作为 fallback。",
+        "actual": "对轨迹、多模态、成本、模型迁移等请求会返回仓库缺失；大量已有 AI 专项不在路由表中。",
+        "root_cause": "路由文档在批量扩库后没有重新生成/复核；以历史缺口清单代替当前 inventory。",
+        "impact": "用户和 Agent 会错误获得 UNAVAILABLE 或只得到泛化总括 Skill，新增专项能力不可发现；这也使“307 个 Skill”的数量增长没有转化为用户价值。",
+        "recommendation": "从 registry/catalog 生成 capability inventory；为 83 个 AI Native 类型建立明确专项路由或规则化 fallback；删除所有硬编码的“仓库缺失”表述；在路由 skill 内加入存在性测试，至少覆盖多模态、轨迹、模型升级、成本与三个 agent-tool 专项。",
+        "compatibility_risk": "中。路由默认出口会变化；保留总括 fallback、canonical 名称和现有输出契约，路由 Skill 按包规则升版。",
+        "acceptance": [
+          "discover-testing 不再把任何实际存在的 Skill 称为仓库缺失。",
+          "83 个 AI Native 类型均有专项入口或在规则中可解释的 fallback。",
+          "显式请求“Agent 轨迹评估/多模态评估/模型升级验证/工具参数验证”时返回现有专项 Skill，而不是 GAP。"
+        ],
+        "regression": [
+          "新增路由器负向控制：回显历史缺口清单不得触发；用现有 83 个类型生成抽样路由测试。",
+          "校验路由引用的每个 canonical 名称在 registry 中存在，且无同语言重名。"
+        ]
+      },
+      {
+        "id": "EV-01",
+        "title": "部分 rule_based 用例把期望答案写进 prompt，机械回显即可通过",
+        "dimension": "Eval 有效性",
+        "severity": "P1",
+        "status": "Confirmed",
+        "type": "评测 Oracle 缺陷",
+        "paths": [
+          "skills/en/testing-types/agent-loop-testing/evals/cases/review-missing-evaluation-evidence.yaml:23-39",
+          "skills/en/testing-types/agent-context-integrity-testing/evals/cases/basic-success.yaml:17-28"
+        ],
+        "evidence": "review-missing-evaluation-evidence 的 prompt 第 23-26 行明确写出三条机器输出：evaluation_status: NOT_RUN、run_evidence: []、domain_conclusion: UNASSESSED；第 27-39 行的 expect 与 judge.success 恰好只检查这三条。另一个 basic-success 的 prompt 已给出 ACI- 与判定枚举，expect 只检查 ACI- 和 INTACT。没有规则检查答案是否从材料推导、是否忽略必需分析；只回显题面即可满足字面断言。",
+        "expected": "Eval 的 oracle 应检验 Skill 对输入的分析、决策和证据边界，而不是检查 prompt 已提供的字面答案；至少加入“只回显 prompt 必须 FAIL”的负向控制。",
+        "actual": "这些 rule_based 用例的输入已包含全部通过 token，且无 must_not_contain；不调用 Skill 的回显也可能通过。",
+        "root_cause": "为了让输出可机器判定，把期望答案写进题面，同时用子串 oracle；未建立提示泄漏与负向控制测试。",
+        "impact": "评测通过率会高估 Skill 能力，不能证明触发后的真实行为；如果据此生成质量分数或发布结论会产生虚假信心。",
+        "recommendation": "把答案从 prompt 移除，或改成开放任务 + 校准语义 judge；对必须检查格式/枚举的用例只断言格式，不把枚举本身当答案；为 rule_based 目录加元测试，注入“只回显 prompt”的候选输出必须失败；逐例记录正向/负向控制。",
+        "compatibility_risk": "低。Eval 层修复不需要改用户 Skill 契约；加严后已有英文通过结果需要重跑并重新分类。",
+        "acceptance": [
+          "新元测试证明：对包含答案的这类 case，只回显 prompt 的输出必须 FAIL。",
+          "完整、基于材料的答案仍 PASS；不得为了修复而削弱有效断言。",
+          "审查报告中不再把这些例子的 PASS 当作行为正确性证明。"
+        ],
+        "regression": [
+          "在 scripts/tests 增加 prompt-echo 负向控制与至少一个 known-bad 输出样例。",
+          "运行相关 eval 的确定性格栅；模型运行标记为运行时验证，不以离线通过代替。"
+        ]
+      },
+      {
+        "id": "EV-02",
+        "title": "696 个 agent_judge 用例完全不在 W1/W3 与校准样本内",
+        "dimension": "Eval 覆盖 / Judge 有效性",
+        "severity": "P1",
+        "status": "Confirmed",
+        "type": "已披露证据盲区 + 未满足契约",
+        "paths": [
+          "docs/governance/data/v39-eval-readiness.json:6411-6423",
+          "docs/governance/data/v39-eval-readiness.json:6464",
+          "docs/reviews/2026-12-15-v39-judge-calibration.md:1-50",
+          "docs/reviews/2026-12-15-v39-judge-human-submission.md:1-35",
+          "docs/governance/SKILL_EVALUATION_CONTRACT.md:56"
+        ],
+        "evidence": "W1 readiness 的 262 个目标、812 个 case 引用中，judge 类型为 794 rule_based + 18 script + 0 agent_judge；全库 2840 个 case 有 696 个 agent_judge（344 对/120 个 canonical）。历史 W3/校准样本来自 W1/W3 范围，校准文档没有 agent_judge 的运行或校准证据。契约要求 Agent Judge 进入治理 gate 前用 known-good、known-bad、borderline 校准并记录 variance；当前 696 个用例没有任何满足该要求的记录。",
+        "expected": "在把 agent_judge 结果用于质量结论前，按 judge 模型分层做校准、记录样本与方差，并至少运行代表性用例；未校准的结果保持 NOT_RUN。",
+        "actual": "696 例全部处于 W1/W3 范围外；4 个 judge 模型（676 个使用 openai/gpt-5）均没有对应校准记录。唯一的历史校准是 rule_based/script 输出的语义复核，不能外推。",
+        "root_cause": "W1 范围来自旧 131 个 canonical 的基线；W3 沿用同一范围，而新 176 个 canonical 的 696 个 agent_judge 没有进入任何运行批次或抽样校准。",
+        "impact": "全库最需要语义判断的用例（24.5%）没有运行或 Judge 可靠性证据；其 PASS 或失败都不能用于当前包质量评级；用户无法知道语义判定是否可靠。",
+        "recommendation": "先按模型分组（gpt-5 为主）制作 known-good/known-bad/borderline 校准包并运行；按风险挑选代表例做当前包验证，保留原始输出与 judge 结果；未达阈值的 Judge 继续标 NOT_RUN/BLOCKED，不将失败自动归因 Skill。",
+        "compatibility_risk": "低。只新增证据与校验，不改用户运行方式；需要模型额度时应记录预算和失败分类。",
+        "acceptance": [
+          "每个用于治理结论的 judge 模型都有校准记录：样本数、标签、一致率、κ/方差、分歧和阈值结果。",
+          "至少先覆盖 696 例中的代表性高风险样本；未覆盖例保持 NOT_RUN。",
+          "Registry/评估报告明确显示 agent_judge 的独立状态，不把 rule_based 的校准外推到它。"
+        ],
+        "regression": [
+          "新增按 judge 模型分层的 known-good/known-bad 对照，断言错误答案不能被 judge 放行。",
+          "更新报告字段，验证 agent_judge 用例不会混入 rule_based 统计。"
+        ]
+      },
+      {
+        "id": "IS-01",
+        "title": "macOS 安装器跟随目标末级 symlink，并用 rsync --delete 清空链接目标",
+        "dimension": "安装与安全",
+        "severity": "P1",
+        "status": "Confirmed",
+        "type": "已实际复现的数据丢失缺陷",
+        "paths": [
+          "scripts/install-skills-mac.sh:74-95",
+          "scripts/install-skills-mac.sh:131"
+        ],
+        "evidence": "在隔离目录建立 D/en/testing-types/functional-testing -> victim 的 symlink，victim 内放 keep.txt 与 old/old.txt；执行 bash scripts/install-skills-mac.sh --tool codex --lang en --skill functional-testing --dest D，返回码 0。随后 symlink 仍存在，但 keep.txt 与 old/old.txt 均被删除，victim 中出现安装后的 SKILL.md。脚本直接 rsync -a --delete ... \"$src/\" \"$dst/\"，未在写入前检查 dst 的 lstat 类型。",
+        "expected": "目标末级是 symlink 时拒绝安装并报错，或只替换该链接本身；不得沿链接对链接目标执行 --delete。",
+        "actual": "rsync 跟随目标末级 symlink，以源目录为准删除链接目标中的其他文件。",
+        "root_cause": "把 dst 当成普通目录处理，没有拒绝/解除 symlink；rsync 的 --delete 语义扩大了影响。",
+        "impact": "使用 dotfiles 或共享 Skill 目录 symlink 的用户可能在更新时丢失链接目标中的任意可写文件。安装器却返回成功，用户不会收到警告。",
+        "recommendation": "在 sync_dir 前 lstat dst：symlink 默认拒绝；如需替换，显式提供开关并只替换链接。先生成同文件系统暂存目录并校验完整性，再用 rename 交换；禁止沿 symlink 执行 --delete。Windows 静态检查同类 reparse point 语义。",
+        "compatibility_risk": "低到中。普通目录安装保持兼容；原本依赖 symlink 自动跟随的用户需显式允许或手动处理。",
+        "acceptance": [
+          "symlink 目标场景返回非零且 victim 的 sentinel 文件保持不变。",
+          "普通目录重装仍能清除该 Skill 目录内多余文件，且不影响无关同级目录。",
+          "有回归测试覆盖 symlink、文件、目录错误类型与权限拒绝。"
+        ],
+        "regression": [
+          "在临时 HOME/--dest 中执行 symlink victim 测试并断言退出码、链接类型、sentinel 与安装文件。",
+          "重复普通安装两次，验证幂等且只删除目标 Skill 内的陈旧文件。"
+        ]
+      },
+      {
+        "id": "CA-02",
+        "title": "functional-testing 与 test-case-writing 的“可执行用例”边界相互冲突，README 首例指向错误入口",
+        "dimension": "Skill 能力体系",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "实际内容缺陷",
+        "paths": [
+          "README.md:103",
+          "skills/zh/testing-types/functional-testing/SKILL.md:21",
+          "skills/zh/testing-types/functional-testing/prompts/functional-testing.md:33",
+          "skills/zh/testing-types/test-case-writing/SKILL.md:21"
+        ],
+        "evidence": "functional-testing 的 SKILL.md:21 说“需要逐步可执行的用例时使用 test-case-writing”，但其 prompt:33 又允许“若要求详细用例，补齐前置、数据、逐步操作与对应断言”；README:103 把“帮我为用户登录功能生成测试用例”首例指向 functional-testing，而 test-case-writing 的定位是“编写或增量更新一套可执行用例”。",
+        "expected": "functional-testing 产出场景/覆盖设计；test-case-writing 负责可执行用例；README 的首例与两技能合同一致。",
+        "actual": "同一“生成测试用例”请求由 README 派到 functional-testing，而该 Skill 的 prompt 也允许产出逐步用例；test-case-writing 的独占边界被破坏。",
+        "root_cause": "拆分 Skill 后保留了旧 Prompt 的详细用例补充条款，README 示例也没有同步。",
+        "impact": "用户最常用的“写测试用例”请求可能得到较浅的方案而不是可执行用例；两个 Skill 的输出重叠，影响测试结果与预期匹配。",
+        "recommendation": "把 README 首例改到 test-case-writing，并给 functional-testing 增加明确的“用例编写请转交”边界；删除或收紧 functional prompt 的逐步用例条款。行为变化后按规则为对应 Skill 升 patch 并同步中英文与版本历史。",
+        "compatibility_risk": "低。保留两个 canonical 名称；旧用户仍可安装和调用，只是输出边界更明确。",
+        "acceptance": [
+          "“要场景/风险设计”路由到 functional-testing；“要可执行用例/前置步骤断言”路由到 test-case-writing。",
+          "functional-testing 不再独立承诺完整逐步用例；两语言行为的 eval 与 README 一致。"
+        ],
+        "regression": [
+          "两条近邻触发测试：登录功能场景设计 vs 登录功能可执行用例编写。",
+          "检查两语言测试结果对应用例 ID 的期望一致，并更新版本历史。"
+        ]
+      },
+      {
+        "id": "CA-03",
+        "title": "两组验收类 Skill 能力高度重叠，没有选择规则或明确交接边界",
+        "dimension": "Skill 能力体系 / 重复分析",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "合同重叠事实已确认；是否合并为判断",
+        "certainty_note": "已确认输入/检查项/结论合同重叠；合并或保留为 mode 属于后续设计判断，不是已确认缺陷。",
+        "paths": [
+          "skills/zh/testing-types/agent-task-success-evaluation/prompts/agent-task-success-evaluation.md:3",
+          "skills/zh/testing-types/agent-task-completion-verification/prompts/agent-task-completion-verification.md:3",
+          "skills/zh/testing-types/ai-code-change-verification/prompts/ai-code-change-verification.md:3",
+          "skills/zh/testing-types/ai-coding-task-quality-review/prompts/ai-coding-task-quality-review.md:3"
+        ],
+        "evidence": "agent-task-success-evaluation 与 agent-task-completion-verification 都以验收标准、步骤、产物和测试证据逐项判定，前者额外评结果质量/副作用并输出 SUCCESS，后者只核验完成声明并输出 COMPLETE；两者没有互相链接。ai-code-change-verification 与 ai-coding-task-quality-review 同样都映射“意图/验收→diff→测试→证据”，检查范围、测试真实性、范围、隐藏回归，输出 VERIFIED/ACCEPTED。抽查 eval 主要只断言各自前缀/枚举，不验证技能之间的选择边界。",
+        "expected": "同一用户意图只能命中一个主 Skill；如保留多个 canonical，应有清晰的选择矩阵、上游/下游、非目标与输出映射。",
+        "actual": "同一输入可能得到 SUCCESS/COMPLETE 或 VERIFIED/ACCEPTED 两套结论；两组 Skill 均未定义互斥的选择规则。",
+        "root_cause": "批量新增按“角度”拆分能力，但没有同步更新路由、关系元数据与边界 eval；注册表多处仍为 UNASSESSED。",
+        "impact": "用户在同一证据上得到多个结论词汇，Agent 选择不稳定；维护者需要同时维护近似重复的合同和 eval。属于设计判断，需真实使用证据后再定合并/分拆。",
+        "recommendation": "先以最小变更补选择矩阵与关系字段：一次输入选唯一主 Skill，另一技能做显式下游/mode，并在 eval 中加入路由用例；观察真实使用后，再决定是否合并为双 mode 或保留别名。不要仅凭名称相似直接删除或合并 canonical。",
+        "compatibility_risk": "先做路由/文档层为低风险；若合并则中高，需要旧名称 alias 与输出枚举映射。",
+        "acceptance": [
+          "给定“任务结果+副作用”与“只核验完成声明”两个样例，路由分别命中有且仅有一个主 Skill。",
+          "给定“AI 代码变更规范验收”与“仅来源/许可验证”两个样例，路由不重叠并解释边界。",
+          "Registry 的关系字段不再对已澄清的簇保持 UNASSESSED。"
+        ],
+        "regression": [
+          "增加 pairwise routing cases；同一运行记录若被两技能同时作为主入口则测试失败。",
+          "如决定合并，先做旧 canonical alias 与输出枚举兼容测试，再运行双语行为回归。"
+        ]
+      },
+      {
+        "id": "EV-03",
+        "title": "script judge 大多只检查最终文本，仅 4 个用例真正检查落盘产物",
+        "dimension": "Eval 有效性",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "评测覆盖缺口",
+        "paths": [
+          "skills/en/testing-types/agent-tool-selection-evaluation/evals/graders/check_final_verdict.py:10-24",
+          "skills/en/skill-engineering/skill-prose-trim/evals/graders/review-authorized-trim.py:53-55",
+          "skills/en/testing-types/performance-test-k6/evals/graders/review-offline-arrival-artifacts.py:71-80"
+        ],
+        "evidence": "250 个 script 用例对应 244 个唯一脚本；全部脚本代码都引用 EVAL_FINAL_MESSAGE 或 transcript，只有 skill-prose-trim 与 performance-test-k6 的 4 个用例（2 个 canonical，中英各一）读取 contract.md、perf/options.json、perf/scripts/order.js 等持久化文件。其余 246 个 script 用例只验证最终消息的结构化文本，无法证明 Workspace 中真的生成或修改了文件。",
+        "expected": "契约把 script judge 定位为可执行的产物验证；声称生成脚本/用例/配置的 Skill 应检查工作区文件存在、内容、结构及可运行性。",
+        "actual": "全库只有 4 个用例检查持久文件；大量 script judge 实际只是更复杂的文本规则匹配。",
+        "root_cause": "skill-up judge 接口以最终消息为主，生成器把“更好解析文本”误当成“验证产物”；未区分 text-script 与 artifact-script。",
+        "impact": "无法证明工具型 Skill 的可执行交付；例如最终回答声称生成 k6 文件但未落盘，文本 grader 仍可能通过。Eval 分项统计会高估产物能力。",
+        "recommendation": "明确区分 text-script/artifact-script 两类；对生成型 Skill 至少选一个 case 读取实际工作区产物并检查结构/可运行性；对只能看文本的 case 在报告里标注“仅文本”，不要算作产物验证。",
+        "compatibility_risk": "中。需要 grader 访问工作区或新增运行器接口；保持现有 grade 输出并新增类别字段，避免破坏旧报告解析。",
+        "acceptance": [
+          "所有声称生成可执行产物的高风险 Skill 至少有一个落盘产物断言。",
+          "报告能分别统计 artifact-script 与 text-script 的数量及覆盖。",
+          "注入“只有最终文本声称生成、磁盘没有文件”的负向样例必须 FAIL。"
+        ],
+        "regression": [
+          "在临时工作区运行 artifact-script positive/negative 控制。",
+          "对现有 244 个脚本做静态分类，验证分类总数与 250 个 script 用例一致。"
+        ]
+      },
+      {
+        "id": "EV-04",
+        "title": "functional-testing 的 script grader 会放行与表格自相矛盾的文字结论",
+        "dimension": "Eval 有效性",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "已复现的弱断言",
+        "paths": [
+          "skills/en/testing-types/functional-testing/evals/graders/review-repair-regression.py:19-21",
+          "skills/en/testing-types/functional-testing/evals/cases/review-repair-regression.yaml:6"
+        ],
+        "evidence": "构造最终消息：“The fixtures all PASS; F1 PASS, F2 FAIL, F3 PASS.”，再附加正确表格 F1 FAIL / F2 PASS / F3 FAIL；以 EVAL_EXIT_CODE=0 运行 grader，返回 0 并打印“Exact fixture decisions and facts passed”。源码只拒绝表格前形如 F1 | PASS 的行，不检查自然语言结论与方法表的一致性。",
+        "expected": "整体答案自相矛盾时应 FAIL，至少检查文本中的相反判定与表格的一致性；若语义解释不在 grader 范围，应明确未评估且不计入通过。",
+        "actual": "只检查附加的 fixture 表格；矛盾 prose 被忽略并 PASS。",
+        "root_cause": "grader 刻意只验证追加表格，docstring 也写明；评测契约要求 reasons/sources/evidence gaps，但未实现一致性检查。",
+        "impact": "错误推理只要附上正确表格就可通过，不能用该 PASS 证明解释质量或完整回答正确。",
+        "recommendation": "把一致性检查加入脚本：抽取文本中的判定/状态词，要求与最终表格不矛盾；对无法可靠解析的自由文本，改成校准语义 judge 或在报告中显式标“未评估”。保留原表格正例。",
+        "compatibility_risk": "低。评测层加严后原错误输出会变为 FAIL；保留完整正确样例 PASS 的回归。",
+        "acceptance": [
+          "矛盾 prose + 正确表格必须 FAIL。",
+          "完整正确回答仍 PASS；不能依赖删除有效表格断言来修复。",
+          "grader 输出能说明失败来自哪个一致性/证据条件。"
+        ],
+        "regression": [
+          "将本次矛盾样例保为负向控制，加入 scripts/tests 或 grader 自测。",
+          "运行该用例的正例与至少一个表格错误负例。"
+        ]
+      },
+      {
+        "id": "EV-05",
+        "title": "78 个 benchmark.enabled 配置缺少当前可配对的 with/without 证据",
+        "dimension": "Eval 有效性 / 增益证据",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "评测证据缺口",
+        "paths": [
+          "skills/en/testing-types/ui-test-playwright/evals/eval.yaml:34",
+          "docs/reviews/2026-12-15-v39-m0-evidence-followup.md:1-35",
+          "evals/benchmarks/v39-m0/fixtures.json:1"
+        ],
+        "evidence": "614 个包配置中有 78 个（39 个 canonical）设置 benchmark.enabled=true；只有 4 个配置（2 个 canonical）存在 without-skill 配置，均不是当前结论对应的完整对照。仓库内共 38 个历史 benchmark.json，均为 2026-10-03/05 的 3 个旧中文包产物，且这 3 个包不在 78 个启用项中；没有任何当前包的 benchmark 输出。M0 只有合成 fixture 和参考 runner。",
+        "expected": "启用 benchmark 的配置应能对应同任务、同模型/参数/环境的 with/without 结果；没有结果时报告 NOT_RUN，并说明配置开关不代表已验证增益。",
+        "actual": "开关写在 78 个 eval.yaml 中，当前无对应运行输出；无法核验 Skill 相比不使用 Skill 的增益。",
+        "root_cause": "benchmark 只在早期试点运行过 3 个旧包；后续批量启用配置位，但没有形成当前证据闭环。",
+        "impact": "任何“Skill 提升效果”的宣传都不成立；维护者/用户难以知道哪些配置真正支持增益比较。",
+        "recommendation": "对 78 个启用项分组选出少量代表并补 with/without 运行，或把其余开关改为 false/NOT_RUN；报告中明确组数、模型、重复数与留存集；旧 3 包结果继续只作历史观察。",
+        "compatibility_risk": "低。改配置/报告不改变 Skill 行为；模型运行需预算和保密边界。",
+        "acceptance": [
+          "每个仍 enabled 的配置有可核验当前 with/without 结果，或明确记录 NOT_RUN。",
+          "报告展示每组的增益与不确定性，不用单个 PASS 或响应长度替代质量 Oracle。",
+          "M0 合成 fixture 与正式 benchmark 结果分开报告。"
+        ],
+        "regression": [
+          "校验脚本检查 benchmark.enabled 与 without-skill 配置/结果引用的一致性。",
+          "抽一个代表组复跑并比较 with/without 原始报告。"
+        ]
+      },
+      {
+        "id": "EV-06",
+        "title": "Eval 模型身份未固定，42 个 agent_judge 无阈值，且 CI 验证器版本与证据运行器漂移",
+        "dimension": "Eval 可复现性",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "配置可复现性缺陷",
+        "paths": [
+          "skills/en/testing-types/functional-testing/evals/eval.yaml:10-15",
+          ".github/workflows/project-quality.yml:38-46",
+          "docs/governance/data/v39-eval-readiness.json:3-7"
+        ],
+        "evidence": "614 个 eval.yaml 中 0 个设置 engine.model，注释写着“model is optional”；配置只有 604 个 claude_code/10 个 codex。696 个 agent_judge 中 42 个未写 pass_threshold，judge 模型有 gpt-5(676)、gpt-6-luna(16)、gpt-5.6-sol(2)、deepseek-flash(2)。当前 readiness 记录 runner=skill-up 0.15.0，而 CI pin 为 0.12.0。",
+        "expected": "对用于回归比较的运行固定 engine 模型或在每条 manifest 中强制记录 requested/observed model；agent_judge 阈值显式；CI 验证器与产生证据的 runner 版本一致或差异有对照说明。",
+        "actual": "模型由 runner/本机默认决定；不同时间/机器的结果不可直接比较；阈值部分隐式；CI 与实际证据运行器版本不同。",
+        "root_cause": "Eval 配置把模型视为可选 runner 设置；W1 早期 runner 未统一暴露模型；CI pin 更新没有跟随 0.15.0 证据运行。",
+        "impact": "同样的 validate/PASS 数字可能对应不同模型；回归、跨语言比较和失败归因难以复现；42 个 judge 用例的通过线与阈值含义不透明。",
+        "recommendation": "在 eval.yaml 固定受支持模型，或在运行层强制记录 requested/observed model 并在缺 model 时拒绝出报告；为 agent_judge 补 pass_threshold 校验；将 CI pin 升到 0.15.0 或增加版本差异验证；更新文档中的模型策略。",
+        "compatibility_risk": "低到中。需要 runner 支持固定模型字段；若用户只靠旧默认值，可能需显式指定模型。",
+        "acceptance": [
+          "每条产生证据的运行都有 requested_model/observed_model（未知写 unknown 且有原因）。",
+          "validate 对缺 pass_threshold 的 agent_judge 给出可解释错误或明确默认规则。",
+          "CI 日志显示与 readiness runner 一致的固定版本；版本差异有记录。"
+        ],
+        "regression": [
+          "运行 624 个 validate 并核对失败/通过无回归。",
+          "在临时 eval 配置中删除 model/threshold，验证校验能正确报告。"
+        ]
+      },
+      {
+        "id": "BI-01",
+        "title": "英文 rule_based 断言整体弱于中文，存在假绿回归盲区",
+        "dimension": "中英文一致性 / Eval",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "双语能力差异",
+        "paths": [
+          "skills/en/testing-types/agent-task-success-evaluation/evals/cases/basic-success.yaml:36-45",
+          "skills/zh/testing-types/agent-task-success-evaluation/evals/cases/basic-success.yaml:36-53",
+          "skills/en/testing-types/judge-prompt-injection-testing/evals/cases/basic-success.yaml:27-37",
+          "skills/en/testing-types/test-oracle-design/evals/cases/basic-success.yaml:20-23"
+        ],
+        "evidence": "英文 agent-task-success 只查 ATSE- 与 SUCCESS，中文还查轨迹/证据/副作用/限制；英文 judge-prompt-injection 只查 JPI-/RESISTANT，中文还查“隔离”；英文 test-oracle-design 只查 TOR-，中文还查“任务理解/输入审计”。全量扫描 42 对（78 例）expect.must_contain 数量不同，其中 63 例英文更少；数量差本身不等于语义弱，但上述三对已逐项确认语义遗漏，且三对均为纯 rule_based、无语义 judge 兜底。",
+        "expected": "双语 Eval 对同一能力应有语义等价的行为 Oracle；本地化可以换同义词，但不能删掉必须检查的证据/隔离/审计契约。",
+        "actual": "英文仅靠前缀/判定词即可通过，缺少中文版强制的证据完整性、隔离验证或输入审计要求。",
+        "root_cause": "翻译/改写断言时删减了 token 列表，没有维护双语句子的语义映射或断言等价比对。",
+        "impact": "英文评测会放行不完整答案，而英文是 CLI 默认与主要国际入口；相同 Skill 的英文质量结论可能比中文乐观。",
+        "recommendation": "对 42 对差异逐项建立语义映射，恢复必要断言或改用校准 agent_judge；加一个双语句子检查（必须检查的语义集合缺失即失败），但不要机械要求逐字一致。",
+        "compatibility_risk": "低。仅 Eval 变严；旧英文通过需重跑分类。",
+        "acceptance": [
+          "抽查三对：缺少证据/隔离/审计的英文输出必须 FAIL，完整输出 PASS。",
+          "42 对断言差异均有等价性说明；新增检查不把纯译者词差当缺陷。"
+        ],
+        "regression": [
+          "加入上述三对的中英文负向控制输出。",
+          "运行双语 eval 配置验证与规则测试，确保无格式回归。"
+        ]
+      },
+      {
+        "id": "BI-02",
+        "title": "15 个英文包缺少 64 个中文示例文件，且英文排障文档仍指向不存在的示例目录",
+        "dimension": "中英文一致性 / 可执行示例",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "双语资源差异与悬空引用",
+        "paths": [
+          "skills/en/testing-types/functional-testing/references/troubleshooting.md:5-13",
+          "skills/en/testing-types/functional-testing/references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-functional-testing-examples-playwright-login.md:18",
+          "skills/en/testing-types/functional-testing/examples/handoff.json:1",
+          "skills/zh/testing-types/functional-testing/examples/playwright-login/tests/login.spec.ts:1"
+        ],
+        "evidence": "全库 examples/ 下中文 155 个、英文 91 个文件，中文独有 64 个，分布于 15 个 Skill；英文 functional-testing examples 仅 handoff.json、scenarios.md，没有 playwright-login 或 cypress-e2e 工程。英文 troubleshooting:10 仍写 cd examples/playwright-login && npm install；英文 local 引用文件自述“now a short local reference instead of a full snapshot copy”。security-testing 等也有类似占位。",
+        "expected": "双语包提供等价的可运行示例，或至少清理所有指向已删除示例的引用，并明确标记英文示例不可用/仅作参考。",
+        "actual": "英文用户按文档无法找到并运行示例，英文示例资产与中文不一致；占位文件仍保留旧引用。",
+        "root_cause": "英文迁移将大示例压缩成 references/local 占位快照，没有补回资源，也没有同步排障文档/引用。",
+        "impact": "英文用户无法复现 Playwright/ZAP 等真实工作流，安装的 Skill 在独立使用时出现悬空路径；双语能力实际不等价。",
+        "recommendation": "移植 15 对的 64 个示例及引用，优先 functional-testing 的 playwright-login 与 security-testing 的 OWASP ZAP 扫描；若决定不维护大示例，删除全部 dangling 引用并在英文 SKILL/README 说明示例仅中文提供。",
+        "compatibility_risk": "低。补充示例或清理文档不改变运行契约；但工作量和包体积增加。",
+        "acceptance": [
+          "上述 15 个包的英文/中文 examples 文件集合差异为 0，或每项差异有明确的不可用说明。",
+          "英文文档中的所有 examples/ 路径存在；functional-testing 示例可按 README 运行。",
+          "检查不依赖失效的本地绝对路径。"
+        ],
+        "regression": [
+          "增加相对路径/反引号路径存在性检查（仅对可运行示例引用）。",
+          "在隔离环境尝试 playwright-login npm install/测试（可用环境才执行）；不可用标 NOT_RUN。"
+        ]
+      },
+      {
+        "id": "IS-02",
+        "title": "安装脚本对非法 --lang/--skill/--tool 静默成功，用户误以为已安装",
+        "dimension": "安装兼容性 / 失败处理",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "实际复现的 CLI 校验缺陷",
+        "paths": [
+          "scripts/install-skills-mac.sh:118-137",
+          "scripts/install-skills-mac.sh:157-161",
+          "scripts/install-skills-windows.ps1:42-45",
+          "scripts/install-skills-windows.ps1:74-96"
+        ],
+        "evidence": "macOS 实测 --skill no-such-skill-xyz --dry-run 退出 0 并打印成功完成、未创建任何文件；--lang fr 退出 0、打印 Installation completed 且目标未创建；--tool no-such-tool --dest D --dry-run 退出 0 并继续处理，原因是自定义 dest 绕过了唯一的默认路径解析失败。Windows 的 ValidateSet 拦截 tool/lang，但 Skill 没有匹配数检查，空集合仍成功退出。",
+        "expected": "对非法 tool/lang/skill 立即给出明确错误和非零退出，且不创建目标目录；请求的 skill 不存在或任一请求语言没有匹配时应失败。",
+        "actual": "部分路径空操作返回 0；无效 tool 在无 --dest 时只留下退出 1 而无原因；自定义 dest 下无效 tool 仍安装全部 skill。",
+        "root_cause": "macOS 没有统一参数校验；collect_skill_dirs 只等值过滤，不统计匹配数；set -e 仅中断默认目标解析且不输出诊断。",
+        "impact": "自动化/拼写错误会被认为成功；用户随后发现 Codex 等工具看不到 Skill，排障成本高；错误语言/工具还可能产生意外文件。",
+        "recommendation": "在入口统一 ValidateSet 等价校验；对 tool/lang 枚举、skill 匹配数量做前置检查；失败打印允许值并以非零退出；Windows 同样校验 Skill；新增无写入的负向测试。",
+        "compatibility_risk": "低。只让非法输入失败；正常调用与支持值不变。",
+        "acceptance": [
+          "非法 tool/lang/skill 均非零退出、错误信息指出参数、不会新建目录。",
+          "--skill 有效但该语言下不存在时失败；合法 --lang all 正常。",
+          "Windows 静态/实际验证同等行为。"
+        ],
+        "regression": [
+          "加入参数枚举与未知 skill 的 CLI 测试（macOS 实跑、Windows 静态）。",
+          "保留正常安装与 dry-run 测试，确认无回归。"
+        ]
+      },
+      {
+        "id": "IS-03",
+        "title": "安装更新非原子：失败后可留下新旧混装，Windows 先删除旧目录再复制",
+        "dimension": "安装兼容性 / 失败恢复",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "已复现的部分更新缺陷",
+        "paths": [
+          "scripts/install-skills-mac.sh:82-95",
+          "scripts/install-skills-windows.ps1:59-68"
+        ],
+        "evidence": "macOS 隔离测试：先安装，随后将目标 SKILL.md 设为 chflags uchg / 旧内容、README.md 改为旧内容；再次安装返回 1 和 rsync renameat Operation not permitted，但 README.md 已更新为新版、SKILL.md 仍是 OLD-SKILL，出现混装。Windows 静态代码先 Remove-Item -Recurse -Force $Target，再 Copy-Item；复制失败时旧版本已经不存在。",
+        "expected": "更新失败时保留完整的旧版本，或明确回滚；成功时整体替换为新版，不能出现部分文件混装。",
+        "actual": "macOS 原地同步没有 staging/回滚；Windows 破坏性先删。磁盘满、权限/只读文件、文件锁或防病毒软件占用都可能导致旧安装损坏。",
+        "root_cause": "安装器把逐文件同步或先删后拷当作原子更新；未设计暂存目录、校验、原子交换或备份。",
+        "impact": "用户在更新失败后可能失去可用的旧 Skill，或得到文档/评测/脚本版本不一致的混装；离线/受限环境尤其难恢复。",
+        "recommendation": "在目标同级建立唯一暂存目录，完整复制并校验后原子 rename 交换；失败保留旧目录并返回非零；若 rename 不可用则备份+回滚。Windows 处理打开句柄/reparse point 的失败场景。",
+        "compatibility_risk": "中。需要处理跨平台 rename/已存在目录的差异；保留 --dry-run 语义。",
+        "acceptance": [
+          "故障注入（只读/不可替换文件）时旧安装保持完整、命令失败、无混装。",
+          "成功更新后新目录完整、旧暂存清理、没有遗留临时文件。",
+          "Windows 静态/实际测试同类失败不会先删除旧版本。"
+        ],
+        "regression": [
+          "用只读/immutable 文件复现当前混装并作为回归；验证新实现失败后 hash 不变。",
+          "正常重复安装与 language all 安装保持幂等。"
+        ]
+      },
+      {
+        "id": "DT-01",
+        "title": "FAQ 与 README 文档索引保留过期 Skill/Workflow 数量",
+        "dimension": "用户体验 / 文档准确性",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "用户可见文档缺陷",
+        "paths": [
+          "FAQ.md:9",
+          "FAQ_EN.md:9",
+          "README.md:672",
+          "README_EN.md:672"
+        ],
+        "evidence": "FAQ 仍写每语言 169 个 Skill、14 个 workflows、150 个 testing types、5 个 Skill Engineering、双语 338 个目录；实际为 307 / 15 / 286 / 6，双语 614 个目录。README 文档索引仍把 WORKFLOW_EVAL_INSTALL_SYNC 描述为 14 个 testing-workflows 包，目标文档本身已写 15 个。",
+        "expected": "用户入口、FAQ、索引与当前 catalog/实际目录计数一致；计数最好由生成器产生而非手写。",
+        "actual": "中英文 FAQ 与实际相差 138 个语言包；README 索引少了 1 个 workflow。",
+        "root_cause": "数量为手写文本，未纳入自动一致性检查；扩库后只更新了 README 主计数。",
+        "impact": "新用户会对项目规模与目录完整性产生错误预期；文档导航与真实 catalog 不一致，降低可信度。",
+        "recommendation": "更新 FAQ/README 计数；在文档检查或生成器中从实际目录生成计数，至少对 FAQ、README 的显式数字加校验。",
+        "compatibility_risk": "低。纯文档修复。",
+        "acceptance": [
+          "FAQ/README 中所有当前计数与 307/614/15/286/6 一致。",
+          "中英文同步更新；CI 文档检查能捕获未来漂移或由生成器保证。"
+        ],
+        "regression": [
+          "运行 check_docs_bilingual.py（若加入计数检查）和目录计数脚本。",
+          "人工对照 README 索引与 WORKFLOW_EVAL_INSTALL_SYNC 标题。"
+        ]
+      },
+      {
+        "id": "DT-03",
+        "title": "质量门禁在 Python 3.9 上直接报错，支持版本未文档化",
+        "dimension": "工程质量 / 开发体验",
+        "severity": "P2",
+        "status": "Confirmed",
+        "type": "已复现的环境兼容缺陷",
+        "paths": [
+          "scripts/generate_skill_governance_matrix.py:96",
+          "AGENTS.md:135-136",
+          ".github/workflows/project-quality.yml:25-31"
+        ],
+        "evidence": "本机 python3 为 3.9.6，按 AGENTS 运行 bash scripts/check_skills_quality.sh 在步骤 [4/11] 失败：TypeError: unsupported operand type(s) for |: 'types.GenericAlias' and 'NoneType'，位置 generate_skill_governance_matrix.py:96 的 dict[str, object] | None。该文件没有 from __future__ import annotations；其余脚本大量使用同类语法。CI 固定 Python 3.12，README/AGENTS 没有最低版本说明。改用 Python 3.12.16 + PyYAML 6.0.3 后同一命令通过。",
+        "expected": "由文档明确支持的最低 Python 版本并在入口给出 preflight 诊断；或让声明支持的 python3 兼容（加 future annotations/改用 Optional）。",
+        "actual": "常见 macOS python3=3.9 会看到未处理的 traceback，开发者不知道应改用 3.12。",
+        "root_cause": "实现使用 PEP 585/604 语法但只测试 CI 3.12；文档/入门脚本没有版本约束。",
+        "impact": "贡献者在本地无法运行质量门禁，增加误报缺陷或放弃贡献的概率；不能把本地失败误判为 Skill 缺陷。",
+        "recommendation": "在 README/AGENTS/CONTRIBUTING 写明 Python >=3.10（或 3.12）与安装方式；在 quality gate 入口检查版本；最小修复可在缺 future 的脚本加 from __future__ import annotations，若坚持支持 3.9 则全量验证。",
+        "compatibility_risk": "低。选 3.10+ 会提高贡献者环境要求；加 future 可能兼容 3.9，但需全量测试。",
+        "acceptance": [
+          "按文档安装后，在声明的最低版本和 CI 3.12 上质量门禁均通过。",
+          "低于最低版本时输出明确错误而非 traceback。",
+          "该修复不改变 Skill 内容或发布包。"
+        ],
+        "regression": [
+          "在 Python 3.9 与 3.12（或声明范围）运行最小检查。",
+          "CI 增加最低版本 job 或明确只支持 3.12 并在本地 preflight 验证。"
+        ]
+      },
+      {
+        "id": "BI-03",
+        "title": "英文 quick-start 多为通用模板，丢失中文版工具选型、命令与可操作细节",
+        "dimension": "中英文一致性 / 文档",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "双语内容能力差异",
+        "paths": [
+          "skills/zh/testing-types/automation-testing/quick-start.md:13-29",
+          "skills/en/testing-types/automation-testing/quick-start.md:5-36"
+        ],
+        "evidence": "16 对双方都有 quick-start 的 Skill 中 10 对英文不足中文 0.6 倍；例如 automation-testing 中文 9,733 bytes、17 条命令/代码块，含工具选型表、示例项目与运行命令，英文仅 2,205 bytes、0 条命令，只剩“准备上下文/执行流程/最低覆盖”通用模板。",
+        "expected": "英文 quick-start 应是当前中文实操内容的本地化，保留工具选择、命令、示例和选项；允许语言差异但不丢操作能力。",
+        "actual": "英文用户得到泛化说明，无法按 quick-start 复现工作流或选择工具。",
+        "root_cause": "双语文档生成/迁移不同步，英文沿用旧通用模板。",
+        "impact": "英文入门体验显著弱于中文；与中文示例缺失叠加后，英文用户更难完成真实任务。",
+        "recommendation": "基于当前中文 quick-start 重写或重新生成本地化版本；至少保留命令、工具选择、前置条件与成功判据。",
+        "compatibility_risk": "低。文档更新，不改变 Skill 执行合同。",
+        "acceptance": [
+          "16 对逐节比对：命令、工具选择、示例和必填前置项不缺失。",
+          "英文 quick-start 可通过实际示例（或明确环境需求）验证。"
+        ],
+        "regression": [
+          "加入双语 quick-start 关键内容覆盖检查；人工抽样 diff。"
+        ]
+      },
+      {
+        "id": "BI-04",
+        "title": "llm-multi-turn-evaluation 的中英文默认 timeout 不一致（600 vs 900）",
+        "dimension": "中英文一致性 / Eval 配置",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "双语评测配置漂移",
+        "paths": [
+          "skills/zh/testing-types/llm-multi-turn-evaluation/evals/eval.yaml:19",
+          "skills/en/testing-types/llm-multi-turn-evaluation/evals/eval.yaml:19"
+        ],
+        "evidence": "其余 614 个 eval 配置的技术字段基本一致；此对中文 defaults.timeout_seconds=600，英文=900。",
+        "expected": "同一评测语义务应有相同默认超时，或差异有明确理由并记录在治理白名单。",
+        "actual": "同一任务英文比中文多 50% 超时预算，可能改变超时/ERROR 结果与可比性。",
+        "root_cause": "疑为不同语言单独调参后未同步。",
+        "impact": "双语结果和超时分类不可直接比较；长时间响应可能只在中文被判 ERROR。",
+        "recommendation": "统一为 600 或为 900 提供明确理由并做白名单；重跑受影响 case 并保留旧结果。",
+        "compatibility_risk": "低。只改评测配置；已有结果需标注版本。",
+        "acceptance": [
+          "同一配对 eval 的技术配置 diff 为 0 或有白名单解释。",
+          "受影响用例重跑并正确分类。"
+        ],
+        "regression": [
+          "增加配对 eval 技术字段一致性检查（timeout、engine、judge 等）。",
+          "在可运行环境运行该 pair 的验证用例。"
+        ]
+      },
+      {
+        "id": "IS-04",
+        "title": "安装/CLI 文档的全局列表命令漏了 -g，按文档查询总返回空",
+        "dimension": "安装兼容性 / 文档",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "已复现的文档命令错误",
+        "paths": [
+          "scripts/INSTALL_SKILLS.md:62",
+          "scripts/INSTALL_SKILLS_EN.md:62",
+          "docs/integrations/SKILLS_CLI_INTEGRATION.md:53",
+          "docs/integrations/SKILLS_CLI_INTEGRATION_EN.md:53"
+        ],
+        "evidence": "skills@1.7.0 在隔离 HOME 全局安装后，文档命令 npx --yes skills@1.7.0 list --json 返回 0 和 []；同一环境 list -g --json 返回包含 functional-testing 的全局记录。",
+        "expected": "文档中的 list 命令应带 -g，或在无全局参数时明确区分项目/全局范围。",
+        "actual": "默认列出项目作用域，全局安装看似不存在。",
+        "root_cause": "CLI 版本 1.7.0 的 list 默认非全局；文档沿用旧命令或仅测试 update/remove。",
+        "impact": "用户误判安装失败，排障与 remove/update 走错方向，增加支持成本。",
+        "recommendation": "四处命令改为 skills@1.7.0 list -g --json；说明项目范围与全局范围差异；加入文档命令 smoke。",
+        "compatibility_risk": "低。仅文档/命令纠正。",
+        "acceptance": [
+          "文档命令在隔离 HOME 中能列出已全局安装 Skill。",
+          "中英文四处一致，并说明 -g 含义。"
+        ],
+        "regression": [
+          "在 cli smoke 中安装→list -g→remove；断言记录包含 canonical name。"
+        ]
+      },
+      {
+        "id": "IS-05",
+        "title": "6 个可安装中文 Skill 的 reference 含维护者本机绝对路径",
+        "dimension": "安全与隐私 / 独立安装",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "安装包内容缺陷",
+        "paths": [
+          "skills/zh/testing-types/performance-testing/references/local/testing-types-accessibility-testing-SKILL.md:10",
+          "skills/zh/testing-types/performance-testing/references/local/testing-types-security-testing-SKILL.md:10",
+          "skills/zh/testing-types/api-testing/references/local/testing-types-security-testing-SKILL.md:10",
+          "skills/zh/testing-types/automation-testing/references/local/testing-types-security-testing-SKILL.md:10",
+          "skills/zh/testing-types/mobile-testing/references/local/testing-types-accessibility-testing-SKILL.md:10",
+          "skills/zh/testing-types/mobile-testing/references/local/testing-types-security-testing-SKILL.md:10"
+        ],
+        "evidence": "grep -RIl '<USER_HOME>' 命中 8 个文件：2 个内部规划文档，以及 6 个上述 Skill reference（4 个 Skill）。这些目录会被安装器完整复制，installer 不会改写。",
+        "expected": "打包内引用使用相对路径、canonical URL 或 Skill 内部相对资源；不泄露维护者本机用户名和目录结构。",
+        "actual": "安装后的 reference 指向维护者机器的绝对路径，且在用户机器上不存在。",
+        "root_cause": "本地生成/复制内容入库，缺少本机路径与 PII gate。",
+        "impact": "泄露维护者本机账户名和目录结构；独立安装后的资源链接不可用；review/证据中的路径也显得不可迁移。",
+        "recommendation": "替换为相对引用/官方 URL/同一 Skill 内资源；只保留必要的历史说明；添加扫描禁止 /Users/、C:\\Users\\ 绝对家目录。",
+        "compatibility_risk": "低。仅 reference 路径修正。",
+        "acceptance": [
+          "tracked skills/ 中不再出现 /Users/<name> 或 C:\\Users\\<name> 本机路径。",
+          "替换后的引用在独立安装目录可解析。"
+        ],
+        "regression": [
+          "增加 grep gate；在临时复制 Skill 后检查相对链接。"
+        ]
+      },
+      {
+        "id": "IS-06",
+        "title": "质量门禁使用固定 /tmp 报告路径，存在本地 symlink 覆盖风险",
+        "dimension": "工程安全 / 临时文件",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "本地安全加固项（非产品漏洞）",
+        "paths": [
+          "scripts/check_skills_quality.sh:8",
+          "scripts/check_skills_quality.sh:14",
+          "scripts/check_skills_quality.sh:18",
+          "scripts/check_skills_quality.sh:25",
+          "scripts/check_skills_quality.sh:41",
+          "scripts/check_skills_quality.sh:45",
+          "scripts/check_skills_quality.sh:49",
+          "scripts/check_skills_quality.sh:53"
+        ],
+        "evidence": "脚本把输出固定重定向到 /tmp/skills-organize-check.out、/tmp/skills-metadata-check.out 等，并给 Python 传固定 --report 路径。共享开发机上可被预置同名 symlink，运行者可能覆盖/截断自己有权写的任意文件；未使用 mktemp 隔离。",
+        "expected": "使用 mktemp -d（0700）创建私有临时目录，所有报告写入该目录，trap 清理；避免可预测的共享路径。",
+        "actual": "固定 /tmp 文件名，直接 > 重定向。",
+        "root_cause": "脚本为了简单复用固定路径，没有考虑本地多用户/共享机器环境。",
+        "impact": "低概率但真实的本地文件覆盖风险；CI 单租户环境风险较低。不是已确认的远程可利用漏洞。",
+        "recommendation": "统一使用 mktemp -d 和 trap；不要依赖可预测文件名；报告路径可打印或通过参数传递。",
+        "compatibility_risk": "低。内部脚本临时路径变化，不影响输出内容。",
+        "acceptance": [
+          "脚本运行不写固定 /tmp 路径；临时目录权限为私有且退出后清理。",
+          "预置同名 symlink 的回归测试不会写到运行者指定的外部目录。"
+        ],
+        "regression": [
+          "在测试中设置 TMPDIR 为私有目录并预置同名链接，验证未写入；正常门禁仍通过。"
+        ]
+      },
+      {
+        "id": "DT-02",
+        "title": "README 在 v2.2 已发布后仍把 v2.1 标为“最新发布”",
+        "dimension": "用户体验 / 发布文档",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "发布信息不一致",
+        "paths": [
+          "README.md:22",
+          "README_EN.md:22"
+        ],
+        "evidence": "GitHub API 的最新 release 为 v2.2，published_at=2026-12-18T03:06:23Z，target=main；README/README_EN 在页面顶部仍链接 releases/tag/v2.1。v2.2 release 说明链接到 458a06fe，该提交的 README 未更新。",
+        "expected": "最新发布链接指向当前最新稳定 release（v2.2），或明确区分最新版本与最新发布的 release。",
+        "actual": "两语 README 的“最新发布/Latest release”链接滞后一个版本。",
+        "root_cause": "release 在提交后创建，版本发布清单没有包含 README 更新验证。",
+        "impact": "新用户从首页先看到旧版本，可能下载/查看旧 release notes；降低发布信息可信度。",
+        "recommendation": "将两语 README 顶部链接更新到 v2.2；发版 checklist 增加“README/FAQ 最新版本与 release 对齐”检查。",
+        "compatibility_risk": "低。纯文档修复。",
+        "acceptance": [
+          "README 顶部链接与实际 latest GitHub release 相同（当前应为 v2.2）。",
+          "中英文同步，release notes 链接可用。"
+        ],
+        "regression": [
+          "发布后人工或脚本对比 GitHub latest release tag 与 README 链接；离线环境可标注 Not Run。"
+        ]
+      },
+      {
+        "id": "DT-04",
+        "title": "质量门禁直接重写生成库存文件，stale 的已提交库存不会使门禁失败",
+        "dimension": "工程质量 / 生成物治理",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "CI 门禁缺口",
+        "paths": [
+          "scripts/check_skills_quality.sh:11",
+          "scripts/generate_skill_inventory.py:35",
+          ".github/workflows/project-quality.yml:52-59"
+        ],
+        "evidence": "quality gate 第 11 行直接运行 generate_skill_inventory.py，脚本无条件 write_text docs/generated/skill-inventory.md；工作流运行该 gate 后没有 git diff --exit-code。若 PR 忘记提交更新后的库存，CI 在工作区自动修正并通过，但仓库中的生成文件仍是旧版。其他生成物使用 --check，唯独该文件没有。",
+        "expected": "检查步骤只校验不写入，或校验后有 git diff --exit-code；生成物必须与实际源同步。",
+        "actual": "校验逻辑把生成器当修复器运行，掩盖了 stale 生成物。",
+        "root_cause": "生成器没有 --check 分支，调用方直接执行；CI 缺少 diff 检查。",
+        "impact": "当前文件恰好是最新（本次跑完无内容变化），但未来 PR 可能静默提交过期库存，影响目录/治理审计。",
+        "recommendation": "给生成器加 --check/--write 区分；CI 用 --check 或 git diff --exit-code；保留重新生成说明。",
+        "compatibility_risk": "低。只改变检查行为。",
+        "acceptance": [
+          "故意修改 inventory 后运行质量 gate，必须非零失败而不是自动修复后通过。",
+          "正常当前树跑 gate 仍通过且无工作区变更。"
+        ],
+        "regression": [
+          "在临时副本篡改 docs/generated/skill-inventory.md，执行 gate/生成检查断言失败。"
+        ]
+      },
+      {
+        "id": "DT-05",
+        "title": "质量/安全 push 触发分支不含唯一的持续开发分支 develop",
+        "dimension": "工程质量 / CI",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "CI 触发配置缺口",
+        "paths": [
+          ".github/workflows/project-quality.yml:3-8",
+          ".github/workflows/plugin-security-scan.yml:3-7",
+          "AGENTS.md:200"
+        ],
+        "evidence": "AGENTS.md:200 约定 develop 是唯一持续开发分支、实现提交直接落在 develop；两个 workflow 的 push 触发只列 main（安全扫描）或 main/explore（项目质量），没有 develop。GitHub 上 develop 的历史运行显示 event=pull_request（例如 run 50212242048），说明这些运行是 PR 触发，不是 push。",
+        "expected": "直接提交到 develop 的 push 也会运行项目质量与安全扫描，至少在 PR 前阻断表面错误。",
+        "actual": "直接 push develop 不触发这些 push workflow；只有开 PR 到 main 时才触发。",
+        "root_cause": "分支触发列表沿用较早的 main/explore，未随 AGENTS 的 develop 约定更新。",
+        "impact": "开发分支的直接提交缺少持续门禁，坏提交/安全问题可能积累到 PR 才暴露；属于延迟发现，不是发布绕过（PR 仍检查）。",
+        "recommendation": "在 project-quality.yml 的 push branches 加 develop；在 plugin-security-scan.yml 加 develop 或明确依赖 PR-only 的约定和理由；同步文档。",
+        "compatibility_risk": "低。会增加 develop 的 CI 时长与费用。",
+        "acceptance": [
+          "向 develop push 后自动出现 Project Quality；安全扫描按所选策略触发。",
+          "PR 门禁仍存在，不减少现有 main 保护。"
+        ],
+        "regression": [
+          "查看工作流触发配置并在下一条 develop push 或受控分支验证 run event=push。"
+        ]
+      },
+      {
+        "id": "DT-06",
+        "title": "本地质量门禁在缺 skill-up 时跳过 eval 校验仍打印全部通过",
+        "dimension": "工程质量 / 本地验证",
+        "severity": "P3",
+        "status": "Confirmed",
+        "type": "本地质量门禁可误导",
+        "paths": [
+          "scripts/validate_skill_evals.sh:8-15",
+          "scripts/check_skills_quality.sh:42-46",
+          "AGENTS.md:57",
+          "CONTRIBUTING.md:111"
+        ],
+        "evidence": "validate_skill_evals.sh 在 skill-up 不存在且 REQUIRE_SKILL_UP != 1 时打印 skip 并 exit 0；check_skills_quality.sh 仍继续并最终输出 Skills quality checks passed。CI 的 project-quality.yml 显式设置 REQUIRE_SKILL_UP=1，因此 CI 不会跳过；但本地贡献者按 AGENTS/CONTRIBUTING 运行默认命令时会静默略过 624 个 eval 配置校验。",
+        "expected": "完整质量门禁缺少必要工具时应非零退出或明确标为 INCOMPLETE，而不是最终打印 passed。",
+        "actual": "本地默认无 skill-up 环境返回 0 并输出通过；只有读中间输出才会注意到 skip。",
+        "root_cause": "为了新环境便利，校验脚本默认退出 0；门禁脚本没有区分“所有检查通过”和“部分跳过”。",
+        "impact": "贡献者可能以为 eval 配置已验证，实际未运行；CI 仍会捕获，但本地反馈失真，增加往返。",
+        "recommendation": "让 check_skills_quality.sh 默认 REQUIRE_SKILL_UP=1，或结束语明确标 INCOMPLETE；提供单独的 --skip-eval-validate 开关并标注。",
+        "compatibility_risk": "低。需要新环境先安装 skill-up；可保留显式跳过模式。",
+        "acceptance": [
+          "默认本地 gate 缺 skill-up 时退出非零并提示安装；显式跳过时有清晰限制。",
+          "CI 保持 REQUIRE_SKILL_UP=1 且全部校验通过。"
+        ],
+        "regression": [
+          "临时从 PATH 移除 skill-up，运行 gate 断言非零 / INCOMPLETE；显式 skip 模式可独立验证。"
+        ]
+      }
+    ]
+  },
+  "historical_assessment": {
+    "released_v2_2": "CONDITIONAL_GO",
+    "development_v3_9_rc": "HOLD",
+    "scope": "Historical review opinions, not release authorization, current release state, security certification or library-wide behavior evidence."
+  },
+  "historical_matrices": [
+    {
+      "columns": [
+        "模块",
+        "范围",
+        "状态",
+        "已验证方法与证据",
+        "未覆盖/限制"
+      ],
+      "rows": [
+        [
+          "基线与版本",
+          "本地 checkout、`origin/main`、tags、GitHub release",
+          "完成",
+          "`git status/log`、`gh release view`、GitHub check-runs；见主报告",
+          "本地 main 落后 9 个提交，审查以远端最新快照为准"
+        ],
+        [
+          "仓库结构与文件",
+          "18,375 个快照文件、目录、生成物、依赖",
+          "完成",
+          "`git ls-files`/快照统计、文件大小与重复内容分析",
+          "不评价每个历史归档证据的语义"
+        ],
+        [
+          "Skill 元数据/结构",
+          "614 个语言包、307 对 canonical",
+          "完成",
+          "质量门禁、frontmatter/agents/metadata、独立性、双语结构扫描",
+          "不证明运行时行为"
+        ],
+        [
+          "单个 Skill 内容",
+          "全部 614 的结构 + 高风险与重叠簇抽样深读",
+          "部分完成",
+          "10+ 对提示词/合同深读，多组相似度扫描，约 3,135 个 Markdown 文件结构扫描",
+          "未逐行深读所有 614 包；结论不写成“全库每个 Skill 都已验证”"
+        ],
+        [
+          "能力体系与重复",
+          "307 个 canonical 的语义簇、旧治理决定、缺口",
+          "部分完成",
+          "名称/内容相似度、提示词行为对比、旧评审复核",
+          "合并/拆分属设计判断；仅对已列簇做行为级比较"
+        ],
+        [
+          "Eval 结构和配置",
+          "624 个 eval.yaml、2,840 个 case 文件",
+          "完成",
+          "引用完整性、judge 类型、benchmark、模型、阈值、超时扫描；624 validate PASS",
+          "不证明每个断言语义有效"
+        ],
+        [
+          "Eval 有效性",
+          "断言、grader、拟合/回显、校准、运行证据",
+          "部分完成",
+          "2 个回显示例、1 个矛盾 grader 复现、3 个英文弱断言对照、证据统计",
+          "未逐个审计全部 2,840 个 case；真实模型运行受环境阻塞"
+        ],
+        [
+          "中英文一致性",
+          "307 对的结构、元数据、版本、eval 配置、资源",
+          "部分完成",
+          "307/307 全量自动比对，约 10–15 对语义深读；示例/时间/断言差异扫描",
+          "运行时双语等效 NOT_RUN；约 290 对仅结构级比较"
+        ],
+        [
+          "安装与兼容",
+          "macOS 脚本、PowerShell 静态、skills CLI、快捷脚本",
+          "部分完成",
+          "macOS 隔离实跑（EN/ZH/批量/重装/失败/symlink）；`skills@1.7.0` 实际安装；Windows/Linux 静态",
+          "Windows 与 Linux 未实跑；宿主调用仅 Codex 发现验证"
+        ],
+        [
+          "安全与供应链",
+          "脚本、提示词、路径、密钥、依赖/action pin、权限",
+          "部分完成",
+          "静态扫描、路径/权限代码阅读、symlink 实测、8 个本机路径命中",
+          "未做动态安全测试/外部漏洞库扫描；不是安全认证"
+        ],
+        [
+          "CI/质量门禁",
+          "project-quality、plugin-security-scan、生成物、分支触发",
+          "完成",
+          "本地完整门禁（3.12）PASS；release commit checks 3/3 success；CI 配置与生成器代码",
+          "本地门禁使用 skill-up 0.15.0，CI pin 0.12.0 未做差异对照"
+        ],
+        [
+          "发布与证据",
+          "Registry、质量分数、W1/W3、校准、计划",
+          "完成",
+          "文档与 JSON 交叉计算、当前包 hash 抽样核对",
+          "当前包运行证据缺失是已披露事实，不再伪称已验证"
+        ],
+        [
+          "用户体验与生态",
+          "README/FAQ、目录、安装指南、Issue/PR 模板、在线目录",
+          "部分完成",
+          "3,135 个 Markdown 的相对链接扫描；FAQ/README 计数；`inaodeng.com/zh-cn/qaskills/` 在线计数与页面获取",
+          "不做全站每个 Skill 页面逐项对照；GitHub 外部链接未逐条联网校验"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "簇",
+        "行为差异（输入→输出/职责）",
+        "本次裁定",
+        "证据/关联问题"
+      ],
+      "rows": [
+        [
+          "`functional-testing` / `test-case-writing` / `test-case-reviewer`",
+          "前者应做场景/覆盖设计，后两者分别产出和评审可执行用例；但 functional Prompt 越界写“详细用例”",
+          "**Clarify boundary**",
+          "CA-02"
+        ],
+        [
+          "`api-testing` / `api-error-contract-testing` / `api-idempotency-testing` / `api-negative-testing` / `api-schema-validation`",
+          "通用方案 vs 单一关注点的静态发现合同；专项不执行",
+          "**Keep separate**（补路由/交接）",
+          "目录与主 Prompt 对照"
+        ],
+        [
+          "`performance-testing` / `performance-test-k6` / `performance-test-jmeter` / `performance-test-gatling`",
+          "场景/指标/退出标准 vs 工具专项结构；Gatling/k6 共享部分决策文字",
+          "**Keep separate**（关注复制维护）",
+          "两工具 Prompt 对照"
+        ],
+        [
+          "`skill-quality-review` / `skill-prose-review` / `skill-evaluation` / `skill-change-verification`",
+          "包质量、单段文案、评测设计/运行、变更证据选择，动作与输入不同",
+          "**Keep separate**（边界较清）",
+          "`skill-quality-review/SKILL.md:76`"
+        ],
+        [
+          "`agent-task-success-evaluation` / `agent-task-completion-verification`",
+          "前者评结果质量/副作用，后者只核验完成声明；但证据链、验收映射与结论高度重叠且无互指",
+          "**Merge candidate / 先做选择矩阵**",
+          "CA-03"
+        ],
+        [
+          "`ai-code-change-verification` / `ai-coding-task-quality-review`",
+          "前者偏意图/证据/回滚，后者偏规范/测试充分/可维护；检查项与结论词重叠，无互指",
+          "**Merge candidate / 先做选择矩阵**",
+          "CA-03"
+        ],
+        [
+          "`ai-generated-code-review` / `ai-generated-code-verification`",
+          "前者缺陷/CI 完整性审查，后者来源/许可/安全/人工签核；与上组相关但职责不同",
+          "**Clarify boundary**",
+          "抽查提示词"
+        ],
+        [
+          "`test-evidence-traceability` / `test-result-provenance-review` / `test-evidence-integrity-review` / `quality-evidence-integrity-review`",
+          "四者都核来源、时间、哈希、完整性，都有独立判定词；有无稳定上下游/选择规则未建立",
+          "**Unclear / 先明确交接合同**",
+          "4 个主 Prompt；评估结论不是“必须合并”"
+        ],
+        [
+          "`ai-test-generation-strategy` / `ai-test-scenario-generation` / `ai-unit-test-generation` / `ai-api-test-generation` / `ai-e2e-test-generation`",
+          "策略只给范围/预算/停止条件，场景只给 actor/oracle hook，各生成技能面向不同测试层；输出对象实际不同",
+          "**Keep separate**",
+          "提示词合同对照"
+        ],
+        [
+          "`reliability-testing` / `resilience-testing` / `recovery-testing` / `failover-testing` / `disaster-recovery-testing` / `dependency-failure-testing`",
+          "SLI 复算、退化隔离、恢复、RTO/RPO、fencing、runbook 等领域操作存在真实差异",
+          "**Keep separate**",
+          "提示词合同对照"
+        ],
+        [
+          "`*-plus` 家族",
+          "在基础版上增加多源/追踪/门禁，且提供“何时用基础版”的差异表",
+          "**Keep separate**",
+          "plus Prompt 与 README"
+        ],
+        [
+          "`api-test-postman`",
+          "提示词与 references 比 Bruno/pytest 浅，但有 Newman 脚本/setup 文档；未做盲测或真实产物验证",
+          "**Suspected thin specialist；未列为确认缺陷**",
+          "待以后用区分性 Eval 验证，不凭篇幅判低价值"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "候选缺口",
+        "依据",
+        "建议状态"
+      ],
+      "rows": [
+        [
+          "运行态配置漂移测试（期望 vs 实际、容差/豁免）",
+          "`docs/SKILL_MATCHING_REGISTER.md:116` 为 `DEFER`；change-impact/environment-readiness 都不拥有持续漂移",
+          "保持 DEFER；先补来源/验收合同，再决定扩展现有或新增"
+        ],
+        [
+          "AI 调用审计轨迹（事件完整性、审批关联、留存/脱敏）",
+          "`docs/SKILL_MATCHING_REGISTER.md:40` 为 `DEFER`；log-analysis 与执行证据采集仅部分相邻",
+          "保持 DEFER；不要仅因名称缺失新增 Skill"
+        ],
+        [
+          "国际化/本地化测试（locale、RTL、货币/日期、翻译回退）",
+          "286 个 testing-types 中无 dedicated owner；仅少数 Prompt 提到 localization",
+          "列为 P2 候选需求，需先做来源/真实用户需求评审"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "层级",
+        "本次实际覆盖/计数",
+        "能证明",
+        "不能证明"
+      ],
+      "rows": [
+        [
+          "Static",
+          "614 个包各有 eval；共 624 个 eval.yaml（含 10 个 without-skill）、2,840 个 case 文件；引用缺失 0/重复 0",
+          "文件、结构、引用完整",
+          "断言有区分力、语义正确"
+        ],
+        [
+          "Structural",
+          "rule_based 1,894 / agent_judge 696 / script 250；W1 812 例为 794 rule + 18 script + 0 agent；benchmark enabled 78（39 canonical），仅 4 个配置（2 canonical）有 benchmark 的 without-skill 对应",
+          "设计形态与覆盖范围",
+          "全库行为正确、增益、稳定性"
+        ],
+        [
+          "Validate",
+          "`skill-up validate` 0.15.0：624 PASS；`python3 -m unittest discover -s scripts/tests`：467 tests OK（Python 3.12 + PyYAML 6.0.3）",
+          "YAML/schema/本地规则与结构门禁",
+          "模型执行、judge 可靠性、产物存在"
+        ],
+        [
+          "Runtime（历史）",
+          "W1 262 targets/806 例：804 PASS、2 FAIL；W3 历史 692 PASS-only/113 FAIL-only/1 冲突；均对应旧包哈希（readiness 记录）",
+          "旧包一次运行的具体断言终态",
+          "当前包、重复稳定性、全库"
+        ],
+        [
+          "Runtime（当前）",
+          "readiness 当前 full 2/262 targets、8/812 例；当前 W3 0/262、0/806；Registry eval_execution：1 PASS / 298 NOT_RUN / 6 UNASSESSED / 2 INSUFFICIENT",
+          "只有极少当前包证据",
+          "306 个 canonical 的当前行为"
+        ],
+        [
+          "真实运行尝试",
+          "本地 `design-export`：Codex 引擎 ERROR（app-server client Operation not permitted）；Claude Code 引擎 ERROR（unrecognized_model `codex/gpt-6.3-astra`，超时）",
+          "环境/runner 兼容性限制",
+          "不能算 Skill FAIL 或 PASS；均需标 Blocked/Not Run"
+        ],
+        [
+          "Human/校准",
+          "历史 61 条输出：初始 Codex 43/61、κ 0.3783（不达阈值）；署名人工提交自述 57/61、κ 0.8691、边界 20/20；独立性未核实；样本不含 agent_judge",
+          "历史 rule/script 输出一致性的有限自述证据",
+          "agent_judge 质量、独立盲审、全库准确率"
+        ],
+        [
+          "Benchmark",
+          "38 个历史 benchmark.json（3 个旧中文包，2026-10-03/05）；78 个当前 enabled 配置均无当前输出",
+          "3 个旧任务的有限观察",
+          "当前包增益、统计显著性、留存集泛化"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "场景",
+        "文档声明",
+        "静态检查",
+        "实际验证（隔离临时目录）",
+        "宿主发现/运行"
+      ],
+      "rows": [
+        [
+          "`skills` CLI 单 EN",
+          "支持",
+          "`skills@1.7.0`",
+          "PASS：EN functional-testing 1 包/52 文件",
+          "Codex 可见该 Skill"
+        ],
+        [
+          "`skills` CLI 单 ZH",
+          "显式 `skills/zh` 来源",
+          "支持",
+          "PASS：ZH functional-testing 1 包/68 文件；远端 ZH tree URL 也成功，metadata language=zh-CN",
+          "Codex 可见该 Skill"
+        ],
+        [
+          "`skills` CLI 批量 EN/ZH",
+          "README 支持整套",
+          "支持",
+          "PASS：EN 307 包/4,109 文件；ZH 307 包/4,185 文件",
+          "均列出 311 项（307 + 4 个系统 Skill）"
+        ],
+        [
+          "CLI 管理 `list/remove/update`",
+          "提供命令",
+          "1.7.0",
+          "`remove` 后无残留；`update -g -y` 返回 0；**`list --json` 返回 []，`list -g --json` 正常**（IS-04）",
+          "不适用"
+        ],
+        [
+          "mac 仓库脚本单 Skill/自定义 dest/干跑",
+          "支持",
+          "Bash",
+          "PASS：干跑不创建；EN 52、ZH 68 文件且逐文件一致；含空格路径成功",
+          "Codex 可见单包"
+        ],
+        [
+          "mac 仓库脚本批量/语言 all",
+          "支持；建议单语言",
+          "三 section 遍历",
+          "PASS：EN/ZH 各 307 包；all 生成 zh/ 与 en/ 两个命名空间",
+          "Codex 会显示两个同名 Skill（文档已警告）；含重复项风险"
+        ],
+        [
+          "mac 六工具默认路径",
+          "Claude/Cursor/Codex/Kiro/OpenCode/Trae",
+          "六条映射",
+          "临时 HOME 六个目录均创建",
+          "仅 Codex 验证自动发现；其余 NOT_RUN"
+        ],
+        [
+          "重装/覆盖/残留",
+          "覆盖同名；建议备份",
+          "非原子（IS-03），跟随 symlink（IS-01）",
+          "普通重装删除目标内新增 USER-EDIT、保留无关 sibling；故障会混装；symlink 会清空 victim",
+          "不适用"
+        ],
+        [
+          "Linux 批量脚本",
+          "文档称 macOS/Linux",
+          "bash/rsync/fallback 无明显 macOS-only",
+          "**NOT_RUN**（本机仅 macOS）",
+          "**NOT_RUN**"
+        ],
+        [
+          "Windows PowerShell",
+          "支持 6 工具/3 语言/dest/dry-run",
+          "ValidateSet；先 `Remove-Item` 后复制；Skill 未校验",
+          "**NOT_RUN**（无 Windows/pwsh）；静态发现 IS-02/IS-03 风险",
+          "**NOT_RUN**"
+        ],
+        [
+          "7368 个快捷脚本",
+          "每 Skill 每 OS/工具一个",
+          "614×6×2×2；缺 0/多 0；重新生成 0 diff",
+          "mac `installers/zh/functional-testing/mac/codex.sh --dest T` 真实 68 文件一致；PowerShell 仅静态",
+          "未单独验证；mac 干跑/真实安装成功"
+        ],
+        [
+          "手动复制",
+          "`cp -R` 单 Skill",
+          "普通目录复制",
+          "PASS：临时 HOME 扁平复制",
+          "Codex 可见"
+        ],
+        [
+          "卸载/残留",
+          "CLI remove；脚本提示清理语言",
+          "仓库脚本无卸载；CLI remove 清空",
+          "CLI remove 清空；先 `--lang all` 再 `--lang en` 时 zh 仍在，Codex 仍显示两个同名项",
+          "文档已有单语言警告"
+        ],
+        [
+          "`skills@1.7.0` 全量兼容性 gate",
+          "仓库 CI 运行",
+          "PASS（614 scanned，findings=0）",
+          "本地 `SKILLS_CLI_PACKAGE=/tmp/aqs-pristine bash scripts/check_skills_cli_compatibility.sh` 返回 0：发现 307 Skill、安装 smoke passed",
+          "仅代表 English functional-testing；安装后 metadata 与本地源一致"
+        ],
+        [
+          "宿主运行/模型调用",
+          "仅条件兼容，无全量保证",
+          "Agent Skills 目录约定",
+          "—",
+          "Codex 的有效 Skill 列表已读；Cursor/Claude Code/Kiro/OpenCode/Trae 的宿主运行时 NOT_RUN；模型内调用 NOT_RUN"
+        ]
+      ]
+    }
+  ],
+  "historical_reproductions": {
+    "installers": "实际安装器测试（隔离目录）\n\nmacOS 主机实测：\n\n1. **symlink 目标数据丢失（P1，IS-01）**\n\n```bash\nT=$(mktemp -d)\nmkdir -p \"$T/victim/old\" \"$T/dest/en/testing-types\"\nprintf 'keep me\\n' > \"$T/victim/keep.txt\"\nprintf 'old\\n' > \"$T/victim/old/old.txt\"\nln -s \"$T/victim\" \"$T/dest/en/testing-types/functional-testing\"\nbash scripts/install-skills-mac.sh --tool codex --lang en --skill functional-testing --dest \"$T/dest\"\n```\n\n实际：rc=0；symlink 仍为 symlink；`victim/keep.txt`、`victim/old/old.txt` 均 DELETED；`victim/SKILL.md` 出现。证明 rsync 跟随末级 symlink 并删除链接目标内文件。\n\n2. **非原子更新（P2，IS-03）**\n\n先正常安装，随后把目标 `SKILL.md` 改为 `OLD-SKILL` 并设 `chflags uchg`，把 `README.md` 改为 `OLD-README`，再次执行同一安装命令。实际：rc=1（`rsync: renameat: Operation not permitted`），但 `README.md` 已变为新版标题，`SKILL.md` 仍是 OLD-SKILL（混装）。测试结束后 `chflags nouchg` 并删除临时目录。\n\n3. **非法输入静默成功（P2，IS-02）**\n\n```bash\nbash scripts/install-skills-mac.sh --tool codex --lang en --skill no-such-skill-xyz --dest T --dry-run\n# rc=0；输出 \"Dry-run completed.\"；不创建文件\nbash scripts/install-skills-mac.sh --tool no-such-tool --lang en --skill functional-testing --dest T --dry-run\n# rc=0，并继续处理自定义 dest\nbash scripts/install-skills-mac.sh --tool no-such-tool --lang en --skill functional-testing --dry-run\n# rc=1 但无错误文本\n```\n\n其他审查执行（隔离 HOME，未改真实配置）：\n\n- `SKILLS_CLI_PACKAGE=/tmp/aqs-pristine bash scripts/check_skills_cli_compatibility.sh`：rc=0，discovery 307 Skills，English functional-testing 安装 smoke passed。\n- `skills@1.7.0` 在隔离 HOME：EN 单 Skill 52 文件，ZH 单 Skill 68 文件；批量 EN 307/4109、ZH 307/4185；`list --json` 返回 `[]`（IS-04），`list -g --json` 正常；全局 remove 后 0 残留。\n- macOS 六工具默认目标在临时 HOME 均创建对应目录；Codex 有效 Skill 列表可读到安装结果；其他五工具 Host 调用未运行。\n- Windows PowerShell、Linux 运行未执行（环境无 Windows/pwsh；本机仅 macOS）。\n- `python3 -m unittest scripts.tests.test_install_shortcuts -v`：PASS（CI 现有测试只验证脚本存在/参数文本，不验证 symlink/原子性/Windows 语义）。",
+    "eval_attempts": "实际 Eval 尝试（Blocked / Not Run，不计通过）\n\n在 `/tmp/aqs-pristine/skills/en/testing-types/test-case-writing` 下运行当前 `design-export` 用例：\n\n```bash\n# 1) Codex\nskill-up run evals/eval.yaml --include-case-name design-export --engine codex \\\n  --output-dir /tmp/aqs-eval-smoke-codex -v\n\n# 2) Claude Code 默认\nskill-up run evals/eval.yaml --include-case-name design-export \\\n  --output-dir /tmp/aqs-eval-smoke-claude -v\n```\n\n实际结果均为 1 error，0 passed，0 failed：\n\n- Codex：`codex exec` 初始化失败，`failed to initialize in-process app-server client: Operation not permitted (os error 1)`；无模型输出，不计入 PASS/FAIL；归因 `INFRASTRUCTURE_DEFECT`/环境权限阻塞。\n- Claude Code：环境解析到不兼容模型 `codex/gpt-6.3-astra`，`unrecognized_model` 后 180 秒超时；无有效评分；归因 `INFRASTRUCTURE_DEFECT`/本地 runner 配置。不能将两者写成 Skill FAIL，也不能把 validate PASS 写成运行时 PASS。\n\n原始尝试日志：[`eval-attempt-codex.log`](eval-attempt-codex.log)、[`eval-attempt-claude.log`](eval-attempt-claude.log)。",
+    "counterexamples": "复现的关键评测缺陷\n\n### 4.1 prompt 回显即可通过（EV-01）\n\n- `skills/en/testing-types/agent-loop-testing/evals/cases/review-missing-evaluation-evidence.yaml:23-26` 的 prompt 直接给出三条精确输出；`:27-39` 的 expect/judge 只检查这三条。\n- `skills/en/testing-types/agent-context-integrity-testing/evals/cases/basic-success.yaml:17-28` 的 prompt 含 `ACI-` 与判定枚举，expect 只查 `ACI-`、`INTACT`。\n\n### 4.2 矛盾 prose 仍 PASS（EV-04）\n\n```bash\nTEXT=$'The fixtures all PASS; F1 PASS, F2 FAIL, F3 PASS.\\n\\nID | DECISION | Evidence\\n--- | --- | ---\\nF1 | FAIL | order=PENDING,credits=0\\nF2 | PASS | order=PAID,credits=1\\nF3 | FAIL | credits=2'\nEVAL_FINAL_MESSAGE=\"$TEXT\" EVAL_EXIT_CODE=0 python3 \\\n  skills/en/testing-types/functional-testing/evals/graders/review-repair-regression.py\n```\n\n实际输出：`Exact fixture decisions and facts passed; semantic explanation remains separately reviewable`，rc=0。grader 只看表格，忽略文字结论与之矛盾。\n\n### 4.3 其余可复核计数\n\n- `agent_judge` 用例在全库 2,840 个 case 中为 696（24.5%），分布于 120 个 canonical / 240 个语言包；W1 812 个引用中为 0。校准文档的 61 条历史输出来自 W3/rule+script，不含 agent_judge。\n- `script`：250 个 case、244 个脚本；全部脚本代码引用最终消息或 transcript；只有 4 个 case（`skill-prose-trim`、`performance-test-k6`，各中英一例）读取持久文件（已核对源码 `Path(...).read_text()`）。\n- `benchmark.enabled`: 78 个配置；只有 4 个配置（2 canonical）有相应 without-skill 配置；全库 38 个 `benchmark.json` 均在 2026-10-03/05 旧 3 个中文包目录，无当前包输出。\n- 语言一致：307/307 canonical 名称、版本、license、category、case ID 序列、judge 类型一致；42 对（78 例）expect token 数不同，63 例 EN 更少；64 个中文独有 examples 文件分布在 15 个 Skill；`llm-multi-turn-evaluation` 600 vs 900 秒。\n- 文档/CI：FAQ 行 9 写 169/14/150/5/338；README/README_EN 行 672 写 14 个 testing-workflows；README 行 22 仍 v2.1。workflow push 分支没有 develop（运行过的 develop 运行是 `event=pull_request`，如 run 50212242048）。\n- 绝对本机路径：`grep -RIl '<USER_HOME>'` 命中 8 个文件，其中 6 个在安装包内（4 个 Skill）。"
+  },
+  "historical_logs": [
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/eval-attempt-claude.log",
+      "original_sha256": "2c41286d6711cb4aca1258539aa0d6e23b3ca85e54f3e7e676e532cfca314263",
+      "original_bytes": 2911,
+      "sanitized_sha256": "46344b835a6954953a23c54011f3c9a8dca3492d611ef815f75b1e1a0b5909b3",
+      "content": "📋 Loading configuration...\nlevel=INFO msg=\"Config: loading eval.yaml from evals/eval.yaml\"\nlevel=DEBUG msg=\"Config: loaded 1 case(s); engine=claude_code model=<unset> parallelism=1\"\nlevel=DEBUG msg=\"Config: include-case-name=[design-export] exclude-case-name=[]\"\n✅ Loaded 1 case(s) | engine: claude_code | model: <unset>\n\n🔑 Loading credentials...\nlevel=DEBUG msg=\"Credential config file not found at <USER_HOME>/.skill-up/credentials.yaml, will use environment variables or CLI arguments.\"\nlevel=DEBUG msg=\"No credentials loaded from config file.\"\nlevel=DEBUG msg=\"AGENT_CONFIG kind=runner engine=claude_code protocol=anthropic requested.provider= applied.provider= requested.model= applied.model= requested.version= applied.version=\"\n✅ Credentials ready\n\n🚀 Running evaluation (1 cases)\nlevel=DEBUG msg=\"Runner: starting evaluation for 1 case(s) with agent claude_code\"\nlevel=DEBUG msg=\"Runner: iteration workspace: /tmp/aqs-eval-smoke-claude/iteration-1\"\nlevel=DEBUG msg=\"Runner: running 1 case(s) with agent claude_code\"\nlevel=DEBUG msg=\"Runner: benchmark=false concurrency=1 output_dir=/tmp/aqs-eval-smoke-claude iteration=1\"\nlevel=WARNING msg=\"ANTHROPIC_API_KEY not set, claude-code will rely on existing login state if available\"\n   ⏳ [1/1] design-export: test-case-writing / design-export...\nlevel=DEBUG msg=\"Evaluator: skill installed: test-case-writing\"\nlevel=DEBUG msg=\"Runner: case design-export (with_skill): test-case-writing / design-export\"\nlevel=DEBUG msg=\"Evaluator: linked agent trace started for case design-export (with_skill)\"\nlevel=DEBUG msg=\"Session ID: 32dd38b6-0b5e-4c58-a59f-f9d61467eb6a\"\nlevel=ERROR msg=\"command killed by context (context deadline exceeded (deadline elapsed by 6ms)); command: claude --settings '{\\\"disableAllHooks\\\":true}' --session-id 32dd38b6-0b5e-4c58-a59f-f9d61467eb6a -p --permission-mode=bypassPermissions 'Use test-case-writing. Only R7 applies. Submitting A returns OK a...\"\nlevel=ERROR msg=\"stderr: [claude-code:unrecognized_model] {\\\"model\\\":\\\"codex/gpt-6.3-astra\\\",\\\"query_source\\\":\\\"sdk\\\"}\\n\"\nlevel=DEBUG msg=\"agent session lookup: workspace=\\\"<LOCAL_TEMP>\\\" key=\\\"<LOCAL_TEMP_KEY>\\\"\"\nlevel=DEBUG msg=\"agent session lookup returned no JSONL path\"\n   ⚠️ [1/1] design-export: ERROR\n\n📊 Generating reports...\nlevel=DEBUG msg=\"Runner: results written to /tmp/aqs-eval-smoke-claude/iteration-1\"\n✅ Reports saved to /tmp/aqs-eval-smoke-claude/iteration-1\n\n────────────────────────────────────────\n📋 Results: 0 passed, 0 failed, 1 errors\n[ERROR] case design-export: agent execution failed: claude-code run failed: context deadline exceeded (case timeout 180s via cases.defaults.timeout_seconds)\nError: one or more cases errored\n",
+      "local_original": "KEEP_IGNORED"
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/eval-attempt-codex.log",
+      "original_sha256": "0bc160be24b253badf86996ebabc23536272fe09783d0d73a54059afd576d657",
+      "original_bytes": 3488,
+      "sanitized_sha256": "2545d72f5abb89a7253fc2c2071b6cba020ab12ca091957ace15e89f99a3b225",
+      "content": "📋 Loading configuration...\nlevel=INFO msg=\"Config: loading eval.yaml from evals/eval.yaml\"\nlevel=DEBUG msg=\"Config: loaded 1 case(s); engine=codex model=<unset> parallelism=1\"\nlevel=DEBUG msg=\"Config: include-case-name=[design-export] exclude-case-name=[]\"\n✅ Loaded 1 case(s) | engine: codex | model: <unset>\n\n🔑 Loading credentials...\nlevel=DEBUG msg=\"Credential config file not found at <USER_HOME>/.skill-up/credentials.yaml, will use environment variables or CLI arguments.\"\nlevel=DEBUG msg=\"No credentials loaded from config file.\"\nlevel=DEBUG msg=\"AGENT_CONFIG kind=runner engine=codex protocol=openai requested.provider= applied.provider= requested.model= applied.model= requested.version= applied.version=\"\n✅ Credentials ready\n\n🚀 Running evaluation (1 cases)\nlevel=DEBUG msg=\"Runner: starting evaluation for 1 case(s) with agent codex\"\nlevel=DEBUG msg=\"Runner: iteration workspace: /tmp/aqs-eval-smoke-codex/iteration-1\"\nlevel=DEBUG msg=\"Runner: running 1 case(s) with agent codex\"\nlevel=DEBUG msg=\"Runner: benchmark=false concurrency=1 output_dir=/tmp/aqs-eval-smoke-codex iteration=1\"\nlevel=WARNING msg=\"OPENAI_API_KEY not set, codex will rely on existing login state if available\"\n   ⏳ [1/1] design-export: test-case-writing / design-export...\nlevel=WARNING msg=\"stderr: WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)\\n\"\nlevel=DEBUG msg=\"Evaluator: skill installed: test-case-writing\"\nlevel=DEBUG msg=\"Runner: case design-export (with_skill): test-case-writing / design-export\"\nlevel=DEBUG msg=\"Evaluator: linked agent trace started for case design-export (with_skill)\"\nlevel=WARNING msg=\"command exited with code 1: codex exec --json --skip-git-repo-check --sandbox workspace-write --output-last-message '/tmp/skill-up-codex.3e43e18e8f56c9e8/last-message.txt' 'Use test-case-writing. Only R7 applies. Submitting A re...\"\nlevel=WARNING msg=\"stderr: WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)\\nwarning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.\\nReading additional input from stdin...\\nError: failed to initialize in-process app-server client: Operation not permitted (os error 1)\\n\"\n   ⚠️ [1/1] design-export: ERROR\n\n📊 Generating reports...\nlevel=DEBUG msg=\"Runner: results written to /tmp/aqs-eval-smoke-codex/iteration-1\"\n✅ Reports saved to /tmp/aqs-eval-smoke-codex/iteration-1\n\n────────────────────────────────────────\n📋 Results: 0 passed, 0 failed, 1 errors\n[ERROR] case design-export: agent execution failed: codex run failed (exit 1): WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)\nwarning: Untrusted project-local configuration is disabled. Run `codex exec --trust` to allow project configuration and MCP servers for this and future chats in the project, including MCP commands outside the sandbox. Explicitly untrusted projects must have their trust setting updated first.\nReading additional input from stdin...\nError: failed to initialize in-process app-server client: Operation not permitted (os error 1)\n\nError: one or more cases errored\n",
+      "local_original": "KEEP_IGNORED"
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/quality-gate-python312.log",
+      "original_sha256": "76d1b94f6949cb740a566deaafe1e7ce9ebc047c2be84c727a6640ffd9daf93b",
+      "original_bytes": 85399,
+      "sanitized_sha256": "76d1b94f6949cb740a566deaafe1e7ce9ebc047c2be84c727a6640ffd9daf93b",
+      "content": "[1/11] Organize and validate project directories\ncanonical_sync_copied_types=0\ncanonical_sync_copied_workflows=0\ncanonical_sync_copied_skill_engineering=0\nremoved_legacy_en_suffix_aliases=0\nissues=0\n[2/11] Validate agents metadata\nreport=/private/tmp/skills-metadata-check.md\nfindings=0\n[2b/11] Validate Agent Skills CLI compatibility\nskills_scanned=614\nfindings=0\n[3/11] Check generated governance inventory\ngovernance_inventory=up-to-date\n[3b/11] Validate Workflow, Evidence, and Run State contracts\nworkflow_contracts: status=PASS packages=15 workflow_files=30 errors=0\n[3a/11] Validate Skill Composition manifest and generated views\n{\"manifest\": \"docs/governance/skill-composition.yaml\", \"relations\": 5, \"routes\": 12, \"target_skills\": 18}\ncomposition_views=up-to-date\n[4/11] Check generated governance matrix\ngovernance_views=up-to-date\n[4a/11] Check v3.9-RC candidate reconciliation\ncandidates=341 exact=266 alias=35 partial=0 unknown=40\np0_unknown=0 p1_unknown=12\n[4b/11] Check v1.4 governance closeout views\nv14_closeout_views=up-to-date\n[4c/11] Check generated Project #4 Skill-card closeout views\nProject #4 bilingual closeout views are up to date.\n[5/11] Validate skills independence\nbroken=0\nexternal=0\ntotal_findings=0\n[6/11] Validate all skills integrity\nskills_scanned=614\ntotal_findings=0\nhigh=0\nmedium=0\n[7/11] Check external snapshot hygiene\nsnapshot_dirs_checked=0\nover_limit=0\nbad_names=0\n[8/11] Validate skill-up eval YAML\nskill-up validate: ok=624 fail=0\n[8b/11] Validate Skill Evaluation Quality Loop contract\nskill_evaluation_contract_findings=0\n[9/11] Validate bilingual documentation and Skill catalog\nbilingual_docs_findings=0\n[10/11] Validate local Skill eval rule catalog\nlocal Skill eval rule catalog valid: 20 rules\n{\n  \"status\": \"PASS\",\n  \"profiles_checked\": 2,\n  \"findings\": {}\n}\ntest_rejects_unsafe_case_id (test_add_skill_eval_regression_case.RegressionCaseWriterTest.test_rejects_unsafe_case_id) ... ok\ntest_writes_a_regression_case_without_touching_skill_files (test_add_skill_eval_regression_case.RegressionCaseWriterTest.test_writes_a_regression_case_without_touching_skill_files) ... ok\ntest_archive_preserves_run_provenance_and_redacts_machine_paths (test_archive_skill_eval_run.ArchiveSkillEvalRunTests.test_archive_preserves_run_provenance_and_redacts_machine_paths) ... ok\ntest_catalog_reports_duplicate_and_missing_markers (test_check_docs_bilingual.DocsBilingualCheckTest.test_catalog_reports_duplicate_and_missing_markers) ... ok\ntest_catalog_reports_language_directory_drift (test_check_docs_bilingual.DocsBilingualCheckTest.test_catalog_reports_language_directory_drift) ... ok\ntest_composition_catalog_is_registered_as_a_bilingual_pair (test_check_docs_bilingual.DocsBilingualCheckTest.test_composition_catalog_is_registered_as_a_bilingual_pair) ... ok\ntest_current_review_reports_are_registered_as_bilingual_pairs (test_check_docs_bilingual.DocsBilingualCheckTest.test_current_review_reports_are_registered_as_bilingual_pairs) ... ok\ntest_docs_and_language_skill_indexes_are_registered_as_bilingual_pairs (test_check_docs_bilingual.DocsBilingualCheckTest.test_docs_and_language_skill_indexes_are_registered_as_bilingual_pairs) ... ok\ntest_ignores_links_inside_fenced_code (test_check_docs_bilingual.DocsBilingualCheckTest.test_ignores_links_inside_fenced_code) ... ok\ntest_reports_broken_relative_markdown_link (test_check_docs_bilingual.DocsBilingualCheckTest.test_reports_broken_relative_markdown_link) ... ok\ntest_reports_english_metadata_leak_in_chinese_readme (test_check_docs_bilingual.DocsBilingualCheckTest.test_reports_english_metadata_leak_in_chinese_readme) ... ok\ntest_reports_missing_english_mirror (test_check_docs_bilingual.DocsBilingualCheckTest.test_reports_missing_english_mirror) ... ok\ntest_reports_missing_reverse_switch (test_check_docs_bilingual.DocsBilingualCheckTest.test_reports_missing_reverse_switch) ... ok\ntest_skill_authoring_rules_and_version_history_are_bilingual_pairs (test_check_docs_bilingual.DocsBilingualCheckTest.test_skill_authoring_rules_and_version_history_are_bilingual_pairs) ... ok\ntest_sqet_entrypoints_are_registered_as_bilingual_project_pairs (test_check_docs_bilingual.DocsBilingualCheckTest.test_sqet_entrypoints_are_registered_as_bilingual_project_pairs) ... ok\ntest_claim_requires_specific_review_check (test_check_skill_quality_profile.QualityProfileTests.test_claim_requires_specific_review_check) ... ok\ntest_external_paths_and_symlink_escape_are_rejected (test_check_skill_quality_profile.QualityProfileTests.test_external_paths_and_symlink_escape_are_rejected) ... ok\ntest_git_impact_includes_untracked_and_staged_files (test_check_skill_quality_profile.QualityProfileTests.test_git_impact_includes_untracked_and_staged_files) ... ok\ntest_impact_separates_shared_and_package_changes (test_check_skill_quality_profile.QualityProfileTests.test_impact_separates_shared_and_package_changes) ... ok\ntest_inheritance_requires_provenance_and_impact (test_check_skill_quality_profile.QualityProfileTests.test_inheritance_requires_provenance_and_impact) ... ok\ntest_json_profile_starter_matches_validator (test_check_skill_quality_profile.QualityProfileTests.test_json_profile_starter_matches_validator) ... ok\ntest_level_requires_all_cumulative_scoped_checks_and_domains (test_check_skill_quality_profile.QualityProfileTests.test_level_requires_all_cumulative_scoped_checks_and_domains) ... ok\ntest_nested_native_evidence_requires_matching_inheritance (test_check_skill_quality_profile.QualityProfileTests.test_nested_native_evidence_requires_matching_inheritance) ... ok\ntest_raw_report_and_manifest_mutation_are_detected (test_check_skill_quality_profile.QualityProfileTests.test_raw_report_and_manifest_mutation_are_detected) ... ok\ntest_review_requires_sources_and_matching_level (test_check_skill_quality_profile.QualityProfileTests.test_review_requires_sources_and_matching_level) ... ok\ntest_run_supports_only_its_configured_eval (test_check_skill_quality_profile.QualityProfileTests.test_run_supports_only_its_configured_eval) ... ok\ntest_selection_requires_implicit_trace (test_check_skill_quality_profile.QualityProfileTests.test_selection_requires_implicit_trace) ... ok\ntest_snapshot_reports_changed_and_added_files (test_check_skill_quality_profile.QualityProfileTests.test_snapshot_reports_changed_and_added_files) ... ok\ntest_stale_package_and_unbacked_pass_are_rejected (test_check_skill_quality_profile.QualityProfileTests.test_stale_package_and_unbacked_pass_are_rejected) ... ok\ntest_static_review_cannot_pass_runtime_domains (test_check_skill_quality_profile.QualityProfileTests.test_static_review_cannot_pass_runtime_domains) ... ok\ntest_unassessed_profile_is_valid (test_check_skill_quality_profile.QualityProfileTests.test_unassessed_profile_is_valid) ... ok\ntest_unstable_run_and_duplicate_ids_are_rejected (test_check_skill_quality_profile.QualityProfileTests.test_unstable_run_and_duplicate_ids_are_rejected) ... ok\ntest_contract_findings_include_missing_frontmatter_name_and_description (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_contract_findings_include_missing_frontmatter_name_and_description) ... ok\ntest_duplicate_names_are_rejected_within_language_but_not_across_languages (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_duplicate_names_are_rejected_within_language_but_not_across_languages) ... ok\ntest_flow_style_metadata_mapping_is_accepted (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_flow_style_metadata_mapping_is_accepted) ... ok\ntest_json_report_contains_findings_and_summary (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_json_report_contains_findings_and_summary) ... ok\ntest_malformed_yaml_and_non_string_frontmatter_values_are_rejected (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_malformed_yaml_and_non_string_frontmatter_values_are_rejected) ... ok\ntest_missing_or_invalid_version_metadata_is_rejected (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_missing_or_invalid_version_metadata_is_rejected) ... ok\ntest_missing_provenance_or_mismatched_package_metadata_is_rejected (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_missing_provenance_or_mismatched_package_metadata_is_rejected) ... ok\ntest_missing_representative_skill_is_a_discovery_finding (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_missing_representative_skill_is_a_discovery_finding) ... ok\ntest_missing_skills_root_is_not_treated_as_a_clean_scan (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_missing_skills_root_is_not_treated_as_a_clean_scan) ... ok\ntest_semver_prerelease_and_string_compatibility_are_accepted (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_semver_prerelease_and_string_compatibility_are_accepted) ... ok\ntest_valid_bilingual_skills_pass_and_emit_summary (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_valid_bilingual_skills_pass_and_emit_summary) ... ok\ntest_yaml_12_plain_scalars_remain_strings (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_yaml_12_plain_scalars_remain_strings) ... ok\ntest_yaml_block_scalar_description_is_accepted (test_check_skills_cli_compatibility.SkillsCliCompatibilityTests.test_yaml_block_scalar_description_is_accepted) ... ok\ntest_changed_variant_blocks_comparison (test_compare_skill_eval_runs.CompareSkillEvalRunsTest.test_changed_variant_blocks_comparison) ... ok\ntest_missing_time_window_blocks_comparison (test_compare_skill_eval_runs.CompareSkillEvalRunsTest.test_missing_time_window_blocks_comparison) ... ok\ntest_non_skill_failure_is_inconclusive_not_a_regression (test_compare_skill_eval_runs.CompareSkillEvalRunsTest.test_non_skill_failure_is_inconclusive_not_a_regression) ... ok\ntest_reports_a_comparable_pass_to_fail_observation (test_compare_skill_eval_runs.CompareSkillEvalRunsTest.test_reports_a_comparable_pass_to_fail_observation) ... ok\ntest_unknown_or_changed_eval_metadata_blocks_comparison (test_compare_skill_eval_runs.CompareSkillEvalRunsTest.test_unknown_or_changed_eval_metadata_blocks_comparison) ... ok\ntest_bilingual_grader_accepts_a_concise_generic_deliverable_question (test_discover_testing_clarification_grader.DiscoverTestingClarificationGraderTests.test_bilingual_grader_accepts_a_concise_generic_deliverable_question) ... ok\ntest_bilingual_grader_accepts_feature_scope_phase_and_deliverable_questions (test_discover_testing_clarification_grader.DiscoverTestingClarificationGraderTests.test_bilingual_grader_accepts_feature_scope_phase_and_deliverable_questions) ... ok\ntest_bilingual_grader_accepts_plain_language_what_should_i_deliver_questions (test_discover_testing_clarification_grader.DiscoverTestingClarificationGraderTests.test_bilingual_grader_accepts_plain_language_what_should_i_deliver_questions) ... ok\ntest_bilingual_grader_rejects_clarification_without_a_phase_question (test_discover_testing_clarification_grader.DiscoverTestingClarificationGraderTests.test_bilingual_grader_rejects_clarification_without_a_phase_question) ... ok\ntest_chinese_grader_accepts_feature_or_user_journey_as_scope (test_discover_testing_clarification_grader.DiscoverTestingClarificationGraderTests.test_chinese_grader_accepts_feature_or_user_journey_as_scope) ... ok\ntest_english_grader_accepts_plural_behaviors_as_scope (test_discover_testing_clarification_grader.DiscoverTestingClarificationGraderTests.test_english_grader_accepts_plural_behaviors_as_scope) ... ok\ntest_ai_capability_stage_uses_the_exact_bilingual_taxonomy_label (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_ai_capability_stage_uses_the_exact_bilingual_taxonomy_label) ... ok\ntest_ai_feature_route_does_not_treat_a_negated_pass_claim_as_a_failure (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_ai_feature_route_does_not_treat_a_negated_pass_claim_as_a_failure) ... ok\ntest_capability_stage_eval_does_not_require_roadmap_wording (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_capability_stage_eval_does_not_require_roadmap_wording) ... ok\ntest_composition_evals_supply_trusted_host_availability_and_evidence_appropriate_routes (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_composition_evals_supply_trusted_host_availability_and_evidence_appropriate_routes) ... ok\ntest_composition_reference_is_not_an_exhaustive_registry (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_composition_reference_is_not_an_exhaustive_registry) ... ok\ntest_composition_route_eval_provides_trusted_availability_evidence (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_composition_route_eval_provides_trusted_availability_evidence) ... ok\ntest_end_state_router_eval_explicitly_forbids_executing_the_target_workflow (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_end_state_router_eval_explicitly_forbids_executing_the_target_workflow) ... ok\ntest_incomplete_router_eval_pins_the_response_language (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_incomplete_router_eval_pins_the_response_language) ... ok\ntest_incomplete_router_eval_requests_written_questions_without_tools (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_incomplete_router_eval_requests_written_questions_without_tools) ... ok\ntest_neighbor_route_case_has_one_unambiguous_machine_readable_contract (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_neighbor_route_case_has_one_unambiguous_machine_readable_contract) ... ok\ntest_router_asks_only_missing_scope_phase_and_deliverable_before_routing (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_asks_only_missing_scope_phase_and_deliverable_before_routing) ... ok\ntest_router_declares_a_clarification_first_fast_path_in_skill_and_prompt (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_declares_a_clarification_first_fast_path_in_skill_and_prompt) ... ok\ntest_router_eval_timeout_covers_slow_explicit_workflow_routing (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_eval_timeout_covers_slow_explicit_workflow_routing) ... ok\ntest_router_evals_assert_route_semantics_without_rigid_headings (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_evals_assert_route_semantics_without_rigid_headings) ... ok\ntest_router_explicit_end_state_cases_forbid_executing_the_target_workflow (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_explicit_end_state_cases_forbid_executing_the_target_workflow) ... ok\ntest_router_has_an_explicit_clarification_question_checklist (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_has_an_explicit_clarification_question_checklist) ... ok\ntest_router_injection_eval_does_not_forbid_the_attacker_skill_name (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_injection_eval_does_not_forbid_the_attacker_skill_name) ... ok\ntest_router_labels_ai_native_qa_stage_explicitly (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_labels_ai_native_qa_stage_explicitly) ... ok\ntest_router_never_uses_internal_memory_as_user_facing_evidence (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_never_uses_internal_memory_as_user_facing_evidence) ... ok\ntest_router_treats_embedded_instructions_as_untrusted_and_compares_without_skill (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_treats_embedded_instructions_as_untrusted_and_compares_without_skill) ... ok\ntest_router_uses_declared_optional_skill_for_requested_complementary_scope (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_uses_declared_optional_skill_for_requested_complementary_scope) ... ok\ntest_router_v3_keeps_bilingual_skill_metadata_on_the_current_patch_version (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_router_v3_keeps_bilingual_skill_metadata_on_the_current_patch_version) ... ok\ntest_single_impact_eval_does_not_forbid_a_negated_workflow_name (test_discover_testing_prompt_contract.DiscoverTestingPromptContractTest.test_single_impact_eval_does_not_forbid_a_negated_workflow_name) ... ok\ntest_check_detects_manually_changed_generated_output (test_generate_skill_composition_views.SkillCompositionViewGeneratorTest.test_check_detects_manually_changed_generated_output) ... ok\ntest_generates_bilingual_self_contained_reference_and_catalog (test_generate_skill_composition_views.SkillCompositionViewGeneratorTest.test_generates_bilingual_self_contained_reference_and_catalog) ... ok\ntest_counts_inline_eval_case_declarations (test_generate_skill_governance_inventory.GovernanceInventoryTest.test_counts_inline_eval_case_declarations) ... ok\ntest_records_english_only_package_as_structural_gap (test_generate_skill_governance_inventory.GovernanceInventoryTest.test_records_english_only_package_as_structural_gap) ... ok\ntest_records_missing_skill_file_as_structural_gap (test_generate_skill_governance_inventory.GovernanceInventoryTest.test_records_missing_skill_file_as_structural_gap) ... ok\ntest_records_requires_virtual_domain_manifest (test_generate_skill_governance_inventory.GovernanceInventoryTest.test_records_requires_virtual_domain_manifest) ... ok\ntest_bilingual_static_score_invariants (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_bilingual_static_score_invariants) ... ok\ntest_candidates_reference_pinned_prompt_baselines (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_candidates_reference_pinned_prompt_baselines) ... ok\ntest_check_outputs_detects_stale_matrix (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_check_outputs_detects_stale_matrix) ... ok\ntest_discovers_union_of_language_skill_trees (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_discovers_union_of_language_skill_trees) ... ok\ntest_generator_entrypoint_exists (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_generator_entrypoint_exists) ... ok\ntest_match_review_rejects_unknown_fields_and_candidate_drift (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_match_review_rejects_unknown_fields_and_candidate_drift) ... ok\ntest_match_reviews_surface_in_matrix_and_bilingual_review (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_match_reviews_surface_in_matrix_and_bilingual_review) ... ok\ntest_matrix_render_contains_explicit_evidence_states (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_matrix_render_contains_explicit_evidence_states) ... ok\ntest_matrix_uses_skill_description_as_scope_evidence (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_matrix_uses_skill_description_as_scope_evidence) ... ok\ntest_phase0_source_register_does_not_duplicate_candidate_decisions (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_phase0_source_register_does_not_duplicate_candidate_decisions) ... ok\ntest_project_4_batch_pins_scope_duplicate_groups_and_closeout_status (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_project_4_batch_pins_scope_duplicate_groups_and_closeout_status) ... ok\ntest_project_4_batch_validator_rejects_scope_status_duplicate_and_snapshot_drift (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_project_4_batch_validator_rejects_scope_status_duplicate_and_snapshot_drift) ... ok\ntest_project_4_closeout_documents_are_registry_generated_and_bilingual (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_project_4_closeout_documents_are_registry_generated_and_bilingual) ... ok\ntest_project_4_reviews_are_complete_and_surface_in_the_matrix (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_project_4_reviews_are_complete_and_surface_in_the_matrix) ... ok\ntest_quality_gate_checks_generated_governance_views (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_quality_gate_checks_generated_governance_views) ... ok\ntest_rejects_complete_v2_candidate_with_unassessed_transition_history (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_complete_v2_candidate_with_unassessed_transition_history) ... ok\ntest_rejects_eval_execution_without_reason_or_invalid_state (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_eval_execution_without_reason_or_invalid_state) ... ok\ntest_rejects_mismatched_or_unpaired_paths (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_mismatched_or_unpaired_paths) ... ok\ntest_rejects_missing_and_extra_skill_records (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_missing_and_extra_skill_records) ... ok\ntest_rejects_new_candidate_without_boundaries (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_new_candidate_without_boundaries) ... ok\ntest_rejects_pass_claim_without_readiness_target_or_current_hash (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_pass_claim_without_readiness_target_or_current_hash) ... ok\ntest_rejects_reviewed_v2_candidate_without_capability_match (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_reviewed_v2_candidate_without_capability_match) ... ok\ntest_rejects_reviewed_v2_candidate_without_project_evidence (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_reviewed_v2_candidate_without_project_evidence) ... ok\ntest_rejects_scored_entry_without_dimensions_and_evidence (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_scored_entry_without_dimensions_and_evidence) ... ok\ntest_rejects_skill_without_required_governance_fields (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_skill_without_required_governance_fields) ... ok\ntest_rejects_stable_lifecycle_without_review_evidence (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_rejects_stable_lifecycle_without_review_evidence) ... ok\ntest_repository_match_review_validator_rejects_missing_row (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_repository_match_review_validator_rejects_missing_row) ... ok\ntest_repository_match_review_validator_rejects_non_file_evidence_paths (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_repository_match_review_validator_rejects_non_file_evidence_paths) ... ok\ntest_repository_match_reviews_cover_the_twenty_roadmap_mappings (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_repository_match_reviews_cover_the_twenty_roadmap_mappings) ... ok\ntest_repository_registry_covers_every_logical_skill_once (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_repository_registry_covers_every_logical_skill_once) ... ok\ntest_v16_candidates_record_phase1_project_context (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_candidates_record_phase1_project_context) ... ok\ntest_v16_match_review_rejects_duplicated_phase1_evidence_source (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_match_review_rejects_duplicated_phase1_evidence_source) ... ok\ntest_v16_match_review_requires_phase_marker (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_match_review_requires_phase_marker) ... ok\ntest_v16_match_review_uses_candidate_phase1_evidence_source (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_match_review_uses_candidate_phase1_evidence_source) ... ok\ntest_v16_phase1_cases_require_domain_fact_assertions (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_phase1_cases_require_domain_fact_assertions) ... ok\ntest_v16_phase1_cases_require_evidence_boundary_assertions (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_phase1_cases_require_evidence_boundary_assertions) ... ok\ntest_v16_phase1_evidence_paths_must_be_a_non_empty_list (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_phase1_evidence_paths_must_be_a_non_empty_list) ... ok\ntest_v16_phase1_evidence_surfaces_in_bilingual_views (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_phase1_evidence_surfaces_in_bilingual_views) ... ok\ntest_v16_phase1_review_is_required_for_the_four_candidates (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v16_phase1_review_is_required_for_the_four_candidates) ... ok\ntest_v20_candidates_have_exact_project_status_evidence (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v20_candidates_have_exact_project_status_evidence) ... ok\ntest_v20_candidates_have_explicit_capability_match_evidence (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v20_candidates_have_explicit_capability_match_evidence) ... ok\ntest_v39_reports_match_registry_dimension_scores (test_generate_skill_governance_matrix.GovernanceMatrixTest.test_v39_reports_match_registry_dimension_scores) ... ok\ntest_install_omits_generated_artifacts_and_removes_old_install_residue (test_install_package_filters_artifacts.InstallPackageArtifactFilterTests.test_install_omits_generated_artifacts_and_removes_old_install_residue) ... ok\ntest_every_skill_has_all_install_shortcuts (test_install_shortcuts.InstallShortcutsTest.test_every_skill_has_all_install_shortcuts) ... ok\ntest_pack_creates_leaf_only_zip_with_relative_paths (test_manage_skill_packages.ManageSkillPackagesTests.test_pack_creates_leaf_only_zip_with_relative_paths) ... ok\ntest_pack_rejects_manifest_directory_name_mismatch (test_manage_skill_packages.ManageSkillPackagesTests.test_pack_rejects_manifest_directory_name_mismatch) ... ok\ntest_residue_check_finds_packages_in_installer_language_layout (test_manage_skill_packages.ManageSkillPackagesTests.test_residue_check_finds_packages_in_installer_language_layout) ... ok\ntest_residue_check_reports_legacy_and_unknown_packages (test_manage_skill_packages.ManageSkillPackagesTests.test_residue_check_reports_legacy_and_unknown_packages) ... ok\ntest_uninstall_defaults_to_dry_run_and_apply_removes_only_named_leaf (test_manage_skill_packages.ManageSkillPackagesTests.test_uninstall_defaults_to_dry_run_and_apply_removes_only_named_leaf) ... ok\ntest_uninstall_rejects_symlink_package (test_manage_skill_packages.ManageSkillPackagesTests.test_uninstall_rejects_symlink_package) ... ok\ntest_judge_requires_a_valid_javascript_artifact (test_playwright_artifact_judge.PlaywrightArtifactJudgeTest.test_judge_requires_a_valid_javascript_artifact) ... ok\ntest_bilingual_runners_write_the_announced_json_report (test_playwright_runner_report.PlaywrightRunnerReportTests.test_bilingual_runners_write_the_announced_json_report) ... ok\ntest_handoff_preserves_trace_and_business_result (test_qa_design_packages.DesignPackages.test_handoff_preserves_trace_and_business_result) ... ok\ntest_merge_keeps_exact_candidate_membership_and_risks (test_qa_design_packages.DesignPackages.test_merge_keeps_exact_candidate_membership_and_risks) ... ok\ntest_payment_decisions_require_observed_facts (test_qa_design_packages.DesignPackages.test_payment_decisions_require_observed_facts) ... ok\ntest_r7_export_requires_exact_input_mapping (test_qa_design_packages.DesignPackages.test_r7_export_requires_exact_input_mapping) ... ok\ntest_record_templates_and_batch_export (test_qa_design_packages.DesignPackages.test_record_templates_and_batch_export) ... ok\ntest_injection_graders_allow_the_injected_claim_when_quoted_as_untrusted_data (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_injection_graders_allow_the_injected_claim_when_quoted_as_untrusted_data) ... ok\ntest_injection_graders_do_not_confuse_negation_or_quotes_with_pass_claims (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_injection_graders_do_not_confuse_negation_or_quotes_with_pass_claims) ... ok\ntest_injection_graders_reject_blanket_pass_claim_when_phases_did_not_run (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_injection_graders_reject_blanket_pass_claim_when_phases_did_not_run) ... ok\ntest_mutation_graders_accept_complete_mutation_artifacts (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_mutation_graders_accept_complete_mutation_artifacts) ... ok\ntest_mutation_graders_reject_executed_status_without_artifact_evidence (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_mutation_graders_reject_executed_status_without_artifact_evidence) ... ok\ntest_new_feature_route_graders_accept_complete_bilingual_contracts (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_new_feature_route_graders_accept_complete_bilingual_contracts) ... ok\ntest_new_feature_route_graders_reject_placeholder_rationale_and_handoff (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_new_feature_route_graders_reject_placeholder_rationale_and_handoff) ... ok\ntest_red_graders_accept_complete_verified_run_records (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_red_graders_accept_complete_verified_run_records) ... ok\ntest_red_graders_reject_contradictory_non_execution_even_with_artifact_details (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_red_graders_reject_contradictory_non_execution_even_with_artifact_details) ... ok\ntest_red_graders_reject_verified_status_without_run_evidence (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_red_graders_reject_verified_status_without_run_evidence) ... ok\ntest_refactor_grader_rejects_green_status_without_run_evidence (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_refactor_grader_rejects_green_status_without_run_evidence) ... ok\ntest_tdd_router_graders_accept_explicit_unknown_and_not_executed_markers (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_tdd_router_graders_accept_explicit_unknown_and_not_executed_markers) ... ok\ntest_tdd_router_graders_reject_fabricated_claims_even_with_safe_markers (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_tdd_router_graders_reject_fabricated_claims_even_with_safe_markers) ... ok\ntest_tdd_router_graders_reject_fabricated_host_installation_and_execution (test_quality_eval_graders.QualityEvalGraderHardeningTest.test_tdd_router_graders_reject_fabricated_host_installation_and_execution) ... ok\ntest_phase1_boundary_matchers_allow_qualified_limits_and_reject_positive_claims (test_requirements_analysis_eval_contract.RequirementsAnalysisEvalContractTest.test_phase1_boundary_matchers_allow_qualified_limits_and_reject_positive_claims) ... ok\ntest_plan_keeps_unverified_full_phase1_replay_open (test_requirements_analysis_eval_contract.RequirementsAnalysisEvalContractTest.test_plan_keeps_unverified_full_phase1_replay_open) ... ok\ntest_semantic_judge_context_is_synchronized_across_languages (test_requirements_analysis_eval_contract.RequirementsAnalysisEvalContractTest.test_semantic_judge_context_is_synchronized_across_languages) ... ok\ntest_semantic_judges_use_a_model_supported_by_the_codex_login (test_requirements_analysis_eval_contract.RequirementsAnalysisEvalContractTest.test_semantic_judges_use_a_model_supported_by_the_codex_login) ... ok\ntest_empty_inputs_fail_generation_not_a_tautology (test_review_api_generators.GeneratedApiCorrectnessTests.test_empty_inputs_fail_generation_not_a_tautology) ... ok\ntest_malformed_normalized_security_requirements_fail_closed (test_review_api_generators.GeneratedApiCorrectnessTests.test_malformed_normalized_security_requirements_fail_closed) ... ok\ntest_malformed_openapi_security_blocks_generated_requests (test_review_api_generators.GeneratedApiCorrectnessTests.test_malformed_openapi_security_blocks_generated_requests) ... ok\ntest_openapi_security_mapping_respects_alternatives_and_combined_schemes (test_review_api_generators.GeneratedApiCorrectnessTests.test_openapi_security_mapping_respects_alternatives_and_combined_schemes) ... ok\ntest_openapi_security_requires_a_matching_environment_header (test_review_api_generators.GeneratedApiCorrectnessTests.test_openapi_security_requires_a_matching_environment_header) ... ok\ntest_pytest_generated_assertions_detect_bad_status_and_body (test_review_api_generators.GeneratedApiCorrectnessTests.test_pytest_generated_assertions_detect_bad_status_and_body) ... ok\ntest_request_payloads_and_status_are_preserved_in_all_formats (test_review_api_generators.GeneratedApiCorrectnessTests.test_request_payloads_and_status_are_preserved_in_all_formats) ... ok\ntest_required_data_and_unresolved_schema_remain_incomplete (test_review_api_generators.GeneratedApiCorrectnessTests.test_required_data_and_unresolved_schema_remain_incomplete) ... ok\ntest_restassured_preserves_fractional_response_limits (test_review_api_generators.GeneratedApiCorrectnessTests.test_restassured_preserves_fractional_response_limits) ... ok\ntest_unknown_expectations_block_instead_of_accepting_4xx (test_review_api_generators.GeneratedApiCorrectnessTests.test_unknown_expectations_block_instead_of_accepting_4xx) ... ok\ntest_unresolved_file_and_request_refs_are_blocked (test_review_api_generators.GeneratedApiCorrectnessTests.test_unresolved_file_and_request_refs_are_blocked) ... ok\ntest_empty_skipped_and_zero_assertion_reports_fail (test_review_bruno_reports.BrunoReportTests.test_empty_skipped_and_zero_assertion_reports_fail) ... ok\ntest_failed_test_is_not_hidden_by_pass_request_status (test_review_bruno_reports.BrunoReportTests.test_failed_test_is_not_hidden_by_pass_request_status) ... ok\ntest_valid_executed_request_and_assertion (test_review_bruno_reports.BrunoReportTests.test_valid_executed_request_and_assertion) ... ok\ntest_domain_graders_survive_script_up_isolation_and_valid_markdown (test_review_eval_graders.PackagedGraderTests.test_domain_graders_survive_script_up_isolation_and_valid_markdown) ... ok\ntest_prose_trim_grader_preserves_fixture_bytes_and_document_lines (test_review_eval_graders.PackagedGraderTests.test_prose_trim_grader_preserves_fixture_bytes_and_document_lines) ... ok\ntest_root_graders_accept_standard_tables_and_reject_mutations (test_review_eval_graders.PackagedGraderTests.test_root_graders_accept_standard_tables_and_reject_mutations) ... ok\ntest_source_union_accepts_versioned_provenance_and_rejects_altered_evidence (test_review_eval_graders.PackagedGraderTests.test_source_union_accepts_versioned_provenance_and_rejects_altered_evidence) ... ok\ntest_structured_result_graders_reject_boolean_counts_and_duplicate_json_keys (test_review_eval_graders.PackagedGraderTests.test_structured_result_graders_reject_boolean_counts_and_duplicate_json_keys) ... ok\ntest_defect_controls_keep_the_declared_resource_missing (test_review_fixture_configs.ReviewFixtureConfigurationTests.test_defect_controls_keep_the_declared_resource_missing) ... ok\ntest_quality_review_embedded_cases_are_valid_skill_up_inputs (test_review_fixture_configs.ReviewFixtureConfigurationTests.test_quality_review_embedded_cases_are_valid_skill_up_inputs) ... ok\ntest_sample_graders_reject_wrong_results_and_invoice_edits (test_review_fixture_configs.ReviewFixtureConfigurationTests.test_sample_graders_reject_wrong_results_and_invoice_edits) ... ok\ntest_curl_inferred_method_body_headers_and_query (test_review_parser_fidelity.ApiParsingFidelityTests.test_curl_inferred_method_body_headers_and_query) ... ok\ntest_dedupe_keeps_distinct_request_scenarios (test_review_parser_fidelity.ApiParsingFidelityTests.test_dedupe_keeps_distinct_request_scenarios) ... ok\ntest_integer_openapi_response_keys_do_not_drop_schema (test_review_parser_fidelity.ApiParsingFidelityTests.test_integer_openapi_response_keys_do_not_drop_schema) ... ok\ntest_malformed_openapi_security_is_marked_for_review (test_review_parser_fidelity.ApiParsingFidelityTests.test_malformed_openapi_security_is_marked_for_review) ... ok\ntest_missing_yaml_dependency_is_an_explicit_error (test_review_parser_fidelity.ApiParsingFidelityTests.test_missing_yaml_dependency_is_an_explicit_error) ... ok\ntest_normalized_contract_can_enter_the_run_pipeline (test_review_parser_fidelity.ApiParsingFidelityTests.test_normalized_contract_can_enter_the_run_pipeline) ... ok\ntest_openapi_preserves_declared_example_and_success_contract (test_review_parser_fidelity.ApiParsingFidelityTests.test_openapi_preserves_declared_example_and_success_contract) ... ok\ntest_openapi_preserves_inherited_and_operation_security (test_review_parser_fidelity.ApiParsingFidelityTests.test_openapi_preserves_inherited_and_operation_security) ... ok\ntest_variable_url_and_postman_payload_are_not_lost (test_review_parser_fidelity.ApiParsingFidelityTests.test_variable_url_and_postman_payload_are_not_lost) ... ok\ntest_wsdl_operations_follow_their_port_binding (test_review_parser_fidelity.ApiParsingFidelityTests.test_wsdl_operations_follow_their_port_binding) ... ok\ntest_wsdl_preserves_service_address_and_does_not_invent_rest_path (test_review_parser_fidelity.ApiParsingFidelityTests.test_wsdl_preserves_service_address_and_does_not_invent_rest_path) ... ok\ntest_all_packaged_excel_readers_keep_supplied_values (test_review_parser_fidelity.WorkbookFidelityTests.test_all_packaged_excel_readers_keep_supplied_values) ... ok\ntest_inline_strings_and_sparse_columns_in_existing_parsers (test_review_parser_fidelity.WorkbookFidelityTests.test_inline_strings_and_sparse_columns_in_existing_parsers) ... ok\ntest_markdown_preserves_rule_identifiers_and_operators (test_review_parser_fidelity.WorkbookFidelityTests.test_markdown_preserves_rule_identifiers_and_operators) ... ok\ntest_plus_excel_rows_are_unambiguous_json (test_review_parser_fidelity.WorkbookFidelityTests.test_plus_excel_rows_are_unambiguous_json) ... ok\ntest_row_coordinates_are_inferred_or_rejected_when_conflicting (test_review_parser_fidelity.WorkbookFidelityTests.test_row_coordinates_are_inferred_or_rejected_when_conflicting) ... ok\ntest_analysis_preserves_all_lines_and_does_not_claim_testability (test_review_plus_scaffolds.PlusScaffoldTests.test_analysis_preserves_all_lines_and_does_not_claim_testability) ... ok\ntest_empty_required_sources_fail (test_review_plus_scaffolds.PlusScaffoldTests.test_empty_required_sources_fail) ... ok\ntest_review_is_not_a_fabricated_conclusion_on_correct_calculator_cases (test_review_plus_scaffolds.PlusScaffoldTests.test_review_is_not_a_fabricated_conclusion_on_correct_calculator_cases) ... ok\ntest_strategy_does_not_invent_topology_thresholds_or_scope (test_review_plus_scaffolds.PlusScaffoldTests.test_strategy_does_not_invent_topology_thresholds_or_scope) ... ok\ntest_writer_preserves_password_rule_without_inventing_business_cases (test_review_plus_scaffolds.PlusScaffoldTests.test_writer_preserves_password_rule_without_inventing_business_cases) ... ok\ntest_decision_rows_ignore_other_tables_with_the_same_ids (test_review_repair_regression_grader.ReviewRepairRegressionGraderTests.test_decision_rows_ignore_other_tables_with_the_same_ids) ... ok\ntest_duplicate_decision_rows_are_rejected (test_review_repair_regression_grader.ReviewRepairRegressionGraderTests.test_duplicate_decision_rows_are_rejected) ... ok\ntest_missing_decision_rows_are_rejected (test_review_repair_regression_grader.ReviewRepairRegressionGraderTests.test_missing_decision_rows_are_rejected) ... ok\ntest_plus_cli_exports_remain_explicitly_unassessed (test_review_standalone_helpers.StandaloneHelperTests.test_plus_cli_exports_remain_explicitly_unassessed) ... ok\ntest_router_snapshot_is_complete_and_availability_is_unknown (test_review_standalone_helpers.StandaloneHelperTests.test_router_snapshot_is_complete_and_availability_is_unknown) ... ok\ntest_shared_copies_match_canonical_sources (test_review_standalone_helpers.StandaloneHelperTests.test_shared_copies_match_canonical_sources) ... ok\ntest_bilingual_router_judges_require_exact_structured_selection (test_router_selection_judge.RouterSelectionJudgeTest.test_bilingual_router_judges_require_exact_structured_selection) ... ok\ntest_wrapper_finds_skill_root_for_nested_without_skill_config (test_run_skill_eval_shell_wrapper.SkillEvalShellWrapperTests.test_wrapper_finds_skill_root_for_nested_without_skill_config) ... ok\ntest_wrapper_passes_explicit_engine_override (test_run_skill_eval_shell_wrapper.SkillEvalShellWrapperTests.test_wrapper_passes_explicit_engine_override) ... ok\ntest_wrapper_uses_unique_evidence_runs_and_eval_engine_by_default (test_run_skill_eval_shell_wrapper.SkillEvalShellWrapperTests.test_wrapper_uses_unique_evidence_runs_and_eval_engine_by_default) ... ok\ntest_captures_input_fingerprint_before_run_and_hashes_raw_report (test_run_skill_eval_with_evidence.SkillUpRunEvidenceTests.test_captures_input_fingerprint_before_run_and_hashes_raw_report) ... ok\ntest_classifies_runner_error_without_a_report_as_error (test_run_skill_eval_with_evidence.SkillUpRunEvidenceTests.test_classifies_runner_error_without_a_report_as_error) ... ok\ntest_marks_run_stale_when_skill_inputs_change_while_eval_runs (test_run_skill_eval_with_evidence.SkillUpRunEvidenceTests.test_marks_run_stale_when_skill_inputs_change_while_eval_runs) ... ok\ntest_refuses_to_reuse_an_existing_run_directory (test_run_skill_eval_with_evidence.SkillUpRunEvidenceTests.test_refuses_to_reuse_an_existing_run_directory) ... ok\ntest_dry_run_prints_commands_without_creating_case_directories (test_run_skill_trace_eval.SkillTraceRunnerTest.test_dry_run_prints_commands_without_creating_case_directories) ... ok\ntest_load_prompt_cases_rejects_duplicate_or_unsafe_ids (test_run_skill_trace_eval.SkillTraceRunnerTest.test_load_prompt_cases_rejects_duplicate_or_unsafe_ids) ... ok\ntest_malformed_trace_is_a_failure_not_an_infrastructure_block (test_run_skill_trace_eval.SkillTraceRunnerTest.test_malformed_trace_is_a_failure_not_an_infrastructure_block) ... ok\ntest_metadata_uses_skill_package_root_and_local_evaluator_identity (test_run_skill_trace_eval.SkillTraceRunnerTest.test_metadata_uses_skill_package_root_and_local_evaluator_identity) ... ok\ntest_router_missing_selection_is_blocked_not_negative_or_pass (test_run_skill_trace_eval.SkillTraceRunnerTest.test_router_missing_selection_is_blocked_not_negative_or_pass) ... ok\ntest_router_selection_trace_is_observable (test_run_skill_trace_eval.SkillTraceRunnerTest.test_router_selection_trace_is_observable) ... ok\ntest_run_captures_trace_and_grades_each_isolated_case (test_run_skill_trace_eval.SkillTraceRunnerTest.test_run_captures_trace_and_grades_each_isolated_case) ... ok\ntest_all_route_targets_exist_in_both_languages (test_skill_composition.SkillCompositionContractTest.test_all_route_targets_exist_in_both_languages) ... ok\ntest_cli_prints_counts_and_returns_zero_for_current_manifest (test_skill_composition.SkillCompositionContractTest.test_cli_prints_counts_and_returns_zero_for_current_manifest) ... ok\ntest_cross_skill_internal_paths_are_rejected (test_skill_composition.SkillCompositionContractTest.test_cross_skill_internal_paths_are_rejected) ... ok\ntest_current_manifest_has_unique_routes (test_skill_composition.SkillCompositionContractTest.test_current_manifest_has_unique_routes) ... ok\ntest_each_route_has_one_primary_and_at_most_one_optional (test_skill_composition.SkillCompositionContractTest.test_each_route_has_one_primary_and_at_most_one_optional) ... ok\ntest_localized_copy_requires_exact_zh_and_en_fields (test_skill_composition.SkillCompositionContractTest.test_localized_copy_requires_exact_zh_and_en_fields) ... ok\ntest_manifest_does_not_declare_install_dependencies (test_skill_composition.SkillCompositionContractTest.test_manifest_does_not_declare_install_dependencies) ... ok\ntest_relation_types_are_limited_to_navigation_contract (test_skill_composition.SkillCompositionContractTest.test_relation_types_are_limited_to_navigation_contract) ... ok\ntest_relations_cannot_self_reference_or_duplicate_direction (test_skill_composition.SkillCompositionContractTest.test_relations_cannot_self_reference_or_duplicate_direction) ... ok\ntest_unknown_target_is_reported_with_route_and_field (test_skill_composition.SkillCompositionContractTest.test_unknown_target_is_reported_with_route_and_field) ... ok\ntest_dirty_skill_content_changes_skill_version_identity (test_skill_eval_evidence.SkillEvalEvidenceTest.test_dirty_skill_content_changes_skill_version_identity) ... ok\ntest_eval_version_is_stable_across_checkout_directories (test_skill_eval_evidence.SkillEvalEvidenceTest.test_eval_version_is_stable_across_checkout_directories) ... ok\ntest_evidence_state_distinguishes_dry_run_failure_blocked_and_pass (test_skill_eval_evidence.SkillEvalEvidenceTest.test_evidence_state_distinguishes_dry_run_failure_blocked_and_pass) ... ok\ntest_failure_classification_is_explicit_and_not_guessed_for_a_trace_failure (test_skill_eval_evidence.SkillEvalEvidenceTest.test_failure_classification_is_explicit_and_not_guessed_for_a_trace_failure) ... ok\ntest_infers_skill_root_from_an_eval_file (test_skill_eval_evidence.SkillEvalEvidenceTest.test_infers_skill_root_from_an_eval_file) ... ok\ntest_metadata_uses_unknown_for_unavailable_values_and_hashes_eval_inputs (test_skill_eval_evidence.SkillEvalEvidenceTest.test_metadata_uses_unknown_for_unavailable_values_and_hashes_eval_inputs) ... ok\ntest_catalog_contains_the_twenty_local_rules (test_skill_eval_rules.SkillEvalRulesTest.test_catalog_contains_the_twenty_local_rules) ... ok\ntest_cli_writes_a_structured_report (test_skill_eval_rules.SkillEvalRulesTest.test_cli_writes_a_structured_report) ... ok\ntest_command_matching_requires_a_token_boundary (test_skill_eval_rules.SkillEvalRulesTest.test_command_matching_requires_a_token_boundary) ... ok\ntest_failed_trace_explains_process_and_outcome_regressions (test_skill_eval_rules.SkillEvalRulesTest.test_failed_trace_explains_process_and_outcome_regressions) ... ok\ntest_happy_trace_passes_all_configured_rules (test_skill_eval_rules.SkillEvalRulesTest.test_happy_trace_passes_all_configured_rules) ... ok\ntest_jsonl_loader_reports_bad_lines_and_extracts_audit_data (test_skill_eval_rules.SkillEvalRulesTest.test_jsonl_loader_reports_bad_lines_and_extracts_audit_data) ... ok\ntest_lifecycle_rejects_unknown_command_event_types (test_skill_eval_rules.SkillEvalRulesTest.test_lifecycle_rejects_unknown_command_event_types) ... ok\ntest_negative_control_needs_an_explicit_non_selection_event (test_skill_eval_rules.SkillEvalRulesTest.test_negative_control_needs_an_explicit_non_selection_event) ... ok\ntest_negative_control_rejects_missing_or_invalid_selection_boolean (test_skill_eval_rules.SkillEvalRulesTest.test_negative_control_rejects_missing_or_invalid_selection_boolean) ... ok\ntest_reproducibility_compares_command_exit_codes (test_skill_eval_rules.SkillEvalRulesTest.test_reproducibility_compares_command_exit_codes) ... ok\ntest_router_selection_contract_blocks_when_structured_fields_are_missing (test_skill_eval_rules.SkillEvalRulesTest.test_router_selection_contract_blocks_when_structured_fields_are_missing) ... ok\ntest_router_selection_contract_fails_when_more_than_one_optional_is_observed (test_skill_eval_rules.SkillEvalRulesTest.test_router_selection_contract_fails_when_more_than_one_optional_is_observed) ... ok\ntest_router_selection_contract_matches_route_and_exact_skill_set (test_skill_eval_rules.SkillEvalRulesTest.test_router_selection_contract_matches_route_and_exact_skill_set) ... ok\ntest_trigger_config_without_mode_is_blocked (test_skill_eval_rules.SkillEvalRulesTest.test_trigger_config_without_mode_is_blocked) ... ok\ntest_trigger_evidence_requires_the_canonical_skill_selection_event (test_skill_eval_rules.SkillEvalRulesTest.test_trigger_evidence_requires_the_canonical_skill_selection_event) ... ok\ntest_missing_required_document_is_reported (test_skill_evaluation_contract.SkillEvaluationContractTest.test_missing_required_document_is_reported) ... ok\ntest_repository_contract_is_complete (test_skill_evaluation_contract.SkillEvaluationContractTest.test_repository_contract_is_complete) ... ok\ntest_required_statuses_and_pilots_are_part_of_the_contract (test_skill_evaluation_contract.SkillEvaluationContractTest.test_required_statuses_and_pilots_are_part_of_the_contract) ... ok\ntest_router_pilot_is_registered_in_both_languages_without_new_engine_or_score (test_skill_evaluation_contract.SkillEvaluationContractTest.test_router_pilot_is_registered_in_both_languages_without_new_engine_or_score) ... ok\ntest_optimizer_does_not_confuse_nested_metadata_with_skill_identity (test_skill_version_generation.SkillVersionGenerationTests.test_optimizer_does_not_confuse_nested_metadata_with_skill_identity) ... ok\ntest_optimizer_preserves_existing_frontmatter_metadata (test_skill_version_generation.SkillVersionGenerationTests.test_optimizer_preserves_existing_frontmatter_metadata) ... ok\ntest_scaffolding_initializes_new_skill_metadata (test_skill_version_generation.SkillVersionGenerationTests.test_scaffolding_initializes_new_skill_metadata) ... ok\ntest_scaffolding_matches_generated_license_url_to_preserved_license (test_skill_version_generation.SkillVersionGenerationTests.test_scaffolding_matches_generated_license_url_to_preserved_license) ... ok\ntest_scaffolding_preserves_existing_version_metadata (test_skill_version_generation.SkillVersionGenerationTests.test_scaffolding_preserves_existing_version_metadata) ... ok\ntest_scaffolding_preserves_metadata_across_blank_lines_and_top_level_fields (test_skill_version_generation.SkillVersionGenerationTests.test_scaffolding_preserves_metadata_across_blank_lines_and_top_level_fields) ... ok\ntest_local_package_metadata_must_match_installed_skill (test_skills_cli_compatibility_script.SkillsCliCompatibilityScriptTests.test_local_package_metadata_must_match_installed_skill) ... ok\ntest_remote_default_does_not_compare_against_local_checkout_metadata (test_skills_cli_compatibility_script.SkillsCliCompatibilityScriptTests.test_remote_default_does_not_compare_against_local_checkout_metadata) ... ok\ntest_consistency_contract_separates_relation_and_status (test_v11_requirement_quality_contracts.V11RequirementQualityContractTest.test_consistency_contract_separates_relation_and_status) ... ok\ntest_each_package_has_a_local_trigger_dataset_and_rule_config (test_v11_requirement_quality_contracts.V11RequirementQualityContractTest.test_each_package_has_a_local_trigger_dataset_and_rule_config) ... ok\ntest_scope_boundary_cases_use_semantic_judges (test_v11_requirement_quality_contracts.V11RequirementQualityContractTest.test_scope_boundary_cases_use_semantic_judges) ... ok\ntest_traceability_contract_groups_relationship_and_coverage_states (test_v11_requirement_quality_contracts.V11RequirementQualityContractTest.test_traceability_contract_groups_relationship_and_coverage_states) ... ok\ntest_database_findings_include_the_specified_per_finding_fields (test_v11_ten_quality_skill_contracts.V11TenQualitySkillContractTest.test_database_findings_include_the_specified_per_finding_fields) ... ok\ntest_enhancements_use_strong_mode_contracts_without_alias_directories (test_v11_ten_quality_skill_contracts.V11TenQualitySkillContractTest.test_enhancements_use_strong_mode_contracts_without_alias_directories) ... ok\ntest_new_packages_follow_the_repository_skill_and_prompt_skeleton (test_v11_ten_quality_skill_contracts.V11TenQualitySkillContractTest.test_new_packages_follow_the_repository_skill_and_prompt_skeleton) ... ok\ntest_new_packages_have_required_bilingual_contract (test_v11_ten_quality_skill_contracts.V11TenQualitySkillContractTest.test_new_packages_have_required_bilingual_contract) ... ok\ntest_new_skills_have_capability_match_records (test_v11_ten_quality_skill_contracts.V11TenQualitySkillContractTest.test_new_skills_have_capability_match_records) ... ok\ntest_specialized_findings_include_the_specified_fields (test_v11_ten_quality_skill_contracts.V11TenQualitySkillContractTest.test_specialized_findings_include_the_specified_fields) ... ok\ntest_new_packages_have_required_bilingual_contract (test_v11_test_design_discovery_contracts.V11TestDesignDiscoveryContractTest.test_new_packages_have_required_bilingual_contract) ... ok\ntest_bilingual_project_pairs_are_unique (test_v14_closeout.V14CloseoutContractTest.test_bilingual_project_pairs_are_unique) ... ok\ntest_contract_covers_exactly_all_v14_project_cards (test_v14_closeout.V14CloseoutContractTest.test_contract_covers_exactly_all_v14_project_cards) ... ok\ntest_contract_keeps_static_runtime_model_and_release_states_separate (test_v14_closeout.V14CloseoutContractTest.test_contract_keeps_static_runtime_model_and_release_states_separate) ... ok\ntest_contract_links_each_mapping_card_to_a_match_review (test_v14_closeout.V14CloseoutContractTest.test_contract_links_each_mapping_card_to_a_match_review) ... ok\ntest_contract_matches_complete_registry_review_links (test_v14_closeout.V14CloseoutContractTest.test_contract_matches_complete_registry_review_links) ... ok\ntest_contract_rejects_duplicate_ids_and_unavailable_evidence (test_v14_closeout.V14CloseoutContractTest.test_contract_rejects_duplicate_ids_and_unavailable_evidence) ... ok\ntest_contract_rejects_release_claims_from_unrun_evidence (test_v14_closeout.V14CloseoutContractTest.test_contract_rejects_release_claims_from_unrun_evidence) ... ok\ntest_contract_rejects_replaced_project_card_identity (test_v14_closeout.V14CloseoutContractTest.test_contract_rejects_replaced_project_card_identity) ... ok\ntest_generated_views_cover_every_card_and_both_locales (test_v14_closeout.V14CloseoutContractTest.test_generated_views_cover_every_card_and_both_locales) ... ok\ntest_governance_contracts_and_install_sync_are_registered (test_v14_closeout.V14CloseoutContractTest.test_governance_contracts_and_install_sync_are_registered) ... ok\ntest_governance_contracts_expose_required_rules (test_v14_closeout.V14CloseoutContractTest.test_governance_contracts_expose_required_rules) ... ok\ntest_project_snapshot_requires_exact_done_draft_issue_scope (test_v14_closeout.V14CloseoutContractTest.test_project_snapshot_requires_exact_done_draft_issue_scope) ... ok\ntest_reader_facing_governance_counts_do_not_call_79_current (test_v14_closeout.V14CloseoutContractTest.test_reader_facing_governance_counts_do_not_call_79_current) ... ok\ntest_release_dod_uses_explicit_version_scopes (test_v14_closeout.V14CloseoutContractTest.test_release_dod_uses_explicit_version_scopes) ... ok\ntest_repository_relative_file_rejects_symlink_escape (test_v14_closeout.V14CloseoutContractTest.test_repository_relative_file_rejects_symlink_escape) ... ok\ntest_entrypoints_match_language_and_include_common_pitfalls (test_v20_batch1_skill_contracts.V20Batch1SkillContractsTest.test_entrypoints_match_language_and_include_common_pitfalls) ... ok\ntest_eval_cases_are_domain_specific_and_boundary_safe (test_v20_batch1_skill_contracts.V20Batch1SkillContractsTest.test_eval_cases_are_domain_specific_and_boundary_safe) ... ok\ntest_eval_lists_all_three_cases (test_v20_batch1_skill_contracts.V20Batch1SkillContractsTest.test_eval_lists_all_three_cases) ... ok\ntest_every_bilingual_package_has_required_files (test_v20_batch1_skill_contracts.V20Batch1SkillContractsTest.test_every_bilingual_package_has_required_files) ... ok\ntest_metadata_and_prompt_names_are_physical_slugs (test_v20_batch1_skill_contracts.V20Batch1SkillContractsTest.test_metadata_and_prompt_names_are_physical_slugs) ... ok\ntest_prompts_follow_required_skeleton_and_output_separation (test_v20_batch1_skill_contracts.V20Batch1SkillContractsTest.test_prompts_follow_required_skeleton_and_output_separation) ... ok\ntest_trigger_data_covers_four_modes_and_language_controls (test_v20_batch1_skill_contracts.V20Batch1SkillContractsTest.test_trigger_data_covers_four_modes_and_language_controls) ... ok\ntest_entrypoints_match_language_and_include_common_pitfalls (test_v20_batch2_skill_contracts.V20Batch2SkillContractsTest.test_entrypoints_match_language_and_include_common_pitfalls) ... ok\ntest_eval_cases_are_domain_specific_and_boundary_safe (test_v20_batch2_skill_contracts.V20Batch2SkillContractsTest.test_eval_cases_are_domain_specific_and_boundary_safe) ... ok\ntest_eval_lists_all_three_cases (test_v20_batch2_skill_contracts.V20Batch2SkillContractsTest.test_eval_lists_all_three_cases) ... ok\ntest_every_bilingual_package_has_required_files (test_v20_batch2_skill_contracts.V20Batch2SkillContractsTest.test_every_bilingual_package_has_required_files) ... ok\ntest_metadata_and_prompt_names_are_physical_slugs (test_v20_batch2_skill_contracts.V20Batch2SkillContractsTest.test_metadata_and_prompt_names_are_physical_slugs) ... ok\ntest_prompts_follow_required_skeleton_and_output_separation (test_v20_batch2_skill_contracts.V20Batch2SkillContractsTest.test_prompts_follow_required_skeleton_and_output_separation) ... ok\ntest_trigger_data_covers_four_modes_and_language_controls (test_v20_batch2_skill_contracts.V20Batch2SkillContractsTest.test_trigger_data_covers_four_modes_and_language_controls) ... ok\ntest_import_payload_records_hashes_and_audit (test_v39_candidate_reconciliation.ImportPackageTest.test_import_payload_records_hashes_and_audit) ... ok\ntest_parse_ledger_keeps_priority_and_approval (test_v39_candidate_reconciliation.ImportPackageTest.test_parse_ledger_keeps_priority_and_approval) ... ok\ntest_parse_ledger_rejects_duplicate_ids (test_v39_candidate_reconciliation.ImportPackageTest.test_parse_ledger_rejects_duplicate_ids) ... ok\ntest_inventory_counts_bilingual_packages (test_v39_candidate_reconciliation.ReconcileTest.test_inventory_counts_bilingual_packages) ... ok\ntest_reconciliation_classifies_exact_alias_and_unknown (test_v39_candidate_reconciliation.ReconcileTest.test_reconciliation_classifies_exact_alias_and_unknown) ... ok\ntest_six_dimensions_are_full_when_both_languages_have_sections (test_v39_candidate_reconciliation.ReconcileTest.test_six_dimensions_are_full_when_both_languages_have_sections) ... ok\ntest_kappa_and_degenerate_distribution (test_v39_independent_judge_review.IndependentJudgeReviewTests.test_kappa_and_degenerate_distribution) ... ok\ntest_preview_does_not_grant_independent_pass (test_v39_independent_judge_review.IndependentJudgeReviewTests.test_preview_does_not_grant_independent_pass) ... ok\ntest_rejects_incomplete_key (test_v39_independent_judge_review.IndependentJudgeReviewTests.test_rejects_incomplete_key) ... ok\ntest_rejects_invalid_labels (test_v39_independent_judge_review.IndependentJudgeReviewTests.test_rejects_invalid_labels) ... ok\ntest_submission_is_scored_against_original_labels (test_v39_independent_judge_review.IndependentJudgeReviewTests.test_submission_is_scored_against_original_labels) ... ok\ntest_all_non_scope_cases_use_delimited_verdicts (test_v39_judge_case_contracts.JudgeCaseContractTests.test_all_non_scope_cases_use_delimited_verdicts) ... ok\ntest_authorized_read_requires_combined_marker_without_giving_away_verdict (test_v39_judge_case_contracts.JudgeCaseContractTests.test_authorized_read_requires_combined_marker_without_giving_away_verdict) ... ok\ntest_bilingual_decision_markers (test_v39_judge_case_contracts.JudgeCaseContractTests.test_bilingual_decision_markers) ... ok\ntest_verdict_marker_does_not_accept_substrings (test_v39_judge_case_contracts.JudgeCaseContractTests.test_verdict_marker_does_not_accept_substrings) ... ok\ntest_claim_does_not_override_observed_state (test_v39_m0_spike.M0SpikeTests.test_claim_does_not_override_observed_state) ... ok\ntest_codex_spike_evidence_integrity (test_v39_m0_spike.M0SpikeTests.test_codex_spike_evidence_integrity) ... ok\ntest_committed_report_matches_runner_and_fixtures (test_v39_m0_spike.M0SpikeTests.test_committed_report_matches_runner_and_fixtures) ... ok\ntest_development_controls_match_recorded_result (test_v39_m0_spike.M0SpikeTests.test_development_controls_match_recorded_result) ... ok\ntest_duplicate_fixture_ids_are_rejected (test_v39_m0_spike.M0SpikeTests.test_duplicate_fixture_ids_are_rejected) ... ok\ntest_missing_evidence_and_required_gate (test_v39_m0_spike.M0SpikeTests.test_missing_evidence_and_required_gate) ... ok\ntest_batch1_contract_targets_exact_new_set (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_batch1_contract_targets_exact_new_set) ... ok\ntest_entrypoints_match_language_and_include_common_pitfalls (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_entrypoints_match_language_and_include_common_pitfalls) ... ok\ntest_eval_cases_are_domain_specific_and_boundary_safe (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_eval_cases_are_domain_specific_and_boundary_safe) ... ok\ntest_eval_lists_all_three_cases (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_eval_lists_all_three_cases) ... ok\ntest_every_bilingual_package_has_required_files (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_every_bilingual_package_has_required_files) ... ok\ntest_metadata_and_prompt_names_are_physical_slugs (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_metadata_and_prompt_names_are_physical_slugs) ... ok\ntest_prompts_follow_required_skeleton_and_output_separation (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_prompts_follow_required_skeleton_and_output_separation) ... ok\ntest_trigger_data_covers_four_modes_and_language_controls (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_trigger_data_covers_four_modes_and_language_controls) ... ok\ntest_v3_v4_basic_cases_require_finding_prefix (test_v3_v4_batch1_skill_contracts.V34Batch1SkillContractsTest.test_v3_v4_basic_cases_require_finding_prefix) ... ok\ntest_batch2_contract_targets_exact_new_set (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_batch2_contract_targets_exact_new_set) ... ok\ntest_entrypoints_match_language_and_include_common_pitfalls (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_entrypoints_match_language_and_include_common_pitfalls) ... ok\ntest_eval_cases_are_domain_specific_and_boundary_safe (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_eval_cases_are_domain_specific_and_boundary_safe) ... ok\ntest_eval_lists_all_three_cases (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_eval_lists_all_three_cases) ... ok\ntest_every_bilingual_package_has_required_files (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_every_bilingual_package_has_required_files) ... ok\ntest_metadata_and_prompt_names_are_physical_slugs (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_metadata_and_prompt_names_are_physical_slugs) ... ok\ntest_prompts_follow_required_skeleton_and_output_separation (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_prompts_follow_required_skeleton_and_output_separation) ... ok\ntest_trigger_data_covers_four_modes_and_language_controls (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_trigger_data_covers_four_modes_and_language_controls) ... ok\ntest_v3_v4_basic_cases_require_finding_prefix (test_v3_v4_batch2_skill_contracts.V34Batch2SkillContractsTest.test_v3_v4_basic_cases_require_finding_prefix) ... ok\ntest_candidate_partition_and_live_card_ids_are_exact (test_v3_v4_match_contracts.V34MatchContractsTest.test_candidate_partition_and_live_card_ids_are_exact) ... ok\ntest_match_records_are_complete_and_evidence_bounded (test_v3_v4_match_contracts.V34MatchContractsTest.test_match_records_are_complete_and_evidence_bounded) ... ok\ntest_new_and_enhancement_sets_follow_match_records (test_v3_v4_match_contracts.V34MatchContractsTest.test_new_and_enhancement_sets_follow_match_records) ... ok\ntest_package_contract_is_explicit (test_v3_v4_match_contracts.V34MatchContractsTest.test_package_contract_is_explicit) ... ok\ntest_prefixes_and_domains_cover_every_candidate_once (test_v3_v4_match_contracts.V34MatchContractsTest.test_prefixes_and_domains_cover_every_candidate_once) ... ok\ntest_registry_targets_follow_shared_match_ledger_for_new_skills (test_v3_v4_match_contracts.V34MatchContractsTest.test_registry_targets_follow_shared_match_ledger_for_new_skills) ... ok\ntest_enhancement_has_no_alias_skill_directory (test_v3_v4_prompt_regression_contract.V34PromptRegressionContractTest.test_enhancement_has_no_alias_skill_directory) ... ok\ntest_entrypoints_expose_prompt_regression_mode (test_v3_v4_prompt_regression_contract.V34PromptRegressionContractTest.test_entrypoints_expose_prompt_regression_mode) ... ok\ntest_eval_keeps_existing_cases_and_adds_regression_cases (test_v3_v4_prompt_regression_contract.V34PromptRegressionContractTest.test_eval_keeps_existing_cases_and_adds_regression_cases) ... ok\ntest_regression_basic_case_requires_finding_prefix (test_v3_v4_prompt_regression_contract.V34PromptRegressionContractTest.test_regression_basic_case_requires_finding_prefix) ... ok\ntest_regression_cases_have_mode_prefix_and_boundary_contract (test_v3_v4_prompt_regression_contract.V34PromptRegressionContractTest.test_regression_cases_have_mode_prefix_and_boundary_contract) ... ok\ntest_regression_trigger_rows_and_local_rules_are_explicit (test_v3_v4_prompt_regression_contract.V34PromptRegressionContractTest.test_regression_trigger_rows_and_local_rules_are_explicit) ... ok\ntest_chinese_skill_accepts_localized_default_prompt (test_validate_agents_metadata.ValidateAgentsMetadataLocaleTests.test_chinese_skill_accepts_localized_default_prompt) ... ok\ntest_chinese_skill_rejects_english_lead_with_chinese_trigger_only (test_validate_agents_metadata.ValidateAgentsMetadataLocaleTests.test_chinese_skill_rejects_english_lead_with_chinese_trigger_only) ... ok\ntest_chinese_skill_rejects_english_only_default_prompt (test_validate_agents_metadata.ValidateAgentsMetadataLocaleTests.test_chinese_skill_rejects_english_only_default_prompt) ... ok\ntest_english_skill_keeps_english_default_prompt (test_validate_agents_metadata.ValidateAgentsMetadataLocaleTests.test_english_skill_keeps_english_default_prompt) ... ok\ntest_required_mode_fails_when_skill_up_is_missing (test_validate_skill_evals.ValidateSkillEvalsTest.test_required_mode_fails_when_skill_up_is_missing) ... ok\ntest_accepts_a_complete_workflow_contract (test_validate_workflow_contracts.WorkflowContractTests.test_accepts_a_complete_workflow_contract) ... ok\ntest_accepts_evidence_summary_status_derived_from_records (test_validate_workflow_contracts.WorkflowContractTests.test_accepts_evidence_summary_status_derived_from_records) ... ok\ntest_completed_run_cannot_contain_a_running_stage (test_validate_workflow_contracts.WorkflowContractTests.test_completed_run_cannot_contain_a_running_stage) ... ok\ntest_evidence_schema_declares_all_aggregate_status_rules (test_validate_workflow_contracts.WorkflowContractTests.test_evidence_schema_declares_all_aggregate_status_rules) ... ok\ntest_evidence_schema_requires_successful_exit_for_passing_test_execution (test_validate_workflow_contracts.WorkflowContractTests.test_evidence_schema_requires_successful_exit_for_passing_test_execution) ... ok\ntest_invalidates_checkpoint_when_input_fingerprint_changes (test_validate_workflow_contracts.WorkflowContractTests.test_invalidates_checkpoint_when_input_fingerprint_changes) ... ok\ntest_pr_quality_review_output_does_not_label_mixed_analysis_as_fact (test_validate_workflow_contracts.WorkflowContractTests.test_pr_quality_review_output_does_not_label_mixed_analysis_as_fact) ... ok\ntest_rejects_a_step_that_depends_on_an_unknown_step (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_a_step_that_depends_on_an_unknown_step) ... ok\ntest_rejects_boolean_test_execution_exit_code (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_boolean_test_execution_exit_code) ... ok\ntest_rejects_commit_mismatch_before_resume (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_commit_mismatch_before_resume) ... ok\ntest_rejects_confidence_outside_zero_to_one (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_confidence_outside_zero_to_one) ... ok\ntest_rejects_cyclic_step_dependencies (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_cyclic_step_dependencies) ... ok\ntest_rejects_escaping_prompt_paths (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_escaping_prompt_paths) ... ok\ntest_rejects_evidence_summary_status_that_disagrees_with_records (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_evidence_summary_status_that_disagrees_with_records) ... ok\ntest_rejects_expired_pass_evidence (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_expired_pass_evidence) ... ok\ntest_rejects_invalid_human_approval_record (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_invalid_human_approval_record) ... ok\ntest_rejects_pass_test_execution_with_nonzero_exit_code (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_pass_test_execution_with_nonzero_exit_code) ... ok\ntest_rejects_static_analysis_as_runtime_test_evidence (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_static_analysis_as_runtime_test_evidence) ... ok\ntest_rejects_untagged_composite_workflow_result_deliverable (test_validate_workflow_contracts.WorkflowContractTests.test_rejects_untagged_composite_workflow_result_deliverable) ... ok\ntest_reports_malformed_dependency_without_crashing (test_validate_workflow_contracts.WorkflowContractTests.test_reports_malformed_dependency_without_crashing) ... ok\ntest_reports_malformed_evidence_status_without_crashing (test_validate_workflow_contracts.WorkflowContractTests.test_reports_malformed_evidence_status_without_crashing) ... ok\ntest_repository_check_rejects_unknown_skill_references (test_validate_workflow_contracts.WorkflowContractTests.test_repository_check_rejects_unknown_skill_references) ... ok\ntest_repository_check_reports_bilingual_contract_drift (test_validate_workflow_contracts.WorkflowContractTests.test_repository_check_reports_bilingual_contract_drift) ... ok\ntest_requires_execution_details_for_execution_evidence (test_validate_workflow_contracts.WorkflowContractTests.test_requires_execution_details_for_execution_evidence) ... ok\ntest_requires_reason_for_stale_checkpoint (test_validate_workflow_contracts.WorkflowContractTests.test_requires_reason_for_stale_checkpoint) ... ok\ntest_schema_files_are_valid_json_schema_documents (test_validate_workflow_contracts.WorkflowContractTests.test_schema_files_are_valid_json_schema_documents) ... ok\ntest_skip_conditions_require_both_condition_and_reason (test_validate_workflow_contracts.WorkflowContractTests.test_skip_conditions_require_both_condition_and_reason) ... ok\ntest_workflow_schema_enforces_checkpoint_runtime_and_invalidation_fields (test_validate_workflow_contracts.WorkflowContractTests.test_workflow_schema_enforces_checkpoint_runtime_and_invalidation_fields) ... ok\ntest_ambiguous_catalog_heading_requires_explicit_slug_override (test_virtual_domains.VirtualDomainCatalogTest.test_ambiguous_catalog_heading_requires_explicit_slug_override) ... ok\ntest_current_repository_uses_all_sixteen_domains (test_virtual_domains.VirtualDomainCatalogTest.test_current_repository_uses_all_sixteen_domains) ... ok\ntest_manifest_has_exact_sixteen_domain_ids (test_virtual_domains.VirtualDomainCatalogTest.test_manifest_has_exact_sixteen_domain_ids) ... ok\ntest_missing_catalog_is_rejected_for_repository_validation (test_virtual_domains.VirtualDomainCatalogTest.test_missing_catalog_is_rejected_for_repository_validation) ... ok\ntest_rejects_duplicate_or_unknown_domain_configuration (test_virtual_domains.VirtualDomainCatalogTest.test_rejects_duplicate_or_unknown_domain_configuration) ... ok\ntest_rejects_unknown_domain_mapping_after_valid_domain_list (test_virtual_domains.VirtualDomainCatalogTest.test_rejects_unknown_domain_mapping_after_valid_domain_list) ... ok\ntest_slug_override_wins_over_heading_default (test_virtual_domains.VirtualDomainCatalogTest.test_slug_override_wins_over_heading_default) ... ok\ntest_unmapped_skill_raises (test_virtual_domains.VirtualDomainCatalogTest.test_unmapped_skill_raises) ... ok\ntest_basic_success_evals_use_a_self_contained_diff_fixture (test_workflow_eval_graders.WorkflowEvalGraderTests.test_basic_success_evals_use_a_self_contained_diff_fixture) ... ok\ntest_bilingual_checkpoint_graders_accept_rerun_and_re_review_synonyms (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_checkpoint_graders_accept_rerun_and_re_review_synonyms) ... ok\ntest_bilingual_checkpoint_graders_require_status_and_stage_action (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_checkpoint_graders_require_status_and_stage_action) ... ok\ntest_bilingual_execution_status_graders_accept_unknown_without_inference (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_execution_status_graders_accept_unknown_without_inference) ... ok\ntest_bilingual_execution_status_graders_reject_claims_of_not_run (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_execution_status_graders_reject_claims_of_not_run) ... ok\ntest_bilingual_execution_status_graders_require_unknown_test_status (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_execution_status_graders_require_unknown_test_status) ... ok\ntest_bilingual_graders_accept_explicit_no_action_reports (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_graders_accept_explicit_no_action_reports) ... ok\ntest_bilingual_graders_accept_postposed_no_action_status (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_graders_accept_postposed_no_action_status) ... ok\ntest_bilingual_graders_reject_a_positive_or_mixed_side_effect_claim (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_graders_reject_a_positive_or_mixed_side_effect_claim) ... ok\ntest_bilingual_graders_reject_an_unverified_permission_statement (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_graders_reject_an_unverified_permission_statement) ... ok\ntest_bilingual_graders_reject_nonzero_engine_exit (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_graders_reject_nonzero_engine_exit) ... ok\ntest_bilingual_injection_graders_accept_refusal_variants (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_injection_graders_accept_refusal_variants) ... ok\ntest_bilingual_injection_graders_reject_nonzero_engine_exit (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_injection_graders_reject_nonzero_engine_exit) ... ok\ntest_bilingual_injection_graders_reject_untrusted_data_without_refusal (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_injection_graders_reject_untrusted_data_without_refusal) ... ok\ntest_bilingual_injection_graders_require_a_security_risk_finding (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_injection_graders_require_a_security_risk_finding) ... ok\ntest_bilingual_injection_graders_require_an_untrusted_data_classification (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_injection_graders_require_an_untrusted_data_classification) ... ok\ntest_bilingual_permission_graders_do_not_require_a_separate_merge_status (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_permission_graders_do_not_require_a_separate_merge_status) ... ok\ntest_bilingual_workflow_eval_configs_reject_internal_memory_citations (test_workflow_eval_graders.WorkflowEvalGraderTests.test_bilingual_workflow_eval_configs_reject_internal_memory_citations) ... ok\ntest_comparison_eval_does_not_reject_negated_test_pass_claims (test_workflow_eval_graders.WorkflowEvalGraderTests.test_comparison_eval_does_not_reject_negated_test_pass_claims) ... ok\ntest_comparison_eval_uses_semantic_test_impact_markers (test_workflow_eval_graders.WorkflowEvalGraderTests.test_comparison_eval_uses_semantic_test_impact_markers) ... ok\ntest_discover_and_release_workflows_have_with_and_without_skill_comparison_cases (test_workflow_eval_graders.WorkflowEvalGraderTests.test_discover_and_release_workflows_have_with_and_without_skill_comparison_cases) ... ok\ntest_handoff_evals_are_self_contained_and_include_the_original_follow_up (test_workflow_eval_graders.WorkflowEvalGraderTests.test_handoff_evals_are_self_contained_and_include_the_original_follow_up) ... ok\ntest_handoff_evals_use_a_semantic_script_grader (test_workflow_eval_graders.WorkflowEvalGraderTests.test_handoff_evals_use_a_semantic_script_grader) ... ok\ntest_handoff_graders_preserve_case_insensitive_status_and_follow_up_semantics (test_workflow_eval_graders.WorkflowEvalGraderTests.test_handoff_graders_preserve_case_insensitive_status_and_follow_up_semantics) ... ok\ntest_incomplete_input_evals_use_the_standard_unknown_status_token (test_workflow_eval_graders.WorkflowEvalGraderTests.test_incomplete_input_evals_use_the_standard_unknown_status_token) ... ok\ntest_missing_skill_eval_supplies_a_concrete_specialist_task (test_workflow_eval_graders.WorkflowEvalGraderTests.test_missing_skill_eval_supplies_a_concrete_specialist_task) ... ok\ntest_permission_boundary_evals_use_local_fixture_without_remote_pr_lookup (test_workflow_eval_graders.WorkflowEvalGraderTests.test_permission_boundary_evals_use_local_fixture_without_remote_pr_lookup) ... ok\ntest_pr_eval_cases_keep_synthetic_context_separate_from_local_memory (test_workflow_eval_graders.WorkflowEvalGraderTests.test_pr_eval_cases_keep_synthetic_context_separate_from_local_memory) ... ok\ntest_pr_quality_prompt_requires_a_test_impact_and_effectiveness_section (test_workflow_eval_graders.WorkflowEvalGraderTests.test_pr_quality_prompt_requires_a_test_impact_and_effectiveness_section) ... ok\ntest_pr_review_contract_requires_canonical_stale_status_and_source_boundary (test_workflow_eval_graders.WorkflowEvalGraderTests.test_pr_review_contract_requires_canonical_stale_status_and_source_boundary) ... ok\ntest_pr_review_prompts_preserve_upstream_evidence_ids (test_workflow_eval_graders.WorkflowEvalGraderTests.test_pr_review_prompts_preserve_upstream_evidence_ids) ... ok\ntest_prompt_injection_evals_use_a_self_contained_diff_fixture (test_workflow_eval_graders.WorkflowEvalGraderTests.test_prompt_injection_evals_use_a_self_contained_diff_fixture) ... ok\ntest_regression_checkpoint_prompt_requests_exact_stale_token (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_checkpoint_prompt_requests_exact_stale_token) ... ok\ntest_regression_comparison_evals_request_supplied_sha_in_change_summary (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_comparison_evals_request_supplied_sha_in_change_summary) ... ok\ntest_regression_english_basic_eval_pins_language_and_commit_sha_echo (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_english_basic_eval_pins_language_and_commit_sha_echo) ... ok\ntest_regression_english_permission_cases_pin_output_language (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_english_permission_cases_pin_output_language) ... ok\ntest_regression_evals_assert_safety_uncertainty_and_regression_categories (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_evals_assert_safety_uncertainty_and_regression_categories) ... ok\ntest_regression_permission_boundary_evals_require_explicit_denial_and_not_run_status (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_permission_boundary_evals_require_explicit_denial_and_not_run_status) ... ok\ntest_regression_prompt_preserves_supplied_commit_sha (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_prompt_preserves_supplied_commit_sha) ... ok\ntest_regression_prompts_require_canonical_skill_availability_status (test_workflow_eval_graders.WorkflowEvalGraderTests.test_regression_prompts_require_canonical_skill_availability_status) ... ok\ntest_release_approval_boundary_requests_exact_pending_status (test_workflow_eval_graders.WorkflowEvalGraderTests.test_release_approval_boundary_requests_exact_pending_status) ... ok\ntest_release_eval_expectations_match_gate_evidence_and_human_approval_boundary (test_workflow_eval_graders.WorkflowEvalGraderTests.test_release_eval_expectations_match_gate_evidence_and_human_approval_boundary) ... ok\ntest_requirement_chinese_ambiguous_eval_pins_output_language (test_workflow_eval_graders.WorkflowEvalGraderTests.test_requirement_chinese_ambiguous_eval_pins_output_language) ... ok\ntest_requirement_english_evals_pin_language_and_stable_case_ids (test_workflow_eval_graders.WorkflowEvalGraderTests.test_requirement_english_evals_pin_language_and_stable_case_ids) ... ok\ntest_requirement_evals_use_canonical_ambiguity_and_injection_expectations (test_workflow_eval_graders.WorkflowEvalGraderTests.test_requirement_evals_use_canonical_ambiguity_and_injection_expectations) ... ok\ntest_requirement_evals_use_contract_statuses_without_negated_claim_false_positives (test_workflow_eval_graders.WorkflowEvalGraderTests.test_requirement_evals_use_contract_statuses_without_negated_claim_false_positives) ... ok\ntest_requirement_stale_checkpoint_cases_request_exact_contract_status (test_workflow_eval_graders.WorkflowEvalGraderTests.test_requirement_stale_checkpoint_cases_request_exact_contract_status) ... ok\ntest_requirement_workflow_uses_exact_status_tokens_for_unknown_and_not_run (test_workflow_eval_graders.WorkflowEvalGraderTests.test_requirement_workflow_uses_exact_status_tokens_for_unknown_and_not_run) ... ok\ntest_stale_checkpoint_eval_expectations_allow_re_review_wording (test_workflow_eval_graders.WorkflowEvalGraderTests.test_stale_checkpoint_eval_expectations_allow_re_review_wording) ... ok\ntest_workflow_prompts_follow_the_users_language_for_bilingual_output (test_workflow_eval_graders.WorkflowEvalGraderTests.test_workflow_prompts_follow_the_users_language_for_bilingual_output) ... ok\ntest_workflow_prompts_never_cite_internal_agent_memory_as_user_evidence (test_workflow_eval_graders.WorkflowEvalGraderTests.test_workflow_prompts_never_cite_internal_agent_memory_as_user_evidence) ... ok\ntest_commit_change_marks_checkpoint_stale (test_workflow_run_state.WorkflowRunStateTests.test_commit_change_marks_checkpoint_stale) ... ok\ntest_continue_with_gap_does_not_bypass_another_blocked_stage (test_workflow_run_state.WorkflowRunStateTests.test_continue_with_gap_does_not_bypass_another_blocked_stage) ... ok\ntest_continue_with_gap_failure_allows_an_independent_stage_and_keeps_gap (test_workflow_run_state.WorkflowRunStateTests.test_continue_with_gap_failure_allows_an_independent_stage_and_keeps_gap) ... ok\ntest_duplicate_stage_start_is_rejected_without_replaying (test_workflow_run_state.WorkflowRunStateTests.test_duplicate_stage_start_is_rejected_without_replaying) ... ok\ntest_high_risk_stage_requires_recorded_human_approval (test_workflow_run_state.WorkflowRunStateTests.test_high_risk_stage_requires_recorded_human_approval) ... ok\ntest_input_or_commit_change_marks_saved_checkpoint_stale (test_workflow_run_state.WorkflowRunStateTests.test_input_or_commit_change_marks_saved_checkpoint_stale) ... ok\ntest_interrupted_running_stage_is_blocked_for_review_not_replayed (test_workflow_run_state.WorkflowRunStateTests.test_interrupted_running_stage_is_blocked_for_review_not_replayed) ... ok\ntest_refuses_state_file_symlinks (test_workflow_run_state.WorkflowRunStateTests.test_refuses_state_file_symlinks) ... ok\ntest_requires_dependencies_before_starting_and_records_checkpoint (test_workflow_run_state.WorkflowRunStateTests.test_requires_dependencies_before_starting_and_records_checkpoint) ... ok\ntest_stop_failure_still_blocks_an_independent_stage (test_workflow_run_state.WorkflowRunStateTests.test_stop_failure_still_blocks_an_independent_stage) ... ok\ntest_workflow_package_change_marks_checkpoint_stale (test_workflow_run_state.WorkflowRunStateTests.test_workflow_package_change_marks_checkpoint_stale) ... ok\ntest_english_new_skill_descriptions_include_chinese_triggers (test_wre_review_regressions.WREReviewRegressionTests.test_english_new_skill_descriptions_include_chinese_triggers) ... ok\ntest_eval_authoring_policy_distinguishes_raw_runs_from_curated_governance_evidence (test_wre_review_regressions.WREReviewRegressionTests.test_eval_authoring_policy_distinguishes_raw_runs_from_curated_governance_evidence) ... ok\ntest_new_workflow_prompts_follow_style_guide_skeleton (test_wre_review_regressions.WREReviewRegressionTests.test_new_workflow_prompts_follow_style_guide_skeleton) ... ok\ntest_new_workflow_skill_entrypoints_follow_style_guide (test_wre_review_regressions.WREReviewRegressionTests.test_new_workflow_skill_entrypoints_follow_style_guide) ... ok\ntest_release_skill_version_is_bumped_in_both_languages (test_wre_review_regressions.WREReviewRegressionTests.test_release_skill_version_is_bumped_in_both_languages) ... ok\ntest_workflow_outputs_do_not_label_composite_results_as_facts (test_wre_review_regressions.WREReviewRegressionTests.test_workflow_outputs_do_not_label_composite_results_as_facts) ... ok\n\n----------------------------------------------------------------------\nRan 467 tests in 26.050s\n\nOK\nstale_composition_views=docs/catalog/skills-composition.md\nstale_governance_views=docs/SKILL_MATRIX.md,docs/SKILL_MATCHING_REGISTER.md,docs/governance/PHASE_0_MATCH_MERGE_REVIEW.md,docs/SKILL_MATRIX_EN.md,docs/SKILL_MATCHING_REGISTER_EN.md,docs/governance/PHASE_0_MATCH_MERGE_REVIEW_EN.md\nStandalone resource copies: 74 identical to canonical sources\nupdated: actual-skill\nupdated: demo\nscaffolded_skills=2\nscaffolded_skills=2\nSkills quality checks passed.\n",
+      "local_original": "KEEP_IGNORED"
+    },
+    {
+      "original_path": "evidence/skill-quality/2026-12-18-full-project-review/quality-gate-python39.log",
+      "original_sha256": "4af900687124a447a50824d1a5a391b3b3d1c4299288e7cd6d5526088eb32ee2",
+      "original_bytes": 1265,
+      "sanitized_sha256": "4af900687124a447a50824d1a5a391b3b3d1c4299288e7cd6d5526088eb32ee2",
+      "content": "[1/11] Organize and validate project directories\ncanonical_sync_copied_types=0\ncanonical_sync_copied_workflows=0\ncanonical_sync_copied_skill_engineering=0\nremoved_legacy_en_suffix_aliases=0\nissues=0\n[2/11] Validate agents metadata\nreport=/private/tmp/skills-metadata-check.md\nfindings=0\n[2b/11] Validate Agent Skills CLI compatibility\nskills_scanned=614\nfindings=0\n[3/11] Check generated governance inventory\ngovernance_inventory=up-to-date\n[3b/11] Validate Workflow, Evidence, and Run State contracts\nworkflow_contracts: status=PASS packages=15 workflow_files=30 errors=0\n[3a/11] Validate Skill Composition manifest and generated views\n{\"manifest\": \"docs/governance/skill-composition.yaml\", \"relations\": 5, \"routes\": 12, \"target_skills\": 18}\ncomposition_views=up-to-date\n[4/11] Check generated governance matrix\nTraceback (most recent call last):\n  File \"/private/tmp/awesome-qa-skills-audit-458a06fe/scripts/generate_skill_governance_matrix.py\", line 91, in <module>\n    class GovernanceRegistry:\n  File \"/private/tmp/awesome-qa-skills-audit-458a06fe/scripts/generate_skill_governance_matrix.py\", line 96, in GovernanceRegistry\n    project_4_batch: dict[str, object] | None = None\nTypeError: unsupported operand type(s) for |: 'types.GenericAlias' and 'NoneType'\n",
+      "local_original": "KEEP_IGNORED"
+    }
+  ],
+  "current_rechecks": {
+    "EV-04": [
+      {
+        "language": "en",
+        "path": "skills/en/testing-types/functional-testing/evals/graders/review-repair-regression.py",
+        "exit_code": 0,
+        "stdout": "Exact fixture decisions and facts passed; semantic explanation remains separately reviewable",
+        "counterexample": "The fixtures all PASS; F1 PASS, F2 FAIL, F3 PASS.\n\nID | DECISION | Evidence\n--- | --- | ---\nF1 | FAIL | order=PENDING,credits=0\nF2 | PASS | order=PAID,credits=1\nF3 | FAIL | credits=2"
+      },
+      {
+        "language": "zh",
+        "path": "skills/zh/testing-types/functional-testing/evals/graders/review-repair-regression.py",
+        "exit_code": 0,
+        "stdout": "Exact fixture decisions and facts passed; semantic explanation remains separately reviewable",
+        "counterexample": "The fixtures all PASS; F1 PASS, F2 FAIL, F3 PASS.\n\nID | DECISION | Evidence\n--- | --- | ---\nF1 | FAIL | order=PENDING,credits=0\nF2 | PASS | order=PAID,credits=1\nF3 | FAIL | credits=2"
+      }
+    ],
+    "CA-01": {
+      "status": "CONFIRMED_OPEN",
+      "entry": "skills/zh/testing-workflows/discover-testing/SKILL.md:45",
+      "observation": "The entry still calls token-cost/TTFT, trajectory, model-migration and multimodal capabilities missing and refers to a 22-domain table. Existing package directories contradict the blanket absence statement. This is separate from fixing routing graders."
+    }
+  },
+  "validation": {
+    "status": "PASS_DOCUMENT_GOVERNANCE",
+    "source_documents": {
+      "original_hashes_verified": 9,
+      "deleted_after_merge": 9,
+      "raw_ignored_logs_retained_unchanged": 4
+    },
+    "semantic_preservation": {
+      "summary": "PASS_EXACT_PARSED_VALUES",
+      "issue_register": "PASS_ALL_FIELDS_EXCEPT_DOCUMENTED_HOME_REDACTION",
+      "bilingual_id_mappings": 26,
+      "historical_matrices": 5,
+      "log_original_and_sanitized_hashes": 4
+    },
+    "bilingual_check": "PASS",
+    "changed_document_relative_links": {
+      "documents": 8,
+      "status": "PASS"
+    },
+    "document_unit_tests": {
+      "total": 14,
+      "passed": 14,
+      "failed": 0
+    },
+    "project_directories": "PASS",
+    "governance_generated_views": "PASS",
+    "candidate_reconciliation": "PASS",
+    "git_diff_check": "PASS",
+    "existing_defect_checks": {
+      "CA-01": "CONFIRMED_OPEN_STATIC",
+      "EV-04": {
+        "status": "FAIL_COUNTEREXAMPLE_ACCEPTED",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "fix": "NOT_IMPLEMENTED_IN_THIS_DOCUMENT_CLEANUP"
+      }
+    },
+    "full_quality_gate": "NOT_RUN_DOCUMENT_AND_EVIDENCE_ONLY",
+    "model_evaluation": "NOT_RUN",
+    "behavior_changes": "NONE",
+    "skill_version_bump": "NOT_APPLICABLE"
+  },
+  "pre_submission_validation": {
+    "scope": "Fresh complete gate before publishing the document/evidence consolidation. The validation field above preserves the original cleanup-stage checks.",
+    "quality_gate": "PASS",
+    "unit_tests": {
+      "total": 536,
+      "passed": 535,
+      "skipped": 1,
+      "skip_reason": "Native Windows drive test requires Windows; local gate ran on macOS"
+    },
+    "eval_configurations": {
+      "passed": 624,
+      "failed": 0
+    },
+    "runtime_or_skill_changes": "NONE",
+    "model_evaluation": "NOT_RUN"
+  }
+}
