@@ -1,0 +1,44 @@
+{
+  "status": "PASS_WITH_OPEN_DECISIONS",
+  "model_execution": "NOT_RUN",
+  "full_gate": {
+    "total": 548,
+    "passed": 547,
+    "skipped": 1,
+    "note": "Native Windows-only test skipped locally; no new remote CI requested."
+  },
+  "artifact_focused": {
+    "passed": 2
+  },
+  "logs": {
+    "gate": {
+      "sha256": "b021094a2e3273cd86fdca24979fa7c6cc5a1ad509ffc3f94eded00b6a30b42f",
+      "status": "PASS"
+    },
+    "cli": {
+      "sha256": "04b39c08374b2d129b8ae474fa3518f6b1ebe0f7e4440a72a3fe1e958d875e5d",
+      "status": "PASS"
+    },
+    "bilingual": {
+      "sha256": "e2abc0dca2d06568ccc5188b88d8826faf30d875b270b7bf9afe3c35787b0dc9",
+      "status": "PASS"
+    },
+    "artifacts": {
+      "sha256": "cc4ce8d54ec0f6a2d972abf34157488e5e132e9d71efaebb422979f2bf3356f8",
+      "status": "PASS"
+    }
+  },
+  "files": {
+    "bilingual-review.json": "087f3aa2476afe33c303d77834d7b9bed0d8b64097638dc730b371ad1995b176",
+    "r05-review.json": "81f06490b5af75cbc6900c50457050269e59e197898cf158cf579339e45e69e2",
+    "package-changes.json": "30f9810bdb514538f22c9572b27bea990f27358daec9d975b5068fdce6de4ae9",
+    "r01-review.json": "9d33f11d81f56126f4c217504efa8c583193f019c3b3b704fe9c02a56888a8be"
+  },
+  "remaining": [
+    "R01 owner decisions and original acceptance evidence",
+    "R05 semantic failures and unknown error roots; no replay",
+    "BI04 runtime adequacy of 600s unverified",
+    "EV03 runner integration, business validity and real artifact evidence",
+    "BI01/BI02 original inventory reconciliation; multi-turn substring-only grading weakness"
+  ]
+}

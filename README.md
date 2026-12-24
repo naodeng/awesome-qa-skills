@@ -721,3 +721,5 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 本仓库采用 [PolyForm Noncommercial License 1.0.0](./LICENSE)。您可以自由使用、修改和分发本软件，但仅限非商业目的（如个人学习、研究、实验、慈善机构、教育机构、公共研究组织、政府机构等用途）。
 
 开发校验：`scripts/check_python_version.py` 在质量、CLI 和评测入口拒绝 Python <3.12；`scripts/eval_judge_provenance.py` 按固定 skill-up 0.12.0 规则解析并记录有效 Judge、阈值来源和配置指纹，不执行模型。
+
+离线生成物验证可运行 `python3 scripts/check_eval_artifacts.py --workspace <目录> <相对文件>`，检查 JSON、CSV 和 Office 的基本结构；业务正确性仍需单独验收。

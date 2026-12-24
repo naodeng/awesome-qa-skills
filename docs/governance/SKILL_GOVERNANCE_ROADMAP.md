@@ -176,3 +176,13 @@ R01 原 40 项未解析中，12 项已有 Registry DEFER 决策，现已核对�
 EV-02 已补齐 60 条 holdout 草稿（EN/ZH 各30条），来自10个独立合成源码任务，与pilot支付任务隔离；其中同一任务的输出相关，不能冒充60个独立任务。六个高风险任务覆盖两种语言。材料使用拟议的通用代码评审 rubric，不代表现有752条原criteria已经校准。构造类型不等于gold，人工标签、独立性和裁决仍未建立。协调者只向标注者提供[评审材料包](../../evidence/skill-quality/2026-12-24-provenance/ev02-reviewer-packet.json)及各自的空白表，不提供构造说明、旧Judge结果或其他标注者答案。模型执行仍NOT_RUN；不得根据holdout调rubric或阈值。
 
 本续批最终状态见[验证索引](../../evidence/skill-quality/2026-12-24-provenance/validation.json)：PowerShell 阻塞已解除；R01 尚余28项范围决策；EV-02材料已准备但rubric批准、独立标签和裁决待完成，模型NOT_RUN。
+
+## 优先项续批 · 离线
+
+R01 的 28 项均已恢复来源条款。这些是后拟增量设计，不能代替原始历史验收证据；归属决策仍待完成。R05 分类 1,509 次观察：69 次运行器初始化失败、112 次认证错误报告、22 次超时报告、1,079 次其他错误报告、211 次待语义复核的判分拒绝、16 次未知。分类保留历史失败，不代表已修复；目录后缀推断语言仍是临时证据。
+
+BI/IS-05 六份参考说明移除本机路径，改用 canonical Skill 名称。BI-04 因无 900 秒差异依据，将英文对齐现有中文 600 秒；实际预算充分性未验证。五对包同步升 patch。EV-03 新增离线 JSON/CSV/Office 文件存在与基本结构检查；runner 集成、逐例业务合同和真实模型生成物尚未验证。BI-01/BI-02 语义复核仍待完成。
+
+[Evidence / 证据](../../evidence/skill-quality/priority-followup/r01-review.json) · [R05](../../evidence/skill-quality/priority-followup/r05-review.json)
+
+续验：R01 已逐项登记候选归属及双语入口合同指纹，仍未批准等价映射。多轮评测 3 对用例的轮次、修订、授权与判定语义对齐；其关键词判分仍不能证明完整推理，保留为待整改风险。完整门禁 548 项中 547 PASS、1 SKIPPED；另行执行生成物两项测试 PASS。CLI 和双语检查 PASS。本轮模型 NOT_RUN。见[验证索引](../../evidence/skill-quality/priority-followup/validation.json)。

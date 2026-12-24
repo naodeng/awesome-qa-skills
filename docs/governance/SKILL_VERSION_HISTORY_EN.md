@@ -1350,3 +1350,13 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 - `code-review` EN/ZH 1.1.1 → 1.1.2：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
 - `requirement-quality-review` EN/ZH 1.1.1 → 1.1.2：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
 - `pr-quality-review` EN/ZH 1.1.3 → 1.1.4：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
+
+## Priority follow-up
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `api-testing` | `1.0.2` → `1.0.3` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |
+| `automation-testing` | `1.0.2` → `1.0.3` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |
+| `llm-multi-turn-evaluation` | `1.0.2` → `1.0.3` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |
+| `mobile-testing` | `1.0.2` → `1.0.3` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |
+| `performance-testing` | `1.0.3` → `1.0.4` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |

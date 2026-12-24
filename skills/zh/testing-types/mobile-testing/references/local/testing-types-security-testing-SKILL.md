@@ -7,7 +7,7 @@
 - 主提示词：`prompts/mobile-testing.md`
 - 主入口：`SKILL.md`
 - 输出格式说明：`output-formats.md`
-- 对应正式技能：`/Users/nao.deng/awsomeCode/awesome-qa-skills/skills/zh/testing-types/security-testing/SKILL.md`
+- 对应正式技能：`security-testing`（按 canonical name 单独安装；本副本不依赖其内部文件）
 
 ## 说明
 

@@ -1350,3 +1350,13 @@
 - `code-review` EN/ZH 1.1.1 → 1.1.2：将已核验的隐式阈值 0.7 显式化，保留原判定行为；无模型重跑。
 - `requirement-quality-review` EN/ZH 1.1.1 → 1.1.2：将已核验的隐式阈值 0.7 显式化，保留原判定行为；无模型重跑。
 - `pr-quality-review` EN/ZH 1.1.3 → 1.1.4：将已核验的隐式阈值 0.7 显式化，保留原判定行为；无模型重跑。
+
+## Priority follow-up
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `api-testing` | `1.0.2` → `1.0.3` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
+| `automation-testing` | `1.0.2` → `1.0.3` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
+| `llm-multi-turn-evaluation` | `1.0.2` → `1.0.3` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
+| `mobile-testing` | `1.0.2` → `1.0.3` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
+| `performance-testing` | `1.0.3` → `1.0.4` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
