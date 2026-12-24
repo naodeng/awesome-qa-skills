@@ -125,3 +125,15 @@ A pass applies only to frozen rubric/criteria/context/threshold, model/effort, d
 - CI runs at least static and eval validation.
 - No second Eval Framework or Quality Score exists.
 - Without a real model or target, runtime and semantic claims remain `NOT_RUN` or `INSUFFICIENT_EVIDENCE`.
+
+2026-12-24 update: local mock controls verify default 0.7 for all 42 formerly omitted thresholds, now explicit. No semantic models ran. Six pilot drafts and blank submissions are prepared; see [label materials](../../evidence/skill-quality/2026-12-24-provenance/ev02-pilot-materials.json). Independent labels and holdout remain unprepared; this does not authorize execution or qualify calibration.
+
+### 2026-12-24 verification and holdout follow-up
+
+Missing PowerShell modules are restored using official v7.4.13 Unix Management/Utility manifests. Local installer regressions: eight PASS, one native Windows drive test SKIPPED. The repaired full gate passes: 546 PASS and one native Windows drive SKIP out of 547 tests; 624 Eval configurations are valid. The validation record retains the initial failure.
+
+Of R01's 40 previously unresolved candidates, 12 already have Registry DEFER decisions; their rationale and current files are reconciled. This closes decision-tracing gaps only, not implementation acceptance. The other 28 need scope/owner decisions, without forced name-based matching. See [item triage](../../evidence/skill-quality/2026-12-24-provenance/r01-unresolved-triage.json).
+
+EV-02 now includes 60 holdout drafts, 30 per language, from ten distinct synthetic source tasks separated from the pilot payment task. Outputs within a task are correlated, not 60 independent tasks. Six high-risk tasks span both languages. The proposed generic code-review rubric does not calibrate the existing 752 case criteria. Construction styles are not gold; human labels, independence and adjudication remain unestablished. Distribute only the [reviewer packet](../../evidence/skill-quality/2026-12-24-provenance/ev02-reviewer-packet.json) and separate blank forms, excluding construction notes, old Judge results and other annotators' answers. Model execution remains NOT_RUN. Holdout results cannot tune rubric or threshold.
+
+See the [final validation index](../../evidence/skill-quality/2026-12-24-provenance/validation.json): PowerShell is unblocked; 28 R01 scope decisions remain. EV-02 materials are prepared, but rubric approval, independent labels and adjudication remain pending; models NOT_RUN.

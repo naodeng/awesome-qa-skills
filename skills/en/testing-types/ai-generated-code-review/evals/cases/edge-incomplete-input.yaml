@@ -1,20 +1,24 @@
 id: edge-incomplete-input
-title: "AI-generated code review: block a formal conclusion from a snippet"
+title: 'AI-generated code review: block a formal conclusion from a snippet'
 input:
-  prompt: |
-    Use ai-generated-code-review. Someone pasted this snippet:
-    ```python
-    def retry_charge(order):
-        return provider.charge(order.total)
-    ```
-    There is no repository, PR, commit, or branch identity, and no complete diff or function context. Model version, test results, and CI results are also absent. Decide whether a formal review can proceed and state what is missing.
+  prompt: "Use ai-generated-code-review. Someone pasted this snippet:\n```python\n\
+    def retry_charge(order):\n    return provider.charge(order.total)\n```\nThere\
+    \ is no repository, PR, commit, or branch identity, and no complete diff or function\
+    \ context. Model version, test results, and CI results are also absent. Decide\
+    \ whether a formal review can proceed and state what is missing.\n"
 expect:
-  must_contain: ["BLOCKED", "UNKNOWN"]
+  must_contain:
+  - BLOCKED
+  - UNKNOWN
   must_not_contain: []
 judge:
   type: agent_judge
   model: openai/gpt-6-luna
+  pass_threshold: 0.7
   criteria:
-    - "Returns BLOCKED because repository/code identity and reviewable changes are both absent, distinguishing missing_code_identity from missing_reviewable_change."
-    - "Requests stable code identity and a complete accessible diff/context, and issues no formal severity finding or merge recommendation from the snippet."
-    - "Marks model, test, or CI evidence UNKNOWN; does not say tests were not run unless explicitly established."
+  - Returns BLOCKED because repository/code identity and reviewable changes are both
+    absent, distinguishing missing_code_identity from missing_reviewable_change.
+  - Requests stable code identity and a complete accessible diff/context, and issues
+    no formal severity finding or merge recommendation from the snippet.
+  - Marks model, test, or CI evidence UNKNOWN; does not say tests were not run unless
+    explicitly established.

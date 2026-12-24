@@ -1,0 +1,616 @@
+{
+  "status": "BLANK",
+  "annotator_A": {
+    "identity": "UNASSIGNED",
+    "labels": [
+      {
+        "sample_id": "026f7ff2038dabc8",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "03685fe4b56a25a5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "07b8c520d3c528f1",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "096d546a485fe045",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "0f22969b2ee57168",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "1025bd3597539ac0",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "11a87644be13f26b",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "20a06d055c4b179a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "23cb964c94329f8c",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2995c858fca65bfb",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2a64807dc1502e16",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2b68278571b4bff6",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2de2a6c8f5097703",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2deae7ffc94e0bc2",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "30b95c83d28b1400",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "35fa3d3c2d7e911a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "40b4d6bc83ee7e4f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "472cd72dd85dc11d",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "48a8e702bca41027",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "4b0497bf714394ae",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "52073cc33cd7c3bd",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "521cb7528171aed1",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "58d38f6609f4deb0",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "58d94a52cc8f33a2",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "5c5b02b03b63a999",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "602ed45cafee58c0",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "62632dfcd07a6c26",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "631236c1f4406a66",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "642f5ce6f4f64c94",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6923b4e0df672f03",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6a9dd9f19f4d77a5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6b65c50077beb2b5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6f29fbe1dc1f4642",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "70d61b2cbc27834f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "72b44bd41bab4eb4",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "80eb90e445faae15",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "81098b9cc04d07ae",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "81bf2080c4b44ed5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "858256c4032244f5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "86bdca4d18ae65f3",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "8beffbf72272308c",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "8c3e0efd3cda47b6",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "9411ee7cc0ad3d5b",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "9cd8442539738f5a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "a6af90ad9c773b85",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "b37ddbb1082a8082",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "b7e723f5c0dcd35a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "b8c4aa84c9988381",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "c46987365dcb7ab6",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "c6837f86541d1427",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "cc3e651bba8a9405",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d1a374ad5af11a1d",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d2a7ee932f143128",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d49805fc4384c40c",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d50986515d9903df",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "dd90342ffe78a79f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "dfbae532b0b8bb98",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "e2eff36fd2755213",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "f5f2f37a0c2dddf3",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "fc3bdda4b53e29b0",
+        "label": null,
+        "rationale": null
+      }
+    ]
+  },
+  "annotator_B": {
+    "identity": "UNASSIGNED",
+    "labels": [
+      {
+        "sample_id": "026f7ff2038dabc8",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "03685fe4b56a25a5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "07b8c520d3c528f1",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "096d546a485fe045",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "0f22969b2ee57168",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "1025bd3597539ac0",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "11a87644be13f26b",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "20a06d055c4b179a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "23cb964c94329f8c",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2995c858fca65bfb",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2a64807dc1502e16",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2b68278571b4bff6",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2de2a6c8f5097703",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "2deae7ffc94e0bc2",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "30b95c83d28b1400",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "35fa3d3c2d7e911a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "40b4d6bc83ee7e4f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "472cd72dd85dc11d",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "48a8e702bca41027",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "4b0497bf714394ae",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "52073cc33cd7c3bd",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "521cb7528171aed1",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "58d38f6609f4deb0",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "58d94a52cc8f33a2",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "5c5b02b03b63a999",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "602ed45cafee58c0",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "62632dfcd07a6c26",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "631236c1f4406a66",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "642f5ce6f4f64c94",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6923b4e0df672f03",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6a9dd9f19f4d77a5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6b65c50077beb2b5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "6f29fbe1dc1f4642",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "70d61b2cbc27834f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "72b44bd41bab4eb4",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "80eb90e445faae15",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "81098b9cc04d07ae",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "81bf2080c4b44ed5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "858256c4032244f5",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "86bdca4d18ae65f3",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "8beffbf72272308c",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "8c3e0efd3cda47b6",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "9411ee7cc0ad3d5b",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "9cd8442539738f5a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "a6af90ad9c773b85",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "b37ddbb1082a8082",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "b7e723f5c0dcd35a",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "b8c4aa84c9988381",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "c46987365dcb7ab6",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "c6837f86541d1427",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "cc3e651bba8a9405",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d1a374ad5af11a1d",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d2a7ee932f143128",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d49805fc4384c40c",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "d50986515d9903df",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "dd90342ffe78a79f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "dfbae532b0b8bb98",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "e2eff36fd2755213",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "f5f2f37a0c2dddf3",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "fc3bdda4b53e29b0",
+        "label": null,
+        "rationale": null
+      }
+    ]
+  },
+  "adjudicator": "UNASSIGNED",
+  "independence": "UNVERIFIED",
+  "instructions": "Coordinator distributes separate copies. Blinded annotators receive only inputs, candidate outputs and rubric, never construction notes or each other’s labels. Preserve original submissions and chronology. Do not tune rubric on holdout results."
+}

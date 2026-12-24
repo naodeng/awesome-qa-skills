@@ -3,7 +3,7 @@ name: ai-generated-test-review
 description: Use this skill when reviewing AI-generated unit, functional, API, or end-to-end tests for false confidence, weak assertions, missing risks, or unsafe test behavior; triggers include AI 生成测试评审, AI-generated test review, and functional test review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

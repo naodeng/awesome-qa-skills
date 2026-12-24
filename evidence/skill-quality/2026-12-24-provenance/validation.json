@@ -1,0 +1,77 @@
+{
+  "status": "PASS_WITH_DEFERRED_HUMAN_REVIEW",
+  "model_execution": "NOT_RUN",
+  "threshold_controls": {
+    "cases": 42,
+    "passed": 84,
+    "failed": 0
+  },
+  "full_gate_initial": {
+    "tests": 546,
+    "passed": 539,
+    "failed": 6,
+    "skipped": 1,
+    "log_sha256": "75f70b2b5411665fb41f38934a8590eca2bc5865365077cf0297247d5f16980b",
+    "note": "Two isolated generator failures fixed and retested; four PowerShell installer failures remain environment-blocked: temporary Management module directory is empty and Split-Path unavailable."
+  },
+  "repair_regression": {
+    "passed": 10,
+    "failed": 0,
+    "log_sha256": "b2781788af463e2435da0b9232616f59a474f45dc80a7ba84018c483252596e6"
+  },
+  "final_focused": {
+    "passed": 18,
+    "failed": 0,
+    "log_sha256": "f4adf7aa8952443bed9cb706695b7415d55ecd8182afda471ecba593f1f9dd5e"
+  },
+  "cli": "PASS_FIXED_1.11.0_LOCAL_CHECKOUT",
+  "bilingual": "PASS_ZERO_FINDINGS",
+  "semantic_diff": "42 cases differ only by explicit pass_threshold 0.7",
+  "remaining": [
+    "R01: 28 scope/owner decisions and original design-clause acceptance remain open",
+    "R05: unknown root causes and languages require review; no model replay",
+    "EV02: independent annotators, rubric approval, labels and adjudication are pending; no model execution authorized"
+  ],
+  "files": {
+    "ev02-holdout-materials.json": "ee9571ce205e2e888cc29f11094f856f853554db610eeb58aa23440983a3bb93",
+    "ev02-holdout-submissions.json": "842f16e9342bc5eb7fb4b7a8eb68a46555b3359d7c2da101541e8a63ca56505a",
+    "ev02-label-submissions.json": "8b371775338d3e7c329a0ffae70104a51c6e29d0b2d9f65733f2a1fa839bc694",
+    "ev02-pilot-materials.json": "e8af631a1fe84a97adf053d599d9dde1a8a22a4825e2c997ccb05ae0e8776c3f",
+    "ev02-reviewer-packet.json": "edfd17ebb35dfda4ddf3cfa10b1d8d455e3995de1df5311dc853c06551a4bb04",
+    "powershell-recovery.json": "c8dd1f1b167fe3dde8cdcf840e9a07b31836c8f74a9dcfbe8774735ed373c398",
+    "r01-traceability.json": "941a5bdbbadb1fd0716101cb598353ebf8547bcb1da8457b45f3b836364d6574",
+    "r01-unresolved-triage.json": "558aafaeae091c2aec1baf542a5f221c0916f258ab9ee5a9cf2033f9a71bc703",
+    "r05-historical-reconciliation.json": "a6d50ff8d00a90796bb228609b60eb9f1b290eb81e33584b3cc707ff34feff22",
+    "risk-sample-freeze.json": "ca177d62627c855459b55b5f00e1f74b979c49958b10d7f472b04a46b9bdae29",
+    "threshold-defaults.json": "91d1a5dcaac78d155b11e1d64aa04fa3463256195252900a4fa281c1b6d35614"
+  },
+  "full_gate_after_repair": {
+    "tests": 547,
+    "passed": 546,
+    "failed": 0,
+    "skipped": 1,
+    "status": "PASS",
+    "skip": "Native Windows cross-drive test requires Windows drives",
+    "log_sha256": "a94f30a4833da0dce79192532a9b9f24adbb7f948dd06d1b041f244b5acfe23e",
+    "eval_configurations": 624
+  },
+  "powershell": "PASS_8_TESTS_ONE_NATIVE_WINDOWS_SKIP",
+  "traceability_followup": {
+    "structurally_mapped": 301,
+    "defer_decisions_reconciled": 12,
+    "pending_scope_decisions": 28,
+    "design_clause_acceptance": "NOT_VERIFIED"
+  },
+  "ev02_preparation": {
+    "pilot_outputs": 6,
+    "holdout_outputs": 60,
+    "holdout_source_clusters": 10,
+    "holdout_per_language": 30,
+    "reviewer_packet_records": 66,
+    "independent_labels": "UNASSIGNED",
+    "rubric_approval": "PENDING",
+    "gold": "NOT_ESTABLISHED",
+    "model_execution": "NOT_RUN",
+    "limitations": "Correlated outputs within a task; proposed synthetic rubric does not establish calibration of existing case criteria."
+  }
+}

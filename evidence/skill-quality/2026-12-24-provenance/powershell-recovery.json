@@ -1,0 +1,31 @@
+{
+  "scope": "Repair temporary local runtime only; repository installer unchanged",
+  "root_cause": "Both module directories were empty; assembly binaries were present, so built-in command discovery could not resolve Split-Path and Utility commands. Why temporary manifests disappeared remains UNKNOWN.",
+  "repair": "Restored official fixed-tag Unix module manifests; no global profiles or user configuration changed",
+  "version": "7.4.13",
+  "binary_sha256": "a4cc8e96cfebeed9cfd339fda4c481c4b0fd339fc5408d2502bb4d76eff77155",
+  "modules": [
+    {
+      "module": "Microsoft.PowerShell.Management",
+      "official_manifest": "https://github.com/PowerShell/PowerShell/blob/v7.4.13/src/Modules/Unix/Microsoft.PowerShell.Management/Microsoft.PowerShell.Management.psd1",
+      "official_blob_sha": "6eb576cdf03231e6bb6ea0ac8584fdc2639d6d5a",
+      "manifest_sha256": "10504b42e08969644caa60fae7259308332964beb1685d166cacc073f5f4fcfb",
+      "existing_assembly_sha256": "d532364c08c45c575032cdb5934b2e3269650a548f15b9923011905bf5e4f262"
+    },
+    {
+      "module": "Microsoft.PowerShell.Utility",
+      "official_manifest": "https://github.com/PowerShell/PowerShell/blob/v7.4.13/src/Modules/Unix/Microsoft.PowerShell.Utility/Microsoft.PowerShell.Utility.psd1",
+      "official_blob_sha": "b17465abc5ce3fdcd710b08365fd35c2bca9952b",
+      "manifest_sha256": "77537a183f0b9b2292113190d4f164e681ce0d1af59664fbf871528816bd5a92",
+      "existing_assembly_sha256": "5f2f2ffded034f7e1ea265d7de74829966d19c6f145d961154cf50c0c3727c78"
+    }
+  ],
+  "regression": {
+    "tests": 9,
+    "passed": 8,
+    "skipped": 1,
+    "failed": 0,
+    "skip": "Native Windows drives required",
+    "log_sha256": "bed00292512f33acbdc6d71e191ae3b0cbb6adb4715a8721016ae47128eda8d7"
+  }
+}

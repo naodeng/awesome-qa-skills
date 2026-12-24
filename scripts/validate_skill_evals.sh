@@ -5,6 +5,8 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$REPO_ROOT"
 
+python3 "$REPO_ROOT/scripts/check_python_version.py"
+
 if ! command -v skill-up >/dev/null 2>&1; then
   if [[ "${REQUIRE_SKILL_UP:-0}" == "1" ]]; then
     echo "skill-up is required but was not found in PATH." >&2
@@ -13,6 +15,13 @@ if ! command -v skill-up >/dev/null 2>&1; then
   echo "skill-up not found in PATH; skip eval YAML validation."
   echo "Install: curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash"
   exit 0
+fi
+
+# 不让本机上另一版本的默认行为冒充固定 CI 契约。
+validator_version="$(skill-up --version)"
+if [[ "$validator_version" != "skill-up version 0.12.0" ]]; then
+  echo "Expected skill-up 0.12.0; detected $validator_version" >&2
+  exit 2
 fi
 
 fail=0

@@ -136,3 +136,5 @@ If you have questions:
 ## Thank You
 
 Thank you for your contributions! Every contribution makes this project better.
+
+Quality and Eval entry points require Python >=3.12 and reject older interpreters with a clear diagnostic. Eval YAML validation requires skill-up 0.12.0 and rejects other versions.

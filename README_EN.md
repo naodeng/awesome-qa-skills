@@ -719,3 +719,5 @@ Issues and PRs are welcome: new skills, bilingual parity, prompt/evals improveme
 ## License
 
 This repository is licensed under the [PolyForm Noncommercial License 1.0.0](./LICENSE). You may use, modify, and distribute the software for noncommercial purposes only (e.g. personal study, research, experimentation, charitable organizations, educational institutions, public research organizations, or government institutions).
+
+Development checks: `scripts/check_python_version.py` rejects Python <3.12 at quality, CLI and Eval entry points. `scripts/eval_judge_provenance.py` resolves effective Judge settings, threshold sources and configuration hashes under the pinned skill-up 0.12.0 contract; it does not execute models.

@@ -16,6 +16,7 @@ import sys
 import uuid
 
 
+
 EXCLUDED_PARTS = {".git", "__pycache__"}
 ALLOWED_CASE_STATES = {"PASS", "FAIL", "ERROR", "BLOCKED", "UNKNOWN", "NOT_RUN"}
 
@@ -179,6 +180,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
+    import yaml
+    if __package__:
+        from .eval_judge_provenance import suite_judge_records
+    else:
+        from eval_judge_provenance import suite_judge_records
     try:
         skill_dir = args.skill_dir.resolve(strict=True)
         eval_path = (skill_dir / args.eval_file).resolve(strict=True)
@@ -226,6 +232,8 @@ def main(argv: list[str] | None = None) -> int:
             "started_at": started_at,
             "finished_at": None,
             "runner": {"name": "skill-up", "version": version},
+            "runner_binary_sha256": hashlib.sha256(Path(shutil.which(args.skill_up_bin) or args.skill_up_bin).read_bytes()).hexdigest(),
+            "judge_configurations": suite_judge_records(skill_dir, yaml.safe_load(eval_path.read_text())),
             "engine": engine,
             "engine_version": engine_version,
             "commit_sha": revision,

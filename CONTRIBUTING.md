@@ -132,3 +132,5 @@ SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh
 1. 查看 [FAQ.md](FAQ.md)
 2. 在 Issue 中提问
 3. 查看现有 Skills 作为参考
+
+质量与评测入口先检查 Python >=3.12；旧版本以明确诊断退出。Eval YAML 校验固定 skill-up 0.12.0，其他版本拒绝运行。

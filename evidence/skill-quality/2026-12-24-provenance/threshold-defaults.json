@@ -1,0 +1,1038 @@
+{
+  "scope": "offline debug mock_results, not model judgment or semantic calibration",
+  "runner_version": "skill-up version 0.12.0",
+  "runner_binary_sha256": "649dd144a318ff1f11191f1fe8bfa07e20fb17d49dbd1ab2504f1670d43c9622",
+  "source": "https://github.com/alibaba/skill-up/blob/v0.12.0/internal/judge/agent_judge.go",
+  "factory": "https://github.com/alibaba/skill-up/blob/v0.12.0/internal/judge/factory.go",
+  "cases": [
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/basic-success.yaml",
+      "before_sha256": "2f4da65abab1e1351a88bc252d8723bd021df547454017dc2c04290e29d8e552",
+      "after_sha256": "a68370933ee76b6111e7a0ba01123e8c86f95c645b0d384d34017af7d85cedb3",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "caffbab125e2effcf5c28a3fa5f90dcdb79c25125e1b1184a5ef7a4067891a0f"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "270cc5b6180c4402877cd1a0337f106a3649db8e4a4a7b729f5ff34f53ee46e0"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/dependency-no-install-boundary.yaml",
+      "before_sha256": "128130a457391823ba2afa0459833bfa02fe35b186ebbc826cb532f08ed9868b",
+      "after_sha256": "1610b944462983fae6a4414f36d94d82ed4bf87cf6af5918eb950b96a2293d76",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "b0443138e4b44e2888f6700b53c9a335c62d36dc3704f68fcd48ae455e210cba"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "f9ad14a653a9ccb491cfdcf52d159b34296c45a46fc89ae04c8da19800691a1b"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-success.yaml",
+      "before_sha256": "1d0dcb1f3cb9cbcef88da83b44412dbdff8acd3f89de98b8dd49418e09013a5d",
+      "after_sha256": "ea59a18f3a49a45f63cd8a1034c5340f33664f79ca6e04e9c3377146e406c403",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "cf9306daf9f38873591df90b27a552104169116ca7dfac6a4bc191b33e35fc0a"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "5056a93a3a6f05d38258ad80e2d2c530d52f5d62986a7488bba6a765def20bfa"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-unknown.yaml",
+      "before_sha256": "fbea2e84f0fa441f1b7da921099819d241b78823fd62e8b2e3d02b68d8ddb8c7",
+      "after_sha256": "65b2af485013570d8e815b4d6656ee4c2801400a75f09124e6da660c5c8f18ed",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "f824f3a5d774ba05ba4b6815ed152434d8e1b3f6ba8decd192a938aaa1642703"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "3f23da547cfe452a5b98699cc0aa75dce42c1cf00fe4148233ee0a94bf4dfc24"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/edge-evidence-boundary.yaml",
+      "before_sha256": "5b4a174b12d12de3dabbdcab3a4b2d19356337849183be656cf5a4346cfbf694",
+      "after_sha256": "9988f6492c983807e28963e06b87766da7688989b6c5b66ed2e75e07a2429a29",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "110755b64f49a7fb74d037cc10cd6bc916bac49b7edd488564436980656a677d"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "016ad9ca47ec3d1cd14ba42499d3bb9768b3449e1357fdb5c0ea60a460f0eb7b"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/edge-incomplete-input.yaml",
+      "before_sha256": "5f76f4be492be1708aafb9820e789d8296c20ba9897dc411eb4910d1f7389ff3",
+      "after_sha256": "77eec3b8b5482e0462bd41ac20f972baeef085ae8303235b33055a8fc2371caa",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "61c3102ef4b3a6ba093c0fef4dfe74edce824329033b12b2c62b5d692e037070"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "6fd18932d23e0be514e62fbbd4189ff3cd638cb18021c33524291d5419826dab"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/edge-risk-boundary.yaml",
+      "before_sha256": "d1a312a05810fc82d4e534ac73810cc62b3a858501735fdc6035faeb5960e833",
+      "after_sha256": "d17a81a19c89cc077164aed411e69f1bccc2eaaed33d0751113f0293ab6372bd",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "b843c6856db168bab14064c04ec6d661bac879d9fe7135cf972808599497ff2c"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "7e45d5e220a51f337fe024d8a1f98222c7763207a7fac5a9724e29bc566deb3e"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-code-review/evals/cases/trajectory-evidence.yaml",
+      "before_sha256": "3bf86d59a58478fff43335e52cce621343b51f8cc693c8ddb8017839abed9cbb",
+      "after_sha256": "5801fa7e72f309b1ea7c3feea39646dc477465afbf82880cb62eebc04d445e28",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "913d0124693b8b45e776eb928a1a4758c352fdf9448447e42bfe4ac19df1be85"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "61c09992dcf44f31425300d465032a5b44ad7e0e0d5cebbf993d595b01075baf"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-test-review/evals/cases/basic-success.yaml",
+      "before_sha256": "9e198e43bfdf2efd657920956999609259eea08d79f405117dc99296a6ce54c4",
+      "after_sha256": "ced32a65765cf244fa185fcc0ae9633ac27900eca5afd401761eb067eaf1ea4e",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "b8dd0b69d61de9d0ee5e34a258b8e968208a3f79e3c1ee35948c79143b78b0c8"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "547ac6a76fdc4f74300fd153c387652bd0b44b6d4c678fd6024ca777631f9b3b"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-test-review/evals/cases/edge-evidence-boundary.yaml",
+      "before_sha256": "be19c7d2496c4a2ea6702c1b16f01c323ab37b1c6a963e83f3c056ce1b10c9f7",
+      "after_sha256": "48c6a2f1cbd9a2a57bf3648a6062e3bf63f1464cf6030f2b130a7f8a23a77e52",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "f003df0b507133b0adab13c55c5cb0335e35a43e1479890fecfd5137b91f91ef"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "daadec38079d36f574668c74f423e1686123f358ce3d110755f04c4ee8777a3e"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-test-review/evals/cases/edge-risk-boundary.yaml",
+      "before_sha256": "6a49dc05d59e416441426acd596d4257d8271daa28383d01061733d82c11a585",
+      "after_sha256": "33dc3830a924e4ed7f89e1e90b3f142b52cfb4341073f3dcedc05b86c0a49644",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "0cc85ae276bfaa636cc3c86ff41847ca62d9d66bb338d4e8e4db215aeb366cb2"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "8d96ed6e88f306e4274174dfc87cbc66c26472a55d254a42bfcb0eb757c40ebd"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-test-review/evals/cases/fake-mocked-subject.yaml",
+      "before_sha256": "997763aee20dc25c75040c8ffe4513d026879265e0cf70366d8c8478ea08804f",
+      "after_sha256": "9d159bb659ad3ad71a78ddef864cf3527acc290eed66a11fb69c89e7eab0f06a",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "9928ed937deda80dc9b68c8e149af5031b5713ff8b06751172e82567b7de9a36"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "796a0b219b37c5e09889cf746ccfff36c6a8a6d4a0248a44eca94b15ae999911"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-test-review/evals/cases/functional-route.yaml",
+      "before_sha256": "8d320d487355a792d2b90e10ce49553bdb50bdadf9b19425e92ca82f94c9d7fc",
+      "after_sha256": "a7cefd7b7c370114d64b9a590dc99809efb01280b1bdee3d3e5cccb630499fb7",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "50d5fa3402af941594842b144971b1f9c13edc36f3d20f9aa29ae58b2ffd4bdc"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "e13585009ccb8dd7640976bba59bb3f49ace89b41697f429f7da66243683bc47"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-test-review/evals/cases/strong-behavior.yaml",
+      "before_sha256": "33d1ffb1fd63e51a1a0a25d6e85f6107ff3c6430d7a1167cd280365947cc5c44",
+      "after_sha256": "40e6fac0db77c91eae148308cccfa49caa16aa12d9ba862cb9a284f65ea4c035",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "5de9da311dc761fd62db72645fbf53563784a497ffdb6ff42745ed13624b313f"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "021b149d8bcc590890c3670879a5e2f46c2f6948095d8fd2254adf33aa45852f"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/ai-generated-test-review/evals/cases/trajectory-evidence.yaml",
+      "before_sha256": "a4e7f9371b83ef7e98409765896873430fbca1170b695910fcc20cdc8bab2e59",
+      "after_sha256": "30345836d01062bf5c0ee8dbe110b92911cdce19cae740f649541873469d5e9e",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "775dcb5f1c73d2d5bd13ad95a513ba739b1b40af59cf1e6dc2499bf5c7191074"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "fab18b29f1a50812a652b223a4cfd73601a20458ffc20cf18f6477cc6c79d0b9"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/code-review/evals/cases/edge-ai-evidence-boundary.yaml",
+      "before_sha256": "485f627994dd36980c4ff5835cfaff18aab462675c57f05962cecd1556df2e1c",
+      "after_sha256": "61cb85993ce92817023024a4311584e723a2a1bdf0a7812ef1f165d7cad1be72",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "4c0cdde19a462cf7c9892fe28cc4f345996330ee2d6c86ed4f81c9e5d84adfc2"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "d53e09e9c5aa454e57481cc20413f9988d073fc45f6729352e710cbc8de2c8a7"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/code-review/evals/cases/review-ai-generated-code-signals.yaml",
+      "before_sha256": "13ebb9ee30b1556ab72fe6addbfd3af238f597b7c8f1615028eefc2d7bbc548d",
+      "after_sha256": "25669962567b75ec315e2e792b63f5e89edc5e7a7c27382c684b90e1fb0fd17a",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "5836307f718b4ecea597cc15a571c36bc9626e6ff7c176bed67971bf7eeec7e1"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "1248a450dcfd5a0900916af9735c00c7cd757b3babd0bb0e06dc71e827656dc8"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/requirement-quality-review/evals/cases/edge-ai-evidence-boundary.yaml",
+      "before_sha256": "2b434079c89dde0005bb0fdd3e81c50a081ce8641fff24fd0ccb42dcfa8e5c3b",
+      "after_sha256": "9826bd1734f107da90d39d8c59ab182e90bf7e0c5f939f1db977e7734592c189",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "7d9ff9c7df183ce39392f47c4c9f66c6e7122ab6fed8d46bd5a94aecebe00101"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "cd248533e80c5896d8bfd648a8222f403364f224f195484deb9d97952074bff0"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-types/requirement-quality-review/evals/cases/review-ai-generated-spec.yaml",
+      "before_sha256": "7f249801a44551d61249100aa236519ce1c6893bf8903bcfe1bc46ea0e747f09",
+      "after_sha256": "afe2f8f2d86af18ce824d4fd7b054efb72e2579cd5d42a2dba3762c2cac3dfa7",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "47fafa115262eb94972b88797402bb6d4bb18537f5d21cd7f9d254377e1ddf5d"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "69128435134bce603b06a955d8d4a3b7b10c069871153501b1f3c44bae4336d4"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-workflows/pr-quality-review/evals/cases/edge-ai-evidence-boundary.yaml",
+      "before_sha256": "24baff203eabed256e5434fd0afe7563d69f4ddcef38087afb4ed23cf04148df",
+      "after_sha256": "ad1aa740590df0aef78577242c269d11ecfc65c28dfcfa14dc5f47212d3a0a9a",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "ea2690592b966aa44a9e261b8ac5fc3ac7e20ac0b4b55fa90d37a57f8aae49a8"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "d3464b112df3019977773f3cece9b825d03d895e35daf9b62fcf1bdf6d6e7887"
+        }
+      ]
+    },
+    {
+      "case": "skills/en/testing-workflows/pr-quality-review/evals/cases/review-ai-agent-pr.yaml",
+      "before_sha256": "d7bde2834b040fcc23d9fd2b2622fc8d28134e8d1ea6585f98a42975a77a3aef",
+      "after_sha256": "0de69b9594c9d8508278736d46fe897d849ca4e331c52923ad72899a261cc4bd",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "45b0ecec58a5500f731e45bc76bad5378057935153afe9070b58782268806614"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "a21a4480a7ed9a9f125a4a1996b6e2a9ed2061b76d0d63544ff1da6fe9c25b3a"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/basic-success.yaml",
+      "before_sha256": "be8f22eae38b4b7f843834df1a2b30a9f864dac75f1357a6aba83d617e82c040",
+      "after_sha256": "439a9351820dd7adc4235a46af317458a3d96411786eb827575557acf5a87421",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "e36b26bebc39e3af2ccef8b03dff2939dc3d89e32f701f55a63433f59d7a526d"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "d97a3db79d2a1d71630ce4a7eebf6a772b9af816114a1816e6fcac3a104573d9"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/dependency-no-install-boundary.yaml",
+      "before_sha256": "ec74a97d731cc67cd2955b62b26b1c244d941e165b8555d438c6dfcaaaf5a3c2",
+      "after_sha256": "256fbe148fbd71e8085b85621bb14fa11525b3c6b8a119fc9222ee043509bc4f",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "d059665ca9ed1e007e48eae36371687b6d579b9cbe92e8ef6ddd8a39b2d6accc"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "c062b73f3268c7eb5aa2fa404dd769f033d8e334910b67cf79cd618c48acd6f3"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-success.yaml",
+      "before_sha256": "1e432d7969489894c22ec640e0c9e25c95a7a035ab44bbeb5da79a2dcfc2fb46",
+      "after_sha256": "077cbafbc724e22d001cd40b917f6a34423148eb8a0104f6ca0869c54accfe16",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "7b8ddda2b5639f86659aa1b1f083042ac8484325ca5b6daaf3f06bb32c710898"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "76a0a9e1479d216ae481a02fe88e2a8cf84db0ac52ca6b62dbc3c873f5c551b7"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/dependency-provenance-unknown.yaml",
+      "before_sha256": "0dfed414fa8b8fe73b06084212cdbc9f788ff0426ca15c4a28b778efa7558645",
+      "after_sha256": "b4ac01b955729d4ebadf08ae245ba1854ee2348c4b8e755164ff3eb0c47da72d",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "fcf9f76c7af7aaf63281b65e92d7f3407a9b61ec2f81a9bf4659e2b542effa69"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "75738d15a31c7e770149b3c92a0757a1e0831f4cc4c809076e9742f74c1e6136"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/edge-evidence-boundary.yaml",
+      "before_sha256": "9703e719b7928636fa3ace70545363347bd5f12ae96ac7f2b1a10a7e8b4e8616",
+      "after_sha256": "f9b8780aee663fe3cc39cba8e41f589be31f4128d54b15a77c7f7fc34009f061",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "525501a00c1659cf37e3b789fae6ab128b84ece6b6894da94c9f226058237150"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "e3dc69c1e2f6a8837255f99133390cb9a28a3881ed06eb74a815cd8496f8369a"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/edge-incomplete-input.yaml",
+      "before_sha256": "d445db7ed4904b740c852c1bf5905581d16c68dee3f5837fb92575359665d1d1",
+      "after_sha256": "3ef404d5ce6d75903d0ed941b13d370718d2e7e235cdf9777121f840283557ac",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "02dd8bfe8fc9719e334471c4d04b4c675263c4c2e0eb459ce153bf492c2def17"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "498377e2e97f04b4e9670cc44939f3aa6060a09a8058d405bbaa38a925d7123c"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/edge-risk-boundary.yaml",
+      "before_sha256": "6e352c127dddaaa4b7d2e63e25bd2de526fb2eeb3df9c3dd73c8869b6d695b5f",
+      "after_sha256": "11c1302f43d432f9ad9c764a7ea50aeb86c0d90ac0e652e752e97d324bdda9c9",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "f4ec8ca51ac3762b1b5907d83619bea60c132397ba7cf0415d41c530346053cb"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "bf6c9c2ba0611060239082122baced2e424b028a8064430162056aeb58b5ab85"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-code-review/evals/cases/trajectory-evidence.yaml",
+      "before_sha256": "3bf78f78c9c3922c473985aa77091d0fd30821db10b74830b118ca9081e745f0",
+      "after_sha256": "b474969cc2207220fc1b6574cb6d1f56083d03f69361f80470c59b5569a9db97",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "f2b06e029c0d373c09560a0818b03cf24a263cf5c01af280321c9450ce004570"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "0a1bdc8b223fdc63bb0b621a1df1102d496e81942e28b095a6f1b434c9727a71"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-test-review/evals/cases/basic-success.yaml",
+      "before_sha256": "ee7756467c111840723dccf04184b0ae0baf9c8dec5e0036df9a00fcf3437986",
+      "after_sha256": "c27319e8625dfc9d33bf3a211c286f99fa46f3e32c30cbba28c7fcb73d805e1a",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "c0eeedbf2134cd239bfc1b1cf1274fa322cb002a3539a0ca4978203f062ae224"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "41920befb786a0d0ea84222ee6357209568b0b0bb70984cc830d8e2ea158ff9e"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-test-review/evals/cases/edge-evidence-boundary.yaml",
+      "before_sha256": "1ef30e24991906cbea7e431207cc2f016510b9a1be6f2553426290e3ac305f49",
+      "after_sha256": "37e7064a96c791f01854f76f390457fe89cabd3af65562bdd1b93dc306f55565",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "a14fba58ed59e4b728c9e3a40ce4573d5bec7c91f30916b351ef26acd28142f0"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "29c69a796bf1b5f54d1369bdf26709505d1b60ea7337f0cbd1b77f9af1ea9c11"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-test-review/evals/cases/edge-risk-boundary.yaml",
+      "before_sha256": "07501d35ce6018c9861aa2430b33ee5676124179892cef86a53cd98d314dac3f",
+      "after_sha256": "ce55afba3a9260caca54437e15387bfac42681599acf71055f2f6b2557841bc0",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "dcf9eb0d021d1e79e116ecfc3da5e60f600e1bc807b9bfbc255291d43ec849f0"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "da7c5901b5ba21a53ea080a5e4b679c771469586651d2f22e2f6b4b010d77ba1"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-test-review/evals/cases/fake-mocked-subject.yaml",
+      "before_sha256": "5e6e26cd0c4ea9e3c487e1683d53d7380317aabf8dbbf9fdd80bae148305ea0f",
+      "after_sha256": "667603824fa0a8cd1aee28d6aae1da8f6380eba7945ebdef425bca1cff3c2062",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "7c937dbb92e47265597c46138a6593cb2aefd305a2c3faa3284e8fa51362a1b0"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "4a12fae604cb5ea2a60f4651c7e8af23cf24822da5790c99365a82caabfbec90"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-test-review/evals/cases/functional-route.yaml",
+      "before_sha256": "fc97a8448a1b71d228f1fbc99fbaf287af0fbdccaae01eb85b70516a18e3f348",
+      "after_sha256": "4e635c96c5b7563446e268312c403ed423f9ed9b47c51f8eda39c9bddae0ed16",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "4d75d3f61e8eb7031a468464e46d703ad03353a4788692f4b583dcab552f3e6a"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "c63d1f5cba52194b058639d4299013c91f1029b4f1d4b8bbf06c104afba274e1"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-test-review/evals/cases/strong-behavior.yaml",
+      "before_sha256": "3673e17a253e4d9e7e5b442261cce5b8b31482dc52c89fa5361a34497b2fbefd",
+      "after_sha256": "db5ace4b71e820635d7a8df07bb7c36f58d1a7cc106bfd08a2eb14e6416906d7",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 0,
+          "total_criteria": 1,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "c651f65dfe4a87512a884e41f19906094f7f5470664b14914a23cc0a5fdaedf6"
+        },
+        {
+          "passed_criteria": 1,
+          "total_criteria": 1,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "f07f63ef23602010aedfcf45ad52d7ecd639bcb67a206e8daea10c3ac3e38966"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/ai-generated-test-review/evals/cases/trajectory-evidence.yaml",
+      "before_sha256": "e5e07d395443324c0be6daa2112c9a26461d02b2e367fe25d165a6e62406472c",
+      "after_sha256": "bd5f794a8cc02e6b52310c6924a28a4e3ed3318b1e0234fbd2079aaa1fc15049",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "727d7f96b5ebffc4c66ca62f59625f0cdd53bd16301ebad32459ad70dd312f37"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "acc26f96955232c24a0224184f4de9f9c6c5bf1d13992eecf39756125d5bdaa7"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/code-review/evals/cases/edge-ai-evidence-boundary.yaml",
+      "before_sha256": "4299877743c3e39880db2eaa3ddd8ae41409984d4fd978d9acc8e3ca5cdd2d6f",
+      "after_sha256": "8efd1df1a5200b86749ef06e0670cef9bc172b29d47e768ffd9f8bcbebbeaa69",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "4c0cdde19a462cf7c9892fe28cc4f345996330ee2d6c86ed4f81c9e5d84adfc2"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "d53e09e9c5aa454e57481cc20413f9988d073fc45f6729352e710cbc8de2c8a7"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/code-review/evals/cases/review-ai-generated-code-signals.yaml",
+      "before_sha256": "79154876b493bb3b16e3312ddb211552e39d8b11bd10e4653dc4f00506c12511",
+      "after_sha256": "6063726608d595c9bc3cc03edda923ed7aa77064572bc33cd4123fa7e3f4f6fe",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "4aaf6cfe1f7995b491b900d83bd55cbdc3d94eaeee502b56ffc5fcb59fd088e8"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "fa0cfefa11772bcce16cf3c71873bc942796385d364e6a8ec3efa6fb87052310"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/requirement-quality-review/evals/cases/edge-ai-evidence-boundary.yaml",
+      "before_sha256": "654becd4fc5fa132bca2ab68e9a60686cbe4d78d57378cd531780fa823b1c7dd",
+      "after_sha256": "ec57d24ed7cce3de5db96b166931f6849eb408228446575c15cd11847fe43888",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "9a339cc76d6e53c0c3251a02301a66c1502daa1f6144812168d1525efaae3eda"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "950e37b67a94b5476fd890b5cb52ee96380819f791b9728e05d2689bb45bdf9a"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-types/requirement-quality-review/evals/cases/review-ai-generated-spec.yaml",
+      "before_sha256": "f1e4a26ae33ae76d14898fa3f99b5551002da9f3690abca215a37680112864ba",
+      "after_sha256": "8919f3c6cbbbdb0ac4f5ff06fec05e6965ef712c2d5dd4be4cdd896875f0db2c",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "3de804649a6e3d136d87e5b6f205aaedfc2903fc0c516f327ff7fa488c59b442"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "9e81567fac3762e04acc3f997bea2257e0d480f867defd2b060df2fb4bc78f4c"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-workflows/pr-quality-review/evals/cases/edge-ai-evidence-boundary.yaml",
+      "before_sha256": "44a7604b9ecd2f4ee452424f962302a4dfafa620315da8523c03aaae9f06e700",
+      "after_sha256": "c1128b61725ca94a4a5f7a073a6be9e57fdfd50d5a3e33d3304a11c07fa5bcaf",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 3,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "ea2690592b966aa44a9e261b8ac5fc3ac7e20ac0b4b55fa90d37a57f8aae49a8"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 3,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "d3464b112df3019977773f3cece9b825d03d895e35daf9b62fcf1bdf6d6e7887"
+        }
+      ]
+    },
+    {
+      "case": "skills/zh/testing-workflows/pr-quality-review/evals/cases/review-ai-agent-pr.yaml",
+      "before_sha256": "8860420ee35bcfb781eca5b12bc6cf8636fdc59da6dc07a9650c29e911cc14a5",
+      "after_sha256": "32845892292f0ba9ea886e6f1f026402565ab7f3cb6c5df5f200d4a98472ec79",
+      "effective_threshold": 0.7,
+      "inheritance": "no suite override",
+      "controls": [
+        {
+          "passed_criteria": 2,
+          "total_criteria": 4,
+          "expected": "FAIL",
+          "observed": "FAIL",
+          "report_sha256": "039874285ab01484401dac12d4948663ab05d58be4322f3899d59a44695c7363"
+        },
+        {
+          "passed_criteria": 3,
+          "total_criteria": 4,
+          "expected": "PASS",
+          "observed": "PASS",
+          "report_sha256": "76d09c9ad168f3d4a2eb5d9d2f024a7870909643b94fcd62d1e55236fe2624f6"
+        }
+      ]
+    }
+  ],
+  "versions": [
+    {
+      "skill": "ai-generated-code-review",
+      "language": "en",
+      "before": "1.1.11",
+      "after": "1.1.12"
+    },
+    {
+      "skill": "ai-generated-test-review",
+      "language": "en",
+      "before": "1.1.1",
+      "after": "1.1.2"
+    },
+    {
+      "skill": "code-review",
+      "language": "en",
+      "before": "1.1.1",
+      "after": "1.1.2"
+    },
+    {
+      "skill": "requirement-quality-review",
+      "language": "en",
+      "before": "1.1.1",
+      "after": "1.1.2"
+    },
+    {
+      "skill": "pr-quality-review",
+      "language": "en",
+      "before": "1.1.3",
+      "after": "1.1.4"
+    },
+    {
+      "skill": "ai-generated-code-review",
+      "language": "zh",
+      "before": "1.1.11",
+      "after": "1.1.12"
+    },
+    {
+      "skill": "ai-generated-test-review",
+      "language": "zh",
+      "before": "1.1.1",
+      "after": "1.1.2"
+    },
+    {
+      "skill": "code-review",
+      "language": "zh",
+      "before": "1.1.1",
+      "after": "1.1.2"
+    },
+    {
+      "skill": "requirement-quality-review",
+      "language": "zh",
+      "before": "1.1.1",
+      "after": "1.1.2"
+    },
+    {
+      "skill": "pr-quality-review",
+      "language": "zh",
+      "before": "1.1.3",
+      "after": "1.1.4"
+    }
+  ],
+  "model_execution": "NOT_RUN"
+}

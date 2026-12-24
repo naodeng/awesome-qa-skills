@@ -125,3 +125,15 @@ Skill authoring → Static review → Runtime evaluation → Evidence Package
 - CI 至少运行 static + eval validation。
 - 不存在第二套 Eval Framework 或第二个 Quality Score。
 - 没有真实模型或目标时，runtime/semantic 结论保持 `NOT_RUN` 或 `INSUFFICIENT_EVIDENCE`。
+
+2026-12-24 更新：上述 42 条省略阈值已通过固定版本的本地 mock 控制核验为 0.7，并显式写入；没有执行语义模型。六条 pilot 草稿及空白标注表见[标注材料](../../evidence/skill-quality/2026-12-24-provenance/ev02-pilot-materials.json)，尚无独立标签，holdout 未准备，不能据此启动或宣称校准通过。
+
+### 2026-12-24 续验与 holdout 准备
+
+PowerShell 缺失模块已用官方 v7.4.13 的 Unix Management/Utility manifest 恢复；本地安装保护 8 PASS、1 原生 Windows 跨盘 SKIPPED。修复后完整门禁 PASS：547 项中 546 PASS、1 原生 Windows 跨盘 SKIPPED，624 份 Eval 配置有效；首次失败保留在验证记录中。
+
+R01 原 40 项未解析中，12 项已有 Registry DEFER 决策，现已核对其依据和现行文件；只关闭决策追踪缺口，不标记实现完成。另外 28 项仍需范围/owner 决策，不以名称相似强行匹配。见[逐项分诊](../../evidence/skill-quality/2026-12-24-provenance/r01-unresolved-triage.json)。
+
+EV-02 已补齐 60 条 holdout 草稿（EN/ZH 各30条），来自10个独立合成源码任务，与pilot支付任务隔离；其中同一任务的输出相关，不能冒充60个独立任务。六个高风险任务覆盖两种语言。材料使用拟议的通用代码评审 rubric，不代表现有752条原criteria已经校准。构造类型不等于gold，人工标签、独立性和裁决仍未建立。协调者只向标注者提供[评审材料包](../../evidence/skill-quality/2026-12-24-provenance/ev02-reviewer-packet.json)及各自的空白表，不提供构造说明、旧Judge结果或其他标注者答案。模型执行仍NOT_RUN；不得根据holdout调rubric或阈值。
+
+本续批最终状态见[验证索引](../../evidence/skill-quality/2026-12-24-provenance/validation.json)：PowerShell 阻塞已解除；R01 尚余28项范围决策；EV-02材料已准备但rubric批准、独立标签和裁决待完成，模型NOT_RUN。

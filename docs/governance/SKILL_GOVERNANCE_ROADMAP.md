@@ -37,17 +37,17 @@ GitHub Project `Awesome QA Skills — Governance & Roadmap` 是执行看板。�
 | H01 · P1 · A | QA-04 宿主自然发现，避免误路由 | 已实现但未充分验证，依赖可用宿主 | 每语言隔离安装，同义正例和近邻反例不提示 ID，记录宿主版本、实际选择与未调用证据，错选回归 |
 | EV-01 · P1 · A | [回放](../../evidence/skill-quality/2026-12-22-ev01-final.json)拒绝全部 394 条已知历史回显 | 已知回显集合的本地判分整改完成；394 条集合的模型验证 NOT_RUN | 最后 72 条扩展为 21 对包 78 条双语用例，覆盖路由、交接、失效证据与治理；正确结果、逐字段错误、回显和虚构执行均有对照。不推断其他用例或模型行为。 |
 | CA-01 · P1 · A | 已有能力误报缺口 | 内容和确定性回归已修；双语选定路由模型例 PASS，自然发现 NOT_RUN | 83 项包内意图清单与目录一致；多模态、轨迹、升级、成本和工具专项不再误报 GAP；Host 缺清单/明确未安装分别 UNKNOWN/UNAVAILABLE，后续交 H01 |
-| EV-02 · P1 · A | agent_judge 校准盲区 | [方案已准备](SKILL_EVALUATION_DESIGN.md#ev-02-judge-校准方案--2026-12-23)，标注与执行 NOT_RUN | 现行 752 例/5 模型标识、42 项缺显式阈值；优先 6 Luna Max 候选，先 18-call pilot 再 180-call holdout，分配置/语言核验，不沿用旧 W3；需独立标签和本次范围授权 |
+| EV-02 · P1 · A | agent_judge 校准盲区 | [方案已准备](SKILL_EVALUATION_DESIGN.md#ev-02-judge-校准方案--2026-12-23)，标注与执行 NOT_RUN | 752 例/5 模型标识；修前 42 项省略阈值已核验并显式化；优先 6 Luna Max 候选，先 18-call pilot 再 180-call holdout，分配置/语言核验，不沿用旧 W3；需独立标签和本次范围授权 |
 | CA-02 · P2 · B | 详细用例与功能场景边界冲突 | 入口、主提示词、默认调用与 README 已统一；双语选定边界模型例 PASS | functional-testing 负责覆盖与场景；详细前置、数据、逐步操作及断言由 test-case-writing 负责，保留 Trace，交接不冒称调用；正反例校验 |
 | CA-03 · P2 · C | 两组验收 Skill 与证据家族选择规则缺失 | 待决策；依赖 R01/D02，不直接合并目录 | 对成功/完成、变更验证/质量审查及证据来源/完整性家族建立输入、唯一主 Skill、下游交接表和近邻回归；真实使用后决定合并 |
 | EV-03 · P2 · B | 文本判分无法证明生成物存在或可用 | 未完成；依赖 runner 工作区可访问性 | 生成型高风险代表例检查真实落盘结构与可用性；仅文本声称生成必须失败；报告分列 text/artifact 检查 |
 | EV-04 · P2 · B | functional-testing 矛盾判分 | 有界契约及双语选定模型例 PASS；自由文本语义 UNASSESSED | 原矛盾反例须拒绝；正确 Markdown 表格及可核验的 ID: DECISION; facts 解释通过；不忽略其他叙述，也不把本题当完整报告语义评分 |
 | EV-05 · P2 · B | benchmark 开关与当前配对证据不对应 | 未完成；依赖冻结样本及模型授权 | 逐项核对 enabled 与当前 with/without 证据；缺证明确 NOT_RUN 或调整开关并说明；保留旧结果，不宣称增益 |
-| EV-06 · P2 · B | 模型身份、judge 阈值和验证器版本漂移 | 部分完成；CI 固定 0.12.0，历史审计用 0.15.0；其余待逐项核对 | 记录 requested/observed 模型、包哈希与运行器版本；核对必需阈值及缺字段失败，不按旧建议直接升级 CI |
+| EV-06 · P2 · B | 模型身份、judge 阈值和验证器版本漂移 | 配置留存与固定版本门禁已修，42 条阈值已显式化；实际身份仍须逐次观察 | 记录 requested/observed 模型、包哈希与运行器版本；核对必需阈值及缺字段失败，不按旧建议直接升级 CI |
 | BI-01 · P2 · B | 原 42 对/78 例断言差异的语义覆盖 | 部分完成；EV-01 已同步，原清单未逐项关闭 | 按原问题来源复核必需语义；缺行为反例失败、等义完整结果通过；登记理由，不机械比较 token 数 |
 | BI-02 · P2 · B | 原 15 包/64 示例差异与排障悬空引用 | 待逐项复核；部分场景迁移不等于完整覆盖 | 复用现有示例或有理由退役引用；验证叶包相对链接及必要示例可用；不盲目复制 64 个文件 |
 | BI-03 · P3 · C | 英文 quick-start 丢失实操内容 | 待复核；依赖对应中文内容与真实操作场景 | 按适用包保留工具选择、命令、前置条件与成功判据，验证关键步骤；不统一套泛化模板 |
-| DT-03 · P2 · B | 低 Python 版本缺少明确门禁诊断 | 部分完成；贡献指南约定 3.12，入口尚无版本 preflight | 明确支持版本；低版本给清楚非零诊断，支持版本通过；不宣称兼容未经运行的 3.9 |
+| DT-03 · P2 · B | 低 Python 版本缺少明确门禁诊断 | 实现与原生 3.9 拒绝回归完成；入口要求 >=3.12 | 明确支持版本；低版本给清楚非零诊断，支持版本通过；不宣称兼容未经运行的 3.9 |
 | BI-04 · P2 · B | llm-multi-turn-evaluation 超时不同（中 600 秒、英 900 秒） | 原因待澄清，依赖耗时证据 | 对比等价输入，记录合理差异或对齐默认值并复测超时 |
 | BI/IS-05 · P2 · B | 本地引用的可移植性 | 六份中文引用副本含本机路径，待核原始来源 | 映射权威来源，替换机器路径，验证独立副本与双语版本 |
 | E02/E03 · P1 · B | W1 高风险代表行为 | 待启动，依赖 E01 和授权 | 按机制和语言做定向单轮，记录分母、哈希、失败和缺报告，禁止推广为全套 |
@@ -156,3 +156,23 @@ v1.4 的 35 张 Project 卡由 [Phase 0 收口视图](./PHASE_0_V1_4_CLOSEOUT.md
 ## 阶段复盘
 
 每期执行 Coverage、Duplicate、Match、Merge、Enhancement、Eval、Usage 与 Maintenance Review；Review 结论区分已验证、失败、未运行、阻塞和不适用，不能把静态检查写成运行效果。
+
+## 2026-12-24 本地证据续批
+
+[本轮证据目录](../../evidence/skill-quality/2026-12-24-provenance/threshold-defaults.json)：EV-06 的 42 条省略阈值已通过 84 个本地 mock 边界控制核对，固定版本默认 0.7，五对包同步显式化并升 patch。验证入口拒绝非 0.12.0；派生评测冻结有效 Judge、阈值来源及 rubric/context 指纹，运行 manifest 记录验证器二进制指纹。套件级 Judge 继承遗漏已修。真实模型身份仍须逐次观察，本轮不执行模型。
+
+DT-03：质量、CLI 与评测 Shell 入口先检查 Python >=3.12；原生 3.9 拒绝路径与 3.12 回归已验证，不声称兼容旧版本。R01 的 341 条结构映射见 [追踪快照](../../evidence/skill-quality/2026-12-24-provenance/r01-traceability.json)，原设计条款与独立验收仍未关闭。R05 的 [历史对账](../../evidence/skill-quality/2026-12-24-provenance/r05-historical-reconciliation.json)按包、输入、语言、结果保留观察，未知根因和缺报告不改写为已修；[首批风险样本](../../evidence/skill-quality/2026-12-24-provenance/risk-sample-freeze.json)冻结但未运行。
+
+EV-02 已准备六条双语 pilot 草稿与空白双人标注表，角色 UNASSIGNED、独立性未验证、gold 未建立；holdout 尚未准备，校准 NOT_RUN。材料需由协调者审阅并分别发给标注者，不得把作者意图当人工标签。本轮不更新正式质量分数。旧 42 条缺阈值计数仅属于修前快照，当前已显式化。
+
+本轮验证：42 例/84 个阈值控制、CLI、双语及最终 18 项定向检查通过。首次完整门禁 546 项中 539 PASS、6 FAIL、1 SKIPPED；其中两个导入依赖失败已修复且相关 10 项回归通过，四个 PowerShell 失败因临时模块缺失仍受阻，未将完整门禁标为 PASS。见[验证记录](../../evidence/skill-quality/2026-12-24-provenance/validation.json)。
+
+### 2026-12-24 续验与 holdout 准备
+
+PowerShell 缺失模块已用官方 v7.4.13 的 Unix Management/Utility manifest 恢复；本地安装保护 8 PASS、1 原生 Windows 跨盘 SKIPPED。修复后完整门禁 PASS：547 项中 546 PASS、1 原生 Windows 跨盘 SKIPPED，624 份 Eval 配置有效；首次失败保留在验证记录中。
+
+R01 原 40 项未解析中，12 项已有 Registry DEFER 决策，现已核对其依据和现行文件；只关闭决策追踪缺口，不标记实现完成。另外 28 项仍需范围/owner 决策，不以名称相似强行匹配。见[逐项分诊](../../evidence/skill-quality/2026-12-24-provenance/r01-unresolved-triage.json)。
+
+EV-02 已补齐 60 条 holdout 草稿（EN/ZH 各30条），来自10个独立合成源码任务，与pilot支付任务隔离；其中同一任务的输出相关，不能冒充60个独立任务。六个高风险任务覆盖两种语言。材料使用拟议的通用代码评审 rubric，不代表现有752条原criteria已经校准。构造类型不等于gold，人工标签、独立性和裁决仍未建立。协调者只向标注者提供[评审材料包](../../evidence/skill-quality/2026-12-24-provenance/ev02-reviewer-packet.json)及各自的空白表，不提供构造说明、旧Judge结果或其他标注者答案。模型执行仍NOT_RUN；不得根据holdout调rubric或阈值。
+
+本续批最终状态见[验证索引](../../evidence/skill-quality/2026-12-24-provenance/validation.json)：PowerShell 阻塞已解除；R01 尚余28项范围决策；EV-02材料已准备但rubric批准、独立标签和裁决待完成，模型NOT_RUN。

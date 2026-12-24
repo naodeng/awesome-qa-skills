@@ -3,6 +3,8 @@ set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$REPO_ROOT"
+
+python3 "$REPO_ROOT/scripts/check_python_version.py"
 report_dir="$(mktemp -d "${TMPDIR:-/tmp}/qa-skills-quality.XXXXXXXX")"
 # 失败时保留重定向输出和报告，便于定位错误。
 cleanup_quality_reports() {

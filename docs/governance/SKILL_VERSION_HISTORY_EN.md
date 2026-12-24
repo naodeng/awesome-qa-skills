@@ -1341,3 +1341,12 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `llm-testing` | `1.1.0` → `1.1.1` / `1.1.0` → `1.1.1` | Adds domain-oracle boundaries, stratified sampling, cost budgets, and latency-evidence cases. |
 | `prompt-injection-testing` | `1.0.1` → `1.0.2` / `1.0.1` → `1.0.2` | Extends RAG/MCP/UI injection surfaces, exfiltration channels, and post-refusal side-effect assertions. |
 | `quality-gate-design` | `1.1.0` → `1.1.1` / `1.1.0` → `1.1.1` | Adds AI-evaluation sample, judge, flake, and cost gates plus a missing-evidence blocking case. |
+
+
+## 2026-12-24 · EV-06
+
+- `ai-generated-code-review` EN/ZH 1.1.11 → 1.1.12：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
+- `ai-generated-test-review` EN/ZH 1.1.1 → 1.1.2：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
+- `code-review` EN/ZH 1.1.1 → 1.1.2：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
+- `requirement-quality-review` EN/ZH 1.1.1 → 1.1.2：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
+- `pr-quality-review` EN/ZH 1.1.3 → 1.1.4：Make verified default threshold 0.7 explicit without changing decisions; no model replay.
