@@ -736,3 +736,5 @@ Specialist workflow entries
 - [Mobile testing workflow](skills/en/testing-workflows/mobile-testing-workflow/)
 - [End to end testing workflow](skills/en/testing-workflows/e2e-testing-workflow/)
 - [Automation development workflow](skills/en/testing-workflows/automation-development-workflow/)
+
+Artifact-aware evaluations can add `--require-artifact smoke=iteration-1/result.json` to `python3 scripts/run_skill_eval_with_evidence.py` before the passthrough `--` separator. Repeat for each file; the case ID must occur in the current report. Files are checked inside the output directory, with text and artifact results recorded separately. This does not establish business correctness.

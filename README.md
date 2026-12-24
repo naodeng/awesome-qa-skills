@@ -736,3 +736,5 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 - [移动端测试流程](skills/zh/testing-workflows/mobile-testing-workflow/)
 - [端到端测试流程](skills/zh/testing-workflows/e2e-testing-workflow/)
 - [自动化开发流程](skills/zh/testing-workflows/automation-development-workflow/)
+
+生成物评测可在 `python3 scripts/run_skill_eval_with_evidence.py` 的现有参数后、透传分隔符 `--` 前添加 `--require-artifact smoke=iteration-1/result.json`，要求输出目录中真实存在有效文件。每个文件重复一次，case ID 必须来自本次报告；清单分别记录文本与生成物检查，不代表业务正确性。

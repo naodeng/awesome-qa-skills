@@ -37,9 +37,9 @@
     "candidate_count": 341,
     "state_counts": {
       "EXACT_NAME": 266,
-      "ALIAS_MATCH": 35,
+      "ALIAS_MATCH": 37,
       "PARTIAL_LANGUAGE": 0,
-      "UNKNOWN": 40
+      "UNKNOWN": 38
     },
     "by_priority": {
       "P0": {
@@ -56,9 +56,9 @@
       },
       "P2": {
         "EXACT_NAME": 49,
-        "ALIAS_MATCH": 3,
+        "ALIAS_MATCH": 5,
         "PARTIAL_LANGUAGE": 0,
-        "UNKNOWN": 16
+        "UNKNOWN": 14
       },
       "Unassigned": {
         "EXACT_NAME": 17,
@@ -69,37 +69,37 @@
     },
     "dimension_counts": {
       "name": {
-        "FULL": 301,
+        "FULL": 303,
         "PARTIAL": 0,
         "NONE": 0,
         "UNKNOWN": 0
       },
       "purpose": {
-        "FULL": 301,
+        "FULL": 303,
         "PARTIAL": 0,
         "NONE": 0,
         "UNKNOWN": 0
       },
       "inputs": {
-        "FULL": 301,
+        "FULL": 303,
         "PARTIAL": 0,
         "NONE": 0,
         "UNKNOWN": 0
       },
       "outputs": {
-        "FULL": 301,
+        "FULL": 303,
         "PARTIAL": 0,
         "NONE": 0,
         "UNKNOWN": 0
       },
       "decision_logic": {
-        "FULL": 297,
+        "FULL": 298,
         "PARTIAL": 0,
-        "NONE": 4,
+        "NONE": 5,
         "UNKNOWN": 0
       },
       "workflow_role": {
-        "FULL": 301,
+        "FULL": 303,
         "PARTIAL": 0,
         "NONE": 0,
         "UNKNOWN": 0
@@ -133,8 +133,8 @@
         "1.0.1": 78,
         "1.0.11": 1,
         "1.0.2": 65,
-        "1.0.3": 25,
-        "1.0.4": 35,
+        "1.0.3": 24,
+        "1.0.4": 36,
         "1.0.5": 9,
         "1.0.6": 17,
         "1.0.7": 7,
@@ -155,7 +155,7 @@
         "2.0.4": 1,
         "2.3.5": 1
       },
-      "skill_tree_digest": "289581f3399e1841816be5f7383a785e6a7868c3e0fa5c9cf336c9beca16b6d2"
+      "skill_tree_digest": "7012326f3f88b2bde1286184535e20c65cc670f7d9f25203c6a90946fc6fe385"
     }
   },
   "candidates": [
@@ -875,43 +875,70 @@
       "source_priority": "P2",
       "design_source": "SPECIALIZED_DESIGNS_001_059.md",
       "approval": "Pending",
-      "match_state": "UNKNOWN",
-      "target": null,
-      "match_note": "no bilingual package and no registry alias; this is UNKNOWN, not a gap or a NEW decision",
-      "register_conclusion": null,
+      "match_state": "ALIAS_MATCH",
+      "target": "exploratory-testing-workflow",
+      "match_note": "candidate name is recorded as MATCH targeting exploratory-testing-workflow",
+      "register_conclusion": {
+        "source": "registry.candidates",
+        "targets": [
+          "exploratory-testing-workflow"
+        ],
+        "conclusion": "MATCH",
+        "review_state": "REVIEWED_WITH_LIMITATION"
+      },
       "dimensions": {
         "name": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-workflows/exploratory-testing-workflow/SKILL.md",
+            "skills/en/testing-workflows/exploratory-testing-workflow/SKILL.md"
+          ],
+          "detail": "zh=exploratory-testing-workflow en=exploratory-testing-workflow"
         },
         "purpose": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-workflows/exploratory-testing-workflow/SKILL.md",
+            "skills/en/testing-workflows/exploratory-testing-workflow/SKILL.md"
+          ],
+          "detail": "zh_chars=183 en_chars=183"
         },
         "inputs": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md",
+            "skills/en/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md"
+          ],
+          "detail": "headings=目标与输入 | Goal and inputs"
         },
         "outputs": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md",
+            "skills/en/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md"
+          ],
+          "detail": "headings=交付格式 | Delivery format"
         },
         "decision_logic": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "NONE",
+          "evidence": [
+            "skills/zh/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md",
+            "skills/en/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md"
+          ],
+          "detail": "section not found"
         },
         "workflow_role": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "docs/governance/skill-governance-registry.yaml"
+          ],
+          "detail": "registry workflow recorded"
         }
       },
-      "evidence_paths": []
+      "evidence_paths": [
+        "skills/zh/testing-workflows/exploratory-testing-workflow",
+        "skills/en/testing-workflows/exploratory-testing-workflow"
+      ]
     },
     {
       "id": "QA-012",
@@ -2545,43 +2572,70 @@
       "source_priority": "P2",
       "design_source": "SPECIALIZED_DESIGNS_001_059.md",
       "approval": "Pending",
-      "match_state": "UNKNOWN",
-      "target": null,
-      "match_note": "no bilingual package and no registry alias; this is UNKNOWN, not a gap or a NEW decision",
-      "register_conclusion": null,
+      "match_state": "ALIAS_MATCH",
+      "target": "evaluation-cost-optimization",
+      "match_note": "candidate name is recorded as ENHANCE targeting evaluation-cost-optimization",
+      "register_conclusion": {
+        "source": "registry.candidates",
+        "targets": [
+          "evaluation-cost-optimization"
+        ],
+        "conclusion": "ENHANCE",
+        "review_state": "REVIEWED_WITH_LIMITATION"
+      },
       "dimensions": {
         "name": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+            "skills/en/testing-types/evaluation-cost-optimization/SKILL.md"
+          ],
+          "detail": "zh=evaluation-cost-optimization en=evaluation-cost-optimization"
         },
         "purpose": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+            "skills/en/testing-types/evaluation-cost-optimization/SKILL.md"
+          ],
+          "detail": "zh_chars=252 en_chars=252"
         },
         "inputs": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+            "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md"
+          ],
+          "detail": "headings=输入 | Input"
         },
         "outputs": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+            "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md"
+          ],
+          "detail": "headings=输出 | Output"
         },
         "decision_logic": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+            "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md"
+          ],
+          "detail": "headings=执行规则 | Execution Rules"
         },
         "workflow_role": {
-          "level": "UNKNOWN",
-          "evidence": [],
-          "detail": ""
+          "level": "FULL",
+          "evidence": [
+            "docs/governance/skill-governance-registry.yaml"
+          ],
+          "detail": "registry workflow recorded"
         }
       },
-      "evidence_paths": []
+      "evidence_paths": [
+        "skills/zh/testing-types/evaluation-cost-optimization",
+        "skills/en/testing-types/evaluation-cost-optimization"
+      ]
     },
     {
       "id": "QA-037",

@@ -1376,3 +1376,9 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `e2e-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
 | `automation-development-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
 | `discover-testing` | `2.3.4` → `2.3.5` | Refresh generated routes for ten specialist workflows. |
+
+## Multi-turn fact grading
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `llm-multi-turn-evaluation` | `1.0.3` → `1.0.4` | Grade complete fact objects for three paired cases; reject keyword echo, wrong state and fabricated execution. |

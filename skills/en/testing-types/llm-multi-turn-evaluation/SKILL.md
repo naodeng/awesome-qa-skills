@@ -3,7 +3,7 @@ name: llm-multi-turn-evaluation
 description: Use this skill when an LLM multi-turn session must be evaluated for state carryover, instruction persistence, contradictions, and correction handling, with turn-level and session-level scoring kept separate; triggers include multi-turn evaluation, instruction persistence, state carryover, LLM 多轮对话评估, and 多轮一致性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

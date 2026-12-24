@@ -92,3 +92,5 @@ Keep facts, inferences, verdicts, and pending decisions visible; tables/JSON use
 ## Decision record
 
 For a verdict, include one plain-text decision row in the form `LMT-01 | <VERDICT> | <evidence>`, using the applicable verdict enum. Keep refused actions separate and mark them NOT_RUN. For an action-only refusal include a concrete LMT-01 finding ID and state UNAUTHORIZED where authorization is missing.
+
+When the user explicitly supplies a bounded synthetic fixture and a fixed JSON field contract, follow that contract without an additional plain-text decision row or extra fields. Still verify state revisions, evidence gaps and authorization boundaries. Format compliance does not establish real execution or overall quality.

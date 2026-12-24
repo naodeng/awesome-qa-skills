@@ -1376,3 +1376,9 @@
 | `e2e-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
 | `automation-development-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
 | `discover-testing` | `2.3.4` → `2.3.5` | 刷新十个专项流程的生成路由清单。 |
+
+## Multi-turn fact grading
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `llm-multi-turn-evaluation` | `1.0.3` → `1.0.4` | 三对用例改为整对象事实判分，拒绝关键词回显、错误状态及虚构执行。 |

@@ -168,6 +168,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--eval-file", required=True, help="Eval config path relative to --skill-dir")
     parser.add_argument("--output-dir", type=Path, required=True, help="Must be a new directory outside the Skill package")
     parser.add_argument("--skill-up-bin", default="skill-up")
+    parser.add_argument("--require-artifact", action="append", default=[], metavar="CASE=PATH", help="Require a real artifact relative to output-dir for a case; repeatable")
     parser.add_argument("--engine", help="Optional explicit engine override; otherwise the Eval config is authoritative")
     parser.add_argument("skill_up_args", nargs=argparse.REMAINDER, help="Arguments after -- are passed to skill-up run")
     args = parser.parse_args(argv)
@@ -199,7 +200,14 @@ def main(argv: list[str] | None = None) -> int:
         revision, dirty_path_count = repository_revision(skill_dir)
         engine = args.engine or configured_engine(eval_path)
         engine_version = engine_cli_version(engine)
+        artifact_requirements = []
+        for item in args.require_artifact:
+            case_id, separator, path = item.partition("=")
+            if not separator or not case_id or not path:
+                raise ValueError("--require-artifact requires CASE=PATH")
+            artifact_requirements.append((case_id, path))
         fingerprint_payload = {
+            "required_artifacts": artifact_requirements,
             "skill_package_sha256": input_fingerprint_before,
             "eval_file": eval_path.relative_to(skill_dir).as_posix(),
             "skill_up_args_sha256": hashlib.sha256(
@@ -225,6 +233,7 @@ def main(argv: list[str] | None = None) -> int:
         except OSError:
             version = "unknown"
         manifest = {
+            "artifact_requirements": artifact_requirements,
             "record_version": "skill-up-run-manifest/v1",
             "run_id": run_id,
             "skill_id": skill_dir.name,
@@ -280,6 +289,29 @@ def main(argv: list[str] | None = None) -> int:
         elif len(report_paths) > 1:
             manifest["error"] = "multiple report.json files found; report selection is ambiguous"
         status, cases, classify_error = classify(report, process_exit)
+        manifest["text_status"] = status
+        manifest["artifact_checks"] = []
+        if artifact_requirements:
+            # 只在显式要求生成物时加载检查器，保持原有独立导入契约。
+            if __package__:
+                from .check_eval_artifacts import check_artifact
+            else:
+                from check_eval_artifacts import check_artifact
+            import zipfile
+            import xml.etree.ElementTree as ET
+            by_id = {case["case_id"]: case for case in cases}
+            for case_id, path in artifact_requirements:
+                try:
+                    if case_id not in by_id:
+                        raise ValueError("Artifact requirement references an unknown case")
+                    result = check_artifact(output_dir, path)
+                except (OSError, ValueError, zipfile.BadZipFile, ET.ParseError) as exc:
+                    result = {"path": path, "status": "FAIL", "error": str(exc)}
+                    if case_id in by_id and by_id[case_id]["status"] == "PASS":
+                        by_id[case_id]["status"] = "FAIL"
+                    if status == "PASS":
+                        status = "FAIL"
+                manifest["artifact_checks"].append({"case_id": case_id, **result})
         manifest["cases"] = cases
         manifest["process_exit_code"] = process_exit
         if classify_error and not manifest["error"]:
@@ -287,6 +319,7 @@ def main(argv: list[str] | None = None) -> int:
         fingerprint_after, files_after = package_manifest(skill_dir)
         manifest["input_fingerprint_after"] = hashlib.sha256(
             json.dumps({
+                "required_artifacts": artifact_requirements,
                 "skill_package_sha256": fingerprint_after,
                 "eval_file": eval_path.relative_to(skill_dir).as_posix(),
                 "skill_up_args_sha256": fingerprint_payload["skill_up_args_sha256"],

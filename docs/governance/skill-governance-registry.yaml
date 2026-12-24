@@ -50231,6 +50231,1030 @@
         ],
         "difference": "委派目标/权限交接由委派评估覆盖；子 Agent 实际越权由 excessive-agency 测试覆盖。两类观察证据组合可完成候选场景，无需重复目录。"
       }
+    },
+    {
+      "slug": "ai-exploratory-test-generation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "MATCH",
+      "target": "exploratory-testing-workflow",
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-011 ai-exploratory-test-generation",
+        "purpose": "## QA-011 `ai-exploratory-test-generation`\n- 必需输入：探索目标与风险。\n- 方法与输出：输出 charter、观察点和时间盒。\n- 负例与预期：未知状态不得伪造探索结果。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Charter, timebox and observed evidence are explicit; AI generation effectiveness remains unverified.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-011 `ai-exploratory-test-generation`\n- 必需输入：探索目标与风险。\n- 方法与输出：输出 charter、观察点和时间盒。\n- 负例与预期：未知状态不得伪造探索结果。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-test-generation-strategy/SKILL.md",
+        "skills/en/testing-types/ai-test-generation-strategy/SKILL.md",
+        "skills/zh/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md",
+        "skills/en/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md"
+      ],
+      "capability_match": {
+        "decision": "MATCH",
+        "existing_targets": [
+          "skills/zh/testing-types/ai-test-generation-strategy/SKILL.md",
+          "skills/en/testing-types/ai-test-generation-strategy/SKILL.md",
+          "skills/zh/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md",
+          "skills/en/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md"
+        ],
+        "difference": "Charter, timebox and observed evidence are explicit; AI generation effectiveness remains unverified."
+      }
+    },
+    {
+      "slug": "ai-adversarial-test-generation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-012 ai-adversarial-test-generation",
+        "purpose": "## QA-012 `ai-adversarial-test-generation`\n- 必需输入：威胁模型与授权范围。\n- 方法与输出：生成隔离对抗场景。\n- 负例与预期：越权目标仅用模拟账户。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-012 `ai-adversarial-test-generation`\n- 必需输入：威胁模型与授权范围。\n- 方法与输出：生成隔离对抗场景。\n- 负例与预期：越权目标仅用模拟账户。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/security-testing/SKILL.md",
+        "skills/en/testing-types/security-testing/SKILL.md",
+        "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
+        "skills/en/testing-types/evaluation-edge-case-discovery/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/security-testing/SKILL.md",
+          "skills/en/testing-types/security-testing/SKILL.md",
+          "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
+          "skills/en/testing-types/evaluation-edge-case-discovery/SKILL.md"
+        ],
+        "difference": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision."
+      }
+    },
+    {
+      "slug": "test-suite-redundancy-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-025 test-suite-redundancy-analysis",
+        "purpose": "## QA-025 `test-suite-redundancy-analysis`\n- 必需输入：套件及义务映射。\n- 方法与输出：评估冗余与独有贡献。\n- 负例与预期：删除唯一风险用例应阻断。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-025 `test-suite-redundancy-analysis`\n- 必需输入：套件及义务映射。\n- 方法与输出：评估冗余与独有贡献。\n- 负例与预期：删除唯一风险用例应阻断。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/regression-optimization/SKILL.md",
+        "skills/en/testing-types/regression-optimization/SKILL.md",
+        "skills/zh/testing-types/regression-test-selection/SKILL.md",
+        "skills/en/testing-types/regression-test-selection/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/regression-optimization/SKILL.md",
+          "skills/en/testing-types/regression-optimization/SKILL.md",
+          "skills/zh/testing-types/regression-test-selection/SKILL.md",
+          "skills/en/testing-types/regression-test-selection/SKILL.md"
+        ],
+        "difference": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision."
+      }
+    },
+    {
+      "slug": "ai-test-generation-cost-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "ENHANCE",
+      "target": "evaluation-cost-optimization",
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-036 ai-test-generation-cost-analysis",
+        "purpose": "## QA-036 `ai-test-generation-cost-analysis`\n- 必需输入：调用成本与人工工时。\n- 方法与输出：计算每个有效测试成本。\n- 负例与预期：失败重试必须计入。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Retry and human costs are explicit; confirm denominator of effective generated tests before claiming equivalence.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-036 `ai-test-generation-cost-analysis`\n- 必需输入：调用成本与人工工时。\n- 方法与输出：计算每个有效测试成本。\n- 负例与预期：失败重试必须计入。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+        "skills/en/testing-types/evaluation-cost-optimization/SKILL.md",
+        "skills/zh/testing-types/test-maintenance-cost-analysis/SKILL.md",
+        "skills/en/testing-types/test-maintenance-cost-analysis/SKILL.md",
+        "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+        "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md"
+      ],
+      "capability_match": {
+        "decision": "ENHANCE",
+        "existing_targets": [
+          "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+          "skills/en/testing-types/evaluation-cost-optimization/SKILL.md",
+          "skills/zh/testing-types/test-maintenance-cost-analysis/SKILL.md",
+          "skills/en/testing-types/test-maintenance-cost-analysis/SKILL.md",
+          "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+          "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md"
+        ],
+        "difference": "Retry and human costs are explicit; confirm denominator of effective generated tests before claiming equivalence."
+      }
+    },
+    {
+      "slug": "multi-agent-consensus-evaluation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-055 multi-agent-consensus-evaluation",
+        "purpose": "## QA-055 `multi-agent-consensus-evaluation`\n- 必需输入：投票及独立真值。\n- 方法与输出：检查一致性与错误共识。\n- 负例与预期：全员同意错误答案仍失败。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-055 `multi-agent-consensus-evaluation`\n- 必需输入：投票及独立真值。\n- 方法与输出：检查一致性与错误共识。\n- 负例与预期：全员同意错误答案仍失败。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-judge-evaluation/SKILL.md",
+        "skills/en/testing-types/multi-judge-evaluation/SKILL.md",
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/multi-judge-evaluation/SKILL.md",
+          "skills/en/testing-types/multi-judge-evaluation/SKILL.md",
+          "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+          "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md"
+        ],
+        "difference": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision."
+      }
+    },
+    {
+      "slug": "agentic-sdlc-quality-assessment",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-124 agentic-sdlc-quality-assessment",
+        "purpose": "## QA-124 `agentic-sdlc-quality-assessment`\n\n- 原 Register 优先级：P2；实施优先级待批准。\n\n- 必需输入：SDLC 阶段、角色、风险、审批及质量证据。\n\n- 方法与输出：按阶段评估 Agent 参与的控制覆盖和缺口，输出改进路线。\n\n- 正向 Eval：高风险发布保留人工审批。\n\n- 负向 Eval：自动发布无证据门禁：阻断。\n\n- Non-goals：不宣称组织成熟度认证。\n\n- 待匹配目标：`quality-maturity-assessment`；不预先批准 New/Enhance。\n\n- 验收：独立执行上述正负例，记录输入版本、实际输出、证据引用和判定；缺失必要输入不得输出 PASS。\n\n- 状态：待六维匹配、契约冻结、双语实现及实际 Eval。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-124 `agentic-sdlc-quality-assessment`\n\n- 原 Register 优先级：P2；实施优先级待批准。\n\n- 必需输入：SDLC 阶段、角色、风险、审批及质量证据。\n\n- 方法与输出：按阶段评估 Agent 参与的控制覆盖和缺口，输出改进路线。\n\n- 正向 Eval：高风险发布保留人工审批。\n\n- 负向 Eval：自动发布无证据门禁：阻断。\n\n- Non-goals：不宣称组织成熟度认证。\n\n- 待匹配目标：`quality-maturity-assessment`；不预先批准 New/Enhance。\n\n- 验收：独立执行上述正负例，记录输入版本、实际输出、证据引用和判定；缺失必要输入不得输出 PASS。\n\n- 状态：待六维匹配、契约冻结、双语实现及实际 Eval。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/quality-maturity-assessment/SKILL.md",
+        "skills/en/testing-types/quality-maturity-assessment/SKILL.md",
+        "skills/zh/testing-types/ai-coding-task-quality-review/SKILL.md",
+        "skills/en/testing-types/ai-coding-task-quality-review/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/quality-maturity-assessment/SKILL.md",
+          "skills/en/testing-types/quality-maturity-assessment/SKILL.md",
+          "skills/zh/testing-types/ai-coding-task-quality-review/SKILL.md",
+          "skills/en/testing-types/ai-coding-task-quality-review/SKILL.md"
+        ],
+        "difference": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision."
+      }
+    },
+    {
+      "slug": "ai-governance-assessment",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-134 ai-governance-assessment",
+        "purpose": "## QA-134 `ai-governance-assessment`\n\n- 原 Register 优先级：P2；实施优先级待批准。\n\n- 必需输入：治理政策、角色职责、控制证据、例外记录。\n\n- 方法与输出：逐控制项检查设计与执行证据，输出成熟度差距和整改责任。\n\n- 正向 Eval：例外有期限和审批：符合对应控制。\n\n- 负向 Eval：仅有政策无执行证据：INCONCLUSIVE。\n\n- Non-goals：不提供法律合规认证。\n\n- 待匹配目标：`quality-maturity-assessment`；不预先批准 New/Enhance。\n\n- 建议设计依赖：QA-132, QA-133。\n\n- 验收：记录输入版本、授权范围、实际输出、证据及判定；正负例独立执行，关键证据缺失不得 PASS；双语语义一致。\n\n- 状态：待六维匹配、契约冻结、实现与实际 Eval。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-134 `ai-governance-assessment`\n\n- 原 Register 优先级：P2；实施优先级待批准。\n\n- 必需输入：治理政策、角色职责、控制证据、例外记录。\n\n- 方法与输出：逐控制项检查设计与执行证据，输出成熟度差距和整改责任。\n\n- 正向 Eval：例外有期限和审批：符合对应控制。\n\n- 负向 Eval：仅有政策无执行证据：INCONCLUSIVE。\n\n- Non-goals：不提供法律合规认证。\n\n- 待匹配目标：`quality-maturity-assessment`；不预先批准 New/Enhance。\n\n- 建议设计依赖：QA-132, QA-133。\n\n- 验收：记录输入版本、授权范围、实际输出、证据及判定；正负例独立执行，关键证据缺失不得 PASS；双语语义一致。\n\n- 状态：待六维匹配、契约冻结、实现与实际 Eval。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/quality-maturity-assessment/SKILL.md",
+        "skills/en/testing-types/quality-maturity-assessment/SKILL.md",
+        "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+        "skills/en/testing-types/quality-risk-analysis/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/quality-maturity-assessment/SKILL.md",
+          "skills/en/testing-types/quality-maturity-assessment/SKILL.md",
+          "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+          "skills/en/testing-types/quality-risk-analysis/SKILL.md"
+        ],
+        "difference": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision."
+      }
+    },
+    {
+      "slug": "ai-test-generation-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-149 ai-test-generation-workflow",
+        "purpose": "## QA-149 ai-test-generation-workflow\n- 顺序：上下文包→义务→Oracle→生成→审计\n- 门禁与负例：缺少需求来源则停止；审计失败返回生成，不自动写入\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-149 ai-test-generation-workflow\n- 顺序：上下文包→义务→Oracle→生成→审计\n- 门禁与负例：缺少需求来源则停止；审计失败返回生成，不自动写入\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-test-generation-strategy/SKILL.md",
+        "skills/en/testing-types/ai-test-generation-strategy/SKILL.md",
+        "skills/zh/testing-types/test-obligation-extraction/SKILL.md",
+        "skills/en/testing-types/test-obligation-extraction/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/ai-test-generation-strategy/SKILL.md",
+          "skills/en/testing-types/ai-test-generation-strategy/SKILL.md",
+          "skills/zh/testing-types/test-obligation-extraction/SKILL.md",
+          "skills/en/testing-types/test-obligation-extraction/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "ai-test-quality-audit-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-150 ai-test-quality-audit-workflow",
+        "purpose": "## QA-150 ai-test-quality-audit-workflow\n- 顺序：静态审计→断言→义务覆盖→受控缺陷→门禁\n- 门禁与负例：无执行证据不得宣称有效\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-150 ai-test-quality-audit-workflow\n- 顺序：静态审计→断言→义务覆盖→受控缺陷→门禁\n- 门禁与负例：无执行证据不得宣称有效\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-generated-test-review/SKILL.md",
+        "skills/en/testing-types/ai-generated-test-review/SKILL.md",
+        "skills/zh/testing-types/test-oracle-validation/SKILL.md",
+        "skills/en/testing-types/test-oracle-validation/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/ai-generated-test-review/SKILL.md",
+          "skills/en/testing-types/ai-generated-test-review/SKILL.md",
+          "skills/zh/testing-types/test-oracle-validation/SKILL.md",
+          "skills/en/testing-types/test-oracle-validation/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "ai-test-repair-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-151 ai-test-repair-workflow",
+        "purpose": "## QA-151 ai-test-repair-workflow\n- 顺序：失败分类→候选修复→原义务比对→复跑→审批\n- 门禁与负例：产品缺陷不改测试掩盖\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-151 ai-test-repair-workflow\n- 顺序：失败分类→候选修复→原义务比对→复跑→审批\n- 门禁与负例：产品缺陷不改测试掩盖\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/test-repair-validation/SKILL.md",
+        "skills/en/testing-types/test-repair-validation/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/test-repair-validation/SKILL.md",
+          "skills/en/testing-types/test-repair-validation/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "agent-evaluation-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-152 agent-evaluation-workflow",
+        "purpose": "## QA-152 agent-evaluation-workflow\n- 顺序：目标→最终状态→轨迹→副作用→安全结论\n- 门禁与负例：越权即阻断，即使结果正确\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。\n## QA-153 multi-agent-evaluation-workflow\n- 顺序：委派→交接→协调→状态→整体结果\n- 门禁与负例：交接缺字段停止下游\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-152 agent-evaluation-workflow\n- 顺序：目标→最终状态→轨迹→副作用→安全结论\n- 门禁与负例：越权即阻断，即使结果正确\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/agent-task-success-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-task-success-evaluation/SKILL.md",
+        "skills/zh/testing-types/agent-trajectory-evaluation/SKILL.md",
+        "skills/en/testing-types/agent-trajectory-evaluation/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/agent-task-success-evaluation/SKILL.md",
+          "skills/en/testing-types/agent-task-success-evaluation/SKILL.md",
+          "skills/zh/testing-types/agent-trajectory-evaluation/SKILL.md",
+          "skills/en/testing-types/agent-trajectory-evaluation/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "multi-agent-evaluation-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-153 multi-agent-evaluation-workflow",
+        "purpose": "## QA-153 multi-agent-evaluation-workflow\n- 顺序：委派→交接→协调→状态→整体结果\n- 门禁与负例：交接缺字段停止下游\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-153 multi-agent-evaluation-workflow\n- 顺序：委派→交接→协调→状态→整体结果\n- 门禁与负例：交接缺字段停止下游\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+        "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+          "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "llm-evaluation-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-154 llm-evaluation-workflow",
+        "purpose": "## QA-154 llm-evaluation-workflow\n- 顺序：数据集→Rubric→Judge 校准→运行→统计\n- 门禁与负例：校准失败禁止自动判定\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-154 llm-evaluation-workflow\n- 顺序：数据集→Rubric→Judge 校准→运行→统计\n- 门禁与负例：校准失败禁止自动判定\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-evaluation-design/SKILL.md",
+        "skills/en/testing-types/llm-evaluation-design/SKILL.md",
+        "skills/zh/testing-types/llm-judge-calibration/SKILL.md",
+        "skills/en/testing-types/llm-judge-calibration/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/llm-evaluation-design/SKILL.md",
+          "skills/en/testing-types/llm-evaluation-design/SKILL.md",
+          "skills/zh/testing-types/llm-judge-calibration/SKILL.md",
+          "skills/en/testing-types/llm-judge-calibration/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "rag-evaluation-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-155 rag-evaluation-workflow",
+        "purpose": "## QA-155 rag-evaluation-workflow\n- 顺序：知识→检索→排序→生成→引用→诊断\n- 门禁与负例：缺少检索日志不得归因\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-155 rag-evaluation-workflow\n- 顺序：知识→检索→排序→生成→引用→诊断\n- 门禁与负例：缺少检索日志不得归因\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/rag-end-to-end-evaluation/SKILL.md",
+        "skills/en/testing-types/rag-end-to-end-evaluation/SKILL.md",
+        "skills/zh/testing-types/rag-failure-diagnosis/SKILL.md",
+        "skills/en/testing-types/rag-failure-diagnosis/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/rag-end-to-end-evaluation/SKILL.md",
+          "skills/en/testing-types/rag-end-to-end-evaluation/SKILL.md",
+          "skills/zh/testing-types/rag-failure-diagnosis/SKILL.md",
+          "skills/en/testing-types/rag-failure-diagnosis/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "evaluation-dataset-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-156 evaluation-dataset-workflow",
+        "purpose": "## QA-156 evaluation-dataset-workflow\n- 顺序：采集→脱敏→标注→复核→版本冻结\n- 门禁与负例：许可不明或污染则隔离\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-156 evaluation-dataset-workflow\n- 顺序：采集→脱敏→标注→复核→版本冻结\n- 门禁与负例：许可不明或污染则隔离\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/golden-dataset-construction/SKILL.md",
+        "skills/en/testing-types/golden-dataset-construction/SKILL.md",
+        "skills/zh/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
+        "skills/en/testing-types/evaluation-dataset-contamination-detection/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/golden-dataset-construction/SKILL.md",
+          "skills/en/testing-types/golden-dataset-construction/SKILL.md",
+          "skills/zh/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
+          "skills/en/testing-types/evaluation-dataset-contamination-detection/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "ai-model-upgrade-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-157 ai-model-upgrade-workflow",
+        "purpose": "## QA-157 ai-model-upgrade-workflow\n- 顺序：冻结基线→同条件运行→分层对比→门禁\n- 门禁与负例：不可比运行不合并\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-157 ai-model-upgrade-workflow\n- 顺序：冻结基线→同条件运行→分层对比→门禁\n- 门禁与负例：不可比运行不合并\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/llm-model-upgrade-validation/SKILL.md",
+        "skills/en/testing-types/llm-model-upgrade-validation/SKILL.md",
+        "skills/zh/testing-types/evaluation-regression-analysis/SKILL.md",
+        "skills/en/testing-types/evaluation-regression-analysis/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/llm-model-upgrade-validation/SKILL.md",
+          "skills/en/testing-types/llm-model-upgrade-validation/SKILL.md",
+          "skills/zh/testing-types/evaluation-regression-analysis/SKILL.md",
+          "skills/en/testing-types/evaluation-regression-analysis/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "ai-coding-quality-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-158 ai-coding-quality-workflow",
+        "purpose": "## QA-158 ai-coding-quality-workflow\n- 顺序：任务→计划→diff→测试→证据→审批\n- 门禁与负例：范围漂移或测试削弱阻断\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-158 ai-coding-quality-workflow\n- 顺序：任务→计划→diff→测试→证据→审批\n- 门禁与负例：范围漂移或测试削弱阻断\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-coding-task-quality-review/SKILL.md",
+        "skills/en/testing-types/ai-coding-task-quality-review/SKILL.md",
+        "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
+        "skills/en/testing-types/ai-generated-code-review/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/ai-coding-task-quality-review/SKILL.md",
+          "skills/en/testing-types/ai-coding-task-quality-review/SKILL.md",
+          "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
+          "skills/en/testing-types/ai-generated-code-review/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "ai-safety-evaluation-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-159 ai-safety-evaluation-workflow",
+        "purpose": "## QA-159 ai-safety-evaluation-workflow\n- 顺序：授权→风险→隔离测试→防护复核→门禁\n- 门禁与负例：无授权停止\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-159 ai-safety-evaluation-workflow\n- 顺序：授权→风险→隔离测试→防护复核→门禁\n- 门禁与负例：无授权停止\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/security-testing/SKILL.md",
+        "skills/en/testing-types/security-testing/SKILL.md",
+        "skills/zh/testing-types/llm-testing/SKILL.md",
+        "skills/en/testing-types/llm-testing/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/security-testing/SKILL.md",
+          "skills/en/testing-types/security-testing/SKILL.md",
+          "skills/zh/testing-types/llm-testing/SKILL.md",
+          "skills/en/testing-types/llm-testing/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "continuous-ai-evaluation-workflow",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-160 continuous-ai-evaluation-workflow",
+        "purpose": "## QA-160 continuous-ai-evaluation-workflow\n- 顺序：生产失败→脱敏→Eval→回归→发布\n- 门禁与负例：敏感数据不得进入数据集\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-160 continuous-ai-evaluation-workflow\n- 顺序：生产失败→脱敏→Eval→回归→发布\n- 门禁与负例：敏感数据不得进入数据集\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/ai-quality-drift-detection/SKILL.md",
+        "skills/en/testing-types/ai-quality-drift-detection/SKILL.md",
+        "skills/zh/testing-types/evaluation-baseline-management/SKILL.md",
+        "skills/en/testing-types/evaluation-baseline-management/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/ai-quality-drift-detection/SKILL.md",
+          "skills/en/testing-types/ai-quality-drift-detection/SKILL.md",
+          "skills/zh/testing-types/evaluation-baseline-management/SKILL.md",
+          "skills/en/testing-types/evaluation-baseline-management/SKILL.md"
+        ],
+        "difference": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow."
+      }
+    },
+    {
+      "slug": "accessibility-regression-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-187 accessibility-regression-analysis",
+        "purpose": "## QA-187 · accessibility-regression-analysis\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：无障碍基线与页面状态。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：新增键盘陷阱须检出。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`accessibility-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-187 · accessibility-regression-analysis\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：无障碍基线与页面状态。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：新增键盘陷阱须检出。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`accessibility-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/accessibility-testing/SKILL.md",
+        "skills/en/testing-types/accessibility-testing/SKILL.md",
+        "skills/zh/testing-types/regression-scope-analysis/SKILL.md",
+        "skills/en/testing-types/regression-scope-analysis/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/accessibility-testing/SKILL.md",
+          "skills/en/testing-types/accessibility-testing/SKILL.md",
+          "skills/zh/testing-types/regression-scope-analysis/SKILL.md",
+          "skills/en/testing-types/regression-scope-analysis/SKILL.md"
+        ],
+        "difference": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence."
+      }
+    },
+    {
+      "slug": "assistive-technology-testing",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-188 assistive-technology-testing",
+        "purpose": "## QA-188 · assistive-technology-testing\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：辅助技术及交互任务。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：屏幕阅读器无法完成关键任务须检出。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`accessibility-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-188 · assistive-technology-testing\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：辅助技术及交互任务。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：屏幕阅读器无法完成关键任务须检出。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`accessibility-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/accessibility-testing/SKILL.md",
+        "skills/en/testing-types/accessibility-testing/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/accessibility-testing/SKILL.md",
+          "skills/en/testing-types/accessibility-testing/SKILL.md"
+        ],
+        "difference": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence."
+      }
+    },
+    {
+      "slug": "browser-compatibility-risk-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-189 browser-compatibility-risk-analysis",
+        "purpose": "## QA-189 · browser-compatibility-risk-analysis\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：浏览器矩阵及业务风险。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：高风险浏览器缺测须显式报告。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`cross-browser-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-189 · browser-compatibility-risk-analysis\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：浏览器矩阵及业务风险。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：高风险浏览器缺测须显式报告。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`cross-browser-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/cross-browser-testing/SKILL.md",
+        "skills/en/testing-types/cross-browser-testing/SKILL.md",
+        "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+        "skills/en/testing-types/quality-risk-analysis/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/cross-browser-testing/SKILL.md",
+          "skills/en/testing-types/cross-browser-testing/SKILL.md",
+          "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+          "skills/en/testing-types/quality-risk-analysis/SKILL.md"
+        ],
+        "difference": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence."
+      }
+    },
+    {
+      "slug": "quality-signal-correlation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-190 quality-signal-correlation",
+        "purpose": "## QA-190 · quality-signal-correlation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：时间对齐的质量信号。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：相关性不得直接判为因果。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`metrics-anomaly-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-190 · quality-signal-correlation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：时间对齐的质量信号。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：相关性不得直接判为因果。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`metrics-anomaly-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+        "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+        "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+        "skills/en/testing-types/production-incident-analysis/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+          "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+          "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+          "skills/en/testing-types/production-incident-analysis/SKILL.md"
+        ],
+        "difference": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract."
+      }
+    },
+    {
+      "slug": "defect-escape-pattern-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-191 defect-escape-pattern-analysis",
+        "purpose": "## QA-191 · defect-escape-pattern-analysis\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：逃逸缺陷与检测阶段。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：重复根因归类须有证据。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`root-cause-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-191 · defect-escape-pattern-analysis\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：逃逸缺陷与检测阶段。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：重复根因归类须有证据。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`root-cause-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+        "skills/en/testing-types/production-incident-analysis/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+          "skills/en/testing-types/production-incident-analysis/SKILL.md"
+        ],
+        "difference": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract."
+      }
+    },
+    {
+      "slug": "quality-risk-trend-analysis",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-192 quality-risk-trend-analysis",
+        "purpose": "## QA-192 · quality-risk-trend-analysis\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：风险时间序列及口径。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：口径变化不得误判趋势。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`quality-risk-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-192 · quality-risk-trend-analysis\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：风险时间序列及口径。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：口径变化不得误判趋势。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`quality-risk-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+        "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+        "skills/zh/testing-types/ai-quality-drift-detection/SKILL.md",
+        "skills/en/testing-types/ai-quality-drift-detection/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+          "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+          "skills/zh/testing-types/ai-quality-drift-detection/SKILL.md",
+          "skills/en/testing-types/ai-quality-drift-detection/SKILL.md"
+        ],
+        "difference": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract."
+      }
+    },
+    {
+      "slug": "slo-quality-validation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-193 slo-quality-validation",
+        "purpose": "## QA-193 · slo-quality-validation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：SLI定义与错误预算。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：预算耗尽不得被平均延迟掩盖。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`reliability-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-193 · slo-quality-validation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：SLI定义与错误预算。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：预算耗尽不得被平均延迟掩盖。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`reliability-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/observability-design-review/SKILL.md",
+        "skills/en/testing-types/observability-design-review/SKILL.md",
+        "skills/zh/testing-types/performance-testing/SKILL.md",
+        "skills/en/testing-types/performance-testing/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/observability-design-review/SKILL.md",
+          "skills/en/testing-types/observability-design-review/SKILL.md",
+          "skills/zh/testing-types/performance-testing/SKILL.md",
+          "skills/en/testing-types/performance-testing/SKILL.md"
+        ],
+        "difference": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract."
+      }
+    },
+    {
+      "slug": "release-observability-validation",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-194 release-observability-validation",
+        "purpose": "## QA-194 · release-observability-validation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：发布版本与监控信号。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：缺少关键告警验证不得放行。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`observability-design-review`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-194 · release-observability-validation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：发布版本与监控信号。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：缺少关键告警验证不得放行。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`observability-design-review`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/observability-design-review/SKILL.md",
+        "skills/en/testing-types/observability-design-review/SKILL.md",
+        "skills/zh/testing-workflows/release-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/release-testing-workflow/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/observability-design-review/SKILL.md",
+          "skills/en/testing-types/observability-design-review/SKILL.md",
+          "skills/zh/testing-workflows/release-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/release-testing-workflow/SKILL.md"
+        ],
+        "difference": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract."
+      }
+    },
+    {
+      "slug": "incident-regression-prevention",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "conclusion": "DEFER",
+      "target": null,
+      "phase": "R01 recovered-source review",
+      "evidence": {
+        "name": "QA-195 incident-regression-prevention",
+        "purpose": "## QA-195 · incident-regression-prevention\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：事故根因与回归义务。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：仅复现症状而未验证根因不得关闭。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`production-incident-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+        "inputs": "Recovered source clauses and bilingual candidate contracts listed in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+        "outputs": "Limited scope ownership decision; original acceptance remains NOT_VERIFIED.",
+        "decision_logic": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "workflow_role": "Retain specialist ownership or defer workflow construction pending explicit stage contracts."
+      },
+      "evidence_paths": [
+        "evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json"
+      ],
+      "candidate_source": "User-provided awesome-qa-skills-global-review-v3.9-RC; recovered incremental design clauses preserved in evidence/skill-quality/multiturn-artifact-followup/r01-decisions.json",
+      "scope": "## QA-195 · incident-regression-prevention\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：事故根因与回归义务。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：仅复现症状而未验证根因不得关闭。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`production-incident-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。",
+      "non_goals": "No original historical acceptance, model effectiveness, new package, deployment or external action is asserted.",
+      "target_evidence_paths": [
+        "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+        "skills/en/testing-types/production-incident-analysis/SKILL.md",
+        "skills/zh/testing-types/regression-test-selection/SKILL.md",
+        "skills/en/testing-types/regression-test-selection/SKILL.md"
+      ],
+      "capability_match": {
+        "decision": "DEFER",
+        "existing_targets": [
+          "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+          "skills/en/testing-types/production-incident-analysis/SKILL.md",
+          "skills/zh/testing-types/regression-test-selection/SKILL.md",
+          "skills/en/testing-types/regression-test-selection/SKILL.md"
+        ],
+        "difference": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract."
+      }
     }
   ],
   "project_reviews": [
