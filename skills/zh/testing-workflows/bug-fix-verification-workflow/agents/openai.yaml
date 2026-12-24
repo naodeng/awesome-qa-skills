@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: bug-fix-verification-workflow
+interface:
+  display_name: 缺陷修复验证流程
+  short_description: 缺陷修复验证流程
+  default_prompt: 请使用 bug-fix-verification-workflow 技能协调各阶段并交接可追溯证据。
+policy:
+  allow_implicit_invocation: true

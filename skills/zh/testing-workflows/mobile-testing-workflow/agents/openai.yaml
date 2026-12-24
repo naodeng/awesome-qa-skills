@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: mobile-testing-workflow
+interface:
+  display_name: 移动端测试流程
+  short_description: 移动端测试流程
+  default_prompt: 请使用 mobile-testing-workflow 技能协调各阶段并交接可追溯证据。
+policy:
+  allow_implicit_invocation: true

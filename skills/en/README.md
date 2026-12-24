@@ -4,7 +4,7 @@
 
 This is the English Skill root and mirrors `skills/zh` with identical Skill names and physical structure.
 
-Each language provides **307** Skills: 15 workflows + 286 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
+Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skill Engineering. See the [Chinese README](../../README.md) and [English README](../../README_EN.md); see the [governance roadmap](../../docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) and [governance matrix](../../docs/SKILL_MATRIX_EN.md) for long-term governance.
 
 ## Cross-phase workflows
 
@@ -438,3 +438,16 @@ Each language provides **307** Skills: 15 workflows + 286 testing types + 6 Skil
 | Skill Supply-Chain Security Review | [`skill-security-review`](skill-engineering/skill-security-review/) |
 
 Physical directories do not change with logical classification. See the [complete English index](../../docs/catalog/skills-index_EN.md).
+
+## Specialist workflows
+
+- [New feature testing workflow](testing-workflows/new-feature-testing-workflow/)
+- [Bug fix verification workflow](testing-workflows/bug-fix-verification-workflow/)
+- [Regression testing workflow](testing-workflows/regression-testing-workflow/)
+- [API testing workflow](testing-workflows/api-testing-workflow/)
+- [Exploratory testing workflow](testing-workflows/exploratory-testing-workflow/)
+- [Performance testing workflow](testing-workflows/performance-testing-workflow/)
+- [Security testing workflow](testing-workflows/security-testing-workflow/)
+- [Mobile testing workflow](testing-workflows/mobile-testing-workflow/)
+- [End to end testing workflow](testing-workflows/e2e-testing-workflow/)
+- [Automation development workflow](testing-workflows/automation-development-workflow/)

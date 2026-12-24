@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: mobile-testing-workflow
+interface:
+  display_name: Mobile testing workflow
+  short_description: Mobile testing workflow
+  default_prompt: Use the mobile-testing-workflow skill to coordinate stages and hand
+    off traceable evidence.
+policy:
+  allow_implicit_invocation: true

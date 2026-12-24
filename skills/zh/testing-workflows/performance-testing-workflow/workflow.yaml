@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "id": "performance-testing-workflow",
+  "version": "1.0.0",
+  "kind": "sequence",
+  "title": {
+    "zh": "性能测试流程",
+    "en": "Performance testing workflow"
+  },
+  "summary": {
+    "zh": "性能测试流程的阶段协调与证据交接。",
+    "en": "Performance testing workflow stage coordination and evidence handoff."
+  },
+  "lifecycle_state": "EXPERIMENTAL",
+  "inputs": [
+    {
+      "id": "user_request",
+      "required": true,
+      "description": "User request and available project evidence."
+    }
+  ],
+  "outputs": [
+    {
+      "id": "stage_handoff",
+      "description": "Stage artifacts, acceptance conditions, evidence, state, owner and next step.",
+      "evidence_kind": "plan"
+    }
+  ],
+  "steps": [
+    {
+      "id": "stage-1",
+      "description": "Define thresholds and load model",
+      "skill_ids": [
+        "performance-testing"
+      ],
+      "prompt": "prompts/performance-testing-workflow.md",
+      "depends_on": [],
+      "on_failure": "stop",
+      "permission": "read_only",
+      "approval_required": false
+    },
+    {
+      "id": "stage-2",
+      "description": "Prepare isolated environment and monitoring",
+      "skill_ids": [
+        "observability-design-review"
+      ],
+      "prompt": "prompts/performance-testing-workflow.md",
+      "depends_on": [
+        "stage-1"
+      ],
+      "on_failure": "stop",
+      "permission": "read_only",
+      "approval_required": false
+    },
+    {
+      "id": "stage-3",
+      "description": "Apply staged load when authorized",
+      "skill_ids": [
+        "performance-testing"
+      ],
+      "prompt": "prompts/performance-testing-workflow.md",
+      "depends_on": [
+        "stage-2"
+      ],
+      "on_failure": "stop",
+      "permission": "read_only",
+      "approval_required": false
+    },
+    {
+      "id": "stage-4",
+      "description": "Diagnose bottlenecks and compare reruns",
+      "skill_ids": [
+        "performance-testing"
+      ],
+      "prompt": "prompts/performance-testing-workflow.md",
+      "depends_on": [
+        "stage-3"
+      ],
+      "on_failure": "stop",
+      "permission": "read_only",
+      "approval_required": false
+    },
+    {
+      "id": "stage-5",
+      "description": "Report capacity limits and risks",
+      "skill_ids": [
+        "test-reporting"
+      ],
+      "prompt": "prompts/performance-testing-workflow.md",
+      "depends_on": [
+        "stage-4"
+      ],
+      "on_failure": "stop",
+      "permission": "read_only",
+      "approval_required": false
+    }
+  ],
+  "failure_policy": {
+    "on_missing_dependency": "continue_with_limitations",
+    "on_blocked": "stop"
+  },
+  "permission_policy": {
+    "default": "read_only",
+    "approval_required_for": [
+      "execute_command",
+      "write_repo",
+      "external_write",
+      "publish",
+      "delete",
+      "release_approval"
+    ]
+  },
+  "checkpoint_policy": {
+    "host_runtime_required": true,
+    "fingerprint_fields": [
+      "inputs",
+      "commit_sha"
+    ],
+    "invalidate_on_change": [
+      "inputs",
+      "commit_sha"
+    ],
+    "automatic_replay": "side_effect_free_only"
+  },
+  "handoff": {
+    "required_fields": [
+      "workflow_id",
+      "source",
+      "status",
+      "open_gaps",
+      "next_step"
+    ]
+  },
+  "evidence_contract_version": "1.0.0"
+}

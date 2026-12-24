@@ -98,3 +98,16 @@
 - [Agent 协作与交接](../AGENTS.md) · [问题反馈](https://github.com/naodeng/awesome-qa-skills/issues)
 
 项目入口、许可证和贡献方式见[根 README](../README.md)与[贡献指南](../CONTRIBUTING.md)。
+
+## 专项流程场景指南
+
+- [new-feature-testing-workflow](../skills/zh/testing-workflows/new-feature-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/new-feature-testing-workflow/references/scenario-guide.md`
+- [bug-fix-verification-workflow](../skills/zh/testing-workflows/bug-fix-verification-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/bug-fix-verification-workflow/references/scenario-guide.md`
+- [regression-testing-workflow](../skills/zh/testing-workflows/regression-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/regression-testing-workflow/references/scenario-guide.md`
+- [api-testing-workflow](../skills/zh/testing-workflows/api-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/api-testing-workflow/references/scenario-guide.md`
+- [exploratory-testing-workflow](../skills/zh/testing-workflows/exploratory-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/exploratory-testing-workflow/references/scenario-guide.md`
+- [performance-testing-workflow](../skills/zh/testing-workflows/performance-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/performance-testing-workflow/references/scenario-guide.md`
+- [security-testing-workflow](../skills/zh/testing-workflows/security-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/security-testing-workflow/references/scenario-guide.md`
+- [mobile-testing-workflow](../skills/zh/testing-workflows/mobile-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/mobile-testing-workflow/references/scenario-guide.md`
+- [e2e-testing-workflow](../skills/zh/testing-workflows/e2e-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/e2e-testing-workflow/references/scenario-guide.md`
+- [automation-development-workflow](../skills/zh/testing-workflows/automation-development-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/automation-development-workflow/references/scenario-guide.md`

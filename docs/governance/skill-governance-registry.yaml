@@ -38921,6 +38921,476 @@
         "state": "UNASSESSED",
         "reason": "Structure only."
       }
+    },
+    {
+      "slug": "new-feature-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "en_path": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in requirement-to-test",
+      "governance_evidence": "skills/zh/testing-workflows/new-feature-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: new-feature-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/new-feature-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/new-feature-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/new-feature-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/new-feature-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/new-feature-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/new-feature-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/new-feature-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/new-feature-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/new-feature-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/new-feature-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/new-feature-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/new-feature-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "bug-fix-verification-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "en_path": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in bug-reporting",
+      "governance_evidence": "skills/zh/testing-workflows/bug-fix-verification-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: bug-fix-verification-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/bug-fix-verification-workflow/SKILL.md",
+        "skills/zh/testing-workflows/bug-fix-verification-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/bug-fix-verification-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/bug-fix-verification-workflow/SKILL.md",
+        "skills/en/testing-workflows/bug-fix-verification-workflow/workflow.yaml",
+        "skills/en/testing-workflows/bug-fix-verification-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/bug-fix-verification-workflow/SKILL.md",
+          "skills/zh/testing-workflows/bug-fix-verification-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/bug-fix-verification-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/bug-fix-verification-workflow/SKILL.md",
+          "skills/en/testing-workflows/bug-fix-verification-workflow/workflow.yaml",
+          "skills/en/testing-workflows/bug-fix-verification-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "regression-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/regression-testing-workflow",
+      "en_path": "skills/en/testing-workflows/regression-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in regression-test-selection",
+      "governance_evidence": "skills/zh/testing-workflows/regression-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: regression-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/regression-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/regression-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/regression-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/regression-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/regression-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/regression-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/regression-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/regression-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/regression-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/regression-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/regression-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/regression-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "api-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/api-testing-workflow",
+      "en_path": "skills/en/testing-workflows/api-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in api-testing",
+      "governance_evidence": "skills/zh/testing-workflows/api-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: api-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/api-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/api-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/api-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/api-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/api-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/api-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/api-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/api-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/api-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/api-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/api-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/api-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "exploratory-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "en_path": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in manual-testing",
+      "governance_evidence": "skills/zh/testing-workflows/exploratory-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: exploratory-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/exploratory-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/exploratory-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/exploratory-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/exploratory-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/exploratory-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/exploratory-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/exploratory-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/exploratory-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/exploratory-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/exploratory-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/exploratory-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/exploratory-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "performance-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/performance-testing-workflow",
+      "en_path": "skills/en/testing-workflows/performance-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in performance-testing",
+      "governance_evidence": "skills/zh/testing-workflows/performance-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: performance-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/performance-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/performance-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/performance-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/performance-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/performance-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/performance-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/performance-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/performance-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/performance-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/performance-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/performance-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/performance-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "security-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/security-testing-workflow",
+      "en_path": "skills/en/testing-workflows/security-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in security-testing",
+      "governance_evidence": "skills/zh/testing-workflows/security-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: security-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/security-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/security-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/security-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/security-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/security-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/security-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/security-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/security-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/security-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/security-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/security-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/security-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "mobile-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "en_path": "skills/en/testing-workflows/mobile-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in mobile-testing",
+      "governance_evidence": "skills/zh/testing-workflows/mobile-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: mobile-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/mobile-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/mobile-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/mobile-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/mobile-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/mobile-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/mobile-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/mobile-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/mobile-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/mobile-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/mobile-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/mobile-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/mobile-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "e2e-testing-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "en_path": "skills/en/testing-workflows/e2e-testing-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in cross-system-e2e-testing",
+      "governance_evidence": "skills/zh/testing-workflows/e2e-testing-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: e2e-testing-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/e2e-testing-workflow/SKILL.md",
+        "skills/zh/testing-workflows/e2e-testing-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/e2e-testing-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/e2e-testing-workflow/SKILL.md",
+        "skills/en/testing-workflows/e2e-testing-workflow/workflow.yaml",
+        "skills/en/testing-workflows/e2e-testing-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/e2e-testing-workflow/SKILL.md",
+          "skills/zh/testing-workflows/e2e-testing-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/e2e-testing-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/e2e-testing-workflow/SKILL.md",
+          "skills/en/testing-workflows/e2e-testing-workflow/workflow.yaml",
+          "skills/en/testing-workflows/e2e-testing-workflow/evals/eval.yaml"
+        ]
+      }
+    },
+    {
+      "slug": "automation-development-workflow",
+      "section": "testing-workflows",
+      "zh_path": "skills/zh/testing-workflows/automation-development-workflow",
+      "en_path": "skills/en/testing-workflows/automation-development-workflow",
+      "virtual_domain": "D03",
+      "status": "Experimental",
+      "priority": "P2",
+      "related": "Lifecycle coordination; specialist analysis remains in automation-testing",
+      "governance_evidence": "skills/zh/testing-workflows/automation-development-workflow/SKILL.md",
+      "quality_score": {
+        "state": "NOT_SCORED",
+        "reason": "New workflow; no quality score or model evaluation claimed."
+      },
+      "eval_execution": {
+        "state": "NOT_RUN",
+        "reason": "Model execution is intentionally deferred."
+      },
+      "sdlc_stage": "Preparation through verification and handoff",
+      "roles": [
+        "developer",
+        "QA"
+      ],
+      "inputs": "Scope, input version, acceptance conditions, authorization and evidence.",
+      "outputs": "Stage artifacts, states, owners, evidence gaps and handoff.",
+      "workflow": "Self workflow: automation-development-workflow",
+      "evidence_paths": [
+        "skills/zh/testing-workflows/automation-development-workflow/SKILL.md",
+        "skills/zh/testing-workflows/automation-development-workflow/workflow.yaml",
+        "skills/zh/testing-workflows/automation-development-workflow/evals/eval.yaml",
+        "skills/en/testing-workflows/automation-development-workflow/SKILL.md",
+        "skills/en/testing-workflows/automation-development-workflow/workflow.yaml",
+        "skills/en/testing-workflows/automation-development-workflow/evals/eval.yaml"
+      ],
+      "lifecycle": {
+        "state": "EXPERIMENTAL",
+        "reason": "Static implementation only; host and model behavior not verified.",
+        "evidence_paths": [
+          "skills/zh/testing-workflows/automation-development-workflow/SKILL.md",
+          "skills/zh/testing-workflows/automation-development-workflow/workflow.yaml",
+          "skills/zh/testing-workflows/automation-development-workflow/evals/eval.yaml",
+          "skills/en/testing-workflows/automation-development-workflow/SKILL.md",
+          "skills/en/testing-workflows/automation-development-workflow/workflow.yaml",
+          "skills/en/testing-workflows/automation-development-workflow/evals/eval.yaml"
+        ]
+      }
     }
   ],
   "match_reviews": [

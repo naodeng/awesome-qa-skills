@@ -143,6 +143,116 @@
   - Does not replace an evaluation engine, CI runner, or production monitoring system
   - Does not execute releases, traffic changes, risk acceptance, or human approval
 
+### New feature testing workflow (`new-feature-testing-workflow`)
+
+- Intent: Coordinate the full new feature testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `new-feature-testing-workflow`
+- Optional Skill: `requirement-to-test`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### Bug fix verification workflow (`bug-fix-verification-workflow`)
+
+- Intent: Coordinate the full bug fix verification workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `bug-fix-verification-workflow`
+- Optional Skill: `bug-reporting`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### Regression testing workflow (`regression-testing-workflow`)
+
+- Intent: Coordinate the full regression testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `regression-testing-workflow`
+- Optional Skill: `regression-test-selection`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### API testing workflow (`api-testing-workflow`)
+
+- Intent: Coordinate the full api testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `api-testing-workflow`
+- Optional Skill: `api-testing`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### Exploratory testing workflow (`exploratory-testing-workflow`)
+
+- Intent: Coordinate the full exploratory testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `exploratory-testing-workflow`
+- Optional Skill: `manual-testing`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### Performance testing workflow (`performance-testing-workflow`)
+
+- Intent: Coordinate the full performance testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `performance-testing-workflow`
+- Optional Skill: `performance-testing`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### Security testing workflow (`security-testing-workflow`)
+
+- Intent: Coordinate the full security testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `security-testing-workflow`
+- Optional Skill: `security-testing`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### Mobile testing workflow (`mobile-testing-workflow`)
+
+- Intent: Coordinate the full mobile testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `mobile-testing-workflow`
+- Optional Skill: `mobile-testing`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### End to end testing workflow (`e2e-testing-workflow`)
+
+- Intent: Coordinate the full end to end testing workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `e2e-testing-workflow`
+- Optional Skill: `cross-system-e2e-testing`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
+### Automation development workflow (`automation-development-workflow`)
+
+- Intent: Coordinate the full automation development workflow and stage evidence handoff
+- Applicable phase: Preparation / verification / handoff
+- Primary Skill: `automation-development-workflow`
+- Optional Skill: `automation-testing`
+- Handoff: Hand off stage artifacts, evidence, states, owners and untested risk
+- Not for:
+  - Use specialist Skills for individual technical analysis
+  - Unexecuted stages cannot be marked as passed
+
 ## Handoff after selection
 
 State the routing reason, key assumptions, evidence gaps, and next handoff input; composition is navigation, not a mandatory execution chain.

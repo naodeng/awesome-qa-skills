@@ -9,8 +9,8 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 ![Awesome QA Skills social preview](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-614%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
-[![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/en/testing-workflows/)
+[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
+[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/en/testing-workflows/)
 [![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/en/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/en/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
@@ -49,7 +49,7 @@ Spend less time filling out forms and more time preparing for your next opportun
 
 ## What's included
 
-Each language has **307 Skills**, for **614 Skill directories** across Chinese and English:
+Each language has **317 Skills**, for **634 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
@@ -140,7 +140,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **307** Skills: 15 workflows, 286 testing types, and 6 Skill Engineering packages; **614** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **317** Skills: 25 workflows, 286 testing types, and 6 Skill Engineering packages; **634** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -723,3 +723,16 @@ This repository is licensed under the [PolyForm Noncommercial License 1.0.0](./L
 Development checks: `scripts/check_python_version.py` rejects Python <3.12 at quality, CLI and Eval entry points. `scripts/eval_judge_provenance.py` resolves effective Judge settings, threshold sources and configuration hashes under the pinned skill-up 0.12.0 contract; it does not execute models.
 
 Offline artifact verification uses `python3 scripts/check_eval_artifacts.py --workspace <directory> <relative-file>` for JSON, CSV and Office basic structure checks; business correctness requires separate acceptance.
+
+Specialist workflow entries
+
+- [New feature testing workflow](skills/en/testing-workflows/new-feature-testing-workflow/)
+- [Bug fix verification workflow](skills/en/testing-workflows/bug-fix-verification-workflow/)
+- [Regression testing workflow](skills/en/testing-workflows/regression-testing-workflow/)
+- [API testing workflow](skills/en/testing-workflows/api-testing-workflow/)
+- [Exploratory testing workflow](skills/en/testing-workflows/exploratory-testing-workflow/)
+- [Performance testing workflow](skills/en/testing-workflows/performance-testing-workflow/)
+- [Security testing workflow](skills/en/testing-workflows/security-testing-workflow/)
+- [Mobile testing workflow](skills/en/testing-workflows/mobile-testing-workflow/)
+- [End to end testing workflow](skills/en/testing-workflows/e2e-testing-workflow/)
+- [Automation development workflow](skills/en/testing-workflows/automation-development-workflow/)

@@ -9,8 +9,8 @@
 ![Awesome QA Skills 社交媒体预览图](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-614%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
-[![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/zh/testing-workflows/)
+[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
+[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/zh/testing-workflows/)
 [![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/zh/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/zh/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
@@ -49,11 +49,11 @@ Spend less time filling out forms and more time preparing for your next opportun
 
 ## 项目包含什么
 
-每种语言有 **307 个 Skill**，中英文合计 **614 个 Skill 目录**：
+每种语言有 **317 个 Skill**，中英文合计 **634 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
-| 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
+| 测试工作流 | 25 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
 | 测试类型 | 286 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
@@ -140,7 +140,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **307** 个 Skill：15 个工作流、286 个测试类型和 6 个 Skill Engineering；中英文合计 **614** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **317** 个 Skill：25 个工作流、286 个测试类型和 6 个 Skill Engineering；中英文合计 **634** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -723,3 +723,16 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 开发校验：`scripts/check_python_version.py` 在质量、CLI 和评测入口拒绝 Python <3.12；`scripts/eval_judge_provenance.py` 按固定 skill-up 0.12.0 规则解析并记录有效 Judge、阈值来源和配置指纹，不执行模型。
 
 离线生成物验证可运行 `python3 scripts/check_eval_artifacts.py --workspace <目录> <相对文件>`，检查 JSON、CSV 和 Office 的基本结构；业务正确性仍需单独验收。
+
+专项流程入口
+
+- [新功能开发测试流程](skills/zh/testing-workflows/new-feature-testing-workflow/)
+- [缺陷修复验证流程](skills/zh/testing-workflows/bug-fix-verification-workflow/)
+- [回归测试流程](skills/zh/testing-workflows/regression-testing-workflow/)
+- [API 测试流程](skills/zh/testing-workflows/api-testing-workflow/)
+- [探索性测试流程](skills/zh/testing-workflows/exploratory-testing-workflow/)
+- [性能测试流程](skills/zh/testing-workflows/performance-testing-workflow/)
+- [安全测试流程](skills/zh/testing-workflows/security-testing-workflow/)
+- [移动端测试流程](skills/zh/testing-workflows/mobile-testing-workflow/)
+- [端到端测试流程](skills/zh/testing-workflows/e2e-testing-workflow/)
+- [自动化开发流程](skills/zh/testing-workflows/automation-development-workflow/)

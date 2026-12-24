@@ -115,9 +115,9 @@
           "logical": 286
         },
         "testing-workflows": {
-          "zh": 15,
-          "en": 15,
-          "logical": 15
+          "zh": 25,
+          "en": 25,
+          "logical": 25
         },
         "skill-engineering": {
           "zh": 6,
@@ -125,11 +125,11 @@
           "logical": 6
         }
       },
-      "logical_skills": 307,
-      "directories": 614,
+      "logical_skills": 317,
+      "directories": 634,
       "missing_language": [],
       "version_distribution": {
-        "1.0.0": 25,
+        "1.0.0": 35,
         "1.0.1": 78,
         "1.0.11": 1,
         "1.0.2": 65,
@@ -153,9 +153,9 @@
         "1.1.8": 2,
         "1.2.5": 1,
         "2.0.4": 1,
-        "2.3.4": 1
+        "2.3.5": 1
       },
-      "skill_tree_digest": "65e1d29c2d6c9aa06686dd8739a5e324bf2ecdf9bd7c014b4b8e21f6c4ee84be"
+      "skill_tree_digest": "289581f3399e1841816be5f7383a785e6a7868c3e0fa5c9cf336c9beca16b6d2"
     }
   },
   "candidates": [

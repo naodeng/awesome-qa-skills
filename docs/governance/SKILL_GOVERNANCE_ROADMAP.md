@@ -186,3 +186,9 @@ BI/IS-05 六份参考说明移除本机路径，改用 canonical Skill 名称。
 [Evidence / 证据](../../evidence/skill-quality/priority-followup/r01-review.json) · [R05](../../evidence/skill-quality/priority-followup/r05-review.json)
 
 续验：R01 已逐项登记候选归属及双语入口合同指纹，仍未批准等价映射。多轮评测 3 对用例的轮次、修订、授权与判定语义对齐；其关键词判分仍不能证明完整推理，保留为待整改风险。完整门禁 548 项中 547 PASS、1 SKIPPED；另行执行生成物两项测试 PASS。CLI 和双语检查 PASS。本轮模型 NOT_RUN。见[验证索引](../../evidence/skill-quality/priority-followup/validation.json)。
+
+## 历史流程入口覆盖
+
+原十个编号模板现由十对独立 workflow Skill 协调，日常、迭代和发布沿用现有三个入口。专项包的场景指南保留为技术参考，流程入口以工作流包为准。十对新包版本 1.0.0，状态 EXPERIMENTAL，模型及宿主执行 NOT_RUN。
+
+[Coverage / 覆盖映射](../../evidence/skill-quality/workflow-template-coverage.json)

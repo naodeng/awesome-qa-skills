@@ -1360,3 +1360,19 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | `llm-multi-turn-evaluation` | `1.0.2` → `1.0.3` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |
 | `mobile-testing` | `1.0.2` → `1.0.3` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |
 | `performance-testing` | `1.0.3` → `1.0.4` | Portable canonical references; multi-turn timeout aligned to 600 seconds. |
+
+## Workflow template coverage
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `new-feature-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `bug-fix-verification-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `regression-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `api-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `exploratory-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `performance-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `security-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `mobile-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `e2e-testing-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `automation-development-workflow` | `1.0.0` | New bilingual lifecycle coordination package. |
+| `discover-testing` | `2.3.4` → `2.3.5` | Refresh generated routes for ten specialist workflows. |

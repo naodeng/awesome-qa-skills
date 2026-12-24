@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: api-testing-workflow
+interface:
+  display_name: API testing workflow
+  short_description: API testing workflow
+  default_prompt: Use the api-testing-workflow skill to coordinate stages and hand
+    off traceable evidence.
+policy:
+  allow_implicit_invocation: true

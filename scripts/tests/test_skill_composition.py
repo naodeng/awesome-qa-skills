@@ -26,7 +26,8 @@ EXPECTED_ROUTE_IDS = {
     "ai-code-verification",
     "ai-feature-release",
 }
-WORKFLOW_TARGETS = {"pr-quality-review", "requirement-to-test", "change-to-regression", "ai-feature-release-workflow"}
+EXPECTED_ROUTE_IDS |= {'new-feature-testing-workflow', 'bug-fix-verification-workflow', 'regression-testing-workflow', 'api-testing-workflow', 'exploratory-testing-workflow', 'performance-testing-workflow', 'security-testing-workflow', 'mobile-testing-workflow', 'e2e-testing-workflow', 'automation-development-workflow'}
+WORKFLOW_TARGETS = {'new-feature-testing-workflow', 'bug-fix-verification-workflow', 'regression-testing-workflow', 'api-testing-workflow', 'exploratory-testing-workflow', 'performance-testing-workflow', 'security-testing-workflow', 'mobile-testing-workflow', 'e2e-testing-workflow', 'automation-development-workflow'} | {"pr-quality-review", "requirement-to-test", "change-to-regression", "ai-feature-release-workflow"}
 ALLOWED_RELATION_TYPES = {
     "precedes",
     "recommended_with",
@@ -85,7 +86,7 @@ class SkillCompositionContractTest(unittest.TestCase):
                 "llm-evaluation-design",
                 "ai-generated-code-review",
                 "ai-feature-release-workflow",
-            },
+            } | {'new-feature-testing-workflow', 'bug-fix-verification-workflow', 'regression-testing-workflow', 'api-testing-workflow', 'exploratory-testing-workflow', 'performance-testing-workflow', 'security-testing-workflow', 'mobile-testing-workflow', 'e2e-testing-workflow', 'automation-development-workflow'} | {'manual-testing', 'bug-reporting', 'cross-system-e2e-testing', 'performance-testing', 'mobile-testing', 'automation-testing', 'security-testing'},
         )
         for target in targets:
             section = "testing-workflows" if target in WORKFLOW_TARGETS else "testing-types"
@@ -157,9 +158,9 @@ class SkillCompositionContractTest(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         summary = json.loads(result.stdout)
-        self.assertEqual(summary["routes"], 12)
+        self.assertEqual(summary["routes"], 22)
         self.assertGreaterEqual(summary["relations"], 1)
-        self.assertEqual(summary["target_skills"], 18)
+        self.assertEqual(summary["target_skills"], 35)
 
 
 if __name__ == "__main__":

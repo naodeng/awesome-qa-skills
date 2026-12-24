@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: exploratory-testing-workflow
+interface:
+  display_name: Exploratory testing workflow
+  short_description: Exploratory testing workflow
+  default_prompt: Use the exploratory-testing-workflow skill to coordinate stages
+    and hand off traceable evidence.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: api-testing-workflow
+interface:
+  display_name: API 测试流程
+  short_description: API 测试流程
+  default_prompt: 请使用 api-testing-workflow 技能协调各阶段并交接可追溯证据。
+policy:
+  allow_implicit_invocation: true

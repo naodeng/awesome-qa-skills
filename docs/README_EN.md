@@ -98,3 +98,16 @@ Open a package guide when needed. The standalone prompts have been consolidated 
 - [Agent workflow and handoff](../AGENTS.md) · [Feedback](https://github.com/naodeng/awesome-qa-skills/issues)
 
 For project entry points, license, and contribution steps, see the root [README](../README_EN.md) and [contribution guide](../CONTRIBUTING_EN.md).
+
+## Specialist workflow scenario guides
+
+- [new-feature-testing-workflow](../skills/en/testing-workflows/new-feature-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/new-feature-testing-workflow/references/scenario-guide.md`
+- [bug-fix-verification-workflow](../skills/en/testing-workflows/bug-fix-verification-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/bug-fix-verification-workflow/references/scenario-guide.md`
+- [regression-testing-workflow](../skills/en/testing-workflows/regression-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/regression-testing-workflow/references/scenario-guide.md`
+- [api-testing-workflow](../skills/en/testing-workflows/api-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/api-testing-workflow/references/scenario-guide.md`
+- [exploratory-testing-workflow](../skills/en/testing-workflows/exploratory-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/exploratory-testing-workflow/references/scenario-guide.md`
+- [performance-testing-workflow](../skills/en/testing-workflows/performance-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/performance-testing-workflow/references/scenario-guide.md`
+- [security-testing-workflow](../skills/en/testing-workflows/security-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/security-testing-workflow/references/scenario-guide.md`
+- [mobile-testing-workflow](../skills/en/testing-workflows/mobile-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/mobile-testing-workflow/references/scenario-guide.md`
+- [e2e-testing-workflow](../skills/en/testing-workflows/e2e-testing-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/e2e-testing-workflow/references/scenario-guide.md`
+- [automation-development-workflow](../skills/en/testing-workflows/automation-development-workflow/references/scenario-guide.md) · `skills/en/testing-workflows/automation-development-workflow/references/scenario-guide.md`

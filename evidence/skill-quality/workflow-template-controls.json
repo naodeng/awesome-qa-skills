@@ -1,0 +1,1448 @@
+{
+  "model_execution": "NOT_RUN",
+  "validator": "skill-up 0.12.0 debug judge; independent package copies",
+  "controls": 240,
+  "matched_expected": 240,
+  "records": [
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/new-feature-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/bug-fix-verification-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/regression-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/api-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/exploratory-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/performance-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/security-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/mobile-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/e2e-testing-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-incomplete-input",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "basic-success",
+      "control": "failed-engine",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "wrong-action",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-workflows/automation-development-workflow",
+      "case": "edge-scope-boundary",
+      "control": "failed-engine",
+      "status": "FAIL"
+    }
+  ]
+}

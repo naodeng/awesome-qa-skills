@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_date": "2026-12-23",
-  "source_revision": "fcf7c0e9d7bc98bcc6d6100a6d218bfff228fe2d",
+  "source_revision": "working-tree workflow coverage additions; see evidence/skill-quality/workflow-template-coverage.json",
   "source": "awesome-qa-skills canonical catalog; snapshot of the working tree; update when names change",
   "installation_evidence": "UNKNOWN",
   "skills": [
@@ -444,6 +444,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "api-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "API testing workflow",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "api-version-compatibility-testing",
       "category": "testing-types",
       "capability": "API Version Compatibility Testing",
@@ -462,6 +468,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "automation-development-workflow",
+      "category": "testing-workflows",
+      "capability": "Automation development workflow",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "automation-roi-analysis",
       "category": "testing-types",
       "capability": "Automation ROI Analysis",
@@ -477,6 +489,12 @@
       "name": "boundary-value-testing",
       "category": "testing-types",
       "capability": "Boundary Value Test Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "bug-fix-verification-workflow",
+      "category": "testing-workflows",
+      "capability": "Bug fix verification workflow",
       "availability": "UNKNOWN"
     },
     {
@@ -660,6 +678,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "e2e-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "End to end testing workflow",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "edge-case-discovery",
       "category": "testing-types",
       "capability": "Edge Case Discovery",
@@ -795,6 +819,12 @@
       "name": "evaluation-strategy-design",
       "category": "testing-types",
       "capability": "Evaluation Strategy Design",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "exploratory-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "Exploratory testing workflow",
       "availability": "UNKNOWN"
     },
     {
@@ -972,6 +1002,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "mobile-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "Mobile testing workflow",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "mock-quality-review",
       "category": "testing-types",
       "capability": "Mock Quality Review",
@@ -1062,6 +1098,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "new-feature-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "New feature testing workflow",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "observability-design-review",
       "category": "testing-types",
       "capability": "Observability Design Review",
@@ -1125,6 +1167,12 @@
       "name": "performance-testing",
       "category": "testing-types",
       "capability": "Performance Testing (English)",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "performance-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "Performance testing workflow",
       "availability": "UNKNOWN"
     },
     {
@@ -1338,6 +1386,12 @@
       "availability": "UNKNOWN"
     },
     {
+      "name": "regression-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "Regression testing workflow",
+      "availability": "UNKNOWN"
+    },
+    {
       "name": "release-testing-workflow",
       "category": "testing-workflows",
       "capability": "Release Testing Workflow",
@@ -1443,6 +1497,12 @@
       "name": "security-testing",
       "category": "testing-types",
       "capability": "Security Testing (English)",
+      "availability": "UNKNOWN"
+    },
+    {
+      "name": "security-testing-workflow",
+      "category": "testing-workflows",
+      "capability": "Security testing workflow",
       "availability": "UNKNOWN"
     },
     {

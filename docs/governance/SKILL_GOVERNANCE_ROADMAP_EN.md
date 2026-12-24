@@ -183,3 +183,9 @@ BI/IS-05 removes machine paths from six reference stubs and uses canonical Skill
 [Evidence / 证据](../../evidence/skill-quality/priority-followup/r01-review.json) · [R05](../../evidence/skill-quality/priority-followup/r05-review.json)
 
 Follow-up verification: R01 records related candidate owners and bilingual entry-contract fingerprints, with equivalence unapproved. Three paired multi-turn cases align in turns, revisions, authorization and verdict semantics; substring grading still cannot prove complete reasoning and remains open. Full gate: 547 PASS, 1 SKIPPED out of 548; two artifact tests separately PASS. CLI and bilingual checks PASS. Models NOT_RUN. See [validation](../../evidence/skill-quality/priority-followup/validation.json).
+
+## Historical workflow coverage
+
+The ten numbered templates now have ten paired workflow coordinators. Daily, sprint and release retain their existing entries. Specialist scenario guides remain technical references; workflow packages own coordination. New packages are 1.0.0 and EXPERIMENTAL; model and host execution are NOT_RUN.
+
+[Coverage / 覆盖映射](../../evidence/skill-quality/workflow-template-coverage.json)

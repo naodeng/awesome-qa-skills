@@ -1360,3 +1360,19 @@
 | `llm-multi-turn-evaluation` | `1.0.2` → `1.0.3` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
 | `mobile-testing` | `1.0.2` → `1.0.3` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
 | `performance-testing` | `1.0.3` → `1.0.4` | 引用改用 canonical name；多轮超时统一为 600 秒。 |
+
+## Workflow template coverage
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `new-feature-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `bug-fix-verification-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `regression-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `api-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `exploratory-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `performance-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `security-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `mobile-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `e2e-testing-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `automation-development-workflow` | `1.0.0` | 新增完整流程协调包，双语同步。 |
+| `discover-testing` | `2.3.4` → `2.3.5` | 刷新十个专项流程的生成路由清单。 |

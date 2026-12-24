@@ -143,6 +143,116 @@
   - 不代替评测引擎、CI Runner 或生产监控系统
   - 不执行发布、流量切换、风险接受或人工批准
 
+### 新功能开发测试流程 (`new-feature-testing-workflow`)
+
+- 触发意图: 协调新功能开发测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `new-feature-testing-workflow`
+- 可选 Skill: `requirement-to-test`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 缺陷修复验证流程 (`bug-fix-verification-workflow`)
+
+- 触发意图: 协调缺陷修复验证流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `bug-fix-verification-workflow`
+- 可选 Skill: `bug-reporting`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 回归测试流程 (`regression-testing-workflow`)
+
+- 触发意图: 协调回归测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `regression-testing-workflow`
+- 可选 Skill: `regression-test-selection`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### API 测试流程 (`api-testing-workflow`)
+
+- 触发意图: 协调API 测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `api-testing-workflow`
+- 可选 Skill: `api-testing`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 探索性测试流程 (`exploratory-testing-workflow`)
+
+- 触发意图: 协调探索性测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `exploratory-testing-workflow`
+- 可选 Skill: `manual-testing`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 性能测试流程 (`performance-testing-workflow`)
+
+- 触发意图: 协调性能测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `performance-testing-workflow`
+- 可选 Skill: `performance-testing`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 安全测试流程 (`security-testing-workflow`)
+
+- 触发意图: 协调安全测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `security-testing-workflow`
+- 可选 Skill: `security-testing`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 移动端测试流程 (`mobile-testing-workflow`)
+
+- 触发意图: 协调移动端测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `mobile-testing-workflow`
+- 可选 Skill: `mobile-testing`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 端到端测试流程 (`e2e-testing-workflow`)
+
+- 触发意图: 协调端到端测试流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `e2e-testing-workflow`
+- 可选 Skill: `cross-system-e2e-testing`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
+### 自动化开发流程 (`automation-development-workflow`)
+
+- 触发意图: 协调自动化开发流程的完整流程及阶段证据交接
+- 适用阶段: 准备 / 验证 / 交接
+- 主 Skill: `automation-development-workflow`
+- 可选 Skill: `automation-testing`
+- 交接: 交接阶段产物、证据、状态、责任人和未测风险
+- 不适用:
+  - 单项技术分析使用专项 Skill
+  - 未执行的步骤不得标记通过
+
 ## 选择后的交接
 
 输出路由理由、关键假设、证据缺口和下一步交接输入；组合建议是导航信息，不是强制执行链。

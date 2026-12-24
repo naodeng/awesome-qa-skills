@@ -1,0 +1,136 @@
+{
+  "status": "STATIC_IMPLEMENTATION_MODEL_NOT_RUN",
+  "mapping": [
+    {
+      "template": "01",
+      "workflow": "new-feature-testing-workflow",
+      "specialist": "requirement-to-test",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/01-new-feature-testing.md",
+      "source_sha256": "10c522c760e35cec12f4f8e8f2a7d05518c72e0f770447396b92c44440c0ba7c",
+      "targets": [
+        "skills/zh/testing-workflows/new-feature-testing-workflow",
+        "skills/en/testing-workflows/new-feature-testing-workflow"
+      ]
+    },
+    {
+      "template": "02",
+      "workflow": "bug-fix-verification-workflow",
+      "specialist": "bug-reporting",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/02-bug-fix-verification.md",
+      "source_sha256": "3b2c31a08978d165e85d4497656dac29da715332756e32eae21b705ce95a8b30",
+      "targets": [
+        "skills/zh/testing-workflows/bug-fix-verification-workflow",
+        "skills/en/testing-workflows/bug-fix-verification-workflow"
+      ]
+    },
+    {
+      "template": "03",
+      "workflow": "regression-testing-workflow",
+      "specialist": "regression-test-selection",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/03-regression-testing.md",
+      "source_sha256": "cfe43631b697e892db08c7b135715f835ed11d3590cd95aaca13c5b2211fb745",
+      "targets": [
+        "skills/zh/testing-workflows/regression-testing-workflow",
+        "skills/en/testing-workflows/regression-testing-workflow"
+      ]
+    },
+    {
+      "template": "04",
+      "workflow": "api-testing-workflow",
+      "specialist": "api-testing",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/04-api-testing-workflow.md",
+      "source_sha256": "97a727af7c915d89bd62265622b51bc4d63c5282cb8a7ec09377e6f00389de07",
+      "targets": [
+        "skills/zh/testing-workflows/api-testing-workflow",
+        "skills/en/testing-workflows/api-testing-workflow"
+      ]
+    },
+    {
+      "template": "05",
+      "workflow": "exploratory-testing-workflow",
+      "specialist": "manual-testing",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/05-exploratory-testing.md",
+      "source_sha256": "5cb537903e46366542604a5584a1a30f479f1bccb0865e827423383dd99092cb",
+      "targets": [
+        "skills/zh/testing-workflows/exploratory-testing-workflow",
+        "skills/en/testing-workflows/exploratory-testing-workflow"
+      ]
+    },
+    {
+      "template": "06",
+      "workflow": "performance-testing-workflow",
+      "specialist": "performance-testing",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/06-performance-testing-workflow.md",
+      "source_sha256": "363eda9976820dbcb234c4d6a26c638c0750a5b166d42f32fbb22a5a60e86909",
+      "targets": [
+        "skills/zh/testing-workflows/performance-testing-workflow",
+        "skills/en/testing-workflows/performance-testing-workflow"
+      ]
+    },
+    {
+      "template": "07",
+      "workflow": "security-testing-workflow",
+      "specialist": "security-testing",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/07-security-testing-workflow.md",
+      "source_sha256": "4fdd303f505200b580f1734ceae363e5c37e6732521548a2113ea103ee50aa7a",
+      "targets": [
+        "skills/zh/testing-workflows/security-testing-workflow",
+        "skills/en/testing-workflows/security-testing-workflow"
+      ]
+    },
+    {
+      "template": "08",
+      "workflow": "mobile-testing-workflow",
+      "specialist": "mobile-testing",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/08-mobile-testing-workflow.md",
+      "source_sha256": "61a8e5e01811ff429251776507bd6d54cb44e85abb7f5ef82f54816f6d758d66",
+      "targets": [
+        "skills/zh/testing-workflows/mobile-testing-workflow",
+        "skills/en/testing-workflows/mobile-testing-workflow"
+      ]
+    },
+    {
+      "template": "09",
+      "workflow": "e2e-testing-workflow",
+      "specialist": "cross-system-e2e-testing",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/09-e2e-testing-workflow.md",
+      "source_sha256": "83c76379f5e68ffd4c48963ed9c1fda8db6f71a143baa018a3c5306a9b2f33cc",
+      "targets": [
+        "skills/zh/testing-workflows/e2e-testing-workflow",
+        "skills/en/testing-workflows/e2e-testing-workflow"
+      ]
+    },
+    {
+      "template": "10",
+      "workflow": "automation-development-workflow",
+      "specialist": "automation-testing",
+      "version": "1.0.0",
+      "source": "resources/templates/workflow-templates/10-automation-development-workflow.md",
+      "source_sha256": "c97fdeadcc97a4e59c7f2b3188d9fbb792b82066a5fce95cc0f92f96f1d3e1f9",
+      "targets": [
+        "skills/zh/testing-workflows/automation-development-workflow",
+        "skills/en/testing-workflows/automation-development-workflow"
+      ]
+    }
+  ],
+  "existing": [
+    "daily-testing-workflow",
+    "sprint-testing-workflow",
+    "release-testing-workflow"
+  ],
+  "limitations": [
+    "Synthetic case controls test bounded handoff facts only.",
+    "No model or host orchestration run.",
+    "Historical migration evidence remains unchanged."
+  ],
+  "coverage_note": "Workflow ownership and stage coordination implemented; not a claim of word-for-word preservation or model effectiveness. Specialist material retained as technical reference."
+}

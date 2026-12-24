@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: bug-fix-verification-workflow
+interface:
+  display_name: Bug fix verification workflow
+  short_description: Bug fix verification workflow
+  default_prompt: Use the bug-fix-verification-workflow skill to coordinate stages
+    and hand off traceable evidence.
+policy:
+  allow_implicit_invocation: true

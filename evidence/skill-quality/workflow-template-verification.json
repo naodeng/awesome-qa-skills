@@ -1,0 +1,143 @@
+{
+  "status": "PASS_WITH_RUNTIME_UNVERIFIED",
+  "model_execution": "NOT_RUN",
+  "host_execution": "NOT_RUN",
+  "full_gate": {
+    "total": 551,
+    "passed": 550,
+    "skipped": 1,
+    "eval_configs_valid": 644,
+    "note": "Native Windows-only test skipped on macOS. FAIL summary line in gate log is an intentional negative control; shell exit was zero."
+  },
+  "focused_repair": {
+    "tests": 84,
+    "status": "PASS"
+  },
+  "judge_controls": {
+    "total": 240,
+    "matched_expected": 240,
+    "mode": "skill-up 0.12.0 debug judge; no models"
+  },
+  "workflow_contracts": {
+    "packages": 25,
+    "files": 50,
+    "errors": 0
+  },
+  "cli": "PASS_FIXED_SKILLS_1.11.0_LOCAL_SOURCE",
+  "bilingual": "PASS_ZERO_FINDINGS",
+  "install_shortcuts": {
+    "skills": 634,
+    "scripts": 7608,
+    "dry_runs": "ZH api-testing-workflow and EN new-feature-testing-workflow PASS"
+  },
+  "prior_failures": {
+    "initial_gate": "549 tests; 28 failures, 20 errors, 1 skipped before inventory/index/test repairs",
+    "intermediate_gate": "551 tests; 3 failures, 20 errors, 1 skipped; loaded pre-repair assertions",
+    "resolution": "Missing shortcuts, scenario indexes and router inventory added; fixed old counts and historical-report assumption; final full gate PASS"
+  },
+  "log_sha256": {
+    "initial_gate": "299e3f7aff193a02fee4b36b321d7bee0be17a121d25aa9781bebc059391e51d",
+    "intermediate_gate": "b6cb640e99e5ebecc9ee8effcc9c7ea9f2a993d56925cfb6ef351a898331fc86",
+    "final_gate": "951440badee65924638957f63b3c1d38bbe580bbc403a1128d0d5ce98662cb9c",
+    "focused_repair": "9cc2d2456f17306b12c0f0b51c42b98d48005dc8f090dbe8bb3e8de13b00fc41",
+    "cli": "6115adf2ed321aae8092706eb417a14efcb672361493d278b1c81409d85a074a",
+    "install_zh": "518550d938c8431ffae5a097070c0f07c64ffa98cc7b9769434b452de1d896a4",
+    "install_en": "013bc2a25525c1bcd70b611d983068ddadde63987e8a8191693516990e2fc230"
+  },
+  "packages": {
+    "skills/zh/testing-workflows/new-feature-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "b51f492ec5ad5aadaaf5a5648a49a480749b7a61e819ce2ad3856efd1481aeb9"
+    },
+    "skills/en/testing-workflows/new-feature-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "2b9fafeb1dfd5b4ca18cf2ebfac6c1b8344286c73f4fc3eb29046164d1461afd"
+    },
+    "skills/zh/testing-workflows/bug-fix-verification-workflow": {
+      "version": "1.0.0",
+      "sha256": "447d995584c775345944b94755262f85d34cb26f367a2a52f8dfc0c5cd2f3eb1"
+    },
+    "skills/en/testing-workflows/bug-fix-verification-workflow": {
+      "version": "1.0.0",
+      "sha256": "3e28c4b43a31e70c7a9fcb83741db2c9cfcf815a666a58641b798c03a74aa7fc"
+    },
+    "skills/zh/testing-workflows/regression-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "8f28945c28629072749df3e2efcc6d13aac6ad127565d3dad2731f0b4f738d28"
+    },
+    "skills/en/testing-workflows/regression-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "4e0da4f986c258b53604e67c9c4f304388658f54ba7fa01fe82c81141a3f8042"
+    },
+    "skills/zh/testing-workflows/api-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "99bffc014b9869fb35b03c2c4579ea7e1a6e4559e7e969d345f157d0ebf2a896"
+    },
+    "skills/en/testing-workflows/api-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "3fdf79df4a3af84464f241f59c35dcc09a8cea42b7450e1ac4493cb31256ff45"
+    },
+    "skills/zh/testing-workflows/exploratory-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "2ab351266bf8afd980bee1ccbeca7a3292ae7a6d810593af8511c804236cbaac"
+    },
+    "skills/en/testing-workflows/exploratory-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "dd5e843dbbd5c29913bc15f2cad2e8741387f9a02d874e5d96c0b91b94fdce14"
+    },
+    "skills/zh/testing-workflows/performance-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "0f64b162f9400c48f60d66a60f08872157aa8942daa3bca7111acd097a860c1e"
+    },
+    "skills/en/testing-workflows/performance-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "8dde27abe788bed420eddeb9eaba6791118a0c94d17e01515d25b83d5087e450"
+    },
+    "skills/zh/testing-workflows/security-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "ba05005a9b7cbe1fd9b0ca0c639b010fb6d6e0e7ae666506991c907fb3aa8c61"
+    },
+    "skills/en/testing-workflows/security-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "9da46d2e8861e0ff2f367c5a46f0e5064f7ce6740b066337fab88f1a79bbba77"
+    },
+    "skills/zh/testing-workflows/mobile-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "82ce997a1516d4f611cbbb3fd64da761585fec14f31554d2f45e20bbe6402154"
+    },
+    "skills/en/testing-workflows/mobile-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "d7116754eb472c80dc5ee2b0979f66ba52a8266a4d390818f6ca25497991cbe2"
+    },
+    "skills/zh/testing-workflows/e2e-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "4659b0850cfd545fdf54a5ddf83deecd294a086d7a3ebcec35504b960e68eee3"
+    },
+    "skills/en/testing-workflows/e2e-testing-workflow": {
+      "version": "1.0.0",
+      "sha256": "2decc92a75b4e6f24ad3ea3cb17c3398703bb8a2308bd0ea42872bc2b21b41c3"
+    },
+    "skills/zh/testing-workflows/automation-development-workflow": {
+      "version": "1.0.0",
+      "sha256": "4117ff1d6fc0b911bca3aab65183214aa7e484df348eb629fcb74c5cae64d9ba"
+    },
+    "skills/en/testing-workflows/automation-development-workflow": {
+      "version": "1.0.0",
+      "sha256": "6e752c81bf5eea47e6a4928b0035690fd7b7682ce978d888360b2e841e2ad910"
+    },
+    "skills/zh/testing-workflows/discover-testing": {
+      "version": "2.3.5",
+      "sha256": "4d4ba409312d5a2b8510c998f576d2302e1eef4e7b9e65685a2f30fbf03af52e"
+    },
+    "skills/en/testing-workflows/discover-testing": {
+      "version": "2.3.5",
+      "sha256": "1b73368dbf51140005948c85796432b18ba5372eef59750e2c64e7dd6143a88f"
+    }
+  },
+  "limitations": [
+    "No model or natural host routing run",
+    "Bounded synthetic evals do not establish full workflow effectiveness",
+    "Workflow coverage implements stage coordination; no word-for-word preservation claim"
+  ],
+  "publication": "Local validation captured before publication; develop delivery and remote CI are tracked in PR #74."
+}

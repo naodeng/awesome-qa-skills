@@ -11,7 +11,7 @@ from scripts import generate_project_4_skill_card_closeout as project_4_closeout
 from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
-EXPECTED_LOGICAL_SKILL_COUNT = 307
+EXPECTED_LOGICAL_SKILL_COUNT = 317
 EXPECTED_CANDIDATE_COUNT = 289
 V39_CANDIDATE_SLUGS = {
     "ai-generated-dependency-review",
@@ -956,6 +956,10 @@ class GovernanceMatrixTest(unittest.TestCase):
             entries = dict(zip(sections[1::2], sections[2::2]))
             for skill in registry["skills"]:
                 slug = skill["slug"]
+                if slug not in entries:
+                    self.assertEqual(skill["quality_score"]["state"], "NOT_SCORED")
+                    self.assertNotIn("dimensions", skill["quality_score"])
+                    continue
                 with self.subTest(report=report.name, slug=slug):
                     rows = re.findall(r"(?m)^\| [^|]+ \([0-9]+\) \| (\d+) / (\d+) \|", entries[slug])
                     dimensions = skill["quality_score"]["dimensions"]
