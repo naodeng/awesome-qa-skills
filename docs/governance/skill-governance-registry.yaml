@@ -50382,7 +50382,16 @@
           "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md"
         ],
         "difference": "Retry and human costs are explicit; confirm denominator of effective generated tests before claiming equivalence."
-      }
+      },
+      "implementation_state": "IMPLEMENTED_OFFLINE_WITH_LIMITATIONS",
+      "implementation_evidence": [
+        "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+        "skills/zh/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-success.yaml",
+        "skills/zh/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-zero.yaml",
+        "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+        "skills/en/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-success.yaml",
+        "skills/en/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-zero.yaml"
+      ]
     },
     {
       "slug": "multi-agent-consensus-evaluation",

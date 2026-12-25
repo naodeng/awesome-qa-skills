@@ -1,0 +1,103 @@
+{
+  "status": "PASS_WITH_DEFERRED_RUNTIME_VALIDATION",
+  "phase_scope": "Current remediation and documentation closeout; subsequent enhancements are explicitly deferred to the roadmap.",
+  "model_execution": "NOT_RUN",
+  "host_model_execution": "NOT_RUN",
+  "full_gate": {
+    "source": "Scoped staged snapshot, excluding unrelated working changes",
+    "total": 559,
+    "passed": 558,
+    "skipped": 1,
+    "eval_configs_valid": 644,
+    "note": "Native Windows-only test skipped locally. A FAIL summary line is an intentional negative control; overall shell exit was zero."
+  },
+  "focused_tests": {
+    "applied_fix_and_bilingual": 19,
+    "scoped_document_and_governance": 71,
+    "status": "PASS"
+  },
+  "cli": "PASS_FIXED_SKILLS_1.11.0_LOCAL_SOURCE_OUTSIDE_SANDBOX",
+  "bilingual": "PASS_ZERO_FINDINGS",
+  "changed_markdown_links": "PASS_ZERO_FINDINGS",
+  "offline_judge_controls": {
+    "matched_expected": 24,
+    "records": "local-judge-controls.json"
+  },
+  "artifact_scope": "Real local source-candidate exports and exact JSON snapshots, including wrong status/source, empty output and duplicate-key controls. Fake runner integration is separate from model execution.",
+  "cost_scope": "Traceable, oracle-defined, independently accepted deduplicated synthetic tests; retries, judge and human costs included; zero denominator remains INCONCLUSIVE.",
+  "r05": {
+    "mechanism_triage_total": 211,
+    "required_token": 195,
+    "forbidden_token": 3,
+    "script": 8,
+    "post_expect_rule": 5,
+    "detailed_review_first_batch": 6,
+    "remaining_detailed_review": 205,
+    "semantic_failures_promoted_to_pass": 0
+  },
+  "cleanup": {
+    "deleted_after_merge": [
+      "docs/reviews/2026-12-19-process-document-cleanup.md",
+      "docs/reviews/2026-12-19-process-document-cleanup_EN.md"
+    ],
+    "authority": "docs/governance/DOCUMENTATION_POLICY.md and its English pair",
+    "roadmap": "Consolidated current backlog, phase closeout criteria and executable iteration order",
+    "retained": [
+      "Audit ID crosswalks",
+      "Historical business/model snapshots",
+      "Frozen calibration and annotation materials",
+      "All quality evidence and failed attempts"
+    ]
+  },
+  "packages": {
+    "skills/zh/testing-types/testcase-writer-plus": {
+      "version": "1.0.2",
+      "sha256": "184d295234560f387760203a83c55e2dc2d2eab6efa3c954eaf709b6a0ed5488"
+    },
+    "skills/zh/testing-types/evaluation-cost-optimization": {
+      "version": "1.0.9",
+      "sha256": "3ab105efa6ba6c8b6972421c53555f9b874a9fc227be870747b767f9c2af9869"
+    },
+    "skills/en/testing-types/testcase-writer-plus": {
+      "version": "1.0.2",
+      "sha256": "563f392a58db8c4f8e3f78677337867328cbb8cc78662a09c68b67c5b8ce0906"
+    },
+    "skills/en/testing-types/evaluation-cost-optimization": {
+      "version": "1.0.9",
+      "sha256": "5b83c754a1e65d8797f4933b1e5c653057e7d12d0c6569b20db3a1b47aa39539"
+    }
+  },
+  "files": {
+    "r01-enhancement.json": "d8e4a1c8c054a6a20b6c0bb2fdd0c882471b9f3406f029ef394ceb46ba931ba5",
+    "bilingual-review.json": "c3ee050ba191d4a7cc70acf8a8b2919ebde98f75b57cfbbfb40d8ead69865e04",
+    "r05-all211-gates.json": "7e90a699caccce606d2ba8c78e1171c9b899fd755a957f2348a00b8563c7cf90",
+    "r05-first6.json": "5bfbdf900d78afc89e8e1fd42b6258940f62ea50ad0c51dba63db8879add61df",
+    "local-judge-controls.json": "b0cc966ad9377b831cd1d1d62bacc8b5d263bd1a495de5c07c547a9e4c3e044e"
+  },
+  "scripts": {
+    "scripts/check_eval_artifacts.py": "c2733ea5dd3686de4a8e4e51d7fa590963d4b5b5c0bb31b8467f5f3e16c59f95",
+    "scripts/run_skill_eval_with_evidence.py": "67632cb146e059687cc2501131e35b2316294e63a725c880a27c80e93025eca6"
+  },
+  "logs_sha256": {
+    "final_gate": "e68e5c3775883ce2dee2429441325a58da2bdb92be77d310e3d8cf357e162dfc",
+    "cli": "53bb57a02bdf9690318738b9d7cc910ba2ef1acef47e15674a86381524eff738",
+    "applied_focused": "85c7cd8eb919ced0aa385ca561e0074318bce67cda3e64ace42ee74490555436",
+    "scoped_document_regression": "8ca01f97f37f1ce2b027a78818ace8d9e00fc42f39ffd0086b480697fd5d859d",
+    "bilingual": "e2abc0dca2d06568ccc5188b88d8826faf30d875b270b7bf9afe3c35787b0dc9"
+  },
+  "repair_history": [
+    "Approval quota previously blocked application; prepared patch was subsequently applied.",
+    "Corrected the test to hash parsed text, as documented by the existing helper.",
+    "Refreshed generated inventory after new cases.",
+    "Scoped unrelated SkillEvaluator changes out of the index without overwriting their working copies.",
+    "Sandbox CLI discovery exited without retained diagnostics; exact check passed outside sandbox."
+  ],
+  "future_work": "docs/governance/SKILL_GOVERNANCE_ROADMAP.md and its English pair are the single source of current scope and subsequent iterations.",
+  "publication": "Local verification captured before commit; publication and head CI are tracked in PR #74.",
+  "limitations": [
+    "Original R01 acceptance remains unverified",
+    "R05 semantic acceptance remains pending independent review",
+    "Real model/host output-directory binding and broader business artifacts not verified",
+    "No repository-wide quality score or release approval claimed"
+  ]
+}

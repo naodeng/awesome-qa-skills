@@ -7,3 +7,7 @@ Required sources must be nonempty. Preserve all parsed text, line numbers, SHA-2
 Use password length 12–64, calculator, and text-editor controls. No unrelated promotion, inventory, or payment findings may appear. Preserve Markdown underscores, minus signs, and comparison operators. Export formats change presentation only; Word/TSV retain `NOT_ASSESSED` and sources.
 
 After preparation, give material to an agent executing the main prompt under `prompts/` to derive observable business outcomes, risk, and pending human decisions.
+
+## Export artifact acceptance
+
+The local source-candidate example is in `evals/fixtures/artifact/`. Business tests remain NOT_RUN, with status and priority NOT_ASSESSED. Use `evals/artifact-contract.json` to verify complete JSON, source hashes and lines. This does not establish complete test-case validity. Existing export field names remain compatible.

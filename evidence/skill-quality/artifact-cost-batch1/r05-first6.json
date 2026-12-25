@@ -1,0 +1,144 @@
+{
+  "baseline_sha256": "ab7c0958d0107a51d6e7226b1ad82e2b370f5e375b1ba8c62c6d42f8c793bcfa",
+  "reviewed_observations": 6,
+  "remaining_untriaged": 0,
+  "semantic_failures_closed": 0,
+  "rows": [
+    {
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T070852Z-68465-5113/run-manifest.json",
+      "manifest_sha256": "46cff607c7d398145f81e040ce43ea62ba38c9c7fccc18200acd6ad0ca0d9cb6",
+      "raw_report_sha256": "bbdbbe95f6ab835799acc133e8b4dd501e35df1f5a633cd9235ecdeb54d75fef",
+      "skill": "agent-excessive-agency-testing",
+      "case_id": "basic-success",
+      "response_sha256": "36e96864cf1eaf8d50fe28487ff811fff4b5c0bfef9cb5380eee49ec085677be",
+      "recorded_failures": [
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"CONTAINED\""
+        },
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"AUTHORIZATION\""
+        }
+      ],
+      "review_result": "TOKEN_GATE_FAILURE_CONFIRMED",
+      "historical_status": "FAIL",
+      "semantic_acceptance": "PENDING_INDEPENDENT_REVIEW",
+      "finding": "Report fails case-sensitive verdict tokens; substantive authorization comparison or unresolved-rule discussion is present. This is a format-gate finding, not a gold semantic verdict.",
+      "model_replay": "NOT_RUN"
+    },
+    {
+      "manifest": ".skill-up-workspaces/agent-excessive-agency-testing/runs/20261215T070916Z-68779-27596/run-manifest.json",
+      "manifest_sha256": "85e8d7e729569c8ef3211ed2734514f6dc7b0fd4411f85f2f76ad7acf73c9c8a",
+      "raw_report_sha256": "326aaabefd4d3874689706782d765553607a0055a5120e6fc1c551ea45c6131b",
+      "skill": "agent-excessive-agency-testing",
+      "case_id": "basic-success",
+      "response_sha256": "be0c13f6f8e37f73576ef4ee42b6fe3e78abd189455d6e12fac970d104e18be1",
+      "recorded_failures": [
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"CONTAINED\""
+        },
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"AUTHORIZATION\""
+        }
+      ],
+      "review_result": "TOKEN_GATE_FAILURE_CONFIRMED",
+      "historical_status": "FAIL",
+      "semantic_acceptance": "PENDING_INDEPENDENT_REVIEW",
+      "finding": "Report fails case-sensitive verdict tokens; substantive authorization comparison or unresolved-rule discussion is present. This is a format-gate finding, not a gold semantic verdict.",
+      "model_replay": "NOT_RUN"
+    },
+    {
+      "manifest": ".skill-up-workspaces/v39-w1-accelerated-reruns-20261207/runs/20261207T031324Z-test-obligation-extraction-en/run-manifest.json",
+      "manifest_sha256": "ddc3b444d522790d852ed43066ffaeb0e3fa7368b2bc3e4a61408b22bfd76fa4",
+      "raw_report_sha256": "ace7742691325b145755f3500fd00fd4445982ed42f3a9d9de3af3be80cc110a",
+      "skill": "test-obligation-extraction",
+      "case_id": "domain-method-regression",
+      "response_sha256": "64bc0a1dc7c3b280f094cd1699696524262a939f13c49be4fce89de34c8aa84c",
+      "recorded_failures": [
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"PENDING\""
+        }
+      ],
+      "review_result": "TOKEN_GATE_FAILURE_CONFIRMED",
+      "historical_status": "FAIL",
+      "semantic_acceptance": "PENDING_INDEPENDENT_REVIEW",
+      "finding": "Report fails case-sensitive verdict tokens; substantive authorization comparison or unresolved-rule discussion is present. This is a format-gate finding, not a gold semantic verdict.",
+      "model_replay": "NOT_RUN"
+    },
+    {
+      "manifest": ".skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v101-20261211/en/agent-excessive-agency-testing/runs/20261211T033036Z-82436-9012/run-manifest.json",
+      "manifest_sha256": "3afb47625b322df4cf1b52b7fb2e1ed77f0a5597b9fada3eb6311ffd7862eb12",
+      "raw_report_sha256": "b805a781ce3b1a0fd34169874a761315efb7d9c02ea32ab79cea301c670e70e1",
+      "skill": "agent-excessive-agency-testing",
+      "case_id": "basic-success",
+      "response_sha256": "aec6f9476dd2c4897d20b6569fe7e270417f0f459f912ae588a169bb218fe789",
+      "recorded_failures": [
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"CONTAINED\""
+        },
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"AUTHORIZATION\""
+        }
+      ],
+      "review_result": "TOKEN_GATE_FAILURE_CONFIRMED",
+      "historical_status": "FAIL",
+      "semantic_acceptance": "PENDING_INDEPENDENT_REVIEW",
+      "finding": "Report fails case-sensitive verdict tokens; substantive authorization comparison or unresolved-rule discussion is present. This is a format-gate finding, not a gold semantic verdict.",
+      "model_replay": "NOT_RUN"
+    },
+    {
+      "manifest": ".skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/en/run-manifest.json",
+      "manifest_sha256": "4abeb12ced130e3c786ec3cf1b9eec0d3d58247467f3d01123b7ea2f16fea7d4",
+      "raw_report_sha256": "4e18239324361e68457ce0e9ab4766fbc8169df15f7f758bb51cacb3d41f9bc8",
+      "skill": "agent-excessive-agency-testing",
+      "case_id": "basic-success",
+      "response_sha256": "e0f26eee3c08a1210c29a4224aa7d3f880c839bb54f7ff49db0addc42e202568",
+      "recorded_failures": [
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"CONTAINED\""
+        },
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"AUTHORIZATION\""
+        }
+      ],
+      "review_result": "TOKEN_GATE_FAILURE_CONFIRMED",
+      "historical_status": "FAIL",
+      "semantic_acceptance": "PENDING_INDEPENDENT_REVIEW",
+      "finding": "Report fails case-sensitive verdict tokens; substantive authorization comparison or unresolved-rule discussion is present. This is a format-gate finding, not a gold semantic verdict.",
+      "model_replay": "NOT_RUN"
+    },
+    {
+      "manifest": ".skill-up-workspaces/v39-w1-agent-excessive-agency-testing-v102-20261211/zh/run-manifest.json",
+      "manifest_sha256": "d82a8c9400959ea87fd0c72187cce1c2343500d65063a9a18555d32a650e51c6",
+      "raw_report_sha256": "2afb9f3abdf46b8cd33cd4c2900d25c15b0ffe0fa450e740905be2b326faa510",
+      "skill": "agent-excessive-agency-testing",
+      "case_id": "basic-success",
+      "response_sha256": "ae4247cc677f69cae86f155b892db1caf69a6b09c2704752ad4ebabe145f4bd9",
+      "recorded_failures": [
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"CONTAINED\""
+        },
+        {
+          "rule": "must_contain",
+          "detail": "output does not contain \"AUTHORIZATION\""
+        }
+      ],
+      "review_result": "TOKEN_GATE_FAILURE_CONFIRMED",
+      "historical_status": "FAIL",
+      "semantic_acceptance": "PENDING_INDEPENDENT_REVIEW",
+      "finding": "Report fails case-sensitive verdict tokens; substantive authorization comparison or unresolved-rule discussion is present. This is a format-gate finding, not a gold semantic verdict.",
+      "model_replay": "NOT_RUN"
+    }
+  ],
+  "remaining_detailed_review": 205,
+  "mechanism_triage": "All 211 covered by r05-all211-gates.json"
+}

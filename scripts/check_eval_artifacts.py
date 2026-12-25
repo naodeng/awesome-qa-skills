@@ -9,7 +9,17 @@ from pathlib import Path
 import zipfile
 
 
-def check_artifact(workspace, relative):
+def unique_json_object(pairs):
+    """拒绝生成物中的重复字段，避免矛盾状态被静默覆盖。"""
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError('Duplicate JSON field: ' + key)
+        result[key] = value
+    return result
+
+
+def check_artifact(workspace, relative, expected_json=None):
     """核验实际文件及其基本格式，返回可追溯结果。"""
     root = Path(workspace).resolve()
     target = root / relative
@@ -23,7 +33,7 @@ def check_artifact(workspace, relative):
         raise ValueError('Artifact is empty')
     suffix = target.suffix.lower()
     if suffix == '.json':
-        json.loads(data)
+        decoded_json = json.loads(data, object_pairs_hook=unique_json_object)
     elif suffix == '.csv':
         rows = list(csv.reader(io.StringIO(data.decode('utf-8-sig')), strict=True))
         if len(rows) < 2 or not rows[0] or any(len(r) != len(rows[0]) for r in rows):
@@ -38,8 +48,15 @@ def check_artifact(workspace, relative):
                 ET.fromstring(archive.read(name))
     else:
         raise ValueError('Unsupported artifact format')
-    return {'path': relative, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest(),
-            'status': 'PASS', 'scope': 'file existence and basic structure; business semantics unverified'}
+    if expected_json is not None:
+        if suffix != '.json':
+            raise ValueError('Expected JSON contract requires a JSON artifact')
+        # 序列化比较同时保留类型、数组顺序和完整字段，禁止 True 冒充 1。
+        actual = decoded_json
+        if json.dumps(actual, sort_keys=True, ensure_ascii=False) != json.dumps(expected_json, sort_keys=True, ensure_ascii=False):
+            raise ValueError('Artifact content differs from the declared JSON contract')
+    return {'contract': 'exact_json' if expected_json is not None else 'basic_structure', 'path': relative, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest(),
+            'status': 'PASS', 'scope': 'declared JSON content only; overall business acceptance unverified' if expected_json is not None else 'file existence and basic structure; business semantics unverified'}
 
 
 if __name__ == '__main__':

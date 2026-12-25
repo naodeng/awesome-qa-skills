@@ -1,6 +1,8 @@
 <div align="right"><a href="./V39_RC_FOLLOWUP_PLAN.md">🇨🇳 中文</a> | <strong>🇬🇧 English</strong></div>
 
 # v3.9-RC follow-up plan
+> This file retains historical task definitions, selection methods and acceptance protocols. Interpret baseline counts and states at their original dates; current scope, status and iteration order live only in the [governance roadmap](SKILL_GOVERNANCE_ROADMAP_EN.md).
+
 
 **December 15, 2026 · Awaiting scheduling.** PR #54 delivers existing Skills, static scores, organized historical evidence and focused fixes. The tasks below carry the remaining work forward. Set dates and resources when work starts. Merging the PR does not approve a release.
 

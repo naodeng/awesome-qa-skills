@@ -1382,3 +1382,10 @@
 | Skill | zh/en | Change |
 | --- | --- | --- |
 | `llm-multi-turn-evaluation` | `1.0.3` → `1.0.4` | 三对用例改为整对象事实判分，拒绝关键词回显、错误状态及虚构执行。 |
+
+## Artifact and effective-cost contracts
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `testcase-writer-plus` | `1.0.1` → `1.0.2` | 导出内容合同与有效成本分母，双语同步。 |
+| `evaluation-cost-optimization` | `1.0.8` → `1.0.9` | 导出内容合同与有效成本分母，双语同步。 |

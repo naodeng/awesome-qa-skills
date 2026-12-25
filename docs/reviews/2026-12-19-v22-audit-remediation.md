@@ -41,7 +41,7 @@
 | DT-05 | QA-09 | develop push 已取证；安全扫描由 PR 路径覆盖 |
 | DT-06 | 门禁整改记录 | 缺工具明确 PARTIAL；CI 要求完整校验 |
 
-门禁整改指向[清理与验证记录](2026-12-19-process-document-cleanup.md)。以下各节仍是原日期的整改快照；其中“主工作区材料保留不动”等决定由本次明确授权的归并取代。
+门禁整改指向[清理与验证记录](../governance/DOCUMENTATION_POLICY.md#cleanup-ledger)。以下各节仍是原日期的整改快照；其中“主工作区材料保留不动”等决定由本次明确授权的归并取代。
 
 ## 复核结果与优先级
 

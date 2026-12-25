@@ -1382,3 +1382,10 @@ This history tracks each Skill package's independent `metadata.version`; it is n
 | Skill | zh/en | Change |
 | --- | --- | --- |
 | `llm-multi-turn-evaluation` | `1.0.3` → `1.0.4` | Grade complete fact objects for three paired cases; reject keyword echo, wrong state and fabricated execution. |
+
+## Artifact and effective-cost contracts
+
+| Skill | zh/en | Change |
+| --- | --- | --- |
+| `testcase-writer-plus` | `1.0.1` → `1.0.2` | Export content contract and effective-cost denominator, bilingual updates. |
+| `evaluation-cost-optimization` | `1.0.8` → `1.0.9` | Export content contract and effective-cost denominator, bilingual updates. |

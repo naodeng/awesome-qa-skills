@@ -1,0 +1,9 @@
+{
+  "artifacts": [
+    {
+      "case_id": "source-export-artifact",
+      "path": "artifacts/candidates.json",
+      "expected_json": "evals/fixtures/artifact/expected.json"
+    }
+  ]
+}

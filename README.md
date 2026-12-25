@@ -708,6 +708,7 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 | [gripui](https://github.com/DO-SAY-GO/grip-plugin/blob/main/plugins/grip/skills/gripui/SKILL.md) | Agent Skill / 驱动本机 Chrome 或 Firefox 做类手工 Web QA，提供结构化页面快照、编号操作引用，并在登录和验证码处交还给人工 | [DOSAYGO](https://github.com/DO-SAY-GO) | [上游目录](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) · [插件仓库](https://github.com/DO-SAY-GO/grip-plugin) | DOSAYGO 专有许可；商业产品：插件免费，但 Grip 需要付费密钥（[Solo Dev $79/年，Pro Runner $499/年，无免费版](https://gripui.com/go/gh-naodeng-qa-skills?to=pricing)）· Claude Code 插件 v6.5.3 · 需要 `gripui` 二进制（源码与插件元数据核验于 2026-12-13；未做运行时评测） |
 | [bite-verify-fix](https://github.com/connabyss/bite/blob/v1.0.14/skills/bite-verify-fix/SKILL.md) | Agent Skill / 声称"已修复"前先证明：在项目副本中撤回改动并重跑测试，若测试仍通过，说明没有测试守护这个修复 | [connabyss](https://github.com/connabyss) | [上游目录](https://github.com/connabyss/bite/tree/v1.0.14/skills/bite-verify-fix) · [插件清单](https://github.com/connabyss/bite/blob/v1.0.14/plugin/.claude-plugin/plugin.json) | MIT · bite-check v1.0.14（PyPI）· Claude Code 插件 fixed-or-not v0.4.0 · 免费、无需 API key，本地运行。Bite 自身的步骤只读取源码、分支和历史：它在 `git archive` 生成的副本中运行测试。该副本不是沙箱：项目测试以你的用户权限运行，可能写入副本之外的位置，例如 JavaScript 项目中以链接方式接入副本的 `node_modules/`，或测试用到的其他路径（[安全说明](https://github.com/connabyss/bite/blob/v1.0.14/docs/security-design.md#what-you-cant-expect)）。Bite 会在仓库中写入自己的文件：`.git/bite/auto.ini`（无 `.bite.ini` 时自动推测的配置）和 `.git/bite/live.json`（`bite live` 与 hook 状态）；`bite` / `bite --free` 还会把报告写入 `bite_proof/`（并为其生成 `.gitignore`）（[写入说明](https://github.com/connabyss/bite/blob/v1.0.14/docs/security-design.md#what-you-can-expect) · [配置](https://github.com/connabyss/bite/blob/v1.0.14/docs/install.md) · [报告输出](https://github.com/connabyss/bite/blob/v1.0.14/docs/score-and-results.md)）（源码与插件元数据核验于 2026-12-15，标签 v1.0.14；未做运行时评测） |
 
+
 ## 贡献
 
 欢迎提交 Issue / PR：新增 skill、补齐双语、改进 prompt 与 evals、完善安装与文档。
@@ -738,3 +739,5 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 - [自动化开发流程](skills/zh/testing-workflows/automation-development-workflow/)
 
 生成物评测可在 `python3 scripts/run_skill_eval_with_evidence.py` 的现有参数后、透传分隔符 `--` 前添加 `--require-artifact smoke=iteration-1/result.json`，要求输出目录中真实存在有效文件。每个文件重复一次，case ID 必须来自本次报告；清单分别记录文本与生成物检查，不代表业务正确性。
+
+需核验生成物内容时，runner 可指定 `--artifact-contract evals/artifact-contract.json`，合同必须位于 Skill 包内，每项包含 `case_id`、相对输出路径 `path` 和包内预期 JSON 快照路径 `expected_json`。完整内容不符、重复字段或文件缺失均失败。首批可复核示例位于 testcase-writer-plus 的 `evals/fixtures/artifact/`，仅验证源候选准备。

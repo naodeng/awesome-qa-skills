@@ -1,6 +1,8 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./V39_RC_FOLLOWUP_PLAN_EN.md">🇬🇧 English</a></div>
 
 # v3.9-RC 后续一期计划
+> 本文件保留历史任务定义、筛选方法和验收协议。基线数字及旧状态按原日期解释；当前范围、状态和迭代顺序只维护在[治理路线图](SKILL_GOVERNANCE_ROADMAP.md)。
+
 
 **2026-12-15 · 待排期。** 本期 PR #54 交付已有 Skill、静态评分、历史证据整理和定向修复。以下任务承接剩余工作。执行日期和资源需在启动时确定。合并 PR 不代表发布批准。
 

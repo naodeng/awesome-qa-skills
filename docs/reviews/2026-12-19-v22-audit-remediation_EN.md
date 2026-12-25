@@ -41,7 +41,7 @@ The two December 18 reports and seven working papers have been consolidated inst
 | DT-05 | QA-09 | Develop push is evidenced; the PR path covers security scanning |
 | DT-06 | Quality-gate remediation record | Missing tools report PARTIAL; CI requires full validation |
 
-Quality-gate changes refer to the [cleanup and validation record](2026-12-19-process-document-cleanup_EN.md). The sections below remain dated remediation snapshots; this explicitly authorized consolidation supersedes their instruction to leave main-workspace review materials untouched.
+Quality-gate changes refer to the [cleanup and validation record](../governance/DOCUMENTATION_POLICY_EN.md#cleanup-ledger). The sections below remain dated remediation snapshots; this explicitly authorized consolidation supersedes their instruction to leave main-workspace review materials untouched.
 
 ## Findings and priorities
 

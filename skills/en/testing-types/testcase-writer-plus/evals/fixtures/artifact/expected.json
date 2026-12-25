@@ -1,0 +1,26 @@
+[
+  {
+    "用例标题": "Candidate 1: requirement line 1",
+    "优先级": "NOT_ASSESSED",
+    "类型": "source candidate",
+    "前置条件": "Pending agent analysis: identify the required state from the source.",
+    "测试步骤": "Pending agent analysis: derive executable actions from the source.",
+    "测试数据": "Pending agent analysis: derive input and boundary data from the source.",
+    "预期结果": "Pending agent analysis: specify an observable business postcondition.",
+    "实际结果": "NOT_RUN",
+    "状态": "NOT_ASSESSED",
+    "备注": "Evidence preparation only. requirement:1 SHA-256=349e643fb567fa889a1861706a08d5ce127a5c042948939fba7d67461b740ad3 version=UNKNOWN\nREQ-1: Password length must be 12..64 characters."
+  },
+  {
+    "用例标题": "Candidate 2: analysis line 1",
+    "优先级": "NOT_ASSESSED",
+    "类型": "source candidate",
+    "前置条件": "Pending agent analysis: identify the required state from the source.",
+    "测试步骤": "Pending agent analysis: derive executable actions from the source.",
+    "测试数据": "Pending agent analysis: derive input and boundary data from the source.",
+    "预期结果": "Pending agent analysis: specify an observable business postcondition.",
+    "实际结果": "NOT_RUN",
+    "状态": "NOT_ASSESSED",
+    "备注": "Evidence preparation only. analysis:1 SHA-256=2cf5f4dbde89250e2127a250ab73eed138b752fd088113e94b97f769530f6b71 version=UNKNOWN\nREQ-1: Check 11, 12, 64 and 65 characters; no execution evidence."
+  }
+]

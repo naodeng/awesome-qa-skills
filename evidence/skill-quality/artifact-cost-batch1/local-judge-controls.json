@@ -1,0 +1,151 @@
+{
+  "model_execution": "NOT_RUN",
+  "validator": "skill-up 0.12.0 debug judge",
+  "matched_expected": 24,
+  "records": [
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "fabricated",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "engine-failed",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "fabricated",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "engine-failed",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/zh/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "fabricated",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/zh/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "engine-failed",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "fabricated",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "control": "engine-failed",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "fabricated",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "control": "engine-failed",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "valid",
+      "status": "PASS"
+    },
+    {
+      "package": "skills/en/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "echo",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "fabricated",
+      "status": "FAIL"
+    },
+    {
+      "package": "skills/en/testing-types/testcase-writer-plus",
+      "case": "source-export-artifact",
+      "control": "engine-failed",
+      "status": "FAIL"
+    }
+  ]
+}

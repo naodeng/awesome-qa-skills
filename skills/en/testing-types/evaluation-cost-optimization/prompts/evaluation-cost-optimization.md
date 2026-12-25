@@ -86,3 +86,7 @@ Keep facts, evidence-backed inferences, verdicts, and pending decisions visible.
 - Cite a locatable source/evidence for conclusions. Mark work not actually executed or verified as `NOT_RUN`; never describe it as completed.
 - Perform state-changing actions only when the user explicitly authorizes them and the environment/tools are available; otherwise stop at analysis or a plan.
 - For findings or recommendations that need follow-up, give priority, owner (use `UNASSIGNED` if not supplied), next step, closure/verification condition, and required evidence. Preserve this Skill's existing fields, headings, and IDs; add closure details in its existing notes/follow-up area when the schema has no such fields, and say when they do not apply.
+
+## Cost per effective generated test
+
+Report generated, deduplicated, independently accepted and unknown counts separately. The effective denominator includes only traceable, oracle-defined, independently accepted, nonduplicate tests; exclude duplicates, unreviewed and rejected items. Include actual generation, failed/retried attempt, judge and human-review costs within a fixed currency and window, deduplicated by cost record ID. Divide total cost by the effective denominator; zero denominator, missing rates or incomplete ledgers give null/INCONCLUSIVE. Generated count cannot substitute for effectiveness. Without monetary rates report time only. Synthetic review flags are not calibration gold; unit cost does not establish ROI or effectiveness uplift. Follow bounded JSON field contracts without extra decision rows.

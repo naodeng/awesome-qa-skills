@@ -71,7 +71,7 @@ Open a package guide when needed. The standalone prompts have been consolidated 
 ## Reviews and generated material
 
 - [Project reviews](./reviews/): dated audits and research reports.
-- [Process document cleanup (2026-12-19)](./reviews/2026-12-19-process-document-cleanup_EN.md): repository-wide dependency inventory, removals and evidence retention.
+- [Documentation governance and cleanup traceability](./governance/DOCUMENTATION_POLICY_EN.md#cleanup-ledger): repository-wide dependency inventory, removals and evidence retention.
 - [Skill distribution performance review (2026-12-19)](./reviews/2026-12-19-skill-distribution-performance-review_EN.md): transfer samples, sparse fallback reproduction and P1 recommendations.
 - [v3.9-RC candidate reconciliation (2026-11-30)](./reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md): six-dimension evidence reconciliation of 341 review candidates against the current 176 logical Skills; approves no candidate.
 - [v3.9-RC first batch semantic review and implementation (2026-11-30)](./reviews/2026-11-30-v3.9-rc-first-batch_EN.md): six-dimension review and bilingual delivery for QA-003/004, plus review decisions for four more candidates.
