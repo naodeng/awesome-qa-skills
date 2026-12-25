@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from importlib.metadata import PackageNotFoundError, version
 import hashlib
@@ -14,6 +15,8 @@ import tempfile
 
 
 VERSION = "1.5.0"
+DEFAULT_WORKERS = 4
+MAX_WORKERS = 8
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {"testing-types", "testing-workflows", "skill-engineering"}
 SHARED_INPUTS = {
@@ -118,11 +121,15 @@ def main(argv: list[str] | None = None) -> int:
     scope.add_argument("--base", help="Compare committed changes against BASE...HEAD (requires Git history)")
     scope.add_argument("--all", action="store_true", help="Check all canonical bilingual Skill packages (default)")
     parser.add_argument("--min-score", type=int, default=70)
+    parser.add_argument("--workers", type=int, default=DEFAULT_WORKERS,
+                        help=f"Concurrent package checks (1-{MAX_WORKERS}; default: {DEFAULT_WORKERS})")
     parser.add_argument("--advisory", action="store_true", help="Keep score failures non-blocking; evidence/runtime failures still block")
     parser.add_argument("--output-dir", type=Path, help="New report directory, outside skills/ (default: temporary directory)")
     args = parser.parse_args(argv)
     if not 0 <= args.min_score <= 100:
         parser.error("--min-score must be between 0 and 100")
+    if not 1 <= args.workers <= MAX_WORKERS:
+        parser.error(f"--workers must be between 1 and {MAX_WORKERS}")
     output = args.output_dir.resolve() if args.output_dir else Path(tempfile.mkdtemp(prefix="qa-skillevaluator-"))
     if output == ROOT or output.is_relative_to(ROOT / "skills"):
         parser.error("Reports must be outside Skill packages")
@@ -139,7 +146,23 @@ def main(argv: list[str] | None = None) -> int:
         elif version("skillevaluator") != VERSION:
             reason = f"Install requirements-skillevaluator.txt; expected skillevaluator=={VERSION}"
         else:
-            rows = [run_quality(ROOT, skill, output, args.min_score) for skill in selected]
+            print(f"Running {len(selected)} Skill package(s) with up to {args.workers} workers.", flush=True)
+            completed_rows: dict[str, dict] = {}
+            with ThreadPoolExecutor(max_workers=args.workers) as executor:
+                futures = {
+                    executor.submit(run_quality, ROOT, skill, output, args.min_score): skill
+                    for skill in selected
+                }
+                for completed_count, future in enumerate(as_completed(futures), start=1):
+                    skill = futures[future]
+                    try:
+                        row = future.result()
+                    except Exception as exc:  # Worker failures are retained as per-package BLOCKED results.
+                        row = {"skill": skill, "status": "BLOCKED", "score": None, "grade": None,
+                               "report": None, "reason": f"Worker error: {exc}"}
+                    completed_rows[skill] = row
+                    print(f"[{completed_count}/{len(selected)}] {row['status']} {skill}", flush=True)
+            rows = [completed_rows[skill] for skill in selected]
             status = "BLOCKED" if any(r["status"] == "BLOCKED" for r in rows) else (
                 "FAIL" if any(r["status"] == "FAIL" for r in rows) else "PASS")
     except (OSError, ValueError, PackageNotFoundError, subprocess.CalledProcessError) as exc:
@@ -148,6 +171,7 @@ def main(argv: list[str] | None = None) -> int:
         "tool": "NVIDIA/SkillEvaluator", "version": VERSION, "check": "quality-check",
         "scope": {"base": args.base} if args.base else args.skill or "all",
         "timestamp": datetime.now(timezone.utc).isoformat(), "min_score": args.min_score,
+        "workers": args.workers,
         "enforcement": "advisory" if args.advisory else "strict",
         "status": status, "reason": reason, "results": rows,
         "security": "NOT_RUN", "tier2": "NOT_RUN", "tier3": "NOT_RUN",

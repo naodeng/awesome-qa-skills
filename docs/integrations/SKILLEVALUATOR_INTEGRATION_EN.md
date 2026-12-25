@@ -37,6 +37,9 @@ python scripts/run_skillevaluator.py --base origin/develop
 
 # Full catalog; default 70 is a static quality threshold only.
 python scripts/run_skillevaluator.py --all
+
+# Adjust concurrency; default is 4, maximum is 8.
+python scripts/run_skillevaluator.py --all --workers 4
 ```
 
 Reports default to a new temporary directory; use `--output-dir <new-directory>` to choose another. Nonempty directories and output inside `skills/` are rejected to prevent stale evidence or package pollution. Selection scans only canonical `skills/{en,zh}/{category}/{name}/SKILL.md`, excluding frozen history. Fully removed packages are not evaluated; any change inside a surviving package selects it. Changes to the evaluator adapter, dependency file or Workflow select the full catalog.
@@ -46,6 +49,8 @@ Reports default to a new temporary directory; use `--output-dir <new-directory>`
 - `summary.json` / `summary.md`: timestamp, selection, version, threshold, status, package-content SHA-256 and native report locations.
 - `skills/{lang}/{category}/{name}/skillevaluator-quality.{json,md}`: unmodified native dimensions, totals, grades, findings, rule provenance and publication evidence.
 - Per-package `runner.log`: native CLI logs; every selected package is attempted even if another fails.
+
+The runner checks up to 4 packages concurrently by default; `--workers` accepts 1–8. Each package has an isolated report directory and log. Summaries remain sorted by stable package path while the console reports completions as they happen. Higher concurrency uses more CPU and disk bandwidth.
 
 `PASS` / `FAIL` describe only this static check. Timeout, version mismatch, missing reports or contradictory CLI/report verdicts are `BLOCKED`; empty selection is `SKIPPED`. Exit codes are 0 for PASS/SKIPPED, 1 for FAIL and 2 for BLOCKED. `--advisory` makes score failures exit 0 while retaining FAIL in reports; BLOCKED still exits 2. Security, Tier 2 and Tier 3 remain `NOT_RUN`; publication evidence remains `INCOMPLETE`.
 

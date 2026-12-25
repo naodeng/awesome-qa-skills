@@ -43,10 +43,10 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: python3 scripts/run_skillevaluator.py --base "$BASE_SHA" --advisory --output-dir "$RUNNER_TEMP/skillevaluator"
+        run: python3 scripts/run_skillevaluator.py --base "$BASE_SHA" --advisory --workers 4 --output-dir "$RUNNER_TEMP/skillevaluator"
       - name: Check full bilingual catalog
         if: github.event_name != 'pull_request'
-        run: python3 scripts/run_skillevaluator.py --all --advisory --output-dir "$RUNNER_TEMP/skillevaluator"
+        run: python3 scripts/run_skillevaluator.py --all --advisory --workers 4 --output-dir "$RUNNER_TEMP/skillevaluator"
       - name: Publish check summary
         if: always()
         run: |

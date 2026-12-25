@@ -1,6 +1,8 @@
 from pathlib import Path
 import json
 import subprocess
+from threading import Barrier, Lock
+import time
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -67,6 +69,38 @@ class SkillEvaluatorTest(unittest.TestCase):
                 with patch.object(runner.subprocess, "run", side_effect=self.report_process(passed, code, native)):
                     row = runner.run_quality(self.root, EN, Path(output), 70)
                 self.assertEqual(row["status"], expected)
+
+    def test_concurrent_workers_overlap_and_summary_keeps_selection_order(self):
+        output = self.root / "parallel"
+        barrier = Barrier(2)
+        lock = Lock()
+        active = 0
+        peak_active = 0
+
+        def run(root, skill, destination, min_score):
+            nonlocal active, peak_active
+            with lock:
+                active += 1
+                peak_active = max(peak_active, active)
+            barrier.wait(timeout=2)
+            time.sleep(0.01)
+            with lock:
+                active -= 1
+            return {"skill": skill, "status": "PASS", "score": 80, "grade": "B", "report": None}
+
+        with patch.object(runner, "ROOT", self.root), patch.object(runner, "version", return_value=runner.VERSION), \
+                patch.object(runner, "select", return_value=[ZH, EN]), patch.object(runner, "run_quality", side_effect=run):
+            self.assertEqual(runner.main(["--base", "base", "--workers", "2", "--output-dir", str(output)]), 0)
+        summary = json.loads((output / "summary.json").read_text())
+        self.assertEqual(peak_active, 2)
+        self.assertEqual([row["skill"] for row in summary["results"]], [ZH, EN])
+        self.assertEqual(summary["workers"], 2)
+
+    def test_worker_limit_is_validated(self):
+        with self.assertRaises(SystemExit):
+            runner.main(["--workers", "0"])
+        with self.assertRaises(SystemExit):
+            runner.main(["--workers", str(runner.MAX_WORKERS + 1)])
 
     def test_missing_report_and_timeout_block(self):
         for effect in (self.report_process(write=False), subprocess.TimeoutExpired("scan", 120)):

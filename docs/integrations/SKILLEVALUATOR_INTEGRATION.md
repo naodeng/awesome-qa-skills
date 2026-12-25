@@ -37,6 +37,9 @@ python scripts/run_skillevaluator.py --base origin/develop
 
 # 全量默认阈值 70；仅代表静态质量阈值。
 python scripts/run_skillevaluator.py --all
+
+# 可调整并行度；默认 4，最多 8。
+python scripts/run_skillevaluator.py --all --workers 4
 ```
 
 默认输出到新的临时目录，也可用 `--output-dir <新的目录>` 指定。拒绝复用非空目录和写入 `skills/`，防止旧报告被误认为本次结果或污染独立包。选择器只扫描正式 `skills/{en,zh}/{category}/{name}/SKILL.md`，忽略历史冻结副本。完全删除的包不执行；仍有包的任意内部文件变更会选中该包。评测入口、依赖或 Workflow 修改触发全量检查。
@@ -46,6 +49,8 @@ python scripts/run_skillevaluator.py --all
 - `summary.json` / `summary.md`：执行时间、选择范围、版本、阈值、状态、包内容 SHA-256 与报告路径。
 - `skills/{lang}/{category}/{name}/skillevaluator-quality.{json,md}`：原生维度、总分、等级、findings、规则来源和 publication evidence；保持原样。
 - 各包 `runner.log`：原生 CLI 日志；所有包均尝试执行，单包失败不会隐藏其余结果。
+
+默认最多并行检查 4 个包，`--workers` 可设为 1–8。每个包有独立报告目录和日志；摘要按稳定的包路径排序，控制台按完成顺序打印进度。并行度提高会增加 CPU 和磁盘占用。
 
 `PASS` / `FAIL` 仅描述该次静态检查。超时、版本不匹配、报告缺失或 CLI 与报告矛盾为 `BLOCKED`；未选中包为 `SKIPPED`。返回码依次为 0（PASS/SKIPPED）、1（FAIL）、2（BLOCKED）。`--advisory` 仅让分数 FAIL 返回 0，报告仍保留 FAIL；BLOCKED 仍返回 2。安全、Tier 2、Tier 3 保持 `NOT_RUN`，发布证据保持 `INCOMPLETE`。
 
