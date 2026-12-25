@@ -1,0 +1,39 @@
+{
+  "paths": [
+    "skills/zh/testing-types/performance-testing/references/local/testing-types-accessibility-testing-SKILL.md",
+    "skills/zh/testing-types/performance-testing/references/local/testing-types-security-testing-SKILL.md",
+    "skills/zh/testing-types/automation-testing/references/local/testing-types-security-testing-SKILL.md",
+    "skills/zh/testing-types/api-testing/references/local/testing-types-security-testing-SKILL.md",
+    "skills/zh/testing-types/mobile-testing/references/local/testing-types-accessibility-testing-SKILL.md",
+    "skills/zh/testing-types/mobile-testing/references/local/testing-types-security-testing-SKILL.md"
+  ],
+  "versions": [
+    [
+      "api-testing",
+      "1.0.2",
+      "1.0.3"
+    ],
+    [
+      "automation-testing",
+      "1.0.2",
+      "1.0.3"
+    ],
+    [
+      "llm-multi-turn-evaluation",
+      "1.0.2",
+      "1.0.3"
+    ],
+    [
+      "mobile-testing",
+      "1.0.2",
+      "1.0.3"
+    ],
+    [
+      "performance-testing",
+      "1.0.3",
+      "1.0.4"
+    ]
+  ],
+  "timeout_decision": "Use existing ZH 600 seconds for both languages. No measured latency evidence supports the EN-only 900 seconds; runtime adequacy NOT_VERIFIED.",
+  "model_execution": "NOT_RUN"
+}

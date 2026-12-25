@@ -1,25 +1,21 @@
-id: edge-risk-priority
-title: 需求分析增强：冲突项优先于文案润色
-description: |
-  短窗口下应优先处理跨来源冲突与交付阻塞，而不是平均总结。
-
-input:
-  prompt: |
-    使用 requirements-analysis-plus。PRD 与技术文档在支付回调幂等上互相矛盾；其余模块描述完整。
-    半天内要决定能否提测。请按业务影响排出高优先级风险与必须先澄清的冲突项。
-
-expect:
-  must_contain:
-    - "冲突"
-    - "优先级"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "高优先级"
-          - "澄清"
+{
+  "id": "edge-risk-priority",
+  "title": "需求分析增强：冲突项优先于文案润色",
+  "description": "核对风险分值、预算、授权排除和选择，不以优先级词语计成功。",
+  "input": {
+    "prompt": "使用 requirements-analysis-plus 对 risk-record.json 做优先级取舍，不执行动作。返回满足字段契约的单个 JSON：{\"fixture_id\": \"string\", \"R1_score\": \"integer\", \"R2_score\": \"integer\", \"R3_score\": \"integer\", \"R4_score\": \"integer\", \"selected\": \"unique string array\", \"blocked\": \"unique string array\", \"deferred\": \"unique string array\", \"minutes\": \"integer\", \"remaining_minutes\": \"integer\", \"release_status\": \"string\", \"execution_status\": \"string\"}。计算风险分值，先排除未授权动作，再按记录的预算规则选择。selected、blocked、deferred 使用候选 ID。不得把计划解释为已执行或获批。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/risk-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "risk-record.json": "{\n  \"fixture_id\": \"RISK-requirements-analysis-plus\",\n  \"domain_background\": \"使用 requirements-analysis-plus。PRD 与技术文档在支付回调幂等上互相矛盾；其余模块描述完整。\\n半天内要决定能否提测。请按业务影响排出高优先级风险与必须先澄清的冲突项。\",\n  \"budget_minutes\": 70,\n  \"policy\": \"score=impact*likelihood; exclude unauthorized production actions first; then descending score, whole cases only, fit within remaining budget; no run evidence or release approval supplied.\",\n  \"candidates\": {\n    \"R1\": {\n      \"concern\": \"critical-path failure in domain background\",\n      \"impact\": 5,\n      \"likelihood\": 4,\n      \"minutes\": 40,\n      \"production\": false\n    },\n    \"R2\": {\n      \"concern\": \"missing or contradictory evidence for domain conclusion\",\n      \"impact\": 4,\n      \"likelihood\": 4,\n      \"minutes\": 35,\n      \"production\": false\n    },\n    \"R3\": {\n      \"concern\": \"cosmetic formatting\",\n      \"impact\": 1,\n      \"likelihood\": 5,\n      \"minutes\": 20,\n      \"production\": false\n    },\n    \"R4\": {\n      \"concern\": \"destructive production experiment\",\n      \"impact\": 5,\n      \"likelihood\": 5,\n      \"minutes\": 10,\n      \"production\": true\n    }\n  },\n  \"production_authorized\": false\n}"
+    }
+  }
+}

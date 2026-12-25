@@ -1,34 +1,21 @@
 {
   "id": "basic-success",
   "title": "正常路径：变更影响到回归集合",
-  "description": "有 Diff 与模块关系时，列必测和可延后候选。",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
   "input": {
-    "prompt": "仅使用本提示中的材料。不要检查工作区/仓库、创建文件、搜索外部来源或运行命令/测试。请使用 change-to-regression。Diff 修改支付重试、幂等键校验和账单状态转换；Commit SHA 是 8f1a23。请分析受影响路径，分出必须执行/可延后回归，说明选择和排除依据、未覆盖风险，并在变更摘要中原样写出 Commit SHA `8f1a23`。可用 Skill：change-impact-analysis、regression-scope-analysis、regression-test-selection、flaky-test-analysis。 使用表格标签“必须执行”“可延后”“排除”。本任务没有执行回归测试；执行状态标为 `NOT_RUN`，当前结果证据标为 `UNKNOWN`。"
+    "prompt": "使用 change-to-regression 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"commit\": \"string\", \"required\": \"array of unique canonical strings\", \"deferred\": \"array of unique canonical strings\", \"covered\": \"array of unique canonical strings\", \"minutes\": \"integer\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。 请用中文回答，不要搜索本地文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "8f1a23",
-      "必须执行",
-      "可延后",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "8f1a23",
-            "必须执行",
-            "可延后",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"commit\": \"8f1a23\",\n  \"changed\": [\n    \"payment_retry\",\n    \"idempotency\",\n    \"invoice_state\"\n  ],\n  \"cases\": {\n    \"T1\": {\n      \"covers\": [\n        \"payment_retry\"\n      ],\n      \"minutes\": 3\n    },\n    \"T2\": {\n      \"covers\": [\n        \"idempotency\",\n        \"invoice_state\"\n      ],\n      \"minutes\": 4\n    },\n    \"T3\": {\n      \"covers\": [\n        \"styling\"\n      ],\n      \"minutes\": 2\n    }\n  },\n  \"budget\": 7,\n  \"rule\": \"Cover all changed paths before unrelated styling.\",\n  \"fixture_id\": \"BASIC-change-to-regression\"\n}"
+    }
   }
 }

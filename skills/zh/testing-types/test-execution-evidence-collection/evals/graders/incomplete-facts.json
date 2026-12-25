@@ -1,0 +1,20 @@
+{
+  "known_fields": [
+    "screenshot"
+  ],
+  "missing_fields": [
+    "command",
+    "exit_code",
+    "commit",
+    "log",
+    "report",
+    "environment"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "command",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-test-execution-evidence-collection"
+}

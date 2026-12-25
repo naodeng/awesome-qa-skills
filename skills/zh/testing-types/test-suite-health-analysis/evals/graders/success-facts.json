@@ -1,0 +1,12 @@
+{
+  "duration_growth_percent": 50,
+  "rerun_growth_percent": 200,
+  "quarantine_gaps": [
+    "Q2"
+  ],
+  "unknown": [
+    "real_defect_protection"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-test-suite-health-analysis"
+}

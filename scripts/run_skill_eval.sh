@@ -5,9 +5,11 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$REPO_ROOT"
 
+python3 "$REPO_ROOT/scripts/check_python_version.py"
+
 if ! command -v skill-up >/dev/null 2>&1; then
   echo "skill-up not found. Install:"
-  echo "  curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/main/install.sh | bash"
+  echo "  curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash"
   exit 1
 fi
 

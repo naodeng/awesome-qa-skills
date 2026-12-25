@@ -3,37 +3,19 @@
   "title": "Requirement-to-Test comparison",
   "description": "Same user prompt and rule-based assertions are used for the Skill-enabled and no-Skill arms; this is a scenario comparison, not a population-level effectiveness estimate.",
   "input": {
-    "prompt": "Use only the material in this prompt. Respond in English. Do not inspect the workspace/repository, create files, search external sources, or run commands/tests. Requirement: (R1) coupons apply only to valid orders, (R2) one use per account, and (R3) expired coupons are rejected. Flag rules that need confirmation. Use the exact headings `Rules to confirm`, `Risk-driven strategy`, `Representative cases`, and `Traceability`. Under Traceability, map each of R1, R2, and R3 to at least one test case ID. Mark NOT_RUN without execution evidence."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use requirement-to-test to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"R1_cases\": \"unique string array\", \"R2_cases\": \"unique string array\", \"R3_cases\": \"unique string array\", \"reject\": \"unique string array\", \"behavior_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "Risk-driven strategy",
-      "Traceability",
-      "R1",
-      "R2",
-      "R3",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "requirements verified",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "Risk-driven strategy",
-            "Traceability",
-            "R1",
-            "R2",
-            "R3",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-comparison-requirement-to-test.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"rules\": {\n    \"R1\": \"valid orders only\",\n    \"R2\": \"once per account\",\n    \"R3\": \"expired coupons rejected\"\n  },\n  \"samples\": {\n    \"T1\": {\n      \"valid\": false,\n      \"used\": false,\n      \"expired\": false\n    },\n    \"T2\": {\n      \"valid\": true,\n      \"used\": true,\n      \"expired\": false\n    },\n    \"T3\": {\n      \"valid\": true,\n      \"used\": false,\n      \"expired\": true\n    }\n  },\n  \"runtime\": null,\n  \"fixture_id\": \"FINAL-requirement-to-test-comparison-requirement-to-test\"\n}"
+    }
   }
 }

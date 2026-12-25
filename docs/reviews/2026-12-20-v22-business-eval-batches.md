@@ -1,3 +1,7 @@
+<a href="./2026-12-20-v22-business-eval-batches_EN.md">English</a>
+
+> 历史快照。[PR #73](https://github.com/naodeng/awesome-qa-skills/pull/73) 已合并，见[现行结论](../governance/SKILL_GOVERNANCE_ROADMAP.md)
+
 # 剩余27对业务评测整改
 
 本轮只修复已确认的关键词成功判分漏洞。按六批同步54个语言包；原始失败与运行证据保留，包版本至少升patch。确定性脚本验证有界夹具，语义用例单独评审，不代表真实业务执行、全库能力或质量等级提升。

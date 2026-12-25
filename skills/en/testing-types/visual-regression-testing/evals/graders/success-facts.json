@@ -1,0 +1,14 @@
+{
+  "regressions": [
+    "V1"
+  ],
+  "invalid": [
+    "V2",
+    "V3"
+  ],
+  "within_threshold": [
+    "V4"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-visual-regression-testing"
+}

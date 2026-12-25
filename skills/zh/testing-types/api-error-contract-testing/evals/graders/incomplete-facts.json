@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "endpoint"
+  ],
+  "missing_fields": [
+    "error_schema",
+    "status_codes",
+    "retry_policy"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "error_schema",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-api-error-contract-testing"
+}

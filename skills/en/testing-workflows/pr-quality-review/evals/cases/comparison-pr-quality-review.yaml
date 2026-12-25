@@ -3,40 +3,19 @@
   "title": "PR Quality Review comparison",
   "description": "Same user prompt and rule-based assertions are used for the Skill-enabled and no-Skill arms; this is a scenario comparison, not a population-level effectiveness estimate.",
   "input": {
-    "prompt": "Review this refund change. Diff excerpt:\n```diff\n def refund_order(order, key):\n-    if find_refund(key): return existing_refund(key)\n-    provider.refund(order.payment_id)\n-    save_refund(key, \"completed\")\n+    provider.refund(order.payment_id)\n+    save_refund(key, \"completed\")\n```\nThe added test only asserts `response.status_code == 200`; it does not verify refund state or concurrent retries with the same idempotency key. Prior impact record E-17 identifies duplicate-refund risk. Report code risk, test impact and effectiveness, P0/P1/P2 findings, blockers, and sources. Do not run tests. Explicitly report execution status as `NOT_RUN` and CI status as `UNKNOWN`; do not claim tests passed."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use pr-quality-review to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"P0\": \"unique string array\", \"test_gaps\": \"unique string array\", \"source\": \"string\", \"required_case\": \"string\", \"merge_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "E-17",
-      "P0",
-      "P1",
-      "P2",
-      "test",
-      "refund",
-      "NOT_RUN",
-      "UNKNOWN"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "E-17",
-            "P0",
-            "P1",
-            "P2",
-            "test",
-            "refund",
-            "NOT_RUN",
-            "UNKNOWN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-comparison-pr-quality-review.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"evidence_id\": \"E-17\",\n  \"diff\": \"Removed idempotency guard before provider.refund; save refund after provider call.\",\n  \"test\": \"Only status_code == 200\",\n  \"observed_writes_per_retry\": 2,\n  \"expected_max\": 1,\n  \"fixture_id\": \"FINAL-pr-quality-review-comparison-pr-quality-review\",\n  \"rule\": \"Duplicate refund is P0; test gaps include refund_count, refund_state and concurrent_retry; require same_key_retry; unresolved P0 blocks merge.\"\n}"
+    }
   }
 }

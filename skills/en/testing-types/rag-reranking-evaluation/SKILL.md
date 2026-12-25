@@ -3,7 +3,7 @@ name: rag-reranking-evaluation
 description: Use this skill when a RAG reranking stage must be judged for top-k quality, order effects, latency, cross-encoder fit, and metric correctness against a fixed candidate set and baseline; triggers include RAG reranking evaluation, reranker quality review, RAG 重排评估, and 重排器评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

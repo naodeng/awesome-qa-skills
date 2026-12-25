@@ -3,7 +3,7 @@ name: cdc-consistency-testing
 description: Use this skill when a CDC pipeline must be checked against its source of truth for capture completeness, per-key ordering, duplicate replay, schema evolution, tombstones, lag bounds, and idempotent apply; triggers include CDC consistency testing, change data capture testing, CDC 一致性测试, and change stream consistency review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

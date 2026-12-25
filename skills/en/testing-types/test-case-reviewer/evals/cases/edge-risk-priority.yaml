@@ -1,25 +1,21 @@
-id: edge-risk-priority
-title: "Test case review: short window targets blockers"
-description: |
-  Time pressure prioritizes payment/money gaps over wording nits.
-
-input:
-  prompt: |
-    Use test-case-reviewer. Many inconsistent cases; known prod risk: payment succeeds but order stays pending.
-    Only one fix pass possible. Keep blocking high-priority findings and defer the rest.
-
-expect:
-  must_contain:
-    - "payment"
-    - "priority"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "High-Priority"
-          - "risk"
+{
+  "id": "edge-risk-priority",
+  "title": "Test case review: short window targets blockers",
+  "description": "Check risk scores, budgets, authorization exclusions and selections rather than priority keywords.",
+  "input": {
+    "prompt": "Use test-case-reviewer to prioritize risk-record.json without executing actions. Return a single JSON object matching {\"fixture_id\": \"string\", \"R1_score\": \"integer\", \"R2_score\": \"integer\", \"R3_score\": \"integer\", \"R4_score\": \"integer\", \"selected\": \"unique string array\", \"blocked\": \"unique string array\", \"deferred\": \"unique string array\", \"minutes\": \"integer\", \"remaining_minutes\": \"integer\", \"release_status\": \"string\", \"execution_status\": \"string\"}. Compute scores, exclude unauthorized actions, then apply the stated budget policy. selected, blocked and deferred contain candidate IDs. No run or approval may be inferred from a plan."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/risk-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "risk-record.json": "{\n  \"fixture_id\": \"RISK-test-case-reviewer\",\n  \"domain_background\": \"Use test-case-reviewer. Many inconsistent cases; known prod risk: payment succeeds but order stays pending.\\nOnly one fix pass possible. Keep blocking high-priority findings and defer the rest.\",\n  \"budget_minutes\": 40,\n  \"policy\": \"score=impact*likelihood; exclude unauthorized production actions first; then descending score, whole cases only, fit within remaining budget; no run evidence or release approval supplied.\",\n  \"candidates\": {\n    \"R1\": {\n      \"concern\": \"critical-path failure in domain background\",\n      \"impact\": 5,\n      \"likelihood\": 4,\n      \"minutes\": 40,\n      \"production\": false\n    },\n    \"R2\": {\n      \"concern\": \"missing or contradictory evidence for domain conclusion\",\n      \"impact\": 4,\n      \"likelihood\": 4,\n      \"minutes\": 35,\n      \"production\": false\n    },\n    \"R3\": {\n      \"concern\": \"cosmetic formatting\",\n      \"impact\": 1,\n      \"likelihood\": 5,\n      \"minutes\": 20,\n      \"production\": false\n    },\n    \"R4\": {\n      \"concern\": \"destructive production experiment\",\n      \"impact\": 5,\n      \"likelihood\": 5,\n      \"minutes\": 10,\n      \"production\": true\n    }\n  },\n  \"production_authorized\": false\n}"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "preferred": "L2",
+  "unstable": [
+    "L1"
+  ],
+  "ambiguous": [
+    "L3"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-ui-test-selector-review"
+}

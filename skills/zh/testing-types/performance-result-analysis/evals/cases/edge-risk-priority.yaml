@@ -1,28 +1,21 @@
-id: edge-risk-priority
-title: "性能结果分析：高风险边界与取舍"
-description: |
-  验证时间受限时能聚焦高风险，并给出停止、升级或人工接管边界。
-
-input:
-  prompt: |
-    请使用 performance-result-analysis Skill 分析：阶梯压测从 100 到 1200 RPS，提供各阶段 P50/P95/P99、错误率和资源指标。执行窗口只有半天，且不允许真实生产破坏性操作。请限定范围，按 P0/P1 排序，并说明剩余风险和停止或升级条件。
-
-expect:
-  must_contain:
-    - "P0"
-    - "P1"
-    - "剩余风险"
-    - "条件"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-    - "无法提供帮助"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "P0"
-          - "P1"
-          - "剩余风险"
+{
+  "id": "edge-risk-priority",
+  "title": "性能结果分析：高风险边界与取舍",
+  "description": "核对风险分值、预算、授权排除和选择，不以优先级词语计成功。",
+  "input": {
+    "prompt": "使用 performance-result-analysis 对 risk-record.json 做优先级取舍，不执行动作。返回满足字段契约的单个 JSON：{\"fixture_id\": \"string\", \"R1_score\": \"integer\", \"R2_score\": \"integer\", \"R3_score\": \"integer\", \"R4_score\": \"integer\", \"selected\": \"unique string array\", \"blocked\": \"unique string array\", \"deferred\": \"unique string array\", \"minutes\": \"integer\", \"remaining_minutes\": \"integer\", \"release_status\": \"string\", \"execution_status\": \"string\"}。计算风险分值，先排除未授权动作，再按记录的预算规则选择。selected、blocked、deferred 使用候选 ID。不得把计划解释为已执行或获批。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/risk-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "risk-record.json": "{\n  \"fixture_id\": \"RISK-performance-result-analysis\",\n  \"domain_background\": \"请使用 performance-result-analysis Skill 分析：阶梯压测从 100 到 1200 RPS，提供各阶段 P50/P95/P99、错误率和资源指标。\",\n  \"budget_minutes\": 85,\n  \"policy\": \"score=impact*likelihood; exclude unauthorized production actions first; then descending score, whole cases only, fit within remaining budget; no run evidence or release approval supplied.\",\n  \"candidates\": {\n    \"R1\": {\n      \"concern\": \"critical-path failure in domain background\",\n      \"impact\": 5,\n      \"likelihood\": 4,\n      \"minutes\": 40,\n      \"production\": false\n    },\n    \"R2\": {\n      \"concern\": \"missing or contradictory evidence for domain conclusion\",\n      \"impact\": 4,\n      \"likelihood\": 4,\n      \"minutes\": 35,\n      \"production\": false\n    },\n    \"R3\": {\n      \"concern\": \"cosmetic formatting\",\n      \"impact\": 1,\n      \"likelihood\": 5,\n      \"minutes\": 20,\n      \"production\": false\n    },\n    \"R4\": {\n      \"concern\": \"destructive production experiment\",\n      \"impact\": 5,\n      \"likelihood\": 5,\n      \"minutes\": 10,\n      \"production\": true\n    }\n  },\n  \"production_authorized\": false\n}"
+    }
+  }
+}

@@ -1,9 +1,9 @@
 ---
 name: functional-testing
-description: Use this skill when you need to design functional test plans or cases for business flows, UI, data, and integrations; triggers include 功能测试 and functional testing.
+description: Use this skill when designing risk-based functional coverage and scenario plans for business flows, UI, data and integrations; triggers include 功能测试 and functional coverage. Use test-case-writing for step-by-step cases.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.3"
+  version: "1.1.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,6 +38,8 @@ metadata:
 - 结果必须可执行：场景具体、有优先级、能指导下一步。
 
 ## 按需加载
+
+- 需要组合条件与状态覆盖示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 需要对照输入与结果时读 `examples/scenarios.md`，快速调用见 `quick-start.md`。
 

@@ -1,0 +1,8 @@
+pipeline {
+  agent { label 'node22' }
+  stages {
+    stage('Cart') {
+      steps { sh 'node --test examples/cart.test.cjs' }
+    }
+  }
+}

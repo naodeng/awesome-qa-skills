@@ -1,0 +1,19 @@
+{
+  "R1_rpn": 60,
+  "R2_rpn": 8,
+  "first": "R1",
+  "missing": [
+    "real_host_evidence"
+  ],
+  "quality_status": "UNASSESSED",
+  "sources": [
+    "F3",
+    "F4"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-quality-risk-analysis-phase-1-project-context",
+  "preview_limit": 20,
+  "capacity_error": "QUALITY_RUN_CAPACITY_EXCEEDED",
+  "semantic_equivalence": "UNASSESSED",
+  "business_acceptance": "UNASSESSED"
+}

@@ -4,7 +4,7 @@
 
 本目录是中文主语言 Skill 根目录，与 `skills/en` 使用相同 Skill 名和物理结构。
 
-每种语言共 **307** 个 Skill：15 workflows + 286 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
+每种语言共 **317** 个 Skill：25 workflows + 286 testing types + 6 Skill Engineering。完整项目说明见 [中文 README](../../README.md) 和 [English README](../../README_EN.md)；长期治理见 [治理路线图](../../docs/governance/SKILL_GOVERNANCE_ROADMAP.md) 与 [治理矩阵](../../docs/SKILL_MATRIX.md)。
 
 ## 跨阶段工作流
 
@@ -438,3 +438,16 @@
 | Skill 供应链安全审查 | [`skill-security-review`](skill-engineering/skill-security-review/) |
 
 物理目录不随逻辑分类变化。完整双语索引见 [skills-index.md](../../docs/catalog/skills-index.md)。
+
+## 专项流程
+
+- [新功能开发测试流程](testing-workflows/new-feature-testing-workflow/)
+- [缺陷修复验证流程](testing-workflows/bug-fix-verification-workflow/)
+- [回归测试流程](testing-workflows/regression-testing-workflow/)
+- [API 测试流程](testing-workflows/api-testing-workflow/)
+- [探索性测试流程](testing-workflows/exploratory-testing-workflow/)
+- [性能测试流程](testing-workflows/performance-testing-workflow/)
+- [安全测试流程](testing-workflows/security-testing-workflow/)
+- [移动端测试流程](testing-workflows/mobile-testing-workflow/)
+- [端到端测试流程](testing-workflows/e2e-testing-workflow/)
+- [自动化开发流程](testing-workflows/automation-development-workflow/)

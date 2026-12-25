@@ -1,0 +1,86 @@
+{
+  "status": "PASS_WITH_OPEN_ACCEPTANCE",
+  "model_execution": "NOT_RUN",
+  "full_gate": {
+    "total": 554,
+    "passed": 553,
+    "skipped": 1,
+    "eval_configs_valid": 644,
+    "note": "Native Windows-only test skipped locally. FAIL summary line is an intentional negative control, followed by successful gate completion."
+  },
+  "focused_tests": {
+    "primary": 49,
+    "marker_repair": 7,
+    "status": "PASS"
+  },
+  "multiturn_controls": {
+    "real_local_script_judge_controls": 30,
+    "field_mutations": 32,
+    "scope": "Three paired bounded cases only; arbitrary narrative and model behavior unverified."
+  },
+  "artifact_integration": {
+    "status": "PASS_FAKE_RUNNER",
+    "controls": [
+      "valid report file",
+      "missing file",
+      "path traversal"
+    ],
+    "semantics": "Text and artifact checks recorded separately; no business acceptance claimed."
+  },
+  "r01": {
+    "MATCH": 1,
+    "ENHANCE": 1,
+    "DEFER": 26,
+    "review_state": "REVIEWED_WITH_LIMITATION",
+    "scope": "Recovered incremental design only; 28 original acceptances unverified and enhancement unimplemented."
+  },
+  "r05": {
+    "GRADING_REJECTION_SEMANTICS_UNRESOLVED": 211,
+    "RUNNER_INITIALIZATION_FAILURE": 69,
+    "OTHER_ERROR_ROOT_UNRESOLVED": 335,
+    "SERVICE_HTTP_403_REPORTED": 850,
+    "TIMEOUT_REPORTED": 19,
+    "MISSING_OR_CHANGED_EVIDENCE": 16,
+    "JUDGE_INVALID_JSON": 9
+  },
+  "cli": "PASS_FIXED_SKILLS_1.11.0_LOCAL_SOURCE",
+  "bilingual": "PASS_ZERO_FINDINGS",
+  "packages": {
+    "skills/zh/testing-types/llm-multi-turn-evaluation": {
+      "version": "1.0.4",
+      "sha256": "ee4701dc699380c33367d4b0fb57ccd6ef7600e1e0cf82279a26a53e6ea857d1"
+    },
+    "skills/en/testing-types/llm-multi-turn-evaluation": {
+      "version": "1.0.4",
+      "sha256": "5e9d68dbdd583f4d8cd64f298b0f6f60b596b872091dc0de9f90339d1004cc95"
+    }
+  },
+  "scripts": {
+    "scripts/run_skill_eval_with_evidence.py": "bfdd9d5d173802b67ac4e8b7776a9b2205b10b247af9f4019549a9b5ddd0849b"
+  },
+  "files": {
+    "r05-root-review.json": "ab7c0958d0107a51d6e7226b1ad82e2b370f5e375b1ba8c62c6d42f8c793bcfa",
+    "r01-decisions.json": "52b36f36d0e684e670ff26a964bf9759f5cb5bcf6093a66e42b3297a52af6ae3"
+  },
+  "logs_sha256": {
+    "red": "bdf232a9381f2b2ca6afdeb03db9e38b6a2e7b306abc08a28899e2d4d68fadbe",
+    "initial_gate": "b1c668c07745c1ec12476350c44018fc80668365b91d78ab9982b1e654e73b90",
+    "intermediate_gate": "584844d13ffd76ea2c6cc07a3843a246ac56fa9575a010ea024f43412bbcad5f",
+    "final_gate": "250910b66f1abcd21759cec4de649b94bff89290c10e08fc6ae3e4deec80975d",
+    "focused": "5f78fd40c2170d25c1a4e0152aaef9c6fcc49ea84646f1545d085ebf3cf86b13",
+    "marker_repair": "67f2df5912ac86b40d246cef0e5bc4fe1db158c03ca73309dbc51df08bec8a95",
+    "cli": "2fb3d80639fbf33ee8c7f0e69cdd474546c20088ab756f350bd4dd6a24a2d8ee"
+  },
+  "repair_history": [
+    "RED reproduced keyword-only acceptance and missing artifact option.",
+    "Candidate count/source metadata and old keyword-contract tests repaired.",
+    "Initial full gate had 1 failure and 6 errors; intermediate had 6 errors; final full gate passed."
+  ],
+  "remaining": [
+    "Original R01 acceptance and scoped enhancement implementation",
+    "R05 semantic rejections, unknown roots and missing evidence; no model replay",
+    "EV03 per-case artifact declarations and business validation for real outputs",
+    "EV02 independent labels and calibration remain unexecuted"
+  ],
+  "publication": "Local validation captured before publication; develop delivery and remote CI are tracked in PR #74."
+}

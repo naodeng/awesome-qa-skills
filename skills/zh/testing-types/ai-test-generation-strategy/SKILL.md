@@ -3,7 +3,7 @@ name: ai-test-generation-strategy
 description: Use this skill when AI-assisted test generation must be planned before any case is produced, covering risk-based generation scope, oracle strategy, diversity, human review points, cost, and stopping conditions; triggers include AI 测试生成策略, 生成范围规划, AI test generation strategy, and test generation scope planning.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

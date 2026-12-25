@@ -3,7 +3,7 @@ name: evaluation-dataset-contamination-detection
 description: Use this skill when an evaluation dataset must be checked for train/test leakage, benchmark overlap, exact or semantic duplicates, provenance gaps, and impact before its scores are trusted; triggers include evaluation dataset contamination detection, benchmark overlap review, train-test leakage detection, 评估数据集污染检测, and 训练集泄漏检测.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

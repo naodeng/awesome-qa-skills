@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "supported_versions",
+    "device_matrix",
+    "run_logs"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "supported_versions",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-cross-browser-testing"
+}

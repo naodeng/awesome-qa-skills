@@ -1,27 +1,21 @@
-id: basic-success
-title: "基于模型的测试设计: basic-success"
-description: |
-  此用例检查基于模型的测试的证据边界与合同要求。
-input:
-  prompt: |
-    使用 model-based-testing 分析：模型描述订单从创建到取消的流程，但异常路径和模型版本没有说明。先做六类输入审计，再输出 MBT-##，保留来源、证据状态、优先级、关闭条件和验证方法，不要声称执行。
-expect:
-  must_contain:
-    - "MBT-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "模型"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "MBT-"
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "模型"
+{
+  "id": "basic-success",
+  "title": "基于模型的测试设计: basic-success",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 model-based-testing 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"accepted_steps\": \"array of unique canonical strings\", \"rejected_steps\": \"array of unique canonical strings\", \"final_state\": \"string\", \"uncovered_transitions\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"transitions\": {\n    \"T1\": [\n      \"NEW\",\n      \"authorize\",\n      \"READY\"\n    ],\n    \"T2\": [\n      \"READY\",\n      \"capture\",\n      \"PAID\"\n    ],\n    \"T3\": [\n      \"PAID\",\n      \"refund\",\n      \"REFUNDED\"\n    ]\n  },\n  \"events\": [\n    \"authorize\",\n    \"capture\",\n    \"capture\"\n  ],\n  \"initial\": \"NEW\",\n  \"rule\": \"Unlisted state/event rejected, preserving state.\",\n  \"fixture_id\": \"BASIC-model-based-testing\"\n}"
+    }
+  }
+}

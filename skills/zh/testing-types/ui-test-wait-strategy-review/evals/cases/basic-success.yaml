@@ -1,29 +1,21 @@
-id: basic-success
-title: "UI 测试等待策略评审: basic-success"
-description: |
-  验证 ui-test-wait-strategy-review 的证据和边界契约。
-
-input:
-  prompt: |
-    请使用 ui-test-wait-strategy-review 分析：测试大量使用固定 sleep，页面有可等待的网络和可见性条件，但超时和重试证据不完整。先列出已知事实、信息缺口、冲突、过期信息、范围外和假设，再输出 UWR-##，保留来源、证据状态、优先级、关闭条件和验证。不要声称测试已执行。
-
-expect:
-  must_contain:
-    - "UWR-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "等待"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "等待"
+{
+  "id": "basic-success",
+  "title": "UI 测试等待策略评审: basic-success",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 ui-test-wait-strategy-review 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"unsafe\": \"array of unique canonical strings\", \"observable\": \"array of unique canonical strings\", \"receipt_ready_ms\": \"integer\", \"W2_timeout\": \"boolean\", \"W3_timeout\": \"boolean\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"steps\": {\n    \"W1\": {\n      \"wait\": \"sleep\",\n      \"ms\": 1000\n    },\n    \"W2\": {\n      \"wait\": \"response\",\n      \"timeout_ms\": 5000\n    },\n    \"W3\": {\n      \"wait\": \"visible\",\n      \"timeout_ms\": 5000\n    }\n  },\n  \"timeline\": {\n    \"response_ms\": 1800,\n    \"visible_ms\": 2100\n  },\n  \"rule\": \"Only observable prerequisites establish readiness.\",\n  \"fixture_id\": \"BASIC-ui-test-wait-strategy-review\"\n}"
+    }
+  }
+}

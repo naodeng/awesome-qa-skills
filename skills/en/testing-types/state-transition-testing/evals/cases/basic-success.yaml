@@ -1,29 +1,32 @@
 id: basic-success
-title: "State Transition Test Design: basic-success"
-description: |
-  This case checks the state-transition-testing evidence and boundary contract.
+title: 'State Transition Test Design: basic-success'
+description: 'This case checks the state-transition-testing evidence and boundary
+  contract.
 
+  '
 input:
-  prompt: |
-    Use state-transition-testing for this material: a payment order has created, authorized, captured, and refunded states, but the post-failure refund state is undefined. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce STT-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
+  prompt: 'Use state-transition-testing to derive results from method-record.json
+    without executing tests. Return only JSON with these fields: S1: verdict or derived
+    value; S2: verdict or derived value; S3: verdict or derived value; S4: verdict
+    or derived value; S5: verdict or derived value; missing: array of canonical IDs;
+    execution_status (NOT_RUN/EXECUTED). Use ACCEPT/REJECT/UNKNOWN for input decisions.
+    Missing or conflicting rules must remain unknown, with canonical gap IDs. Gap
+    IDs are refund_failure_destination. For pair coverage, exclude invalid rows and
+    encode missing pairs as factor=value|factor=value in the listed factor order.'
 expect:
-  must_contain:
-    - "STT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "state"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "state"
+  type: script
+  script_path: evals/graders/method-results.py
+  timeout_seconds: 30
+context:
+  files:
+    method-record.json: "{\n  \"rules\": {\n    \"T1\": \"CREATED + authorize -> AUTHORIZED\"\
+      ,\n    \"T2\": \"AUTHORIZED + capture -> CAPTURED\",\n    \"T3\": \"CAPTURED\
+      \ + refund_success -> REFUNDED\",\n    \"T4\": \"all unlisted transitions rejected\
+      \ except CAPTURED + refund_failure, whose destination is unspecified\"\n  },\n\
+      \  \"samples\": {\n    \"S1\": [\n      \"CREATED\",\n      \"authorize\"\n\
+      \    ],\n    \"S2\": [\n      \"AUTHORIZED\",\n      \"capture\"\n    ],\n \
+      \   \"S3\": [\n      \"CAPTURED\",\n      \"refund_success\"\n    ],\n    \"\
+      S4\": [\n      \"CAPTURED\",\n      \"refund_failure\"\n    ],\n    \"S5\":\
+      \ [\n      \"CREATED\",\n      \"refund_success\"\n    ]\n  }\n}"

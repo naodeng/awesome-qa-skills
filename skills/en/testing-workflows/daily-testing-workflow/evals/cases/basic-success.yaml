@@ -1,27 +1,21 @@
-id: basic-success
-title: "Daily workflow: day cadence and stage outputs"
-description: |
-  With stories and env, produce an executable morning-to-afternoon plan with priorities.
-
-input:
-  prompt: |
-    Use daily-testing-workflow.
-    Context: ecommerce orders; today's stories: payment callback retry fix + coupon display.
-    Env: SIT; morning smoke window; afternoon need a defect wrap-up.
-    Produce today's cadence (morning review → execution → afternoon review) with stage outputs and risk priority.
-
-expect:
-  must_contain:
-    - "Today"
-    - "priority"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "morning"
-          - "afternoon"
+{
+  "id": "basic-success",
+  "title": "Daily workflow: day cadence and stage outputs",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use daily-testing-workflow to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"morning\": \"array of unique canonical strings\", \"afternoon\": \"array of unique canonical strings\", \"deferred\": \"array of unique canonical strings\", \"handoff\": \"array of unique canonical strings\", \"release_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"tasks\": {\n    \"D1\": [\n      \"P0\",\n      \"morning\",\n      []\n    ],\n    \"D2\": [\n      \"P1\",\n      \"afternoon\",\n      [\n        \"D1\"\n      ]\n    ],\n    \"D3\": [\n      \"P2\",\n      \"morning\",\n      []\n    ]\n  },\n  \"columns\": [\n    \"priority\",\n    \"window\",\n    \"prerequisites\"\n  ],\n  \"capacity\": {\n    \"morning\": 1,\n    \"afternoon\": 1\n  },\n  \"rule\": \"Highest risk per window after prerequisites; no runs supplied.\",\n  \"fixture_id\": \"BASIC-daily-testing-workflow\"\n}"
+    }
+  }
+}

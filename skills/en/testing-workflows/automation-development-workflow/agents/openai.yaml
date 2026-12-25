@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: automation-development-workflow
+interface:
+  display_name: Automation development workflow
+  short_description: Automation development workflow
+  default_prompt: Use the automation-development-workflow skill to coordinate stages
+    and hand off traceable evidence.
+policy:
+  allow_implicit_invocation: true

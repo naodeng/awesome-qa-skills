@@ -1,0 +1,10 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="testSuite"><xs:complexType><xs:sequence>
+    <xs:element name="id" type="xs:string"/>
+    <xs:element name="name" type="xs:string"/>
+    <xs:element name="caseId" type="xs:string"/>
+    <xs:element name="action" type="xs:string"/>
+    <xs:element name="expected" type="xs:string"/>
+    <xs:element name="status" type="xs:string"/>
+  </xs:sequence></xs:complexType></xs:element>
+</xs:schema>

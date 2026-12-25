@@ -20,7 +20,7 @@
 12. **Documentation**：同步 README、Catalog、Map、Matrix、安装器和双语入口。
 13. **Release**：列出版本、质量门禁、迁移、回滚和人工发布决策；未批准写 `NOT_RUN`。
 14. **Observe Usage**：收集实际调用、误触发、缺失输入和维护反馈；没有数据写 `UNASSESSED`。
-15. **Re-evaluate**：基于新证据重新 Match、评分、Eval、Workflow 和 Deprecation 状态。
+15. **Re-evaluate**：基于新证据重新 Match、Eval、Workflow 和 Deprecation 状态；静态分使用 SkillEvaluator 原生报告，不再九维手工赋分，行为验收独立保留。
 
 ## 禁止跳步
 

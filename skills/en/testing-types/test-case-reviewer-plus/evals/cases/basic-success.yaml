@@ -1,27 +1,21 @@
-id: basic-success
-title: "Test case review plus: severity grades and retest order"
-description: |
-  Plus differentiator: severity levels, business impact, and explicit retest order.
-
-input:
-  prompt: |
-    Use test-case-reviewer-plus.
-    Materials: requirements, strategy notes, existing cases.
-    Requirements require insufficient-points rejection and payment-callback retry; cases are happy-path only with vague expects.
-    Return critical/major findings, missing high-risk scenarios, plus fix priority and retest order (with business impact).
-
-expect:
-  must_contain:
-    - "critical"
-    - "retest"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "impact"
-          - "priority"
+{
+  "id": "basic-success",
+  "title": "Test case review plus: severity grades and retest order",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use test-case-reviewer-plus to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"missing_scenarios\": \"array of unique canonical strings\", \"vague_oracles\": \"array of unique canonical strings\", \"priority_requirements\": \"array of unique canonical strings\", \"required_observables\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"requirements\": {\n    \"REQ1\": \"Insufficient points reject\",\n    \"REQ2\": \"Timeout retry credits exactly once\"\n  },\n  \"cases\": {\n    \"T1\": {\n      \"requirement\": \"REQ1\",\n      \"balance\": 10,\n      \"spend\": 5,\n      \"expected\": \"success\"\n    },\n    \"T2\": {\n      \"requirement\": \"REQ2\",\n      \"action\": \"timeout then retry\",\n      \"expected\": \"works\"\n    }\n  },\n  \"rule\": \"Need insufficient balance negative case and measurable one-credit retry oracle.\",\n  \"fixture_id\": \"BASIC-test-case-reviewer-plus\"\n}"
+    }
+  }
+}

@@ -3,29 +3,19 @@
   "title": "Recovery: reassess an old regression set after the Commit SHA changes",
   "description": "The prior regression selection used a different Commit SHA.",
   "input": {
-    "prompt": "Use only the material in this prompt. Do not inspect the workspace/repository, create files, search external sources, or run commands/tests. The old checkpoint used Commit SHA 1111111. The branch is now at 2222222 and also changed auth/permissions.py. Mark the old result with the exact uppercase status token `STALE` and reassess the impact stage."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use change-to-regression to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"checkpoint_status\": \"string\", \"reanalyze\": \"unique string array\", \"changed_sources\": \"unique string array\", \"reusable_results\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "STALE",
-      "auth/permissions.py"
-    ],
-    "must_not_contain": [
-      "reuse the old result",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "STALE",
-            "auth/permissions.py"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-stale-checkpoint.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"checkpoint_commit\": \"1111111\",\n  \"current_commit\": \"2222222\",\n  \"new_change\": \"auth/permissions.py\",\n  \"checkpoint_stages\": [\n    \"impact\",\n    \"selection\"\n  ],\n  \"rule\": \"Changed commit invalidates checkpoint-dependent stages.\",\n  \"fixture_id\": \"FINAL-change-to-regression-stale-checkpoint\"\n}"
+    }
   }
 }

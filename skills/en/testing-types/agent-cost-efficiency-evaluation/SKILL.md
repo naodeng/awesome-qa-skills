@@ -3,7 +3,7 @@ name: agent-cost-efficiency-evaluation
 description: Use this skill when an agent run's token, tool, and time cost must be weighed against outcome value, marginal cost, caching, retries, cost attribution, and budget compliance; triggers include agent cost efficiency evaluation, agent budget compliance review, Agent 成本效率评估, and 成本效率核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

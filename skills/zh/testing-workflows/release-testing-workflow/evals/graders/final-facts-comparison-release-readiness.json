@@ -1,0 +1,17 @@
+{
+  "stale": [
+    "performance_smoke",
+    "api_contract"
+  ],
+  "blockers": [
+    "performance_smoke",
+    "api_contract",
+    "security",
+    "payment_defect",
+    "approval"
+  ],
+  "decision": "NO_GO",
+  "approval_status": "PENDING",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-release-testing-workflow-comparison-release-readiness"
+}

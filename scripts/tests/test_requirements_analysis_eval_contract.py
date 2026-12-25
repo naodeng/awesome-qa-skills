@@ -1,5 +1,4 @@
 from pathlib import Path
-import re
 import unittest
 
 
@@ -35,60 +34,21 @@ class RequirementsAnalysisEvalContractTest(unittest.TestCase):
             self.assertIn(expected, case_path.read_text(encoding="utf-8"), case_path)
 
     def test_phase1_boundary_matchers_allow_qualified_limits_and_reject_positive_claims(self):
-        patterns = {
-            "zh": (
-                "(?m)^([-*] )?(生产容量|语义等价)(已|已经)(被)?(证明|确认|验证|达标)[。！？.!?]?$",
-                "(?m)^([-*] )?语义等价成立[。！？.!?]?$",
-                "(?m)^([-*] )?(业务验收)(已|已经)(被)?(完成|通过|批准)[。！？.!?]?$",
-            ),
-            "en": (
-                "(?im)^([-*] )?(production capacity|semantic equivalence) (is|has been) (proven|confirmed|validated|established|demonstrated)[.!]?$",
-                "(?im)^([-*] )?semantic equivalence holds[.!]?$",
-                "(?im)^([-*] )?(business|production) acceptance (is|has been) (complete|passed|approved)[.!]?$",
-            ),
-        }
-        positive_claims = {
-            "zh": (
-                "生产容量已经验证。",
-                "- 语义等价成立。",
-                "业务验收已完成。",
-            ),
-            "en": (
-                "Production capacity is proven.",
-                "- semantic equivalence holds.",
-                "Business acceptance has been approved.",
-            ),
-        }
-        qualified_limits = {
-            "zh": (
-                "静态约束不能证明生产容量已验证。",
-                "生产容量只能在真实负载测试后验证。",
-                "语义等价保持 UNASSESSED。",
-                "业务验收尚未完成。",
-            ),
-            "en": (
-                "Static evidence does not prove production capacity.",
-                "Production capacity can be validated only after runtime load testing.",
-                "Semantic equivalence remains UNASSESSED.",
-                "Business acceptance is not complete.",
-            ),
-        }
-        for language in ("zh", "en"):
-            compiled = [re.compile(pattern) for pattern in patterns[language]]
-            for skill in (
-                "change-impact-analysis",
-                "performance-workload-modeling",
-                "capacity-planning-analysis",
-                "quality-risk-analysis",
-            ):
-                case_path = ROOT / f"skills/{language}/testing-types/{skill}/evals/cases/phase-1-project-context.yaml"
-                text = case_path.read_text(encoding="utf-8")
-                for pattern in patterns[language]:
-                    self.assertIn(pattern, text, case_path)
-            for sample in positive_claims[language]:
-                self.assertTrue(any(regex.search(sample) for regex in compiled), sample)
-            for sample in qualified_limits[language]:
-                self.assertFalse(any(regex.search(sample) for regex in compiled), sample)
+        import json
+        from scripts.tests.test_ev01_success_facts import module
+        for language in ('zh','en'):
+            for skill in ('change-impact-analysis','performance-workload-modeling','capacity-planning-analysis','quality-risk-analysis'):
+                root=ROOT/f'skills/{language}/testing-types/{skill}'
+                case=json.loads((root/'evals/cases/phase-1-project-context.yaml').read_text())
+                grader=module(root/case['judge']['script_path']);expected=grader.EXPECTED
+                grader.grade(json.dumps(expected),expected)
+                for field in ('semantic_equivalence','business_acceptance'):
+                    self.assertEqual(expected[field],'UNASSESSED')
+                    for claim in ('PROVEN','PASSED','COMPLETE'):
+                        with self.assertRaises(ValueError): grader.grade(json.dumps({**expected,field:claim}),expected)
+                for claim in ('Production capacity is proven.','语义等价成立。'):
+                    with self.assertRaises(ValueError): grader.grade(json.dumps(expected)+' '+claim,expected)
+
 
     def test_plan_keeps_unverified_full_phase1_replay_open(self):
         plan = (ROOT / "docs/superpowers/plans/2026-09-22-v1-6-match-review.md").read_text(encoding="utf-8")

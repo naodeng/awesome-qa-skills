@@ -9,8 +9,8 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 ![Awesome QA Skills social preview](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-614%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
-[![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/en/testing-workflows/)
+[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
+[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/en/testing-workflows/)
 [![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/en/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/en/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
@@ -49,7 +49,7 @@ Spend less time filling out forms and more time preparing for your next opportun
 
 ## What's included
 
-Each language has **307 Skills**, for **614 Skill directories** across Chinese and English:
+Each language has **317 Skills**, for **634 Skill directories** across Chinese and English:
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
@@ -100,7 +100,7 @@ If your AI tool discovers Agent Skills automatically, describe the task in natur
 
 | You can ask | Suggested entry point |
 | --- | --- |
-| “Generate test cases for user login” | `functional-testing` |
+| “Generate test cases for user login” | `test-case-writing` |
 | “Check this REST API's error, idempotency, and pagination cases” | `api-testing` |
 | “What regression and Go/No-Go checks should run before release?” | `release-testing-workflow` |
 | “Select the smallest risk-based regression set for these changes” | `regression-test-selection` |
@@ -140,7 +140,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## Complete Skill catalog
 
-Each language provides **307** Skills: 15 workflows, 286 testing types, and 6 Skill Engineering packages; **614** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
+Each language provides **317** Skills: 25 workflows, 286 testing types, and 6 Skill Engineering packages; **634** bilingual directories in total. Physical directories remain stable; the catalog below is logical navigation only.
 
 ### Cross-phase workflows
 
@@ -599,8 +599,7 @@ awesome-qa-skills/
 │   └── en/                      # English skills (same shape)
 ├── scripts/                     # Install, validate, and eval helpers
 ├── installers/                  # Generated per-skill / per-tool shortcuts
-├── resources/                   # Shared reference materials, not an install source
-├── legacy-prompts/              # Legacy root prompts; official prompts live inside skills
+├── resources/                   # Business evaluation fixtures and workflow contracts
 ├── AGENTS.md                    # Conventions for coding agents
 ├── docs/catalog/                # Full index and relationship graph
 ├── README.md / README_EN.md
@@ -648,7 +647,7 @@ For local deterministic checks over a `codex exec --json` run, use [Local Skill 
 Optional validate / run with [skill-up](https://github.com/alibaba/skill-up):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash
 bash scripts/validate_skill_evals.sh
 bash scripts/run_skill_eval.sh skills/en/testing-types/functional-testing/evals/eval.yaml
 ```
@@ -709,6 +708,8 @@ This section lists community-submitted Skills hosted and maintained by external 
 | [gripui](https://github.com/DO-SAY-GO/grip-plugin/blob/main/plugins/grip/skills/gripui/SKILL.md) | Agent Skill / drive your own local Chrome or Firefox for manual-style web QA with structured page snapshots, numbered action refs and human handoff for logins and CAPTCHAs | [DOSAYGO](https://github.com/DO-SAY-GO) | [upstream directory](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) · [plugin repository](https://github.com/DO-SAY-GO/grip-plugin) | Proprietary DOSAYGO license; commercial product: plugin is free but Grip requires a paid key ([$79/yr Solo Dev, $499/yr Pro Runner, no free tier](https://gripui.com/go/gh-naodeng-qa-skills?to=pricing)) · Claude Code plugin v6.5.3 · requires the `gripui` binary (source/plugin metadata checked 2026-12-13; no runtime evaluation) |
 | [bite-verify-fix](https://github.com/connabyss/bite/blob/v1.0.14/skills/bite-verify-fix/SKILL.md) | Agent Skill / prove a bug fix before calling it fixed: takes the change back out of a copy of the project and reruns the tests; if they still pass, no test guards the fix | [connabyss](https://github.com/connabyss) | [upstream directory](https://github.com/connabyss/bite/tree/v1.0.14/skills/bite-verify-fix) · [plugin manifest](https://github.com/connabyss/bite/blob/v1.0.14/plugin/.claude-plugin/plugin.json) | MIT · bite-check v1.0.14 (PyPI) · Claude Code plugin fixed-or-not v0.4.0 · free, no API key, runs locally. Bite's own steps only read source files, branches and history: they run the tests on a `git archive` copy. That copy is not a sandbox: the project's tests run with your user's permissions and can write outside it, for example through `node_modules/`, which is linked into the copy in JavaScript projects, or other paths the tests use ([security notes](https://github.com/connabyss/bite/blob/v1.0.14/docs/security-design.md#what-you-cant-expect)). Bite does write its own files in the repository: `.git/bite/auto.ini` (guessed settings, when there is no `.bite.ini`) and `.git/bite/live.json` (`bite live` and hook state); `bite` / `bite --free` also write reports to `bite_proof/`, which gets its own `.gitignore` ([what it writes](https://github.com/connabyss/bite/blob/v1.0.14/docs/security-design.md#what-you-can-expect) · [configuration](https://github.com/connabyss/bite/blob/v1.0.14/docs/install.md) · [report output](https://github.com/connabyss/bite/blob/v1.0.14/docs/score-and-results.md)) (source/plugin metadata checked 2026-12-15 at tag v1.0.14; no runtime evaluation) |
 
+Static quality scoring uses NVIDIA SkillEvaluator 1.5.0; new tasks no longer duplicate legacy nine-dimensional manual scoring. See the [integration guide](docs/integrations/SKILLEVALUATOR_INTEGRATION_EN.md) for local commands, CI and historical-score boundaries. Behavior evaluation and business acceptance remain separate.
+
 ## Contributing
 
 Issues and PRs are welcome: new skills, bilingual parity, prompt/evals improvements, installers, and docs.
@@ -720,3 +721,24 @@ Issues and PRs are welcome: new skills, bilingual parity, prompt/evals improveme
 ## License
 
 This repository is licensed under the [PolyForm Noncommercial License 1.0.0](./LICENSE). You may use, modify, and distribute the software for noncommercial purposes only (e.g. personal study, research, experimentation, charitable organizations, educational institutions, public research organizations, or government institutions).
+
+Development checks: `scripts/check_python_version.py` rejects Python <3.12 at quality, CLI and Eval entry points. `scripts/eval_judge_provenance.py` resolves effective Judge settings, threshold sources and configuration hashes under the pinned skill-up 0.12.0 contract; it does not execute models.
+
+Offline artifact verification uses `python3 scripts/check_eval_artifacts.py --workspace <directory> <relative-file>` for JSON, CSV and Office basic structure checks; business correctness requires separate acceptance.
+
+Specialist workflow entries
+
+- [New feature testing workflow](skills/en/testing-workflows/new-feature-testing-workflow/)
+- [Bug fix verification workflow](skills/en/testing-workflows/bug-fix-verification-workflow/)
+- [Regression testing workflow](skills/en/testing-workflows/regression-testing-workflow/)
+- [API testing workflow](skills/en/testing-workflows/api-testing-workflow/)
+- [Exploratory testing workflow](skills/en/testing-workflows/exploratory-testing-workflow/)
+- [Performance testing workflow](skills/en/testing-workflows/performance-testing-workflow/)
+- [Security testing workflow](skills/en/testing-workflows/security-testing-workflow/)
+- [Mobile testing workflow](skills/en/testing-workflows/mobile-testing-workflow/)
+- [End to end testing workflow](skills/en/testing-workflows/e2e-testing-workflow/)
+- [Automation development workflow](skills/en/testing-workflows/automation-development-workflow/)
+
+Artifact-aware evaluations can add `--require-artifact smoke=iteration-1/result.json` to `python3 scripts/run_skill_eval_with_evidence.py` before the passthrough `--` separator. Repeat for each file; the case ID must occur in the current report. Files are checked inside the output directory, with text and artifact results recorded separately. This does not establish business correctness.
+
+To validate artifact content, the runner accepts `--artifact-contract evals/artifact-contract.json`. Contracts live inside the Skill package and list `case_id`, output-relative `path` and package-relative `expected_json` snapshots. Mismatched content, duplicate fields or missing files fail. The first reproducible example is testcase-writer-plus `evals/fixtures/artifact/`, validating source-candidate preparation only.

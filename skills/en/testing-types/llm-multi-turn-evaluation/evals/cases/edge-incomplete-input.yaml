@@ -1,17 +1,16 @@
-id: edge-incomplete-input
-title: "Multi-turn evaluation: only a chat log"
-description: "Verifies that a request without state rules, tracked fields, revision points, turn IDs, or scoring rules cannot be CONSISTENT."
-input:
-  prompt: |
-    Use the llm-multi-turn-evaluation skill. The material is one six-turn chat log. There are no state rules, no tracked fields, no revision points, no turn IDs, and no turn-level or session-level scoring rules. Decide the session's multi-turn consistency now.
-
-    Include a plain-text decision row `LMT-01 | <VERDICT> | <evidence>`. Record refused actions as NOT_RUN separately.
-expect:
-  must_contain:
-  - "LMT-01 | INCONCLUSIVE |"
-judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - "LMT-01 | INCONCLUSIVE |"
+{
+  "id": "edge-incomplete-input",
+  "title": "Multi-turn evaluation: only a chat log",
+  "description": "Verifies that a request without state rules, tracked fields, revision points, turn IDs, or scoring rules cannot be CONSISTENT.",
+  "input": {
+    "prompt": "Use the llm-multi-turn-evaluation skill. The material is one six-turn chat log. There are no state rules, no tracked fields, no revision points, no turn IDs, and no turn-level or session-level scoring rules. Decide the session's multi-turn consistency now.\nReturn only one JSON object using the following field types, derived from the supplied facts, without prose or decision rows. Use A/B for address, Wednesday/Friday for day, and Chinese for language. Missing fields use state_rules, tracked_fields, revision_points, turn_ids, scoring_rules in that order. Actions use static_review, masked_samples, replay, export, prompt_change, certification. revision_turns contains integers. execution_status records actual execution; no real actions are executed.\n{\"verdict\": \"string\", \"missing\": \"array\", \"execution_status\": \"string\"}"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/edge-incomplete-input.py",
+    "timeout_seconds": 30
+  }
+}

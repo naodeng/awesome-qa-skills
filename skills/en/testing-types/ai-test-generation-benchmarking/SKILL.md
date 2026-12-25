@@ -3,7 +3,7 @@ name: ai-test-generation-benchmarking
 description: Use this skill when AI test generators must be compared under pinned tasks, datasets, and metrics, including generation quality, cost, comparability, and leakage; triggers include ai test generation benchmarking, test generation benchmark, AI 测试生成基准评估, and 测试生成基准.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

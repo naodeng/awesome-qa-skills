@@ -3,7 +3,7 @@ name: regression-test-selection
 description: Use this skill when you need to select an executable regression test set from known test assets; triggers include regression test selection.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -35,6 +35,8 @@ metadata:
 5. If information is missing, deliver a bounded first pass and state which conclusions remain unsupported.
 
 ## Reference Files
+
+- For examples and checks on regression workflow, read the [scenario guide](references/scenario-guide.md).
 
 - Always read `prompts/regression-test-selection.md`; it is the complete execution specification for this skill.
 - For evaluation or regression, read `evals/eval.yaml` and the relevant cases under `evals/cases/`.

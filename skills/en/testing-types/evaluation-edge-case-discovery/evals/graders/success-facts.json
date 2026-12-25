@@ -1,0 +1,15 @@
+{
+  "selected": [
+    "E2",
+    "E3"
+  ],
+  "duplicate": [
+    "E1"
+  ],
+  "deferred": [
+    "E4"
+  ],
+  "coverage_status": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-evaluation-edge-case-discovery"
+}

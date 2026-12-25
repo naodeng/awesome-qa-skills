@@ -2,6 +2,8 @@
 
 from pathlib import Path
 import unittest
+import json
+from scripts.tests.test_ev01_scope_boundaries import load_grader, answer
 
 import yaml
 
@@ -49,6 +51,21 @@ class JudgeCaseContractTests(unittest.TestCase):
                 for case, verdict in cases.items():
                     with self.subTest(skill=skill, language=language, case=case):
                         data = yaml.safe_load((package / "evals" / "cases" / f"{case}.yaml").read_text())
+                        if data["judge"].get("script_path") == "evals/graders/scope-boundary.py":
+                            module = load_grader(package / data["judge"]["script_path"])
+                            self.assertEqual(module.CASE, json.loads(data["context"]["files"]["boundary-record.json"]))
+                            module.grade(json.dumps(answer(module)))
+                            with self.assertRaises(ValueError):
+                                module.grade(data["input"]["prompt"])
+                            continue
+                        if skill == "llm-multi-turn-evaluation":
+                            self.assertEqual(data["judge"]["type"], "script")
+                            module = load_grader(package / data["judge"]["script_path"])
+                            self.assertEqual(module.EXPECTED["verdict"], verdict)
+                            module.grade(json.dumps(module.EXPECTED), module.EXPECTED)
+                            with self.assertRaises(ValueError):
+                                module.grade(data["input"]["prompt"], module.EXPECTED)
+                            continue
                         expected = data["expect"]["must_contain"]
                         rules = data["judge"]["success"][0]["output_contains"]["all"]
                         self.assertEqual(expected, rules)
@@ -79,6 +96,13 @@ class JudgeCaseContractTests(unittest.TestCase):
                         continue
                     with self.subTest(path=str(path.relative_to(ROOT))):
                         data = yaml.safe_load(path.read_text())
+                        if skill == "llm-multi-turn-evaluation":
+                            self.assertEqual(data["judge"]["type"], "script")
+                            module = load_grader(cases.parent.parent / data["judge"]["script_path"])
+                            wrong = {**module.EXPECTED, "execution_status": "EXECUTED"}
+                            with self.assertRaises(ValueError):
+                                module.grade(json.dumps(wrong), module.EXPECTED)
+                            continue
                         marker = data["expect"]["must_contain"][0]
                         self.assertRegex(marker, rf"^{prefix}-01 \| [A-Z_]+ \|$")
                         self.assertIn(marker, data["judge"]["success"][0]["output_contains"]["all"])

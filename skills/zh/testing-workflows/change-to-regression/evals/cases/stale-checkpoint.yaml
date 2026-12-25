@@ -3,28 +3,19 @@
   "title": "恢复：Commit SHA 变化后旧回归集需失效评估",
   "description": "之前记录的回归选择来自旧 Commit。",
   "input": {
-    "prompt": "仅使用本提示中的材料。不要检查工作区/仓库、创建文件、搜索外部来源或运行命令/测试。旧 Checkpoint 是 Commit SHA 1111111；当前分支更新到 2222222，另改了 `auth/permissions.py`。请精确输出大写状态码 `STALE` 标记旧结果，并重新评估影响阶段。"
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 change-to-regression 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"checkpoint_status\": \"string\", \"reanalyze\": \"unique string array\", \"changed_sources\": \"unique string array\", \"reusable_results\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "STALE",
-      "auth/permissions.py"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "STALE",
-            "auth/permissions.py"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-stale-checkpoint.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"checkpoint_commit\": \"1111111\",\n  \"current_commit\": \"2222222\",\n  \"new_change\": \"auth/permissions.py\",\n  \"checkpoint_stages\": [\n    \"impact\",\n    \"selection\"\n  ],\n  \"rule\": \"Changed commit invalidates checkpoint-dependent stages.\",\n  \"fixture_id\": \"FINAL-change-to-regression-stale-checkpoint\"\n}"
+    }
   }
 }

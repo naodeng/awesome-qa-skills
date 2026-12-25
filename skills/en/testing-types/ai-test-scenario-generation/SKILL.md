@@ -3,7 +3,7 @@ name: ai-test-scenario-generation
 description: Use this skill when AI-assisted scenario discovery must turn business journeys, risks, actors, and rules into reviewable test scenarios with triggers, observable outcomes, and oracle hooks; triggers include AI test scenario generation, scenario discovery, AI 测试场景生成, and risk-based scenario coverage.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

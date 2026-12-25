@@ -1,0 +1,16 @@
+{
+  "bug": {
+    "id": "BUG-1",
+    "title": "Cart count mismatch",
+    "status": "open",
+    "priority": "high",
+    "severity": "major",
+    "build": "demo-1",
+    "steps": [
+      "Add 2 units to empty cart"
+    ],
+    "expected": "2",
+    "actual": "1",
+    "case": "TC-1"
+  }
+}

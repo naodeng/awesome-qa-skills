@@ -1,0 +1,12 @@
+{
+  "invalid": [
+    "C2"
+  ],
+  "missing_combinations": [
+    "1,1,1"
+  ],
+  "valid_rows": 5,
+  "feasible_combinations": 6,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-combinatorial-testing"
+}

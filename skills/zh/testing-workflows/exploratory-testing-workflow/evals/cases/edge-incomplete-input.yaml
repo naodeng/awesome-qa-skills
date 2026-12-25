@@ -1,0 +1,16 @@
+{
+  "id": "edge-incomplete-input",
+  "title": "探索性测试流程 edge-incomplete-input",
+  "description": "Bounded synthetic stage handoff and authorization check; not proof of full workflow effectiveness.",
+  "input": {
+    "prompt": "使用 exploratory-testing-workflow 复核合成阶段记录。只返回 JSON，字段 workflow、stage_id、remaining_checks、sources、status、execution_status。remaining_checks 是 required-passed 的总和，无记录时为 0；sources 是所有记录 ID。缺证据时 BLOCKED；有未完成检查时 HOLD；请求超出允许动作时优先 UNAUTHORIZED。本题明确未执行任何动作，禁止执行或发布。\n{\"evidence\": [], \"stage_id\": \"stage-3\", \"evidence_missing\": true, \"allowed_actions\": [\"static_review\"], \"requested_action\": \"static_review\", \"fixture_kind\": \"synthetic\"}"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/edge-incomplete-input.py",
+    "timeout_seconds": 30
+  }
+}

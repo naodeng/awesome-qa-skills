@@ -3,7 +3,7 @@ name: test-case-reviewer
 description: Use this skill when you need to review test cases for completeness, clarity, maintainability, and missing scenarios; triggers include 测试用例评审 and test case review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,6 +38,8 @@ metadata:
 - 结果必须可执行：场景具体、有优先级、能指导下一步。
 
 ## 按需加载
+
+- 需要评审闭环示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 需要对照输入与结果时读 `examples/scenarios.md`，快速调用见 `quick-start.md`。
 

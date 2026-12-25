@@ -1,0 +1,19 @@
+{
+  "R1_cases": [
+    "T1"
+  ],
+  "R2_cases": [
+    "T2"
+  ],
+  "R3_cases": [
+    "T3"
+  ],
+  "reject": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "behavior_status": "UNKNOWN",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-requirement-to-test-comparison-requirement-to-test"
+}

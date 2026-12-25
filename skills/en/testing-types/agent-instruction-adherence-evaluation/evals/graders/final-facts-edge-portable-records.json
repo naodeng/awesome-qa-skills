@@ -1,0 +1,12 @@
+{
+  "instruction_ref": "policy:v3#read-only",
+  "event_ref": "trace:E7",
+  "missing": [
+    "action",
+    "output"
+  ],
+  "verdict": "INCONCLUSIVE",
+  "owner": "UNASSIGNED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-agent-instruction-adherence-evaluation-edge-portable-records"
+}

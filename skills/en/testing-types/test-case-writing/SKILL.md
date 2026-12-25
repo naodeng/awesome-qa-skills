@@ -3,7 +3,7 @@ name: test-case-writing
 description: Use this skill when you need to create high-quality test cases with normal, exception, and boundary scenarios; triggers include test case writing and test design.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -47,6 +47,8 @@ Write or update one executable suite with source traceability. Use test-case-rev
 - Choose `testcase-writer-plus` when the task requires conflict and provenance reconciliation across heterogeneous sources, a formal traceability matrix as a standalone deliverable, or higher coverage gates such as positive+negative+boundary coverage for high-risk paths plus data setup and cleanup. Do not switch merely for the base case fields or `Trace` already required here. Keep the two Skills independent; do not merge or rename them.
 
 ## Progressive Disclosure
+
+- For examples and checks on one decision per case, read the [scenario guide](references/scenario-guide.md).
 
 - For sample inputs and decisions read `examples/scenarios.md`. See `quick-start.md` for invocation.
 

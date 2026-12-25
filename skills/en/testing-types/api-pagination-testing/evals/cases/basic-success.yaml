@@ -1,29 +1,21 @@
-id: basic-success
-title: "API Pagination Testing: basic-success"
-description: |
-  This case checks the api-pagination-testing evidence and boundary contract.
-
-input:
-  prompt: |
-    Use api-pagination-testing for this material: a list endpoint supports page, limit, and cursor modes, but empty pages, duplicates, data changes, and ordering stability lack evidence. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce APT-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
-expect:
-  must_contain:
-    - "APT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "pagination"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "pagination"
+{
+  "id": "basic-success",
+  "title": "API Pagination Testing: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use api-pagination-testing to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"duplicate_ids\": \"array of unique canonical strings\", \"missing_ids\": \"array of unique canonical strings\", \"terminal_page\": \"string\", \"unique_count\": \"integer\", \"complete\": \"boolean\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"snapshot_order\": [\n    11,\n    12,\n    13,\n    14,\n    15\n  ],\n  \"pages\": {\n    \"P1\": [\n      11,\n      12\n    ],\n    \"P2\": [\n      12,\n      14\n    ],\n    \"P3\": [\n      15\n    ]\n  },\n  \"rule\": \"Every snapshot ID exactly once; page size two except terminal.\",\n  \"fixture_id\": \"BASIC-api-pagination-testing\"\n}"
+    }
+  }
+}

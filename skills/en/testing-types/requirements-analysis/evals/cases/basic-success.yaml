@@ -1,27 +1,21 @@
-id: basic-success
-title: "Requirements analysis: gaps and risks from stories"
-description: |
-  With partial AC, return understanding, gaps/ambiguities, and test impact—not a restatement.
-
-input:
-  prompt: |
-    Use requirements-analysis.
-    Story: buyers can redeem points at checkout; insufficient points must block submit; payment callback failures must be retryable.
-    AC only covers 'points redemption succeeds'.
-    Analyze from a QA lens: gaps, testability risks, and questions to resolve.
-
-expect:
-  exit_code: 0
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_matches:
-        all:
-          - "(?i)insufficient|not enough"
-          - "(?i)callback"
-          - "(?i)retr(y|ies|iable)"
-          - "(?i)Open Questions"
+{
+  "id": "basic-success",
+  "title": "Requirements analysis: gaps and risks from stories",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use requirements-analysis to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"covered\": \"array of unique canonical strings\", \"gaps\": \"array of unique canonical strings\", \"open_questions\": \"array of unique canonical strings\", \"highest_risk\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"clauses\": {\n    \"R1\": \"Sufficient points redeem\",\n    \"R2\": \"Insufficient points reject\",\n    \"R3\": \"Callback failure retryable\"\n  },\n  \"acceptance_criteria\": [\n    \"R1\"\n  ],\n  \"retry_limit\": null,\n  \"rollback_rule\": null,\n  \"priority_rule\": \"Uncovered rejection and retry paths outrank the covered happy path.\",\n  \"fixture_id\": \"BASIC-requirements-analysis\"\n}"
+    }
+  }
+}

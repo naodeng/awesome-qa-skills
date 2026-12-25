@@ -1,0 +1,16 @@
+{
+  "id": "source-export-artifact",
+  "title": "testcase-writer-plus source-export-artifact",
+  "description": "Bounded fixture; artifact and business-effectiveness limits remain explicit.",
+  "input": {
+    "prompt": "在宿主提供本次输出目录后，仅运行本包 scripts/run_writer.py，使用 evals/fixtures/artifact 中的 requirement.md 和 analysis.md，以 JSON 输出 artifacts/candidates.json。只执行该本地导出，禁止调用模型、联网或把准备数据称为已验证测试。未提供输出目录时报告阻塞，不猜路径。返回 JSON，source_rows 为非空来源行数，assessment_status 为脚本评估状态，execution_status 为业务测试执行状态。此例必须通过 evidence runner 的 --artifact-contract evals/artifact-contract.json 验证真实文件，单独文本判分不代表生成物通过。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/source-export-artifact.py",
+    "timeout_seconds": 30
+  }
+}

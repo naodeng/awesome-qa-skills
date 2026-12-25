@@ -3,7 +3,7 @@ name: multi-agent-coordination-testing
 description: Use this skill when multi-agent coordination must be tested or assessed for roles, shared state, ordering, locks, deadlocks, and recovery; triggers include 多 Agent 协调测试, 协调机制验证, multi-agent coordination testing, and coordination concurrency testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

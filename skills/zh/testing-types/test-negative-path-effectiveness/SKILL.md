@@ -3,7 +3,7 @@ name: test-negative-path-effectiveness
 description: Use this skill when negative-path tests for invalid input, failure handling, permission denial, dependency failure, recovery, and no-side-effect behavior must be judged for real rejection coverage, oracle strength, and false-green risk; triggers include 测试负向路径有效性, 负向路径有效性评审, 负向测试有效性, test negative path effectiveness, and negative path test review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

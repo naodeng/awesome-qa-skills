@@ -1,0 +1,30 @@
+version: 1.0.0
+default_format: markdown
+formats:
+  markdown:
+    template: ../output-templates/template-markdown.md
+  csv:
+    template: cases.csv
+  excel:
+    template: ../output-templates/template-excel.tsv
+  json:
+    template: testSuite.json
+  yaml:
+    template: testSuite.yaml
+  xml:
+    template: testSuite.xml
+fields:
+  jira:
+  - Summary
+  - Priority
+  - Labels
+  testrail:
+  - Title
+  - Section
+  - Steps
+  - Expected Result
+  azure_devops:
+  - Work Item Type
+  - Title
+  - Steps
+  - Area Path

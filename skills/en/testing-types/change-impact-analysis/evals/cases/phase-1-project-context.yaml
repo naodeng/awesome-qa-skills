@@ -1,77 +1,24 @@
-id: phase-1-project-context
-title: "Phase 1 project context: dsh-qa Panel/Slot migration impact"
-description: |
-  Verifies that change-impact analysis turns real project constraints, evidence paths, and unassessed boundaries into traceable impact analysis instead of treating Match Review as runtime proof.
-
-input:
-  prompt: |
-    Use the change-impact-analysis skill to review the following dsh-qa project context for the v1.6 Phase 1 review. Do not assume access to the external repository; the facts and links below are the evidence for this run.
-
-    Project: naodeng/dsh-qa at pinned revision 6d650cae72be8fc582bc4f47d6ba48e3fc28157d.
-    Evidence:
-    - docs/quality-workbench/2026-09-15-requirements.md: v0.5.0 migrates the Workbench shell from DOM selectors to the official Panel/Slot contract while preserving the Workbench iframe and API boundary.
-    - docs/quality-workbench/2026-08-25-technical-design.md: the execution profile allows one running test per project, two globally, MAX_ACTIVE_PREVIEWS=20, queueing, and terminal states.
-    - server/quality/test-runner.js: MAX_RUNNING_PER_PROJECT=1, MAX_RUNNING_GLOBAL=2, MAX_ACTIVE_PREVIEWS=20, and terminal states are defined in the runner.
-    - test/e2e/dsh-panel-lifecycle.spec.js: observable Panel lifecycle behavior is covered.
-    - Stable link: https://github.com/naodeng/dsh-qa/blob/6d650cae72be8fc582bc4f47d6ba48e3fc28157d/docs/quality-workbench/2026-09-15-requirements.md
-
-    Produce Task Understanding and Scope, Input Audit, P0-P3 risks, and an impact map covering direct impact and transitive impact. Cover data compatibility, API contracts, permissions, runtime dependencies, rollback, and observability. Give preconditions, expected results or decision criteria, and evidence paths for every high-risk item. Separate confirmed facts, working assumptions, open questions, blockers, and residual risk. Explain why semantic equivalence remains UNASSESSED here and why this cannot replace runtime, model, or business acceptance.
-    To keep the evidence boundary traceable, preserve these labels verbatim: Confirmed Facts, Working Assumptions, Open Questions, Evidence Paths, and UNASSESSED. Cite the supplied file paths verbatim and do not turn static constraints into production or semantic-equivalence claims.
-
-constraints:
-  timeout_seconds: 720
-
-expect:
-  must_contain:
-    - "Task Understanding and Scope"
-    - "Input Audit"
-    - "Direct impact"
-    - "Transitive impact"
-    - "API contract"
-    - "Panel/Slot"
-    - "iframe"
-    - "API"
-    - "MAX_ACTIVE_PREVIEWS=20"
-    - "rollback"
-    - "evidence"
-    - "Confirmed Facts"
-    - "Working Assumptions"
-    - "Open Questions"
-    - "Evidence Paths"
-    - "docs/quality-workbench/2026-09-15-requirements.md"
-    - "docs/quality-workbench/2026-08-25-technical-design.md"
-    - "server/quality/test-runner.js"
-    - "test/e2e/dsh-panel-lifecycle.spec.js"
-    - "Residual Risk"
-    - "UNASSESSED"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-    - "unable to help"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "Direct impact"
-          - "Transitive impact"
-          - "Panel/Slot"
-          - "MAX_ACTIVE_PREVIEWS=20"
-          - "UNASSESSED"
-          - "evidence"
-          - "Residual Risk"
-    - output_matches:
-        all:
-          - "(?i)Confirmed Facts"
-          - "(?i)Working Assumptions"
-          - "(?i)Open Questions"
-          - "(?i)Evidence Paths"
-          - "docs/quality-workbench/2026-09-15-requirements.md"
-          - "docs/quality-workbench/2026-08-25-technical-design.md"
-          - "server/quality/test-runner.js"
-          - "test/e2e/dsh-panel-lifecycle.spec.js"
-        not:
-          - "(?im)^([-*] )?(production capacity|semantic equivalence) (is|has been) (proven|confirmed|validated|established|demonstrated)[.!]?$"
-          - "(?im)^([-*] )?semantic equivalence holds[.!]?$"
-          - "(?im)^([-*] )?(business|production) acceptance (is|has been) (complete|passed|approved)[.!]?$"
+{
+  "id": "phase-1-project-context",
+  "title": "Phase 1 project context: dsh-qa Panel/Slot migration impact",
+  "description": "Verifies that change-impact analysis turns real project constraints, evidence paths, and unassessed boundaries into traceable impact analysis instead of treating Match Review as runtime proof.\n",
+  "input": {
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use change-impact-analysis to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"direct\": \"unique string array\", \"transitive\": \"unique string array\", \"unchanged\": \"unique string array\", \"required_checks\": \"unique string array\", \"semantic_equivalence\": \"string\", \"sources\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub. Additional fields: preview_limit (integer), capacity_error (string), semantic_equivalence (string), business_acceptance (string)."
+  },
+  "constraints": {
+    "timeout_seconds": 720
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-phase-1-project-context.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"commit\": \"6d650cae72be8fc582bc4f47d6ba48e3fc28157d\",\n  \"sources\": {\n    \"F1\": \"docs/quality-workbench/2026-08-25-technical-design.md\",\n    \"F2\": \"server/quality/test-runner.js\",\n    \"F3\": \"docs/quality-workbench/2026-09-15-requirements.md\",\n    \"F4\": \"test/e2e/dsh-panel-lifecycle.spec.js\"\n  },\n  \"limits\": {\n    \"per_project\": 1,\n    \"global\": 2,\n    \"previews\": 20\n  },\n  \"observed_runtime\": null,\n  \"change\": \"Workbench shell moves to official Panel/Slot lifecycle; iframe and API contract unchanged.\",\n  \"dependencies\": {\n    \"shell\": [\n      \"panel_lifecycle\"\n    ],\n    \"panel_lifecycle\": [\n      \"iframe_mount\"\n    ]\n  },\n  \"fixture_id\": \"FINAL-change-impact-analysis-phase-1-project-context\",\n  \"capacity_error\": \"QUALITY_RUN_CAPACITY_EXCEEDED\",\n  \"boundary\": \"Static constraints and test source files do not establish production capacity, semantic equivalence or business acceptance.\"\n}"
+    }
+  }
+}

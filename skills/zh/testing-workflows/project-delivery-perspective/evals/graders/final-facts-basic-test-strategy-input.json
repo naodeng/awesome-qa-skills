@@ -1,0 +1,16 @@
+{
+  "qa_engineer_days": 10,
+  "release_date": "2026-09-20",
+  "review_date": "2026-09-12",
+  "blocked_dependencies": [
+    "DEP1"
+  ],
+  "dependency_owner": "Chen",
+  "overdue_actions": [
+    "ACT1"
+  ],
+  "action_owner": "Maya",
+  "quality_claim": "UNASSESSED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-project-delivery-perspective-basic-test-strategy-input"
+}

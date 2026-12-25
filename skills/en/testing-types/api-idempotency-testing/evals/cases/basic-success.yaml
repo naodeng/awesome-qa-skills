@@ -1,29 +1,21 @@
-id: basic-success
-title: "API Idempotency Testing: basic-success"
-description: |
-  This case checks the api-idempotency-testing evidence and boundary contract.
-
-input:
-  prompt: |
-    Use api-idempotency-testing for this material: an order-creation endpoint supports an idempotency key, but its lifetime, duplicate response, and timeout-retry behavior lack sourced evidence. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce AIT-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
-expect:
-  must_contain:
-    - "AIT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "idempotency"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "idempotency"
+{
+  "id": "basic-success",
+  "title": "API Idempotency Testing: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use api-idempotency-testing to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"R1\": \"string\", \"R2\": \"string\", \"R3\": \"string\", \"R4\": \"string\", \"timeout_commit\": \"string\", \"new_orders\": \"integer\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"contract\": {\n    \"ttl_seconds\": 60,\n    \"same_key_same_body\": \"reuse original\",\n    \"same_key_different_body\": \"conflict\",\n    \"ttl_basis\": \"TTL starts at original create and is not renewed by retries or conflicts. A key expires when age is at least ttl_seconds.\"\n  },\n  \"requests\": {\n    \"R1\": [\n      0,\n      \"K1\",\n      \"A\"\n    ],\n    \"R2\": [\n      30,\n      \"K1\",\n      \"A\"\n    ],\n    \"R3\": [\n      40,\n      \"K1\",\n      \"B\"\n    ],\n    \"R4\": [\n      70,\n      \"K1\",\n      \"A\"\n    ]\n  },\n  \"timeout_commit_lookup\": null,\n  \"fixture_id\": \"BASIC-api-idempotency-testing\"\n}"
+    }
+  }
+}

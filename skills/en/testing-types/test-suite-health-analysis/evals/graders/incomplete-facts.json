@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "durations",
+    "rerun_counts",
+    "quarantine_exit"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "durations",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-test-suite-health-analysis"
+}

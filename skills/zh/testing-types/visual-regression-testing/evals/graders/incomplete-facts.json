@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "target"
+  ],
+  "missing_fields": [
+    "baseline_hash",
+    "viewport",
+    "font_version"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "baseline_hash",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-visual-regression-testing"
+}

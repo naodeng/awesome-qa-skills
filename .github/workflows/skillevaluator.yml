@@ -1,0 +1,63 @@
+name: NVIDIA SkillEvaluator
+
+on:
+  pull_request:
+    paths:
+      - 'skills/**'
+      - 'scripts/run_skillevaluator.py'
+      - 'scripts/tests/test_run_skillevaluator.py'
+      - 'requirements-skillevaluator.txt'
+      - '.github/workflows/skillevaluator.yml'
+  push:
+    branches: [main, develop]
+    paths:
+      - 'skills/**'
+      - 'scripts/run_skillevaluator.py'
+      - 'requirements-skillevaluator.txt'
+      - '.github/workflows/skillevaluator.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Static quality (advisory)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install pinned evaluator
+        run: python3 -m pip install -r requirements-skillevaluator.txt
+      - name: Check evaluator integration
+        run: python3 -m unittest scripts.tests.test_run_skillevaluator -v
+      - name: Check changed Skill packages
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/run_skillevaluator.py --base "$BASE_SHA" --advisory --workers 4 --output-dir "$RUNNER_TEMP/skillevaluator"
+      - name: Check full bilingual catalog
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/run_skillevaluator.py --all --advisory --workers 4 --output-dir "$RUNNER_TEMP/skillevaluator"
+      - name: Publish check summary
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/skillevaluator/summary.md" ]; then
+            cat "$RUNNER_TEMP/skillevaluator/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload native reports
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: skillevaluator-quality-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/skillevaluator/
+          if-no-files-found: warn
+          retention-days: 14

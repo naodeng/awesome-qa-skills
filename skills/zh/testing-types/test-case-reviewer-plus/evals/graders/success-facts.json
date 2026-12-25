@@ -1,0 +1,18 @@
+{
+  "missing_scenarios": [
+    "insufficient_balance"
+  ],
+  "vague_oracles": [
+    "T2"
+  ],
+  "priority_requirements": [
+    "REQ1",
+    "REQ2"
+  ],
+  "required_observables": [
+    "balance",
+    "ledger.credits"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-test-case-reviewer-plus"
+}

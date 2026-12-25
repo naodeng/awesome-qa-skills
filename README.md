@@ -9,8 +9,8 @@
 ![Awesome QA Skills 社交媒体预览图](social-preview.jpg)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-614%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
-[![Workflows](https://img.shields.io/badge/workflows-15-informational)](./skills/zh/testing-workflows/)
+[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
+[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/zh/testing-workflows/)
 [![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/zh/testing-types/)
 [![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/zh/skill-engineering/)
 [![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
@@ -49,11 +49,11 @@ Spend less time filling out forms and more time preparing for your next opportun
 
 ## 项目包含什么
 
-每种语言有 **307 个 Skill**，中英文合计 **614 个 Skill 目录**：
+每种语言有 **317 个 Skill**，中英文合计 **634 个 Skill 目录**：
 
 | 类别 | 数量 | 覆盖范围 |
 | --- | ---: | --- |
-| 测试工作流 | 15 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
+| 测试工作流 | 25 / 语言 | 路由、需求到测试、PR 审查、变更回归、迭代与发布流程、质量视角 |
 | 测试类型 | 286 / 语言 | 需求与策略、用例、功能/API/UI、回归、性能、安全、生产质量、AI/LLM/Agent 测试 |
 | Skill Engineering | 6 / 语言 | Skill 质量审查、评测、变更验证与文案审查 |
 
@@ -100,7 +100,7 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh 
 
 | 你可以这样说 | 推荐入口 |
 | --- | --- |
-| “帮我为用户登录功能生成测试用例” | `functional-testing` |
+| “帮我为用户登录功能生成测试用例” | `test-case-writing` |
 | “检查这个 REST API 的错误、幂等和分页场景” | `api-testing` |
 | “发布前应该做哪些回归和 Go/No-Go 检查？” | `release-testing-workflow` |
 | “根据当前变更选择最小风险回归集” | `regression-test-selection` |
@@ -140,7 +140,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 
 ## 完整技能目录
 
-每种语言共 **307** 个 Skill：15 个工作流、286 个测试类型和 6 个 Skill Engineering；中英文合计 **614** 个目录。物理目录保持稳定，下面只提供逻辑导航。
+每种语言共 **317** 个 Skill：25 个工作流、286 个测试类型和 6 个 Skill Engineering；中英文合计 **634** 个目录。物理目录保持稳定，下面只提供逻辑导航。
 
 ### 跨阶段工作流
 
@@ -599,8 +599,7 @@ awesome-qa-skills/
 │   └── en/                      # 英文技能（结构同上）
 ├── scripts/                     # 安装、校验、评测辅助脚本
 ├── installers/                  # 按 skill / 工具生成的安装快捷脚本
-├── resources/                   # 公共参考素材池（非 skill 安装源）
-├── legacy-prompts/              # 旧版根级提示词（正式入口见各 skill 内 prompts/）
+├── resources/                   # 业务评测源夹具与工作流契约
 ├── AGENTS.md                    # Coding Agent 操作约定
 ├── docs/catalog/                # 全量索引与关系图
 ├── README.md / README_EN.md
@@ -648,7 +647,7 @@ bash scripts/check_skills_quality.sh
 用 [skill-up](https://github.com/alibaba/skill-up) 校验 / 实跑（可选）：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash
 bash scripts/validate_skill_evals.sh
 bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/eval.yaml
 ```
@@ -709,6 +708,8 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 | [gripui](https://github.com/DO-SAY-GO/grip-plugin/blob/main/plugins/grip/skills/gripui/SKILL.md) | Agent Skill / 驱动本机 Chrome 或 Firefox 做类手工 Web QA，提供结构化页面快照、编号操作引用，并在登录和验证码处交还给人工 | [DOSAYGO](https://github.com/DO-SAY-GO) | [上游目录](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) · [插件仓库](https://github.com/DO-SAY-GO/grip-plugin) | DOSAYGO 专有许可；商业产品：插件免费，但 Grip 需要付费密钥（[Solo Dev $79/年，Pro Runner $499/年，无免费版](https://gripui.com/go/gh-naodeng-qa-skills?to=pricing)）· Claude Code 插件 v6.5.3 · 需要 `gripui` 二进制（源码与插件元数据核验于 2026-12-13；未做运行时评测） |
 | [bite-verify-fix](https://github.com/connabyss/bite/blob/v1.0.14/skills/bite-verify-fix/SKILL.md) | Agent Skill / 声称"已修复"前先证明：在项目副本中撤回改动并重跑测试，若测试仍通过，说明没有测试守护这个修复 | [connabyss](https://github.com/connabyss) | [上游目录](https://github.com/connabyss/bite/tree/v1.0.14/skills/bite-verify-fix) · [插件清单](https://github.com/connabyss/bite/blob/v1.0.14/plugin/.claude-plugin/plugin.json) | MIT · bite-check v1.0.14（PyPI）· Claude Code 插件 fixed-or-not v0.4.0 · 免费、无需 API key，本地运行。Bite 自身的步骤只读取源码、分支和历史：它在 `git archive` 生成的副本中运行测试。该副本不是沙箱：项目测试以你的用户权限运行，可能写入副本之外的位置，例如 JavaScript 项目中以链接方式接入副本的 `node_modules/`，或测试用到的其他路径（[安全说明](https://github.com/connabyss/bite/blob/v1.0.14/docs/security-design.md#what-you-cant-expect)）。Bite 会在仓库中写入自己的文件：`.git/bite/auto.ini`（无 `.bite.ini` 时自动推测的配置）和 `.git/bite/live.json`（`bite live` 与 hook 状态）；`bite` / `bite --free` 还会把报告写入 `bite_proof/`（并为其生成 `.gitignore`）（[写入说明](https://github.com/connabyss/bite/blob/v1.0.14/docs/security-design.md#what-you-can-expect) · [配置](https://github.com/connabyss/bite/blob/v1.0.14/docs/install.md) · [报告输出](https://github.com/connabyss/bite/blob/v1.0.14/docs/score-and-results.md)）（源码与插件元数据核验于 2026-12-15，标签 v1.0.14；未做运行时评测） |
 
+静态质量评分统一使用 NVIDIA SkillEvaluator 1.5.0；新任务不再重复九维手工赋分。本地命令、CI 与历史分数迁移边界见[接入指南](docs/integrations/SKILLEVALUATOR_INTEGRATION.md)。行为评测和业务验收继续单独执行。
+
 ## 贡献
 
 欢迎提交 Issue / PR：新增 skill、补齐双语、改进 prompt 与 evals、完善安装与文档。
@@ -720,3 +721,24 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 ## 许可证
 
 本仓库采用 [PolyForm Noncommercial License 1.0.0](./LICENSE)。您可以自由使用、修改和分发本软件，但仅限非商业目的（如个人学习、研究、实验、慈善机构、教育机构、公共研究组织、政府机构等用途）。
+
+开发校验：`scripts/check_python_version.py` 在质量、CLI 和评测入口拒绝 Python <3.12；`scripts/eval_judge_provenance.py` 按固定 skill-up 0.12.0 规则解析并记录有效 Judge、阈值来源和配置指纹，不执行模型。
+
+离线生成物验证可运行 `python3 scripts/check_eval_artifacts.py --workspace <目录> <相对文件>`，检查 JSON、CSV 和 Office 的基本结构；业务正确性仍需单独验收。
+
+专项流程入口
+
+- [新功能开发测试流程](skills/zh/testing-workflows/new-feature-testing-workflow/)
+- [缺陷修复验证流程](skills/zh/testing-workflows/bug-fix-verification-workflow/)
+- [回归测试流程](skills/zh/testing-workflows/regression-testing-workflow/)
+- [API 测试流程](skills/zh/testing-workflows/api-testing-workflow/)
+- [探索性测试流程](skills/zh/testing-workflows/exploratory-testing-workflow/)
+- [性能测试流程](skills/zh/testing-workflows/performance-testing-workflow/)
+- [安全测试流程](skills/zh/testing-workflows/security-testing-workflow/)
+- [移动端测试流程](skills/zh/testing-workflows/mobile-testing-workflow/)
+- [端到端测试流程](skills/zh/testing-workflows/e2e-testing-workflow/)
+- [自动化开发流程](skills/zh/testing-workflows/automation-development-workflow/)
+
+生成物评测可在 `python3 scripts/run_skill_eval_with_evidence.py` 的现有参数后、透传分隔符 `--` 前添加 `--require-artifact smoke=iteration-1/result.json`，要求输出目录中真实存在有效文件。每个文件重复一次，case ID 必须来自本次报告；清单分别记录文本与生成物检查，不代表业务正确性。
+
+需核验生成物内容时，runner 可指定 `--artifact-contract evals/artifact-contract.json`，合同必须位于 Skill 包内，每项包含 `case_id`、相对输出路径 `path` 和包内预期 JSON 快照路径 `expected_json`。完整内容不符、重复字段或文件缺失均失败。首批可复核示例位于 testcase-writer-plus 的 `evals/fixtures/artifact/`，仅验证源候选准备。

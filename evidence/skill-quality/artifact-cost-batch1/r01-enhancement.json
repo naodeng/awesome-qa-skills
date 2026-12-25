@@ -1,0 +1,15 @@
+{
+  "candidate": "ai-test-generation-cost-analysis",
+  "target": "evaluation-cost-optimization",
+  "implementation": "PROMPT_AND_BOUNDED_CASES_IMPLEMENTED",
+  "evidence_paths": [
+    "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+    "skills/zh/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-success.yaml",
+    "skills/zh/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-zero.yaml",
+    "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+    "skills/en/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-success.yaml",
+    "skills/en/testing-types/evaluation-cost-optimization/evals/cases/effective-cost-zero.yaml"
+  ],
+  "original_acceptance": "NOT_VERIFIED",
+  "model_execution": "NOT_RUN"
+}

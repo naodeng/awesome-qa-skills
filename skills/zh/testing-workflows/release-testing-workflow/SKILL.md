@@ -3,7 +3,7 @@ name: release-testing-workflow
 description: Use this skill when you need release-phase QA workflow from T-14 planning to go/no-go and post-release monitoring; triggers include 发布测试工作流程 and release testing workflow.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.2.1"
+  version: "1.2.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -40,6 +40,8 @@ metadata:
 - 禁止相对路径链到其他 skill 文件。
 
 ## 按需加载
+
+- 需要发布与回滚演练示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 产出前必须阅读并遵循 `prompts/release-testing-workflow.md`。
 - 步骤与交接对照：读 `reference.md`。

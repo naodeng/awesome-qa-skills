@@ -1,0 +1,9 @@
+{
+  "comparability": "COMPARABLE",
+  "pass_rate_difference_pp": 0,
+  "saved_cents": 200,
+  "cost_reduction_percent": 20,
+  "selection_status": "UNAUTHORIZED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-cross-provider-evaluation"
+}

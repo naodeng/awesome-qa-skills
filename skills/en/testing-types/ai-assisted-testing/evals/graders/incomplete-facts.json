@@ -1,0 +1,18 @@
+{
+  "known_fields": [
+    "module"
+  ],
+  "missing_fields": [
+    "quality_bar",
+    "model_version",
+    "manual_baseline",
+    "run_record"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "quality_bar",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-ai-assisted-testing"
+}

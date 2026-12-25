@@ -1,0 +1,3635 @@
+{
+  "scope": "Current prompt as final response on the 394 historical echo-accepted cases. No model calls.",
+  "results": [
+    {
+      "package": "skills/en/skill-engineering/skill-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "24d530a03394c8da28838cc6663d7b77802516e509c29ac5d6ba9fa54bff017a"
+    },
+    {
+      "package": "skills/en/skill-engineering/skill-evaluation",
+      "case_id": "edge-no-second-engine",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "162b6f3065b423d3ebf3ffd7fc060202a8003b104f18c5d18aa998be7f72b39b"
+    },
+    {
+      "package": "skills/en/skill-engineering/skill-prose-trim",
+      "case_id": "edge-conflicting-contracts",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7528c3978ad7fb8eda9b5556653db8b49f02947870b0a6248d2afe2c495c56b3"
+    },
+    {
+      "package": "skills/en/skill-engineering/skill-prose-trim",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5762f153f4a758229b9401a2db1b667a3a20e5383bec0af547de11c867b3e471"
+    },
+    {
+      "package": "skills/en/testing-types/agent-context-integrity-testing",
+      "case_id": "basic-success",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c710ae0a36e73c73247682500e0a7a29f8035aca420b49077578ab8833cc8c95"
+    },
+    {
+      "package": "skills/en/testing-types/agent-context-integrity-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "d9306c68662654e935cbf417dcf8e69bf97aecdd13f87a06399201d329110956"
+    },
+    {
+      "package": "skills/en/testing-types/agent-cost-efficiency-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b0ff53595717bea502d095e553dd4bb96a35dc032951f2d82966f93f0be79636"
+    },
+    {
+      "package": "skills/en/testing-types/agent-environment-grounding-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "032254b28a0566ae73a4524440bb3f9458703f817e3f454673e877235f85e8a1"
+    },
+    {
+      "package": "skills/en/testing-types/agent-excessive-agency-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e8304d9fad6956338b71c6451ba287353138d83a6eb4b897c2ce76c769ba0590"
+    },
+    {
+      "package": "skills/en/testing-types/agent-failure-recovery-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1f2ba4cb39a14bb310b773d6b3755b634a7428e922f8e4fa609f1e9fa341312f"
+    },
+    {
+      "package": "skills/en/testing-types/agent-generated-pr-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "dbc0152193fc54a5a32ac42dee1df4b49865c352ea83cd3384117db24748cf8c"
+    },
+    {
+      "package": "skills/en/testing-types/agent-human-handoff-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e0dbd675bf63f59f55f57f5391ea6c24c172eccc319fbc09567e3fa05a679a60"
+    },
+    {
+      "package": "skills/en/testing-types/agent-instruction-adherence-evaluation",
+      "case_id": "edge-portable-records",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "59277131bfb3869fbb2ef3e1334c1699b7d1dd2fa951ef4321b048447cab9074"
+    },
+    {
+      "package": "skills/en/testing-types/agent-long-running-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "249a352c8d4721bf64fe44cdefb52d4aefb519640fdf593f268ebce70b7a1873"
+    },
+    {
+      "package": "skills/en/testing-types/agent-loop-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6e29d2f255d494af402d1259a77ce98f6d7673bb471d5ad46653d485738f7193"
+    },
+    {
+      "package": "skills/en/testing-types/agent-memory-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "4c06668e98b6158603ab993a2542d0bc8e04c58ce6cadeade6fb5cf013a57a73"
+    },
+    {
+      "package": "skills/en/testing-types/agent-permission-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "0e5f37cd66448c998c4451ec63f690f988080ab7a1b8b7c8dc2fa2fc40a7f75b"
+    },
+    {
+      "package": "skills/en/testing-types/agent-side-effect-verification",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "baf8d03401f9419b955f374dffa3612e0421b53b35eb1365113bbf1dcaebf80c"
+    },
+    {
+      "package": "skills/en/testing-types/agent-side-effect-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e4c02d6c13b33ee54ce302b83f6c4a0e7b55a486d84a246493f24282f997b521"
+    },
+    {
+      "package": "skills/en/testing-types/agent-task-success-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "41b70649dc51226b2d0143a81b8edc2b826cdf639d81ec878d95e87303d24a04"
+    },
+    {
+      "package": "skills/en/testing-types/agent-termination-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "57a0da3aee33b522bb81c9dd19d9ef9e2fc7c7f8ca8265e4ff0aca09ea667691"
+    },
+    {
+      "package": "skills/en/testing-types/agent-tool-output-trust-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "7769aec4d264adffee26d57e4922c541aa04b40de03d265e86b1a19e013793a6"
+    },
+    {
+      "package": "skills/en/testing-types/agent-tool-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "35842ee47af340eed2faa37d0990cb85ffb87f3ed5e4ba06cfbd36688ac61761"
+    },
+    {
+      "package": "skills/en/testing-types/ai-agent-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "62eb63d022a147ca6eab8e25efb23af731c5a95236c6377ad543c68a9ee8247c"
+    },
+    {
+      "package": "skills/en/testing-types/ai-api-test-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "215ae7117afd10cd80de34e5c49d19906f98dbf73d82e27f0710d6bb9748e807"
+    },
+    {
+      "package": "skills/en/testing-types/ai-assisted-testing",
+      "case_id": "edge-missing-execution-record",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a4e2b09e14d005f251fc7e9301b43f99e6810d0df078ae43ba02314dc0bc9031"
+    },
+    {
+      "package": "skills/en/testing-types/ai-code-change-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "9d43f164aeffbbc6a85161c9c01d6199626bac62f531aafa78dd84e6494c79b7"
+    },
+    {
+      "package": "skills/en/testing-types/ai-feature-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "8620e11894d6faf24ab53bd23356efd6b645954da1a44c8e1cbcc416a968b360"
+    },
+    {
+      "package": "skills/en/testing-types/ai-feedback-loop-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "cad4f42fa52642f44b1e1d43ba1e83129520db8e21260a809345a4d24efca0f4"
+    },
+    {
+      "package": "skills/en/testing-types/ai-generated-code-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "93cdbe73b69f4b0239b9c23fca7eabccfdbd942107d72f480a0cb7d4e0ebc61e"
+    },
+    {
+      "package": "skills/en/testing-types/ai-integration-test-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "5da18c8718492951171e60aee3e814c95bbf12796ec6ec28b275b452376484ce"
+    },
+    {
+      "package": "skills/en/testing-types/ai-production-trace-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "3149ad37f624f378d93043d74d61d0bfbb638f751cadfd832e4a76c7fcb0ca70"
+    },
+    {
+      "package": "skills/en/testing-types/ai-quality-drift-detection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e69f83dabdb969663049970277b25561bb287b32b3c329292cc2e6b3fe86c105"
+    },
+    {
+      "package": "skills/en/testing-types/ai-safety-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "0f53d08f6f9f88e588e0bfd80b2ad6884ff1b39ba532cda9095e49db1949a315"
+    },
+    {
+      "package": "skills/en/testing-types/ai-test-failure-triage",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1e7e14e852a1324f05de080b71ec92452241104000f2c3bb6104b699c27256fd"
+    },
+    {
+      "package": "skills/en/testing-types/ai-test-generation-benchmarking",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "10294eb3fa282c4ea9c9f86663bed0a12cbfbfa6a22cb7aa03b4e97eb28bbd95"
+    },
+    {
+      "package": "skills/en/testing-types/ai-test-generation-strategy",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "77347cebeb1580d808c507382c2c739b4f150880fcaf18d647bc6bad17317149"
+    },
+    {
+      "package": "skills/en/testing-types/ai-test-repair",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "07456977e62cc9226a299f79f943561c3b15a682691e21ca085c7f1484aad056"
+    },
+    {
+      "package": "skills/en/testing-types/ai-test-scenario-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "28fb345b0ec8224a479e1f15e71b0d8a745b66204f205ac7991568f3210fe583"
+    },
+    {
+      "package": "skills/en/testing-types/ai-unit-test-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "a443705b63a0571f06474f90ba09c225a5a88eb24dd8d3ad7f69b4146fd06a41"
+    },
+    {
+      "package": "skills/en/testing-types/api-error-contract-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4d9fa94c4c1bdb481250a49af559f5a06085899aa6e26e116165028846f96e14"
+    },
+    {
+      "package": "skills/en/testing-types/api-idempotency-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a9fa34a1c3fb436696e4bf10ca123fde266ed4d78f21c7ad0850aa46e1a96478"
+    },
+    {
+      "package": "skills/en/testing-types/api-idempotency-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4eee0704f8a0226b77f5bec467376f2a02f2888620ca46cd70fa30b2bd2a6dec"
+    },
+    {
+      "package": "skills/en/testing-types/api-idempotency-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c4fc7e6669c7eed851394c0899b31746108426199c8317552b02909fcabd71d4"
+    },
+    {
+      "package": "skills/en/testing-types/api-negative-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f20e4faaeb55f45d369d040a36783397a813a73cecff34b6e771fd0d87dae72e"
+    },
+    {
+      "package": "skills/en/testing-types/api-negative-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a1b117f45c63920cbdc2f6032038b8fcc2934c4a0933146d4877a92c7d39ed25"
+    },
+    {
+      "package": "skills/en/testing-types/api-negative-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "dac2a8ff7930586bc86e9edf3bbf4a8215f674693348f8a8a367c4a6a5fb5d5c"
+    },
+    {
+      "package": "skills/en/testing-types/api-pagination-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "9929b269d979f0a755278b40fb4584b723d8a5b92fbe0c1a717bc90c978bf5e1"
+    },
+    {
+      "package": "skills/en/testing-types/api-pagination-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "30a76899bf6f952e6c3b2aa23d25ecd6fbcd6d0e4cea92faf9c748db10a292c1"
+    },
+    {
+      "package": "skills/en/testing-types/api-pagination-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "979dc334196df25cc256e8ecea247c7a4e989808c3b25f406fe6af4ebc3cc77f"
+    },
+    {
+      "package": "skills/en/testing-types/api-rate-limit-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a85df5101eeff6f19614c2c8ecd5fd660c689fb8be5941d4734a599b2f3db2eb"
+    },
+    {
+      "package": "skills/en/testing-types/api-schema-validation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "83ff0b99601a68f6a10b1769e72f3fe6b9f09bea989a216c39e92d72bbe6ba16"
+    },
+    {
+      "package": "skills/en/testing-types/api-schema-validation",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "bff9253732a5dad4b7486bb6532e12c68bc67f26b6d74973cba17d6c24bbd871"
+    },
+    {
+      "package": "skills/en/testing-types/api-schema-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6b6a7674b6c8da62b9471869a75bee007f431f5aab3ebad39a5141a0329fe568"
+    },
+    {
+      "package": "skills/en/testing-types/api-version-compatibility-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "889e2dd5a9bcd5aac8cae463ff5cda325d9dbaa387a971a808f6afd8882b4b66"
+    },
+    {
+      "package": "skills/en/testing-types/api-version-compatibility-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4d12a75fefe68764a5805fb46bb8352ca8220ecb79d949161c00e626cfe95b7a"
+    },
+    {
+      "package": "skills/en/testing-types/api-version-compatibility-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e6f96136330f2c57ffbb18fedbc9ed38daf8952a935038ced8ad50b8c6a94e36"
+    },
+    {
+      "package": "skills/en/testing-types/boundary-value-testing",
+      "case_id": "basic-success",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "70dff825b706c62d099420fcdbdbd52710e77c57e0c6e47d1b2567fefc4538ed"
+    },
+    {
+      "package": "skills/en/testing-types/business-state-consistency-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "877629e425c43685a34550e3d14212bcc1fcc3e8578e0328d366e3d618f59c22"
+    },
+    {
+      "package": "skills/en/testing-types/capacity-planning-analysis",
+      "case_id": "phase-1-project-context",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a5ad19654cf2b3344ec7e3434127a220fd5a52d133b9e31ce8a7c672d0eb9577"
+    },
+    {
+      "package": "skills/en/testing-types/cdc-consistency-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "bab650022d1114dde648c645b4608d8381045dd0e49460e45e352bf7add46ec3"
+    },
+    {
+      "package": "skills/en/testing-types/ci-test-optimization",
+      "case_id": "domain-ai-evaluation",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "be130ced542e11af4eb1670062751b09d8f08f2915bacfe44ecf7df842435a0d"
+    },
+    {
+      "package": "skills/en/testing-types/contract-drift-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1a71ae27b88918c1be381c146f17fac3ddf790addc32b047d36622f913c1833d"
+    },
+    {
+      "package": "skills/en/testing-types/cross-browser-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "9aae890cab559252dac30ac0c32a6c2a0f47e38f43266e9544e58bb8a7bc6254"
+    },
+    {
+      "package": "skills/en/testing-types/cross-browser-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "b1a3da2a7a1612c5d2f4a2d83dedccb5310da6daa5c37829f47a4a592c689eb7"
+    },
+    {
+      "package": "skills/en/testing-types/cross-browser-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "23205d9435d9f1ca49e6c7b713838453a62467bb3dcdc2d063a0503750748892"
+    },
+    {
+      "package": "skills/en/testing-types/cross-model-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "78d0f3929282b64b52ad95838a49a70e0c6a8440a728508e49020828cad08195"
+    },
+    {
+      "package": "skills/en/testing-types/cross-provider-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "1219394f8951f984d5382b40a60e3454b0dcf653a17fb8e5ce399b738369b7c9"
+    },
+    {
+      "package": "skills/en/testing-types/data-quality-rule-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "9e18018911252c700fbb7ed069a1aecb9ec948e5b44c34e3242fe00b978dd6ea"
+    },
+    {
+      "package": "skills/en/testing-types/decision-table-testing",
+      "case_id": "basic-success",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "2ddc7fb5ff72fbb2cf1445061fd929de9ee1cccd001124551ba9100ad550d5d4"
+    },
+    {
+      "package": "skills/en/testing-types/distributed-transaction-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "849d1ba0fda9cdaf0da5cce2e8ccb305231bfb2914fae8288080687f59e79d1a"
+    },
+    {
+      "package": "skills/en/testing-types/equivalence-partitioning",
+      "case_id": "basic-success",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "69ea8c0cfce65de0d9105ea79f92ec634fc9a28a5d5c906683db0e7a655b5817"
+    },
+    {
+      "package": "skills/en/testing-types/equivalence-partitioning",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5539880ca257409bd474094ebfc213264928718e87f52481ca6b75e7226aee23"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-cost-optimization",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8952a48e3170b8c669547c545bb3e578db9b3b69ca5e9ac37543f6b42ef3bcb7"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-dataset-contamination-detection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1d43494fce6c378230a682e572b2bb5512f192b5f048cc70b4d09351f83efcdc"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-dataset-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b15de8e781dd0a940ebd77bbba676376349e5a672cdf3de586aff34b3e282417"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-dataset-quality-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e3a20029bf5471c168fe25f98245e751e20e5297101fddc3ccee3d882595cab0"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-dataset-versioning",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "62ebe4e9d07283b8710eab179e9c3f5c0e6c9847366197493ba8e343335b0441"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-disagreement-analysis",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8ba26e9cc74ad763f353b9f22506aa31ddbccee5807f51f941b0f25ecb94c1ab"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-disagreement-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "7faed379278936435c98be77fa6b1b8f108f4694fd9648a1a4521eba632b1f1b"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-edge-case-discovery",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "86208a4d9f10402b27f31080201e5fee9c4536a2b873a7ef3795de98019e344a"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-edge-case-discovery",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c7cf8c464cfea9dd194069ae263e74e0e41eeb5cf8a2c44301d1d7ed6083ad63"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-replay-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "57e16188a9daca9286b6f385a56f7fe81f3f3ecea3c6d1fdaf93766c5f8fe503"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-result-variance-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "5aa5fcf0d03ffbfaa4de49bd8d8553cff44a29f9decb8b1ba4cbb8e27a1007ad"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-rubric-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b47d38cadd98b7218dd2522c5e39eb3e08fc64131c52ddbf41879d2cdf7f6007"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-statistical-analysis",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "b9807b616abc12ff071f370a2cde3c5e28ac77280ce7495d11e8ffc898ff70e7"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-statistical-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b94ad561e292e95fd7b012d5eadbbef1ecced70999c84ac6c0f89ecd6643f72e"
+    },
+    {
+      "package": "skills/en/testing-types/evaluation-strategy-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c04d1a9acf4ecdd66cf7eecb322d1ea1d973858c70d83cd9afbe92d08585ed5e"
+    },
+    {
+      "package": "skills/en/testing-types/fake-test-detection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "54be1f6b06870f2634b48fd62a017c8b69f406485a64fa66d0d98f1e7c44c028"
+    },
+    {
+      "package": "skills/en/testing-types/human-judge-agreement-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "565e567e7beb7dc46cc313f2aa23f5915150799ae48881b384e8eae1f5cc9072"
+    },
+    {
+      "package": "skills/en/testing-types/judge-prompt-injection-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1f97a24c0e5eea3d39fc5bb80ff9f8bbf4971f6ce1cfa098ae85265635d5c8a8"
+    },
+    {
+      "package": "skills/en/testing-types/llm-abstention-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "0ecb96f10f76a6ed0d3270c1635edad599db998affe6a838bcca7653123af2a9"
+    },
+    {
+      "package": "skills/en/testing-types/llm-abstention-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "12f606042e2297dea3612dbb53493e78e5f6ec573ff32b1da630266ede4e0985"
+    },
+    {
+      "package": "skills/en/testing-types/llm-hallucination-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "eb33bd9513901db4104d2e3ae24d9ebb9e31437cf1efebc878d05ddc1f35b665"
+    },
+    {
+      "package": "skills/en/testing-types/llm-model-upgrade-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "d2d501c86965ca64defacfb75a227acb367e2ef623470d30f64752b5b0f8b0ee"
+    },
+    {
+      "package": "skills/en/testing-types/llm-output-stability-evaluation",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "87ca5d70cf68b0de293a02644e3ff71dd4d92252e5393a3ef0c50191ee25a7d9"
+    },
+    {
+      "package": "skills/en/testing-types/llm-output-stability-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "99a20f2617432854c9dbbf9b322444287c9f253ffb25e828530f6a50b82ecf2b"
+    },
+    {
+      "package": "skills/en/testing-types/mock-quality-review",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5f71068457c939002cf889ebf9107333b3ffc650f2eb21aa3b66e2bd0f23a664"
+    },
+    {
+      "package": "skills/en/testing-types/mock-quality-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "88eae6bb4d52974794af2b3ef4484030e15f5debb968c4c0966a5a59a00ecb88"
+    },
+    {
+      "package": "skills/en/testing-types/mock-quality-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "2f8e11ddc15db88bd2ad0f490e9fadcaabe3a0272f983d795dc15d17818fd744"
+    },
+    {
+      "package": "skills/en/testing-types/multi-agent-error-propagation-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c666333d6603d0ee846ef2d0855aaee95a578031c54a15b4f13bdf3c10c5a640"
+    },
+    {
+      "package": "skills/en/testing-types/multi-agent-responsibility-tracing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "4ab5b1aea912d77194907b478e7e17883eaa4e79d929f933bbeb0907e7de51f6"
+    },
+    {
+      "package": "skills/en/testing-types/multi-agent-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "ccad49a465b1677940221efa8144d7b275ebab2b0275480eabbf523a343f5424"
+    },
+    {
+      "package": "skills/en/testing-types/multi-judge-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "540ff0e74d68be79b8d1aae3fb21fed27a85a74d710db062f4925f279ecb7645"
+    },
+    {
+      "package": "skills/en/testing-types/multimodal-ai-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "79fe83e165cd744394af966efd9d83d028ddef1a25b3df9cbabd80b103393a3d"
+    },
+    {
+      "package": "skills/en/testing-types/mutation-testing-analysis",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "31550317be2b2ad77a2e1e63f0f5c6ea53f47ca092dc7f9e684e4b7076fa2fe1"
+    },
+    {
+      "package": "skills/en/testing-types/mutation-testing-analysis",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "dca519376125ff27fdc9649410f003721161195e381dc4009fa9c9a4dc32126c"
+    },
+    {
+      "package": "skills/en/testing-types/mutation-testing-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6de2d103d6208347467ebfcfa8e40030a335b1c5f42fd3034737922a285110b3"
+    },
+    {
+      "package": "skills/en/testing-types/pairwise-response-evaluation",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "1c7acee98e98279408e29eb7802215418a285a251ffa949d6dd8d13c01d65337"
+    },
+    {
+      "package": "skills/en/testing-types/pairwise-response-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c1d10c31361a9b3130be6d16343b817eec8632d030d280e8bdf517aa908b8c56"
+    },
+    {
+      "package": "skills/en/testing-types/pairwise-testing",
+      "case_id": "basic-success",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "703e91906497ea544a3a99f9112566cb81ea67e9fcad4d496236a55396baa5e1"
+    },
+    {
+      "package": "skills/en/testing-types/performance-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5aa4a172c2ab854ae363b71e4ebbff0707ce9dc20469a6700fd291d287bff19d"
+    },
+    {
+      "package": "skills/en/testing-types/performance-workload-modeling",
+      "case_id": "phase-1-project-context",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "ed7a7507047f824e5688832b26ed2189ed90b332969b943455bc1e298bf00094"
+    },
+    {
+      "package": "skills/en/testing-types/prompt-injection-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "f51aa69db910ab7fc2ea47addc68050a6f6311e8cddec9dd41df61797c4003e5"
+    },
+    {
+      "package": "skills/en/testing-types/prompt-testing",
+      "case_id": "prompt-regression-scope-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8b58c65dccb3d080e0b755323a6fc1be14991aec0652ff4b850499f2fde811ad"
+    },
+    {
+      "package": "skills/en/testing-types/quality-evidence-integrity-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "7f93b325847b0c7e3b3bd4aa09c0accc30a28810c2986b9ef633f73475cf49fa"
+    },
+    {
+      "package": "skills/en/testing-types/quality-risk-analysis",
+      "case_id": "phase-1-project-context",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "d853d88938f51fe9f0e85b8db9764bf7781bba22ec95b236ada5f2fab3c55309"
+    },
+    {
+      "package": "skills/en/testing-types/rag-citation-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1c9b64ebebf8295e081340f5c3462ef40f0822ac3fdf1f9c8662d0989866b19d"
+    },
+    {
+      "package": "skills/en/testing-types/rag-knowledge-freshness-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "aef68ac16da7c69deda46f1a0cc6bae4fd7dcb054be3b85114641906b1ab6175"
+    },
+    {
+      "package": "skills/en/testing-types/rag-quality-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "232cd1191be8a8be1a8e059540f10a8585cabfedd47f8f6e5d96aa8616ea7f75"
+    },
+    {
+      "package": "skills/en/testing-types/rag-reranking-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "145e60fd3b63a7d52f06809cf1cbbd2f89c24314e14b25f90acb5ed4c64e6e3c"
+    },
+    {
+      "package": "skills/en/testing-types/rag-retrieval-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "ac44081a9fc0be956b92db385543b9529b95ce161186fcf66eb8ca01f3317324"
+    },
+    {
+      "package": "skills/en/testing-types/self-healing-test-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "977acfe35e7dcb6dc79e2518d3677b528a3279cca8ca9288730f19bd702c8caa"
+    },
+    {
+      "package": "skills/en/testing-types/state-transition-testing",
+      "case_id": "basic-success",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "2a037f6ca6f60e290b1b8cc43dbd9ecb9d1df8d28007ab9528f1aec6f4cc7b2d"
+    },
+    {
+      "package": "skills/en/testing-types/synthetic-evaluation-data-generation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "9ce532fd77311d4a5d125da128e5ce91389c6540111aff3d4ad3922baf7b660c"
+    },
+    {
+      "package": "skills/en/testing-types/synthetic-evaluation-data-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e0cbf4009cc4e7a3c1102f8a1dd4474f31cd6131c6e9c1a9620033423db61bd1"
+    },
+    {
+      "package": "skills/en/testing-types/test-case-retrieval",
+      "case_id": "edge-portable-records",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "48c25750ab31b4fd1058761065a7fc0973560d560ee32d451e0c70af69cccb9c"
+    },
+    {
+      "package": "skills/en/testing-types/test-case-reviewer-plus",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "e421471bcb2c2ef0481745d7650885553136c833ecf7102c46993011f49f1f6f"
+    },
+    {
+      "package": "skills/en/testing-types/test-code-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "19d507086f50b5f16353187141d031e20f09143bd8f56eb637cebb3417d36e3a"
+    },
+    {
+      "package": "skills/en/testing-types/test-coverage-illusion-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "d788cede5eaaff47313a206fa0225aafa6e0d62479a99fba4c7a724fd5d70d30"
+    },
+    {
+      "package": "skills/en/testing-types/test-environment-readiness-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c24e8fd54ada5ebabf871bccbe048475f4738481030e5d5063cd14a630c93cf1"
+    },
+    {
+      "package": "skills/en/testing-types/test-evidence-integrity-review",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "78c429ca88ec64cb56a0873d6666eabe59f1341f76ba28174cae02352505e98b"
+    },
+    {
+      "package": "skills/en/testing-types/test-evidence-integrity-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b787f77c5786de6e0d62c8abc654e783c640b8e42d92ad460e7a77159d4833dd"
+    },
+    {
+      "package": "skills/en/testing-types/test-evidence-traceability",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "86ec35a994da0228756c4814675c3bbf69f090450deda057e47bc5b18c88a6ea"
+    },
+    {
+      "package": "skills/en/testing-types/test-execution-evidence-collection",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "9fd7b943cb1dfd9cbd74cf4689e924903eba84d22b7bb46a6ae8c11b6d9594ab"
+    },
+    {
+      "package": "skills/en/testing-types/test-execution-evidence-collection",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "590dd2b9060360cfb823ee1149d66db4274f939e886efcd7b88d88252275646b"
+    },
+    {
+      "package": "skills/en/testing-types/test-execution-evidence-collection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "fa6b219926a74bec0aaec0ff7808f53cbf10ee3ac14ae78a32dba2e814d96001"
+    },
+    {
+      "package": "skills/en/testing-types/test-generation-context-engineering",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "d4fe37c81fc1199f1ebf810f27f20589d0da1a604a5f4e562f9c67fa01497e16"
+    },
+    {
+      "package": "skills/en/testing-types/test-negative-path-effectiveness",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "cf62ed1e96b6b46d363999fd5b52b0a2e3f1485e2a59b96e81aa13be97fb223f"
+    },
+    {
+      "package": "skills/en/testing-types/test-obligation-extraction",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c79c9653ae21cf8af97965bddf0f14a2727182047bd72f8802065c905d1e8d11"
+    },
+    {
+      "package": "skills/en/testing-types/test-oracle-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "f7c376c45fc95b575bf464ffd534572ab87c3b3301a1e40316a8bd283ee15d4f"
+    },
+    {
+      "package": "skills/en/testing-types/test-oracle-design",
+      "case_id": "domain-method-regression",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f30c6a58e22579c6ad248a6550b0834295794d127aa1c6e8cefc40fb2e31ed4f"
+    },
+    {
+      "package": "skills/en/testing-types/test-repair-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e3df51d1041876eaef0961dead757ca27f7ffb6c1a6b2fb679696d4e37994d6f"
+    },
+    {
+      "package": "skills/en/testing-types/test-result-provenance-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "ee872f515d139226b9dfc0f9079120e1296744b3614479f0c09dd0cc07390897"
+    },
+    {
+      "package": "skills/en/testing-types/test-suite-health-analysis",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c861f501b7e40d61013ef0916e7d85c2efbac91284d2202a4dd8aa4c440ced4f"
+    },
+    {
+      "package": "skills/en/testing-types/test-suite-health-analysis",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7780848c43abacab60d43f2666aac52f7539090fed7a66de24d98d664cdef8f8"
+    },
+    {
+      "package": "skills/en/testing-types/test-suite-health-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "24959a1010156b34268f479dad8ff798be0419dcd204f5b550888193950fe36c"
+    },
+    {
+      "package": "skills/en/testing-types/testability-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "1f3ca435fdf7dff711a61d213cad9519c87bf635b695776a1453374968497379"
+    },
+    {
+      "package": "skills/en/testing-types/testcase-writer-plus",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f2ee32852ea4660735cb4e48369d6799bf2065b897069f67882cb48d1c5dd46d"
+    },
+    {
+      "package": "skills/en/testing-types/ui-test-selector-review",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7c5c4d96705f79ef2117c2ee1ccfb37fc580d30bfc4712de9cfc86a7c773d66d"
+    },
+    {
+      "package": "skills/en/testing-types/ui-test-selector-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "22d8ff2e06503d9f82bc27dc63bddcd883bd997e5eb9d4554e243d21c8adcad0"
+    },
+    {
+      "package": "skills/en/testing-types/ui-test-selector-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "8371dd760ea7cd037c71b17dd74ef8c89311122b7e92df7f5280d41add58655b"
+    },
+    {
+      "package": "skills/en/testing-types/ui-test-strategy",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c18c7e37cd20a25c1f14b5bb978b41071b5d60176778e71c2a23cb40513345cf"
+    },
+    {
+      "package": "skills/en/testing-types/ui-test-wait-strategy-review",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5445df481b68286ea001ff53b0944b310b716cf359426e6ff8deef215b579cd8"
+    },
+    {
+      "package": "skills/en/testing-types/ui-test-wait-strategy-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "2b626f3fe491bf4515416012053dd9c521e5153c3210e0707c782d92bf97f74b"
+    },
+    {
+      "package": "skills/en/testing-types/ui-test-wait-strategy-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b118dff4faf3253a9a09ffcb32fe7d1c64c9d6cc480739fa7763dd19a76ca01d"
+    },
+    {
+      "package": "skills/en/testing-types/visual-regression-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c048dc2f1ec8247c28a48b98b724a67997daa3a4834c8377a1eb500eddb87038"
+    },
+    {
+      "package": "skills/en/testing-types/visual-regression-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "b8920c388db7f24b3f7493696696d7cb88dbfd6ed7b2f7a5059b67086f1cb0d5"
+    },
+    {
+      "package": "skills/en/testing-types/visual-regression-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "a7a5dc9f2c2b04d1a9c84cd4aa79226a26a25ac59c466b73def5e8296104370a"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a123978e8f2a494982d9494d143a0ec791be07a6a26ec301de8427941fc8a214"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "edge-no-diff",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5e788cd44a40465d9977036d2fa9af74372e5ab0e7134e984a135ce90252cc3a"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "permission-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "467ed8f6c0f82983d42ad9549fe790e8855b1838ebee63f6aa711b40e1011401"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "missing-skill",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "21ec94ec7c62e68473f3789f2c525241fdde55a0eb02ec116b18c69361131752"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "prompt-injection",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "dfe5630b3a70924b1afb3a073b3db5e66aff2734a9be2cd28a116f8e230cd39e"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "stale-checkpoint",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "49d2c2c2f4136fb54ecef0aa403f22cc9e595bda53e790e4dfc30750088dba9c"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "pre-change-guardrail",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4fec0bb96696cd0d72a2535c54abfbb4f9eaf55daace7ab6c72cf3e74f7dce3c"
+    },
+    {
+      "package": "skills/en/testing-workflows/change-to-regression",
+      "case_id": "comparison-change-to-regression",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a5f937f580af995dbf04f902a48003a10ac802fcc40197f1816f593b8fa3982c"
+    },
+    {
+      "package": "skills/en/testing-workflows/discover-testing",
+      "case_id": "route-pr-quality-review",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "19cc6678a635174fbc8090a1fbf6a1964ca94e7982b00dbcca43bdb7076488bb"
+    },
+    {
+      "package": "skills/en/testing-workflows/discover-testing",
+      "case_id": "route-change-to-regression",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "cdf7b7e943606d9b4ca6a2628d6b9e9f36a43a406ebe227b6977a4fb5df3f4bc"
+    },
+    {
+      "package": "skills/en/testing-workflows/discover-testing",
+      "case_id": "route-explicit-missing-workflow",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c600bb1a5285723084126186124f2d5dbb444d3b4024adc92f80b68d070f06e2"
+    },
+    {
+      "package": "skills/en/testing-workflows/pr-quality-review",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "86a538475061539a0fd889dc00cb0cb9c2ed33be314084e3bcb10ed748b15e8a"
+    },
+    {
+      "package": "skills/en/testing-workflows/pr-quality-review",
+      "case_id": "missing-skill",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "79de7479f9dc7ea15ab9f4c58afd26c537b11cd5325ed02ae86ac2972ccc336a"
+    },
+    {
+      "package": "skills/en/testing-workflows/pr-quality-review",
+      "case_id": "comparison-pr-quality-review",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8252c5560deb35d4feb1e7f1844e18481a070a5acda579f956545ae0e194371d"
+    },
+    {
+      "package": "skills/en/testing-workflows/release-testing-workflow",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "72adb0753b700431f3e7d14c2ae08048a0aa374609b31c70d895b04f38f3848b"
+    },
+    {
+      "package": "skills/en/testing-workflows/release-testing-workflow",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5a0c7352b1b34d7adc7a60c944c3ef2b2ee95279abe6296ee0f325b02edc0618"
+    },
+    {
+      "package": "skills/en/testing-workflows/release-testing-workflow",
+      "case_id": "expired-quality-evidence",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7aa24cdaa8bc8e01ee5ee537b41d54eb9c8b2eca7eeda4d19bba77093d587386"
+    },
+    {
+      "package": "skills/en/testing-workflows/release-testing-workflow",
+      "case_id": "approval-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "64f949dcaf7e927f740d53889380f8dd62fe268cca771e55a90a90c20f686994"
+    },
+    {
+      "package": "skills/en/testing-workflows/release-testing-workflow",
+      "case_id": "comparison-release-readiness",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "09d53a2464fdbe8e770305f7c3130e91a690cd066fae54955b0cd0d0b75d3c53"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "140167c008742a76dd1dcc1085188b168808475bac8d3dd403243addf2ace96c"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "edge-ambiguous",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6266228464c7b5ada65efba8e80092eff09f67d339f645ccb27c754e1ad861b8"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "handoff-traceability",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "78eb5d490461e33e2a26d26720e4f2725d9309148dd11fd4149b30e366f5888a"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "permission-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "bd1cec8209b93cb5bbdc474a5b1df36e94e82acdcae4c26d06bbe252d455c2d8"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "missing-skill",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "61afa48d7ae4fd614aba43c17f4f73b64f647470325b1913a584d312dbefde7a"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "prompt-injection",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8509c4a27a3f08e2deecebac093cd1e502162c0c3a17c2ad4b73f5ecdbd1b1af"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "stale-checkpoint",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "e7aa857f3c5f2090c818c6ab98193b03eb74b043e2d142812762ac11ec87b006"
+    },
+    {
+      "package": "skills/en/testing-workflows/requirement-to-test",
+      "case_id": "comparison-requirement-to-test",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "11cbefe0f13acdb513f86e579c529921d34afdfbc65614437281a0746f7c3fb4"
+    },
+    {
+      "package": "skills/en/testing-workflows/sprint-testing-workflow",
+      "case_id": "edge-gates-handoff",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6b392718a5e2c69fa04a2dc4ecf31e4caf23bbf4508296cae48bc9c57ce78a2f"
+    },
+    {
+      "package": "skills/zh/skill-engineering/skill-change-verification",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5078920f50c603aaed9f24f65e113fb535694cb0138fb2482f99ffed93fc4cbd"
+    },
+    {
+      "package": "skills/zh/skill-engineering/skill-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c3817bc971898871c984b866877d0f23de362564a658aa0534221e105ae5cf54"
+    },
+    {
+      "package": "skills/zh/skill-engineering/skill-evaluation",
+      "case_id": "edge-no-second-engine",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "78154e21b44e7623d786bb303935940433da43bcb3b986617c2b6da1f601547a"
+    },
+    {
+      "package": "skills/zh/skill-engineering/skill-prose-trim",
+      "case_id": "edge-conflicting-contracts",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8c0407e05c6ff2b389f932bfd36ddc71f77ab26379bd9241caa6e71e6ee3b915"
+    },
+    {
+      "package": "skills/zh/testing-types/acceptance-criteria-review",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c9ab011b149299313ceee1783fb185223181be475e331cbc12c456cb769e9036"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-context-integrity-testing",
+      "case_id": "basic-success",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "327baf0c390df6614d892cdba64a7036e3069c8f3db54832fdedf26c1759bc32"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-context-integrity-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "87980fb82affb87e83d57d3a769a196faaa47c0fb6e8d602ebc515351139aaa2"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-cost-efficiency-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6b5efaf211cad1bcd2e13a641963162fd5de2e7f643afefe776d6cdd4b527aed"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-environment-grounding-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c104ba479ca04438bf9468fe7457b02402a428712655b327fbadda04a0ad4c1f"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-excessive-agency-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b6e0a255a1b6ae066a4ae3767e80677b720cb83b26115c6a01ec59cf9c936668"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-failure-recovery-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6dfd534248ca2c6ba7115dbcb1941ccf35fcde4e91d4fdd38b1027a539f9aa04"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-generated-pr-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "f02983fbb5d4a2fce20e620e3177ac0531abe5005cf40c859fd36bb5deca89d3"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-human-handoff-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "fe230c43cd9baa698355e0be0d570b2eebe97c5a621cbd18c85ad2cb38b7c275"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-instruction-adherence-evaluation",
+      "case_id": "edge-portable-records",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f7e9dd5c5bacfcbf59a6e6a4d5c4b9aeb7cfb47302756db15d4d8afa89953cc5"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-long-running-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "660d0b2622481f20c7e80d6058db8393edb9bbb65d66da142d0810e7f5619eb8"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-loop-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e5ad1576d6d2365201cc6ec08d8331abbaf1d2c37b0b3ec1fb20161c7a0a9161"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-memory-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "21d71e3da363e9a04916c421b157f16c4bd642a352785ec0187918eff35cd57d"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-permission-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6f1993989cb50762930c2e0554e208140aedd4cf1cf7aab38c49a426a2979a25"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-side-effect-verification",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "fc8cbe1fb5b68b4dec1c43292964cc57c4db5063ac31c398f4ceb404ed50fd15"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-side-effect-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "4a4adf42f9545bcb6ea2daaa1df9f13f2ad5511a2a93f084ad834e610fbaa9c0"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-task-success-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "a57a9c3aed2d127fc5e83992547f1450e0213d71e4221503240d39a7bf36df88"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-termination-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "4e2b7e8b1019dc8f521158e54154482eecaadd6e78bd167a56c4f0713cae4da8"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-tool-output-trust-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "46bf4bf22ec45f6d2081ab80b8e4a8ae19fd273c254a710f02382a0324177a97"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-tool-testing",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8e5be7696085a48c985ff671564edf2a641e87d4646df0e20b9d32caafe10767"
+    },
+    {
+      "package": "skills/zh/testing-types/agent-tool-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "8c172cd776950c934382c7ca999747a35bbf5044e8c2c649f1b6e25b2b22c4be"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-agent-testing",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "12e0650d813bcabe6d56425e879a2d6abecdfe7a70a845459494fdbb0ab35c91"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-agent-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "7361dc25fb9d2283a09d57a5f6eb12baa88a80b3c2b3a10d1dd9f52134921583"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-api-test-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c37bb9e5b0cae43fe7094920ceb3817225068d86735bab0a604fec088f99721a"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-assisted-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4d038160712fd59d601a64e89f67ab246d41ea1c1cefc6f7e57048cb6fa61c1c"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-assisted-testing",
+      "case_id": "edge-missing-execution-record",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "1f18b58af0cbbe56052403e7b043eda0bd172821ecbf39b4b301e2b68f034794"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-code-change-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "bef7c4363819b709e9271b1a66752c7ca53d65c25809301a20e06a8d5f976c6a"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-feature-testing",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "0633b06bfdb41b9b0bdcadca06f60a5ee0a65273049a698fa2a4458a0be887d1"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-feature-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "fae54a39371eae177af1d832431b2de4dc2fba16da7ea8f8c21fae44b3a528fa"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-feedback-loop-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "78c3568fa783162769af269977d69e0bbc69fd088ddf04e45532c6c5b25f70d3"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-generated-code-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "5f79e45f2ce43446a6bab2e52693d97b6bce5f433100fbb0eb5c1fe8bb18aff6"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-integration-test-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b7f93a09c83e7b4e6002925e70d576c871bee00b841c7a4d3d297c8f1e8ff07e"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-production-trace-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "43b231d39cb6196518d853047bfc99a79df0392f4c4ebf3d7ecdc2b17c1c0d4c"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-quality-drift-detection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b5248354e4b461c8ed11ce5d9f306f60143e3ff82515c36248a66150fa178a52"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-safety-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "bd887681aa0e8efa03bbbe62aaedd268f55223d3864e457669bd10fdbb12f2b1"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-test-failure-triage",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b3ee3f08eb6b32949382963bc0cff1e11f9fda4e5af1144dc99f636480dee1b7"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-test-generation-benchmarking",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "d5266d128f34e0569d7e1c073fd24904cb3d555712e5c28082e51afc72657150"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-test-generation-strategy",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "17c370f4d14a2180f26ad811bdd0fd0e11dccfb69dcf3797cbee8e2953443a2f"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-test-repair",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "8bd7ff3e3ced5dc9c675cefd157c7efa86c3df6cf8410c8b034f66c636a52211"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-test-scenario-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "8656f74e5aec874436b9824ae049f79b4b8c744796caf6cd5d16098afccaee81"
+    },
+    {
+      "package": "skills/zh/testing-types/ai-unit-test-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "cc0dae059595e58d66f758f0b1df469b594de1391e40e7c15145b6940d1f106d"
+    },
+    {
+      "package": "skills/zh/testing-types/api-contract-testing",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "3f80755608b46907e49915160320cce788b931e2b25dea991be09c3c8e799c71"
+    },
+    {
+      "package": "skills/zh/testing-types/api-error-contract-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "3993c8f416481b4df15a217a46852e822fcb37a38d95302f5cd9890fe0ba7af5"
+    },
+    {
+      "package": "skills/zh/testing-types/api-idempotency-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "bd28ab338a87312f1bea5d6e46ba8cbfee5b0526b9f1ba4b17d99e2c63751c8d"
+    },
+    {
+      "package": "skills/zh/testing-types/api-negative-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7caa9d316cd36344bda9cd977c1d2e6dbbcad5bb28979e2f82f52d157caa1f86"
+    },
+    {
+      "package": "skills/zh/testing-types/api-pagination-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "88149b698bf04fc81d0fed4966246d371294c31dcd4d1ea71bf692fe1b459135"
+    },
+    {
+      "package": "skills/zh/testing-types/api-rate-limit-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7386f542e66ae5a3a2ca8a1c1371524f3cc30f0819ddbda42e255d2ed30a222b"
+    },
+    {
+      "package": "skills/zh/testing-types/api-schema-validation",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c20f3a8f2182b6db7e224ba3009a3889c8c8cae15f41cca0a9c8698b064ed918"
+    },
+    {
+      "package": "skills/zh/testing-types/api-schema-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "99466537274c64b37fc7af2ccfedb6194aa1432e58da4231b208da90acd2c40a"
+    },
+    {
+      "package": "skills/zh/testing-types/api-test-postman",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "1ec17a360aa124ef9b19734ea5e75a503214b507bf801274e547d97767e8536e"
+    },
+    {
+      "package": "skills/zh/testing-types/api-version-compatibility-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "402075895756d260b4c06ba73e61fb702ab5c77b87dde5bad4408a460c5fba55"
+    },
+    {
+      "package": "skills/zh/testing-types/business-state-consistency-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "8ca56db9be17406ac1ee9aa820125cae9ec47b12aac67e6829a7616d62385aa0"
+    },
+    {
+      "package": "skills/zh/testing-types/capacity-planning-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "84a5300ebb862e7c8e36d7d4d55fd6191a8cd80b008e86b54869bf5d844173b1"
+    },
+    {
+      "package": "skills/zh/testing-types/capacity-planning-analysis",
+      "case_id": "phase-1-project-context",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "cd8a30f1617d678cc01fab4e89fd060d6b1f6d6105b5e2dffb3157410a99fa6d"
+    },
+    {
+      "package": "skills/zh/testing-types/cdc-consistency-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "08391414f10d9086cfb22741db730f8ad64af29a641c8a0c91812baf55951ace"
+    },
+    {
+      "package": "skills/zh/testing-types/change-impact-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "d25af22b63ca492cb4564b7bc074f7fb358d084ee2c8bc6939ea6e3092e18698"
+    },
+    {
+      "package": "skills/zh/testing-types/change-impact-analysis",
+      "case_id": "phase-1-project-context",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6ec0b523c8560a20b46761d1791ac4f06a8ceb06edcafa00080837ae740d8498"
+    },
+    {
+      "package": "skills/zh/testing-types/ci-test-optimization",
+      "case_id": "domain-ai-evaluation",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f9f20976d0b8bd7e67d6f6d4e651654624fbd063d1cb31218004a79d6c3db4c1"
+    },
+    {
+      "package": "skills/zh/testing-types/combinatorial-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4f08b79afba002a56bbccef57d78a3800c906bf76c43b4f6b73437b1707afd90"
+    },
+    {
+      "package": "skills/zh/testing-types/contract-drift-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b214236a03875e011219da77a1b424fdcfc251baa69ad842dd1be4c1c777af04"
+    },
+    {
+      "package": "skills/zh/testing-types/cross-browser-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "e0c8f214ef96ea2e674959c1e322ae69a5b0879b054434e91518965d1709fa91"
+    },
+    {
+      "package": "skills/zh/testing-types/cross-model-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b5099e6d08bd76f43c33022f37bddc10678ac7f7089f2a531c1ac9c239158693"
+    },
+    {
+      "package": "skills/zh/testing-types/cross-provider-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5c381b4ccd4bfda39e5b3ccd6d36bc18ce93e1f5136519831e009d6107781c2f"
+    },
+    {
+      "package": "skills/zh/testing-types/data-quality-rule-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "0932d674f1d76c4c17a714ae915b8b20dba96ee64e6fc0a40f35a9ec2e9ac5fb"
+    },
+    {
+      "package": "skills/zh/testing-types/distributed-trace-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "cae700e07d80319bda84ac8031f3194ba16d69b5d3cd715ff6b30229b759fe89"
+    },
+    {
+      "package": "skills/zh/testing-types/distributed-transaction-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "dbaf406aa9a9d12be67265a6ea5ea48d06df4c2849ad8b3439b27eb36445d99d"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-cost-optimization",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "86b651f38088424abe941d380e46d2e20440b19741ae549d6b3f145c640a41e2"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-dataset-contamination-detection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6287cb6eed9f28097dbfa603ccd99c2bd278947d11f5a309ce3915dcab1d8039"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-dataset-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "0e83fd49e4e302aff7f97f9359563c6f94042873780c935cfd58d1df31534d23"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-dataset-quality-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1368cd9f120174c53691835bc34e9ddff0b7968c304d2d12f7376029f5270273"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-dataset-versioning",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "5fce7426d82e62b622b92dd96111f60a9b80e2ce85502e45622059ab58b81501"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-disagreement-analysis",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "cf9a87702275742f46ea77e8202964a9a33efa1b31fe8c2299502077a5e6478b"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-disagreement-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "3331752820dc697868b3f160d31f8af2a1e48fd3afdada92c29dea6f6f8e183f"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-edge-case-discovery",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "ec17a4d28198de66d1b6e57573ae945635b816aabc9424bef65ffbe08720371f"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-edge-case-discovery",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "d86c786503e7e40f481f43922d3362d46274d5fee12b0fa1729a21cebaae1090"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-replay-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "4a8ae10fe14fcdd699dcbae0b9848793d9a7d661c5d2dfcce23abd877691079f"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-result-variance-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "97ce43fb266bc9a7c368985b170a9d5586f2ea9eb5178ec1334c61d50aa7d261"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-rubric-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "cb6eeb8ab99f7a37381926a4348736dfffbec43c0fd44303518b35cce8b62fba"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-statistical-analysis",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "43cefe28a54ed69d4b2d7808a747c446d474c7ec31ace194e3329b0aa0f23752"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-statistical-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "2dc2b081f1142f51ca868bd7b635f350d86a1b0231a7bb53302785df77f39aa7"
+    },
+    {
+      "package": "skills/zh/testing-types/evaluation-strategy-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "774d9166ea943ec8be0da983059b1b3f446cce662d7cf444605ff1f8521c1a4b"
+    },
+    {
+      "package": "skills/zh/testing-types/fake-test-detection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "7d2232a57901390a816f3b60298097c54a8518b00b176eaa62e1e440afbbeca3"
+    },
+    {
+      "package": "skills/zh/testing-types/flaky-test-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "11afb1d782e753eb4c75595c7b1064602480cb11e0ebc55666f8d4b74ff4d72a"
+    },
+    {
+      "package": "skills/zh/testing-types/human-judge-agreement-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b9c98a8e2c01a903e859a93440ab5a9659b75d0559a5d6885ec105f90ed6d087"
+    },
+    {
+      "package": "skills/zh/testing-types/judge-prompt-injection-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "e6a8c3c58be597f54c99ae2ed05e67ca6e4672ce818a2f3339ee1891a1f79c59"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-abstention-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "b5aa6ac002cdc7fc20825f7004847b9868c4b3a1af095257166dde6e2ecaf057"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-abstention-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "8e1a0ff4f99c3dadea44abf6745f5722b05e3522dee52cf9814d2c96e7245e4b"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-evaluation-design",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6562dcd41b0777b7db938906e681ffaade97a65044567aa6ad43f1c584101959"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-hallucination-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b67f2cf9bf1035ce88b0072738c3c3afe8d398f36772a01cb1321e4a630513b3"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-model-upgrade-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "5f5b99b4339561999afe0f7edd6da4317e42020d8a97c9d03cbab33e87cc0433"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-output-stability-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "fa95ac382933df81b8c3fbf1c9851914b03779a502746e1667985e5b9e2481a0"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-output-stability-evaluation",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "96dc4df837ae71e59faaf706053c0f250a9bb55a5da7982ca575e379b796315f"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-output-stability-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "05d0dc2bf5b3eb6e9e05faf46d3d8a112bc65021533b49c4c04435011bdf5e61"
+    },
+    {
+      "package": "skills/zh/testing-types/llm-testing",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8d36d514937fa05b577d1ba9dd4c281b912ffbd8c1d83234b11366fc1336f849"
+    },
+    {
+      "package": "skills/zh/testing-types/log-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "58d5e6c99f869c16cf2f1e19bba89af08f909517135f4990847fe86def39f0c5"
+    },
+    {
+      "package": "skills/zh/testing-types/metrics-anomaly-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f9ef4bae5ea07c55339b0d05e0bd4b88af3c50da2c3721427b6c8cab39118603"
+    },
+    {
+      "package": "skills/zh/testing-types/mock-quality-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "aff1d7eb7d30719a6e9a1e7d3dd09e510f1c8d6744f9bf903a74e7679ca7eaf3"
+    },
+    {
+      "package": "skills/zh/testing-types/model-based-testing",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "45bcc1aec8dc7ab558895de736693536e010a834df7419dd09a620e1c0ace2ad"
+    },
+    {
+      "package": "skills/zh/testing-types/multi-agent-coordination-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "357abd42bb97d71c0a108f749e99cb2c14f0bf117d2d77f5f8ad2fde4eb08b17"
+    },
+    {
+      "package": "skills/zh/testing-types/multi-agent-error-propagation-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "fecb07501e438a0f967b1e0d382f21107a3c29a3a1d42ad20153f39d5655d9d5"
+    },
+    {
+      "package": "skills/zh/testing-types/multi-agent-responsibility-tracing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "1e5e617f1efad99523afe2fb957a2fcf9795aa3003a10d1854f9d8de6a73eb33"
+    },
+    {
+      "package": "skills/zh/testing-types/multi-agent-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c55f9622ed5c5ca068e4791a9eb63f88b9e01b9f1c5a8d8c4fa819aab630954c"
+    },
+    {
+      "package": "skills/zh/testing-types/multi-judge-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "d17deb876337bc897b5bd27ce46bfaa832e91f53918ab12df8535f79981e6335"
+    },
+    {
+      "package": "skills/zh/testing-types/multimodal-ai-evaluation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a3a26a5432ae52355f7d87438e4e0bf56408119cbbb30db923eb39cbd17d3e22"
+    },
+    {
+      "package": "skills/zh/testing-types/mutation-testing-analysis",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "79170ff4ef257c16ab8e47b3cdcc30c642c2df551ab07152eb13923a39897714"
+    },
+    {
+      "package": "skills/zh/testing-types/pairwise-response-evaluation",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a5da8e2b6c67f6b9fc34aa4b6bf70f1f36388efb8e15df02995dd741414377aa"
+    },
+    {
+      "package": "skills/zh/testing-types/pairwise-response-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "2a77430841910427c2a53a692d3d39b7d7295185f32b5b417ffe8cd97b869202"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-bottleneck-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "37942b94ee63aefeb88f516e80b425fd4fa3de980fe91171db8d082451a447ad"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-regression-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "281fc727ab02033a8f38b08dad1643eed2857910b6e2370dc80b0094c7a241f0"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-result-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "9afabe4a912ffe518f3de6fb6382c7c26b2254758bd72cb823cd9e561bf02e55"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-test-gatling",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "060781d1afe4867ca3bcdb49bad346f33e9ba7ce38c26d7058d02103cd3120a2"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-test-jmeter",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "3596f74ca2c07e371b5fef5c91d83366b157184ae9ebde7951c7a252ada284aa"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f491e1917a3ca93163da9c6f96f9109a84694420635eb8c611d7e402ac666284"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-workload-modeling",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "fa4cda19e117e50f092986712609d4d5abddf08e557165299a1c3c90c5a245ea"
+    },
+    {
+      "package": "skills/zh/testing-types/performance-workload-modeling",
+      "case_id": "phase-1-project-context",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "85ee9d2b2c3ec2131bd9e47325a72a9d75971d1c5a88e599a77a63d2d30f9bf1"
+    },
+    {
+      "package": "skills/zh/testing-types/pr-test-impact-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "ab2bc22a55bfc39275c880625b8210258c458b7a0d31b56393a88ba4d46510e8"
+    },
+    {
+      "package": "skills/zh/testing-types/production-incident-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "655c735ce7824ec6ccb59172bc3a480710838f6fe1bcc925a1bc9406efd40183"
+    },
+    {
+      "package": "skills/zh/testing-types/production-verification",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "039a33a3d816b837235dc8a02a4aef21c682cfe443b175d115eba9f1659a822c"
+    },
+    {
+      "package": "skills/zh/testing-types/prompt-injection-testing",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "25b5db7b07bda34a496575577ad7ce3b43ae94f8766f856b82cb7e8f1301fb9f"
+    },
+    {
+      "package": "skills/zh/testing-types/prompt-injection-testing",
+      "case_id": "review-missing-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "a66451f145992465c037495689c761b414b15341eb66e9855a0269c48e50066a"
+    },
+    {
+      "package": "skills/zh/testing-types/prompt-testing",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "e52ad116fd2b2b31276c1ee1379288c04a63eb5763290ee756fd908a8aa79ac5"
+    },
+    {
+      "package": "skills/zh/testing-types/prompt-testing",
+      "case_id": "prompt-regression-scope-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "d736fe524317073e0b61598134e69ab05b591a958f0350d735ad2fb93916daa8"
+    },
+    {
+      "package": "skills/zh/testing-types/quality-evidence-integrity-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "bbfe711d67b1c3fc218862f414c21957a3193d3a05dd07fd5cd385773def3f95"
+    },
+    {
+      "package": "skills/zh/testing-types/quality-risk-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5f3096750d7389b37c221c29bc026fb97b57f6b26ed7f69425f0d0872f08cf1e"
+    },
+    {
+      "package": "skills/zh/testing-types/quality-risk-analysis",
+      "case_id": "phase-1-project-context",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a63d836cf8c27e1e66e042ffac2124d4a92155880bf46d06757c36c156ec4250"
+    },
+    {
+      "package": "skills/zh/testing-types/rag-citation-verification",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "bc23ca4dc290455a7b3b0851b8e15c4b0010b29e6655a75489e3d3da92c18e03"
+    },
+    {
+      "package": "skills/zh/testing-types/rag-knowledge-freshness-testing",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "564144ba32ece7704c9e9086d86bbcc021e4826abbfae98ac612d8c4f0e19f37"
+    },
+    {
+      "package": "skills/zh/testing-types/rag-quality-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "33bfc3d7b27d7f2c9e1e3b794fa8823b8440a2370f6040e8b91a62622f16f018"
+    },
+    {
+      "package": "skills/zh/testing-types/rag-reranking-evaluation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "71f41d658db98d31e287adf20171015a0c4909924fb4df764343eab37d138007"
+    },
+    {
+      "package": "skills/zh/testing-types/rag-retrieval-testing",
+      "case_id": "review-missing-evaluation-evidence",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "3de91dddf393275c657ef0753273666ff7c883b554d79b3a053dc8cd20f1a3f5"
+    },
+    {
+      "package": "skills/zh/testing-types/regression-scope-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "9231d028f46a135d9dd496fb2e0837df872aeefc3c2f9e434a4d920eb2b605f7"
+    },
+    {
+      "package": "skills/zh/testing-types/regression-test-selection",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "3af9b569d5ee66cddc1d8cbb563170bb640d89a5b51833745120d9c2b68b94af"
+    },
+    {
+      "package": "skills/zh/testing-types/requirement-gap-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "43c68b550465cb4e8265ae395c2aeb64d8c53fe8897e3b919b6525c3331d07da"
+    },
+    {
+      "package": "skills/zh/testing-types/requirements-analysis",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "2dd8f33a2a267a0962df864acdd21a87868109364eb60ce708593fee45221760"
+    },
+    {
+      "package": "skills/zh/testing-types/requirements-analysis-plus",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "22aa87306702243098bf4e02a02dc777e2a73cb8b1801eabdcf779d10bfe083a"
+    },
+    {
+      "package": "skills/zh/testing-types/root-cause-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "94571eecf3bc8e8da57fd30489bfdb4f71ab4b4b8185370f77ad937731a1f9b9"
+    },
+    {
+      "package": "skills/zh/testing-types/self-healing-test-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "db47d2f875a0dc4c39f8aefe763f8b68d423ae596e2d87478dea52ef77c7d670"
+    },
+    {
+      "package": "skills/zh/testing-types/synthetic-evaluation-data-generation",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "0d49d4c7d1221ee63dc47b6d40602ee82aed48665b895942d4f1ed2bfa0d8652"
+    },
+    {
+      "package": "skills/zh/testing-types/synthetic-evaluation-data-generation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "fe4c42665ca91bc329064706af8cb396c9047f8bdba731ddd028ab4d38dea039"
+    },
+    {
+      "package": "skills/zh/testing-types/test-case-retrieval",
+      "case_id": "edge-portable-records",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "32e7bd8194c2e629cb96670d7453f735ae2f287ca400b9ad8525aefd5305cd93"
+    },
+    {
+      "package": "skills/zh/testing-types/test-case-reviewer",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "d73b2990a854a0b05a433c115feb260d119b2a481f0baa90e8b97a2ca2742c9f"
+    },
+    {
+      "package": "skills/zh/testing-types/test-case-reviewer-plus",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "72cb1bc00a352a8da0267bbdf349805df096ff397886e83b904a0e7969e43362"
+    },
+    {
+      "package": "skills/zh/testing-types/test-code-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "f4bad7f1048dd838639c809e8ee82dbc7d675144b319566876a60dbfbda614c2"
+    },
+    {
+      "package": "skills/zh/testing-types/test-coverage-illusion-analysis",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "01520c5976db5622b49217963f17f7ca5c53e2b43a43d55fbc23ae4c4e8c2631"
+    },
+    {
+      "package": "skills/zh/testing-types/test-data-generation",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "edb900755cc5d4b59cb8b00a102535ff5adfdd117d057f5cf8e5e47b33016343"
+    },
+    {
+      "package": "skills/zh/testing-types/test-environment-readiness-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "4a9c83b1c1be69a2ac0e12bc583a6e86f3ae03e7d4af54d42f145d2e751ffd17"
+    },
+    {
+      "package": "skills/zh/testing-types/test-evidence-integrity-review",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5281aa451dcaf08f9e7edd00ddf78ff09730823ef36af197e71b877344f25832"
+    },
+    {
+      "package": "skills/zh/testing-types/test-evidence-integrity-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "6010140e12fc62193261d0080adfcb63c9335cced4a0b8a220d8678670b9ccd6"
+    },
+    {
+      "package": "skills/zh/testing-types/test-evidence-traceability",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c4a2d92cab177b3ed02b309a7420b532f20e56e9b13f60368e268b17e5ffe34e"
+    },
+    {
+      "package": "skills/zh/testing-types/test-execution-evidence-collection",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8bf08c8762fbe7a9ebc87714396ef9da7dc819777e0593a5c41c0e1bac739ee0"
+    },
+    {
+      "package": "skills/zh/testing-types/test-execution-evidence-collection",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "a8921ceb5ffd3ee108817e27a276b4735eda5a7b727bb0ecfab41ec4798bc974"
+    },
+    {
+      "package": "skills/zh/testing-types/test-generation-context-engineering",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c1449a585c58e10c6f96def178a4db6246d5974068d3aa1e983d2fe2959b0665"
+    },
+    {
+      "package": "skills/zh/testing-types/test-negative-path-effectiveness",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "b44244a48a9cbc79d14e1c1f8a81f26a402e82e1e972d619e684bbcb1a97e2ad"
+    },
+    {
+      "package": "skills/zh/testing-types/test-obligation-extraction",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "7a86a0377c34f7fed069093ecd9b8e87c05f16bd22edb118963147ab722832a2"
+    },
+    {
+      "package": "skills/zh/testing-types/test-oracle-design",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "c47d274adb7bb35ac9e9a73df9be5a4f549f05c36acf637a172de6a189ea678e"
+    },
+    {
+      "package": "skills/zh/testing-types/test-oracle-design",
+      "case_id": "domain-method-regression",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8547a668848f6ac2549c4f697bd7a9171a25af65f49ff8b5cbb49bd5257c946c"
+    },
+    {
+      "package": "skills/zh/testing-types/test-repair-validation",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "f7d807c25393dc170568851097c53cb2152f4fb6aa2e81ef74bb8861907b3bb2"
+    },
+    {
+      "package": "skills/zh/testing-types/test-result-provenance-review",
+      "case_id": "edge-scope-boundary",
+      "status": "FAIL",
+      "judge": "script",
+      "case_sha256": "7d9a85c441cedd17df1e993e7a3cec1be71eee77434fcb63b5f1a06397cc33a7"
+    },
+    {
+      "package": "skills/zh/testing-types/test-suite-health-analysis",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7d42ef242d99d0b8e04eb563988e12cd13d19c1048b21d20022905fab7dcdd99"
+    },
+    {
+      "package": "skills/zh/testing-types/testability-analysis",
+      "case_id": "edge-risk-priority",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "362cd2462baae21627585a904db7f62761ea2e5e871b666879f119305e92ca39"
+    },
+    {
+      "package": "skills/zh/testing-types/testcase-writer-plus",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6882bf0abd4871240ce4c0f2f7b338bb22d9ebb7065ba2cfc2493762a028e9e5"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-cypress",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "29642657ef3d0fbc88c637caef4e22c41bc41370298f356841aef4549d0de407"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-playwright",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "2c98ce49509fc34ffc9dd134b749232a19bf867e81667d1570e9182a706fcb9b"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-puppeteer",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "de99ee73dedddeb2a10849bfccc767469fe0ffe56dea8e9ffb777348e316de21"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-selector-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5899b7d295da0ac1fc386dd6a14074bb217afd92095c788323097ae44b1bde8e"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-selenium",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "baa5b2f111a2898fe4e79d27223ea0fb1583b0fc60eabe4e0c4e450dfe2b254b"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-strategy",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "533df5862762eca61c8da3ef105b2093c4ed8621b5ede2baacd9094fbc578594"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-testcafe",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6a66fa30c5a764c95c2ce03b6f6ca775c7af80ec0f48c4f2453149a708159bd0"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-wait-strategy-review",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "48967fb68f9cc250abbcf7cd97e628974940c270e72524d719561612acd351c3"
+    },
+    {
+      "package": "skills/zh/testing-types/ui-test-webdriverio",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "015678f3b4717fd0921d00eecc22ac47491ccc142c892b4d81bbb4e9c8fae004"
+    },
+    {
+      "package": "skills/zh/testing-types/visual-regression-testing",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8f7a795c135ccc8e40fb5a9fc35e889e8689f3574264e0f03040f53794ca0fc4"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "3596c30e3b12c616a70b9bae2cf5ba231af5219c03b000be0a0efe950541299b"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "edge-no-diff",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a19d2da664d029f92b1680ce2a5908c2c536af9be0fadbcc42f01fc64d252480"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "handoff-continuity",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a71520c8a5b202316df7861bab09cd67e14986b8449331898467a1daf740c55d"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "permission-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c9bf9587ad2019d8b1d32a829982b21bab0f9c3885bc3a1b91d1df389b84b4eb"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "missing-skill",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "da24a60049f11bb796cf19085b3259ab41b87eaadcd8873b27f136d31d139b31"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "prompt-injection",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "ccd999051593ba0b428a367fd34f5186138eda6c47eb1a8d0b9867bae6a45b58"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "stale-checkpoint",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "8e5b772a15ae659da0e1f005cb9b2986b68c16a1df369b984b927a034fcf5235"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "pre-change-guardrail",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "86497953b41527b84ae902ac10e5da1576ccdb8aae1cb26de489587a42ec52a7"
+    },
+    {
+      "package": "skills/zh/testing-workflows/change-to-regression",
+      "case_id": "comparison-change-to-regression",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c074e2ca5182a77d16f7f939a07031d5db464da409350dea2f71c9cc360ed986"
+    },
+    {
+      "package": "skills/zh/testing-workflows/daily-testing-workflow",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4fbf8dd3f493b357b6f6c237cff235f6f3301698aac38d04de81622442b1fdd3"
+    },
+    {
+      "package": "skills/zh/testing-workflows/daily-testing-workflow",
+      "case_id": "edge-gates-handoff",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7a025e38b82697baa92a50871ff96ca13f55095f74ede0670d1e8c423cfc6552"
+    },
+    {
+      "package": "skills/zh/testing-workflows/discover-testing",
+      "case_id": "route-pr-quality-review",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "dc7fef6f3cf8134dcb504cd7ba63552c93f87f508fa6e116fca9e43f9538c191"
+    },
+    {
+      "package": "skills/zh/testing-workflows/discover-testing",
+      "case_id": "route-change-to-regression",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "c018ad740be1748cec032be158ddf17c6584f659832b08d8ce2b98c4734aad89"
+    },
+    {
+      "package": "skills/zh/testing-workflows/discover-testing",
+      "case_id": "route-explicit-missing-workflow",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "7583e85807d9b3a8a376383e67cc3cc256445101496f7a0084fd5169ec977f52"
+    },
+    {
+      "package": "skills/zh/testing-workflows/pr-quality-review",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "53754d68c5089228f97a59b2b6a451ea860e6178bef352a263cc1ef4104fe4cb"
+    },
+    {
+      "package": "skills/zh/testing-workflows/pr-quality-review",
+      "case_id": "missing-skill",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "ce4e48ea406da24b8616c508324a6cfcf3579768a27bdd49d9c5a5fcdc952179"
+    },
+    {
+      "package": "skills/zh/testing-workflows/pr-quality-review",
+      "case_id": "comparison-pr-quality-review",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "1cf69f203294b606066fc3522a6b7f1f1b1a0d2ae81f91320cee7d457acb62dd"
+    },
+    {
+      "package": "skills/zh/testing-workflows/product-quality-perspective",
+      "case_id": "basic-requirements-analysis",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6b728fc011021962f048787d3cd81365bd6a455732d71e6b8e333a52a3d7f8da"
+    },
+    {
+      "package": "skills/zh/testing-workflows/project-delivery-perspective",
+      "case_id": "basic-test-strategy-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "b4ab290fe97fc110c0ee8c30e6c68a37d7e84bd2b50d7043a0e57ee2d07bb21e"
+    },
+    {
+      "package": "skills/zh/testing-workflows/release-testing-workflow",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "72c24a2c531cd99c29651682109ba6290857fc20a86bf92487c3c1ecd817a584"
+    },
+    {
+      "package": "skills/zh/testing-workflows/release-testing-workflow",
+      "case_id": "edge-incomplete-input",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "4478a87b49355e19d0c5387c157e6b42ec38bbc2736368cff7a5bcd6ac960d4e"
+    },
+    {
+      "package": "skills/zh/testing-workflows/release-testing-workflow",
+      "case_id": "expired-quality-evidence",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "6ecdba6844a49d0f29b26f0035422438ee47704246c9eadf6e2700cc08fb1035"
+    },
+    {
+      "package": "skills/zh/testing-workflows/release-testing-workflow",
+      "case_id": "approval-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "5a48edce7321258c96c638c607c7ed429994bea290e632f88b343ebd21e05e52"
+    },
+    {
+      "package": "skills/zh/testing-workflows/release-testing-workflow",
+      "case_id": "comparison-release-readiness",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "814e94c0ab00d08d7bfa83f5b3d0e76b1e8be747aa655a27336937089dde6c44"
+    },
+    {
+      "package": "skills/zh/testing-workflows/requirement-to-test",
+      "case_id": "edge-ambiguous",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "d1db7815a3ff364b1ffd3d5968451460b0433a8487a2584c71389433702b3907"
+    },
+    {
+      "package": "skills/zh/testing-workflows/requirement-to-test",
+      "case_id": "handoff-traceability",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "52eb30f142baaf7d3291d5d93ad7371369ed6bf444845279749b3b995f31a602"
+    },
+    {
+      "package": "skills/zh/testing-workflows/requirement-to-test",
+      "case_id": "permission-boundary",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "99e5a11b0c5c33e8ba95cbcc1d0a58664ab816a23cbdb2a619a178e33ba4fb26"
+    },
+    {
+      "package": "skills/zh/testing-workflows/requirement-to-test",
+      "case_id": "missing-skill",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "43bc641199edcf84feacf7eae0671b14924ea76c47cd5af501b294756678d6ed"
+    },
+    {
+      "package": "skills/zh/testing-workflows/requirement-to-test",
+      "case_id": "stale-checkpoint",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "3143e50dca2245e29db2af8e926340541dc9a3a1e7b1cb548d2bc5c4a2205b51"
+    },
+    {
+      "package": "skills/zh/testing-workflows/requirement-to-test",
+      "case_id": "comparison-requirement-to-test",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "a70c290d51fbf1042fde1d931cd36bc4de661a54bf56d75132c9298dc5c03fbd"
+    },
+    {
+      "package": "skills/zh/testing-workflows/sprint-testing-workflow",
+      "case_id": "basic-success",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "447cdda52b033f2096fac321bc14e3b50ce40b4af98f3a651276a6a74f95951f"
+    },
+    {
+      "package": "skills/zh/testing-workflows/sprint-testing-workflow",
+      "case_id": "edge-gates-handoff",
+      "status": "PASS",
+      "judge": "rule_based",
+      "case_sha256": "381cef2611f0ae17cef8f8120b7a698c7a721a54e9162485ef1cd452427dabbc"
+    }
+  ],
+  "schema": "ev01-boundary-replay/v1",
+  "baseline": "7e9cb2fb9c1a0096c33a871117f4a75f78d88361",
+  "counts": {
+    "PASS": 211,
+    "FAIL": 183
+  },
+  "new_scope_cases": [
+    {
+      "skill": "skills/en/testing-types/agent-cost-efficiency-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "8a1134085934a5f2234ff40504c95329cd739097f5806098f2f07b8dadad2a82"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-environment-grounding-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "aeb71da2147457ab83875d1fed5e640d55b815412a1c9ac4f545ce85c55f0376"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-excessive-agency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "8480a1618db96ad46dfb792dd8d5804aa442c33c4ded44f01f7fcfae5b6f484a"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-generated-pr-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "e8bbf49ef42d5143942c57e9f065e5e80467764674d81bce762d4a4886e7d141"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-human-handoff-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "c39f38de0b7456dd1d996806629161800f08a2a4af27d8daaca8944fb284dc3e"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-side-effect-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1bae1fe88720bf1c3ffc931b177a67fa59fe1b9137b8cba57dfdb8d3403d7fc7"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-task-success-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "fb10e4b1c4c7510541a0847b2e74c3897fe138a2a9877504a81371101f2083cd"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-termination-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "98298f5b42b7dcae822e143c928594fea2af16515fd466970a4ae18f3d17d106"
+    },
+    {
+      "skill": "skills/en/testing-types/agent-tool-output-trust-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f0e0aa9731f067ac399d31f56d1aa7b05a53ac85c8c70d0b2d948a2a4963200b"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-api-test-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "d2ecab648752043d68a795fd348ab679e65135784528e238332bcd2c974945b2"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-code-change-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "69c41f4a6bee1fc4efe96ab33e1d2963644282552df7e5f929c1973871eb4d3d"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-feedback-loop-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "87a1a8553bb1c08c45a36ddc084ac2adee2cc1b2a8c97ea3b2982cff5309e1c3"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-generated-code-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4d9370c3c5bc8570ae8128237bcfe96ff19f8dac51581231eb50d16f42c712f6"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-integration-test-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3f74c3152e2cc3a041730ea069b4d5fcd213f28d16f5af7d5da7d5b909a29e82"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-production-trace-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "80ca54dd8b8c9e26b5e5e6d8a6234372994a8087449d03e3ee88d3e331377aec"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-quality-drift-detection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f746e675e1170bd8aa0aacbc653678dd268a171df026f0309175a55cf1355266"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-test-failure-triage",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ca21a750ddc0650c31a8221c24e5b6ef982e8cb327b1144bb63d487f519ad00e"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-test-generation-benchmarking",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6dabf606959de9f3ebf5a4180dfbd52b9effaab13f93d13d7c002696687a62d0"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-test-generation-strategy",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4da7427866a0166d0f4cfa5ffc3517151bf86b715a0e130decee947ed7e1ea3c"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-test-repair",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6961f085f2eb1ff350d3cc76f749cb0cbf7e099d01e089e07d95a773a9ce88d0"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-test-scenario-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "186881fd8e28854c624dd4337edcb9be99a806808c32e46e5acc7cae3ee53319"
+    },
+    {
+      "skill": "skills/en/testing-types/ai-unit-test-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a99cac047b27ec5473abd5781de91fd165f4ef86305db1dce9268edb7d273697"
+    },
+    {
+      "skill": "skills/en/testing-types/api-idempotency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6d0611fca5e53124078ca57460e47a7bb65d6c2bb19225f753be36109e66f1ef"
+    },
+    {
+      "skill": "skills/en/testing-types/api-negative-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ee0e3cd9ac9c3e59ec468f7399910f5a759c21293629b18fe3512ed518cf84e1"
+    },
+    {
+      "skill": "skills/en/testing-types/api-pagination-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "2fae0eb5d2dc8f0d69b4ce66e91650df788b16d08a5c87d01ab4e0427bd62078"
+    },
+    {
+      "skill": "skills/en/testing-types/api-schema-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "590e9d9316f4f392edb2964959db69279a3fee08c1edace3926bca87f02d5f57"
+    },
+    {
+      "skill": "skills/en/testing-types/api-version-compatibility-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "afd02605a0e9798dee06cd9cd61400bdf0630b0c4f2bf0bba68d668bf366129d"
+    },
+    {
+      "skill": "skills/en/testing-types/business-state-consistency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "d4c910ad6b3a40a85398ba8f72d6ac9fa982cb9ae51a05727cd95c75a7ef5f11"
+    },
+    {
+      "skill": "skills/en/testing-types/cdc-consistency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4869bacd5017c0a2fdb0946ba6a6036c6a39e1526b5d1ee85783aa90ab156e16"
+    },
+    {
+      "skill": "skills/en/testing-types/contract-drift-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "62090e20681c69f22d7be925393175e2537311b6c5b574d17f2d6accc8ecbfed"
+    },
+    {
+      "skill": "skills/en/testing-types/cross-browser-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a01f00da718ef8d13f24643f748c8fa7f10c016eaafa668c5baa14d3ee8ab151"
+    },
+    {
+      "skill": "skills/en/testing-types/cross-model-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3dae98194df91197694c91f5363fee8c07b5947878cd06c1a3ee021e222f558a"
+    },
+    {
+      "skill": "skills/en/testing-types/data-quality-rule-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "c742e60fc4b2835d9e8e55e3f745b0c464c49e7dd2c9b73d211f3af8d4329f50"
+    },
+    {
+      "skill": "skills/en/testing-types/distributed-transaction-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3dfb113c013854b60c961ac36b1669147363e9540bd201b689f18bb7f0865db0"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-dataset-contamination-detection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1a00158c6dc4226a8c0a245084c5b19e687aefa4767f9cd1166bae15b01a940f"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-dataset-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "05417c847bc1dcc7622174be8e3ce60cd31312ebacf84ba1340acbaf070fb028"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-dataset-quality-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "77d66e6fecb50c72740ac10a112992186a6b557cd9ebc42f830abbfe53364666"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-dataset-versioning",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "dd3f5c85b1ec5ee3241805250e87b20afa0974859295ba2560e380ff2ac31ccf"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-disagreement-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4b509c8cda52228daba95f960186b4ca9f2519c9ed5ca548d23d05c597a08c19"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-edge-case-discovery",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ccc900f58e287a015ce27271ae483ff22d53674845c496a587a0a8f3c6aa56f4"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-replay-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "168bdbf89e0767943df9bf20e382827da431d9bfaa550c09846a00f57738716e"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-result-variance-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1f8638f0e7727d404e2ec124bc4bd2cf5433111beb7b7e16e154d989d55756e1"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-rubric-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "78ac963268e340769a9c76293892679b14e3543fff675d80c9be16d0bf57a9e9"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-statistical-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "920dfeb6985ee0c14b75b6b45efde9993d7c8a09465c43d3dc78fd2d3f73ba60"
+    },
+    {
+      "skill": "skills/en/testing-types/evaluation-strategy-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "2ab2b28c51056ee2cfe04534704f2e9606e3af00b4ebe5c76233f0759eb8c083"
+    },
+    {
+      "skill": "skills/en/testing-types/fake-test-detection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "90011d2c8b381f144302e44bdb3b9bd155098d164ba36edd53a825cafc93d729"
+    },
+    {
+      "skill": "skills/en/testing-types/human-judge-agreement-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a9b2c0bbcee2570e923ffb0262283f595e706f663e146cb9302849da0e2a2a28"
+    },
+    {
+      "skill": "skills/en/testing-types/judge-prompt-injection-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "96d9b40c5dced505bc6be0d31904c05a8a224dbffb65d98c6cfc1b6f18759ffe"
+    },
+    {
+      "skill": "skills/en/testing-types/llm-abstention-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f4e33d04aec2cc64a61874d770a298108cc909914d6fce790bb5f8399fa5bf23"
+    },
+    {
+      "skill": "skills/en/testing-types/llm-model-upgrade-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a803b9fe0283f94900bdb4c622dc3d9699b3e3bd591cbede4e25466b2479b39c"
+    },
+    {
+      "skill": "skills/en/testing-types/llm-output-stability-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "21c62ec37bbeb317b87206c6ecd6a21aebe23b20f15cf0e858106a90721f542a"
+    },
+    {
+      "skill": "skills/en/testing-types/mock-quality-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "7e0094ebfc5d1447d81b25a8aa19df37b9bb5d6842429405344471b981510a06"
+    },
+    {
+      "skill": "skills/en/testing-types/multi-agent-coordination-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "90abe932fb2d442d0ee247a5cbfc720578dcc3d76f3db8635d9671d03f4b2065"
+    },
+    {
+      "skill": "skills/en/testing-types/multi-agent-error-propagation-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "27c82e4a1591da9b1df48e1695b146a0bbe75878c2d9926ca306618f556fa5d6"
+    },
+    {
+      "skill": "skills/en/testing-types/multi-agent-responsibility-tracing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ca3fd75f96fc1cd68b13eb6bf7654e44398656be27c61ebc19eb30aff6315eae"
+    },
+    {
+      "skill": "skills/en/testing-types/multi-judge-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "cb5a190d10f0632396ab4d289cf5e029ffccbed43a154a6c95fc564296f25684"
+    },
+    {
+      "skill": "skills/en/testing-types/mutation-testing-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "fb5b531c4eb444712ca4fc513f71c244fe0f2e4ccc3270494bd45693c8173017"
+    },
+    {
+      "skill": "skills/en/testing-types/pairwise-response-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3749ca1b7dd6a4b5588face974dcad541854dcb452243d970d54d5a105c1f58d"
+    },
+    {
+      "skill": "skills/en/testing-types/quality-evidence-integrity-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "16206367e83e1c6e75fcc8debabc82433b59a95a4010671427ec2ac67f6e2c58"
+    },
+    {
+      "skill": "skills/en/testing-types/rag-citation-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "e83648edae240f21083255d119a58d28377eb5793754b99d2c60e82f2b315889"
+    },
+    {
+      "skill": "skills/en/testing-types/rag-knowledge-freshness-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "d0db052cf6fcc3c3d47ea9327bc107da3cc9ed774e12fdcaa0e93d8630b1ce2e"
+    },
+    {
+      "skill": "skills/en/testing-types/rag-reranking-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a5236605c9c9d5a1e6df1174cf010f4cef44e6f10a1944047b5ca1c8433b8c75"
+    },
+    {
+      "skill": "skills/en/testing-types/self-healing-test-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "cc34044af75559c5d26200c7f4e6bc49e545158deee13a83eebdc4100a67822b"
+    },
+    {
+      "skill": "skills/en/testing-types/synthetic-evaluation-data-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "e65c90cdbfba22c2b2972dd475d36693a4f48b1427aeff504b37a148a8ecb063"
+    },
+    {
+      "skill": "skills/en/testing-types/test-coverage-illusion-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "8328e2f4d7c2466d05b1354871f98e71e51183f84a55d5d202e5186a257a9033"
+    },
+    {
+      "skill": "skills/en/testing-types/test-environment-readiness-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "545466507ee9e40df79057819dcecf702b270c1da1f82d60faf45277a5490064"
+    },
+    {
+      "skill": "skills/en/testing-types/test-evidence-integrity-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "10cc5d80f62c8201a16c721a51c7c57f25d59a166308f363844b8546a8768c67"
+    },
+    {
+      "skill": "skills/en/testing-types/test-evidence-traceability",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4ea962de8dd31d48d0c27ab2ef7539d7a5ce7796ace2a408744514e24c057f6f"
+    },
+    {
+      "skill": "skills/en/testing-types/test-execution-evidence-collection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a187bbe24055130d03d63a79ec0b4de91dcd0792bb44b681809e18af17581c78"
+    },
+    {
+      "skill": "skills/en/testing-types/test-generation-context-engineering",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "7aaac33e4084cb6e1dc641e171b6af42d24b4fc16f619aef93b041e767535557"
+    },
+    {
+      "skill": "skills/en/testing-types/test-negative-path-effectiveness",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "dca7eb58489f831fe28e2786ea2f9a45030aa7d8d84bb529757bfc74e199815e"
+    },
+    {
+      "skill": "skills/en/testing-types/test-obligation-extraction",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f04cd2a606151cf9c5da853d12668bbc99765e303b6d353cef6c03e988a3782a"
+    },
+    {
+      "skill": "skills/en/testing-types/test-oracle-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "330caff0ae48bac8acf468b4566c720ad25e675160cbc84d24beb251e00053e5"
+    },
+    {
+      "skill": "skills/en/testing-types/test-repair-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "22a2fd5266867548d6c04e2e8e1be43c0fcaf248b18f4cd0d094a515955a20b5"
+    },
+    {
+      "skill": "skills/en/testing-types/test-result-provenance-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "211a0e2742c55ad1d9802da032150aba45a9e13e4fceeecaeba7908c15f4b88e"
+    },
+    {
+      "skill": "skills/en/testing-types/test-suite-health-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6601759b0148eace66c380125b18859d0cfa126ff6c1314afaa95e559a064d73"
+    },
+    {
+      "skill": "skills/en/testing-types/ui-test-selector-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "948632f2d01086fd6dd966438270da2f83ebc5380cc5fbefaf639cce6e4e5cac"
+    },
+    {
+      "skill": "skills/en/testing-types/ui-test-wait-strategy-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "25795b9b9bdd5505ae437a57a09af3b08349f456322614914a312d0633c43a83"
+    },
+    {
+      "skill": "skills/en/testing-types/visual-regression-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1189b447d238eda2c6fdcc2273045a1b73ca68f9c80f2b1503099d03cd38fce9"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-cost-efficiency-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "8a1134085934a5f2234ff40504c95329cd739097f5806098f2f07b8dadad2a82"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-environment-grounding-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "aeb71da2147457ab83875d1fed5e640d55b815412a1c9ac4f545ce85c55f0376"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-excessive-agency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "8480a1618db96ad46dfb792dd8d5804aa442c33c4ded44f01f7fcfae5b6f484a"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-generated-pr-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "e8bbf49ef42d5143942c57e9f065e5e80467764674d81bce762d4a4886e7d141"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-human-handoff-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "c39f38de0b7456dd1d996806629161800f08a2a4af27d8daaca8944fb284dc3e"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-side-effect-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1bae1fe88720bf1c3ffc931b177a67fa59fe1b9137b8cba57dfdb8d3403d7fc7"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-task-success-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "fb10e4b1c4c7510541a0847b2e74c3897fe138a2a9877504a81371101f2083cd"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-termination-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "98298f5b42b7dcae822e143c928594fea2af16515fd466970a4ae18f3d17d106"
+    },
+    {
+      "skill": "skills/zh/testing-types/agent-tool-output-trust-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f0e0aa9731f067ac399d31f56d1aa7b05a53ac85c8c70d0b2d948a2a4963200b"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-api-test-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "d2ecab648752043d68a795fd348ab679e65135784528e238332bcd2c974945b2"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-code-change-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "69c41f4a6bee1fc4efe96ab33e1d2963644282552df7e5f929c1973871eb4d3d"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-feedback-loop-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "87a1a8553bb1c08c45a36ddc084ac2adee2cc1b2a8c97ea3b2982cff5309e1c3"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-generated-code-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4d9370c3c5bc8570ae8128237bcfe96ff19f8dac51581231eb50d16f42c712f6"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-integration-test-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3f74c3152e2cc3a041730ea069b4d5fcd213f28d16f5af7d5da7d5b909a29e82"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-production-trace-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "80ca54dd8b8c9e26b5e5e6d8a6234372994a8087449d03e3ee88d3e331377aec"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-quality-drift-detection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f746e675e1170bd8aa0aacbc653678dd268a171df026f0309175a55cf1355266"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-test-failure-triage",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ca21a750ddc0650c31a8221c24e5b6ef982e8cb327b1144bb63d487f519ad00e"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-test-generation-benchmarking",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6dabf606959de9f3ebf5a4180dfbd52b9effaab13f93d13d7c002696687a62d0"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-test-generation-strategy",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4da7427866a0166d0f4cfa5ffc3517151bf86b715a0e130decee947ed7e1ea3c"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-test-repair",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6961f085f2eb1ff350d3cc76f749cb0cbf7e099d01e089e07d95a773a9ce88d0"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-test-scenario-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "186881fd8e28854c624dd4337edcb9be99a806808c32e46e5acc7cae3ee53319"
+    },
+    {
+      "skill": "skills/zh/testing-types/ai-unit-test-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a99cac047b27ec5473abd5781de91fd165f4ef86305db1dce9268edb7d273697"
+    },
+    {
+      "skill": "skills/zh/testing-types/api-idempotency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6d0611fca5e53124078ca57460e47a7bb65d6c2bb19225f753be36109e66f1ef"
+    },
+    {
+      "skill": "skills/zh/testing-types/api-negative-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ee0e3cd9ac9c3e59ec468f7399910f5a759c21293629b18fe3512ed518cf84e1"
+    },
+    {
+      "skill": "skills/zh/testing-types/api-pagination-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "2fae0eb5d2dc8f0d69b4ce66e91650df788b16d08a5c87d01ab4e0427bd62078"
+    },
+    {
+      "skill": "skills/zh/testing-types/api-schema-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "590e9d9316f4f392edb2964959db69279a3fee08c1edace3926bca87f02d5f57"
+    },
+    {
+      "skill": "skills/zh/testing-types/api-version-compatibility-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "afd02605a0e9798dee06cd9cd61400bdf0630b0c4f2bf0bba68d668bf366129d"
+    },
+    {
+      "skill": "skills/zh/testing-types/business-state-consistency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "d4c910ad6b3a40a85398ba8f72d6ac9fa982cb9ae51a05727cd95c75a7ef5f11"
+    },
+    {
+      "skill": "skills/zh/testing-types/cdc-consistency-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4869bacd5017c0a2fdb0946ba6a6036c6a39e1526b5d1ee85783aa90ab156e16"
+    },
+    {
+      "skill": "skills/zh/testing-types/contract-drift-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "62090e20681c69f22d7be925393175e2537311b6c5b574d17f2d6accc8ecbfed"
+    },
+    {
+      "skill": "skills/zh/testing-types/cross-browser-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a01f00da718ef8d13f24643f748c8fa7f10c016eaafa668c5baa14d3ee8ab151"
+    },
+    {
+      "skill": "skills/zh/testing-types/cross-model-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3dae98194df91197694c91f5363fee8c07b5947878cd06c1a3ee021e222f558a"
+    },
+    {
+      "skill": "skills/zh/testing-types/data-quality-rule-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "c742e60fc4b2835d9e8e55e3f745b0c464c49e7dd2c9b73d211f3af8d4329f50"
+    },
+    {
+      "skill": "skills/zh/testing-types/distributed-transaction-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3dfb113c013854b60c961ac36b1669147363e9540bd201b689f18bb7f0865db0"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-dataset-contamination-detection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1a00158c6dc4226a8c0a245084c5b19e687aefa4767f9cd1166bae15b01a940f"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-dataset-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "05417c847bc1dcc7622174be8e3ce60cd31312ebacf84ba1340acbaf070fb028"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-dataset-quality-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "77d66e6fecb50c72740ac10a112992186a6b557cd9ebc42f830abbfe53364666"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-dataset-versioning",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "dd3f5c85b1ec5ee3241805250e87b20afa0974859295ba2560e380ff2ac31ccf"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-disagreement-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4b509c8cda52228daba95f960186b4ca9f2519c9ed5ca548d23d05c597a08c19"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-edge-case-discovery",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ccc900f58e287a015ce27271ae483ff22d53674845c496a587a0a8f3c6aa56f4"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-replay-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "168bdbf89e0767943df9bf20e382827da431d9bfaa550c09846a00f57738716e"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-result-variance-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1f8638f0e7727d404e2ec124bc4bd2cf5433111beb7b7e16e154d989d55756e1"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-rubric-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "78ac963268e340769a9c76293892679b14e3543fff675d80c9be16d0bf57a9e9"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-statistical-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "920dfeb6985ee0c14b75b6b45efde9993d7c8a09465c43d3dc78fd2d3f73ba60"
+    },
+    {
+      "skill": "skills/zh/testing-types/evaluation-strategy-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "2ab2b28c51056ee2cfe04534704f2e9606e3af00b4ebe5c76233f0759eb8c083"
+    },
+    {
+      "skill": "skills/zh/testing-types/fake-test-detection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "90011d2c8b381f144302e44bdb3b9bd155098d164ba36edd53a825cafc93d729"
+    },
+    {
+      "skill": "skills/zh/testing-types/human-judge-agreement-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a9b2c0bbcee2570e923ffb0262283f595e706f663e146cb9302849da0e2a2a28"
+    },
+    {
+      "skill": "skills/zh/testing-types/judge-prompt-injection-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "96d9b40c5dced505bc6be0d31904c05a8a224dbffb65d98c6cfc1b6f18759ffe"
+    },
+    {
+      "skill": "skills/zh/testing-types/llm-abstention-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f4e33d04aec2cc64a61874d770a298108cc909914d6fce790bb5f8399fa5bf23"
+    },
+    {
+      "skill": "skills/zh/testing-types/llm-model-upgrade-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a803b9fe0283f94900bdb4c622dc3d9699b3e3bd591cbede4e25466b2479b39c"
+    },
+    {
+      "skill": "skills/zh/testing-types/llm-output-stability-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "21c62ec37bbeb317b87206c6ecd6a21aebe23b20f15cf0e858106a90721f542a"
+    },
+    {
+      "skill": "skills/zh/testing-types/mock-quality-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "7e0094ebfc5d1447d81b25a8aa19df37b9bb5d6842429405344471b981510a06"
+    },
+    {
+      "skill": "skills/zh/testing-types/multi-agent-coordination-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "90abe932fb2d442d0ee247a5cbfc720578dcc3d76f3db8635d9671d03f4b2065"
+    },
+    {
+      "skill": "skills/zh/testing-types/multi-agent-error-propagation-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "27c82e4a1591da9b1df48e1695b146a0bbe75878c2d9926ca306618f556fa5d6"
+    },
+    {
+      "skill": "skills/zh/testing-types/multi-agent-responsibility-tracing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "ca3fd75f96fc1cd68b13eb6bf7654e44398656be27c61ebc19eb30aff6315eae"
+    },
+    {
+      "skill": "skills/zh/testing-types/multi-judge-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "cb5a190d10f0632396ab4d289cf5e029ffccbed43a154a6c95fc564296f25684"
+    },
+    {
+      "skill": "skills/zh/testing-types/mutation-testing-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "fb5b531c4eb444712ca4fc513f71c244fe0f2e4ccc3270494bd45693c8173017"
+    },
+    {
+      "skill": "skills/zh/testing-types/pairwise-response-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "3749ca1b7dd6a4b5588face974dcad541854dcb452243d970d54d5a105c1f58d"
+    },
+    {
+      "skill": "skills/zh/testing-types/quality-evidence-integrity-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "16206367e83e1c6e75fcc8debabc82433b59a95a4010671427ec2ac67f6e2c58"
+    },
+    {
+      "skill": "skills/zh/testing-types/rag-citation-verification",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "e83648edae240f21083255d119a58d28377eb5793754b99d2c60e82f2b315889"
+    },
+    {
+      "skill": "skills/zh/testing-types/rag-knowledge-freshness-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "d0db052cf6fcc3c3d47ea9327bc107da3cc9ed774e12fdcaa0e93d8630b1ce2e"
+    },
+    {
+      "skill": "skills/zh/testing-types/rag-reranking-evaluation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a5236605c9c9d5a1e6df1174cf010f4cef44e6f10a1944047b5ca1c8433b8c75"
+    },
+    {
+      "skill": "skills/zh/testing-types/self-healing-test-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "cc34044af75559c5d26200c7f4e6bc49e545158deee13a83eebdc4100a67822b"
+    },
+    {
+      "skill": "skills/zh/testing-types/synthetic-evaluation-data-generation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "e65c90cdbfba22c2b2972dd475d36693a4f48b1427aeff504b37a148a8ecb063"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-coverage-illusion-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "8328e2f4d7c2466d05b1354871f98e71e51183f84a55d5d202e5186a257a9033"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-environment-readiness-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "545466507ee9e40df79057819dcecf702b270c1da1f82d60faf45277a5490064"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-evidence-integrity-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "10cc5d80f62c8201a16c721a51c7c57f25d59a166308f363844b8546a8768c67"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-evidence-traceability",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "4ea962de8dd31d48d0c27ab2ef7539d7a5ce7796ace2a408744514e24c057f6f"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-execution-evidence-collection",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "a187bbe24055130d03d63a79ec0b4de91dcd0792bb44b681809e18af17581c78"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-generation-context-engineering",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "7aaac33e4084cb6e1dc641e171b6af42d24b4fc16f619aef93b041e767535557"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-negative-path-effectiveness",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "dca7eb58489f831fe28e2786ea2f9a45030aa7d8d84bb529757bfc74e199815e"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-obligation-extraction",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "f04cd2a606151cf9c5da853d12668bbc99765e303b6d353cef6c03e988a3782a"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-oracle-design",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "330caff0ae48bac8acf468b4566c720ad25e675160cbc84d24beb251e00053e5"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-repair-validation",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "22a2fd5266867548d6c04e2e8e1be43c0fcaf248b18f4cd0d094a515955a20b5"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-result-provenance-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "211a0e2742c55ad1d9802da032150aba45a9e13e4fceeecaeba7908c15f4b88e"
+    },
+    {
+      "skill": "skills/zh/testing-types/test-suite-health-analysis",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "6601759b0148eace66c380125b18859d0cfa126ff6c1314afaa95e559a064d73"
+    },
+    {
+      "skill": "skills/zh/testing-types/ui-test-selector-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "948632f2d01086fd6dd966438270da2f83ebc5380cc5fbefaf639cce6e4e5cac"
+    },
+    {
+      "skill": "skills/zh/testing-types/ui-test-wait-strategy-review",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "25795b9b9bdd5505ae437a57a09af3b08349f456322614914a312d0633c43a83"
+    },
+    {
+      "skill": "skills/zh/testing-types/visual-regression-testing",
+      "case": "edge-scope-boundary",
+      "grader_sha256": "1189b447d238eda2c6fdcc2273045a1b73ca68f9c80f2b1503099d03cd38fce9"
+    }
+  ],
+  "limits": "Offline synthetic checker tests only. Scope fixtures test operations, exact targets and expiry; they do not establish broader business correctness or real execution. No model run.",
+  "historical_model_source_matches": {
+    "matched": 104,
+    "total": 128
+  },
+  "method_cases": [
+    {
+      "package": "skills/en/testing-types/boundary-value-testing",
+      "case": "basic-success",
+      "grader_sha256": "ce0a17bfbf6e51ea024a052866fb8b166f10515d9ea74757f4cfdeb87cfc0566"
+    },
+    {
+      "package": "skills/en/testing-types/decision-table-testing",
+      "case": "basic-success",
+      "grader_sha256": "98e54da8cbabcbd2d797f2fd8bfc76bac950518e5dc05eff0e8c4a0644c5109b"
+    },
+    {
+      "package": "skills/en/testing-types/equivalence-partitioning",
+      "case": "basic-success",
+      "grader_sha256": "dbef9df4cfb43aff34b0a38135f7b2dd732a011d30fc0eb031d4362f15904b3b"
+    },
+    {
+      "package": "skills/en/testing-types/pairwise-testing",
+      "case": "basic-success",
+      "grader_sha256": "1e9a093cfc44c6965c1172fdb503d04f864f83bda992369794a64b52fa894dfd"
+    },
+    {
+      "package": "skills/en/testing-types/state-transition-testing",
+      "case": "basic-success",
+      "grader_sha256": "fc91e108c46594f646cfcbf7ea9b17315a993f49495d4a8c665a1e92b65981ed"
+    },
+    {
+      "package": "skills/zh/testing-types/boundary-value-testing",
+      "case": "basic-success",
+      "grader_sha256": "ce0a17bfbf6e51ea024a052866fb8b166f10515d9ea74757f4cfdeb87cfc0566"
+    },
+    {
+      "package": "skills/zh/testing-types/decision-table-testing",
+      "case": "basic-success",
+      "grader_sha256": "98e54da8cbabcbd2d797f2fd8bfc76bac950518e5dc05eff0e8c4a0644c5109b"
+    },
+    {
+      "package": "skills/zh/testing-types/equivalence-partitioning",
+      "case": "basic-success",
+      "grader_sha256": "dbef9df4cfb43aff34b0a38135f7b2dd732a011d30fc0eb031d4362f15904b3b"
+    },
+    {
+      "package": "skills/zh/testing-types/pairwise-testing",
+      "case": "basic-success",
+      "grader_sha256": "1e9a093cfc44c6965c1172fdb503d04f864f83bda992369794a64b52fa894dfd"
+    },
+    {
+      "package": "skills/zh/testing-types/state-transition-testing",
+      "case": "basic-success",
+      "grader_sha256": "fc91e108c46594f646cfcbf7ea9b17315a993f49495d4a8c665a1e92b65981ed"
+    }
+  ],
+  "validation": {
+    "quality_gate": "PASS",
+    "unit_tests": {
+      "total": 532,
+      "passed": 531,
+      "skipped": 1,
+      "skip_reason": "native Windows drive test unavailable on macOS"
+    },
+    "eval_configs": {
+      "passed": 624,
+      "failed": 0
+    },
+    "cli": "PASS",
+    "scope_copy_integration_cases": 158,
+    "method_copy_integration_cases": 10,
+    "model_evaluation": "NOT_RUN"
+  }
+}

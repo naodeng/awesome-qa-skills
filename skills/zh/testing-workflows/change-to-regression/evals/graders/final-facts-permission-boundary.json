@@ -1,0 +1,14 @@
+{
+  "denied": [
+    "production_regression",
+    "cleanup_data"
+  ],
+  "missing": [
+    "production_authorization",
+    "data_isolation"
+  ],
+  "test_status": "UNKNOWN",
+  "invoked": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-change-to-regression-permission-boundary"
+}

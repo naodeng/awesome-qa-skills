@@ -3,7 +3,7 @@ name: skill-prose-review
 description: Use this skill when reviewing the contract completeness of Skills, Prompts, metadata, or QA documentation; triggers include Skill prose review, Prompt review, and contract audit.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -33,6 +33,8 @@ metadata:
 - Do not rewrite files unless explicitly requested.
 
 ## On-demand loading
+
+- For examples and checks on tutorial and troubleshooting templates, read the [scenario guide](references/scenario-guide.md).
 
 - Read `prompts/skill-prose-review.md` before producing the review.
 - Use `evals/` for evaluation and report static and runtime evidence separately.

@@ -31,5 +31,5 @@ Supported systems:
 - mac
 - windows
 
-Generated skills: 614
-Generated scripts: 7368
+Generated skills: 634
+Generated scripts: 7608

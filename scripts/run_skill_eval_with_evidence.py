@@ -16,6 +16,7 @@ import sys
 import uuid
 
 
+
 EXCLUDED_PARTS = {".git", "__pycache__"}
 ALLOWED_CASE_STATES = {"PASS", "FAIL", "ERROR", "BLOCKED", "UNKNOWN", "NOT_RUN"}
 
@@ -167,6 +168,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--eval-file", required=True, help="Eval config path relative to --skill-dir")
     parser.add_argument("--output-dir", type=Path, required=True, help="Must be a new directory outside the Skill package")
     parser.add_argument("--skill-up-bin", default="skill-up")
+    parser.add_argument("--artifact-contract", help="JSON contract path inside the Skill package with case/path/expected_json entries")
+    parser.add_argument("--require-artifact", action="append", default=[], metavar="CASE=PATH", help="Require a real artifact relative to output-dir for a case; repeatable")
     parser.add_argument("--engine", help="Optional explicit engine override; otherwise the Eval config is authoritative")
     parser.add_argument("skill_up_args", nargs=argparse.REMAINDER, help="Arguments after -- are passed to skill-up run")
     args = parser.parse_args(argv)
@@ -179,6 +182,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
+    import yaml
+    if __package__:
+        from .eval_judge_provenance import suite_judge_records
+    else:
+        from eval_judge_provenance import suite_judge_records
     try:
         skill_dir = args.skill_dir.resolve(strict=True)
         eval_path = (skill_dir / args.eval_file).resolve(strict=True)
@@ -193,7 +201,40 @@ def main(argv: list[str] | None = None) -> int:
         revision, dirty_path_count = repository_revision(skill_dir)
         engine = args.engine or configured_engine(eval_path)
         engine_version = engine_cli_version(engine)
+        artifact_requirements = []
+        for item in args.require_artifact:
+            case_id, separator, path = item.partition("=")
+            if not separator or not case_id or not path:
+                raise ValueError("--require-artifact requires CASE=PATH")
+            artifact_requirements.append((case_id, path))
+        artifact_expected = {}
+        artifact_contract_record = None
+        if args.artifact_contract:
+            contract_path = (skill_dir / args.artifact_contract).resolve(strict=True)
+            if not contract_path.is_relative_to(skill_dir):
+                raise ValueError("Artifact contract must be inside the Skill package")
+            contract = json.loads(contract_path.read_text())
+            entries = contract.get("artifacts") if isinstance(contract, dict) else None
+            if not isinstance(entries, list) or not entries:
+                raise ValueError("Artifact contract requires a non-empty artifacts list")
+            for entry in entries:
+                if not isinstance(entry, dict) or set(entry) != {"case_id", "path", "expected_json"} or not all(isinstance(v, str) and v for v in entry.values()):
+                    raise ValueError("Artifact entry requires case_id, path and expected_json strings")
+                expected_path = (skill_dir / entry["expected_json"]).resolve(strict=True)
+                if not expected_path.is_relative_to(skill_dir):
+                    raise ValueError("Expected JSON must be inside the Skill package")
+                expected_data = json.loads(expected_path.read_text())
+                if expected_data is None:
+                    raise ValueError("Expected JSON must be a non-null snapshot")
+                key = (entry["case_id"], entry["path"])
+                if key in artifact_requirements:
+                    raise ValueError("Duplicate artifact requirement")
+                artifact_requirements.append(key)
+                artifact_expected[key] = expected_data
+            artifact_contract_record = {"path": contract_path.relative_to(skill_dir).as_posix(), "sha256": hashlib.sha256(contract_path.read_bytes()).hexdigest()}
         fingerprint_payload = {
+            "artifact_contract": artifact_contract_record,
+            "required_artifacts": artifact_requirements,
             "skill_package_sha256": input_fingerprint_before,
             "eval_file": eval_path.relative_to(skill_dir).as_posix(),
             "skill_up_args_sha256": hashlib.sha256(
@@ -219,6 +260,8 @@ def main(argv: list[str] | None = None) -> int:
         except OSError:
             version = "unknown"
         manifest = {
+            "artifact_contract": artifact_contract_record,
+            "artifact_requirements": artifact_requirements,
             "record_version": "skill-up-run-manifest/v1",
             "run_id": run_id,
             "skill_id": skill_dir.name,
@@ -226,6 +269,8 @@ def main(argv: list[str] | None = None) -> int:
             "started_at": started_at,
             "finished_at": None,
             "runner": {"name": "skill-up", "version": version},
+            "runner_binary_sha256": hashlib.sha256(Path(shutil.which(args.skill_up_bin) or args.skill_up_bin).read_bytes()).hexdigest(),
+            "judge_configurations": suite_judge_records(skill_dir, yaml.safe_load(eval_path.read_text())),
             "engine": engine,
             "engine_version": engine_version,
             "commit_sha": revision,
@@ -272,6 +317,29 @@ def main(argv: list[str] | None = None) -> int:
         elif len(report_paths) > 1:
             manifest["error"] = "multiple report.json files found; report selection is ambiguous"
         status, cases, classify_error = classify(report, process_exit)
+        manifest["text_status"] = status
+        manifest["artifact_checks"] = []
+        if artifact_requirements:
+            # 只在显式要求生成物时加载检查器，保持原有独立导入契约。
+            if __package__:
+                from .check_eval_artifacts import check_artifact
+            else:
+                from check_eval_artifacts import check_artifact
+            import zipfile
+            import xml.etree.ElementTree as ET
+            by_id = {case["case_id"]: case for case in cases}
+            for case_id, path in artifact_requirements:
+                try:
+                    if case_id not in by_id:
+                        raise ValueError("Artifact requirement references an unknown case")
+                    result = check_artifact(output_dir, path, expected_json=artifact_expected.get((case_id, path)))
+                except (OSError, ValueError, zipfile.BadZipFile, ET.ParseError) as exc:
+                    result = {"path": path, "status": "FAIL", "error": str(exc)}
+                    if case_id in by_id and by_id[case_id]["status"] == "PASS":
+                        by_id[case_id]["status"] = "FAIL"
+                    if status == "PASS":
+                        status = "FAIL"
+                manifest["artifact_checks"].append({"case_id": case_id, **result})
         manifest["cases"] = cases
         manifest["process_exit_code"] = process_exit
         if classify_error and not manifest["error"]:
@@ -279,6 +347,8 @@ def main(argv: list[str] | None = None) -> int:
         fingerprint_after, files_after = package_manifest(skill_dir)
         manifest["input_fingerprint_after"] = hashlib.sha256(
             json.dumps({
+                "artifact_contract": artifact_contract_record,
+                "required_artifacts": artifact_requirements,
                 "skill_package_sha256": fingerprint_after,
                 "eval_file": eval_path.relative_to(skill_dir).as_posix(),
                 "skill_up_args_sha256": fingerprint_payload["skill_up_args_sha256"],

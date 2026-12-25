@@ -3,7 +3,7 @@ name: prompt-testing
 description: Use this skill when you need to test prompt behavior, regression risk, and output boundaries across versions; triggers include Prompt 测试, prompt testing, and prompt-regression.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.5"
+  version: "1.1.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

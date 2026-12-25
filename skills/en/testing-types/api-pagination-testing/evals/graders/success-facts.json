@@ -1,0 +1,13 @@
+{
+  "duplicate_ids": [
+    "12"
+  ],
+  "missing_ids": [
+    "13"
+  ],
+  "terminal_page": "P3",
+  "unique_count": 4,
+  "complete": false,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-api-pagination-testing"
+}

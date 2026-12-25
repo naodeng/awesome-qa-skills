@@ -1,29 +1,21 @@
-id: basic-success
-title: "视觉回归测试: basic-success"
-description: |
-  验证 visual-regression-testing 的证据和边界契约。
-
-input:
-  prompt: |
-    请使用 visual-regression-testing 分析：登录页截图在不同字体和响应式视口下波动，产品又提交了一次有意的布局改动。先列出已知事实、信息缺口、冲突、过期信息、范围外和假设，再输出 VRT-##，保留来源、证据状态、优先级、关闭条件和验证。不要声称测试已执行。
-
-expect:
-  must_contain:
-    - "VRT-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "视觉"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "视觉"
+{
+  "id": "basic-success",
+  "title": "视觉回归测试: basic-success",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 visual-regression-testing 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"regressions\": \"array of unique canonical strings\", \"invalid\": \"array of unique canonical strings\", \"within_threshold\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"comparisons\": {\n    \"V1\": [\n      true,\n      true,\n      25\n    ],\n    \"V2\": [\n      false,\n      true,\n      30\n    ],\n    \"V3\": [\n      true,\n      false,\n      80\n    ],\n    \"V4\": [\n      true,\n      true,\n      5\n    ]\n  },\n  \"columns\": [\n    \"same_viewport\",\n    \"same_font\",\n    \"changed_pixels\"\n  ],\n  \"threshold\": 10,\n  \"rule\": \"Mismatched environment invalid; otherwise changed pixels above threshold fail.\",\n  \"fixture_id\": \"BASIC-visual-regression-testing\"\n}"
+    }
+  }
+}

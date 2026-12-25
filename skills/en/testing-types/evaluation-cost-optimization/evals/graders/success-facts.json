@@ -1,0 +1,9 @@
+{
+  "baseline_cents": 1000,
+  "proposed_cents": 440,
+  "saving_percent": 56,
+  "strong_coverage_percent": 100,
+  "field_gaps": [],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-evaluation-cost-optimization"
+}

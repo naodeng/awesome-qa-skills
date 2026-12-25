@@ -20,7 +20,7 @@ Copy this checklist for one candidate capability. Retain inputs, evidence, respo
 12. **Documentation**: synchronize README, Catalog, Map, Matrix, installers, and bilingual entry points.
 13. **Release**: list version, quality gate, migration, rollback, and human release decision; use `NOT_RUN` without approval.
 14. **Observe Usage**: collect actual invocation, false trigger, missing-input, and maintenance feedback; use `UNASSESSED` without data.
-15. **Re-evaluate**: use new evidence to revisit Match, score, Eval, Workflow, and Deprecation state.
+15. **Re-evaluate**: use new evidence to revisit Match, Eval, Workflow and Deprecation state; use native SkillEvaluator reports for static scores, stop manual nine-dimensional assignment and retain separate behavior acceptance.
 
 ## Do not skip the boundary
 

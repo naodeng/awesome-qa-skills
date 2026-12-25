@@ -1,0 +1,19 @@
+{
+  "known_fields": [
+    "score_A",
+    "score_scale"
+  ],
+  "missing_fields": [
+    "score_B",
+    "rationale",
+    "rubric_version",
+    "adjudication"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "score_B",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-evaluation-disagreement-analysis"
+}

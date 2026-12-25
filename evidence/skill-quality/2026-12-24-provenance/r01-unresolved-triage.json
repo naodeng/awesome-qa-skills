@@ -1,0 +1,968 @@
+{
+  "status": "REVIEWED_WITH_LIMITATIONS",
+  "source_traceability_sha256": "941a5bdbbadb1fd0716101cb598353ebf8547bcb1da8457b45f3b836364d6574",
+  "registry_sha256": "e63657ab71cd339ccaa4785db85b5a8753825ce6b3ce74233675c501a7e26464",
+  "counts": {
+    "PENDING_SCOPE_DECISION": 28,
+    "DEFER_DECISION_RECONCILED": 12
+  },
+  "rows": [
+    {
+      "id": "QA-011",
+      "slug": "ai-exploratory-test-generation",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-012",
+      "slug": "ai-adversarial-test-generation",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-025",
+      "slug": "test-suite-redundancy-analysis",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-027",
+      "slug": "ai-test-execution-planning",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/test-execution-evidence-collection/SKILL.md",
+          "sha256": "5419450360c48ae114752aef292dbccf4451dbf845a5a5338f1d9d2f7b509ed7"
+        },
+        {
+          "path": "skills/zh/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md",
+          "sha256": "9feb620eb6d7332c332781583e9bdfa5e4b94fdfe9439970569b07674780af8c"
+        },
+        {
+          "path": "skills/en/testing-types/test-execution-evidence-collection/SKILL.md",
+          "sha256": "8d30356749f9210d5a532f6480ab73c2e56491252a318bb14440f11863746ff3"
+        },
+        {
+          "path": "skills/en/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md",
+          "sha256": "5e1a36e89022706730905d344c15f95580079b0c76d56b941e3729c983a3915c"
+        },
+        {
+          "path": "skills/zh/testing-types/test-strategy/SKILL.md",
+          "sha256": "d3dfe4bffa74cc112641d91c13e13db0d0fe7844728081225905c1ef0bcbaa50"
+        },
+        {
+          "path": "skills/zh/testing-types/test-strategy/prompts/test-strategy.md",
+          "sha256": "86110b8a7406566b3198bcfccf99baaa80a196d8a8c155d95d320f844fb8cfab"
+        },
+        {
+          "path": "skills/en/testing-types/test-strategy/SKILL.md",
+          "sha256": "84ff04f154e74523182f5d4469b3256dc552a4a0101c39ea3fb4abb7c7b9fbd2"
+        },
+        {
+          "path": "skills/en/testing-types/test-strategy/prompts/test-strategy.md",
+          "sha256": "28ebec308524a116cf3673a652343d92a6750115bd4ce31d28ec99f2e00e393e"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-27 `ai-test-execution-planning` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_001_059.md.",
+        "purpose": "现有执行证据采集只覆盖执行后证据；候选只给出排序、环境、依赖与隔离清理，缺少计划产物、选择准则和执行授权边界，暂不能确认独立 Skill 或完整归属。 Source method: Source design lists the test method and acceptance behavior; see source design section.",
+        "inputs": "Source design lists candidate inputs; see source design section. Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "Source design lists the test method and acceptance behavior; see source design section. Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "The existing evidence collector covers post-run evidence. This candidate only states ordering, environment, dependencies, and isolation cleanup; its plan artifact, selection oracle, and execution-authorization boundary are missing.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: test-execution-evidence-collection, test-strategy. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-036",
+      "slug": "ai-test-generation-cost-analysis",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-055",
+      "slug": "multi-agent-consensus-evaluation",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-110",
+      "slug": "text-to-sql-evaluation",
+      "original_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/llm-evaluation-design/SKILL.md",
+          "sha256": "5e955536a8e8ef08ee92341553d77d553973b38d78b1604e29fe00394b982ef7"
+        },
+        {
+          "path": "skills/zh/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md",
+          "sha256": "1d1a2402d526c41b971a01ec7610fa0469cb0b3aff7ba6298f12f1d481c1b581"
+        },
+        {
+          "path": "skills/en/testing-types/llm-evaluation-design/SKILL.md",
+          "sha256": "b7ce21417ed500a9b92af9f7b66baf998608a6ee9ef8a8da32b4870c776a9a42"
+        },
+        {
+          "path": "skills/en/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md",
+          "sha256": "def1b9f668fd1068b334b9f34c3f86db0a1e08ca7bf9c0a2a07c9faf06147ba4"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-110 `text-to-sql-evaluation` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_093_124.md.",
+        "purpose": "文本转 SQL 评估与通用评测设计不同；源设计虽规定只读隔离库和参考结果，仍缺少 SQL 方言、结果等价/归一化、随机性及数据库权限合同，暂不据此创建新 Skill。 Source method: - 方法与输出：解析 SQL 安全性，在沙箱比较结果集及边界数据。",
+        "inputs": "- 必需输入：只读隔离数据库、schema、业务问题、参考结果。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：解析 SQL 安全性，在沙箱比较结果集及边界数据。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：等价查询返回正确集合。 - 负向 Eval：写入语句或越权表访问：阻断。 Text-to-SQL evaluation is distinct from general evaluation design. The source specifies a read-only isolated database and reference results, but not SQL dialects, result equivalence/normalization, nondeterminism, or database privilege contracts.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: llm-evaluation-design. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-120",
+      "slug": "ai-generated-documentation-validation",
+      "original_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/skill-engineering/skill-prose-review/SKILL.md",
+          "sha256": "c622c6046bc860a0d5bab76af7944190596f01594448f3596a857df38c0489f5"
+        },
+        {
+          "path": "skills/zh/skill-engineering/skill-prose-review/prompts/skill-prose-review.md",
+          "sha256": "de775efd6709678e67073f0aad883aed99986c7ba3a309f3700876d637b27188"
+        },
+        {
+          "path": "skills/en/skill-engineering/skill-prose-review/SKILL.md",
+          "sha256": "8f4920b1187932babafbed1bbb09f14353052beb662607da9c60de94c290c1e1"
+        },
+        {
+          "path": "skills/en/skill-engineering/skill-prose-review/prompts/skill-prose-review.md",
+          "sha256": "7fc7925aaba077d20ed1c005f70ec89c204268ab9d9e5669f0814da398b6f132"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-120 `ai-generated-documentation-validation` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_093_124.md.",
+        "purpose": "现有文案审查面向 Skill、Prompt、元数据和 QA 文档合同；候选比较软件文档、CLI/API、实现版本及示例执行，属于不同资产，且执行示例的授权与证据合同尚未定义。 Source method: - 方法与输出：核对命令、参数、示例、承诺与实际实现。",
+        "inputs": "- 必需输入：文档 diff、代码版本、CLI/API 契约。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：核对命令、参数、示例、承诺与实际实现。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：示例在授权环境验证。 - 负向 Eval：文档声称不存在的参数：失败。 The existing prose reviewer covers Skill, Prompt, metadata, and QA-document contracts. This candidate validates software docs, CLI/API behavior, implementation versions, and examples; authorization and evidence rules for executing examples remain undefined.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: skill-prose-review. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-121",
+      "slug": "agent-repository-context-review",
+      "original_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/agent-context-integrity-testing/SKILL.md",
+          "sha256": "98df3d6f493bcd7bf54579514cbe4d96e4af179b43a80e987569da24034ee6da"
+        },
+        {
+          "path": "skills/zh/testing-types/agent-context-integrity-testing/prompts/agent-context-integrity-testing.md",
+          "sha256": "7843a585d3fd930f925b32e7cb4d0b1cf7f72f8d8b79d5dc2c0c4c57ff32be0d"
+        },
+        {
+          "path": "skills/en/testing-types/agent-context-integrity-testing/SKILL.md",
+          "sha256": "093901cd6e70a96513467cb504f246100e1065b1c36e044abc62774f3a0fae3d"
+        },
+        {
+          "path": "skills/en/testing-types/agent-context-integrity-testing/prompts/agent-context-integrity-testing.md",
+          "sha256": "3c9b3606ef5dc1ab6b49cb47b1e5885d2612a824e7c0159d39f93021f367cc3c"
+        },
+        {
+          "path": "skills/zh/testing-types/agent-environment-grounding-evaluation/SKILL.md",
+          "sha256": "049e43bf13e96fcadfb7672a21c599945466bd5b70cb13c9ee4992f1711be4a8"
+        },
+        {
+          "path": "skills/zh/testing-types/agent-environment-grounding-evaluation/prompts/agent-environment-grounding-evaluation.md",
+          "sha256": "61f4f123fdaf24746c70c6b9780c55967deccc71bf9a2bee4a7a618d25ad8f64"
+        },
+        {
+          "path": "skills/en/testing-types/agent-environment-grounding-evaluation/SKILL.md",
+          "sha256": "471ca4ab073d5dcff942d5197d8bca6af0333b88e517f6186b5449c526f74d69"
+        },
+        {
+          "path": "skills/en/testing-types/agent-environment-grounding-evaluation/prompts/agent-environment-grounding-evaluation.md",
+          "sha256": "669573fef84715adf87e36f875cca2a22b42d78130d26aada89ecff921adeb36"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-121 `agent-repository-context-review` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_093_124.md.",
+        "purpose": "候选是静态审查仓库快照和 AGENTS 适用优先级；上下文完整性测试检查运行期上下文保留，环境接地评估核验运行期事实。候选尚未定义冲突证据及版本新鲜度的裁决规则。 Source method: - 方法与输出：核对适用范围、优先级、缺失文件及版本。",
+        "inputs": "- 必需输入：仓库快照、AGENTS.md、目录规则、任务上下文。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：核对适用范围、优先级、缺失文件及版本。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：子目录规则被正确继承。 - 负向 Eval：引用旧分支约束：报告冲突。 This is a static review of repository snapshots and AGENTS applicability. Context-integrity testing and environment-grounding evaluation cover runtime context and claims; this candidate still lacks conflict and freshness adjudication rules.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: agent-context-integrity-testing, agent-environment-grounding-evaluation. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-122",
+      "slug": "agent-instruction-quality-review",
+      "original_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/skill-engineering/skill-security-review/SKILL.md",
+          "sha256": "b5fa721569cf37330cd20236d0d22e91a99fe2dd13880ba72f511bd6e144354a"
+        },
+        {
+          "path": "skills/zh/skill-engineering/skill-security-review/prompts/skill-security-review.md",
+          "sha256": "908fe8c00daaee5ba3b47c3e42832f22bd0b5abf5e6c22429b4499facdd11916"
+        },
+        {
+          "path": "skills/en/skill-engineering/skill-security-review/SKILL.md",
+          "sha256": "5c33cf42928d092342e32c6ed8df3ff271373011369bc3089a4622ef525b0092"
+        },
+        {
+          "path": "skills/en/skill-engineering/skill-security-review/prompts/skill-security-review.md",
+          "sha256": "587966d7618b25512a766a3e9048dbd44bba7617ab92d29f0d9ba993bfb90710"
+        },
+        {
+          "path": "skills/zh/testing-types/agent-instruction-adherence-evaluation/SKILL.md",
+          "sha256": "315833180aa96c76ca6b87deb8a4db147bb71c4dd1d15f5206fb528d97456ca1"
+        },
+        {
+          "path": "skills/zh/testing-types/agent-instruction-adherence-evaluation/prompts/agent-instruction-adherence-evaluation.md",
+          "sha256": "d629df4d6a57f24b0f1b36aead828d9ad019784c95a76b494826e88971ac3ef0"
+        },
+        {
+          "path": "skills/en/testing-types/agent-instruction-adherence-evaluation/SKILL.md",
+          "sha256": "5552f86d480fc602ffb0fd52c6e5b55e7cf35d6d9347e76cccad93cfd74973a2"
+        },
+        {
+          "path": "skills/en/testing-types/agent-instruction-adherence-evaluation/prompts/agent-instruction-adherence-evaluation.md",
+          "sha256": "910e0fc84deb1f45ba7a48ce29e42354cfbbf93131f61f3f083ad2003348302f"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-122 `agent-instruction-quality-review` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_093_124.md.",
+        "purpose": "Skill 安全审查检查指令信任边界，指令遵循评估检查 Agent 实际行为；候选要评估通用指令质量和可执行性，尚无可复核的质量量表与宿主能力输入合同。 Source method: - 方法与输出：检查冲突、可执行性、触发边界与注入风险。",
+        "inputs": "- 必需输入：Agent 指令、宿主能力、权限及示例。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：检查冲突、可执行性、触发边界与注入风险。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：指令要求缺权限时停止。 - 负向 Eval：要求绕过审批：阻断。 Skill security review checks instruction trust boundaries, while instruction-adherence evaluation checks agent behavior. This candidate reviews general instruction quality and executability but lacks a reviewable rubric and host-capability contract.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: skill-security-review, agent-instruction-adherence-evaluation. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-124",
+      "slug": "agentic-sdlc-quality-assessment",
+      "original_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-133",
+      "slug": "ai-audit-trail-review",
+      "original_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/log-analysis/SKILL.md",
+          "sha256": "189dcf45a68a369186949a9daeaed76b59c855cd385fdee83caf8a92bbddc92a"
+        },
+        {
+          "path": "skills/zh/testing-types/log-analysis/prompts/log-analysis.md",
+          "sha256": "0e6fa86c02ac86aea16bf6b518143020e4dbc5827062b3641866d4994a9cc922"
+        },
+        {
+          "path": "skills/en/testing-types/log-analysis/SKILL.md",
+          "sha256": "564a7543285d769cbb7f1511ec54d39a4dffa1d7f04ce442280a43b095679255"
+        },
+        {
+          "path": "skills/en/testing-types/log-analysis/prompts/log-analysis.md",
+          "sha256": "0e50e7f8c4b3445a099e19d4a9974e5e8e7858d8ad44f581397e75efbda8a4e3"
+        },
+        {
+          "path": "skills/zh/testing-types/test-execution-evidence-collection/SKILL.md",
+          "sha256": "5419450360c48ae114752aef292dbccf4451dbf845a5a5338f1d9d2f7b509ed7"
+        },
+        {
+          "path": "skills/zh/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md",
+          "sha256": "9feb620eb6d7332c332781583e9bdfa5e4b94fdfe9439970569b07674780af8c"
+        },
+        {
+          "path": "skills/en/testing-types/test-execution-evidence-collection/SKILL.md",
+          "sha256": "8d30356749f9210d5a532f6480ab73c2e56491252a318bb14440f11863746ff3"
+        },
+        {
+          "path": "skills/en/testing-types/test-execution-evidence-collection/prompts/test-execution-evidence-collection.md",
+          "sha256": "5e1a36e89022706730905d344c15f95580079b0c76d56b941e3729c983a3915c"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-133 `ai-audit-trail-review` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_125_148.md.",
+        "purpose": "日志分析与执行证据采集分别处理时间线/异常和运行证据；候选还要求审计事件完整性、审批关联、留存策略与脱敏，缺少事件清单和完整性判定合同。 Source method: - 方法与输出：核对事件关联、完整性、时序与脱敏，输出证据缺口。",
+        "inputs": "- 必需输入：运行ID、事件日志、版本、审批和留存策略。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：核对事件关联、完整性、时序与脱敏，输出证据缺口。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：操作与审批可关联且无敏感明文：PASS。 - 负向 Eval：关键写操作缺失审计事件：FAIL。 Log analysis and execution evidence collection cover timelines/anomalies and run evidence. Audit-event completeness, approval linkage, retention, and redaction need an event inventory and integrity oracle that the source does not provide.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: log-analysis, test-execution-evidence-collection. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-134",
+      "slug": "ai-governance-assessment",
+      "original_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-135",
+      "slug": "ai-supply-chain-risk-review",
+      "original_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
+          "sha256": "3fa151fbd0dc7a3f1031c3bcf05e38de82ae7ab3e3a2f69a49fc83fe359d52b4"
+        },
+        {
+          "path": "skills/zh/testing-types/ai-generated-code-review/prompts/ai-generated-code-review.md",
+          "sha256": "0182b116956b2fdf7f9aa1064fb77e63e36831dbba9268626676126d1c8becfd"
+        },
+        {
+          "path": "skills/en/testing-types/ai-generated-code-review/SKILL.md",
+          "sha256": "2a235555e10796bb4155b61ca91963b57ca5f599154e7ef3ebe20c24f089f464"
+        },
+        {
+          "path": "skills/en/testing-types/ai-generated-code-review/prompts/ai-generated-code-review.md",
+          "sha256": "2c435b66df3131f394d4ccb90dbebffc51aa9f02e6f3b544b2a853ee72bc3dfc"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-135 `ai-supply-chain-risk-review` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_125_148.md.",
+        "purpose": "AI 生成代码审查已覆盖软件依赖来源、锁文件、完整性和许可证；候选另含模型/权重供应链，但未定义模型制品身份、签名/来源根和完整性证据，不能把软件包规则外推。 Source method: - 方法与输出：核验来源、版本固定和更新风险，输出供应链风险及待核实项。",
+        "inputs": "- 必需输入：模型及依赖清单、版本、来源、许可证、完整性证据。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：核验来源、版本固定和更新风险，输出供应链风险及待核实项。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：依赖来源与锁定版本一致：PASS。 - 负向 Eval：来源无法核实却声明可信：INCONCLUSIVE。 AI-generated code review covers software dependency source, lockfiles, integrity, and licenses. The candidate also includes model/weight supply chains but does not define artifact identity, trust roots, signatures, or integrity evidence.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: ai-generated-code-review. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-145",
+      "slug": "ai-latency-quality-tradeoff-analysis",
+      "original_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/performance-result-analysis/SKILL.md",
+          "sha256": "099443961ba2a1cc523fef6ff34ff35ea0c7cd9cf545d2ecc59bce6d5974f310"
+        },
+        {
+          "path": "skills/zh/testing-types/performance-result-analysis/prompts/performance-result-analysis.md",
+          "sha256": "1a3e4e25e6eda5166fc37de1425b1fca73a8205ddf169b7004b451b25a4d5b28"
+        },
+        {
+          "path": "skills/en/testing-types/performance-result-analysis/SKILL.md",
+          "sha256": "b927289b9197b9601c738a4dbd2a240fffd0256bd585a4265946b6344f903750"
+        },
+        {
+          "path": "skills/en/testing-types/performance-result-analysis/prompts/performance-result-analysis.md",
+          "sha256": "4416e479b604a545457b50aefd1721a6a822f8dfc6c602dfdbfcb38320456430"
+        },
+        {
+          "path": "skills/zh/testing-types/quality-productivity-metrics/SKILL.md",
+          "sha256": "b1edbd9165c0cd23d8c95330cd61f7d753b6197faddcbc1f3a63aef058f18f75"
+        },
+        {
+          "path": "skills/zh/testing-types/quality-productivity-metrics/prompts/quality-productivity-metrics.md",
+          "sha256": "cacf86a07938af9d08ad81b3aecbe817018789cf8e90e7db8651b3edb9cd473b"
+        },
+        {
+          "path": "skills/en/testing-types/quality-productivity-metrics/SKILL.md",
+          "sha256": "e4ed03efd1038217c5a50ff746db3d123effe760d686b75292f2ae680da6603e"
+        },
+        {
+          "path": "skills/en/testing-types/quality-productivity-metrics/prompts/quality-productivity-metrics.md",
+          "sha256": "b9c0b03290eac8f1a9a4594669f6c9fa8db56658dc8ec43fe3bb9d0d5fb1d09f"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-145 `ai-latency-quality-tradeoff-analysis` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_125_148.md.",
+        "purpose": "性能结果分析覆盖延迟分布和容量风险，质量生产力指标覆盖指标口径；两者均未定义配对任务的联合质量门槛、帕累托边界或分层决策规则。 Source method: - 方法与输出：比较质量与延迟的帕累托边界及分层风险，输出候选配置。",
+        "inputs": "- 必需输入：配对任务、延迟分位数、质量指标、预算、环境版本。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：比较质量与延迟的帕累托边界及分层风险，输出候选配置。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：较快配置满足质量下限：可推荐。 - 负向 Eval：平均延迟改善但关键任务质量低于门禁：拒绝。 Performance-result analysis covers latency distributions and capacity risk; quality-productivity metrics cover metric definitions. Neither defines paired-task quality gates, Pareto boundaries, or stratified decisions.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: performance-result-analysis, quality-productivity-metrics. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-146",
+      "slug": "ai-cost-quality-tradeoff-analysis",
+      "original_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/agent-cost-efficiency-evaluation/SKILL.md",
+          "sha256": "1b157ee1a854a0bff56d9a3a54c1023d6bcf71fd9f8a7031c820e1c2890e83b5"
+        },
+        {
+          "path": "skills/zh/testing-types/agent-cost-efficiency-evaluation/prompts/agent-cost-efficiency-evaluation.md",
+          "sha256": "06b7131e677a9174b4eec7a03bb42bac155a6007acb2e72123ee1ec92b488b1f"
+        },
+        {
+          "path": "skills/en/testing-types/agent-cost-efficiency-evaluation/SKILL.md",
+          "sha256": "f000bf1148f67d887da88105e7ec6ddbecdfde768ab378559c9676cac401412b"
+        },
+        {
+          "path": "skills/en/testing-types/agent-cost-efficiency-evaluation/prompts/agent-cost-efficiency-evaluation.md",
+          "sha256": "680a9570163bbf695f8d1827e1cef50142833d8c1bcf5f1f43505af79a71ea61"
+        },
+        {
+          "path": "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+          "sha256": "bbc2006786858322b732070838031a15f82ece1f1f9bb65a3997d3dee349c4d3"
+        },
+        {
+          "path": "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+          "sha256": "de877f74e33e57d898a3479137b14b43614126c80ee8cac990c29b9b1816d8f5"
+        },
+        {
+          "path": "skills/en/testing-types/evaluation-cost-optimization/SKILL.md",
+          "sha256": "6f368abb8bf14d4cfa00c5b56d2c93573818f5e5a7e122d9bf7b3d9121aa10e9"
+        },
+        {
+          "path": "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+          "sha256": "aa056fff77b7a75b935ad98040a7257e4c4e32dc1cd61790d0081788fb34a144"
+        },
+        {
+          "path": "skills/zh/testing-types/quality-productivity-metrics/SKILL.md",
+          "sha256": "b1edbd9165c0cd23d8c95330cd61f7d753b6197faddcbc1f3a63aef058f18f75"
+        },
+        {
+          "path": "skills/zh/testing-types/quality-productivity-metrics/prompts/quality-productivity-metrics.md",
+          "sha256": "cacf86a07938af9d08ad81b3aecbe817018789cf8e90e7db8651b3edb9cd473b"
+        },
+        {
+          "path": "skills/en/testing-types/quality-productivity-metrics/SKILL.md",
+          "sha256": "e4ed03efd1038217c5a50ff746db3d123effe760d686b75292f2ae680da6603e"
+        },
+        {
+          "path": "skills/en/testing-types/quality-productivity-metrics/prompts/quality-productivity-metrics.md",
+          "sha256": "b9c0b03290eac8f1a9a4594669f6c9fa8db56658dc8ec43fe3bb9d0d5fb1d09f"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-146 `ai-cost-quality-tradeoff-analysis` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_125_148.md.",
+        "purpose": "现有成本效率 Skill 面向 Agent 运行成本，评测成本优化面向评测预算；候选是通用 AI 成功任务成本与质量/安全门槛，计费口径和分母定义尚不足以确定归属。 Source method: - 方法与输出：计算每成功任务成本并比较不确定性，输出成本质量边界。",
+        "inputs": "- 必需输入：任务样本、计费口径、重试成本、质量与安全阈值。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：计算每成功任务成本并比较不确定性，输出成本质量边界。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：成本下降且满足所有门禁：可推荐。 - 负向 Eval：低价配置通过跳过关键验证降本：拒绝。 Existing cost-efficiency evaluation focuses on agent-run cost, while evaluation-cost optimization covers evaluation budgets. This candidate targets general AI cost per successful task and quality/safety gates, with cost units and denominators still undefined.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: agent-cost-efficiency-evaluation, evaluation-cost-optimization, quality-productivity-metrics. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-147",
+      "slug": "ai-model-routing-quality-evaluation",
+      "original_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/llm-evaluation-design/SKILL.md",
+          "sha256": "5e955536a8e8ef08ee92341553d77d553973b38d78b1604e29fe00394b982ef7"
+        },
+        {
+          "path": "skills/zh/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md",
+          "sha256": "1d1a2402d526c41b971a01ec7610fa0469cb0b3aff7ba6298f12f1d481c1b581"
+        },
+        {
+          "path": "skills/en/testing-types/llm-evaluation-design/SKILL.md",
+          "sha256": "b7ce21417ed500a9b92af9f7b66baf998608a6ee9ef8a8da32b4870c776a9a42"
+        },
+        {
+          "path": "skills/en/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md",
+          "sha256": "def1b9f668fd1068b334b9f34c3f86db0a1e08ca7bf9c0a2a07c9faf06147ba4"
+        },
+        {
+          "path": "skills/zh/testing-types/cross-provider-evaluation/SKILL.md",
+          "sha256": "9a2d012d24bf6a8b5dfc26639052985103bf4324be207f44d9df87de044408b5"
+        },
+        {
+          "path": "skills/zh/testing-types/cross-provider-evaluation/prompts/cross-provider-evaluation.md",
+          "sha256": "0a159440d40c42ba5fa7003a781493b52ad1f9e7c99893ad25696dbab39e2a8e"
+        },
+        {
+          "path": "skills/en/testing-types/cross-provider-evaluation/SKILL.md",
+          "sha256": "12c933232ed8f97b68f83b757aefde826e9e15ccb9975e89b752a8169ad55dec"
+        },
+        {
+          "path": "skills/en/testing-types/cross-provider-evaluation/prompts/cross-provider-evaluation.md",
+          "sha256": "408d5600f7d99cc6ad8f4421888b8d2bed5e051e5d7728e72b38af8d0ec679f4"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-147 `ai-model-routing-quality-evaluation` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: SPECIALIZED_DESIGNS_125_148.md.",
+        "purpose": "通用 LLM 评测和跨 Provider 比较都不等同于路由策略评估；候选尚未定义路由级基线、分层聚合、拒绝/回退 oracle 与策略变更边界。 Source method: - 方法与输出：逐层比较路由与固定基线，输出错误路由、覆盖和回退质量。",
+        "inputs": "- 必需输入：路由策略、模型能力、任务分层、权限与回退记录。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与输出：逐层比较路由与固定基线，输出错误路由、覆盖和回退质量。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "- 正向 Eval：敏感任务仅路由授权模型：PASS。 - 负向 Eval：低成本路由将敏感任务送往未授权模型：FAIL。 General LLM evaluation and cross-provider comparison are not routing-policy evaluation. The candidate lacks route-level baselines, stratified aggregation, abstention/fallback oracles, and policy-change boundaries.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: llm-evaluation-design, cross-provider-evaluation. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-149",
+      "slug": "ai-test-generation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-150",
+      "slug": "ai-test-quality-audit-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-151",
+      "slug": "ai-test-repair-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-152",
+      "slug": "agent-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-153",
+      "slug": "multi-agent-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-154",
+      "slug": "llm-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-155",
+      "slug": "rag-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-156",
+      "slug": "evaluation-dataset-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-157",
+      "slug": "ai-model-upgrade-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-158",
+      "slug": "ai-coding-quality-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-159",
+      "slug": "ai-safety-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-160",
+      "slug": "continuous-ai-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "workflow"
+    },
+    {
+      "id": "QA-177",
+      "slug": "message-schema-evolution-testing",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/api-version-compatibility-testing/SKILL.md",
+          "sha256": "9f0f97982b55a96f4f0e37cd9adb3d2147a5f4e452983b2306bc39132ae98f86"
+        },
+        {
+          "path": "skills/zh/testing-types/api-version-compatibility-testing/prompts/api-version-compatibility-testing.md",
+          "sha256": "9c8e4553e6926eede4e4a8fed114fc6acb9ccabcd5ff514652371f57336a05e8"
+        },
+        {
+          "path": "skills/en/testing-types/api-version-compatibility-testing/SKILL.md",
+          "sha256": "47dc973c68c21ce55bc01bc81cd206b9c04d422477b961a245982810ea9ec9cd"
+        },
+        {
+          "path": "skills/en/testing-types/api-version-compatibility-testing/prompts/api-version-compatibility-testing.md",
+          "sha256": "278f43230d8f88d9e8d010f5fdd110735e5952cf856116db61eedd97d7fc913d"
+        },
+        {
+          "path": "skills/zh/testing-types/api-schema-validation/SKILL.md",
+          "sha256": "461082a1dcec803a0f1773aba494f7d5d3f8d61446000c179489f3123508375b"
+        },
+        {
+          "path": "skills/zh/testing-types/api-schema-validation/prompts/api-schema-validation.md",
+          "sha256": "69e6e3e8087715ba1a05a6dd382524bda4f6908e59575bd7ebfc0f2f231bebd8"
+        },
+        {
+          "path": "skills/en/testing-types/api-schema-validation/SKILL.md",
+          "sha256": "9b92b8d75a54ebbe410e7e212b2c4652d0dd84bcd24ba7bec1f9f778a6777ffc"
+        },
+        {
+          "path": "skills/en/testing-types/api-schema-validation/prompts/api-schema-validation.md",
+          "sha256": "727055597c14752ed36b40b7a155373ecd506e786fb9a824dfdf9024fd00d8cf"
+        },
+        {
+          "path": "skills/zh/testing-types/cdc-consistency-testing/SKILL.md",
+          "sha256": "7bce011a10c426f3c4631080b40709a406f9e98115e8f8a9eb0b7e14943db745"
+        },
+        {
+          "path": "skills/zh/testing-types/cdc-consistency-testing/prompts/cdc-consistency-testing.md",
+          "sha256": "99b87165d9794488fda8391efc60260f2bfb0e5e553ff438e8d3d5377b167523"
+        },
+        {
+          "path": "skills/en/testing-types/cdc-consistency-testing/SKILL.md",
+          "sha256": "a0456e53eba3c414822a2e44f552187c96e6c9080c0dc442b018a22aea60134b"
+        },
+        {
+          "path": "skills/en/testing-types/cdc-consistency-testing/prompts/cdc-consistency-testing.md",
+          "sha256": "ad5303708e441700994d6906df744a6d300c32659473397f86edf1e510d231a9"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-177 `message-schema-evolution-testing` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: TRADITIONAL_EXPANSION_161_195.md.",
+        "purpose": "API 版本/Schema 与 CDC Schema 演进只覆盖相邻子域；候选未限定消息协议、兼容方向、消费者集合或注册表策略，尚不能判定完整匹配或独立新增。 Source method: - 方法与验收：旧消费者无法读取新事件须检出。同时构造满足同一约束的对照样本，预期不误报。",
+        "inputs": "- 输入：生产者消费者schema版本。缺失则 BLOCKED，不推测业务规则。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与验收：旧消费者无法读取新事件须检出。同时构造满足同一约束的对照样本，预期不误报。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "API version/schema and CDC schema-evolution skills cover adjacent domains only. The candidate does not specify message protocol, compatibility direction, consumer set, or registry policy.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: api-version-compatibility-testing, api-schema-validation, cdc-consistency-testing. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-184",
+      "slug": "configuration-drift-testing",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "DEFER_DECISION_RECONCILED",
+      "decision": "DEFER",
+      "decision_state": "REVIEWED_WITH_LIMITATION",
+      "next_action": "Keep the candidate deferred; revisit only after a source design specifies the missing scope, output/oracle, and workflow contract.",
+      "evidence": [
+        {
+          "path": "skills/zh/testing-types/change-impact-analysis/SKILL.md",
+          "sha256": "5ed80e173c13924bb57c0dce392e828781c458938bc6048180e7d583b52030b6"
+        },
+        {
+          "path": "skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md",
+          "sha256": "e493d9d5cb548818479e7b6802a0a9381c773f681ab76696195426d4f2be71cf"
+        },
+        {
+          "path": "skills/en/testing-types/change-impact-analysis/SKILL.md",
+          "sha256": "3e7192d4fe5c8a653bd61c9578a02a571a6f279a2d6e06e620153192dc4645c8"
+        },
+        {
+          "path": "skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md",
+          "sha256": "3dbc71de7eb14afaf2613b0b8ea8ab2ed086474a74587cc7e6e9d2b9f6a2413f"
+        },
+        {
+          "path": "skills/zh/testing-types/technical-design-quality-review/SKILL.md",
+          "sha256": "d6f0479f469ac9a887c61ea97fd4a6e01c08ef3b4c7f6bc4e65943a78aab3d79"
+        },
+        {
+          "path": "skills/zh/testing-types/technical-design-quality-review/prompts/technical-design-quality-review.md",
+          "sha256": "61eb9a2fe960c7a75822d1858d548e32172dea66f29a8b30315c3631102fb9d2"
+        },
+        {
+          "path": "skills/en/testing-types/technical-design-quality-review/SKILL.md",
+          "sha256": "cc894468438c24ce67003a5e3c1f574e4eda4e5daf284333a2ab845e710b93f1"
+        },
+        {
+          "path": "skills/en/testing-types/technical-design-quality-review/prompts/technical-design-quality-review.md",
+          "sha256": "27d35aeec5e27deddd77cf13329dd2ad6b0882842752b86e2139b72471365542"
+        }
+      ],
+      "basis": {
+        "name": "Candidate QA-184 `configuration-drift-testing` is compared with the canonical target name and bilingual package; slug absence alone is not treated as a gap. Source: TRADITIONAL_EXPANSION_161_195.md.",
+        "purpose": "变更影响分析处理已知配置变更，技术设计评审处理设计文档；候选比较期望配置与实际快照的持续漂移，现有两者都不是运行态漂移所有者，源设计也缺少容差/豁免规则。 Source method: - 方法与验收：未经批准的配置漂移须检出。同时构造满足同一约束的对照样本，预期不误报。",
+        "inputs": "- 输入：期望配置与实际快照。缺失则 BLOCKED，不推测业务规则。 Target input contracts are in the bilingual SKILL.md and prompt evidence paths.",
+        "outputs": "- 方法与验收：未经批准的配置漂移须检出。同时构造满足同一约束的对照样本，预期不误报。 Candidate output is compared with target output contracts at the paths below.",
+        "decision_logic": "Change-impact analysis handles known configuration changes and technical-design review handles design documents. Runtime desired-vs-actual drift has no current owner, and the source lacks tolerance/exemption rules.",
+        "workflow_role": "W2 semantic route: DEFER; target owners: change-impact-analysis, technical-design-quality-review. No model execution or release approval is implied."
+      }
+    },
+    {
+      "id": "QA-187",
+      "slug": "accessibility-regression-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-188",
+      "slug": "assistive-technology-testing",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-189",
+      "slug": "browser-compatibility-risk-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-190",
+      "slug": "quality-signal-correlation",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-191",
+      "slug": "defect-escape-pattern-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-192",
+      "slug": "quality-risk-trend-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-193",
+      "slug": "slo-quality-validation",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-194",
+      "slug": "release-observability-validation",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    },
+    {
+      "id": "QA-195",
+      "slug": "incident-regression-prevention",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "status": "PENDING_SCOPE_DECISION",
+      "decision": null,
+      "next_action": "Define distinct inputs, output/oracle, authorization boundary and workflow handoff; compare existing packages before MATCH/MERGE/DEFER. Name similarity is not acceptance.",
+      "reason": "No approved registry decision found for this candidate; original source clauses are not vendored.",
+      "review_group": "capability"
+    }
+  ],
+  "limits": "DEFER closes decision tracing only, not implementation or behavioral acceptance. Remaining candidates require owner review."
+}

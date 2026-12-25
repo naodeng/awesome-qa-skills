@@ -1,0 +1,12 @@
+{
+  "unique_outputs": 2,
+  "invariant_fields": [
+    "currency"
+  ],
+  "varying_fields": [
+    "amount"
+  ],
+  "verdict": "UNSTABLE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-llm-output-stability-evaluation"
+}

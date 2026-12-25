@@ -22,6 +22,16 @@
 | `ai-eval-gate` — AI 评测门禁 | 评测设计 / 发布门禁 | `quality-gate-design` (`skills/zh/testing-types/quality-gate-design`) | `llm-evaluation-design` (`skills/zh/testing-types/llm-evaluation-design`) | 不设计数据集与 judge 的细节；这部分交给 llm-evaluation-design; 不代替发布批准 |
 | `ai-code-verification` — AI 生成代码验证 | 实现评审 / 变更验证 | `ai-generated-code-review` (`skills/zh/testing-types/ai-generated-code-review`) | 无 | 不代替完整 PR 质量流程; 不因测试通过就认定实现正确或代码已执行验证 |
 | `ai-feature-release` — AI 特性发布闭环 | 评测 / 发布门禁 / 线上观察 | `ai-feature-release-workflow` (`skills/zh/testing-workflows/ai-feature-release-workflow`) | 无 | 不代替评测引擎、CI Runner 或生产监控系统; 不执行发布、流量切换、风险接受或人工批准 |
+| `new-feature-testing-workflow` — 新功能开发测试流程 | 准备 / 验证 / 交接 | `new-feature-testing-workflow` (`skills/zh/testing-workflows/new-feature-testing-workflow`) | `requirement-to-test` (`skills/zh/testing-workflows/requirement-to-test`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `bug-fix-verification-workflow` — 缺陷修复验证流程 | 准备 / 验证 / 交接 | `bug-fix-verification-workflow` (`skills/zh/testing-workflows/bug-fix-verification-workflow`) | `bug-reporting` (`skills/zh/testing-types/bug-reporting`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `regression-testing-workflow` — 回归测试流程 | 准备 / 验证 / 交接 | `regression-testing-workflow` (`skills/zh/testing-workflows/regression-testing-workflow`) | `regression-test-selection` (`skills/zh/testing-types/regression-test-selection`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `api-testing-workflow` — API 测试流程 | 准备 / 验证 / 交接 | `api-testing-workflow` (`skills/zh/testing-workflows/api-testing-workflow`) | `api-testing` (`skills/zh/testing-types/api-testing`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `exploratory-testing-workflow` — 探索性测试流程 | 准备 / 验证 / 交接 | `exploratory-testing-workflow` (`skills/zh/testing-workflows/exploratory-testing-workflow`) | `manual-testing` (`skills/zh/testing-types/manual-testing`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `performance-testing-workflow` — 性能测试流程 | 准备 / 验证 / 交接 | `performance-testing-workflow` (`skills/zh/testing-workflows/performance-testing-workflow`) | `performance-testing` (`skills/zh/testing-types/performance-testing`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `security-testing-workflow` — 安全测试流程 | 准备 / 验证 / 交接 | `security-testing-workflow` (`skills/zh/testing-workflows/security-testing-workflow`) | `security-testing` (`skills/zh/testing-types/security-testing`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `mobile-testing-workflow` — 移动端测试流程 | 准备 / 验证 / 交接 | `mobile-testing-workflow` (`skills/zh/testing-workflows/mobile-testing-workflow`) | `mobile-testing` (`skills/zh/testing-types/mobile-testing`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `e2e-testing-workflow` — 端到端测试流程 | 准备 / 验证 / 交接 | `e2e-testing-workflow` (`skills/zh/testing-workflows/e2e-testing-workflow`) | `cross-system-e2e-testing` (`skills/zh/testing-types/cross-system-e2e-testing`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
+| `automation-development-workflow` — 自动化开发流程 | 准备 / 验证 / 交接 | `automation-development-workflow` (`skills/zh/testing-workflows/automation-development-workflow`) | `automation-testing` (`skills/zh/testing-types/automation-testing`) | 单项技术分析使用专项 Skill; 未执行的步骤不得标记通过 |
 
 ## Relations
 

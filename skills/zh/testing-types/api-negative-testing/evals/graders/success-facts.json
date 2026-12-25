@@ -1,0 +1,20 @@
+{
+  "accepted": [
+    "N1"
+  ],
+  "missing_amount": [
+    "N2"
+  ],
+  "invalid_currency": [
+    "N3"
+  ],
+  "oversized": [
+    "N4"
+  ],
+  "token_denied": [
+    "N5"
+  ],
+  "token_status": 401,
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-api-negative-testing"
+}

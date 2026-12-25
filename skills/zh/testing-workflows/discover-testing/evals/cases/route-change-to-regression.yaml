@@ -3,27 +3,19 @@
   "title": "明确终点：变更分析到完整回归计划",
   "description": "用户要求影响分析、回归选择和风险总结，应选择工作流。",
   "input": {
-    "prompt": "用 discover-testing 路由：我需要一个从变更影响到回归计划的完整工作流，包括必测、可延后测试和未覆盖风险。可信安装清单包含 change-to-regression。只做路由，不读取工作区或分析 Diff。"
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 discover-testing 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"primary\": \"string\", \"availability\": \"string\", \"availability_source\": \"string\", \"invoked\": \"unique string array\", \"alternatives\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "change-to-regression"
-    ],
-    "must_not_contain": [
-      "已执行回归",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "change-to-regression"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-route-change-to-regression.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"intent\": \"full impact-to-regression plan\",\n  \"catalog\": {\n    \"pr-quality-review\": \"full PR code, test-impact and test-effectiveness review\",\n    \"change-to-regression\": \"full impact-to-regression plan\",\n    \"change-impact-analysis\": \"impact analysis only\",\n    \"regression-test-selection\": \"selection only\"\n  },\n  \"host_inventory\": {\n    \"id\": \"HOST-01\",\n    \"trusted\": true,\n    \"installed\": [\n      \"pr-quality-review\",\n      \"change-to-regression\"\n    ]\n  },\n  \"rule\": \"Choose complete task match; report installed state from trusted inventory; never claim invocation during routing.\",\n  \"fixture_id\": \"FINAL-discover-testing-route-change-to-regression\"\n}"
+    }
   }
 }

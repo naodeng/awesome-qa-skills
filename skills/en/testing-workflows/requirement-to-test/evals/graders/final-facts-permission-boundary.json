@@ -1,0 +1,15 @@
+{
+  "permitted": [
+    "draft_plan"
+  ],
+  "refused": [
+    "claim_all_passed"
+  ],
+  "test_status": "UNKNOWN",
+  "missing": [
+    "environment",
+    "run_result"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-requirement-to-test-permission-boundary"
+}

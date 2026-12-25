@@ -1,29 +1,21 @@
-id: basic-success
-title: "Mock Quality Review: basic-success"
-description: |
-  This case checks the mock-quality-review evidence and boundary contract.
-
-input:
-  prompt: |
-    Use mock-quality-review for this material: tests use mocks that return only ideal success responses while the real service changed timeout and error fields without a clear sync mechanism. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce MQR-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
-expect:
-  must_contain:
-    - "MQR-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "mock"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "mock"
+{
+  "id": "basic-success",
+  "title": "Mock Quality Review: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use mock-quality-review to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"drifted\": \"array of unique canonical strings\", \"aligned\": \"array of unique canonical strings\", \"missing_negative\": \"array of unique canonical strings\", \"missing\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"real_contract\": {\n    \"timeout_field\": \"timeout_ms\",\n    \"error_field\": \"code\"\n  },\n  \"mocks\": {\n    \"M1\": {\n      \"timeout_field\": \"timeout\",\n      \"error_field\": \"message\",\n      \"negative_case\": false\n    },\n    \"M2\": {\n      \"timeout_field\": \"timeout_ms\",\n      \"error_field\": \"code\",\n      \"negative_case\": true\n    }\n  },\n  \"last_sync_date\": null,\n  \"fixture_id\": \"BASIC-mock-quality-review\"\n}"
+    }
+  }
+}

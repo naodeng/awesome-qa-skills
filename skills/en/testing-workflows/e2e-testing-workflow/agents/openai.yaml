@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: e2e-testing-workflow
+interface:
+  display_name: End to end testing workflow
+  short_description: End to end testing workflow
+  default_prompt: Use the e2e-testing-workflow skill to coordinate stages and hand
+    off traceable evidence.
+policy:
+  allow_implicit_invocation: true

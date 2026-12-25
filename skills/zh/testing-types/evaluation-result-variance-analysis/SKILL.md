@@ -3,7 +3,7 @@ name: evaluation-result-variance-analysis
 description: Use this skill when repeated evaluation runs must be analyzed for run-to-run variance, within-task and between-task variance decomposition, distributions, confidence intervals, flaky samples, and decision-threshold robustness; triggers include 评估结果方差分析, 重复运行波动分析, evaluation result variance analysis, and run variance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

@@ -3,7 +3,7 @@ name: agent-termination-evaluation
 description: Use this skill when an agent run must be judged on why and when it stopped, covering normal completion, stop conditions, loops, budget and time limits, cleanup, false completion claims, and post-termination actions; triggers include agent termination evaluation, agent stop condition review, Agent 终止评估, and 终止条件核验.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

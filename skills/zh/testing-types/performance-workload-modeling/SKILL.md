@@ -3,7 +3,7 @@ name: performance-workload-modeling
 description: Use this skill when you need to model realistic performance workload, traffic, and acceptance assumptions; triggers include 性能负载建模 and performance workload modeling.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

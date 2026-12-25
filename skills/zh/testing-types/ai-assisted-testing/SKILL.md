@@ -3,7 +3,7 @@ name: ai-assisted-testing
 description: Use this skill when you want AI to draft, analyze, review, or prioritize ordinary QA work under human verification; triggers include AI 辅助测试, AI-assisted testing, and AI for QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.0.1"
+  version: "2.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -40,6 +40,8 @@ metadata:
 - 不编造接口、字段、测试结果、token 成本或人工基线；有版本冲突时列为缺口。
 
 ## 按需加载
+
+- 需要评估选例收益示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 产出前必须遵循 `prompts/ai-assisted-testing.md` 的分派、来源链、输出合同和人工门禁。
 - 需要按产物和阶段分工时，读取 [references/ai-delegation-matrix.md](references/ai-delegation-matrix.md)。

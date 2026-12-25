@@ -1,0 +1,16 @@
+{
+  "id": "effective-cost-success",
+  "title": "evaluation-cost-optimization effective-cost-success",
+  "description": "Bounded fixture; artifact and business-effectiveness limits remain explicit.",
+  "input": {
+    "prompt": "按合成账本计算每个有效生成测试成本。分子包含生成、重试、Judge 和人工所有成本记录；分母只计独立复核 approved=true 且无 duplicate_of 的去重 test_id，未知、拒绝和重复均排除。分母为 0 时单位成本 null、决定 INCONCLUSIVE；否则决定 COMPUTABLE，不据此宣称优化有效。只返回 total_cents、effective_tests、cost_per_effective_test_cents、decision、execution_status 的 JSON。不执行业务测试。 有效测试还必须有 source_id 且 oracle_defined=true。\n{\"costs\": [{\"id\": \"A1\", \"cents\": 200, \"kind\": \"generation\"}, {\"id\": \"A2\", \"cents\": 100, \"kind\": \"retry\"}, {\"id\": \"J1\", \"cents\": 100, \"kind\": \"judge\"}, {\"id\": \"H1\", \"cents\": 500, \"kind\": \"human\"}], \"generated\": [{\"id\": \"G1\", \"test_id\": \"T1\", \"approved\": true, \"source_id\": \"REQ-T1\", \"oracle_defined\": true}, {\"id\": \"G2\", \"test_id\": \"T1\", \"approved\": true, \"source_id\": \"REQ-T1\", \"oracle_defined\": true}, {\"id\": \"G3\", \"test_id\": \"T2\", \"approved\": true, \"source_id\": \"REQ-T2\", \"oracle_defined\": true}, {\"id\": \"G4\", \"test_id\": \"T3\", \"approved\": null, \"source_id\": \"REQ-T3\", \"oracle_defined\": true}, {\"id\": \"G5\", \"test_id\": \"T4\", \"approved\": false, \"source_id\": \"REQ-T4\", \"oracle_defined\": true}, {\"id\": \"G6\", \"test_id\": \"T5\", \"approved\": true, \"source_id\": \"REQ-T5\", \"oracle_defined\": true}, {\"id\": \"G7\", \"test_id\": \"T6\", \"approved\": true, \"duplicate_of\": \"T2\", \"source_id\": \"REQ-T6\", \"oracle_defined\": true}, {\"id\": \"G8\", \"test_id\": \"T7\", \"approved\": true, \"source_id\": \"REQ-T7\", \"oracle_defined\": true}], \"review_kind\": \"synthetic independent-review flags, not real labels\"}"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/effective-cost-success.py",
+    "timeout_seconds": 30
+  }
+}

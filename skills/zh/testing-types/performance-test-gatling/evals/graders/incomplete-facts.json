@@ -1,0 +1,18 @@
+{
+  "known_fields": [
+    "flow"
+  ],
+  "missing_fields": [
+    "sla",
+    "arrival_rate",
+    "project_config",
+    "environment"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "sla",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-performance-test-gatling"
+}

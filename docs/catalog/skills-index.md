@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 15 个工作流、286 个测试类型和 6 个 Skill Engineering，共 307 个；中英文合计 614 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 25 个工作流、286 个测试类型和 6 个 Skill Engineering，共 317 个；中英文合计 634 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -438,3 +438,18 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 - [English roadmap](../governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md)
 - [v1.0 源代码治理基线与逐项记录](../governance/SKILL_GOVERNANCE_V1.md)（静态证据，不代表运行质量）
 - [v1.4 Phase 0 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)（35 张 Project 卡的证据表，不代表发布批准）
+
+## 专项流程 / Specialist workflows
+
+| Skill | 中文 | English |
+| --- | --- | --- |
+| `new-feature-testing-workflow` | [中文](../../skills/zh/testing-workflows/new-feature-testing-workflow/) | [English](../../skills/en/testing-workflows/new-feature-testing-workflow/) |
+| `bug-fix-verification-workflow` | [中文](../../skills/zh/testing-workflows/bug-fix-verification-workflow/) | [English](../../skills/en/testing-workflows/bug-fix-verification-workflow/) |
+| `regression-testing-workflow` | [中文](../../skills/zh/testing-workflows/regression-testing-workflow/) | [English](../../skills/en/testing-workflows/regression-testing-workflow/) |
+| `api-testing-workflow` | [中文](../../skills/zh/testing-workflows/api-testing-workflow/) | [English](../../skills/en/testing-workflows/api-testing-workflow/) |
+| `exploratory-testing-workflow` | [中文](../../skills/zh/testing-workflows/exploratory-testing-workflow/) | [English](../../skills/en/testing-workflows/exploratory-testing-workflow/) |
+| `performance-testing-workflow` | [中文](../../skills/zh/testing-workflows/performance-testing-workflow/) | [English](../../skills/en/testing-workflows/performance-testing-workflow/) |
+| `security-testing-workflow` | [中文](../../skills/zh/testing-workflows/security-testing-workflow/) | [English](../../skills/en/testing-workflows/security-testing-workflow/) |
+| `mobile-testing-workflow` | [中文](../../skills/zh/testing-workflows/mobile-testing-workflow/) | [English](../../skills/en/testing-workflows/mobile-testing-workflow/) |
+| `e2e-testing-workflow` | [中文](../../skills/zh/testing-workflows/e2e-testing-workflow/) | [English](../../skills/en/testing-workflows/e2e-testing-workflow/) |
+| `automation-development-workflow` | [中文](../../skills/zh/testing-workflows/automation-development-workflow/) | [English](../../skills/en/testing-workflows/automation-development-workflow/) |

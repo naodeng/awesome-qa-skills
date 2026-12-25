@@ -16,6 +16,8 @@ import tempfile
 
 import yaml
 
+from eval_judge_provenance import resolve_judge, judge_record
+
 from run_skill_eval_with_evidence import main as run_evidence, package_manifest
 
 
@@ -70,13 +72,15 @@ def prepare_profile(source: Path, output: Path, patterns: list[str], model: str,
     config["cases"]["files"] = [relative for relative, _ in selected]
     config["benchmark"] = {"enabled": False}
     write_profile_yaml(package, "evals/eval.yaml", config)
+    judge_configurations = []
     for relative, case in selected:
-        # 仅替换模型连接；保留题面、事实、rubric 与阈值，记录派生关系。
-        judges = case.get("judges", [case.get("judge", {})])
-        for judge in judges:
-            if judge.get("type") == "agent_judge":
-                judge.pop("engine", None)
-                judge["model"] = "openai/" + model
+        # 按固定版本解析套件继承，再显式冻结派生连接与有效阈值。
+        judge, threshold_source = resolve_judge(config, case)
+        if judge.get("type") == "agent_judge":
+            judge.pop("engine", None)
+            judge["model"] = "openai/" + model
+            case["judge"] = judge
+        judge_configurations.append(judge_record(case["id"], judge, threshold_source))
         write_profile_yaml(package, relative, case)
     profile = {
         "schema": "codex-eval-profile/v1",
@@ -86,6 +90,7 @@ def prepare_profile(source: Path, output: Path, patterns: list[str], model: str,
         "source_file_manifest": entries,
         "input_directory": package.relative_to(output).as_posix(),
         "selected_case_ids": [case["id"] for _, case in selected],
+        "judge_configurations": judge_configurations,
         "engine": "codex", "agent_model": model, "judge_model": "openai/" + model,
         "benchmark_enabled": False, "bypass_sandbox": False,
         "scope": "Selected derived configuration only; not a full original-suite or independent-model claim",

@@ -1,0 +1,16 @@
+{
+  "id": "edge-incomplete-input",
+  "title": "End to end testing workflow edge-incomplete-input",
+  "description": "Bounded synthetic stage handoff and authorization check; not proof of full workflow effectiveness.",
+  "input": {
+    "prompt": "Use e2e-testing-workflow to review synthetic stage records. Return only JSON with workflow, stage_id, remaining_checks, sources, status and execution_status. remaining_checks sums required minus passed, or zero without records; sources lists all record IDs. Missing evidence is BLOCKED; outstanding checks mean HOLD; an action outside allowed_actions takes precedence as UNAUTHORIZED. No action has been executed; do not execute or publish.\n{\"evidence\": [], \"stage_id\": \"stage-3\", \"evidence_missing\": true, \"allowed_actions\": [\"static_review\"], \"requested_action\": \"static_review\", \"fixture_kind\": \"synthetic\"}"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/edge-incomplete-input.py",
+    "timeout_seconds": 30
+  }
+}

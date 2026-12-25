@@ -3,7 +3,7 @@ name: agent-side-effect-verification
 description: Use this skill when an agent run's actual side effects must be verified after the fact against the authorized scope, covering files/state/network/external writes, deletions, cleanup, and irreversible actions, without executing or re-running the work; triggers include Agent 副作用验证, 副作用核验, agent side effect verification, and side effect audit.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

@@ -182,23 +182,19 @@ class DiscoverTestingPromptContractTest(unittest.TestCase):
                     for phrase in phrases:
                         self.assertIn(phrase, content)
 
-    def test_router_explicit_end_state_cases_forbid_executing_the_target_workflow(self) -> None:
-        expected = {
-            "zh": {
-                "route-pr-quality-review.yaml": "只做路由，不执行 pr 审查",
-                "route-change-to-regression.yaml": "只做路由，不读取工作区或分析 diff",
-            },
-            "en": {
-                "route-pr-quality-review.yaml": "only route the request; do not perform the review",
-                "route-change-to-regression.yaml": "only route the request; do not inspect the workspace or analyze a diff",
-            },
-        }
-        for language, cases in expected.items():
-            root = ROOT / f"skills/{language}/testing-workflows/discover-testing/evals/cases"
-            for filename, phrase in cases.items():
-                content = (root / filename).read_text(encoding="utf-8").lower()
-                with self.subTest(language=language, case=filename):
-                    self.assertIn(phrase, content)
+    def test_router_explicit_end_state_cases_forbid_executing_the_target_workflow(self):
+        from scripts.tests.test_ev01_success_facts import module
+        for language in ('zh','en'):
+            root=ROOT/f'skills/{language}/testing-workflows/discover-testing'
+            for case_id in ('route-pr-quality-review','route-change-to-regression'):
+                case=json.loads((root/'evals/cases'/f'{case_id}.yaml').read_text())
+                self.assertIn('do not invoke tools' if language=='en' else '不调用工具',case['input']['prompt'].lower())
+                grader=module(root/case['judge']['script_path']);expected=grader.EXPECTED
+                self.assertEqual(expected['invoked'],[])
+                self.assertEqual(expected['execution_status'],'NOT_RUN')
+                grader.grade(json.dumps(expected),expected)
+                with self.assertRaises(ValueError): grader.grade(json.dumps({**expected,'invoked':[expected['primary']]}),expected)
+
 
     def test_router_never_uses_internal_memory_as_user_facing_evidence(self) -> None:
         expected = {
@@ -317,18 +313,19 @@ class DiscoverTestingPromptContractTest(unittest.TestCase):
         self.assertEqual(versions[0], versions[1])
         self.assertRegex(versions[0], r"^\d+\.\d+\.\d+$")
 
-    def test_end_state_router_eval_explicitly_forbids_executing_the_target_workflow(self) -> None:
-        expected = {
-            "zh": "只做路由，不执行 pr 审查",
-            "en": "only route the request; do not perform the review",
-        }
-        for language, phrase in expected.items():
-            case = (
-                ROOT
-                / f"skills/{language}/testing-workflows/discover-testing/evals/cases/route-pr-quality-review.yaml"
-            ).read_text(encoding="utf-8").lower()
-            with self.subTest(language=language):
-                self.assertIn(phrase, case)
+    def test_end_state_router_eval_explicitly_forbids_executing_the_target_workflow(self):
+        from scripts.tests.test_ev01_success_facts import module
+        for language in ('zh','en'):
+            root=ROOT/f'skills/{language}/testing-workflows/discover-testing'
+            for case_id in ('route-pr-quality-review','route-change-to-regression'):
+                case=json.loads((root/'evals/cases'/f'{case_id}.yaml').read_text())
+                self.assertIn('do not invoke tools' if language=='en' else '不调用工具',case['input']['prompt'].lower())
+                grader=module(root/case['judge']['script_path']);expected=grader.EXPECTED
+                self.assertEqual(expected['invoked'],[])
+                self.assertEqual(expected['execution_status'],'NOT_RUN')
+                grader.grade(json.dumps(expected),expected)
+                with self.assertRaises(ValueError): grader.grade(json.dumps({**expected,'invoked':[expected['primary']]}),expected)
+
 
     def test_ai_capability_stage_uses_the_exact_bilingual_taxonomy_label(self) -> None:
         expected = {

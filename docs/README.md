@@ -4,6 +4,34 @@
 
 按任务和主题浏览项目文档。新用户可先看根目录 [README](../README.md)；新增或修改 Skill 的贡献者可从[编写指南](../skills/SKILL_AUTHORING.md)开始。
 
+## 场景、模板与示例
+
+按需打开各 Skill 的场景指南。旧版独立提示词已并入同名 Skill，正式执行入口仍为包内主提示词。通用模板按用途拆入对应包。
+
+- [accessibility-testing](../skills/zh/testing-types/accessibility-testing/references/scenario-guide.md) · 键盘、读屏与缩放
+- [ai-assisted-testing](../skills/zh/testing-types/ai-assisted-testing/references/scenario-guide.md) · 评估选例收益
+- [api-testing](../skills/zh/testing-types/api-testing/references/scenario-guide.md) · 接口工作流与版本兼容
+- [automation-testing](../skills/zh/testing-types/automation-testing/references/scenario-guide.md) · 选型与回收周期
+- [bug-reporting](../skills/zh/testing-types/bug-reporting/references/scenario-guide.md) · 修复验证与重开
+- [cross-system-e2e-testing](../skills/zh/testing-types/cross-system-e2e-testing/references/scenario-guide.md) · 跨系统旅程
+- [daily-testing-workflow](../skills/zh/testing-workflows/daily-testing-workflow/references/scenario-guide.md) · 日报与健康度
+- [functional-testing](../skills/zh/testing-types/functional-testing/references/scenario-guide.md) · 组合条件与状态覆盖
+- [manual-testing](../skills/zh/testing-types/manual-testing/references/scenario-guide.md) · 探索会话
+- [mobile-testing](../skills/zh/testing-types/mobile-testing/references/scenario-guide.md) · 设备矩阵与中断
+- [performance-testing](../skills/zh/testing-types/performance-testing/references/scenario-guide.md) · 容量与恢复
+- [regression-test-selection](../skills/zh/testing-types/regression-test-selection/references/scenario-guide.md) · 回归工作流
+- [release-testing-workflow](../skills/zh/testing-workflows/release-testing-workflow/references/scenario-guide.md) · 发布与回滚演练
+- [requirement-to-test](../skills/zh/testing-workflows/requirement-to-test/references/scenario-guide.md) · 新功能测试交接
+- [requirements-analysis](../skills/zh/testing-types/requirements-analysis/references/scenario-guide.md) · 从规则到验收
+- [security-testing](../skills/zh/testing-types/security-testing/references/scenario-guide.md) · 防护验证与复核
+- [skill-prose-review](../skills/zh/skill-engineering/skill-prose-review/references/scenario-guide.md) · 教程与排障模板
+- [sprint-testing-workflow](../skills/zh/testing-workflows/sprint-testing-workflow/references/scenario-guide.md) · 迭代节奏与复盘
+- [test-case-reviewer](../skills/zh/testing-types/test-case-reviewer/references/scenario-guide.md) · 评审闭环
+- [test-case-writing](../skills/zh/testing-types/test-case-writing/references/scenario-guide.md) · 一条用例一个判断点
+- [test-reporting](../skills/zh/testing-types/test-reporting/references/scenario-guide.md) · 报告读者和口径
+- [test-strategy](../skills/zh/testing-types/test-strategy/references/scenario-guide.md) · 按成熟度选择策略
+- [ui-test-selenium](../skills/zh/testing-types/ui-test-selenium/references/scenario-guide.md) · 定位、等待与交互
+
 ## 查找和安装 Skill
 
 - [完整 Skill 索引](./catalog/skills-index.md)：按类别查看名称和用途。
@@ -19,6 +47,7 @@
 - [Skill Authoring Guide](../skills/SKILL_AUTHORING.md)：目录结构、Prompt、元数据和 Eval 用例约定。
 - [Skill 风格指南](../skills/SKILL_STYLE_GUIDE.md)：入口文件、主 Prompt 和渐进加载的写作要求。
 - [Skill 设计指南](./SKILL_DESIGN_GUIDE.md)：设计新 Skill 时的范围和结构参考。
+- [NVIDIA SkillEvaluator 接入与评分迁移](./integrations/SKILLEVALUATOR_INTEGRATION.md)：统一静态评分、本地/CI 报告与行为评测边界。
 - [Skill 质量门禁](./SKILL_QUALITY_GATE.md)：仓库结构检查和质量门禁入口。
 - [本地 Skill Eval 规则](./SKILL_EVAL_RULES.md)：对 `codex exec --json` trace 执行确定性校验。
 - [Skill Quality Engineering Toolkit](./skill-quality-engineering/README.md)：质量工程概念、评分和评测参考。
@@ -29,7 +58,8 @@
 - [双语文档维护策略](./governance/DOCUMENTATION_POLICY.md)：哪些文档需要双语镜像，以及例外范围。
 - [中英文一致性契约](./governance/BILINGUAL_CONSISTENCY_CONTRACT.md)：路径、入口、目录和链接的可复现检查。
 - [QA Skills 演进路线图](./governance/QA_SKILLS_EVOLUTION_ROADMAP.md)：能力层与研发测试阶段导航。
-- [Skill 治理路线图](./governance/SKILL_GOVERNANCE_ROADMAP.md)：Existing / Enhance / Merge / Match / New 的治理记录。
+- [当前决策、需求池与发布条件](./governance/SKILL_GOVERNANCE_ROADMAP.md) · [详细任务](./governance/V39_RC_FOLLOWUP_PLAN.md)
+- [审计与安装整改](./reviews/2026-12-19-v22-audit-remediation.md) · [业务用例证据](./reviews/2026-12-20-v22-business-eval-batches.md) · [原审计基线](../evidence/skill-quality/2026-12-18-audit-baseline.json)
 - [Skill 治理基线](./governance/SKILL_GOVERNANCE_V1.md)：源代码结构记录和证据边界。
 - [Skill 弃用指南](./SKILL_DEPRECATION_GUIDE.md)：弃用、归档和替代路径。
 - [Workflow / Eval / 安装同步清单](./governance/WORKFLOW_EVAL_INSTALL_SYNC.md)：工作流与双语安装、评测入口的同步要求。
@@ -42,7 +72,7 @@
 ## 评审记录与生成资料
 
 - [项目评审记录](./reviews/)：按日期归档的审查和研究结果。
-- [过程文档清理（2026-12-19）](./reviews/2026-12-19-process-document-cleanup.md)：全仓依赖盘点、删除清单及证据保留说明。
+- [文档治理与清理追溯](./governance/DOCUMENTATION_POLICY.md#cleanup-ledger)：全仓依赖盘点、删除清单及证据保留说明。
 - [Skill 分发性能专项审查（2026-12-19）](./reviews/2026-12-19-skill-distribution-performance-review.md)：传输样本、稀疏回退复现和 P1 建议。
 - [v3.9-RC 候选对账（2026-11-30）](./reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md)：341 个复审候选与现行 176 个逻辑 Skill 的六维证据对账，未批准任何候选。
 - [v3.9-RC 首批语义评审与实施（2026-11-30）](./reviews/2026-11-30-v3.9-rc-first-batch.md)：QA-003/004 的六维评审与双语落地，另含 4 项候选的评审结论。
@@ -66,6 +96,19 @@
 - [Skill 匹配登记表](./SKILL_MATCHING_REGISTER.md)
 - [Skill 矩阵](./SKILL_MATRIX.md)
 - [Skill 弃用决策指南](./SKILL_DEPRECATION_GUIDE.md)
-- [反馈与共享上下文](./share-context.md)
+- [Agent 协作与交接](../AGENTS.md) · [问题反馈](https://github.com/naodeng/awesome-qa-skills/issues)
 
 项目入口、许可证和贡献方式见[根 README](../README.md)与[贡献指南](../CONTRIBUTING.md)。
+
+## 专项流程场景指南
+
+- [new-feature-testing-workflow](../skills/zh/testing-workflows/new-feature-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/new-feature-testing-workflow/references/scenario-guide.md`
+- [bug-fix-verification-workflow](../skills/zh/testing-workflows/bug-fix-verification-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/bug-fix-verification-workflow/references/scenario-guide.md`
+- [regression-testing-workflow](../skills/zh/testing-workflows/regression-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/regression-testing-workflow/references/scenario-guide.md`
+- [api-testing-workflow](../skills/zh/testing-workflows/api-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/api-testing-workflow/references/scenario-guide.md`
+- [exploratory-testing-workflow](../skills/zh/testing-workflows/exploratory-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/exploratory-testing-workflow/references/scenario-guide.md`
+- [performance-testing-workflow](../skills/zh/testing-workflows/performance-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/performance-testing-workflow/references/scenario-guide.md`
+- [security-testing-workflow](../skills/zh/testing-workflows/security-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/security-testing-workflow/references/scenario-guide.md`
+- [mobile-testing-workflow](../skills/zh/testing-workflows/mobile-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/mobile-testing-workflow/references/scenario-guide.md`
+- [e2e-testing-workflow](../skills/zh/testing-workflows/e2e-testing-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/e2e-testing-workflow/references/scenario-guide.md`
+- [automation-development-workflow](../skills/zh/testing-workflows/automation-development-workflow/references/scenario-guide.md) · `skills/zh/testing-workflows/automation-development-workflow/references/scenario-guide.md`

@@ -1,9 +1,12 @@
 version: 1
 metadata:
-  key: "functional-testing"
+  key: functional-testing
 interface:
-  display_name: "Functional Testing (English)"
-  short_description: "Use this skill when you need to design functional test plans or cases for business flows, UI, data, and integrations; triggers include functional testing and f…"
-  default_prompt: "Use the functional-testing skill. Select scenarios and checks by journey and risk. Provide structured results and next steps."
+  display_name: Functional Testing (English)
+  short_description: Design functional coverage and scenarios by journey and risk;
+    hand off step-by-step cases to test-case-writing.
+  default_prompt: Use the functional-testing skill to design coverage, risk scenarios
+    and checks. For detailed step-by-step cases hand off to test-case-writing, preserving
+    sources and Trace instead of authoring the steps.
 policy:
   allow_implicit_invocation: true

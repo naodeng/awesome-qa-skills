@@ -1,29 +1,21 @@
-id: basic-success
-title: "Visual Regression Testing: basic-success"
-description: |
-  This case checks the visual-regression-testing evidence and boundary contract.
-
-input:
-  prompt: |
-    Use visual-regression-testing for this material: login screenshots vary across fonts and responsive viewports while a deliberate layout change is also being submitted. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce VRT-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
-expect:
-  must_contain:
-    - "VRT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "visual"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "visual"
+{
+  "id": "basic-success",
+  "title": "Visual Regression Testing: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use visual-regression-testing to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"regressions\": \"array of unique canonical strings\", \"invalid\": \"array of unique canonical strings\", \"within_threshold\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"comparisons\": {\n    \"V1\": [\n      true,\n      true,\n      25\n    ],\n    \"V2\": [\n      false,\n      true,\n      30\n    ],\n    \"V3\": [\n      true,\n      false,\n      80\n    ],\n    \"V4\": [\n      true,\n      true,\n      5\n    ]\n  },\n  \"columns\": [\n    \"same_viewport\",\n    \"same_font\",\n    \"changed_pixels\"\n  ],\n  \"threshold\": 10,\n  \"rule\": \"Mismatched environment invalid; otherwise changed pixels above threshold fail.\",\n  \"fixture_id\": \"BASIC-visual-regression-testing\"\n}"
+    }
+  }
+}

@@ -12,7 +12,7 @@
 
 本项目当前不缺 Skill 数量或 QA 生命周期覆盖面。README 记录每种语言 165 个 Skill、中英文合计 330 个目录，覆盖 Core QA、Engineering QA、Production Quality 和 AI Native QA；演进路线图中的 29 项扩展也已标记完成。[README](../../README.md#能力分层) [演进路线图](../governance/QA_SKILLS_EVOLUTION_ROADMAP.md)
 
-下一阶段的主要缺口是把既有 Skill 从“可发现、可安装、可单独使用”推进到“能在一个真实研发任务中接力工作，并交付可复核的运行证据”。本仓库的 Composition 当前是导航元数据，不能视作强制执行链；路由治理记录也明确将自动目标执行和真实项目验证列为尚未完成的证据边界。[评测契约](../governance/SKILL_EVALUATION_CONTRACT.md#L60) [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md#L40-L42)
+下一阶段的主要缺口是把既有 Skill 从“可发现、可安装、可单独使用”推进到“能在一个真实研发任务中接力工作，并交付可复核的运行证据”。本仓库的 Composition 当前是导航元数据，不能视作强制执行链；路由治理记录也明确将自动目标执行和真实项目验证列为尚未完成的证据边界。[评测契约](../governance/SKILL_EVALUATION_CONTRACT.md#L60) [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md#暂不实施与历史约束)
 
 建议把项目定位为：**服务 AI 辅助软件交付的 AI Native Quality Engineering 工作流系统**。核心承诺是从需求、PR/Diff 或 AI 功能变更出发，形成测试决策、可选执行、证据包和风险结论。可以扩展到 AI Native Development，但应扩展“研发流程里的质量控制点”，而不是变成通用代码生成 Skill 集合。
 
@@ -52,7 +52,7 @@
 
 - 能力地图和 Skill 目录的“库存”已相当丰富，继续加相似 Skill 的边际收益可能较低。
 - 现有工作流组合更接近路由和导航，还没有普遍形成“输入 → 选择 → 执行 → 证据 → 结论”的可运行链路。
-- 真实目标执行、跨模型/工具表现、真实项目回归和用户侧结果仍需要单独建立证据，不能从结构检查或 Eval 配置推断。[Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md#L40-L42)
+- 真实目标执行、跨模型/工具表现、真实项目回归和用户侧结果仍需要单独建立证据，不能从结构检查或 Eval 配置推断。[Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md#暂不实施与历史约束)
 - 仓库文档有一处目录数快照差异：README 记录每种语言 165 个，演进路线图正文仍记录 164 个；后续更新路线图时应先核对生成器和当前目录。
 
 这意味着停滞感更可能来自**从目录型项目转向工作流产品**的阶段切换，而不是需要再找一批 Skill 名称。

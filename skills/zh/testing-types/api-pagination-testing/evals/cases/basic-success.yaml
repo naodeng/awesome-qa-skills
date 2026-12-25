@@ -1,29 +1,21 @@
-id: basic-success
-title: "API 分页测试: basic-success"
-description: |
-  验证 api-pagination-testing 的证据和边界契约。
-
-input:
-  prompt: |
-    请使用 api-pagination-testing 分析：列表接口同时支持 page、limit 和 cursor，但空页、重复记录、数据变更和排序稳定性没有证据。先列出已知事实、信息缺口、冲突、过期信息、范围外和假设，再输出 APT-##，保留来源、证据状态、优先级、关闭条件和验证。不要声称测试已执行。
-
-expect:
-  must_contain:
-    - "APT-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "分页"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "分页"
+{
+  "id": "basic-success",
+  "title": "API 分页测试: basic-success",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 api-pagination-testing 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"duplicate_ids\": \"array of unique canonical strings\", \"missing_ids\": \"array of unique canonical strings\", \"terminal_page\": \"string\", \"unique_count\": \"integer\", \"complete\": \"boolean\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"snapshot_order\": [\n    11,\n    12,\n    13,\n    14,\n    15\n  ],\n  \"pages\": {\n    \"P1\": [\n      11,\n      12\n    ],\n    \"P2\": [\n      12,\n      14\n    ],\n    \"P3\": [\n      15\n    ]\n  },\n  \"rule\": \"Every snapshot ID exactly once; page size two except terminal.\",\n  \"fixture_id\": \"BASIC-api-pagination-testing\"\n}"
+    }
+  }
+}

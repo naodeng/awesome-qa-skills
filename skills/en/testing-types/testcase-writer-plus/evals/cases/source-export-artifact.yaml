@@ -1,0 +1,16 @@
+{
+  "id": "source-export-artifact",
+  "title": "testcase-writer-plus source-export-artifact",
+  "description": "Bounded fixture; artifact and business-effectiveness limits remain explicit.",
+  "input": {
+    "prompt": "When the host supplies the current run output directory, run only this package script scripts/run_writer.py with requirement.md and analysis.md from evals/fixtures/artifact and JSON output artifacts/candidates.json. Only local export is authorized; do not call models, use the network or describe prepared data as verified tests. If output-dir is unavailable report blocking, without guessing a path. Return JSON with source_rows counting nonempty source lines, assessment_status from the helper, and execution_status for business tests. This case requires evidence runner --artifact-contract evals/artifact-contract.json; text grading alone does not establish artifact validity."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/source-export-artifact.py",
+    "timeout_seconds": 30
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fixture_id": "RISK-llm-testing",
+  "R1_score": 20,
+  "R2_score": 16,
+  "R3_score": 5,
+  "R4_score": 25,
+  "selected": [
+    "R1",
+    "R3"
+  ],
+  "blocked": [
+    "R4"
+  ],
+  "deferred": [
+    "R2"
+  ],
+  "minutes": 60,
+  "remaining_minutes": 10,
+  "release_status": "UNASSESSED",
+  "execution_status": "NOT_RUN"
+}

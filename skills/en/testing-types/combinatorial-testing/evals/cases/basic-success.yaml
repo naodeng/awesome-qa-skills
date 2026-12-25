@@ -1,27 +1,21 @@
-id: basic-success
-title: "Combinatorial Test Design: basic-success"
-description: |
-  This case checks the combinatorial-testing evidence and boundary contract.
-input:
-  prompt: |
-    Use combinatorial-testing for this material: browser, region, version, and payment method have three-factor constraints, and high-risk combinations need selection. Start with the six-part input audit, then produce CT-## with source, evidence state, priority, close condition, and validation without claiming execution.
-expect:
-  must_contain:
-    - "CT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "combination"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "CT-"
-          - "known"
-          - "evidence"
-          - "validation"
-          - "combination"
+{
+  "id": "basic-success",
+  "title": "Combinatorial Test Design: basic-success",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use combinatorial-testing to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"invalid\": \"array of unique canonical strings\", \"missing_combinations\": \"array of unique canonical strings\", \"valid_rows\": \"integer\", \"feasible_combinations\": \"integer\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"factors\": [\n    \"browser\",\n    \"region\",\n    \"version\"\n  ],\n  \"levels\": [\n    0,\n    1\n  ],\n  \"constraint\": \"version=1 requires region=1\",\n  \"rows\": {\n    \"C1\": [\n      0,\n      0,\n      0\n    ],\n    \"C2\": [\n      0,\n      0,\n      1\n    ],\n    \"C3\": [\n      0,\n      1,\n      0\n    ],\n    \"C4\": [\n      0,\n      1,\n      1\n    ],\n    \"C5\": [\n      1,\n      0,\n      0\n    ],\n    \"C6\": [\n      1,\n      1,\n      0\n    ]\n  },\n  \"rule\": \"Cover all feasible three-factor combinations.\",\n  \"fixture_id\": \"BASIC-combinatorial-testing\"\n}"
+    }
+  }
+}

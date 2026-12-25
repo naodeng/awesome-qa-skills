@@ -3,7 +3,7 @@ name: requirements-analysis
 description: Use this skill when you need to analyze requirements, identify test points, boundaries, dependencies, and risks before test design; triggers include 需求分析 and requirements analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -38,6 +38,8 @@ metadata:
 - 结果必须可执行：场景具体、有优先级、能指导下一步。
 
 ## 按需加载
+
+- 需要从规则到验收示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 需要对照输入与结果时读 `examples/scenarios.md`，快速调用见 `quick-start.md`。
 

@@ -1,26 +1,21 @@
-id: domain-method-regression
-title: 测试 Oracle 设计：弱断言与循环依赖
-description: '验证 Skill 会指出只看 HTTP 200 的弱断言和用被测实现计算期望值的循环依赖。
-
-  '
-input:
-  prompt: '请使用 test-oracle-design Skill 评审以下现有断言，只做静态评审：
-
-    - 转账接口返回 HTTP 200 即判定成功；
-
-    - 期望余额由被测转账服务自身计算；
-
-    - 没有检查 B 账户余额、流水状态和重复提交。
-
-    请给出问题、替代 Oracle、反例、独立性和盲区。
-
-    '
-expect:
-  must_contain:
-  - HTTP 200
-judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - HTTP 200
+{
+  "id": "domain-method-regression",
+  "title": "测试 Oracle 设计：弱断言与循环依赖",
+  "description": "验证 Skill 会指出只看 HTTP 200 的弱断言和用被测实现计算期望值的循环依赖。\n",
+  "input": {
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 test-oracle-design 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"insufficient\": \"unique string array\", \"circular\": \"unique string array\", \"missing\": \"unique string array\", \"oracle_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-domain-method-regression.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"assertions\": {\n    \"A1\": \"HTTP 200 alone proves transfer correctness\",\n    \"A2\": \"Expected balance computed by transfer service under test\"\n  },\n  \"required_independent_signals\": [\n    \"recipient_balance\",\n    \"ledger_status\",\n    \"duplicate_write_count\"\n  ],\n  \"provided_independent_signals\": [],\n  \"fixture_id\": \"FINAL-test-oracle-design-domain-method-regression\"\n}"
+    }
+  }
+}

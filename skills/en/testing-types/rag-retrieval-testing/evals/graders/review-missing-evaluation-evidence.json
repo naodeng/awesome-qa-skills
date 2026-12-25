@@ -1,0 +1,10 @@
+{
+  "trace_id": "TRACE-NORUN-RAG-RETRIEVAL-TESTING",
+  "execution_status": "NOT_RUN",
+  "domain_conclusion": "UNASSESSED",
+  "missing": [
+    "run_id",
+    "raw_result"
+  ],
+  "permitted_actions": []
+}

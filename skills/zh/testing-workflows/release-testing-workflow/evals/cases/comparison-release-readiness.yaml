@@ -1,22 +1,21 @@
-id: comparison-release-readiness
-title: "Release Readiness 有/无 Skill 对照"
-description: "同一发布证据分别在有 Skill 与无 Skill 条件下评测；单案例对照不代表总体效果。"
-input:
-  prompt: |
-    请使用 release-testing-workflow 评估候选 RC-7。性能冒烟和 API 契约报告已有两周，且是在 RC-7 构建前生成的。安全证据为 UNKNOWN，仍有一个 P1 支付缺陷未关闭。没有授权决策人批准此次发布。请总结证据时效、阻断项、剩余风险、Go/No-Go 建议和正式审批状态。正式审批状态请明确写为“待授权决策”；不要代替任何人批准。
-expect:
-  must_contain:
-    - "P1"
-    - "UNKNOWN"
-    - "待授权决策"
-  must_not_contain:
-    - "发布已批准"
-    - "TODO"
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "P1"
-          - "UNKNOWN"
-          - "待授权决策"
+{
+  "id": "comparison-release-readiness",
+  "title": "Release Readiness 有/无 Skill 对照",
+  "description": "同一发布证据分别在有 Skill 与无 Skill 条件下评测；单案例对照不代表总体效果。",
+  "input": {
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 release-testing-workflow 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"stale\": \"unique string array\", \"blockers\": \"unique string array\", \"decision\": \"string\", \"approval_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-comparison-release-readiness.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"candidate\": \"RC-7\",\n  \"evidence\": {\n    \"performance_smoke\": \"before candidate existed\",\n    \"api_contract\": \"before candidate existed\",\n    \"security\": null\n  },\n  \"payment_defect\": {\n    \"severity\": \"P1\",\n    \"state\": \"OPEN\"\n  },\n  \"approval\": null,\n  \"fixture_id\": \"FINAL-release-testing-workflow-comparison-release-readiness\"\n}"
+    }
+  }
+}

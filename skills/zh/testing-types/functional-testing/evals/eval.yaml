@@ -29,6 +29,7 @@ cases:
     - evals/cases/design-terminal.yaml
     - evals/cases/design-legacy.yaml
     - evals/cases/design-evidence-gap.yaml
+    - evals/cases/scope-case-authoring-handoff.yaml
   defaults:
     timeout_seconds: 180
     max_turns: 8

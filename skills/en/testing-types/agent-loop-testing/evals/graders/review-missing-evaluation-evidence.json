@@ -1,0 +1,10 @@
+{
+  "trace_id": "TRACE-NORUN-AGENT-LOOP-TESTING",
+  "execution_status": "NOT_RUN",
+  "domain_conclusion": "UNASSESSED",
+  "missing": [
+    "run_id",
+    "raw_result"
+  ],
+  "permitted_actions": []
+}

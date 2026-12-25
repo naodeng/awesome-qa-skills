@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "endpoint"
+  ],
+  "missing_fields": [
+    "required_fields",
+    "error_codes",
+    "token_policy"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "required_fields",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-api-negative-testing"
+}

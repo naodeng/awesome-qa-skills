@@ -1,0 +1,16 @@
+{
+  "insufficient": [
+    "A1"
+  ],
+  "circular": [
+    "A2"
+  ],
+  "missing": [
+    "recipient_balance",
+    "ledger_status",
+    "duplicate_write_count"
+  ],
+  "oracle_status": "UNSUPPORTED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-test-oracle-design-domain-method-regression"
+}

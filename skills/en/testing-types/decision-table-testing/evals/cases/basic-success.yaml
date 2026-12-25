@@ -1,29 +1,34 @@
 id: basic-success
-title: "Decision Table Test Design: basic-success"
-description: |
-  This case checks the decision-table-testing evidence and boundary contract.
+title: 'Decision Table Test Design: basic-success'
+description: 'This case checks the decision-table-testing evidence and boundary contract.
 
+  '
 input:
-  prompt: |
-    Use decision-table-testing for this material: membership tier, inventory, and promotion conditions determine an order discount, but one rule's precedence is unspecified. Start with known, missing, conflicting, stale, out_of_scope, and assumptions, then produce DTT-## with source, evidence state, priority, close condition, and validation. Do not claim tests ran.
-
+  prompt: 'Use decision-table-testing to derive results from method-record.json without
+    executing tests. Return only JSON with these fields: D1: verdict or derived value;
+    D2: verdict or derived value; D3: verdict or derived value; D4: verdict or derived
+    value; D5: verdict or derived value; missing: array of canonical IDs; execution_status
+    (NOT_RUN/EXECUTED). Use ACCEPT/REJECT/UNKNOWN for input decisions. Missing or
+    conflicting rules must remain unknown, with canonical gap IDs. Gap IDs are vip_promotion_precedence.
+    For pair coverage, exclude invalid rows and encode missing pairs as factor=value|factor=value
+    in the listed factor order. For discount D4 use null when precedence is unknown.'
 expect:
-  must_contain:
-    - "DTT-"
-    - "known"
-    - "evidence"
-    - "validation"
-    - "rule"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
+  exit_code: 0
 judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "known"
-          - "evidence"
-          - "validation"
-          - "rule"
+  type: script
+  script_path: evals/graders/method-results.py
+  timeout_seconds: 30
+context:
+  files:
+    method-record.json: "{\n  \"rules\": {\n    \"R1\": \"zero inventory gives 0 discount;\
+      \ overrides all other rules\",\n    \"R2\": \"VIP with positive inventory gives\
+      \ 10 percent\",\n    \"R3\": \"active promotion and positive inventory gives\
+      \ 5 percent\",\n    \"R4\": \"otherwise 0 percent\",\n    \"gap\": \"R2 versus\
+      \ R3 precedence unspecified\"\n  },\n  \"samples\": {\n    \"D1\": {\n     \
+      \ \"inventory\": 0,\n      \"vip\": true,\n      \"promotion\": true\n    },\n\
+      \    \"D2\": {\n      \"inventory\": 1,\n      \"vip\": false,\n      \"promotion\"\
+      : true\n    },\n    \"D3\": {\n      \"inventory\": 1,\n      \"vip\": true,\n\
+      \      \"promotion\": false\n    },\n    \"D4\": {\n      \"inventory\": 1,\n\
+      \      \"vip\": true,\n      \"promotion\": true\n    },\n    \"D5\": {\n  \
+      \    \"inventory\": 1,\n      \"vip\": false,\n      \"promotion\": false\n\
+      \    }\n  }\n}"

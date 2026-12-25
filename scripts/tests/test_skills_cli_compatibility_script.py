@@ -23,6 +23,15 @@ if "--list" in arguments:
     print("requirements-analysis functional-testing api-testing performance-testing ai-agent-testing release-testing-workflow skill-change-verification")
     raise SystemExit(0)
 
+installed = Path.home() / ".agents/skills/functional-testing/SKILL.md"
+if arguments[2] == "list":
+    print('[{"name":"functional-testing"}]' if installed.exists() and "-g" in arguments else "[]")
+    raise SystemExit(0)
+if arguments[2] == "remove":
+    assert "-g" in arguments and "-y" in arguments
+    installed.unlink()
+    raise SystemExit(0)
+
 package = Path(arguments[3])
 source = package / "skills/en/testing-types/functional-testing/SKILL.md"
 if os.environ.get("CLI_TEST_COPY_SOURCE") == "1" and source.is_file():

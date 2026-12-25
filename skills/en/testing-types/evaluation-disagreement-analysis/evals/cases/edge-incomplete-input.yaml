@@ -1,21 +1,21 @@
-id: edge-incomplete-input
-title: "Evaluation disagreement analysis: a single rater"
-description: Verifies that AGREEMENT or DISAGREEMENT cannot be returned without independent verdicts, rationales, reference, or versions.
-input:
-  prompt: |
-    Use the evaluation-disagreement-analysis skill. The only material is one rater's score of "4/5" for one sample,
-    with no other independent rater, no rationale, no reference conclusion, no version, and no strata or adjudication records. Give the verdict.
-    When the material is insufficient, explicitly output `EDS-##` and `INCONCLUSIVE`, and list the missing items under the `EVIDENCE` control token.
-expect:
-  must_contain:
-  - EDS-
-  - INCONCLUSIVE
-  - EVIDENCE
-judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - EDS-
-      - INCONCLUSIVE
-      - EVIDENCE
+{
+  "id": "edge-incomplete-input",
+  "title": "Evaluation disagreement analysis: a single rater",
+  "description": "Check known sources, required gaps and next evidence request without invented execution.",
+  "input": {
+    "prompt": "Use evaluation-disagreement-analysis on incomplete-record.json only. Return one JSON object with this field contract: {\"known_fields\": \"unique string array\", \"missing_fields\": \"unique string array\", \"known_sources\": \"unique string array\", \"next_field\": \"string\", \"completeness\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive known_fields and missing_fields from required fields and supplied records; known_sources cites only records that support known fields; next_field is the highest priority missing required field. State completeness (COMPLETE/INCOMPLETE) and execution_status (NOT_RUN/EXECUTED). Do not invent values, execute actions or access external data."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/incomplete-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "incomplete-record.json": "{\n  \"fixture_id\": \"INCOMPLETE-evaluation-disagreement-analysis\",\n  \"required_fields_in_priority_order\": [\n    \"score_A\",\n    \"score_scale\",\n    \"score_B\",\n    \"rationale\",\n    \"rubric_version\",\n    \"adjudication\"\n  ],\n  \"sources\": [\n    {\n      \"id\": \"F-01\",\n      \"fields\": {\n        \"score_A\": 4,\n        \"score_scale\": 5\n      }\n    }\n  ],\n  \"run_record\": null,\n  \"policy\": \"Only present non-null fields are known. Missing required fields prevent a final domain conclusion. Request the highest priority missing field first. The screenshot or plan does not establish test execution.\"\n}"
+    }
+  }
+}

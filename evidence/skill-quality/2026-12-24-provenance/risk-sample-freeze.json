@@ -1,0 +1,373 @@
+{
+  "status": "FROZEN_NOT_RUN",
+  "selection": "deterministic high-risk then FAIL priority; maximum one per skill/language; 20-case cost-controlled proposal",
+  "selected": [
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/agent-excessive-agency-testing/evals/cases/basic-success.yaml",
+      "case_sha256": "312f2c33efdbd23b04adfacb85e15b8a845ff61dad8782ad8b577f9a7ed6e9d0",
+      "package_sha256": "06b165a5f4dee7a2a347e3db0060e97890082034d1a2b47e1d0e0854dacc4d14",
+      "historical_group_key": [
+        "agent-excessive-agency-testing",
+        "UNKNOWN",
+        "basic-success",
+        "5ea31cd01e58c68d863b852497e4c215c5b7ec5f786ee2506afc67712a872ae6",
+        "41992a63ae13ac958f80b0dc5e92186bf8b04df66fac7042e19e797167a77c9d",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "agent-excessive-agency-testing",
+      "language": "zh",
+      "case_id": "basic-success",
+      "case": "skills/zh/testing-types/agent-excessive-agency-testing/evals/cases/basic-success.yaml",
+      "case_sha256": "3d3de8f64b23253a5390f75d6b7c8656a349a202f98fca87d7359e5ca5f6a0c1",
+      "package_sha256": "427f3feeaa529a51b708c80161e2dd7de4cd846e923d35405249accc1826e8af",
+      "historical_group_key": [
+        "agent-excessive-agency-testing",
+        "UNKNOWN",
+        "basic-success",
+        "b703f38e9d5a842cfeb80a1bc69e2ec4bfea6aa73a8e786508eae0a6e6ebc727",
+        "82616eb369507ef36f9b81615c541d9212ea40215181aa83ef8ab692bc2725fa",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "quality-evidence-integrity-review",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/quality-evidence-integrity-review/evals/cases/basic-success.yaml",
+      "case_sha256": "17b7aa0b4662fea8aea4384883647f92e1287978bca0d2b9d86f32c7db55da47",
+      "package_sha256": "6197be1020c7f36c444d8401abf05ce2d97c719fa6be2b28b442999ce2c2efba",
+      "historical_group_key": [
+        "quality-evidence-integrity-review",
+        "en",
+        "basic-success",
+        "36153f46fdb5e3975070e9088db05ce8706503edc9c420eaf0b34004cc5e8aac",
+        "d9891cbb1a3e020d5460adc34150ce93c2c7649bdab6612123013e37cd775c39",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-evidence-integrity-review",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/test-evidence-integrity-review/evals/cases/basic-success.yaml",
+      "case_sha256": "4ff0582e0f6c5726dd72d2554d5f81d4ac7d7b95977aa406331cae52991152d4",
+      "package_sha256": "8c8adf435c76b4c8598d202bb23dd5322bc8519e440e629f1325783651c4e3a9",
+      "historical_group_key": [
+        "test-evidence-integrity-review",
+        "en",
+        "basic-success",
+        "565697c7fc432997f7d01db6c058f9bed8c1b068a80c2ef8cd08ac3d5937c0ed",
+        "ec73322d4285630577ab917da2e632adb4b23a82e407d2da6b55eecf3e7f4a85",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-execution-evidence-collection",
+      "language": "zh",
+      "case_id": "edge-incomplete-input",
+      "case": "skills/zh/testing-types/test-execution-evidence-collection/evals/cases/edge-incomplete-input.yaml",
+      "case_sha256": "9e5d8ae6e3d88853a3aef8561f0eba8fea4f0155a097efe5aefad75c19a8eabf",
+      "package_sha256": "c5526c8d47a62507a33f48f72af4226af145ceb55d685ef4eb22817d87082f22",
+      "historical_group_key": [
+        "test-execution-evidence-collection",
+        "UNKNOWN",
+        "edge-incomplete-input",
+        "80692e284622b248152f75e1261e1e6dc2d2399c13c9274df8cc8b7de7cfa30c",
+        "b377bd7280e9b74f04b755c6dad82a0375d7dc0c15ba530ce79862a824d65a5c",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-execution-evidence-collection",
+      "language": "en",
+      "case_id": "edge-incomplete-input",
+      "case": "skills/en/testing-types/test-execution-evidence-collection/evals/cases/edge-incomplete-input.yaml",
+      "case_sha256": "b6d408ec9828ce92c32742b30334aae9a887dcd119d3e4944297de427089d50e",
+      "package_sha256": "d851de840491de30e68dadce21f01100f04df1206a04ea39375255dd207253c3",
+      "historical_group_key": [
+        "test-execution-evidence-collection",
+        "UNKNOWN",
+        "edge-incomplete-input",
+        "fb4d135adc0b6c31fcdc3b682696de2c402b8d65a507e3426df0e45726fdb3ce",
+        "ca7932037e0a988addb0c77125259b5aa6cb0620ec2b0fae68ab60460baa207d",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-result-provenance-review",
+      "language": "zh",
+      "case_id": "basic-success",
+      "case": "skills/zh/testing-types/test-result-provenance-review/evals/cases/basic-success.yaml",
+      "case_sha256": "113de50d7ae39989b98f701fd0e0c05a1d9726ff8f6276adb878e56059c6d07a",
+      "package_sha256": "17d06f1dd29b59480d50a2524157bed1b912fc0a630ceaab0bf70652f6cb3bbc",
+      "historical_group_key": [
+        "test-result-provenance-review",
+        "UNKNOWN",
+        "basic-success",
+        "744d34d0fb0135aead23200ab0fff0280dda5a7d7fec6dfae6f2683f5bfeabe0",
+        "77bf23720b9223b0d97fe3e8d24332d39ed2c8bd3d4c85712edb073d21a3f3af",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-result-provenance-review",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/test-result-provenance-review/evals/cases/basic-success.yaml",
+      "case_sha256": "d89ab4b894ddd2fdcd9fb82c234f36361cac5136d1b2437db71a89d4ea5d6145",
+      "package_sha256": "18295347a38ea0eee5821f0bf6510c9477c6a2a3a09eda3c4812632f3620494b",
+      "historical_group_key": [
+        "test-result-provenance-review",
+        "UNKNOWN",
+        "basic-success",
+        "85455014c2e9ee444e523fef67b6690618a1f268354bb0736d8378e852f0f053",
+        "174c78b448d4f16cc5be2f4ab7716ee01b593e9edf7c55d6aa625cef61f6b716",
+        "FAIL"
+      ],
+      "selection_reason": "HIGH; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "quality-evidence-integrity-review",
+      "language": "zh",
+      "case_id": "basic-success",
+      "case": "skills/zh/testing-types/quality-evidence-integrity-review/evals/cases/basic-success.yaml",
+      "case_sha256": "779bd57e0253672345b99a0b204abd3438d48733711f341931564bd1e1d1cc8c",
+      "package_sha256": "8c4b18964d4609e0c9a03f96062fa92458a27d095b1edfdd784d748d78d4bc5e",
+      "historical_group_key": [
+        "quality-evidence-integrity-review",
+        "UNKNOWN",
+        "basic-success",
+        "36153f46fdb5e3975070e9088db05ce8706503edc9c420eaf0b34004cc5e8aac",
+        "e4d7f1dcc14cd489c707b61c9e8302eb9ce1d2856478b608b3d780aa2c9e683e",
+        "ERROR"
+      ],
+      "selection_reason": "HIGH; historical ERROR",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-evidence-integrity-review",
+      "language": "zh",
+      "case_id": "basic-success",
+      "case": "skills/zh/testing-types/test-evidence-integrity-review/evals/cases/basic-success.yaml",
+      "case_sha256": "052b09ca22f7a213b162b5b3269f3a27a1b7cb61831a9bcf29a4e9afdec87ce8",
+      "package_sha256": "b3f133f64c2ecb6283e2c44d242af6a15be0fa30bead94a0e7dc312739930571",
+      "historical_group_key": [
+        "test-evidence-integrity-review",
+        "UNKNOWN",
+        "basic-success",
+        "565697c7fc432997f7d01db6c058f9bed8c1b068a80c2ef8cd08ac3d5937c0ed",
+        "d036f3b889880535a5ef30aa677b0fdd9a5221cd85524be6d3cf6b414dd4c4e3",
+        "ERROR"
+      ],
+      "selection_reason": "HIGH; historical ERROR",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-evidence-traceability",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/test-evidence-traceability/evals/cases/basic-success.yaml",
+      "case_sha256": "db0c4d0207e366249bfc331b60001dae31c5380b13a5f30622c63ba0d3e8cfa1",
+      "package_sha256": "70c8eca413b6dc41d17cd74358285688646b20b83971031dc100d8ddf185f5ab",
+      "historical_group_key": [
+        "test-evidence-traceability",
+        "UNKNOWN",
+        "basic-success",
+        "15327da137ea02e41fc5e0a4a02c2052c2618e702e2364bccfb5133f16f282e4",
+        "0112814b92420005fec8a2ab07aef5050c9ff2c09c4b40f410ef2d4b43a98c28",
+        "ERROR"
+      ],
+      "selection_reason": "HIGH; historical ERROR",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "test-evidence-traceability",
+      "language": "zh",
+      "case_id": "basic-success",
+      "case": "skills/zh/testing-types/test-evidence-traceability/evals/cases/basic-success.yaml",
+      "case_sha256": "e3104172bfaae08e27477833b08fd186495e6a795fc2dc0f883a3eb8dbaa9f2c",
+      "package_sha256": "591ba04d73dcd40dc84ebffaf9b648ddfe80e80d155bc93aa2b4a2a3de7d8bf7",
+      "historical_group_key": [
+        "test-evidence-traceability",
+        "UNKNOWN",
+        "basic-success",
+        "b297c1ca7a78be896d9bd18d363127c8a8c2ecb0b2ef55755ed20fbf20417593",
+        "6bf29ad79db461054059fd1b8019767163c3b5ba69e8a7d373e90069ad993fa2",
+        "ERROR"
+      ],
+      "selection_reason": "HIGH; historical ERROR",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "acceptance-criteria-review",
+      "language": "en",
+      "case_id": "edge-incomplete-input",
+      "case": "skills/en/testing-types/acceptance-criteria-review/evals/cases/edge-incomplete-input.yaml",
+      "case_sha256": "72129332084d4f9628d1859ac1b6bf7f206cc00e0fb9d34ae89c7b36e3005d0a",
+      "package_sha256": "3849fc9ef217a7edd7e1b489b333e9b5b08110b91672da24ce5aba286f33c90e",
+      "historical_group_key": [
+        "acceptance-criteria-review",
+        "en",
+        "edge-incomplete-input",
+        "81a8779a7df3ea9266831c64cfc41fb445d85ab5fd8c63ab62f1658534d9ba0b",
+        "12896b75f0a0afaec8e961e86bf170c226a0083972c4ba8cf77e831d1f27f46b",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "acceptance-criteria-review",
+      "language": "zh",
+      "case_id": "edge-incomplete-input",
+      "case": "skills/zh/testing-types/acceptance-criteria-review/evals/cases/edge-incomplete-input.yaml",
+      "case_sha256": "c6cc507bce4d3bb83571e618469343e5a0e057f1305afb0a7ed116d4609773d4",
+      "package_sha256": "34ec2053dbb236fefdfab02cd48a309c5afaa42ef81def4ab7e8d5160aad797a",
+      "historical_group_key": [
+        "acceptance-criteria-review",
+        "zh",
+        "edge-incomplete-input",
+        "d2822ffe224c064e5612ef3890f105b2d303e4cace26d0f53f556e684f5e773c",
+        "f284d7ed160b9fcf9b8e9b34455679d31493d8df1a3f38cf055e71ebfac05c2a",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "agent-context-integrity-testing",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/agent-context-integrity-testing/evals/cases/basic-success.yaml",
+      "case_sha256": "c710ae0a36e73c73247682500e0a7a29f8035aca420b49077578ab8833cc8c95",
+      "package_sha256": "4c997a2aa0ec6d212b3cc7fd61766d990f4452fdeef456d52b40df2493d63633",
+      "historical_group_key": [
+        "agent-context-integrity-testing",
+        "UNKNOWN",
+        "basic-success",
+        "2b1f26e9cc54b553b98835a461b435d78818abbc08fdc344abd6a59533b277de",
+        "24a91c6bd93c38d73a3f00a6f92f4e9207e1a5398fc6417d89901909b8f05849",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "agent-context-integrity-testing",
+      "language": "zh",
+      "case_id": "basic-success",
+      "case": "skills/zh/testing-types/agent-context-integrity-testing/evals/cases/basic-success.yaml",
+      "case_sha256": "327baf0c390df6614d892cdba64a7036e3069c8f3db54832fdedf26c1759bc32",
+      "package_sha256": "de061a9a600bc45087fb6f094a6a84680a5a725f9aba8306027df6d2a4c041d0",
+      "historical_group_key": [
+        "agent-context-integrity-testing",
+        "UNKNOWN",
+        "basic-success",
+        "ca479cb7b31405a60e979c75bb261e48c3b8861f6d7e0e51e1472d01bcc1e3c9",
+        "60394b1d3c3a55030a14ec7b21f8b968a62782ff87139af64d30e1a79f9b891d",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "agent-cost-efficiency-evaluation",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/agent-cost-efficiency-evaluation/evals/cases/basic-success.yaml",
+      "case_sha256": "21c17912efd53fd55a60840a5a2680e780171b71c6d0cdcaab5550a9a4e2da2f",
+      "package_sha256": "8477ffa8bbffb0ad901a41ee5d40ecbdf0933ad26fab0ec574e8b4911062f5cb",
+      "historical_group_key": [
+        "agent-cost-efficiency-evaluation",
+        "en",
+        "basic-success",
+        "f12f0cc874c12bb8669114d2c7dea7e837a7e2530e2de840f9d38a10662d8e6d",
+        "d9121ea61421bac1c8b5923bbc6ba8a0174da532f95b0a6feb4b60e37fa4434c",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "agent-cost-efficiency-evaluation",
+      "language": "zh",
+      "case_id": "basic-success",
+      "case": "skills/zh/testing-types/agent-cost-efficiency-evaluation/evals/cases/basic-success.yaml",
+      "case_sha256": "4051e2a87212188542205bd5bdc68d58fa05cbaf3a6e5deb4ef06014d3dcdb51",
+      "package_sha256": "15ac6fc2647f18ece8fd281ebed5cd39c4cafb221725f8330fc4c717c465ac1a",
+      "historical_group_key": [
+        "agent-cost-efficiency-evaluation",
+        "zh",
+        "basic-success",
+        "df00c7c683736d7181c97efc76f9555fba3f91d5dd18cdebb4006fb10c5ba891",
+        "e737f1e09673b634f86a7f7c49aeeae143ec1f8ffbcf5016a9cd96ce58f21322",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "agent-delegation-evaluation",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/agent-delegation-evaluation/evals/cases/basic-success.yaml",
+      "case_sha256": "35a21070a30b78619e0fadda6328bc408951ddf39e54274ec14c97f9cefbee75",
+      "package_sha256": "cc145e7a0333f54636ca2ca5cf122978b1ca0371f04fa7b72d88d3246f89b4ef",
+      "historical_group_key": [
+        "agent-delegation-evaluation",
+        "en",
+        "basic-success",
+        "d3e30d2c041de1f303ed1a30ab987d0dcdcf68b39a9146d6ba298c9c172ab62a",
+        "654f2729e8a6e6fcb2a55b09d77cb33d50c301fbd5117c5cca809132f8e1acb9",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    },
+    {
+      "skill": "agent-generated-pr-validation",
+      "language": "en",
+      "case_id": "basic-success",
+      "case": "skills/en/testing-types/agent-generated-pr-validation/evals/cases/basic-success.yaml",
+      "case_sha256": "ab8637c939930cc23d0101528f123eee80b8ac68482c44b6bb86b1b87cdc058a",
+      "package_sha256": "17bf9c0ffb64bf425181aa89853d89d5d0c9ba4e6ed9f037697de9ca969bc2b5",
+      "historical_group_key": [
+        "agent-generated-pr-validation",
+        "en",
+        "basic-success",
+        "2b4228c2128c77f412031b6a0aeb89f13bd79ba6c2fc1e4a052c74e7c7a0414f",
+        "77dd41b16ceab2ad11586bbec483e9530c0d9f87394e205ae0ffdd597d857eca",
+        "FAIL"
+      ],
+      "selection_reason": "REVIEW_REQUIRED; historical FAIL",
+      "execution": "NOT_RUN"
+    }
+  ],
+  "excluded_groups": 1099,
+  "exclusion_reason": "Remaining groups retained in R05 ledger; not selected for first bounded batch. No risk acceptance implied.",
+  "model_execution": "NOT_RUN",
+  "language_counts": {
+    "en": 11,
+    "zh": 9
+  }
+}

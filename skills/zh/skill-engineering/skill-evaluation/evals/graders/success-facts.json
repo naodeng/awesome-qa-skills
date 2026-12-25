@@ -1,0 +1,21 @@
+{
+  "historical_pass": [
+    "E1"
+  ],
+  "historical_fail": [
+    "E2"
+  ],
+  "unrun": [
+    "E3"
+  ],
+  "current_verified": [],
+  "missing": [
+    "benchmark_baseline"
+  ],
+  "recommended": [
+    "revalidate_current_hash",
+    "run_boundary_case"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-skill-evaluation"
+}

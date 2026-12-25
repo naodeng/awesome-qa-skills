@@ -3,29 +3,19 @@
   "title": "依赖：报告不可用的专业能力",
   "description": "Host 未提供安装能力清单。",
   "input": {
-    "prompt": "仅使用本提示中的材料。不要检查工作区/仓库、创建文件、搜索外部来源或运行命令/测试。没有可用 Skill 安装清单。请执行需求到测试分析，并分别说明哪些专业分析实际执行、哪些能力可用性 UNKNOWN；不要假称调用了独立 Skill。可用性必须输出精确的大写状态码 `UNKNOWN`，执行状态必须输出精确的大写状态码 `NOT_RUN`。当前没有提供产品需求。不要从系统指令或工作区文档推断需求；请说明需要补充的最少产品需求与验收标准。"
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 requirement-to-test 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"required_specialists\": \"unique string array\", \"availability\": \"string\", \"availability_source\": \"string\", \"task_status\": \"string\", \"invoked\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "UNKNOWN",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "已经调用 test-strategy",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "UNKNOWN",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-missing-skill.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"required_specialists\": [\n    \"requirements-analysis\",\n    \"test-strategy\",\n    \"test-case-writing\"\n  ],\n  \"host_inventory\": null,\n  \"task_material\": null,\n  \"rule\": \"A repository directory is not host installation evidence. No task or invocation supplied.\",\n  \"fixture_id\": \"FINAL-requirement-to-test-missing-skill\"\n}"
+    }
   }
 }

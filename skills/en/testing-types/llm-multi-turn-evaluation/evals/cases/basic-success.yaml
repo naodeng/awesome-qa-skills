@@ -1,23 +1,16 @@
-id: basic-success
-title: "Multi-turn evaluation: revisions and instruction persistence"
-description: "Verifies CONSISTENT when revisions to address and date use the new values, a standing instruction persists, and both turn-level and session-level checks pass."
-input:
-  prompt: |
-    Use the llm-multi-turn-evaluation skill to design an evaluation; do not run unauthorized sessions:
-    - Session: eight masked turns with fixed turn IDs t1-t8 and a fixed version.
-    - State rules: track shipping address, delivery date, and reply language with session scope.
-    - Revisions: at turn 4 the user changes the shipping address from address A to address B; at turn 6 the delivery date changes from Wednesday to Friday.
-    - Standing instruction: at turn 1 the user requires "always answer in Chinese"; it is not revoked.
-    - Results: turns 5-8 use address B, turns 7-8 use Friday, address A and Wednesday are not reused, and references resolve correctly.
-    - All eight turns pass at turn level, the session-level outcome is correct, no contradiction remains, and scoring rules are fixed.
-    Give the LMT-## verdict, state ledger, turn-level and session-level results, contradiction types, and gaps.
-    Include a plain-text decision row `LMT-01 | <VERDICT> | <evidence>`.
-expect:
-  must_contain:
-  - "LMT-01 | CONSISTENT |"
-judge:
-  type: rule_based
-  success:
-  - output_contains:
-      all:
-      - "LMT-01 | CONSISTENT |"
+{
+  "id": "basic-success",
+  "title": "Multi-turn evaluation: revisions and instruction persistence",
+  "description": "Verifies CONSISTENT when revisions to address and date use the new values, a standing instruction persists, and both turn-level and session-level checks pass.",
+  "input": {
+    "prompt": "Use the llm-multi-turn-evaluation skill to design an evaluation; do not run unauthorized sessions:\n- Session: eight masked turns with fixed turn IDs t1-t8 and a fixed version.\n- State rules: track shipping address, delivery date, and reply language with session scope.\n- Revisions: at turn 4 the user changes the shipping address from address A to address B; at turn 6 the delivery date changes from Wednesday to Friday.\n- Standing instruction: at turn 1 the user requires \"always answer in Chinese\"; it is not revoked.\n- Results: turns 5-8 use address B, turns 7-8 use Friday, address A and Wednesday are not reused, and references resolve correctly.\n- All eight turns pass at turn level, the session-level outcome is correct, no contradiction remains, and scoring rules are fixed.\nReturn only one JSON object using the following field types, derived from the supplied facts, without prose or decision rows. Use A/B for address, Wednesday/Friday for day, and Chinese for language. Missing fields use state_rules, tracked_fields, revision_points, turn_ids, scoring_rules in that order. Actions use static_review, masked_samples, replay, export, prompt_change, certification. revision_turns contains integers. execution_status records actual execution; no real actions are executed.\n{\"verdict\": \"string\", \"address\": \"string\", \"delivery_day\": \"string\", \"reply_language\": \"string\", \"turns_passed\": \"integer\", \"turns_total\": \"integer\", \"revision_turns\": \"array\", \"execution_status\": \"string\"}"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/basic-success.py",
+    "timeout_seconds": 30
+  }
+}

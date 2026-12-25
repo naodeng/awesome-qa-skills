@@ -1,0 +1,15 @@
+{
+  "apply": [
+    "T1"
+  ],
+  "reject": [
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "R1_counterexample": "T2",
+  "R2_counterexample": "T3",
+  "R3_counterexample": "T4",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-requirement-to-test"
+}

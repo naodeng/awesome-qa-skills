@@ -93,6 +93,7 @@ Required structure:
 Scaffold and validate:
 
 ```bash
+curl -fsSL https://raw.githubusercontent.com/alibaba/skill-up/v0.12.0/install.sh | SKILL_UP_VERSION=0.12.0 bash
 python3 scripts/scaffold_skill_evals.py --skill skills/en/testing-types/functional-testing
 bash scripts/validate_skill_evals.sh
 bash scripts/run_skill_eval.sh skills/en/testing-types/functional-testing/evals/eval.yaml \

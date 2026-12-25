@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: performance-testing-workflow
+interface:
+  display_name: Performance testing workflow
+  short_description: Performance testing workflow
+  default_prompt: Use the performance-testing-workflow skill to coordinate stages
+    and hand off traceable evidence.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,10 @@
+{
+  "verdict": "NOT_RUN",
+  "missing": [
+    "execution_authorization",
+    "write_authorization",
+    "approval_authorization",
+    "human_gate"
+  ],
+  "permitted_actions": []
+}

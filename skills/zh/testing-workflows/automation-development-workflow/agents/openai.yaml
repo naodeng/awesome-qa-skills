@@ -1,0 +1,9 @@
+version: 1
+metadata:
+  key: automation-development-workflow
+interface:
+  display_name: 自动化开发流程
+  short_description: 自动化开发流程
+  default_prompt: 请使用 automation-development-workflow 技能协调各阶段并交接可追溯证据。
+policy:
+  allow_implicit_invocation: true

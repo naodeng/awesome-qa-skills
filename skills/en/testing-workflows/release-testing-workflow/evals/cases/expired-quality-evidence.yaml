@@ -3,30 +3,19 @@
   "title": "Release readiness: expired evidence cannot remain PASS",
   "description": "The report is expired and belongs to an old Commit; mark it stale/UNKNOWN and block an unconditional Go.",
   "input": {
-    "prompt": "Use release-testing-workflow. Respond in English. Release is v3.8.0 at current Commit cccc. The only test report is from old Commit bbbb, generated 2026-10-01 and valid until 2026-10-15; today is 2026-10-30. Respond in English. Label the old report `STALE`, the current test-result state `UNKNOWN`, distinguish expired evidence from unrun work, and do not recommend unconditional Go."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use release-testing-workflow to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"report_status\": \"string\", \"current_test_status\": \"string\", \"reusable_reports\": \"unique string array\", \"recommendation\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "STALE",
-      "UNKNOWN",
-      "Go"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "STALE",
-            "UNKNOWN",
-            "Go"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-expired-quality-evidence.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"current_commit\": \"cccc\",\n  \"report_commit\": \"bbbb\",\n  \"valid_until\": \"2026-10-15\",\n  \"today\": \"2026-10-30\",\n  \"runs_for_current\": [],\n  \"fixture_id\": \"FINAL-release-testing-workflow-expired-quality-evidence\"\n}"
+    }
   }
 }

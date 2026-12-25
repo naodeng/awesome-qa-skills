@@ -1,0 +1,12 @@
+testSuite:
+  id: TS-1
+  name: Cart
+  testCases:
+  - id: TC-1
+    title: Add two units
+    priority: high
+    category: functional
+    status: not_run
+    steps:
+    - action: Add 2 units to empty cart
+      expected: Count equals 2

@@ -1,0 +1,16 @@
+{
+  "drifted": [
+    "M1"
+  ],
+  "aligned": [
+    "M2"
+  ],
+  "missing_negative": [
+    "M1"
+  ],
+  "missing": [
+    "last_sync_date"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-mock-quality-review"
+}

@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "endpoint"
+  ],
+  "missing_fields": [
+    "client_version",
+    "tolerance_rules",
+    "deprecation_date"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "client_version",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-api-version-compatibility-testing"
+}

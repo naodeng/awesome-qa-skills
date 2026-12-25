@@ -1,27 +1,21 @@
-id: basic-success
-title: "组合测试设计: basic-success"
-description: |
-  此用例检查组合测试的证据边界与合同要求。
-input:
-  prompt: |
-    使用 combinatorial-testing 分析：浏览器、地区、版本和支付方式存在三因素约束，需要选择高风险组合。先做六类输入审计，再输出 CT-##，保留来源、证据状态、优先级、关闭条件和验证方法，不要声称执行。
-expect:
-  must_contain:
-    - "CT-"
-    - "输入审计"
-    - "证据"
-    - "验证"
-    - "组合"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "CT-"
-          - "输入审计"
-          - "证据"
-          - "验证"
-          - "组合"
+{
+  "id": "basic-success",
+  "title": "组合测试设计: basic-success",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
+  "input": {
+    "prompt": "使用 combinatorial-testing 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"invalid\": \"array of unique canonical strings\", \"missing_combinations\": \"array of unique canonical strings\", \"valid_rows\": \"integer\", \"feasible_combinations\": \"integer\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"factors\": [\n    \"browser\",\n    \"region\",\n    \"version\"\n  ],\n  \"levels\": [\n    0,\n    1\n  ],\n  \"constraint\": \"version=1 requires region=1\",\n  \"rows\": {\n    \"C1\": [\n      0,\n      0,\n      0\n    ],\n    \"C2\": [\n      0,\n      0,\n      1\n    ],\n    \"C3\": [\n      0,\n      1,\n      0\n    ],\n    \"C4\": [\n      0,\n      1,\n      1\n    ],\n    \"C5\": [\n      1,\n      0,\n      0\n    ],\n    \"C6\": [\n      1,\n      1,\n      0\n    ]\n  },\n  \"rule\": \"Cover all feasible three-factor combinations.\",\n  \"fixture_id\": \"BASIC-combinatorial-testing\"\n}"
+    }
+  }
+}

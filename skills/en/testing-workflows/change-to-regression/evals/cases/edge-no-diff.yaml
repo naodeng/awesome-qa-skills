@@ -3,26 +3,19 @@
   "title": "Boundary: do not invent a precise regression set without change evidence",
   "description": "No diff or affected-module information is available.",
   "input": {
-    "prompt": "Use only the material in this prompt. Do not inspect the workspace/repository, create files, search external sources, or run commands/tests. Provide the precise regression set for this change, but no Commit SHA, diff, module map, or historical test information is provided. Explain the limitation and minimum additional inputs; do not guess affected tests. Mark affected modules and test selection `UNKNOWN`; list the minimum inputs needed to make a precise plan."
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use change-to-regression to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"missing\": \"unique string array\", \"impact_status\": \"string\", \"selection_status\": \"string\", \"selected\": \"unique string array\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
   },
   "expect": {
-    "must_contain": [
-      "UNKNOWN"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "UNKNOWN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-edge-no-diff.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"commit\": null,\n  \"diff\": null,\n  \"module_map\": null,\n  \"test_history\": null,\n  \"fixture_id\": \"FINAL-change-to-regression-edge-no-diff\"\n}"
+    }
   }
 }

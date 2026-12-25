@@ -1,0 +1,2 @@
+Test Case ID,Test Case Title,Priority,Category,Preconditions,Test Steps,Expected Results,Test Data,Status,Assigned To,Tags
+TC-1,Add two units,high,functional,Empty cart,Add units,Count equals 2,2,not_run,QA,smoke

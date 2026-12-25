@@ -12,7 +12,7 @@ This report captures a one-time research snapshot as of 2026-10-16; it is not a 
 
 The project does not currently lack Skill volume or QA lifecycle coverage. The README records 165 Skills per language and 330 directories in total, covering Core QA, Engineering QA, Production Quality, and AI Native QA. The 29 extensions in the evolution roadmap are also marked complete. [README](../../README_EN.md#capability-layers) · [Evolution roadmap](../governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md)
 
-The next major gap is moving existing Skills from “discoverable, installable, and independently usable” to “able to hand work off across a real development task and deliver reviewable execution evidence.” Composition in this repository is navigation metadata, not an enforced execution chain. Routing governance also identifies automatic target execution and validation in a real project as evidence boundaries that remain open. [Evaluation contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md#evidence-states) · [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
+The next major gap is moving existing Skills from “discoverable, installable, and independently usable” to “able to hand work off across a real development task and deliver reviewable execution evidence.” Composition in this repository is navigation metadata, not an enforced execution chain. Routing governance also identifies automatic target execution and validation in a real project as evidence boundaries that remain open. [Evaluation contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md#evidence-states) · [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md#deferred-scope-and-historical-constraints)
 
 The recommended positioning is an **AI Native Quality Engineering workflow system for AI-assisted software delivery**. Its core promise is to start from a requirement, PR/Diff, or AI feature change and produce test decisions, optional execution, an evidence package, and a risk conclusion. The project can extend into AI Native Development, but should add quality checkpoints to the development process rather than become a general-purpose code-generation Skill collection.
 
@@ -52,7 +52,7 @@ Across this sample, high-star projects focus on **development workflows, tool ec
 
 - The capability map and Skill catalog are already substantial; adding similar Skills may have diminishing returns.
 - Workflow composition is closer to routing and navigation than a generally executable “input → selection → execution → evidence → conclusion” chain.
-- Real target execution, cross-model/tool performance, real-project regression, and user outcomes need separate evidence. They cannot be inferred from structural checks or Eval configuration. [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
+- Real target execution, cross-model/tool performance, real-project regression, and user outcomes need separate evidence. They cannot be inferred from structural checks or Eval configuration. [Skill governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md#deferred-scope-and-historical-constraints)
 - At the time of this report, the repository had a catalog-count discrepancy: the README recorded 165 per language, while the evolution roadmap still recorded 164. The current directory and generator should be checked before updating the roadmap.
 
 The sense of stagnation is therefore more likely a transition from a catalog-oriented project to a workflow product than a need for another list of Skill ideas.

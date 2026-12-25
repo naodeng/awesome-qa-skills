@@ -1,0 +1,11 @@
+version: 2.1
+jobs:
+  cart:
+    docker:
+      - image: cimg/node:22.20
+    steps:
+      - checkout
+      - run: node --test examples/cart.test.cjs
+workflows:
+  checks:
+    jobs: [cart]

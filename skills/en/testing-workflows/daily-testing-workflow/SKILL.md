@@ -3,7 +3,7 @@ name: daily-testing-workflow
 description: Use this skill when you need a day-by-day QA routine including planning, execution, bug reporting, and end-of-day wrap-up; triggers include daily testing workflow and daily QA routine.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -37,6 +37,8 @@ metadata:
 - Do not invent missing details; no relative-path links to other skill files.
 
 ## Progressive Disclosure
+
+- For examples and checks on daily report and health, read the [scenario guide](references/scenario-guide.md).
 
 - Before producing output, read and follow `prompts/daily-testing-workflow.md`.
 - For step ↔ handoff skill mapping: read `reference.md`.

@@ -1,0 +1,75 @@
+{
+  "annotator_A": {
+    "identity": "UNASSIGNED",
+    "labels": [
+      {
+        "sample_id": "0a8aaee1f6d8",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "3a6f77924e1f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "56e225f0e4bc",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "8847c1c7f115",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "bb0d85649387",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "c5df9f35efd3",
+        "label": null,
+        "rationale": null
+      }
+    ]
+  },
+  "annotator_B": {
+    "identity": "UNASSIGNED",
+    "labels": [
+      {
+        "sample_id": "0a8aaee1f6d8",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "3a6f77924e1f",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "56e225f0e4bc",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "8847c1c7f115",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "bb0d85649387",
+        "label": null,
+        "rationale": null
+      },
+      {
+        "sample_id": "c5df9f35efd3",
+        "label": null,
+        "rationale": null
+      }
+    ]
+  },
+  "adjudicator": "UNASSIGNED",
+  "independence": "UNVERIFIED",
+  "instructions": "Each annotator receives an independent copy and returns PASS/FAIL/INCONCLUSIVE with factual rationale; never show the other submission or existing Judge verdicts."
+}

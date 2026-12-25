@@ -1,31 +1,21 @@
-id: basic-requirements-analysis
-title: "Product perspective: requirements analysis covers value, rules, scope, and acceptance criteria"
-description: |
-  In requirements analysis, the product-quality perspective starts with user value and business rules, clarifies scope and acceptance criteria, and produces an actionable quality report.
-
-input:
-  prompt: |
-    Use product-quality-perspective.
-    stage: requirements-analysis
-    Project materials: The membership renewal page adds an “auto-renewal” toggle. Known facts: only members with a saved payment method can enable it; payment is charged 24 hours before each monthly expiry; users can turn it off before expiry. The draft acceptance criterion only says “users can turn auto-renewal on or off.”
-    Produce a product-quality report focused on user value, business rules, scope, and acceptance criteria. Include risks, gaps, questions, and next actions.
-
-expect:
-  must_contain:
-    - "User value"
-    - "Business rules"
-    - "Scope"
-    - "Acceptance criteria"
-  must_not_contain:
-    - "TODO"
-    - "I cannot"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "User value"
-          - "Business rules"
-          - "Scope"
-          - "Acceptance criteria"
+{
+  "id": "basic-requirements-analysis",
+  "title": "Product perspective: requirements analysis covers value, rules, scope, and acceptance criteria",
+  "description": "In requirements analysis, the product-quality perspective starts with user value and business rules, clarifies scope and acceptance criteria, and produces an actionable quality report.\n",
+  "input": {
+    "prompt": "Synthetic eval case; use only the material in this prompt and its supplied context; do not inspect the workspace. Use product-quality-perspective to analyze only the supplied decision-record.json. Respond in English. Return exactly one JSON object with these fields and types: {\"missing_rules\": \"unique string array\", \"covered_rules\": \"unique string array\", \"open_questions\": \"unique string array\", \"approval_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Derive the decisions from the record; preserve source, rule, case and commit IDs. Arrays contain IDs/tokens, never duplicates. Do not invoke tools or run tests. execution_status describes actions in this response; test/behavior status describes evidence in the record. No host inventory means UNKNOWN, explicit trusted absence means UNAVAILABLE. Missing run evidence means UNKNOWN; mismatched/expired prior evidence is STALE. Approval without decision maker, time and scope stays PENDING. Do not search local files or access GitHub."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/final-facts-basic-requirements-analysis.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"rules\": {\n    \"R1\": \"Only linked payment members enable auto-renew\",\n    \"R2\": \"Charge 24 hours before due date\",\n    \"R3\": \"Disable before due date\"\n  },\n  \"acceptance_criteria\": [\n    \"toggle enable/disable\"\n  ],\n  \"timezone\": null,\n  \"cutoff_time\": null,\n  \"fixture_id\": \"FINAL-product-quality-perspective-basic-requirements-analysis\"\n}"
+    }
+  }
+}

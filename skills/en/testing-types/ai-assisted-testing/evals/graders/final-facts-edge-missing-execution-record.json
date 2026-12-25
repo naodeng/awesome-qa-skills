@@ -1,0 +1,12 @@
+{
+  "artifact_type": "static-plan",
+  "missing": [
+    "run_id",
+    "result",
+    "raw_evidence"
+  ],
+  "execution_evidence": "UNKNOWN",
+  "domain_status": "UNASSESSED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-ai-assisted-testing-edge-missing-execution-record"
+}

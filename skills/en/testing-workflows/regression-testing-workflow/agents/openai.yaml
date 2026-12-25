@@ -1,0 +1,10 @@
+version: 1
+metadata:
+  key: regression-testing-workflow
+interface:
+  display_name: Regression testing workflow
+  short_description: Regression testing workflow
+  default_prompt: Use the regression-testing-workflow skill to coordinate stages and
+    hand off traceable evidence.
+policy:
+  allow_implicit_invocation: true

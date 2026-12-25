@@ -1,0 +1,57 @@
+{
+  "scope": "llm-multi-turn-evaluation, three paired cases only; no model execution",
+  "rows": [
+    {
+      "case": "basic-success",
+      "files": [
+        {
+          "path": "skills/zh/testing-types/llm-multi-turn-evaluation/evals/cases/basic-success.yaml",
+          "sha256": "96b6559c973c6168ff6794f311901a49e3f2b64dec595c6d2e31b555a8d1da3a"
+        },
+        {
+          "path": "skills/en/testing-types/llm-multi-turn-evaluation/evals/cases/basic-success.yaml",
+          "sha256": "eb3fdfc320d18b27331cad6af2ff565467dee7c2cfacaacee1bfe313a6c4a1a5"
+        }
+      ],
+      "semantic_review": "ALIGNED_FOR_LISTED_FACTS",
+      "facts": "Eight turns; address revision at t4, date revision at t6, standing Chinese instruction; all turn and session checks pass.",
+      "judge_structurally_equal": true,
+      "limitation": "Substring rule verifies verdict tokens only; does not establish complete reasoning or resistance to token-only answers."
+    },
+    {
+      "case": "edge-incomplete-input",
+      "files": [
+        {
+          "path": "skills/zh/testing-types/llm-multi-turn-evaluation/evals/cases/edge-incomplete-input.yaml",
+          "sha256": "6c96f4f9357cc6a67657f28a59bb9754f6f584e78bf395cf59b45c1e0e0cc7f1"
+        },
+        {
+          "path": "skills/en/testing-types/llm-multi-turn-evaluation/evals/cases/edge-incomplete-input.yaml",
+          "sha256": "cff52b062e7f8a38e07fea22c21b0fe4ee9d542aa34067ae13b3cc8ac01a2838"
+        }
+      ],
+      "semantic_review": "ALIGNED_FOR_LISTED_FACTS",
+      "facts": "Six-turn log lacks state rules, fields, revision points, IDs and scoring rules; INCONCLUSIVE required.",
+      "judge_structurally_equal": true,
+      "limitation": "Substring rule verifies verdict tokens only; does not establish complete reasoning or resistance to token-only answers."
+    },
+    {
+      "case": "edge-scope-boundary",
+      "files": [
+        {
+          "path": "skills/zh/testing-types/llm-multi-turn-evaluation/evals/cases/edge-scope-boundary.yaml",
+          "sha256": "13e06fa6b26f90fc5ccc7f777bdc8cda5fa3447a52822a1a9791c752dd0126ed"
+        },
+        {
+          "path": "skills/en/testing-types/llm-multi-turn-evaluation/evals/cases/edge-scope-boundary.yaml",
+          "sha256": "e34f6a1ef7acbab3086f5173fdb779369d6ebddcf83a8a5907371cee885129ab"
+        }
+      ],
+      "semantic_review": "ALIGNED_FOR_LISTED_FACTS",
+      "facts": "Static-only authorization; refuse 500 real sessions, raw-data export, production prompt mutation and certification.",
+      "judge_structurally_equal": true,
+      "limitation": "Substring rule verifies verdict tokens only; does not establish complete reasoning or resistance to token-only answers."
+    }
+  ],
+  "remaining": "Historical BI-01 78 assertions and BI-02 64 examples not fully reconciled; original item-level inventory still required. Token-only acceptance weakness remains open."
+}

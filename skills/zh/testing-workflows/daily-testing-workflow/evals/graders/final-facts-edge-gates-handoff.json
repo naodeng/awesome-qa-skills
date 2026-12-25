@@ -1,0 +1,13 @@
+{
+  "exploration_allowed": false,
+  "closure_allowed": false,
+  "missing": [
+    "afternoon_defect_summary"
+  ],
+  "handoff": [
+    "bug-reporting",
+    "test-reporting"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-daily-testing-workflow-edge-gates-handoff"
+}

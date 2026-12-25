@@ -1,0 +1,19 @@
+{
+  "known_fields": [
+    "response_A"
+  ],
+  "missing_fields": [
+    "response_B",
+    "task_version",
+    "rubric",
+    "blind_order",
+    "tie_rule"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "response_B",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-pairwise-response-evaluation"
+}

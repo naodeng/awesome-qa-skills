@@ -377,6 +377,316 @@
         "zh": "交接模型/Prompt/数据集/judge/run 版本、门槛与样本、灰度 cohort、监控 Owner、停止/回滚条件和待批准决定",
         "en": "Hand off model/prompt/dataset/judge/run versions, gates and samples, rollout cohort, monitoring Owner, stop/rollback conditions, and pending decisions"
       }
+    },
+    {
+      "id": "new-feature-testing-workflow",
+      "label": {
+        "zh": "新功能开发测试流程",
+        "en": "New feature testing workflow"
+      },
+      "intent": {
+        "zh": "协调新功能开发测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full new feature testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "new-feature-testing-workflow",
+      "optional": "requirement-to-test",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "bug-fix-verification-workflow",
+      "label": {
+        "zh": "缺陷修复验证流程",
+        "en": "Bug fix verification workflow"
+      },
+      "intent": {
+        "zh": "协调缺陷修复验证流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full bug fix verification workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "bug-fix-verification-workflow",
+      "optional": "bug-reporting",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "regression-testing-workflow",
+      "label": {
+        "zh": "回归测试流程",
+        "en": "Regression testing workflow"
+      },
+      "intent": {
+        "zh": "协调回归测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full regression testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "regression-testing-workflow",
+      "optional": "regression-test-selection",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "api-testing-workflow",
+      "label": {
+        "zh": "API 测试流程",
+        "en": "API testing workflow"
+      },
+      "intent": {
+        "zh": "协调API 测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full api testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "api-testing-workflow",
+      "optional": "api-testing",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "exploratory-testing-workflow",
+      "label": {
+        "zh": "探索性测试流程",
+        "en": "Exploratory testing workflow"
+      },
+      "intent": {
+        "zh": "协调探索性测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full exploratory testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "exploratory-testing-workflow",
+      "optional": "manual-testing",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "performance-testing-workflow",
+      "label": {
+        "zh": "性能测试流程",
+        "en": "Performance testing workflow"
+      },
+      "intent": {
+        "zh": "协调性能测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full performance testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "performance-testing-workflow",
+      "optional": "performance-testing",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "security-testing-workflow",
+      "label": {
+        "zh": "安全测试流程",
+        "en": "Security testing workflow"
+      },
+      "intent": {
+        "zh": "协调安全测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full security testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "security-testing-workflow",
+      "optional": "security-testing",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "mobile-testing-workflow",
+      "label": {
+        "zh": "移动端测试流程",
+        "en": "Mobile testing workflow"
+      },
+      "intent": {
+        "zh": "协调移动端测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full mobile testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "mobile-testing-workflow",
+      "optional": "mobile-testing",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "e2e-testing-workflow",
+      "label": {
+        "zh": "端到端测试流程",
+        "en": "End to end testing workflow"
+      },
+      "intent": {
+        "zh": "协调端到端测试流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full end to end testing workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "e2e-testing-workflow",
+      "optional": "cross-system-e2e-testing",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
+    },
+    {
+      "id": "automation-development-workflow",
+      "label": {
+        "zh": "自动化开发流程",
+        "en": "Automation development workflow"
+      },
+      "intent": {
+        "zh": "协调自动化开发流程的完整流程及阶段证据交接",
+        "en": "Coordinate the full automation development workflow and stage evidence handoff"
+      },
+      "phase": {
+        "zh": "准备 / 验证 / 交接",
+        "en": "Preparation / verification / handoff"
+      },
+      "not_for": {
+        "zh": [
+          "单项技术分析使用专项 Skill",
+          "未执行的步骤不得标记通过"
+        ],
+        "en": [
+          "Use specialist Skills for individual technical analysis",
+          "Unexecuted stages cannot be marked as passed"
+        ]
+      },
+      "primary": "automation-development-workflow",
+      "optional": "automation-testing",
+      "handoff": {
+        "zh": "交接阶段产物、证据、状态、责任人和未测风险",
+        "en": "Hand off stage artifacts, evidence, states, owners and untested risk"
+      }
     }
   ],
   "relations": [

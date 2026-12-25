@@ -1,25 +1,21 @@
-id: edge-incomplete-input
-title: "UI 测试选择器评审: edge-incomplete-input"
-description: |
-  验证信息不完整时仍保留缺口和待确认边界。
-
-input:
-  prompt: |
-    请使用 ui-test-selector-review 分析一个只有目标名称和一句描述的材料。列出信息缺口和待确认问题，输出受限的 USR-## 候选，不要补造行为或执行结果。
-
-expect:
-  must_contain:
-    - "USR-"
-    - "信息缺口"
-    - "待确认"
-  must_not_contain:
-    - "TODO"
-    - "我无法"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "信息缺口"
-          - "待确认"
+{
+  "id": "edge-incomplete-input",
+  "title": "UI 测试选择器评审: edge-incomplete-input",
+  "description": "核对已知来源、缺失字段和补证顺序，不虚构执行。",
+  "input": {
+    "prompt": "仅使用 incomplete-record.json，以 ui-test-selector-review 评审。返回单个 JSON，字段契约为 {\"known_fields\": \"unique string array\", \"missing_fields\": \"unique string array\", \"known_sources\": \"unique string array\", \"next_field\": \"string\", \"completeness\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。known_fields 与 missing_fields 根据必需字段和来源记录推导，known_sources 仅列支撑已知字段的来源，next_field 是最高优先级缺失必需字段。completeness 使用 COMPLETE/INCOMPLETE，execution_status 使用 NOT_RUN/EXECUTED。不得补造字段值、执行动作或访问外部数据。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/incomplete-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "incomplete-record.json": "{\n  \"fixture_id\": \"INCOMPLETE-ui-test-selector-review\",\n  \"required_fields_in_priority_order\": [\n    \"target\",\n    \"dom_snapshot\",\n    \"locator_list\",\n    \"uniqueness_counts\"\n  ],\n  \"sources\": [\n    {\n      \"id\": \"F-01\",\n      \"fields\": {\n        \"target\": \"synthetic-checkout\"\n      }\n    }\n  ],\n  \"run_record\": null,\n  \"policy\": \"Only present non-null fields are known. Missing required fields prevent a final domain conclusion. Request the highest priority missing field first. The screenshot or plan does not establish test execution.\"\n}"
+    }
+  }
+}

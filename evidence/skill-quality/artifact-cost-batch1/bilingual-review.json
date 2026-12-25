@@ -1,0 +1,37 @@
+{
+  "scope": "First batch of two Skill pairs, three paired cases, one bilingual real-CLI artifact example. Does not close the historical 42-pair/78-assertion or 15-package/64-example inventories.",
+  "rows": [
+    {
+      "skill": "evaluation-cost-optimization",
+      "case": "effective-cost-success",
+      "paired_case_sha256": [
+        "ab54032a4944576e853fc45e39c6546c4be2ff7f606806c573fdf3b977a6689e",
+        "9c59e2574def717d6494ff4239dbf42f8a56db8b2b0c61fe314ac5045c8af46f"
+      ],
+      "judge_equivalent": true,
+      "review_scope": "Same cost ledger/denominator or source export contract; bounded fixtures only."
+    },
+    {
+      "skill": "evaluation-cost-optimization",
+      "case": "effective-cost-zero",
+      "paired_case_sha256": [
+        "0ce5a14c55e84ad7429e1bc333951d15a48b2cb4e53ac9c0a5eb14a6409b4f0d",
+        "477d0a5c2d7dd7c6133e018a8181525411276ec05c4c4bbd389da1aa02e01a9d"
+      ],
+      "judge_equivalent": true,
+      "review_scope": "Same cost ledger/denominator or source export contract; bounded fixtures only."
+    },
+    {
+      "skill": "testcase-writer-plus",
+      "case": "source-export-artifact",
+      "paired_case_sha256": [
+        "03f320ce67a44855a715e9235a2caf60ec72fb4ea5977bcdd08c18a07194ef60",
+        "8a145f047792e0b2cc59b20eaa73d2feebf6149e2325e6d4ed457385335bd95d"
+      ],
+      "judge_equivalent": true,
+      "review_scope": "Same cost ledger/denominator or source export contract; bounded fixtures only."
+    }
+  ],
+  "artifact_fixture_equal": true,
+  "compatibility": "Existing Chinese export field keys are retained in both language helpers; the input/output contract is shared."
+}

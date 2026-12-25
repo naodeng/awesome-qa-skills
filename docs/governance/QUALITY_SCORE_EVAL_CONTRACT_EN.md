@@ -2,9 +2,20 @@
 
 # Quality Score and Minimum Eval Contract
 
-This contract defines the minimum Quality Score and Eval artifacts. Quality Score rates Skill-package design; it does not certify runtime effectiveness, business acceptance, or release approval. v3.9-RC permits static scoring from reviewable Skill, Prompt, Eval, and documentation evidence. Without current-package execution evidence, `eval_execution` remains `NOT_RUN` and `quality_score` can be at most `PARTIALLY_SCORED`; do not claim runtime effectiveness from a static score.
+Historical background: this contract previously defined nine-dimensional Quality Score and minimum Eval artifacts; the current policy below governs new static scores. Quality Score rates Skill-package design; it does not certify runtime effectiveness, business acceptance, or release approval. v3.9-RC permits static scoring from reviewable Skill, Prompt, Eval, and documentation evidence. Without current-package execution evidence, `eval_execution` remains `NOT_RUN` and `quality_score` can be at most `PARTIALLY_SCORED`; do not claim runtime effectiveness from a static score.
 
-## Nine scoring dimensions
+## Current static scoring policy (2026-12-25)
+
+New tasks use NVIDIA SkillEvaluator **1.5.0** native `quality-check` with default rules. Stop duplicating nine-dimensional manual point assignment, project-specific weights or a second static total. See the [integration and migration guide](../integrations/SKILLEVALUATOR_INTEGRATION_EN.md) for execution, CI, four-dimensional weights and artifacts.
+
+- Retain native scores, grades, findings, tool version, threshold and package-content hashes separately for full EN/ZH package paths. Do not convert grades to Stable/Beta or calculate deltas against legacy nine-dimensional scores.
+- Native run reports are the source for new static scores. Existing Registry `quality_score`, historical reports and their SCORED/PARTIALLY_SCORED states retain their historical meaning. Do not overwrite them with four-dimensional data or use them to gate new static scoring tasks.
+- A score PASS means only that static rules meet the run's threshold. Without model execution, `eval_execution` remains NOT_RUN. Behavior assertions, artifact content, semantic Judges, human calibration, business acceptance and release approval remain separate.
+- Initial CI is advisory to collect a baseline: low scores remain FAIL, execution/evidence gaps remain BLOCKED. Review full-catalog findings and false positives before strict score enforcement.
+
+The nine-dimensional rules and Phase 0 notes below explain historical records and no longer require new point assignment. Human-calibration, minimum-Eval and evidence-retention requirements remain effective.
+
+## Historical nine-dimensional scoring (no new assignment)
 
 | Dimension | Points |
 | --- | ---: |

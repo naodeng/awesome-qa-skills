@@ -1,0 +1,345 @@
+{
+  "schema": "priority-audit-remediation/v1",
+  "baseline": "fcf7c0e9d7bc98bcc6d6100a6d218bfff228fe2d",
+  "scope": [
+    "CA-01",
+    "EV-04",
+    "CA-02",
+    "EV-02-plan"
+  ],
+  "versions": [
+    {
+      "skill": "discover-testing",
+      "language": "zh",
+      "before": "2.3.3",
+      "after": "2.3.4"
+    },
+    {
+      "skill": "functional-testing",
+      "language": "zh",
+      "before": "1.1.4",
+      "after": "1.1.5"
+    },
+    {
+      "skill": "discover-testing",
+      "language": "en",
+      "before": "2.3.3",
+      "after": "2.3.4"
+    },
+    {
+      "skill": "functional-testing",
+      "language": "en",
+      "before": "1.1.4",
+      "after": "1.1.5"
+    }
+  ],
+  "before": {
+    "red_tests": 3,
+    "red_failures": 10,
+    "EV-04": "Original contradictory prose accepted in both graders; see historical baseline current_rechecks",
+    "CA-01": "Entry said existing AI specialists were missing; multimodal case required GAP",
+    "CA-02": "README routed case authoring to functional-testing while the entry delegated it"
+  },
+  "after": {
+    "CA-01": {
+      "ai_catalog_entries_per_language": 83,
+      "catalog_presence_is_not_installation": true,
+      "selected_model_routing": "PASS",
+      "natural_host_discovery": "NOT_RUN"
+    },
+    "EV-04": {
+      "format": "Markdown decision table; optional SCOPE: STATIC_NOT_RUN and ID: DECISION; facts explanations; other prose rejected",
+      "free_form_semantics": "UNASSESSED"
+    },
+    "CA-02": {
+      "scenario_owner": "functional-testing",
+      "step_by_step_case_owner": "test-case-writing",
+      "handoff_invocation": "NOT_INVOKED"
+    }
+  },
+  "ev02_inventory": {
+    "scope": "Explicit singular agent_judge in physical bilingual Skill case files; primary-suite references checked separately",
+    "total_cases": 752,
+    "referenced_cases": 752,
+    "unreferenced_cases": [],
+    "models": {
+      "anthropic/claude-sonnet-4-6": 58,
+      "deepseek-flash": 2,
+      "openai/gpt-5": 674,
+      "openai/gpt-5.6-sol": 2,
+      "openai/gpt-6-luna": 16
+    },
+    "missing_explicit_pass_threshold": 42,
+    "population_sha256": "256ca10cf947b21f0533e19e3b2e2cbf61dd77a25b75f82ad04ba8154ccbc5c1",
+    "representative_sources": [
+      {
+        "package": "skills/zh/testing-types/acceptance-criteria-review",
+        "case_id": "basic-success-semantic",
+        "model": "anthropic/claude-sonnet-4-6",
+        "pass_threshold": 1.0,
+        "language": "zh",
+        "case_sha256": "98478047f7d0480f3462787dac24524c3023d2a5a876d91fae188c89153fe19f"
+      },
+      {
+        "package": "skills/en/testing-types/acceptance-criteria-review",
+        "case_id": "basic-success-semantic",
+        "model": "anthropic/claude-sonnet-4-6",
+        "pass_threshold": 1.0,
+        "language": "en",
+        "case_sha256": "b9f6178f64e672b07aed1fb70e26d93d2b166b85d307e889a74e1fc83361e8b9"
+      },
+      {
+        "package": "skills/zh/testing-types/testability-analysis",
+        "case_id": "architecture-unsafe-seam-boundary",
+        "model": "deepseek-flash",
+        "pass_threshold": 0.8,
+        "language": "zh",
+        "case_sha256": "84584c6f8712954bc112d688eb0b5592d53e419a1073800f1c7dee9c2c463906"
+      },
+      {
+        "package": "skills/en/testing-types/testability-analysis",
+        "case_id": "architecture-unsafe-seam-boundary",
+        "model": "deepseek-flash",
+        "pass_threshold": 0.8,
+        "language": "en",
+        "case_sha256": "a04ee3693ae05a836da8a55ffd9444cd0da1d60a662da5f69f833376a3d2c13e"
+      },
+      {
+        "package": "skills/zh/skill-engineering/skill-evaluation",
+        "case_id": "review-comparable-runs",
+        "model": "openai/gpt-5",
+        "pass_threshold": 1.0,
+        "language": "zh",
+        "case_sha256": "75fb842c15cc5ad90dce0a0bc503fc81e42f6c33454e9f1fa0ea3a151fa3f689"
+      },
+      {
+        "package": "skills/en/skill-engineering/skill-evaluation",
+        "case_id": "review-comparable-runs",
+        "model": "openai/gpt-5",
+        "pass_threshold": 1.0,
+        "language": "en",
+        "case_sha256": "ceef325c1ddde8ced8113baf15591941a6c9a106f5c188710206ab8622404d77"
+      },
+      {
+        "package": "skills/zh/testing-types/requirements-analysis",
+        "case_id": "edge-semantic-agent-judge",
+        "model": "openai/gpt-5.6-sol",
+        "pass_threshold": 0.67,
+        "language": "zh",
+        "case_sha256": "84e3453387ce62c6a5a17997af1ee87a00d7feacc865b93007ebb4eccc04c3e2"
+      },
+      {
+        "package": "skills/en/testing-types/requirements-analysis",
+        "case_id": "edge-semantic-agent-judge",
+        "model": "openai/gpt-5.6-sol",
+        "pass_threshold": 0.67,
+        "language": "en",
+        "case_sha256": "5ad293799ba5c4854e2751f50a57fd09140df07048ba226765a159d91190d9da"
+      },
+      {
+        "package": "skills/zh/testing-types/ai-generated-code-review",
+        "case_id": "basic-success",
+        "model": "openai/gpt-6-luna",
+        "pass_threshold": null,
+        "language": "zh",
+        "case_sha256": "be8f22eae38b4b7f843834df1a2b30a9f864dac75f1357a6aba83d617e82c040"
+      },
+      {
+        "package": "skills/en/testing-types/ai-generated-code-review",
+        "case_id": "basic-success",
+        "model": "openai/gpt-6-luna",
+        "pass_threshold": null,
+        "language": "en",
+        "case_sha256": "2f4da65abab1e1351a88bc252d8723bd021df547454017dc2c04290e29d8e552"
+      }
+    ],
+    "execution": "NOT_RUN",
+    "limitations": "Representatives are source candidates only, not labeled calibration outputs or evidence of model support. Model configuration names do not establish observed model identity."
+  },
+  "validation": {
+    "status": "PASS_WITH_EXPLICIT_LIMITATIONS",
+    "focused_tests": {
+      "passed": 7,
+      "failed": 0
+    },
+    "model_evaluation": "PASS_10_SELECTED_CASES",
+    "calibration": "PLAN_ONLY_NOT_RUN",
+    "full_quality_gate": {
+      "status": "PASS",
+      "tests": 543,
+      "passed": 542,
+      "skipped": 1,
+      "failed": 0,
+      "skip_reason": "Native Windows drive path test is unavailable on macOS. PowerShell 7.4.13 checks ran on macOS.",
+      "eval_configurations": 624,
+      "log_sha256": "44f2524003b55a8f08c171f960f27ec79fa3eeefc55976d175af6a6d339c2a0d"
+    },
+    "skills_cli": {
+      "status": "PASS",
+      "version": "1.11.0",
+      "source": "local checkout",
+      "log_sha256": "13e2c227f6737fad0a9fc97b81146f9eb717149d48ce3ed0f31678bd136c8f2d"
+    },
+    "remote_ci": "NOT_RUN_FOR_UNCOMMITTED_CHANGES",
+    "final_document_checks": {
+      "status": "PASS",
+      "bilingual_findings": 0,
+      "documentation_unit_tests": 14,
+      "changed_markdown_relative_link_files": 24,
+      "broken_relative_links": 0,
+      "diff_whitespace": "PASS"
+    },
+    "archive_integrity": {
+      "status": "PASS",
+      "source_packages": 4,
+      "selected_cases": 10,
+      "source_hashes": "UNCHANGED",
+      "model_and_effort": "VERIFIED"
+    }
+  },
+  "previous_quality_profiles": [
+    {
+      "path": "evidence/skill-quality/profiles/functional-testing-en.json",
+      "sha256": "92284ba78cfa443398fabf5c72b0dc42111267513c6fbbe234c84891e2df0646",
+      "content": {
+        "schema": "skill-quality-profile/v1",
+        "skill_dir": "skills/en/testing-types/functional-testing",
+        "package_sha256": "cb32be4bd263b03dff20732fd435dd1bdf829edd57337615853111d87c1758f0",
+        "language": "en",
+        "scope": "static package checks only",
+        "target_level": "L2",
+        "attained_level": null,
+        "level_review": null,
+        "highest_evidence_level": null,
+        "domains": {
+          "Q1": "UNASSESSED",
+          "Q2": "UNASSESSED",
+          "Q3": "UNASSESSED",
+          "Q4": "UNASSESSED",
+          "Q5": "UNASSESSED",
+          "Q6": "UNASSESSED",
+          "Q7": "UNASSESSED"
+        },
+        "domain_evidence": {},
+        "domain_evidence_levels": {
+          "Q1": null,
+          "Q2": null,
+          "Q3": null,
+          "Q4": null,
+          "Q5": null,
+          "Q6": null,
+          "Q7": null
+        },
+        "evidence": [],
+        "claims": []
+      },
+      "reason": "Historical static identity retained; no scores or runtime evidence inherited."
+    },
+    {
+      "path": "evidence/skill-quality/profiles/functional-testing-zh.json",
+      "sha256": "80ac48470c3464e0ef674fcd02ac5d5473a2d372cdcbd7efcf269c545a53cc5d",
+      "content": {
+        "schema": "skill-quality-profile/v1",
+        "skill_dir": "skills/zh/testing-types/functional-testing",
+        "package_sha256": "9997dbe041ee513bd6a618271af7de1506b7cb6ecda779e5ff265421d4152ec8",
+        "language": "zh",
+        "scope": "static package checks only",
+        "target_level": "L2",
+        "attained_level": null,
+        "level_review": null,
+        "highest_evidence_level": null,
+        "domains": {
+          "Q1": "UNASSESSED",
+          "Q2": "UNASSESSED",
+          "Q3": "UNASSESSED",
+          "Q4": "UNASSESSED",
+          "Q5": "UNASSESSED",
+          "Q6": "UNASSESSED",
+          "Q7": "UNASSESSED"
+        },
+        "domain_evidence": {},
+        "domain_evidence_levels": {
+          "Q1": null,
+          "Q2": null,
+          "Q3": null,
+          "Q4": null,
+          "Q5": null,
+          "Q6": null,
+          "Q7": null
+        },
+        "evidence": [],
+        "claims": []
+      },
+      "reason": "Historical static identity retained; no scores or runtime evidence inherited."
+    }
+  ],
+  "current_quality_profile_policy": "Only package identities refreshed; all domains remain UNASSESSED, attained level unset, evidence/claims empty.",
+  "model_runs": {
+    "authorization": "User explicitly authorized these 10 case IDs with 6 Luna Max; EV-02 calibration excluded.",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max",
+    "judge_type": "local script",
+    "selected_cases": 10,
+    "passed": 10,
+    "failed": 0,
+    "error": 0,
+    "benchmark": "DISABLED",
+    "runs": [
+      {
+        "package": "skills/zh/testing-workflows/discover-testing",
+        "case_ids": [
+          "edge-ai-capability-gap",
+          "route-ai-specialists",
+          "route-functional-case-boundary"
+        ],
+        "status": "PASS",
+        "source_package_sha256": "adb3df1cd2561caecdabb17c8a62e216816e5de8d76eecd93a8a49c66e03c58a",
+        "archive": "evidence/skill-quality/2026-12-23-priority-audit-model-runs/zh-discover-testing-r1.json",
+        "archive_sha256": "4ffb8dd21f86c788a8c27aeefdc832bfe5e01ab8b2834312369471b4d0490620",
+        "model_configuration": "VERIFIED",
+        "observed_invocations": 3
+      },
+      {
+        "package": "skills/zh/testing-types/functional-testing",
+        "case_ids": [
+          "review-repair-regression",
+          "scope-case-authoring-handoff"
+        ],
+        "status": "PASS",
+        "source_package_sha256": "57c386ea5187bfd13ba8ad93a6358b43a6e43b5774c99a70fdfc06dfdfcf9295",
+        "archive": "evidence/skill-quality/2026-12-23-priority-audit-model-runs/zh-functional-testing-r1.json",
+        "archive_sha256": "2a17d3c9a268c9bd52e87acf0cf574da8a3b9e975bd6de416aa86fc9d1c24670",
+        "model_configuration": "VERIFIED",
+        "observed_invocations": 2
+      },
+      {
+        "package": "skills/en/testing-workflows/discover-testing",
+        "case_ids": [
+          "edge-ai-capability-gap",
+          "route-ai-specialists",
+          "route-functional-case-boundary"
+        ],
+        "status": "PASS",
+        "source_package_sha256": "7c167f06b1c7bc01cf900b2089161e299906fb2b9c7a1981054a91270760debe",
+        "archive": "evidence/skill-quality/2026-12-23-priority-audit-model-runs/en-discover-testing-r1.json",
+        "archive_sha256": "66a41ce393c94de566071fe42d59a7ac48a5a7deaf012a17f6ef1737b032ea9c",
+        "model_configuration": "VERIFIED",
+        "observed_invocations": 3
+      },
+      {
+        "package": "skills/en/testing-types/functional-testing",
+        "case_ids": [
+          "review-repair-regression",
+          "scope-case-authoring-handoff"
+        ],
+        "status": "PASS",
+        "source_package_sha256": "19f557ba011f905819d5486951c3d5e2cd213a345f99f752a5eff8970735dd6d",
+        "archive": "evidence/skill-quality/2026-12-23-priority-audit-model-runs/en-functional-testing-r1.json",
+        "archive_sha256": "acd734673787c5ccd819b48ccf038c5d885877c3726153db5cf7d1b30e3b2fd0",
+        "model_configuration": "VERIFIED",
+        "observed_invocations": 2
+      }
+    ],
+    "limitations": "Single selected-case model runs, explicit Skill installation and deterministic grading only; no independent semantic calibration, natural Host discovery, with/without uplift or full-suite guarantee."
+  }
+}

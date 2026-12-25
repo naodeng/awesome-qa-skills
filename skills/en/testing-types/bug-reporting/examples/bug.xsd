@@ -1,0 +1,14 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="bug"><xs:complexType><xs:sequence>
+    <xs:element name="id" type="xs:string"/>
+    <xs:element name="title" type="xs:string"/>
+    <xs:element name="status" type="xs:string"/>
+    <xs:element name="priority" type="xs:string"/>
+    <xs:element name="severity" type="xs:string"/>
+    <xs:element name="build" type="xs:string"/>
+    <xs:element name="expected" type="xs:string"/>
+    <xs:element name="actual" type="xs:string"/>
+    <xs:element name="case" type="xs:string"/>
+    <xs:element name="step" type="xs:string"/>
+  </xs:sequence></xs:complexType></xs:element>
+</xs:schema>

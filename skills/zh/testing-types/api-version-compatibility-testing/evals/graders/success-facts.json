@@ -1,0 +1,14 @@
+{
+  "compatible": [
+    "V1"
+  ],
+  "breaking": [
+    "V2",
+    "V3"
+  ],
+  "missing": [
+    "deprecation_date"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-api-version-compatibility-testing"
+}

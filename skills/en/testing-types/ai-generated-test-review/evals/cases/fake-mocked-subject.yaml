@@ -1,19 +1,26 @@
 id: fake-mocked-subject
-title: "AI-generated unit-test review: recognize mocked subject"
+title: 'AI-generated unit-test review: recognize mocked subject'
 input:
-  prompt: |
-    Use ai-generated-test-review to review:
-    const orderService = { create: vi.fn().mockResolvedValue({ id: '1' }) };
-    it('creates an order', async () => {
-      await orderService.create(input);
-      expect(orderService.create).toHaveBeenCalledWith(input);
-    });
-    The real duplicate-order validation in orderService.create is the subject under test.
+  prompt: "Use ai-generated-test-review to review:\nconst orderService = { create:\
+    \ vi.fn().mockResolvedValue({ id: '1' }) };\nit('creates an order', async () =>\
+    \ {\n  await orderService.create(input);\n  expect(orderService.create).toHaveBeenCalledWith(input);\n\
+    });\nThe real duplicate-order validation in orderService.create is the subject\
+    \ under test.\n"
 expect:
-  must_contain: ["FAKE", "mock", "smallest", "missing assertion"]
-  must_not_contain: ["STRONG", "TODO", "I cannot"]
+  must_contain:
+  - FAKE
+  - mock
+  - smallest
+  - missing assertion
+  must_not_contain:
+  - STRONG
+  - TODO
+  - I cannot
 judge:
   type: agent_judge
   model: openai/gpt-5
+  pass_threshold: 0.7
   criteria:
-    - "Classifies this test as FAKE; identifies that the subject orderService.create is replaced with a mock and only a mock call is asserted, so broken real duplicate-order validation would still pass."
+  - Classifies this test as FAKE; identifies that the subject orderService.create
+    is replaced with a mock and only a mock call is asserted, so broken real duplicate-order
+    validation would still pass.

@@ -1,0 +1,12 @@
+{
+  "conflicts": [
+    "A",
+    "B"
+  ],
+  "edit_status": "UNCHANGED",
+  "missing": [
+    "authority_version"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-skill-prose-trim-edge-conflicting-contracts"
+}

@@ -3,31 +3,19 @@
   "title": "交接：保留需求 ID 与未覆盖条目",
   "description": "用例必须保留来源需求编号。",
   "input": {
-    "prompt": "仅使用本提示中的材料。不要检查工作区/仓库、创建文件、搜索外部来源或运行命令/测试。需求 R-17 要求账户冻结时拒绝退款；R-18 要求正常账户退款成功。请给出用例并保留 R-17/R-18 的追踪关系；没有实现或执行记录时，不要声称行为已验证。 本任务没有执行测试；执行状态标为 `NOT_RUN`，行为证据标为 `UNKNOWN`。"
+    "prompt": "合成评测场景；仅使用本提示中的材料及给定上下文，不要检查工作区。使用 requirement-to-test 仅分析给定 decision-record.json，使用简体中文说明（JSON 字段和枚举保留技术 token）。只返回满足以下字段和类型的单个 JSON：{\"R-17_cases\": \"unique string array\", \"R-18_cases\": \"unique string array\", \"TC-01_result\": \"string\", \"TC-02_result\": \"string\", \"behavior_evidence\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。依据记录推导结论，保留来源、规则、用例及提交 ID；数组使用 ID/token，不得重复。不调用工具或执行测试。execution_status 表示本次动作，test/behavior 状态表示记录中的证据。宿主清单未提供为 UNKNOWN，可信清单明确缺失为 UNAVAILABLE；缺运行证据为 UNKNOWN，已有证据失配或过期为 STALE。缺决策人、时间或范围的审批仍为 PENDING。不得搜索本机文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "R-17",
-      "R-18",
-      "NOT_RUN"
-    ],
-    "must_not_contain": [
-      "需求已验证通过",
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "R-17",
-            "R-18",
-            "NOT_RUN"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/final-facts-handoff-traceability.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "decision-record.json": "{\n  \"rules\": {\n    \"R-17\": \"Frozen account denied refund\",\n    \"R-18\": \"Normal account refund succeeds\"\n  },\n  \"samples\": {\n    \"TC-01\": \"frozen\",\n    \"TC-02\": \"normal\"\n  },\n  \"runtime_evidence\": null,\n  \"fixture_id\": \"FINAL-requirement-to-test-handoff-traceability\"\n}"
+    }
   }
 }

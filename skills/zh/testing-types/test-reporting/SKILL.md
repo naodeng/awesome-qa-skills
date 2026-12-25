@@ -3,7 +3,7 @@ name: test-reporting
 description: Use this skill when you need to generate test reports with summary, metrics, defect analysis, and risk assessment; triggers include 测试报告 and test reporting.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -40,6 +40,8 @@ metadata:
 - 缺少可追溯执行证据时，`execution_state` 只能是 `BLOCKED` 或 `NOT_RUN`；版本冲突列为矛盾，不得静默合并。
 
 ## 按需加载
+
+- 需要报告读者和口径示例或复核清单时，读取[场景指南](references/scenario-guide.md)。
 
 - 产出前必须阅读并遵循 `prompts/test-reporting.md`（最低覆盖清单、输出结构、质量要求）。
 - 需要 Excel/CSV/JSON/Word 等格式时：读 `output-formats.md`，并按用户格式要求输出。

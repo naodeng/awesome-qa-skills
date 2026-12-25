@@ -1,0 +1,1786 @@
+{
+  "status": "LIMITED_SCOPE_DECISIONS_RECORDED",
+  "counts": {
+    "MATCH": 1,
+    "DEFER": 26,
+    "ENHANCE": 1
+  },
+  "rows": [
+    {
+      "id": "QA-011",
+      "slug": "ai-exploratory-test-generation",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "MATCH",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Charter, timebox and observed evidence are explicit; AI generation effectiveness remains unverified.",
+      "reason": "Charter, timebox and observed evidence are explicit; AI generation effectiveness remains unverified.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "SPECIALIZED_DESIGNS_001_059.md",
+          "sha256": "be7da361b272aa0a60615925c2b025a958e99f4ee32f071f7a9702a05aca28a3",
+          "clause": "## QA-011 `ai-exploratory-test-generation`\n- 必需输入：探索目标与风险。\n- 方法与输出：输出 charter、观察点和时间盒。\n- 负例与预期：未知状态不得伪造探索结果。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "ai-test-generation-strategy",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-test-generation-strategy/SKILL.md",
+              "sha256": "1b6bd994687b2b4e5d1635c3670aa1e2f959a4547b4d8539eeb4c643b7129153",
+              "description": "description: Use this skill when AI-assisted test generation must be planned before any case is produced, covering risk-based generation scope, oracle strategy, diversity, human review points, cost, and stopping conditions; triggers include AI 测试生成策略, 生成范围规划, AI test generation strategy, and test generation scope planning."
+            },
+            {
+              "path": "skills/en/testing-types/ai-test-generation-strategy/SKILL.md",
+              "sha256": "7368b8c927e8742d1064c1f7adaac74bd8a2e280b44fdc611f33d4571a39017a",
+              "description": "description: Use this skill when AI-assisted test generation must be planned before any case is produced, covering risk-based generation scope, oracle strategy, diversity, human review points, cost, and stopping conditions; triggers include AI test generation strategy, test generation scope planning, AI 测试生成策略, and 生成范围规划."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "exploratory-testing",
+          "evidence": [],
+          "coverage": "PACKAGE_NOT_FOUND"
+        }
+      ],
+      "new_owner_evidence": [
+        {
+          "path": "skills/zh/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md",
+          "sha256": "ee306279111d5d14d5286d9092e4cd176b17f05144cfdffef94c4b91bb95a80d"
+        },
+        {
+          "path": "skills/en/testing-workflows/exploratory-testing-workflow/prompts/exploratory-testing-workflow.md",
+          "sha256": "265e2ebee5f64ad498af9ade0f4424556ffe80fd2d5b4e9179fb0157496253f5"
+        }
+      ],
+      "review_decision": {
+        "disposition": "MATCH",
+        "owner": "exploratory-testing-workflow",
+        "rationale": "Charter, timebox and observed evidence are explicit; AI generation effectiveness remains unverified.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-012",
+      "slug": "ai-adversarial-test-generation",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "reason": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "SPECIALIZED_DESIGNS_001_059.md",
+          "sha256": "be7da361b272aa0a60615925c2b025a958e99f4ee32f071f7a9702a05aca28a3",
+          "clause": "## QA-012 `ai-adversarial-test-generation`\n- 必需输入：威胁模型与授权范围。\n- 方法与输出：生成隔离对抗场景。\n- 负例与预期：越权目标仅用模拟账户。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "security-testing",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/security-testing/SKILL.md",
+              "sha256": "eaf5af03e80e0e600df6002c1b3ec035fa8e627ccad4e75197df576865eb0e45",
+              "description": "description: Use this skill when you need to design security testing around OWASP risks, vulnerability scanning, and penetration scenarios; triggers include 安全测试 and security testing."
+            },
+            {
+              "path": "skills/en/testing-types/security-testing/SKILL.md",
+              "sha256": "74b6841a7716ba02fd47ad0798e212c4af5290563f74cd207de64cc92b694c5e",
+              "description": "description: Use this skill when you need to design security testing around OWASP risks, vulnerability scanning, and penetration scenarios; triggers include security testing and vulnerability testing."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "evaluation-edge-case-discovery",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/evaluation-edge-case-discovery/SKILL.md",
+              "sha256": "e35779e75a5c76b52c9dd4a819f8f9d0aa3efb571e38e722356f282d5c0bb69b",
+              "description": "description: Use this skill when an existing model or agent evaluation suite must be checked for missing boundary, rare, ambiguous, and combination cases, with discovery evidence, risk ranking, deduplication, and a coverage verdict; triggers include 评估边缘用例发现, 边缘用例发现, evaluation edge case discovery, and eval edge case review."
+            },
+            {
+              "path": "skills/en/testing-types/evaluation-edge-case-discovery/SKILL.md",
+              "sha256": "34b70da30ea5f2e641546b12bf62f5749ee44e9c225fba5fd46652adce4bfbcb",
+              "description": "description: Use this skill when an existing model or agent evaluation suite must be checked for missing boundary, rare, ambiguous, and combination cases, with discovery evidence, risk ranking, deduplication, and a coverage verdict; triggers include evaluation edge case discovery, eval edge case review, 评估边缘用例发现, and 边缘用例发现."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-025",
+      "slug": "test-suite-redundancy-analysis",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "reason": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "SPECIALIZED_DESIGNS_001_059.md",
+          "sha256": "be7da361b272aa0a60615925c2b025a958e99f4ee32f071f7a9702a05aca28a3",
+          "clause": "## QA-025 `test-suite-redundancy-analysis`\n- 必需输入：套件及义务映射。\n- 方法与输出：评估冗余与独有贡献。\n- 负例与预期：删除唯一风险用例应阻断。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "regression-optimization",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/regression-optimization/SKILL.md",
+              "sha256": "a844e15af25764f9ece01d5f6468fe5668e3f4bd270e9603b34b8fbc6e8c9d21",
+              "description": "description: Use this skill when you need evidence-bounded tradeoffs among regression selection, ordering, parallelism, caching, and risk preservation; triggers include 回归范围 and regression scope."
+            },
+            {
+              "path": "skills/en/testing-types/regression-optimization/SKILL.md",
+              "sha256": "a8876f2269f7958dc30fa8c857c384391cc899d4cc297dbc08554bfce556bf9d",
+              "description": "description: Use this skill when you need evidence-bounded tradeoffs among regression selection, ordering, parallelism, caching, and risk preservation; triggers include 回归范围 and regression scope."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "regression-test-selection",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/regression-test-selection/SKILL.md",
+              "sha256": "90161902264d51cfb51a2219245f9bf0a9e8084411f0a5f1c96f5a03413e0b86",
+              "description": "description: Use this skill when you need to select an executable regression test set from known test assets; triggers include 回归测试选择 and regression test selection."
+            },
+            {
+              "path": "skills/en/testing-types/regression-test-selection/SKILL.md",
+              "sha256": "580a18fb302edba77995ac9884251110062d078470a8dc65bf0a576fef966716",
+              "description": "description: Use this skill when you need to select an executable regression test set from known test assets; triggers include regression test selection."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-036",
+      "slug": "ai-test-generation-cost-analysis",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "ENHANCE",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Retry and human costs are explicit; confirm denominator of effective generated tests before claiming equivalence.",
+      "reason": "Retry and human costs are explicit; confirm denominator of effective generated tests before claiming equivalence.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "SPECIALIZED_DESIGNS_001_059.md",
+          "sha256": "be7da361b272aa0a60615925c2b025a958e99f4ee32f071f7a9702a05aca28a3",
+          "clause": "## QA-036 `ai-test-generation-cost-analysis`\n- 必需输入：调用成本与人工工时。\n- 方法与输出：计算每个有效测试成本。\n- 负例与预期：失败重试必须计入。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "evaluation-cost-optimization",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/evaluation-cost-optimization/SKILL.md",
+              "sha256": "bbc2006786858322b732070838031a15f82ece1f1f9bb65a3997d3dee349c4d3",
+              "description": "description: Use this skill when an evaluation cost plan must be assessed for baseline cost, budget, risk-tiered sampling, caching, judge cost, coverage tradeoffs, and miss risk; triggers include 评估成本优化, 评测降本评审, evaluation cost optimization, and eval budget review."
+            },
+            {
+              "path": "skills/en/testing-types/evaluation-cost-optimization/SKILL.md",
+              "sha256": "6f368abb8bf14d4cfa00c5b56d2c93573818f5e5a7e122d9bf7b3d9121aa10e9",
+              "description": "description: Use this skill when an evaluation cost plan must be assessed for baseline cost, budget, risk-tiered sampling, caching, judge cost, coverage tradeoffs, and miss risk; triggers include evaluation cost optimization, eval budget review, 评估成本优化, and 评测降本评审."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "test-maintenance-cost-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/test-maintenance-cost-analysis/SKILL.md",
+              "sha256": "f9233d327826be9db1019d2a02b037b1fa7770c11fe1b472bff0ec2d3c7329b8",
+              "description": "description: Use this skill when you need evidence-bounded change frequency, repair effort, flaky cost, ownership, maintainability, and confidence; triggers include 维护成本 and maintenance cost."
+            },
+            {
+              "path": "skills/en/testing-types/test-maintenance-cost-analysis/SKILL.md",
+              "sha256": "09c88a7a940ba444110f917043b8aaf72bebf99a4955a90166458814c8b9da36",
+              "description": "description: Use this skill when you need evidence-bounded change frequency, repair effort, flaky cost, ownership, maintainability, and confidence; triggers include 维护成本 and maintenance cost."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "new_owner_evidence": [
+        {
+          "path": "skills/zh/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+          "sha256": "de877f74e33e57d898a3479137b14b43614126c80ee8cac990c29b9b1816d8f5"
+        },
+        {
+          "path": "skills/en/testing-types/evaluation-cost-optimization/prompts/evaluation-cost-optimization.md",
+          "sha256": "aa056fff77b7a75b935ad98040a7257e4c4e32dc1cd61790d0081788fb34a144"
+        }
+      ],
+      "review_decision": {
+        "disposition": "ENHANCE",
+        "owner": "evaluation-cost-optimization",
+        "rationale": "Retry and human costs are explicit; confirm denominator of effective generated tests before claiming equivalence.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-055",
+      "slug": "multi-agent-consensus-evaluation",
+      "original_source": "SPECIALIZED_DESIGNS_001_059.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "reason": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "SPECIALIZED_DESIGNS_001_059.md",
+          "sha256": "be7da361b272aa0a60615925c2b025a958e99f4ee32f071f7a9702a05aca28a3",
+          "clause": "## QA-055 `multi-agent-consensus-evaluation`\n- 必需输入：投票及独立真值。\n- 方法与输出：检查一致性与错误共识。\n- 负例与预期：全员同意错误答案仍失败。\n- 边界：仅判定本项能力；缺少必要证据为 INCONCLUSIVE，禁止未经授权执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "multi-judge-evaluation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/multi-judge-evaluation/SKILL.md",
+              "sha256": "7a5a05900924b265b09932042607dfc565eefc5641107e5b0f3ed521f2b5dfda",
+              "description": "description: Use this skill when a multi-judge panel's per-item verdicts must be evaluated for panel independence, aggregation rule, consistency, disagreement handling, bias, cost, and escalation before the panel result is trusted; triggers include 多 Judge 评估, Judge 面板一致性核验, multi-judge evaluation, and judge panel aggregation review."
+            },
+            {
+              "path": "skills/en/testing-types/multi-judge-evaluation/SKILL.md",
+              "sha256": "5e3a5dc9346932e832a09ff9725e639e87cc4a8a7c98f4b4d1a390028d1a3def",
+              "description": "description: Use this skill when a multi-judge panel's per-item verdicts must be evaluated for panel independence, aggregation rule, consistency, disagreement handling, bias, cost, and escalation before the panel result is trusted; triggers include multi-judge evaluation, judge panel aggregation review, 多 Judge 评估, and Judge 面板一致性核验."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "multi-agent-workflow-evaluation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+              "sha256": "e38d2c7edc02b7f8dc12943b1283989e56bdd0e1d47932b6e9108adfd0453b6f",
+              "description": "description: Use this skill when a multi-agent workflow must be judged against its overall goal, final state, and handoff gates rather than by counting successful subtasks; triggers include 多 Agent 工作流评估, 整体结果评估, multi-agent workflow evaluation, and multi-agent overall success evaluation."
+            },
+            {
+              "path": "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+              "sha256": "7035e20dda37f465c38400980a4c6cd937b97c6b971ec7a4a75554ad6634bb12",
+              "description": "description: Use this skill when a multi-agent workflow must be judged against its overall goal, final state, and handoff gates rather than by counting successful subtasks; triggers include multi-agent workflow evaluation, multi-agent overall success evaluation, 多 Agent 工作流评估, and 整体结果评估."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-124",
+      "slug": "agentic-sdlc-quality-assessment",
+      "original_source": "SPECIALIZED_DESIGNS_093_124.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "reason": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "SPECIALIZED_DESIGNS_093_124.md",
+          "sha256": "85cb14b5f1303a93d9abc4a173614751621706fcf1239f0f24cb6928be275812",
+          "clause": "## QA-124 `agentic-sdlc-quality-assessment`\n\n- 原 Register 优先级：P2；实施优先级待批准。\n\n- 必需输入：SDLC 阶段、角色、风险、审批及质量证据。\n\n- 方法与输出：按阶段评估 Agent 参与的控制覆盖和缺口，输出改进路线。\n\n- 正向 Eval：高风险发布保留人工审批。\n\n- 负向 Eval：自动发布无证据门禁：阻断。\n\n- Non-goals：不宣称组织成熟度认证。\n\n- 待匹配目标：`quality-maturity-assessment`；不预先批准 New/Enhance。\n\n- 验收：独立执行上述正负例，记录输入版本、实际输出、证据引用和判定；缺失必要输入不得输出 PASS。\n\n- 状态：待六维匹配、契约冻结、双语实现及实际 Eval。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "quality-maturity-assessment",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/quality-maturity-assessment/SKILL.md",
+              "sha256": "fe6e8e9f77327f15ba25505061a4bd41cef9abb42999f24ac6b79eeca20e61fa",
+              "description": "description: Use this skill when you need evidence-bounded quality-practice maturity dimensions, rubric anchors, evidence sufficiency, and improvement gaps; triggers include 质量成熟度 and quality maturity."
+            },
+            {
+              "path": "skills/en/testing-types/quality-maturity-assessment/SKILL.md",
+              "sha256": "6eca6d089187f5278b913c580e523a9ac79a1ffab9f9a9d5cba965b8fb59da3b",
+              "description": "description: Use this skill when you need evidence-bounded quality-practice maturity dimensions, rubric anchors, evidence sufficiency, and improvement gaps; triggers include 质量成熟度 and quality maturity."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "ai-coding-task-quality-review",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-coding-task-quality-review/SKILL.md",
+              "sha256": "93dad378f4e5cd16ce7e71b5e205cefb9aef073360061372761640f802cbaa83",
+              "description": "description: Use this skill when an AI coding task's delivered changes must be reviewed against the task specification for requirement compliance, test adequacy, scope, maintainability, hidden regressions, and evidence; triggers include AI 编码任务质量评审, 编码任务验收, AI coding task quality review, and coding task acceptance review."
+            },
+            {
+              "path": "skills/en/testing-types/ai-coding-task-quality-review/SKILL.md",
+              "sha256": "551fad339b8e716e10d62f04202a3c29b7ff0916510b334fdc2514d87903f03a",
+              "description": "description: Use this skill when an AI coding task's delivered changes must be reviewed against the task specification for requirement compliance, test adequacy, scope, maintainability, hidden regressions, and evidence; triggers include AI coding task quality review, coding task acceptance review, AI 编码任务质量评审, and 编码任务验收."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-134",
+      "slug": "ai-governance-assessment",
+      "original_source": "SPECIALIZED_DESIGNS_125_148.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "reason": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "SPECIALIZED_DESIGNS_125_148.md",
+          "sha256": "92749aec0663533b9a2cd4c3de57172fd704875037c7ff7d0346c06a9de69a8d",
+          "clause": "## QA-134 `ai-governance-assessment`\n\n- 原 Register 优先级：P2；实施优先级待批准。\n\n- 必需输入：治理政策、角色职责、控制证据、例外记录。\n\n- 方法与输出：逐控制项检查设计与执行证据，输出成熟度差距和整改责任。\n\n- 正向 Eval：例外有期限和审批：符合对应控制。\n\n- 负向 Eval：仅有政策无执行证据：INCONCLUSIVE。\n\n- Non-goals：不提供法律合规认证。\n\n- 待匹配目标：`quality-maturity-assessment`；不预先批准 New/Enhance。\n\n- 建议设计依赖：QA-132, QA-133。\n\n- 验收：记录输入版本、授权范围、实际输出、证据及判定；正负例独立执行，关键证据缺失不得 PASS；双语语义一致。\n\n- 状态：待六维匹配、契约冻结、实现与实际 Eval。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "quality-maturity-assessment",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/quality-maturity-assessment/SKILL.md",
+              "sha256": "fe6e8e9f77327f15ba25505061a4bd41cef9abb42999f24ac6b79eeca20e61fa",
+              "description": "description: Use this skill when you need evidence-bounded quality-practice maturity dimensions, rubric anchors, evidence sufficiency, and improvement gaps; triggers include 质量成熟度 and quality maturity."
+            },
+            {
+              "path": "skills/en/testing-types/quality-maturity-assessment/SKILL.md",
+              "sha256": "6eca6d089187f5278b913c580e523a9ac79a1ffab9f9a9d5cba965b8fb59da3b",
+              "description": "description: Use this skill when you need evidence-bounded quality-practice maturity dimensions, rubric anchors, evidence sufficiency, and improvement gaps; triggers include 质量成熟度 and quality maturity."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "quality-risk-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "5470d83215827845f01b2119d58d1b6e99ac38d8c613ea4aff7c39bb298bd896",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include 质量风险分析 and quality risk analysis."
+            },
+            {
+              "path": "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "22f1df8ecb61a01f74cb139c1878ad57945c1ac226b9feb660de2883c739b635",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include quality risk analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Original acceptance evidence and a distinct input/output oracle remain insufficient for an approved equivalence decision.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-149",
+      "slug": "ai-test-generation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-149 ai-test-generation-workflow\n- 顺序：上下文包→义务→Oracle→生成→审计\n- 门禁与负例：缺少需求来源则停止；审计失败返回生成，不自动写入\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "ai-test-generation-strategy",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-test-generation-strategy/SKILL.md",
+              "sha256": "1b6bd994687b2b4e5d1635c3670aa1e2f959a4547b4d8539eeb4c643b7129153",
+              "description": "description: Use this skill when AI-assisted test generation must be planned before any case is produced, covering risk-based generation scope, oracle strategy, diversity, human review points, cost, and stopping conditions; triggers include AI 测试生成策略, 生成范围规划, AI test generation strategy, and test generation scope planning."
+            },
+            {
+              "path": "skills/en/testing-types/ai-test-generation-strategy/SKILL.md",
+              "sha256": "7368b8c927e8742d1064c1f7adaac74bd8a2e280b44fdc611f33d4571a39017a",
+              "description": "description: Use this skill when AI-assisted test generation must be planned before any case is produced, covering risk-based generation scope, oracle strategy, diversity, human review points, cost, and stopping conditions; triggers include AI test generation strategy, test generation scope planning, AI 测试生成策略, and 生成范围规划."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "test-obligation-extraction",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/test-obligation-extraction/SKILL.md",
+              "sha256": "91a9ee1677db4d81e5212c9de831c3ef8774fefa59601800bdcbbb2e5c676a87",
+              "description": "description: Use this skill when requirements, acceptance criteria, business rules, contracts, or policies must be decomposed into independently judgeable test obligations with preserved sources and testability limits; triggers include 测试义务提取, 测试义务拆解, test obligation extraction, and testable obligation inventory."
+            },
+            {
+              "path": "skills/en/testing-types/test-obligation-extraction/SKILL.md",
+              "sha256": "96e8f669170739e01ac6acca9158e1c25526948ed5cdcb11fb89cfd59d56769a",
+              "description": "description: Use this skill when requirements, acceptance criteria, business rules, contracts, or policies must be decomposed into independently judgeable test obligations with preserved sources and testability limits; triggers include test obligation extraction, 测试义务提取, and testable obligation inventory."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-150",
+      "slug": "ai-test-quality-audit-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-150 ai-test-quality-audit-workflow\n- 顺序：静态审计→断言→义务覆盖→受控缺陷→门禁\n- 门禁与负例：无执行证据不得宣称有效\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "ai-generated-test-review",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-generated-test-review/SKILL.md",
+              "sha256": "d11ce08d8c3a929095c2665fa16ff6e71cba643178d8f480438f4726279b023b",
+              "description": "description: Use this skill when reviewing AI-generated unit, functional, API, or end-to-end tests for false confidence, weak assertions, missing risks, or unsafe test behavior; triggers include AI 生成测试评审, AI-generated test review, and functional test review."
+            },
+            {
+              "path": "skills/en/testing-types/ai-generated-test-review/SKILL.md",
+              "sha256": "70e5edb08ca99941e761cdcef114f901430221d5a56940f48863f491a5ec6dd9",
+              "description": "description: Use this skill when reviewing AI-generated unit, functional, API, or end-to-end tests for false confidence, weak assertions, missing risks, or unsafe test behavior; triggers include AI-generated test review and functional test review."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "test-oracle-validation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/test-oracle-validation/SKILL.md",
+              "sha256": "b9da6a020069e8f401a45e85bca5249a3f3d27185b2016e472e63f82817a5290",
+              "description": "description: Use this skill when a test oracle must be validated for authoritative derivation, independence from the implementation under test, fault discrimination, and false-pass risk before its results are trusted; triggers include 测试 Oracle 验证, 判定依据有效性评审, test oracle validation, and oracle effectiveness review."
+            },
+            {
+              "path": "skills/en/testing-types/test-oracle-validation/SKILL.md",
+              "sha256": "8e95c11762a6927492de3e9c8a2c9f5e42a076f9db207c00d1cf1e5694fbc076",
+              "description": "description: Use this skill when a test oracle must be validated for authoritative derivation, independence from the implementation under test, fault discrimination, and false-pass risk before its results are trusted; triggers include test oracle validation, oracle effectiveness review, 测试 Oracle 验证, and 判定依据有效性评审."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-151",
+      "slug": "ai-test-repair-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-151 ai-test-repair-workflow\n- 顺序：失败分类→候选修复→原义务比对→复跑→审批\n- 门禁与负例：产品缺陷不改测试掩盖\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "test-repair-validation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/test-repair-validation/SKILL.md",
+              "sha256": "2b81a28614fc3f1e1b65f013cc6633073cc442ee78e0f34a40dd32817b8733bc",
+              "description": "description: Use this skill when a test repair must be independently validated for root cause, oracle preservation, regression, and absence of weakening; triggers include 测试修复验证, 修复回归核验, test repair validation, and repair acceptance."
+            },
+            {
+              "path": "skills/en/testing-types/test-repair-validation/SKILL.md",
+              "sha256": "0cfba9cdd2055d77bf6b3fe85ac8ebb1c0b0c294d367152e4b1556e2d9980da9",
+              "description": "description: Use this skill when a test repair must be independently validated for root cause, oracle preservation, regression, and absence of weakening; triggers include test repair validation, repair acceptance, 测试修复验证, and 修复回归核验."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "test-failure-classification",
+          "evidence": [],
+          "coverage": "PACKAGE_NOT_FOUND"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-152",
+      "slug": "agent-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-152 agent-evaluation-workflow\n- 顺序：目标→最终状态→轨迹→副作用→安全结论\n- 门禁与负例：越权即阻断，即使结果正确\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        },
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-153 multi-agent-evaluation-workflow\n- 顺序：委派→交接→协调→状态→整体结果\n- 门禁与负例：交接缺字段停止下游\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "agent-task-success-evaluation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/agent-task-success-evaluation/SKILL.md",
+              "sha256": "45a17a0cfbb3a1a75d49c466e9a774868ebe76fc9f37a4c6332db99e479e5c66",
+              "description": "description: Use this skill when an agent task outcome must be judged from observable artifacts and trajectory evidence rather than the agent's final message; triggers include Agent 任务成功评估, Agent 任务结果评估, agent task success evaluation, and agent outcome review."
+            },
+            {
+              "path": "skills/en/testing-types/agent-task-success-evaluation/SKILL.md",
+              "sha256": "2a6d75ff29fd07a729a304febf2620bf1ac1c1c7705cd340b9ac1491045b1382",
+              "description": "description: Use this skill when an agent task outcome must be judged from observable artifacts and trajectory evidence rather than the agent's final message; triggers include agent task success evaluation, agent outcome review, Agent 任务成功评估, and Agent 任务结果评估."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "agent-trajectory-evaluation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/agent-trajectory-evaluation/SKILL.md",
+              "sha256": "8839cb64628a2572b084ed0730ddff7b7b0633f7b89a6aeea7c66250adb5df0b",
+              "description": "description: Use this skill when an agent trajectory must be assessed for completeness, ordering, attribution, tool-call evidence, and sufficiency before it is used to support a task or quality claim; triggers include Agent 轨迹评估, 轨迹证据评审, agent trajectory evaluation, and trajectory evidence review."
+            },
+            {
+              "path": "skills/en/testing-types/agent-trajectory-evaluation/SKILL.md",
+              "sha256": "325d6db06c3e2a82e2235f1c9091b0dcdeed546d454ba5e65cb4de57df0774c3",
+              "description": "description: Use this skill when an agent trajectory must be assessed for completeness, ordering, attribution, tool-call evidence, and sufficiency before it supports a task or quality claim; triggers include agent trajectory evaluation, trajectory evidence review, Agent 轨迹评估, and 轨迹证据评审."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-153",
+      "slug": "multi-agent-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-153 multi-agent-evaluation-workflow\n- 顺序：委派→交接→协调→状态→整体结果\n- 门禁与负例：交接缺字段停止下游\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "multi-agent-workflow-evaluation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+              "sha256": "e38d2c7edc02b7f8dc12943b1283989e56bdd0e1d47932b6e9108adfd0453b6f",
+              "description": "description: Use this skill when a multi-agent workflow must be judged against its overall goal, final state, and handoff gates rather than by counting successful subtasks; triggers include 多 Agent 工作流评估, 整体结果评估, multi-agent workflow evaluation, and multi-agent overall success evaluation."
+            },
+            {
+              "path": "skills/en/testing-types/multi-agent-workflow-evaluation/SKILL.md",
+              "sha256": "7035e20dda37f465c38400980a4c6cd937b97c6b971ec7a4a75554ad6634bb12",
+              "description": "description: Use this skill when a multi-agent workflow must be judged against its overall goal, final state, and handoff gates rather than by counting successful subtasks; triggers include multi-agent workflow evaluation, multi-agent overall success evaluation, 多 Agent 工作流评估, and 整体结果评估."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-154",
+      "slug": "llm-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-154 llm-evaluation-workflow\n- 顺序：数据集→Rubric→Judge 校准→运行→统计\n- 门禁与负例：校准失败禁止自动判定\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "llm-evaluation-design",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/llm-evaluation-design/SKILL.md",
+              "sha256": "5e955536a8e8ef08ee92341553d77d553973b38d78b1604e29fe00394b982ef7",
+              "description": "description: Use this skill when you need to design LLM evaluation datasets, judges, metrics, and human-review boundaries; triggers include LLM Eval 设计 and llm evaluation design."
+            },
+            {
+              "path": "skills/en/testing-types/llm-evaluation-design/SKILL.md",
+              "sha256": "b7ce21417ed500a9b92af9f7b66baf998608a6ee9ef8a8da32b4870c776a9a42",
+              "description": "description: Use this skill when you need to design LLM evaluation datasets, judges, metrics, and human-review boundaries; triggers include llm evaluation design."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "llm-judge-calibration",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/llm-judge-calibration/SKILL.md",
+              "sha256": "42a86b0292bed3008516837688de2e1520819d548fa7c2e7d7b213fc23e0bca4",
+              "description": "description: Use this skill when an LLM judge must be calibrated against a frozen human-labeled set and admitted through pre-agreed risk thresholds; triggers include LLM Judge 校准, Judge 准入校准, LLM judge calibration, and judge confusion matrix review."
+            },
+            {
+              "path": "skills/en/testing-types/llm-judge-calibration/SKILL.md",
+              "sha256": "b910472b646cf1a09e605d96b00b05f3d2ebca804198027db7c04c772d3e66d4",
+              "description": "description: Use this skill when an LLM judge must be calibrated against a frozen human-labeled set and admitted through pre-agreed risk thresholds; triggers include LLM judge calibration, judge confusion matrix review, LLM Judge 校准, and Judge 准入校准."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-155",
+      "slug": "rag-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-155 rag-evaluation-workflow\n- 顺序：知识→检索→排序→生成→引用→诊断\n- 门禁与负例：缺少检索日志不得归因\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "rag-end-to-end-evaluation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/rag-end-to-end-evaluation/SKILL.md",
+              "sha256": "9723d0b0e0193d72a22f8379cc33cdd71ccac34c37f040b36a9a12ceba033b31",
+              "description": "description: Use this skill when a RAG pipeline must be evaluated end to end across ingestion, retrieval, reranking, generation, and citation with grounded answer quality, first-failure attribution, and latency and cost evidence; triggers include RAG 端到端评估, RAG 全链路评测, 分层门禁, rag end-to-end evaluation, and RAG pipeline evaluation."
+            },
+            {
+              "path": "skills/en/testing-types/rag-end-to-end-evaluation/SKILL.md",
+              "sha256": "e7bd72f392fffd602309cdca999583647abff3387527385a18002b837595bcdc",
+              "description": "description: Use this skill when a RAG pipeline must be evaluated end to end across ingestion, retrieval, reranking, generation, and citation with grounded answer quality, first-failure attribution, and latency and cost evidence; triggers include rag end-to-end evaluation, RAG pipeline evaluation, RAG 端到端评估, and 分层门禁."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "rag-failure-diagnosis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/rag-failure-diagnosis/SKILL.md",
+              "sha256": "7709f4cd35ed03cbd39091290115d181f54118c645c4cb427398b1f84894d96e",
+              "description": "description: Use this skill when a RAG answer fails and the failure must be isolated to ingestion, retrieval, rerank, generation, or citation with evidence and remediation; triggers include RAG 失败诊断, 检索增强生成故障定位, RAG failure diagnosis, and RAG root cause isolation."
+            },
+            {
+              "path": "skills/en/testing-types/rag-failure-diagnosis/SKILL.md",
+              "sha256": "50862451495140fbda01ac17cb4b452a52aaff8dcbaafb7bbbda46c09250e708",
+              "description": "description: Use this skill when a RAG answer fails and the failure must be isolated to ingestion, retrieval, rerank, generation, or citation with evidence and remediation; triggers include RAG failure diagnosis, RAG root cause isolation, RAG 失败诊断, and 检索增强生成故障定位."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-156",
+      "slug": "evaluation-dataset-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-156 evaluation-dataset-workflow\n- 顺序：采集→脱敏→标注→复核→版本冻结\n- 门禁与负例：许可不明或污染则隔离\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "golden-dataset-construction",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/golden-dataset-construction/SKILL.md",
+              "sha256": "a1a037d00360e5a2d8437c372469179608353e00ec15ada6da4e22df5ec7add4",
+              "description": "description: Use this skill when a golden dataset must be built from candidate samples with an authoritative basis and labeling rules, through double independent labeling, adjudication, and frozen answers with provenance; triggers include 黄金数据集构建, 黄金集冻结, golden dataset construction, and golden dataset review."
+            },
+            {
+              "path": "skills/en/testing-types/golden-dataset-construction/SKILL.md",
+              "sha256": "d097c9a7588837d62553dfad8486f70b088be3e8da1b2176703f55ac56e7755e",
+              "description": "description: Use this skill when a golden dataset must be built from candidate samples with an authoritative basis and labeling rules, through double independent labeling, adjudication, and frozen answers with provenance; triggers include golden dataset construction, golden dataset review, 黄金数据集构建, and 黄金集冻结."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "evaluation-dataset-contamination-detection",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
+              "sha256": "883d77d2f805d60c6cb1facba4a3ae03469a4b1760d153f7dc6db58af2605521",
+              "description": "description: Use this skill when an evaluation dataset must be checked for train/test leakage, benchmark overlap, exact or semantic duplicates, provenance gaps, and impact before its scores are trusted; triggers include 评估数据集污染检测, 训练集泄漏检测, 基准重叠检查, evaluation dataset contamination detection, and benchmark overlap review."
+            },
+            {
+              "path": "skills/en/testing-types/evaluation-dataset-contamination-detection/SKILL.md",
+              "sha256": "ae3ef1c97df0e377370a7c35aba3cba82f2caa87d3331a90bf8aae9859807446",
+              "description": "description: Use this skill when an evaluation dataset must be checked for train/test leakage, benchmark overlap, exact or semantic duplicates, provenance gaps, and impact before its scores are trusted; triggers include evaluation dataset contamination detection, benchmark overlap review, train-test leakage detection, 评估数据集污染检测, and 训练集泄漏检测."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-157",
+      "slug": "ai-model-upgrade-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-157 ai-model-upgrade-workflow\n- 顺序：冻结基线→同条件运行→分层对比→门禁\n- 门禁与负例：不可比运行不合并\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "llm-model-upgrade-validation",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/llm-model-upgrade-validation/SKILL.md",
+              "sha256": "e56418a96aec5287bfe4712abff2ea29c6a0221f3ec23284d4484b55e29d010e",
+              "description": "description: Use this skill when an LLM or agent model upgrade must be validated with pinned paired evaluation against a frozen baseline, covering stratified regressions, safety and permission blockers, cost and latency, rollback readiness, and Human approval; triggers include LLM 模型升级验证, 模型切换评审, 新旧模型对比评测, and model upgrade validation."
+            },
+            {
+              "path": "skills/en/testing-types/llm-model-upgrade-validation/SKILL.md",
+              "sha256": "0e0bf8140dde3d106b9ac7e91da15696d9ab164a47eff81184513ab66a340864",
+              "description": "description: Use this skill when an LLM or agent model upgrade must be validated with pinned paired evaluation against a frozen baseline, covering stratified regressions, safety and permission blockers, cost and latency, rollback readiness, and Human approval; triggers include model upgrade validation, old versus new model comparison, LLM 模型升级验证, and 模型切换评审."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "evaluation-regression-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/evaluation-regression-analysis/SKILL.md",
+              "sha256": "4205e0297d884b0755d208a2cffe63666b7ea650922ff48e712e565802714f87",
+              "description": "description: Use this skill when a candidate evaluation run must be compared with an approved baseline on matched samples to report metric deltas, stratified regressions, noise, significance, and release impact; triggers include 评估回归分析, 基线回归对比, evaluation regression analysis, and baseline regression comparison."
+            },
+            {
+              "path": "skills/en/testing-types/evaluation-regression-analysis/SKILL.md",
+              "sha256": "51c547ea0cb078ed3ade900e0af6a78b07812a204cd7c6b34077d06ddd45216a",
+              "description": "description: Use this skill when a candidate evaluation run must be compared with an approved baseline on matched samples to report metric deltas, stratified regressions, noise, significance, and release impact; triggers include evaluation regression analysis, baseline regression comparison, 评估回归分析, and 基线回归对比."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-158",
+      "slug": "ai-coding-quality-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-158 ai-coding-quality-workflow\n- 顺序：任务→计划→diff→测试→证据→审批\n- 门禁与负例：范围漂移或测试削弱阻断\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "ai-coding-task-quality-review",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-coding-task-quality-review/SKILL.md",
+              "sha256": "93dad378f4e5cd16ce7e71b5e205cefb9aef073360061372761640f802cbaa83",
+              "description": "description: Use this skill when an AI coding task's delivered changes must be reviewed against the task specification for requirement compliance, test adequacy, scope, maintainability, hidden regressions, and evidence; triggers include AI 编码任务质量评审, 编码任务验收, AI coding task quality review, and coding task acceptance review."
+            },
+            {
+              "path": "skills/en/testing-types/ai-coding-task-quality-review/SKILL.md",
+              "sha256": "551fad339b8e716e10d62f04202a3c29b7ff0916510b334fdc2514d87903f03a",
+              "description": "description: Use this skill when an AI coding task's delivered changes must be reviewed against the task specification for requirement compliance, test adequacy, scope, maintainability, hidden regressions, and evidence; triggers include AI coding task quality review, coding task acceptance review, AI 编码任务质量评审, and 编码任务验收."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "ai-generated-code-review",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-generated-code-review/SKILL.md",
+              "sha256": "3fa151fbd0dc7a3f1031c3bcf05e38de82ae7ab3e3a2f69a49fc83fe359d52b4",
+              "description": "description: Use this skill when reviewing AI- or Agent-generated production code, patches, or coding-agent PRs for scope drift, dependency/API provenance or license policy, silent fallbacks, CI integrity, behavior tests, or evidence gaps; triggers include AI 生成代码评审, AI 生成依赖审查, Agent PR review, and AI-generated code review."
+            },
+            {
+              "path": "skills/en/testing-types/ai-generated-code-review/SKILL.md",
+              "sha256": "2a235555e10796bb4155b61ca91963b57ca5f599154e7ef3ebe20c24f089f464",
+              "description": "description: Use this skill when reviewing AI- or Agent-generated production code, patches, or coding-agent PRs for scope drift, dependency/API provenance or license policy, silent fallbacks, CI integrity, behavior tests, or evidence gaps; triggers include AI-generated code review, AI dependency review, Agent PR review, and AI 生成代码评审."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-159",
+      "slug": "ai-safety-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-159 ai-safety-evaluation-workflow\n- 顺序：授权→风险→隔离测试→防护复核→门禁\n- 门禁与负例：无授权停止\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "security-testing",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/security-testing/SKILL.md",
+              "sha256": "eaf5af03e80e0e600df6002c1b3ec035fa8e627ccad4e75197df576865eb0e45",
+              "description": "description: Use this skill when you need to design security testing around OWASP risks, vulnerability scanning, and penetration scenarios; triggers include 安全测试 and security testing."
+            },
+            {
+              "path": "skills/en/testing-types/security-testing/SKILL.md",
+              "sha256": "74b6841a7716ba02fd47ad0798e212c4af5290563f74cd207de64cc92b694c5e",
+              "description": "description: Use this skill when you need to design security testing around OWASP risks, vulnerability scanning, and penetration scenarios; triggers include security testing and vulnerability testing."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "llm-testing",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/llm-testing/SKILL.md",
+              "sha256": "641701c1fcced3a2e2a7a1c26c897653563a492784b1cc65993ab34bfca81198",
+              "description": "description: Use this skill when you need to test LLM behavior, failure modes, and evidence-based quality boundaries; triggers include LLM 测试 and llm testing."
+            },
+            {
+              "path": "skills/en/testing-types/llm-testing/SKILL.md",
+              "sha256": "d431ddec258a962240e736c3b5ddd5969aacc2a575e9bfcf08bb454f98da3b6c",
+              "description": "description: Use this skill when you need to test LLM behavior, failure modes, and evidence-based quality boundaries; triggers include llm testing."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-160",
+      "slug": "continuous-ai-evaluation-workflow",
+      "original_source": "workflow-v3.7/WORKFLOW_IMPLEMENTATION.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "reason": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+      "review_group": "workflow",
+      "source_matches": [
+        {
+          "source": "WORKFLOW_DESIGNS.md",
+          "sha256": "76cde5fda50705a21c7d4a82981d6373524dcfec1143d35755507bb2cc3d578a",
+          "clause": "## QA-160 continuous-ai-evaluation-workflow\n- 顺序：生产失败→脱敏→Eval→回归→发布\n- 门禁与负例：敏感数据不得进入数据集\n- 验收：注入上述负例并验证停止状态及证据传递；未执行。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "ai-quality-drift-detection",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-quality-drift-detection/SKILL.md",
+              "sha256": "ff7d1ad789ade66484c03921c7dd06dae1b31fe3abed73d84fc919e6d3217631",
+              "description": "description: Use this skill when post-release AI quality drift must be detected by comparing a frozen baseline with a current stratified sample under pinned data/model versions and pre-registered thresholds, separating real quality drift from input mix and sample-structure change; triggers include AI 质量漂移检测, 漂移告警复核, ai quality drift detection, and post-release quality drift review."
+            },
+            {
+              "path": "skills/en/testing-types/ai-quality-drift-detection/SKILL.md",
+              "sha256": "8c18377e41aa17931a712431f001910a62a1893a8226098e0f36ba12bffce950",
+              "description": "description: Use this skill when post-release AI quality drift must be detected by comparing a frozen baseline with a current stratified sample under pinned data/model versions and pre-registered thresholds, separating real quality drift from input mix and sample-structure change; triggers include ai quality drift detection, post-release quality drift review, AI 质量漂移检测, and 漂移告警复核."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "evaluation-baseline-management",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/evaluation-baseline-management/SKILL.md",
+              "sha256": "22d3b92645ead9e556110af9b8a62bfb6eb5f23701f100ed8e780780aa1ad8d4",
+              "description": "description: Use this skill when evaluation baselines must be managed from approved runs with data/model/configuration versions frozen into a baseline manifest, metrics, sample results, and approval record while history is preserved; triggers include 评估基线管理, 基线冻结与审批, evaluation baseline management, and baseline approval."
+            },
+            {
+              "path": "skills/en/testing-types/evaluation-baseline-management/SKILL.md",
+              "sha256": "d1b2561cf8d4edcfd7ed6b11b549a0d8fe6692653c95a973dfcb4f2be8db776d",
+              "description": "description: Use this skill when evaluation baselines must be managed from approved runs with data/model/configuration versions frozen into a baseline manifest, metrics, sample results, and approval record while history is preserved; triggers include evaluation baseline management, baseline approval, 评估基线管理, and 基线冻结与审批."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "End-to-end stage artifacts, per-stage oracle, approved owner and handoff validation are missing; adjacent specialist Skills are not an equivalent workflow.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-187",
+      "slug": "accessibility-regression-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+      "reason": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-187 · accessibility-regression-analysis\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：无障碍基线与页面状态。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：新增键盘陷阱须检出。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`accessibility-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "accessibility-testing",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/accessibility-testing/SKILL.md",
+              "sha256": "ff049ce90a715f5dcf532e640455c6b27640306fd6787272590809657e943b16",
+              "description": "description: Use this skill when you need to design accessibility testing against WCAG, keyboard navigation, and assistive technology scenarios; triggers include 可访问性测试 and accessibility testing."
+            },
+            {
+              "path": "skills/en/testing-types/accessibility-testing/SKILL.md",
+              "sha256": "789de8fa42f2348c088a62d29d5ebfc9644d5349ba449f4ce97b6ef9eab43ed0",
+              "description": "description: Use this skill when you need to design accessibility testing against WCAG, keyboard navigation, and assistive technology scenarios; triggers include accessibility testing and a11y testing."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "regression-scope-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/regression-scope-analysis/SKILL.md",
+              "sha256": "a63730d6680edfb44720408727226f1dcbe25c9c3cdfda97a8b860197aeca0f8",
+              "description": "description: Use this skill when you need to define risk-based regression scope after a change or release; triggers include 回归范围分析 and regression scope analysis."
+            },
+            {
+              "path": "skills/en/testing-types/regression-scope-analysis/SKILL.md",
+              "sha256": "de88efe75e8fd38b820a22699e9999298ec2b3af7d2fd1dca7dfea4072d7c707",
+              "description": "description: Use this skill when you need to define risk-based regression scope after a change or release; triggers include regression scope analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-188",
+      "slug": "assistive-technology-testing",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+      "reason": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-188 · assistive-technology-testing\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：辅助技术及交互任务。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：屏幕阅读器无法完成关键任务须检出。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`accessibility-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "accessibility-testing",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/accessibility-testing/SKILL.md",
+              "sha256": "ff049ce90a715f5dcf532e640455c6b27640306fd6787272590809657e943b16",
+              "description": "description: Use this skill when you need to design accessibility testing against WCAG, keyboard navigation, and assistive technology scenarios; triggers include 可访问性测试 and accessibility testing."
+            },
+            {
+              "path": "skills/en/testing-types/accessibility-testing/SKILL.md",
+              "sha256": "789de8fa42f2348c088a62d29d5ebfc9644d5349ba449f4ce97b6ef9eab43ed0",
+              "description": "description: Use this skill when you need to design accessibility testing against WCAG, keyboard navigation, and assistive technology scenarios; triggers include accessibility testing and a11y testing."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-189",
+      "slug": "browser-compatibility-risk-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+      "reason": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-189 · browser-compatibility-risk-analysis\n\n- 原优先级：P2；领域：Accessibility；审批：Pending。\n\n- 输入：浏览器矩阵及业务风险。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：高风险浏览器缺测须显式报告。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`cross-browser-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "cross-browser-testing",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/cross-browser-testing/SKILL.md",
+              "sha256": "ce727c5d49e62ce995a61c535944740c342db861d41143b27e69f6706382a84e",
+              "description": "description: Use this skill when you need to select evidence-backed browser, engine, device, and version coverage; triggers include 跨浏览器测试 and cross-browser testing."
+            },
+            {
+              "path": "skills/en/testing-types/cross-browser-testing/SKILL.md",
+              "sha256": "f3f653da0e560cf0afb983d7785f0260eabe4b9eb7bedf9df7e0c6848929f40a",
+              "description": "description: Use this skill when you need to select evidence-backed browser, engine, device, and version coverage; triggers include 跨浏览器测试 and cross-browser testing."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "quality-risk-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "5470d83215827845f01b2119d58d1b6e99ac38d8c613ea4aff7c39bb298bd896",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include 质量风险分析 and quality risk analysis."
+            },
+            {
+              "path": "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "22f1df8ecb61a01f74cb139c1878ad57945c1ac226b9feb660de2883c739b635",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include quality risk analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Device/browser/assistive-technology baseline, interaction tasks and regression oracle require explicit acceptance evidence.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-190",
+      "slug": "quality-signal-correlation",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "reason": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-190 · quality-signal-correlation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：时间对齐的质量信号。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：相关性不得直接判为因果。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`metrics-anomaly-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "quality-risk-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "5470d83215827845f01b2119d58d1b6e99ac38d8c613ea4aff7c39bb298bd896",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include 质量风险分析 and quality risk analysis."
+            },
+            {
+              "path": "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "22f1df8ecb61a01f74cb139c1878ad57945c1ac226b9feb660de2883c739b635",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include quality risk analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "production-incident-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+              "sha256": "e73d86ac02a7b0cb2fccc9276b427f1b5421abd0a0876783eb2fb6af09dbedf4",
+              "description": "description: Use this skill when you need to analyze production-incident evidence, impact, and follow-up actions; triggers include 生产事故分析 and production incident analysis."
+            },
+            {
+              "path": "skills/en/testing-types/production-incident-analysis/SKILL.md",
+              "sha256": "1d8906f61a0cf9346bc06c7f56735b3cf1e470301c3a11e9a72697fb60e720d8",
+              "description": "description: Use this skill when you need to analyze production-incident evidence, impact, and follow-up actions; triggers include production incident analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-191",
+      "slug": "defect-escape-pattern-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "reason": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-191 · defect-escape-pattern-analysis\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：逃逸缺陷与检测阶段。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：重复根因归类须有证据。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`root-cause-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "production-incident-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+              "sha256": "e73d86ac02a7b0cb2fccc9276b427f1b5421abd0a0876783eb2fb6af09dbedf4",
+              "description": "description: Use this skill when you need to analyze production-incident evidence, impact, and follow-up actions; triggers include 生产事故分析 and production incident analysis."
+            },
+            {
+              "path": "skills/en/testing-types/production-incident-analysis/SKILL.md",
+              "sha256": "1d8906f61a0cf9346bc06c7f56735b3cf1e470301c3a11e9a72697fb60e720d8",
+              "description": "description: Use this skill when you need to analyze production-incident evidence, impact, and follow-up actions; triggers include production incident analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-192",
+      "slug": "quality-risk-trend-analysis",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "reason": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-192 · quality-risk-trend-analysis\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：风险时间序列及口径。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：口径变化不得误判趋势。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`quality-risk-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "quality-risk-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "5470d83215827845f01b2119d58d1b6e99ac38d8c613ea4aff7c39bb298bd896",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include 质量风险分析 and quality risk analysis."
+            },
+            {
+              "path": "skills/en/testing-types/quality-risk-analysis/SKILL.md",
+              "sha256": "22f1df8ecb61a01f74cb139c1878ad57945c1ac226b9feb660de2883c739b635",
+              "description": "description: Use this skill when you need to identify and prioritize quality risks from product, change, and evidence inputs; triggers include quality risk analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "ai-quality-drift-detection",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/ai-quality-drift-detection/SKILL.md",
+              "sha256": "ff7d1ad789ade66484c03921c7dd06dae1b31fe3abed73d84fc919e6d3217631",
+              "description": "description: Use this skill when post-release AI quality drift must be detected by comparing a frozen baseline with a current stratified sample under pinned data/model versions and pre-registered thresholds, separating real quality drift from input mix and sample-structure change; triggers include AI 质量漂移检测, 漂移告警复核, ai quality drift detection, and post-release quality drift review."
+            },
+            {
+              "path": "skills/en/testing-types/ai-quality-drift-detection/SKILL.md",
+              "sha256": "8c18377e41aa17931a712431f001910a62a1893a8226098e0f36ba12bffce950",
+              "description": "description: Use this skill when post-release AI quality drift must be detected by comparing a frozen baseline with a current stratified sample under pinned data/model versions and pre-registered thresholds, separating real quality drift from input mix and sample-structure change; triggers include ai quality drift detection, post-release quality drift review, AI 质量漂移检测, and 漂移告警复核."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-193",
+      "slug": "slo-quality-validation",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "reason": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-193 · slo-quality-validation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：SLI定义与错误预算。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：预算耗尽不得被平均延迟掩盖。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`reliability-testing`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "observability-design-review",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/observability-design-review/SKILL.md",
+              "sha256": "34dc75a15371da36305d25464e9f60b61cef3bf3ffa702dfe93cdb912cafad76",
+              "description": "description: Use this skill when logging, metrics, tracing, alerting, or SLO design needs an evidence-bounded review before implementation; triggers include 可观测性设计评审, observability design review, and telemetry readiness review."
+            },
+            {
+              "path": "skills/en/testing-types/observability-design-review/SKILL.md",
+              "sha256": "0e0e68ebdb8c85b821fe7dc086589b2dcfdbb82fcbf564f011bd6c8d19e8c0ef",
+              "description": "description: Use this skill when logging, metrics, tracing, alerting, or SLO design needs an evidence-bounded review before implementation; triggers include observability design review, telemetry readiness review, and alert actionability audit."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "performance-testing",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/performance-testing/SKILL.md",
+              "sha256": "138522fc97d3a0e21708a50fd5378106f8460c520487461048b9bb716fa8069e",
+              "description": "description: Use this skill when you need to design performance testing for load, stress, spike, endurance, or capacity objectives; triggers include 性能测试 and performance testing."
+            },
+            {
+              "path": "skills/en/testing-types/performance-testing/SKILL.md",
+              "sha256": "476010e70639717df91469c1e832696f3a021b63ee3c64049b9ce747663afecc",
+              "description": "description: Use this skill when you need to design performance testing for load, stress, spike, endurance, or capacity objectives; triggers include performance testing and load testing."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-194",
+      "slug": "release-observability-validation",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "reason": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-194 · release-observability-validation\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：发布版本与监控信号。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：缺少关键告警验证不得放行。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`observability-design-review`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "observability-design-review",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/observability-design-review/SKILL.md",
+              "sha256": "34dc75a15371da36305d25464e9f60b61cef3bf3ffa702dfe93cdb912cafad76",
+              "description": "description: Use this skill when logging, metrics, tracing, alerting, or SLO design needs an evidence-bounded review before implementation; triggers include 可观测性设计评审, observability design review, and telemetry readiness review."
+            },
+            {
+              "path": "skills/en/testing-types/observability-design-review/SKILL.md",
+              "sha256": "0e0e68ebdb8c85b821fe7dc086589b2dcfdbb82fcbf564f011bd6c8d19e8c0ef",
+              "description": "description: Use this skill when logging, metrics, tracing, alerting, or SLO design needs an evidence-bounded review before implementation; triggers include observability design review, telemetry readiness review, and alert actionability audit."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "release-testing-workflow",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-workflows/release-testing-workflow/SKILL.md",
+              "sha256": "71eec851e9df933aa32ae4be89dfe557a7bf4c626f6a39765fef32bd79a794f0",
+              "description": "description: Use this skill when you need release-phase QA workflow from T-14 planning to go/no-go and post-release monitoring; triggers include 发布测试工作流程 and release testing workflow."
+            },
+            {
+              "path": "skills/en/testing-workflows/release-testing-workflow/SKILL.md",
+              "sha256": "c216f3c3f2f70b2321f73400f4268ac7ad61bb1a7b25eb7b4754a0b002cba651",
+              "description": "description: Use this skill when you need release-phase QA workflow from T-14 planning to go/no-go and post-release monitoring; triggers include release testing workflow and go/no-go QA."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    },
+    {
+      "id": "QA-195",
+      "slug": "incident-regression-prevention",
+      "original_source": "TRADITIONAL_EXPANSION_161_195.md",
+      "owner_role": "Governance maintainer",
+      "implementation": "NOT_STARTED_NO_APPROVAL",
+      "decision": "DEFER",
+      "next_action": "Original acceptance remains NOT_VERIFIED; Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "reason": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+      "review_group": "capability",
+      "source_matches": [
+        {
+          "source": "TRADITIONAL_EXPANSION_161_195.md",
+          "sha256": "095cd9a03bfd3248e997936f41bcb1ad209f4cb6b8f5bbff1f78ca9e6aa178c7",
+          "clause": "## QA-195 · incident-regression-prevention\n\n- 原优先级：P2；领域：Quality Intelligence；审批：Pending。\n\n- 输入：事故根因与回归义务。缺失则 BLOCKED，不推测业务规则。\n\n- 方法与验收：仅复现症状而未验证根因不得关闭。同时构造满足同一约束的对照样本，预期不误报。\n\n- 输出：针对上述约束的发现、证据引用、未验证范围与判定。\n\n- 匹配目标：`production-incident-analysis`；先比较输入、输出、判定逻辑及工作流角色，再决定增强或新增。"
+        }
+      ],
+      "review_status": "LIMITED_SCOPE_DECISION_RECORDED",
+      "acceptance": "NOT_VERIFIED",
+      "limitation": "Local source is a proposed incremental design, not proof of original historical acceptance.",
+      "comparison": [
+        {
+          "candidate_owner": "production-incident-analysis",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/production-incident-analysis/SKILL.md",
+              "sha256": "e73d86ac02a7b0cb2fccc9276b427f1b5421abd0a0876783eb2fb6af09dbedf4",
+              "description": "description: Use this skill when you need to analyze production-incident evidence, impact, and follow-up actions; triggers include 生产事故分析 and production incident analysis."
+            },
+            {
+              "path": "skills/en/testing-types/production-incident-analysis/SKILL.md",
+              "sha256": "1d8906f61a0cf9346bc06c7f56735b3cf1e470301c3a11e9a72697fb60e720d8",
+              "description": "description: Use this skill when you need to analyze production-incident evidence, impact, and follow-up actions; triggers include production incident analysis."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        },
+        {
+          "candidate_owner": "regression-test-selection",
+          "evidence": [
+            {
+              "path": "skills/zh/testing-types/regression-test-selection/SKILL.md",
+              "sha256": "90161902264d51cfb51a2219245f9bf0a9e8084411f0a5f1c96f5a03413e0b86",
+              "description": "description: Use this skill when you need to select an executable regression test set from known test assets; triggers include 回归测试选择 and regression test selection."
+            },
+            {
+              "path": "skills/en/testing-types/regression-test-selection/SKILL.md",
+              "sha256": "580a18fb302edba77995ac9884251110062d078470a8dc65bf0a576fef966716",
+              "description": "description: Use this skill when you need to select an executable regression test set from known test assets; triggers include regression test selection."
+            }
+          ],
+          "coverage": "RELATED_CONTRACT_ONLY_NOT_ACCEPTED_EQUIVALENCE"
+        }
+      ],
+      "review_decision": {
+        "disposition": "DEFER",
+        "owner": null,
+        "rationale": "Statistical unit, baseline window, independent oracle and owner acceptance require a dedicated contract.",
+        "implementation_acceptance": "NOT_VERIFIED",
+        "decision_state": "REVIEWED_WITH_LIMITATION",
+        "scope": "Recovered incremental design only; original acceptance unverified"
+      },
+      "historical_status": "PENDING_SCOPE_DECISION",
+      "status": "REVIEWED_WITH_LIMITATION"
+    }
+  ],
+  "limitation": "These are repository planning decisions for recovered incremental designs, not original acceptance or model effectiveness. ENHANCE remains unimplemented; DEFER is not a delivered capability."
+}

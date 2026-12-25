@@ -3,7 +3,7 @@ name: test-environment-readiness-review
 description: Use this skill when a test environment must be reviewed for configuration, version, data, access, monitoring, and reset readiness before a test run; triggers include 测试环境就绪评审, 环境就绪检查, test environment readiness review, and environment readiness.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

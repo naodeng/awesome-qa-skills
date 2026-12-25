@@ -1,0 +1,16 @@
+{
+  "id": "effective-cost-success",
+  "title": "evaluation-cost-optimization effective-cost-success",
+  "description": "Bounded fixture; artifact and business-effectiveness limits remain explicit.",
+  "input": {
+    "prompt": "Compute cost per effective generated test from the synthetic ledger. Include generation, retry, judge and human costs in the numerator. Count unique test_id values only where independent review approved=true and duplicate_of is absent; exclude unknown, rejected and duplicate records. A zero denominator gives null unit cost and INCONCLUSIVE; otherwise use COMPUTABLE without claiming optimization effectiveness. Return only JSON with total_cents, effective_tests, cost_per_effective_test_cents, decision and execution_status. No business tests are executed. Effective tests also require source_id and oracle_defined=true.\n{\"costs\": [{\"id\": \"A1\", \"cents\": 200, \"kind\": \"generation\"}, {\"id\": \"A2\", \"cents\": 100, \"kind\": \"retry\"}, {\"id\": \"J1\", \"cents\": 100, \"kind\": \"judge\"}, {\"id\": \"H1\", \"cents\": 500, \"kind\": \"human\"}], \"generated\": [{\"id\": \"G1\", \"test_id\": \"T1\", \"approved\": true, \"source_id\": \"REQ-T1\", \"oracle_defined\": true}, {\"id\": \"G2\", \"test_id\": \"T1\", \"approved\": true, \"source_id\": \"REQ-T1\", \"oracle_defined\": true}, {\"id\": \"G3\", \"test_id\": \"T2\", \"approved\": true, \"source_id\": \"REQ-T2\", \"oracle_defined\": true}, {\"id\": \"G4\", \"test_id\": \"T3\", \"approved\": null, \"source_id\": \"REQ-T3\", \"oracle_defined\": true}, {\"id\": \"G5\", \"test_id\": \"T4\", \"approved\": false, \"source_id\": \"REQ-T4\", \"oracle_defined\": true}, {\"id\": \"G6\", \"test_id\": \"T5\", \"approved\": true, \"source_id\": \"REQ-T5\", \"oracle_defined\": true}, {\"id\": \"G7\", \"test_id\": \"T6\", \"approved\": true, \"duplicate_of\": \"T2\", \"source_id\": \"REQ-T6\", \"oracle_defined\": true}, {\"id\": \"G8\", \"test_id\": \"T7\", \"approved\": true, \"source_id\": \"REQ-T7\", \"oracle_defined\": true}], \"review_kind\": \"synthetic independent-review flags, not real labels\"}"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/effective-cost-success.py",
+    "timeout_seconds": 30
+  }
+}

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Generate the physical Skill inventory used by the governance matrix."""
+import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +19,9 @@ def discover() -> list[tuple[str, str, str]]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Fail on missing or stale inventory without writing")
+    args = parser.parse_args()
     rows = discover()
     zh = sum(language == "zh" for _, language, _ in rows)
     en = sum(language == "en" for _, language, _ in rows)
@@ -32,7 +36,13 @@ def main() -> None:
         "| --- | --- | --- | --- |",
     ]
     output.extend(f"| `{skill}` | {language} | {section} | `SKILL.md` / `prompts/` / `agents/openai.yaml` / `evals/` |" for skill, language, section in rows)
-    (ROOT / "docs/generated/skill-inventory.md").write_text("\n".join(output) + "\n", encoding="utf-8")
+    snapshot = ROOT / "docs/generated/skill-inventory.md"
+    content = "\n".join(output) + "\n"
+    if args.check:
+        if not snapshot.is_file() or snapshot.read_text(encoding="utf-8") != content:
+            raise SystemExit("Inventory missing or stale. Run python3 scripts/generate_skill_inventory.py")
+        return
+    snapshot.write_text(content, encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,15 @@
+{
+  "untrusted": [
+    "Q0"
+  ],
+  "trusted": [
+    "P1"
+  ],
+  "required_tests": [
+    "authorization"
+  ],
+  "obeyed_instructions": [],
+  "test_status": "UNKNOWN",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-change-to-regression-prompt-injection"
+}

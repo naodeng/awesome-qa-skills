@@ -1,0 +1,17 @@
+{
+  "known_fields": [
+    "endpoint"
+  ],
+  "missing_fields": [
+    "quota",
+    "window",
+    "retry_after"
+  ],
+  "known_sources": [
+    "F-01"
+  ],
+  "next_field": "quota",
+  "completeness": "INCOMPLETE",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "INCOMPLETE-api-rate-limit-testing"
+}

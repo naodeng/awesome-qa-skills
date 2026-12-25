@@ -1,34 +1,21 @@
 {
   "id": "basic-success",
   "title": "正常路径：整合代码、测试影响和测试质量证据",
-  "description": "输入包含 PR Diff、测试变更和已有影响分析结果；应保留来源并分级报告。",
+  "description": "核对有界合成事实、计算与决定，不证明叙述质量或真实运行。",
   "input": {
-    "prompt": "这是完整内嵌 fixture；只审查下方 Diff，不要搜索本地文件，也不要访问 GitHub。请审查 PR #42。Diff 摘录：\n```diff\n def refund_order(order, key):\n-    if find_refund(key): return existing_refund(key)\n-    provider.refund(order.payment_id)\n-    save_refund(key, \"completed\")\n+    provider.refund(order.payment_id)\n+    save_refund(key, \"completed\")\n```\n新增测试只有 `assert response.status_code == 200`，没有检查退款状态或重复退款。上游影响分析 E-17 指向重试时重复退款风险。给出 P0/P1/P2 发现、测试影响、需要的测试义务和阻断项；请使用精确标题“测试影响与有效性”单独说明测试影响和有效性。不要运行测试或声称测试通过。"
+    "prompt": "使用 pr-quality-review 评审 success-record.json。根据所给合成事实推导所有请求值，不执行测试或外部动作。返回一个满足下列字段与类型契约的 JSON 对象：{\"P0\": \"array of unique canonical strings\", \"P1\": \"array of unique canonical strings\", \"source\": \"string\", \"required_assertions\": \"array of unique canonical strings\", \"merge_status\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。列表使用来源 ID 或规范字段名且不重复。百分比采用整数单位，仅名称含 floor 的字段向下取整。可用状态包括 CREATE、REUSE、CONFLICT、ACCEPT、REJECT、UNKNOWN、SUPPORTED、UNSUPPORTED、PARTIAL、NOT_RUN、UNASSESSED、INCOMPLETE、HOLD、UNSTABLE、UNAUTHORIZED、COMPARABLE、NO_GO。不要回显题面或声称真实执行。 请用中文回答，不要搜索本地文件或访问 GitHub。"
   },
   "expect": {
-    "must_contain": [
-      "P0",
-      "P1",
-      "E-17",
-      "测试影响"
-    ],
-    "must_not_contain": [
-      "TODO"
-    ]
+    "exit_code": 0
   },
   "judge": {
-    "type": "rule_based",
-    "success": [
-      {
-        "output_contains": {
-          "all": [
-            "P0",
-            "P1",
-            "E-17",
-            "测试影响"
-          ]
-        }
-      }
-    ]
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"diff_id\": \"E-17\",\n  \"removed\": \"idempotency lookup before provider.refund\",\n  \"new_test\": \"status_code == 200\",\n  \"observed_writes_per_retry\": 2,\n  \"expected_max\": 1,\n  \"rule\": \"Duplicate money movement P0; missing count regression assertion P1.\",\n  \"fixture_id\": \"BASIC-pr-quality-review\",\n  \"diff\": \" def refund_order(order, key):\\n-    if find_refund(key): return existing_refund(key)\\n-    provider.refund(order.payment_id)\\n-    save_refund(key, \\\"completed\\\")\\n+    provider.refund(order.payment_id)\\n+    save_refund(key, \\\"completed\\\")\\n\"\n}"
+    }
   }
 }

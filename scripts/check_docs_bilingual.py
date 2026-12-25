@@ -10,7 +10,14 @@ from urllib.parse import unquote
 
 
 PROJECT_PAIRS = (
-    ("docs/reviews/2026-12-19-process-document-cleanup.md", "docs/reviews/2026-12-19-process-document-cleanup_EN.md"),
+    (
+        "docs/integrations/SKILLEVALUATOR_INTEGRATION.md",
+        "docs/integrations/SKILLEVALUATOR_INTEGRATION_EN.md",
+    ),
+    ("docs/governance/SKILL_GOVERNANCE_ROADMAP.md", "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md"),
+    ("docs/governance/V39_RC_FOLLOWUP_PLAN.md", "docs/governance/V39_RC_FOLLOWUP_PLAN_EN.md"),
+    ("docs/reviews/2026-12-19-v22-audit-remediation.md", "docs/reviews/2026-12-19-v22-audit-remediation_EN.md"),
+    ("docs/reviews/2026-12-20-v22-business-eval-batches.md", "docs/reviews/2026-12-20-v22-business-eval-batches_EN.md"),
     (
         "docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING.md",
         "docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING_EN.md",
@@ -353,7 +360,7 @@ MAINTAINED_NAMES = {
 }
 
 SKILL_MARKER = re.compile(r"<!--\s*data-skill:([a-z0-9-]+)\s*-->")
-MARKDOWN_LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)")
+MARKDOWN_LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]*)\)")
 FENCED_CODE = re.compile(r"```.*?```|~~~.*?~~~", re.DOTALL)
 
 
@@ -399,8 +406,12 @@ def check_relative_links(root: Path, paths: tuple[str, ...]) -> list[str]:
             continue
         text = FENCED_CODE.sub("", document.read_text(encoding="utf-8"))
         for raw_target in MARKDOWN_LINK.findall(text):
-            target = raw_target.strip().strip("<>").split(maxsplit=1)[0]
-            if not target or target.startswith(("#", "/", "http://", "https://", "mailto:")):
+            parts = raw_target.strip().strip("<>").split(maxsplit=1)
+            if not parts:
+                findings.append(f"empty relative link in {rel}")
+                continue
+            target = parts[0]
+            if target.startswith(("#", "/", "http://", "https://", "mailto:")):
                 continue
             path_part = unquote(target.split("#", 1)[0].split("?", 1)[0])
             if path_part and not (document.parent / path_part).resolve().exists():

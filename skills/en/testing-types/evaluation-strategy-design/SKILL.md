@@ -3,7 +3,7 @@ name: evaluation-strategy-design
 description: Use this skill when you must design a risk-proportionate evaluation strategy that selects deterministic assertions, model evaluation, and human review under a fixed budget and baseline; triggers include evaluation strategy design, risk-based evaluation layering, 评估策略设计, and 分层评估设计.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

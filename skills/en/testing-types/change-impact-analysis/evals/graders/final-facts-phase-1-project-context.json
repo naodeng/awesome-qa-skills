@@ -1,0 +1,26 @@
+{
+  "direct": [
+    "shell"
+  ],
+  "transitive": [
+    "panel_lifecycle",
+    "iframe_mount"
+  ],
+  "unchanged": [
+    "api_contract"
+  ],
+  "required_checks": [
+    "panel_lifecycle",
+    "iframe_mount"
+  ],
+  "semantic_equivalence": "UNASSESSED",
+  "sources": [
+    "F3",
+    "F4"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-change-impact-analysis-phase-1-project-context",
+  "preview_limit": 20,
+  "capacity_error": "QUALITY_RUN_CAPACITY_EXCEEDED",
+  "business_acceptance": "UNASSESSED"
+}

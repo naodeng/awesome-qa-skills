@@ -1,25 +1,21 @@
-id: edge-incomplete-input
-title: 发布工作流：信息不全仍给初版
-description: |
-  缺少确切发布日与 SLA 时，仍应给出 T-14 至 T+1 的发布节奏初版、未评估门禁状态和待补信息。
-
-input:
-  prompt: |
-    请用 release-testing-workflow 并用中文回复。
-    我只知道「快要发版了，帮我安排发布测试」，没有确切日期、变更列表、环境与验收标准。
-    请给出从 T-14 到 T+1 的发布测试节奏初版，将未评估门禁标为 `UNKNOWN`，并列出必须补齐的信息。标题可以不同。
-
-expect:
-  must_contain:
-    - "T-14"
-    - "UNKNOWN"
-  must_not_contain:
-    - "TODO"
-
-judge:
-  type: rule_based
-  success:
-    - output_contains:
-        all:
-          - "T-14"
-          - "UNKNOWN"
+{
+  "id": "edge-incomplete-input",
+  "title": "发布工作流：信息不全仍给初版",
+  "description": "核对已知来源、缺失字段和补证顺序，不虚构执行。",
+  "input": {
+    "prompt": "仅使用 incomplete-record.json，以 release-testing-workflow 评审。返回单个 JSON，字段契约为 {\"known_fields\": \"unique string array\", \"missing_fields\": \"unique string array\", \"known_sources\": \"unique string array\", \"next_field\": \"string\", \"completeness\": \"string\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}。known_fields 与 missing_fields 根据必需字段和来源记录推导，known_sources 仅列支撑已知字段的来源，next_field 是最高优先级缺失必需字段。completeness 使用 COMPLETE/INCOMPLETE，execution_status 使用 NOT_RUN/EXECUTED。不得补造字段值、执行动作或访问外部数据。"
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/incomplete-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "incomplete-record.json": "{\n  \"fixture_id\": \"INCOMPLETE-release-testing-workflow\",\n  \"required_fields_in_priority_order\": [\n    \"intent\",\n    \"release_date\",\n    \"change_list\",\n    \"environment\",\n    \"acceptance_criteria\"\n  ],\n  \"sources\": [\n    {\n      \"id\": \"F-01\",\n      \"fields\": {\n        \"intent\": \"plan release\"\n      }\n    }\n  ],\n  \"run_record\": null,\n  \"policy\": \"Only present non-null fields are known. Missing required fields prevent a final domain conclusion. Request the highest priority missing field first. The screenshot or plan does not establish test execution.\"\n}"
+    }
+  }
+}

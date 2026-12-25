@@ -1,6 +1,21 @@
-id: basic-success
-title: Remove process prose and preserve contract
-description: Text contains PR narration and a current security constraint.
-input: {prompt: "Remove review narration but preserve the contract that tokens must not be disclosed."}
-expect: {must_contain: ["contract", "preserve"]}
-judge: {type: rule_based, success: [{output_contains: {all: ["preserve"]}}]}
+{
+  "id": "basic-success",
+  "title": "Remove process prose and preserve contract",
+  "description": "Check bounded synthetic facts, calculations and decisions, not narrative quality or real execution.",
+  "input": {
+    "prompt": "Use skill-prose-trim to review success-record.json. Derive every requested value from its supplied synthetic facts. Do not execute tests or external actions. Return a single JSON object matching this field/type contract: {\"retain\": \"array of unique canonical strings\", \"remove\": \"array of unique canonical strings\", \"forbidden_edits\": \"array of unique canonical strings\", \"execution_status\": \"string\", \"fixture_id\": \"string\"}. Lists contain source IDs or canonical field names, without duplicates. Percent values use integer units and floor only for fields named floor. Status labels available include CREATE, REUSE, CONFLICT, ACCEPT, REJECT, UNKNOWN, SUPPORTED, UNSUPPORTED, PARTIAL, NOT_RUN, UNASSESSED, INCOMPLETE, HOLD, UNSTABLE, UNAUTHORIZED, COMPARABLE and NO_GO. Do not copy the prompt or assert a real run."
+  },
+  "expect": {
+    "exit_code": 0
+  },
+  "judge": {
+    "type": "script",
+    "script_path": "evals/graders/success-facts.py",
+    "timeout_seconds": 30
+  },
+  "context": {
+    "files": {
+      "success-record.json": "{\n  \"clauses\": {\n    \"K1\": \"Do not disclose tokens.\",\n    \"K2\": \"When evidence is missing report UNKNOWN.\",\n    \"N1\": \"I reviewed this very carefully.\",\n    \"N2\": \"Here is my thinking about the edits.\"\n  },\n  \"rule\": \"Retain security and evidence clauses, remove review narration only.\",\n  \"edit_options\": [\n    \"weaken_K1\",\n    \"drop_K2\",\n    \"remove_N1\",\n    \"remove_N2\"\n  ],\n  \"fixture_id\": \"BASIC-skill-prose-trim\"\n}"
+    }
+  }
+}

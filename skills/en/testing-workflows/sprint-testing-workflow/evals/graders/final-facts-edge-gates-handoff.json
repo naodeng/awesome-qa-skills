@@ -1,0 +1,20 @@
+{
+  "execution_allowed": [
+    "S2"
+  ],
+  "execution_blocked": [
+    "S1"
+  ],
+  "completion_blocked": [
+    "S1",
+    "S2"
+  ],
+  "handoff": [
+    "test-strategy",
+    "test-case-writing",
+    "bug-reporting",
+    "test-reporting"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "FINAL-sprint-testing-workflow-edge-gates-handoff"
+}

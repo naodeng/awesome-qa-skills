@@ -17,7 +17,7 @@
 
 ## 当前覆盖
 
-- 每种语言 306 个 Skill 包，中英文合计 612 个物理目录。
+- 按 canonical name 比对两种语言的包与[目录](../catalog/skills-index.md)，每对只计一次。
 - `testing-workflows` 当前 15 个工作流包必须在双语安装/Eval 清单中逐项出现。
 - 生成治理视图由 Registry、虚拟 Domain manifest 和生成器共同决定；任何源变更都必须重新生成并执行 `--check`。
 

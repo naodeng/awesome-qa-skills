@@ -1,0 +1,16 @@
+{
+  "valid": [
+    "S1"
+  ],
+  "missing_field": [
+    "S2"
+  ],
+  "invalid_enum": [
+    "S3"
+  ],
+  "unverified_version": [
+    "S4"
+  ],
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-api-schema-validation"
+}

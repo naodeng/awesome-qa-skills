@@ -3,7 +3,7 @@ name: requirements-analysis
 description: Use this skill when you need to analyze requirements, identify test points, boundaries, dependencies, and risks before test design; triggers include requirements analysis and test point analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -38,6 +38,8 @@ Extract testable rules, test points and open questions. Use functional-testing f
 - Keep output executable: concrete scenarios, clear priority, clear next steps.
 
 ## Progressive Disclosure
+
+- For examples and checks on from rules to acceptance, read the [scenario guide](references/scenario-guide.md).
 
 - For sample inputs and decisions read `examples/scenarios.md`. See `quick-start.md` for invocation.
 

@@ -1,0 +1,14 @@
+{
+  "supported_pass": [
+    "Chromium"
+  ],
+  "supported_fail": [
+    "Firefox"
+  ],
+  "missing_real_device": [
+    "WebKit"
+  ],
+  "release_status": "UNASSESSED",
+  "execution_status": "NOT_RUN",
+  "fixture_id": "BASIC-cross-browser-testing"
+}
