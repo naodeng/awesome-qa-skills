@@ -2,9 +2,20 @@
 
 # Quality Score 与最低 Eval 契约
 
-本契约规定 Quality Score 与 Eval 的最低工件要求。Quality Score 衡量 Skill 包的设计质量，不代表运行效果、业务验收或发布批准。v3.9-RC 允许基于可复核的 Skill、Prompt、Eval 和文档证据做静态评分；缺少当前包运行证据时，`eval_execution` 仍保持 `NOT_RUN`，`quality_score` 最多为 `PARTIALLY_SCORED`，不得据此声称运行有效。
+历史背景：本契约曾规定九维 Quality Score 与 Eval 的最低工件要求；新静态评分以以下当前策略为准。Quality Score 衡量 Skill 包的设计质量，不代表运行效果、业务验收或发布批准。v3.9-RC 允许基于可复核的 Skill、Prompt、Eval 和文档证据做静态评分；缺少当前包运行证据时，`eval_execution` 仍保持 `NOT_RUN`，`quality_score` 最多为 `PARTIALLY_SCORED`，不得据此声称运行有效。
 
-## 九维评分
+## 当前静态评分策略（2026-12-25）
+
+新任务统一使用 NVIDIA SkillEvaluator **1.5.0** 的原生 `quality-check` 与默认规则，停止重复维护九维手工赋分、项目自定义权重或第二套静态总分。运行方法、CI、四维权重和产物见[接入与迁移指南](../integrations/SKILLEVALUATOR_INTEGRATION.md)。
+
+- 按完整 EN/ZH 包路径分别保存原始分数、等级、findings、工具版本、阈值和包内容哈希；不把上游等级转换为 Stable/Beta，也不与旧九维分数做增减比较。
+- 本次原生报告为新静态评分的事实源。Registry 旧 `quality_score`、历史报告及其 SCORED/PARTIALLY_SCORED 状态保持历史含义，不覆盖为新四维数据，也不作为新任务静态评分门禁。
+- 分数 PASS 只表示静态规则达到该次阈值；没有模型运行证据时，`eval_execution` 仍为 NOT_RUN。行为断言、产物内容、语义 Judge、人工校准、业务验收和发布批准独立维护。
+- 初期 CI 使用 advisory 收集基线；低分保持 FAIL，运行或证据不完整保持 BLOCKED。严格评分门禁需先完成全库基线与误报复核。
+
+以下九维规则和 Phase 0 说明用于解释历史记录，不再要求新任务继续赋分；其中人工校准、最低 Eval 和证据保留要求仍然有效。
+
+## 历史九维评分（停止新增赋分）
 
 | 维度 | 分值 |
 | --- | ---: |

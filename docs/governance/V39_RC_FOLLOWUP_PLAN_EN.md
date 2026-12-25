@@ -12,7 +12,7 @@
 - The lower EN/ZH static totals for 307 canonical Skills range from 80 to 95. All remain `PARTIALLY_SCORED`. Formal bands require current-package evidence. The signed human self-report records 57/61 agreement, κ 0.8691 and 20/20 boundary agreement. The timing of independent blind judgment was not additionally verified.
 - Historical W1 covers 262 language targets and 806 cases, with 804 PASS and 2 FAIL. The two failures are EN/ZH `basic-success` for `agent-excessive-agency-testing`: the old version omitted verdict/control tokens. Both v1.0.5 suites passed 4/4. Retain the old failures and fix evidence. Current packages declare 812 cases. Full current suites cover 2/262 targets and 8/812 cases. The remaining 260 targets do not require a blanket rerun. Record focused results separately.
 - Historical W3 has 692 PASS-only case IDs, 113 FAIL-only and one input conflict. One verified terminal result per case counts as coverage. Do not rerun W3 or infer stability or flake rates.
-- Use synthetic or authorized inputs only. Retain failures, timeouts, missing reports and hash mismatches. Record execution separately from nine-dimensional scores.
+- Use synthetic or authorized inputs only. Retain failures, timeouts, missing reports and hash mismatches. Record execution separately from upstream static scores; retain nine-dimensional scores as history only.
 
 ## Scheduling order
 
@@ -41,11 +41,11 @@ Schedule by risk. First verify the fixes for the two W1 failures and select auth
 - **Steps** Review the four disagreements for opposite-word substrings and negation. Check the 61 observations, 57/61 agreement, κ and 20/20 boundary agreement. Record original labels, reasons, adjudication and any grader fix. Treat human independence as self-reported.
 - **Acceptance** Publish per-case disagreements and evidence, and recompute metrics. Preserve blind labels and keep AI review separate from human sign-off. If the grader changes, open E05.
 
-### R03 Review nine-dimensional scores and evidence
+### R03 Review upstream static baselines and evidence
 
-- **Inputs** [Scoring contract](QUALITY_SCORE_EVAL_CONTRACT_EN.md), [full report](../reviews/2026-12-14-v39-quality-score-final_EN.md), E03/E04/E06 results and changed packages.
-- **Steps** Prioritize changed, low-scoring, conflicting and high-risk items when checking EN/ZH anchors, evidence paths, gaps and confidence. Check record consistency for the rest. Use the lower language total under the contract. Mark missing evidence UNASSESSED and retain semantic FAIL. Check before/after scores for Enhance/Merge and identify missing baselines.
-- **Acceptance** Synchronize reports, Registry, readiness and generated views. Explain each SCORED or PARTIALLY_SCORED state. Leave bands unset where the contract is unmet. Report scoring and human calibration separately.
+- **Inputs** [Scoring contract](QUALITY_SCORE_EVAL_CONTRACT_EN.md), [SkillEvaluator integration guide](../integrations/SKILLEVALUATOR_INTEGRATION_EN.md), native static reports for current packages and E03/E04/E06 behavior evidence.
+- **Steps** Establish separate EN/ZH baselines with SkillEvaluator 1.5.0 default rules. Prioritize low-scoring, changed and conflicting items when reviewing findings, package hashes and CLI/report agreement. Stop manual per-dimension point assignment. Retain legacy nine-dimensional records without converting them to new scores.
+- **Acceptance** Trace native reports, execution summaries, versions, thresholds, package hashes and bilingual gaps. Keep static PASS/FAIL separate from behavior evidence, human calibration and release decisions. Integration alone does not complete R03; review full-catalog baselines and false positives. Do not overwrite legacy Registry quality_score with four-dimensional data.
 
 ### R04 Release review after merge
 
@@ -88,11 +88,11 @@ Schedule by risk. First verify the fixes for the two W1 failures and select auth
 - **Steps** Create independent controls for negation, opposite-word substrings, exact enums and valid positive cases. Run old and new graders, retain original labels and results, and inspect false positives and negatives.
 - **Acceptance** Controls match expectations and remaining disagreements are recorded. Open a separate human review if fresh calibration is needed. Model judgments cannot replace human review.
 
-### E06 Inventory scoring evidence and fill selected gaps
+### E06 Inventory behavior evidence and fill selected gaps
 
 - **Inputs** EN/ZH packages for all 307 canonical Skills, the E01 W1 inventory and current evidence.
 - **Steps** Inventory 614 language packages and their overlap with W1. Reuse matching evidence. Group out-of-scope or insufficiently evidenced packages by behavior contract, risk and change impact, then run only necessary representatives. Record execution scope, gaps and differences that cannot be generalized. Route failures to D01.
-- **Acceptance** Both languages of each canonical Skill have an evidence state or explicit gap. Sampling cannot replace per-item execution evidence. Retain PARTIALLY_SCORED where the contract remains unmet and send results to R03.
+- **Acceptance** Both languages of each canonical Skill have an evidence state or explicit gap. Sampling cannot replace per-item execution evidence. Preserve actual NOT_RUN/BLOCKED behavior states; static scores cannot upgrade them. Retain old PARTIALLY_SCORED records as history and send independent behavior evidence to R03 without assigning new nine-dimensional points.
 
 ## Development tasks
 

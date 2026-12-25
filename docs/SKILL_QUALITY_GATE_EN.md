@@ -2,25 +2,20 @@
 
 # Skill Quality Gate
 
-## Scoring model
+## Static scoring and project gates
 
-Registry-to-Matrix/Register freshness is checked by `python3 scripts/generate_skill_governance_matrix.py --check`. `NOT_SCORED`, `NOT_RUN`, and `UNASSESSED` are evidence states, not runtime failures or quality conclusions.
+New static scores invoke NVIDIA SkillEvaluator 1.5.0 `quality-check` with default rules. The project no longer maintains another static weighting system or requires manual nine-dimensional rescoring. Scores, grades and findings come directly from native reports; legacy scores and bands remain historical and are not converted to new scores.
 
-| Dimension | Score |
-| --- | ---: |
-| Problem Value | 15 |
-| Scope Clarity | 10 |
-| Input Quality | 10 |
-| Analysis Depth | 15 |
-| Output Actionability | 15 |
-| Evidence Quality | 10 |
-| Reusability | 10 |
-| Eval Coverage | 10 |
-| Documentation | 5 |
+```bash
+python3 -m pip install -r requirements-skillevaluator.txt
+python3 scripts/run_skillevaluator.py --all
+```
 
-`>=80` is Stable, `70–79` Beta, `60–69` Experimental, and `<60` Reject / Redesign. Scores require reviewable Prompt, Eval, documentation, or review evidence; they do not replace runtime evidence or human approval.
+The upstream default threshold, 70, applies only to this static quality check. Initial CI is advisory: score FAIL remains visible without blocking; tool/evidence failures remain BLOCKED. Actual outputs, artifact content, semantic judgments and release approval keep their own verification requirements; static PASS cannot replace them.
 
-Every Enhance or Merge is rescored after change. Preserve before/after scores, evidence, and unassessed dimensions. Without rescore evidence, the adjustment cannot be claimed to pass the governance gate.
+Bilingual parity, independent installation, versions, metadata and repository structure remain checked by `bash scripts/check_skills_quality.sh` without creating a second score. `python3 scripts/generate_skill_governance_matrix.py --check` still checks Registry and historical Matrix/Register consistency; legacy quality_score does not gate new static scoring tasks.
+
+See the [SkillEvaluator integration guide](integrations/SKILLEVALUATOR_INTEGRATION_EN.md) for commands, native reports and migration boundaries.
 
 ## Minimum Eval standard
 

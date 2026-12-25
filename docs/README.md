@@ -47,6 +47,7 @@
 - [Skill Authoring Guide](../skills/SKILL_AUTHORING.md)：目录结构、Prompt、元数据和 Eval 用例约定。
 - [Skill 风格指南](../skills/SKILL_STYLE_GUIDE.md)：入口文件、主 Prompt 和渐进加载的写作要求。
 - [Skill 设计指南](./SKILL_DESIGN_GUIDE.md)：设计新 Skill 时的范围和结构参考。
+- [NVIDIA SkillEvaluator 接入与评分迁移](./integrations/SKILLEVALUATOR_INTEGRATION.md)：统一静态评分、本地/CI 报告与行为评测边界。
 - [Skill 质量门禁](./SKILL_QUALITY_GATE.md)：仓库结构检查和质量门禁入口。
 - [本地 Skill Eval 规则](./SKILL_EVAL_RULES.md)：对 `codex exec --json` trace 执行确定性校验。
 - [Skill Quality Engineering Toolkit](./skill-quality-engineering/README.md)：质量工程概念、评分和评测参考。

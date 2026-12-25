@@ -47,6 +47,7 @@ Open a package guide when needed. The standalone prompts have been consolidated 
 - [Skill Authoring Guide](../skills/SKILL_AUTHORING_EN.md): directory layout, prompts, metadata, and Eval cases.
 - [Skill Style Guide](../skills/SKILL_STYLE_GUIDE_EN.md): entry files, primary prompts, and progressive loading.
 - [Skill Design Guide](./SKILL_DESIGN_GUIDE_EN.md): scope and structure for new Skills.
+- [NVIDIA SkillEvaluator integration and scoring migration](./integrations/SKILLEVALUATOR_INTEGRATION_EN.md): static scoring, local/CI reports and behavior-evaluation boundaries.
 - [Skill Quality Gate](./SKILL_QUALITY_GATE_EN.md): repository structure checks and quality-gate entry points.
 - [Local Skill Eval Rules](./SKILL_EVAL_RULES_EN.md): deterministic checks over `codex exec --json` traces.
 - [Skill Quality Engineering Toolkit](./skill-quality-engineering/README_EN.md): quality engineering concepts, scoring, and evaluation references.
