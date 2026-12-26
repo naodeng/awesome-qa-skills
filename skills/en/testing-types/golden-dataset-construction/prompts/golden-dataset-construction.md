@@ -49,12 +49,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `GDC-##` Golden Dataset Construction Contract
 
 Each entry includes at least: sample ID, sample version, authoritative basis, labeling-rule version, labelers A/B, agreement, adjudication, frozen answer, source, freeze status, verdict, confidence, gaps, and corrections.
 
 ### 4. Provenance and Freeze
+
 ### 5. Gaps and Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

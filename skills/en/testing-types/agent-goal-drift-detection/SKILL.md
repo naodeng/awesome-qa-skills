@@ -3,7 +3,7 @@ name: agent-goal-drift-detection
 description: Use this skill when an agent run or long task must be checked for silent divergence from the original goal and constraints, including scope creep, objective substitution, dropped constraints, unauthorized subgoals, and premature stopping; triggers include agent goal drift detection, goal alignment review, Agent 目标漂移检测, and 目标漂移.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

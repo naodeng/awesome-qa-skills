@@ -3,7 +3,7 @@ name: requirement-ambiguity-analysis
 description: Use this skill when requirement wording has unclear actors, references, scope, quantities, conditions, timing, states, or acceptance criteria; triggers include requirement ambiguity, unclear requirements, and ambiguity analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -66,7 +66,7 @@ Uppercase decisions belong to a per-item decision view; RA findings retain ambig
 
 - Always read `prompts/requirement-ambiguity-analysis.md` before producing an analysis.
 - Use `evals/eval.yaml` and `evals/cases/` to regress this Skill; structural or rule-based checks do not prove real-project effectiveness.
-- To check discovery behavior, run `scripts/run_skill_trace_eval.py` with `evals/trigger-prompts.csv` and `evals/local-rules.json`; missing `skill.selection` evidence is `BLOCKED`, not a trigger pass.
+- Standalone use needs no repository scripts. Maintainers can preview this package’s `evals/trigger-prompts.csv` and `evals/local-rules.json` with `$REPO_ROOT/scripts/run_skill_trace_eval.py` in a repository checkout. Add `--run` only with explicit approval. Missing `skill.selection` evidence means `BLOCKED` and cannot establish a trigger pass.
 - This is a repository-root development check; a standalone Skill package does not include the repository runner and does not depend on it at runtime.
 
 ## Best Practices

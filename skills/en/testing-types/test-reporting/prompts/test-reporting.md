@@ -72,13 +72,21 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Executive Summary
+
 - `quality_status` and its evidence qualifier
+
 ### 2. Scope and Progress
+
 ### 3. Key Risks and Blockers
+
 ### 4. Defect Summary
+
 ### 5. Release Recommendation
+
 ### 6. Next Actions
+
 ### 7. Evidence Levels
+
 - **Confirmed Facts**: evidence-supported scope, version, execution, defect, and environment facts, with sources
 - **Inference**: conclusions derived from facts but not verified; write None when empty
 - **Missing Evidence**: absent execution, defect, coverage, environment/build, or scope evidence and its impact

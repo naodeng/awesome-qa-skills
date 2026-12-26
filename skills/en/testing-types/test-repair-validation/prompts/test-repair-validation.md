@@ -44,12 +44,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Baseline Restatement
+
 ### 2. Input Audit
+
 ### 3. `TRV-##` Validation Contract
 
 Each entry includes at least: repair ID, original failure, patch scope, oracle comparison, pre/post evidence, regression, negative control, skip check, verdict, confidence, gaps, merge recommendation.
 
 ### 4. Gaps and Follow-up
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

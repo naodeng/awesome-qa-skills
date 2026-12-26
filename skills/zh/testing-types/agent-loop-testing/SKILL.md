@@ -3,7 +3,7 @@ name: agent-loop-testing
 description: Use this skill when you need evidence-bounded loop state, plan/action/observation cycles, stop conditions, budgets, repetition, and trace evidence; triggers include Agent 循环 and Agent loop.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 进展以项目目标的新证据或状态前进判断；动作/观察相同且目标未前进记无进展周期。只重复文本或工具成功不算进展。
 3. 使用项目指定无进展上限、重试策略、时间和费用预算；安全/取消立即停止，任一硬预算触顶优先于继续计划，未给上限时提问而不自定数值。
 4. 对重复调用转入项目允许的改变策略、停止或升级分支；输出触发 step、终止类别、剩余工作和无额外副作用证据。
+
 ## 核心约束
 
 - 只分析循环状态、规划/动作/观察周期、停止条件、预算、重复行为与 trace 证据，不替代业务负责人或 Human 的风险接受、例外批准和安全决定。

@@ -45,10 +45,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Bug Summary
+
 ### 2. Environment and Preconditions
+
 ### 3. Reproduction Steps
+
 ### 4. Actual vs Expected
+
 ### 5. Impact Assessment
+
 ### 6. Evidence and Notes
 
 ## Quality Bar

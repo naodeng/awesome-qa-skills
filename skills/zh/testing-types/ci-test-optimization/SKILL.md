@@ -3,7 +3,7 @@ name: ci-test-optimization
 description: Use this skill when you need evidence-bounded pipeline stages, feedback latency, resources, flakiness, caching/sharding, and rollback boundaries; triggers include CI 测试流水线 and CI test pipeline.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -49,6 +49,7 @@ metadata:
 2. 沿 DAG 计算实际关键路径，重叠 job 不相加；报告重试次数与失败原始结果，不能用重跑绿灯隐藏首失败。
 3. 缓存键包含项目相关 lockfile/工具链/配置身份；比较 cold/warm，记录命中和失效验证，不能复用不匹配缓存跳过依赖校验。
 4. before/after 保持保护义务、测试集、故障检出、资源和窗口可比；删测试或吞失败的提速候选拒绝，提出可测收益和回滚信号。
+
 ## 核心约束
 
 - 只分析流水线阶段、反馈延迟、资源、波动、缓存/分片与回滚边界，不替代业务负责人或 Human 的风险接受、例外批准和发布决定。

@@ -109,7 +109,7 @@ def scan(skills_root: Path) -> list[Finding]:
                     )
                 )
                 continue
-            if not str(target).startswith(str(skill_root.resolve())):
+            if not target.is_relative_to(skill_root.resolve()):
                 if _is_allowed_cross_language_prompt_link(md, target):
                     continue
                 findings.append(

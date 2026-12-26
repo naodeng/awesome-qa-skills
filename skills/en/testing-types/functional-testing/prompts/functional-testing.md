@@ -57,10 +57,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. Risk and Priority
+
 ### 3. Core Functional Coverage
+
 ### 4. Key Scenario List
+
 ### 5. Execution Notes
+
 ### 6. Open Questions
 
 ## Quality Bar

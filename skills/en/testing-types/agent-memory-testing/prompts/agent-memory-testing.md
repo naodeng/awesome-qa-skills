@@ -22,6 +22,7 @@ Start with an input audit and record known, missing, conflicting, stale, out_of_
 5. Report residual risk, evidence gaps, and next actions without presenting assumptions as facts.
 
 ## Execution Rules
+
 - Plans, static analysis, and Eval fixtures are not run evidence. When asked to assess real evaluation/execution and the trace lacks a valid run ID and raw result, output `evaluation_status: NOT_RUN`, `run_evidence: []`, and `domain_conclusion: UNASSESSED`; never claim PASS.
 
 
@@ -41,6 +42,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Resolve old/new preferences using supplied precedence rules. Undefined conflicts remain open; never assume last-write-wins or invent retention periods.
 3. Compare visibility for the same query in two tenants. Assess stale versions, expired returns, and post-deletion retrieval using the project's consistency window.
 4. Check deletion across the actual index/cache/backup scope. Missing propagation/backup policies limit the conclusion. Include permitted retrieval as the isolation control.
+
 ## Minimum Coverage Checklist
 
 - write/read, update/delete, retention, tenant isolation, provenance

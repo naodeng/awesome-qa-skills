@@ -6,7 +6,8 @@ import io.gatling.http.Predef._
 import scala.concurrent.duration._
 
 abstract class BaseSimulation extends Simulation {
-  val baseUrl: String = sys.env.getOrElse("BASE_URL", "https://test.k6.io")
+  val baseUrl: String = sys.env.get("BASE_URL").filter(url => url.matches("https?://[^/\\s]+(/\\S*)?"))
+    .getOrElse(throw new IllegalArgumentException("Set BASE_URL to an authorized HTTP(S) test target"))
   val envName: String = sys.env.getOrElse("ENV", "staging")
 
   val httpProtocol = http

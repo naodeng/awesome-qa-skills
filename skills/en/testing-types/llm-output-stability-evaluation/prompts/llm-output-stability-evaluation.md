@@ -60,12 +60,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 Start with the single overall verdict token (`STABLE`, `PARTIAL`, `UNSTABLE`, or `INCONCLUSIVE`); list contract-level verdicts, `NOT_RUN`, and the Human release decision separately afterward.
 
 ### 1. Stability Goal and Authorization
+
 ### 2. Input Audit
+
 ### 3. `LOS-##` Output Stability Evaluation Contract
 
 Each entry includes at least: contract ID, task and configuration, repeat count and run list, semantic-equivalence result, structural result, key-fact comparison, difference classes and frequency, flaky conditions, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Configuration and Randomness Boundary
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible; tables or JSON use the same fields and enums.

@@ -3,7 +3,7 @@ metadata:
   key: recovery-testing
 interface:
   display_name: "恢复测试"
-  short_description: "依据输入证据进行恢复测试分析与验证准备"
-  default_prompt: "使用 recovery-testing 技能，根据已提供证据开展分析，并明确假设、缺口和验证边界。"
+  short_description: "核对服务重启、数据对账和业务恢复时间线"
+  default_prompt: "请使用 recovery-testing 技能核对服务重启、数据对账和业务恢复时间线，区分已验证事实与证据缺口。"
 policy:
   allow_implicit_invocation: true

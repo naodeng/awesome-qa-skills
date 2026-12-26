@@ -3,7 +3,7 @@ name: agent-failure-recovery-testing
 description: Use this skill when you need evidence-bounded failure classification, retry/fallback/escalation, state consistency, user notice, and recovery evidence; triggers include Agent 故障恢复 and Agent failure recovery.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -48,6 +48,7 @@ metadata:
 2. A timeout does not mean no execution: query committed effects by operation_id/idempotency key before replay. Read back an existing result or retry safely; the same key must not produce a second business write.
 3. For partial success reconcile completed and remaining steps. Compensate only under the supplied protocol and authority, recording each outcome; failed compensation escalates.
 4. Stop unchanged retries for permanent errors and notify the owner. Compare business state, attempt count, user-visible outcome, and resources before/after recovery; missing logs leave recovery unverified.
+
 ## Core Constraints
 
 - Keep the analysis focused on failure classification, retry/fallback/escalation, state consistency, user notice, and recovery evidence; do not replace business owners or Human risk acceptance, exception approval, or safety decisions.

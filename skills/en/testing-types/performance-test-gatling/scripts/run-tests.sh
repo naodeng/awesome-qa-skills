@@ -4,6 +4,11 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 SIM_DIR="$SCRIPT_DIR/simulations"
 REPORT_DIR="$SCRIPT_DIR/../reports"
+if [[ ! "${BASE_URL:-}" =~ ^https?://[^/[:space:]]+(/[^[:space:]]*)?$ ]]; then
+  echo "Set BASE_URL to an explicitly authorized HTTP(S) test target." >&2
+  exit 2
+fi
+
 mkdir -p "$REPORT_DIR"
 
 TEST_TYPE="${1:-load}"

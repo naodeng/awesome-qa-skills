@@ -55,12 +55,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Task and Authorization
+
 ### 2. Input Audit
+
 ### 3. `LJD-##` Judge Design Finding Contract
 
 Each entry includes at least: contract ID, rubric criterion, input channels, isolation method, scoring and evidence rule, reference and abstention, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Isolation and Abstention Boundary
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible; tables/JSON use the same fields and enums.

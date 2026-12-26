@@ -369,10 +369,15 @@ def check_chinese_readme_metadata_leak(root: Path) -> list[str]:
 
 
 def validate(root: Path) -> list[str]:
-    project_paths = tuple(path for pair in project_pairs(root) for path in pair)
+    project_paths = {path for pair in project_pairs(root) for path in pair}
+    # 包内示例与参考资料也可能指向已迁移的章节。
+    for path in (root / "skills").rglob("*.md"):
+        rel = path.relative_to(root)
+        if "node_modules" not in rel.parts and not any(part.endswith("-workspace") for part in rel.parts):
+            project_paths.add(rel.as_posix())
     return (
         check_project_pairs(root)
-        + check_relative_links(root, project_paths)
+        + check_relative_links(root, tuple(sorted(project_paths)))
         + check_process_artifacts(root)
         + check_registry_sources(root)
         + check_skill_parity(root)

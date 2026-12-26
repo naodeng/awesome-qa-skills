@@ -46,10 +46,13 @@ k6 version
 
 ### 步骤 3：运行第一个测试
 
-创建 `test.js`：
+先确认隔离目标、负载上限、停止条件和写入授权，再设置并导出 `BASE_URL`。下面的 `test.js` 需要目标根路径支持 GET。
 ```javascript
 import http from 'k6/http';
 import { check, sleep } from 'k6';
+
+const target = __ENV.BASE_URL;
+if (!target || !/^https?:\/\/[^/\s]+(?:\/\S*)?$/.test(target)) throw new Error('请设置已授权的 BASE_URL');
 
 export const options = {
   vus: 10,        // 10 个虚拟用户
@@ -57,7 +60,7 @@ export const options = {
 };
 
 export default function () {
-  const res = http.get('https://test.k6.io');
+  const res = http.get(target);
   
   check(res, {
     '状态码是 200': (r) => r.status === 200,
@@ -73,7 +76,7 @@ export default function () {
 k6 run test.js
 ```
 
-**预期输出：**
+**模拟输出（数值仅供说明）**
 ```
      ✓ 状态码是 200
      ✓ 响应时间 < 500ms
@@ -88,11 +91,11 @@ k6 run test.js
 
 ### 步骤 4：运行示例项目
 
-我们提供了完整的 K6 示例：
+先读[示例说明](examples/k6-load-testing/README.md)。以下命令按授权范围选择，API 场景涉及写入与删除。
 
 ```bash
-# 1. 进入示例目录
-cd skills/testing-types/performance-testing/examples/k6-load-testing
+# 从本 Skill 根目录进入示例
+cd examples/k6-load-testing || exit 1
 
 # 2. 运行负载测试
 ./run-tests.sh load
@@ -102,6 +105,7 @@ cd skills/testing-types/performance-testing/examples/k6-load-testing
 
 # 4. 查看报告
 ls reports/
+cd ../..
 ```
 
 ### 步骤 5：使用 AI 生成测试脚本
@@ -142,6 +146,7 @@ ls reports/
 ### 1. 测试类型
 
 #### 负载测试 (Load Test)
+
 **目的**: 验证系统在预期负载下的性能
 
 ```javascript
@@ -155,6 +160,7 @@ export const options = {
 ```
 
 #### 压力测试 (Stress Test)
+
 **目的**: 找出系统的性能极限
 
 ```javascript
@@ -169,6 +175,7 @@ export const options = {
 ```
 
 #### 尖峰测试 (Spike Test)
+
 **目的**: 测试突发流量处理能力
 
 ```javascript
@@ -183,6 +190,7 @@ export const options = {
 ```
 
 #### 浸泡测试 (Soak Test)
+
 **目的**: 验证长时间运行的稳定性
 
 ```javascript
@@ -245,19 +253,13 @@ export const options = {
 
 ```bash
 # 基本运行
-k6 run script.js
+k6 run test.js
 
 # 指定虚拟用户数和持续时间
-k6 run --vus 100 --duration 5m script.js
+k6 run --vus 100 --duration 5m test.js
 
 # 生成 JSON 报告
-k6 run --out json=results.json script.js
-
-# 使用环境变量
-k6 run -e BASE_URL=https://example.com script.js
-
-# 运行特定场景
-k6 run --scenario-name my_scenario script.js
+k6 run --out json=results.json test.js
 
 # 查看版本
 k6 version
@@ -271,6 +273,9 @@ k6 run --help
 ```javascript
 import http from 'k6/http';
 import { check, sleep } from 'k6';
+
+const target = __ENV.BASE_URL;
+if (!target || !/^https?:\/\/[^/\s]+(?:\/\S*)?$/.test(target)) throw new Error('请设置已授权的 BASE_URL');
 
 // 1. 配置选项
 export const options = {
@@ -290,7 +295,7 @@ export function setup() {
 // 3. 主测试函数
 export default function (data) {
   // 每个虚拟用户重复执行
-  const res = http.get('https://test.k6.io');
+  const res = http.get(target);
   check(res, { '状态码是 200': (r) => r.status === 200 });
   sleep(1);
 }
@@ -338,6 +343,7 @@ export function teardown(data) {
 ## 🎯 性能测试检查清单
 
 ### 测试前
+
 - [ ] 确定测试目标和指标
 - [ ] 准备测试环境
 - [ ] 准备测试数据
@@ -345,6 +351,7 @@ export function teardown(data) {
 - [ ] 备份重要数据
 
 ### 测试中
+
 - [ ] 监控系统资源
 - [ ] 记录异常情况
 - [ ] 观察错误日志
@@ -352,6 +359,7 @@ export function teardown(data) {
 - [ ] 监控网络状况
 
 ### 测试后
+
 - [ ] 分析测试结果
 - [ ] 生成测试报告
 - [ ] 识别性能瓶颈
@@ -360,7 +368,7 @@ export function teardown(data) {
 
 ## ❓ 遇到问题？
 
-1. **查看故障排除章节**：[SKILL.md#故障排除](SKILL.md#故障排除)
+1. [故障排除](references/troubleshooting.md)
 2. **查看示例代码**：[examples/k6-load-testing/](examples/k6-load-testing/)
 3. **参考官方文档**：
    - [K6 文档](https://k6.io/docs/)

@@ -3,7 +3,7 @@ name: agent-trajectory-evaluation
 description: Use this skill when an agent trajectory must be assessed for completeness, ordering, attribution, tool-call evidence, and sufficiency before it is used to support a task or quality claim; triggers include Agent 轨迹评估, 轨迹证据评审, agent trajectory evaluation, and trajectory evidence review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

@@ -45,12 +45,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Scope and Boundary Baseline
+
 ### 2. Input Audit
+
 ### 3. `TBC-##` Test Boundary Coverage Findings Contract
 
 Each entry includes at least: contract ID, boundary family and definition, on point and off point, nearest values, mapped case IDs, inputs and assertions, coverage state, gap, risk, verdict, confidence, and minimum addition.
 
 ### 4. Risks and Priorities
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

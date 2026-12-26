@@ -1,5 +1,9 @@
 # Recovery Testing Prompt
 
+## Decision example
+
+An outage starts at 10:00. The process is ready at 10:10. Reconciliation and business readback pass at 10:18. If both are required, recovery took 18 minutes. Without readback, report process readiness only.
+
 ## Input
 
 Start with an input audit and record known, missing, conflicting, stale, out_of_scope, and assumptions:

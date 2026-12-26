@@ -3,7 +3,7 @@ name: performance-test-gatling
 description: Use this skill when you need Gatling performance scope, simulations, or runnable entry points; triggers include Gatling, Gatling simulations, and Gatling performance testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -17,6 +17,8 @@ metadata:
 **Chinese version：** See the corresponding Chinese skill.
 
 ## When to Use
+
+- Confirm target authorization, load limits and stop conditions. Set `BASE_URL` explicitly for `scripts/run-tests.sh`. Without a target, use static checks only.
 
 - Need performance outputs that should land in Gatling structure.
 - The project already uses Gatling or wants Gatling-ready scenarios.

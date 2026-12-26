@@ -36,17 +36,12 @@ docker pull owasp/zap2docker-stable
 # Linux: sudo snap install zaproxy --classic
 ```
 
-### 步骤 3：运行第一次扫描
+### 步骤 3：离线检查
+
+从本 Skill 根目录检查示例脚本的语法。此命令不会扫描任何目标。
 
 ```bash
-# 进入示例目录
-cd skills/testing-types/security-testing/examples/owasp-zap-scan
-
-# 运行基线扫描
-./run-scan.sh baseline https://test.k6.io
-
-# 查看报告
-open reports/baseline-scan-*.html
+bash -n examples/owasp-zap-scan/run-scan.sh
 ```
 
 ## 📝 核心概念
@@ -54,16 +49,19 @@ open reports/baseline-scan-*.html
 ### 1. 扫描类型
 
 #### 基线扫描 (Baseline Scan)
+
 - **目的**: 快速识别常见安全问题
 - **时间**: 5-10 分钟
 - **适用**: CI/CD 集成
 
 #### 完整扫描 (Full Scan)
+
 - **目的**: 深度扫描，包含主动攻击
 - **时间**: 30-60 分钟
 - **适用**: 发布前安全审计
 
 #### API 扫描 (API Scan)
+
 - **目的**: 针对 REST API 的安全测试
 - **时间**: 10-20 分钟
 - **适用**: API 安全验证
@@ -71,6 +69,7 @@ open reports/baseline-scan-*.html
 ### 2. 常见漏洞
 
 #### SQL 注入
+
 ```sql
 -- 恶意输入
 1' OR '1'='1
@@ -78,6 +77,7 @@ open reports/baseline-scan-*.html
 ```
 
 #### XSS (跨站脚本)
+
 ```html
 <!-- 恶意脚本 -->
 <script>alert('XSS')</script>
@@ -85,6 +85,7 @@ open reports/baseline-scan-*.html
 ```
 
 #### CSRF (跨站请求伪造)
+
 ```html
 <!-- 恶意表单 -->
 <form action="http://bank.com/transfer" method="POST">
@@ -102,32 +103,17 @@ open reports/baseline-scan-*.html
 | Low | 低危漏洞 | 计划修复 |
 | Info | 信息提示 | 参考改进 |
 
-## 🔧 常用命令
-
-```bash
-# 基线扫描
-./run-scan.sh baseline https://example.com
-
-# 完整扫描
-./run-scan.sh full https://example.com
-
-# API 扫描
-./run-scan.sh api swagger.json https://api.example.com
-
-# 使用 Docker 直接运行
-docker run -t owasp/zap2docker-stable \
-  zap-baseline.py -t https://example.com
-```
-
 ## 🎯 安全测试检查清单
 
 ### 测试前
+
 - [ ] 获得测试授权
 - [ ] 准备测试环境
 - [ ] 备份重要数据
 - [ ] 通知相关团队
 
 ### 测试中
+
 - [ ] SQL 注入测试
 - [ ] XSS 测试
 - [ ] CSRF 测试
@@ -138,6 +124,7 @@ docker run -t owasp/zap2docker-stable \
 - [ ] 错误处理测试
 
 ### 测试后
+
 - [ ] 分析扫描报告
 - [ ] 手动验证高危漏洞
 - [ ] 生成测试报告
@@ -146,7 +133,7 @@ docker run -t owasp/zap2docker-stable \
 
 ## ❓ 遇到问题？
 
-1. **查看故障排除章节**：[SKILL.md#故障排除](SKILL.md#故障排除)
+1. [故障排除](references/troubleshooting.md)
 2. **查看示例代码**：[examples/owasp-zap-scan/](examples/owasp-zap-scan/)
 3. **参考官方文档**：
    - [OWASP ZAP 文档](https://www.zaproxy.org/docs/)

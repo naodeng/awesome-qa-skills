@@ -1,5 +1,9 @@
 # 灾备测试 Prompt
 
+## 判定示例
+
+区域在 10:00 中断，最近可验证恢复点为 09:52。可能丢失的时间窗口为 8 分钟，超出 5 分钟 RPO。没有业务恢复时间不能判定 RTO。
+
 ## 输入
 
 先做输入审计，逐项记录 known、missing、conflicting、stale、out_of_scope、assumptions：

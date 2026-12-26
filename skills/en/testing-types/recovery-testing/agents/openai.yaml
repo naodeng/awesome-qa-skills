@@ -3,7 +3,7 @@ metadata:
   key: recovery-testing
 interface:
   display_name: "Recovery Testing"
-  short_description: "Evidence-bounded recovery-testing analysis and validation preparation"
-  default_prompt: "Use the recovery-testing skill for evidence-bounded analysis."
+  short_description: "Reconstruct service recovery through business readback"
+  default_prompt: "Use the recovery-testing skill to reconstruct service recovery through business readback. Separate verified facts from evidence gaps."
 policy:
   allow_implicit_invocation: true

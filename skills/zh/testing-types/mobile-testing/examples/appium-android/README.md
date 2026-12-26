@@ -1,8 +1,8 @@
 # Appium Android 移动测试示例
 
-使用 Appium + Python 进行 Android 应用自动化测试的完整示例。
+本目录仅提供 Appium + Python 的设计示例和代码片段。下面的结构是建议在自己的工程中创建的文件。命令需在准备好依赖清单、驱动、设备、测试应用和 pytest 夹具后使用。
 
-## 📋 项目结构
+## 📋 建议项目结构
 
 ```
 appium-android/
@@ -25,7 +25,7 @@ appium-android/
     └── app-debug.apk
 ```
 
-## 🚀 快速开始
+## 🚀 在已配置的项目中运行
 
 ### 1. 安装依赖
 

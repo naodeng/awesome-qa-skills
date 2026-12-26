@@ -1,9 +1,9 @@
 ---
 name: recovery-testing
-description: Use this skill when you need evidence-bounded recovery-testing analysis and validation preparation; triggers include 恢复测试 and recovery-testing.
+description: Use this skill when reconstructing service recovery from restart, data reconciliation and business readback timestamps. Triggers include 恢复测试 and recovery-testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -16,7 +16,8 @@ metadata:
 
 ## 何时使用
 
-- 需要围绕恢复点、恢复时间、恢复步骤、验证证据和人工接管设计测试分析或验证准备。
+- 核对服务重启、数据对账和业务恢复时间线。
+- 评估区域灾备预案、备份恢复点与 RPO/RTO 达标证据时使用 `disaster-recovery-testing`。 检查主备流量切换、旧主写入隔离和回切条件时使用 `failover-testing`。
 - 需要在资料不完整时交付可复核的初版，并明确假设、缺口和人工决策。
 - 需要区分静态设计证据、计划中的验证和已经发生的执行。
 

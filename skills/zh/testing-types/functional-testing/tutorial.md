@@ -350,16 +350,19 @@ npx playwright show-report
 ## 🎓 练习任务
 
 ### 初级练习
+
 1. 创建一个注册页面的测试
 2. 测试表单验证（必填字段、邮箱格式等）
 3. 测试导航菜单的所有链接
 
 ### 中级练习
+
 1. 为购物车功能创建 Page Object
 2. 实现数据驱动的搜索测试
 3. 测试文件上传和下载功能
 
 ### 高级练习
+
 1. 实现跨页面的用户流程测试
 2. 创建可复用的测试 Fixtures
 3. 实现并行测试和测试分片
@@ -381,18 +384,21 @@ npx playwright show-report
 ## ❓ 常见问题
 
 ### Q: 测试运行很慢怎么办？
+
 A: 
 - 使用 `test.describe.parallel()` 并行运行测试
 - 减少不必要的等待时间
 - 使用 `--workers` 参数控制并发数
 
 ### Q: 如何处理动态内容？
+
 A: 
 - 使用 `waitForSelector` 等待元素出现
 - 使用 `waitForResponse` 等待 API 响应
 - 使用 `toHaveText` 等自动重试的断言
 
 ### Q: 如何在 CI/CD 中运行测试？
+
 A: 
 - 使用 Docker 容器运行测试
 - 配置无头模式：`use: { headless: true }`

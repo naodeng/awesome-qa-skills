@@ -3,7 +3,7 @@ name: bug-reporting
 description: Use this skill when you need to write clear, reproducible bug reports with steps, environment details, and evidence; triggers include bug reporting and defect reporting.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -20,6 +20,13 @@ metadata:
 
 - Need help with bug reporting in a real project context.
 - Need an output that can be used directly for execution, review, or follow-up.
+
+## Report examples
+
+[BUG-1](examples/bug.json) links to TC-1. On demo-1, add two units to an empty cart. The expected count is 2 and the observed count is 1. Record the build, steps and readings. The cause remains unknown.
+
+- Login example — A test password containing `@` should allow sign-in. The page stays put and the console reports an invalid character. Redact credentials and capture the error.
+- Mobile example — On iPhone 12 at 390 × 844, tapping outside the open menu should dismiss it. The menu stays open and blocks the page. Record the viewport and interaction separately from the login issue.
 
 ## Workflow
 

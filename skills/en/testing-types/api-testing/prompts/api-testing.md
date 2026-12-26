@@ -62,16 +62,19 @@ Unless the user explicitly narrows the scope, make sure the plan addresses these
 Return the result in this order:
 
 ### 1. Task Understanding
+
 - API/system under test
 - Goal of testing
 - Scope included
 - Scope excluded or unclear
 
 ### 2. Information Gaps
+
 - Missing information that affects testing decisions
 - Assumptions used for the current version
 
 ### 3. Risk and Priority
+
 Use `P0`, `P1`, `P2`, `P3`.
 
 For each priority level, explain briefly:
@@ -80,6 +83,7 @@ For each priority level, explain briefly:
 - what could go wrong
 
 ### 4. Test Strategy
+
 Describe the plan in a practical way:
 - test layers or test types that should be used
 - what should be automated first
@@ -88,6 +92,7 @@ Describe the plan in a practical way:
 - dependency or integration concerns
 
 ### 5. Core Test Coverage
+
 For each key API or flow, provide:
 - endpoint or flow name
 - purpose
@@ -97,6 +102,7 @@ For each key API or flow, provide:
 - notes for automation
 
 ### 6. Execution Suggestions
+
 - recommended execution order
 - smoke scope
 - regression scope

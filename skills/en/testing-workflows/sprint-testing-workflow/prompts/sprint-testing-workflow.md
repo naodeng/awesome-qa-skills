@@ -69,11 +69,17 @@ State: current stage → invoke `<skill-name>` → required context (scope, risk
 ## Output
 
 ### 1. Sprint Context and Test Goals
+
 ### 2. Stage Position and Gate Board
+
 ### 3. This-Stage Priority Queue
+
 ### 4. Exit Criteria Checklist
+
 ### 5. Handoff (Next Skill)
+
 ### 6. Risks, Tradeoffs, Assumptions
+
 ### 7. Review Inputs (or “not at review yet”)
 
 ## Quality Bar

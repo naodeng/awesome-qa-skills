@@ -53,10 +53,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Review Conclusion
+
 ### 2. High-Priority Findings
+
 ### 3. Other Issues
+
 ### 4. Missing Scenarios
+
 ### 5. Recommended Fix Order
+
 ### 6. Residual Risks
 
 ## Quality Bar

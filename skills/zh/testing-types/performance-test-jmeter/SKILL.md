@@ -3,7 +3,7 @@ name: performance-test-jmeter
 description: Use this skill when you need to design JMeter test plans with Thread Groups, samplers, data sets, assertions, timers, CLI runs, and HTML reports; triggers include JMeter performance testing, performance testing, and performance-test-jmeter.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -17,6 +17,8 @@ metadata:
 **English version:** see the matching English skill.
 
 ## 何时使用
+
+- 先审查 JMX 内的目标与负载，确认授权。必须显式指定可读的 `TEST_PLAN`，运行结果见[执行说明](references/setup-and-ci.md)。
 
 - 需要输出面向 JMeter 性能测试工作流的测试方案或自动化设计。
 - 项目已经使用相关工具，或希望得到可直接落地的工具专项方案。

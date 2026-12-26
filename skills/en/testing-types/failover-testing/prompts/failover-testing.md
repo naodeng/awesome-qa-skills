@@ -1,5 +1,9 @@
 # Failover Testing Prompt
 
+## Decision example
+
+All traffic moved to the standby, but the former primary still accepts writes. Record the dual-writer risk and withhold approval. Check fencing and consistent reads and writes on the new primary before assessing failback.
+
 ## Input
 
 Start with an input audit and record known, missing, conflicting, stale, out_of_scope, and assumptions:

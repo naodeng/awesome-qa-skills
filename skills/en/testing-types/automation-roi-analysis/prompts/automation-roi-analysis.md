@@ -41,6 +41,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 4. Vary frequency and change-driven maintenance in project-supplied low/base/high scenarios with sources and sign changes. Missing inputs yield formulas/conditional ranges, never precise invented returns or automatic adoption.
 5. For AI automation, include token/provider calls, infrastructure, human review, rework, and maintenance in the same window. Compare equally high-quality, human-accepted output; keep unquantified costs open and never equate generation speed with value.
 6. Treat false greens, missed defects, false positives, and human takeover as negative value or risk with sourced evidence. Sensitivity analysis varies task frequency, model cost, review time, and rework; it cannot automatically approve procurement or deployment.
+
 ## Minimum Coverage Checklist
 
 - candidate scenario, build cost, run cost, maintenance cost, benefit assumption

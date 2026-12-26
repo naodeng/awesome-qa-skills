@@ -3,7 +3,7 @@ name: performance-testing
 description: Use this skill when you need to design performance testing for load, stress, spike, endurance, or capacity objectives; triggers include performance testing and load testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -17,6 +17,8 @@ metadata:
 **Chinese version：** See the corresponding Chinese skill.
 
 ## When to Use
+
+- Use this package for workload models, capacity metrics and acceptance criteria. Hand implementation to the matching tool Skill.
 
 - Need help with performance testing in a real project context.
 - Need an output that can be used directly for execution, review, or follow-up.

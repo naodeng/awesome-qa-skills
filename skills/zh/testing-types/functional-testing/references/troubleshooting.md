@@ -1,23 +1,21 @@
 ## 故障排除 | Troubleshooting
 
-### 问题1：代码示例无法运行
+### 问题1：如何离线核对示例
 
-**症状**：运行示例时报错 `Cannot find module` 或 `Command not found`
+在本 Skill 根目录运行下列命令，核对[场景](../examples/scenarios.md)与[交接数据](../examples/handoff.json)。SC1 的初始数量为 2，提交 11 时预期拒绝，重读应仍为 2。
 
-**解决方案**：
-1. 确保已安装依赖：
-   ```bash
-   cd examples/playwright-login
-   npm install
-   ```
-2. 检查 Node.js 版本（需要 >= 16）：
-   ```bash
-   node --version
-   ```
-3. 如果使用 Playwright，需要安装浏览器：
-   ```bash
-   npx playwright install
-   ```
+```bash
+python3 - <<'PY'
+import json
+from pathlib import Path
+case = next(c for c in json.loads(Path("examples/handoff.json").read_text(encoding="utf-8")) if c["id"] == "SC1")
+assert case["Trace"] == ["R1", "TP1"] and case["priority"] == "P1"
+assert case["data"] == 11 and case["executionStatus"] == "NOT_RUN"
+print(case["expected"])
+PY
+```
+
+此检查只核对数据。浏览器执行需要另行配置 UI 自动化环境，中文包另附 [Playwright 示例](../examples/playwright-login/README.md)。
 
 ### 问题2：测试用例设计不完整
 
@@ -135,7 +133,7 @@
 
 如果问题仍未解决：
 1. 查看 [FAQ.md](local/FAQ.md)
-2. 查看示例的 README.md 文件
+2. 核对[场景与交接字段](../examples/scenarios.md)
 3. 搜索 [GitHub Issues](https://github.com/naodeng/awesome-qa-skills/issues)
 4. 提交新的 Issue 并附上详细信息
 

@@ -44,12 +44,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Failure and Triage Restatement
+
 ### 2. Input Audit
+
 ### 3. `ATR-##` Repair Proposal
 
 Each entry includes at least: failure ID, triage reference, repair type, root-cause evidence, draft diff, oracle-preservation note, risks, validation plan, approval gate, rollback.
 
 ### 4. Alternatives and Reasons Not to Repair
+
 ### 5. Human Decisions
 
 Keep facts, inferences, proposals, and pending decisions visible.

@@ -53,10 +53,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. Top Security Risks
+
 ### 3. Recommended Test Scope
+
 ### 4. Priority Checks
+
 ### 5. Evidence or Validation Needs
+
 ### 6. Next-Step Recommendations
 
 ## Quality Bar

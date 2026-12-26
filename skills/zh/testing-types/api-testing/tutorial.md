@@ -513,16 +513,19 @@ test('并发请求测试', async () => {
 ## 🎓 练习任务
 
 ### 初级练习
+
 1. 测试一个公开 API（如 JSONPlaceholder）的所有端点
 2. 验证不同的 HTTP 状态码（200, 201, 404, 500）
 3. 测试 API 的错误处理
 
 ### 中级练习
+
 1. 实现完整的 CRUD 测试流程
 2. 使用环境变量管理不同环境的配置
 3. 实现数据驱动的 API 测试
 
 ### 高级练习
+
 1. 实现 API 认证和授权测试
 2. 创建 API 性能基准测试
 3. 实现 API 契约测试（Contract Testing）
@@ -544,18 +547,21 @@ test('并发请求测试', async () => {
 ## ❓ 常见问题
 
 ### Q: 如何处理 API 认证？
+
 A: 
 - Bearer Token: 在 Header 中添加 `Authorization: Bearer <token>`
 - Basic Auth: 使用 `.auth(username, password)`
 - API Key: 在 Header 或 Query 参数中添加
 
 ### Q: 如何测试异步 API？
+
 A: 
 - 使用轮询机制检查状态
 - 使用 WebSocket 监听事件
 - 设置合理的超时时间
 
 ### Q: 如何组织大量的 API 测试？
+
 A: 
 - 按功能模块分组
 - 使用 describe 嵌套组织测试

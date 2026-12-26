@@ -71,11 +71,17 @@ Workflow output should include “Next: invoke `<skill-name>` with …”, not a
 ## Output
 
 ### 1. Day Goals and Scope
+
 ### 2. Stage and Gate Status
+
 ### 3. Priority Queue (P0→P2)
+
 ### 4. Focus-Stage Execution Notes
+
 ### 5. Handoff (Next Skill)
+
 ### 6. Risks, Blockers, Assumptions
+
 ### 7. EOD Notes (or “not at wrap-up”)
 
 ## Quality Bar

@@ -44,12 +44,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Purpose and Scope
+
 ### 2. Input Audit
+
 ### 3. `ATJ-##` Trajectory Evaluation Contract
 
 Each entry includes at least: trajectory ID, run/task identity, source, step/tool inventory, order and causality, tool results, errors/retries, authorization, side effects, consistency, completeness, verdict, confidence, gaps, and usable purposes.
 
 ### 4. Gaps and Follow-up
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

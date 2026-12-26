@@ -58,12 +58,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Calibration Goal and Authorization
+
 ### 2. Input Audit
+
 ### 3. `LJC-##` Judge Calibration Finding Contract
 
 Each entry includes at least: contract ID, labeled-set version, judge config, data splits and independence, confusion matrix, stratified error, severe-error misses, abstention rate, threshold comparison, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Independence and Threshold Boundary
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible; tables/JSON use the same fields and enums.

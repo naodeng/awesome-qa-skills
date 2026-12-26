@@ -48,6 +48,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Estimate only within measured SLO-acceptable regions. CPU percentage cannot linearly predict throughput; unmeasured points remain candidates constrained by downstream saturation/scaling delay.
 3. Under supplied constant-rate/queue assumptions, scaling-wait backlog=max(0,arrivals−validated service rate)×wait seconds; check backlog latency/recovery, not only totals.
 4. Use measured or explicitly conditional capacity after project-specified instance/dependency failure. Missing failure data cannot establish adequate headroom; margin, growth, cost, and acceptance come from the project.
+
 ## Minimum Coverage Checklist
 
 Unless the user narrows the scope, cover at least:
@@ -73,15 +74,19 @@ Heading contract: even when input is incomplete, preserve these labels verbatim:
 Use this order:
 
 ### 1. Task Understanding and Scope
+
 - objective, subject, success criteria, inclusions, and exclusions
 
 ### 2. Input Audit
+
 - confirmed facts, working assumptions, open questions, and evidence quality
 
 ### 3. Risks and Priorities
+
 - P0/P1/P2/P3, impact, rationale, and sequence
 
 ### 4. Core Analysis and Execution Items
+
 - assumption table
 - workload model
 - capacity estimate
@@ -91,9 +96,11 @@ Use this order:
 - include preconditions, steps, expected result or decision criterion, and evidence for each item
 
 ### 5. Blockers and Residual Risk
+
 - stop, escalation, rollback, or human-handoff conditions
 
 ### 6. Next Actions and Open Questions
+
 - smallest verification actions, suggested owners, and missing materials
 
 ## Quality Bar

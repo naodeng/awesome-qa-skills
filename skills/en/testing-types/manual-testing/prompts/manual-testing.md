@@ -53,10 +53,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. Manual Testing Priorities
+
 ### 3. Session Checklist
+
 ### 4. Exploratory Focus Areas
+
 ### 5. Execution Notes
+
 ### 6. Open Questions
 
 ## Quality Bar

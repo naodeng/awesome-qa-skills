@@ -53,10 +53,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Context and Objectives
+
 ### 2. Risk-Based Priorities
+
 ### 3. Recommended Test Approach
+
 ### 4. Coverage and Tradeoffs
+
 ### 5. Execution and Control Plan
+
 ### 6. Open Risks and Assumptions
 
 ## Quality Bar

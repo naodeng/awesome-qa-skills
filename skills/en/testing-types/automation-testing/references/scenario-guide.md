@@ -28,18 +28,21 @@ These inert examples assume the package root is the checkout root. Adjust paths,
 ## Test Automation Methodology
 
 ### 1. Test Automation Pyramid
+
 - **Unit Tests:** Fast, stable code-level testing
 - **Integration Tests:** Inter-module interface and data flow testing
 - **API Tests:** Service layer interface functionality and performance testing
 - **UI Tests:** User interface end-to-end business process testing
 
 ### 2. Test Automation Strategy
+
 - **Risk-Based Testing:** Test automation based on risk priorities
 - **Data-Driven Testing:** Automated execution with parameterized test data
 - **Keyword-Driven Testing:** Test script design based on keywords
 - **Behavior-Driven Testing:** Test scenario design based on business behaviors
 
 ### 3. Test Design Patterns
+
 - **Page Object Model:** Encapsulation of page elements and operations
 - **Page Factory:** Factory-based creation of page objects
 - **Fluent Interface:** Chain-style test script writing
@@ -48,24 +51,28 @@ These inert examples assume the package root is the checkout root. Adjust paths,
 ## Automation Testing Categories
 
 ### 1. Web Automation Testing
+
 - **Browser Automation:** Selenium WebDriver, Playwright, Cypress
 - **Cross-Browser Testing:** Chrome, Firefox, Safari, Edge compatibility testing
 - **Responsive Testing:** Automated testing for different screen sizes and devices
 - **Performance Monitoring:** Page load time, resource usage monitoring
 
 ### 2. API Automation Testing
+
 - **REST API Testing:** Automated verification of HTTP request-response
 - **GraphQL Testing:** Automated testing of GraphQL queries and mutations
 - **SOAP Service Testing:** Web service testing with SOAP protocol
 - **Microservice Testing:** Inter-service testing in microservice architecture
 
 ### 3. Mobile Automation Testing
+
 - **Native App Testing:** iOS and Android native application automation
 - **Hybrid App Testing:** Automated testing of hybrid applications
 - **Web App Testing:** Web application testing in mobile browsers
 - **Cross-Platform Testing:** Multi-platform compatibility automation testing
 
 ### 4. Database Automation Testing
+
 - **Data Integrity Testing:** Data consistency and integrity verification
 - **Performance Testing:** Database query and transaction performance testing
 - **Data Migration Testing:** Automated verification of data migration processes
@@ -74,6 +81,7 @@ These inert examples assume the package root is the checkout root. Adjust paths,
 ## Technology Stack Selection
 
 ### 1. Web Automation Framework Selection
+
 | Framework | Use Case | Advantages | Disadvantages |
 |-----------|----------|------------|---------------|
 | Selenium WebDriver | Cross-browser testing | Mature, active community | Slower execution |
@@ -82,6 +90,7 @@ These inert examples assume the package root is the checkout root. Adjust paths,
 | Puppeteer | Chrome-specific | Excellent performance, rich API | Limited browser support |
 
 ### 2. API Testing Tool Selection
+
 | Tool | Use Case | Advantages | Disadvantages |
 |------|----------|------------|---------------|
 | REST Assured | Java projects | Concise syntax, complete features | Java-only |
@@ -90,6 +99,7 @@ These inert examples assume the package root is the checkout root. Adjust paths,
 | pytest + requests | Python projects | High flexibility, good extensibility | More coding required |
 
 ### 3. Mobile Testing Framework Selection
+
 | Framework | Use Case | Advantages | Disadvantages |
 |-----------|----------|------------|---------------|
 | Appium | Cross-platform testing | Multi-platform support, standardized | Complex configuration |
@@ -100,24 +110,28 @@ These inert examples assume the package root is the checkout root. Adjust paths,
 ## Quality Requirements
 
 ### 1. Technical Architecture Rationality
+
 - **Appropriate Technology Selection:** Choose suitable automation testing technology stack based on project characteristics
 - **Clear Architecture Design:** Clear automation testing framework architecture with distinct layers
 - **Good Extensibility:** Framework design supports functional extension and technology upgrades
 - **Strong Maintainability:** Clear code structure, easy to maintain and modify
 
 ### 2. Test Coverage Completeness
+
 - **Comprehensive Functional Coverage:** Cover core business functions and key test scenarios
 - **Reasonable Layer Coverage:** Clear layers of unit, integration, system, and end-to-end testing
 - **Sufficient Risk Coverage:** Focus on covering high-risk and high-value test scenarios
 - **Effective Regression Coverage:** Effectively cover regression testing and change verification
 
 ### 3. Execution Efficiency Optimization
+
 - **Fast Execution Speed:** Test execution time within acceptable range
 - **Strong Parallel Capability:** Support multi-threaded, multi-browser parallel execution
 - **High Resource Utilization:** Reasonable use of test environments and computing resources
 - **Good Stability:** Stable test execution, reducing false positives and false negatives
 
 ### 4. Strong Integration Capability
+
 - **CI/CD Integration:** Seamless integration with continuous integration and deployment pipelines
 - **Tool Integration:** Integration with project management and defect management tools
 - **Report Integration:** Test report integration with project dashboards
@@ -126,24 +140,28 @@ These inert examples assume the package root is the checkout root. Adjust paths,
 ## Special Considerations
 
 ### 1. Automation Testing ROI Assessment
+
 - **Cost-Benefit Analysis:** Assess return on investment of automation testing
 - **Maintenance Cost Control:** Control maintenance costs of automation test scripts
 - **Value Quantification:** Quantify efficiency improvements and quality enhancements from automation testing
 - **Investment Return Period:** Assess return period of automation testing investment
 
 ### 2. Test Environment Management
+
 - **Environment Stability:** Ensure stability and consistency of test environments
 - **Environment Isolation:** Environment isolation for different test types and teams
 - **Environment Monitoring:** Real-time monitoring of test environment status and performance
 - **Environment Recovery:** Quick recovery of test environments to usable state
 
 ### 3. Test Data Management
+
 - **Data Security:** Ensure security and compliance of test data
 - **Data Consistency:** Maintain consistency and integrity of test data
 - **Data Isolation:** Data isolation between different test executions
 - **Data Cleanup:** Timely cleanup of temporary data generated by testing
 
 ### 4. Team Capability Building
+
 - **Skills Training:** Team member training in automation testing skills
 - **Best Practices:** Establish and promote automation testing best practices
 - **Knowledge Sharing:** Internal team knowledge sharing and experience exchange

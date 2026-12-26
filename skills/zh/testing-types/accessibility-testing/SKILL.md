@@ -3,7 +3,7 @@ name: accessibility-testing
 description: Use this skill when you need to design accessibility testing against WCAG, keyboard navigation, and assistive technology scenarios; triggers include 可访问性测试 and accessibility testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -34,6 +34,7 @@ metadata:
 2. 建立 成功标准 ID | 用户任务/状态 | 输入方式/辅助技术/版本 | 检查步骤 | 证据类型 | 结果 表。自动扫描、键盘操作、读屏和人工视觉检查分别记录。
 3. 键盘检查实际完成导航、打开、操作、关闭并检查焦点去向；读屏检查名称/角色/状态与动态更新。不可达的关键操作按用户任务影响优先。
 4. 扫描零发现只能表示扫描范围内未发现；人工失败保留 FAIL，未执行项目保留 NOT_RUN。按准则汇总证据，不将局部扫描升级为整体合规。
+
 ## 核心约束
 
 - 按风险/业务影响排优先级，不要平均摊铺。

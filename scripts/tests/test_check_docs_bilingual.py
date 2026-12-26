@@ -10,10 +10,25 @@ from scripts.check_docs_bilingual import (
     check_registry_sources,
     check_process_artifacts,
     check_relative_links,
+    validate,
 )
 
 
 class DocsBilingualCheckTest(unittest.TestCase):
+    def test_validate_checks_sections_inside_skill_examples(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "skills/en/testing-types").mkdir(parents=True)
+            package = root / "skills/zh/testing-types/demo"
+            (package / "examples").mkdir(parents=True)
+            (package / "SKILL.md").write_text("# Demo\n\n## 常见误区\n")
+            example = package / "examples/README.md"
+            example.write_text("[帮助](../SKILL.md#故障排除)")
+            self.assertTrue(any("missing section in skills/zh/testing-types/demo/examples" in f
+                                for f in validate(root)))
+            example.write_text("[帮助](../SKILL.md#常见误区)")
+            self.assertFalse(any("missing section" in f for f in validate(root)))
+
     def test_active_governance_and_remediation_have_checked_mirrors(self):
         for stem in (
             "docs/governance/SKILL_GOVERNANCE_ROADMAP",
