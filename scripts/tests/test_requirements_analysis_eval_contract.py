@@ -50,9 +50,9 @@ class RequirementsAnalysisEvalContractTest(unittest.TestCase):
                     with self.assertRaises(ValueError): grader.grade(json.dumps(expected)+' '+claim,expected)
 
 
-    def test_plan_keeps_unverified_full_phase1_replay_open(self):
-        plan = (ROOT / "docs/superpowers/plans/2026-09-22-v1-6-match-review.md").read_text(encoding="utf-8")
-        step5 = next(line for line in plan.splitlines() if "**Step 5: Run each target Skill’s full four-case suite" in line)
-        verification = next(line for line in plan.splitlines() if "**Step 1: Run the focused governance tests" in line)
-        self.assertTrue(step5.startswith("- [ ]"), step5)
-        self.assertTrue(verification.startswith("- [ ]"), verification)
+    def test_phase1_strict_replay_is_distinct_from_historical_passes(self):
+        for suffix in ("", "_EN"):
+            review = ROOT / f"docs/governance/PHASE_1_MATCH_REVIEW{suffix}.md"
+            text = review.read_text(encoding="utf-8")
+            for marker in ("32/32", "720s", "ERROR", "INSUFFICIENT_EVIDENCE"):
+                self.assertIn(marker, text, review)

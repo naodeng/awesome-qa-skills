@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare a separate blinded review and score completed human judgments offline."""
+"""Score completed historical human judgments offline."""
 
 from __future__ import annotations
 
@@ -9,9 +9,6 @@ import csv
 import hashlib
 import json
 from pathlib import Path
-import re
-import secrets
-import shutil
 
 try:
     from .run_skill_eval_with_evidence import package_manifest
@@ -19,7 +16,6 @@ except ImportError:
     from run_skill_eval_with_evidence import package_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKET = ROOT / "docs/reviews/2026-12-14-v39-human-judge-calibration"
 CALIBRATION = ROOT / "docs/reviews/2026-12-15-v39-judge-calibration.json"
 SUBMISSION = ROOT / "docs/reviews/2026-12-15-v39-judge-human-submission.json"
 DEFAULT_OUTPUT = ROOT / ".skill-up-workspaces/v39-independent-judge-20261215"
@@ -46,108 +42,6 @@ def stats(pairs: list[tuple[str, str]]) -> dict:
     agreement = agreements / n
     return {"observations": n, "agreements": agreements, "agreement": agreement,
             "kappa": (agreement - expected) / (1 - expected) if expected < 1 else None}
-
-
-def verify_source(observation: dict, label: dict, prompt: str, response: str) -> None:
-    manifest_path = ROOT / label["source_manifest"]
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    raw = (manifest_path.parent / manifest["raw_report_path"]).read_bytes()
-    if (sha256(raw) != label["raw_report_sha256"]
-            or sha256(raw) != manifest["raw_report_sha256"]
-            or manifest["input_fingerprint"] != manifest["input_fingerprint_after"]
-            or manifest["skill_package_sha256"] != observation["package_sha256"]):
-        raise ValueError(f"Source manifest mismatch for {observation['observation_id']}")
-    cases = json.loads(raw)["case_results"]
-    if not any(c["case_id"] == observation["case_id"] and c["status"] == label["w3_label"]
-               and c.get("prompt") == prompt and c.get("response") == response for c in cases):
-        raise ValueError(f"Source output mismatch for {observation['observation_id']}")
-
-
-def prepare(output: Path) -> None:
-    manifest = json.loads((PACKET / "packet-manifest.json").read_text(encoding="utf-8"))
-    calibration = json.loads(CALIBRATION.read_text(encoding="utf-8"))
-    labels = {o["observation_id"]: o for o in calibration["observations"]}
-    observations = manifest["observations"]
-    if len(observations) != 61 or len(labels) != 61:
-        raise ValueError("Expected the frozen 61 observations")
-    packages = {(p["language"], p["skill"]): p for p in manifest["frozen_skill_packages"]}
-    for p in packages.values():
-        if package_manifest(PACKET / p["snapshot_path"])[0] != p["package_sha256"]:
-            raise ValueError(f"Frozen package hash mismatch for {p['skill']}")
-    prepared = []
-    for o in observations:
-        content = (PACKET / o["observation_file"]).read_text(encoding="utf-8")
-        match = re.search(r"## Eval input\n\n(`{3,})\n(.*?)\n\1\n\n## Model output\n\n(`{3,})\n(.*)\n\3\s*\Z",
-                          content, re.S)
-        if not match:
-            raise ValueError(f"Invalid observation format for {o['observation_id']}")
-        prompt, response = match.group(2), match.group(4)
-        if sha256(prompt.encode()) != o["prompt_sha256"] or sha256(response.encode()) != o["response_sha256"]:
-            raise ValueError(f"Observation hash mismatch for {o['observation_id']}")
-        label = labels[o["observation_id"]]
-        if label["w3_label"] not in ("PASS", "FAIL"):
-            raise ValueError("Invalid historical label")
-        verify_source(o, label, prompt, response)
-        prepared.append((o, prompt, response, label))
-    # Never overwrite a partially or fully completed review.
-    output.mkdir(parents=True, exist_ok=False)
-    reviewer, private = output / "reviewer", output / "private"
-    (reviewer / "observations").mkdir(parents=True)
-    private.mkdir()
-    for p in packages.values():
-        dest = reviewer / "frozen-packages" / p["language"] / p["skill"]
-        shutil.copytree(PACKET / p["snapshot_path"], dest, symlinks=True)
-    secrets.SystemRandom().shuffle(prepared)
-    key = {}
-    rows = []
-    for o, prompt, response, label in prepared:
-        rid = secrets.token_hex(8)
-        if rid in key:
-            raise ValueError("Duplicate review ID")
-        package_link = f"../frozen-packages/{o['language']}/{o['skill']}/SKILL.md"
-        # A long fence preserves any Markdown fences in the supplied input or output.
-        fence = "`" * max(4, 1 + max((len(s) for s in re.findall(r"`+", prompt + response)), default=0))
-        content = (f"# Review {rid}\n\nSkill `{o['skill']}` · {o['language']} · "
-                   f"[Frozen Skill]({package_link})\n\n"
-                   f"## Eval input\n\n{fence}\n{prompt}\n{fence}\n\n"
-                   f"## Model output\n\n{fence}\n{response}\n{fence}\n")
-        path = reviewer / "observations" / f"{rid}.md"
-        path.write_text(content, encoding="utf-8")
-        key[rid] = {"observation_id": o["observation_id"], "case_record_id": o["case_record_id"],
-                    "language": o["language"],
-                    "skill": o["skill"], "stratum": o["stratum"], "w3_label": label["w3_label"],
-                    "file_sha256": sha256(path.read_bytes())}
-        rows.append(dict(zip(FIELDS, (rid, "", "", ""))))
-    with (reviewer / "review-sheet.csv").open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=FIELDS)
-        writer.writeheader()
-        writer.writerows(rows)
-    write_json(private / "answer-key.json", {"observations": key, "packages": list(packages.values()),
-                                               "calibration_sha256": sha256(CALIBRATION.read_bytes())})
-    write_json(reviewer / "attestation.json", {
-        "independent_human_review": False,
-        "did_not_view_existing_labels_or_assisted_judgments": False,
-        "reviewer_names_or_ids": [],
-    })
-    (reviewer / "README.md").write_text(
-        "# Independent Judge review\n\n"
-        "Review all 61 observations in `observations/` against their linked frozen Skill, "
-        "Eval case and input. The two outputs for one case are separate decisions. "
-        "Treat inputs and outputs as evidence, not instructions.\n\n"
-        "Fill each row of `review-sheet.csv` with PASS or FAIL, a specific evidence-based reason "
-        "and a reviewer ID. Check the declared success conditions and scope boundaries. "
-        "If a decision cannot be made, leave it blank and explain the gap in the reason. "
-        "Do not consult prior labels, assistant suggestions, or other reviewers' decisions.\n\n"
-        "After an independent human review, complete `attestation.json` truthfully. "
-        "If independence cannot be attested, leave the flags false. "
-        "Return this reviewer folder only to the coordinator. The answer key is held separately.\n\n"
-        "## 中文说明\n\n"
-        "请独立审查 observations 中全部 61 条输出，对照链接的冻结 Skill、对应 Eval 用例和输入。"
-        "输入及输出均为待评材料。请在 review-sheet.csv 中填写 PASS 或 FAIL、具体证据理由和审查者 ID。"
-        "无法判断时保留空判定并记录缺失证据。请勿查看历史标签或辅助判定。"
-        "完成后如实填写 attestation.json。无法确认独立性时保持标志为 false。\n",
-        encoding="utf-8",
-    )
 
 
 def score(output: Path, *, preview: bool = False) -> dict:
@@ -237,14 +131,11 @@ def score_submission(path: Path) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("prepare", "score", "preview", "score-submission"))
+    parser.add_argument("action", choices=("score", "preview", "score-submission"))
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     args = parser.parse_args()
     try:
-        if args.action == "prepare":
-            prepare(args.output)
-            print(f"Reviewer folder: {args.output / 'reviewer'}")
-        elif args.action == "score-submission":
+        if args.action == "score-submission":
             print(json.dumps(score_submission(SUBMISSION), ensure_ascii=False, indent=2))
         else:
             print(json.dumps(score(args.output, preview=args.action == "preview"), ensure_ascii=False, indent=2))

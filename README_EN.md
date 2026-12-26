@@ -21,7 +21,7 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 **Latest release:** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest)
 
-[v3.9-RC plan and review evidence](docs/governance/V39_RC_MASTER_PLAN_EN.md)
+[Governance roadmap](docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
 
 ---
 

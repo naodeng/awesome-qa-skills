@@ -21,7 +21,7 @@
 
 **最新发布：** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest)
 
-[v3.9-RC 总体计划与审查证据](docs/governance/V39_RC_MASTER_PLAN.md)
+[治理路线图](docs/governance/SKILL_GOVERNANCE_ROADMAP.md)
 
 ---
 

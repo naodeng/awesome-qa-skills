@@ -21,12 +21,9 @@ Internal Skill documents do not use `_EN` names or per-file language switches. T
 
 ## Content Excluded from File-by-File Translation
 
-- Archived records under `docs/archive/`
-- Design and implementation records under `docs/superpowers/plans/` and `specs/` that are explicitly retained for historical traceability; plans still in progress or used for current decisions require bilingual mirrors
 - Machine-readable schemas and synthetic data shared across languages
 - Language-specific examples, references, output templates, and eval fixtures
 - Relationship graphs, metadata reports, and evaluation outputs under `docs/generated/`
-- Internal drafts, agent handoff context, and third-party license text under `docs/archive/internal/`
 
 These files may remain single-language or keep their existing bilingual content, but they must not be the only official entry for current user documentation.
 
@@ -37,14 +34,16 @@ python3 scripts/check_docs_bilingual.py --repo-root .
 bash scripts/check_skills_quality.sh
 ```
 
-The checks cover project document mirrors, two-way switches, maintained Skill-document path parity, README classification completeness, and identical zh/en testing-type directory names.
+The gate discovers bilingual Markdown under docs/ except generated/. It checks language pairs, actual switch links, local Markdown links, images and HTML anchor links. Use section links instead of references to local Markdown line numbers. `PROJECT_PAIRS` declares the existing `_ZH` template pairs.
 
-See the [Bilingual Consistency Quality Contract](./BILINGUAL_CONSISTENCY_CONTRACT_EN.md) for current executable fields and acceptance requirements.
+The gate rejects files under `docs/archive/`, `frozen-packages` copies and `transcript.json`, `events.jsonl` or `console.log` under reviews and quality evidence, and `artifacts/` or `reproduction/` run directories in quality evidence. Keep temporary plans, drafts and raw output outside the repository or in CI artifacts.
+
+The gate checks local Markdown sections and Registry document sources. See the [bilingual consistency contract](BILINGUAL_CONSISTENCY_CONTRACT_EN.md) for Skill, workflow and catalog checks.
 
 ## Ownership and retirement
 
 - README and [catalog](../catalog/skills-index_EN.md) guide discovery. Package files and Registry drive generated views. CI and scripts define executable gates. [GitHub Releases](https://github.com/naodeng/awesome-qa-skills/releases) is the repository changelog. Record package changes separately in [version history](SKILL_VERSION_HISTORY_EN.md).
-- Maintain priorities and exit criteria in the [roadmap](SKILL_GOVERNANCE_ROADMAP_EN.md). Keep detailed tasks under their existing IDs. Add current pairs to PROJECT_PAIRS in scripts/check_docs_bilingual.py and update both navigation pages together.
+- The [roadmap](SKILL_GOVERNANCE_ROADMAP_EN.md) owns priorities and acceptance criteria. Register required entry points in `PROJECT_PAIRS` to catch simultaneous removal of both languages.
 - Date reviews as YYYY-MM-DD-topic.md with an English mirror. Close a snapshot in place with a successor link. Preserve evidence and open items. Check links, script consumers and replacements before deletion. Keep uncertain records pending.
 
 <a id="cleanup-ledger"></a>
@@ -60,5 +59,5 @@ Current status and future tasks live in the [governance roadmap](SKILL_GOVERNANC
 | Superseded process plans | Seven plans and one handoff copy totaling 66,940 bytes were retired; four earlier plans covered tool-specific Skills, role/stage Skills and two old CLI plans. Historical versions remain in Git and do not establish current acceptance. |
 | Distribution experiments | Fifteen measurement files were merged into evidence/skill-distribution/2026-12-19-baseline/measurements.json; runs, failures, traces and integrity evidence remain. Cleanup does not establish clone performance gains. |
 | Cleanup process report | Its unique rules and evidence index are merged into this policy, with current tasks in the roadmap. The duplicate report pair is retired; details remain in its [Git version](https://github.com/naodeng/awesome-qa-skills/blob/ca23ecbe/docs/reviews/2026-12-19-process-document-cleanup_EN.md). |
-
-Retain historical outputs, repeated attempts, frozen annotation materials, source hashes and unresolved issues. Keep material whose redundancy is uncertain or that has script/test consumers.
+| Historical plans and evaluations | The [pre-cleanup snapshot](https://github.com/naodeng/awesome-qa-skills/tree/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs) retains superseded plans, batch reports and the unblinded W3 packet. Registry sources, score dimensions and calibration JSON remain available. Run `python3 scripts/v39_independent_judge_review.py score-submission` to recompute the original submission offline. Packet preparation retired with the snapshot. |
+| Raw run directories | The [evidence index](../../evidence/skill-quality/README_EN.md) identifies the scope and location of October experiments. Retain necessary conclusions, hashes, failures and open issues. |

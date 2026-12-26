@@ -1,3 +1,0 @@
-Reading additional input from stdin...
-2026-10-03T11:24:55.189978Z  WARN codex_core_plugins::manager: failed to warm featured plugin ids cache error=failed to send remote featured plugin request to https://chatgpt.com/backend-api/plugins/featured?platform=codex: error sending request for url (https://chatgpt.com/backend-api/plugins/featured?platform=codex)
-2026-10-03T11:25:31.528878Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf("<USER_HOME>/.codex/shell_snapshots/01a10182-8c0f-7af3-9dd7-42d52b0ae2af.1791026697116421000.sh"): Os { code: 2, kind: NotFound, message: "No such file or directory" }

@@ -18,8 +18,8 @@
 - Lower-language static-total ranges across all 307 items (including partial items without bands): >=80 **307**, 70–79 **0**, 60–69 **0**, <60 **0**. Do not report the partial-item threshold buckets as formal band counts.
 - Lower-language static totals range **80–95**; mean EN **88.1**, mean ZH **85.2**.
 - ZH totals: all **139/139** previously below 80 were remediated; all **307/307** ZH Skills now score ≥80. All lower-language canonical static totals now reach 80. These items remain unbanded.
-- The historical W3 audit covered **262/262 language targets and 806/806 case IDs** on old hashes; PASS-only, FAIL-only, and one PASS/FAIL conflict remain recorded. Every target folder changed during this pass, so these results do not represent current packages. Raw manifests, readiness, and outcomes were not rewritten. W3 was not rerun; current-hash coverage is **0/262 targets and 0/806 cases**. See the [historical W3 coverage audit](2026-12-07-v39-w3-stability-sampling_EN.md).
-- The submitted human blind review meets thresholds on self-attestation at 57/61, κ 0.8691 and 20/20 boundary agreement. See the [human submission](2026-12-15-v39-judge-human-submission_EN.md).
+- The historical W3 audit covered **262/262 language targets and 806/806 case IDs** on old hashes; PASS-only, FAIL-only, and one PASS/FAIL conflict remain recorded. Every target folder changed during this pass, so these results do not represent current packages. Raw manifests, readiness, and outcomes were not rewritten. W3 was not rerun; current-hash coverage is **0/262 targets and 0/806 cases**. See the [historical W3 coverage audit](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-07-v39-w3-stability-sampling_EN.md).
+- The submitted human blind review meets thresholds on self-attestation at 57/61, κ 0.8691 and 20/20 boundary agreement. See the [human submission](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-judge-human-submission_EN.md).
 
 ## Scoring method
 
@@ -5403,10 +5403,10 @@ These 139 items had a pre-remediation static ZH total below 80. Each was rerated
 
 ## Outstanding work
 
-- The historical AI-assisted review had 18 disagreements. The later human submission meets calibration thresholds on self-attestation; see the [human submission](2026-12-15-v39-judge-human-submission_EN.md).
+- The historical AI-assisted review had 18 disagreements. The later human submission meets calibration thresholds on self-attestation; see the [human submission](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-judge-human-submission_EN.md).
 - W3 was not rerun by user decision. To restore `SCORED` or assign bands to the current package versions, run W3 against the new hashes later while preserving the old outcomes.
 - This report and the Registry are committed and pushed with PR #54.
 
-Dec 15 calibration remediation. Fourteen Skill pairs were revised and patch versions bumped. See the [remediation record](2026-12-15-v39-judge-remediation_EN.md). Historical scores and W3 labels are retained. Affected static Eval Coverage was reviewed and bilingual planning scores changed from 8/10 to 6/10. Human calibration later met thresholds on self-attestation. Current-package execution evidence remains incomplete, so M6 remains open.
+Dec 15 calibration remediation. Fourteen Skill pairs were revised and patch versions bumped. See the [remediation record](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-judge-remediation_EN.md). Historical scores and W3 labels are retained. Affected static Eval Coverage was reviewed and bilingual planning scores changed from 8/10 to 6/10. Human calibration later met thresholds on self-attestation. Current-package execution evidence remains incomplete, so M6 remains open.
 
-Dec 15 canonical follow-up. Five remaining low totals were remediated and rerated. Ten focused development cases passed on the final packages, one round each. See the [follow-up](2026-12-15-v39-canonical-score-followup_EN.md). W3 was not rerun.
+Dec 15 canonical follow-up. Five remaining low totals were remediated and rerated. Ten focused development cases passed on the final packages, one round each. See the [follow-up](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-canonical-score-followup_EN.md). W3 was not rerun.

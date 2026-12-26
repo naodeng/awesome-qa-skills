@@ -7,6 +7,8 @@ from scripts.check_docs_bilingual import (
     check_catalog,
     check_chinese_readme_metadata_leak,
     check_project_pairs,
+    check_registry_sources,
+    check_process_artifacts,
     check_relative_links,
 )
 
@@ -15,7 +17,7 @@ class DocsBilingualCheckTest(unittest.TestCase):
     def test_active_governance_and_remediation_have_checked_mirrors(self):
         for stem in (
             "docs/governance/SKILL_GOVERNANCE_ROADMAP",
-            "docs/governance/V39_RC_FOLLOWUP_PLAN",
+            "docs/governance/DOCUMENTATION_POLICY",
             "docs/reviews/2026-12-19-v22-audit-remediation",
             "docs/reviews/2026-12-20-v22-business-eval-batches",
         ):
@@ -43,148 +45,78 @@ class DocsBilingualCheckTest(unittest.TestCase):
         )
 
     def test_current_review_reports_are_registered_as_bilingual_pairs(self):
-        expected_pairs = (
-            (
-                "docs/reviews/2026-09-10-requirement-strategy-governance.md",
-                "docs/reviews/2026-09-10-requirement-strategy-governance_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-06-all-skills-review.md",
-                "docs/reviews/2026-10-06-all-skills-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-07-all-skills-repair-review.md",
-                "docs/reviews/2026-10-07-all-skills-repair-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md",
-                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-first-batch.md",
-                "docs/reviews/2026-11-30-v3.9-rc-first-batch_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-2.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-2_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-3.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-3_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-4.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-4_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness.md",
-                "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-eval-results.md",
-                "docs/reviews/2026-11-30-v3.9-rc-eval-results_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-m0-closeout.md",
-                "docs/reviews/2026-11-30-v3.9-rc-m0-closeout_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-5.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-5_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-6.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-6_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md",
-                "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-06-v39-p1-capability-overlap-review.md",
-                "docs/reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-06-v39-script-grader-calibration.md",
-                "docs/reviews/2026-12-06-v39-script-grader-calibration_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-07-v39-qa115-dependency-eval.md",
-                "docs/reviews/2026-12-07-v39-qa115-dependency-eval_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-07-v39-w3-stability-sampling.md",
-                "docs/reviews/2026-12-07-v39-w3-stability-sampling_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-14-v39-human-judge-calibration/README.md",
-                "docs/reviews/2026-12-14-v39-human-judge-calibration/README_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-14-v39-quality-score-batch-01.md",
-                "docs/reviews/2026-12-14-v39-quality-score-batch-01_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-14-v39-quality-score-final.md",
-                "docs/reviews/2026-12-14-v39-quality-score-final_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-canonical-score-followup.md",
-                "docs/reviews/2026-12-15-v39-canonical-score-followup_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-independent-review-preparation.md",
-                "docs/reviews/2026-12-15-v39-independent-review-preparation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-assisted-recheck.md",
-                "docs/reviews/2026-12-15-v39-judge-assisted-recheck_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-calibration.md",
-                "docs/reviews/2026-12-15-v39-judge-calibration_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-human-submission.md",
-                "docs/reviews/2026-12-15-v39-judge-human-submission_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-remediation.md",
-                "docs/reviews/2026-12-15-v39-judge-remediation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-07-review-runtime-followup.md",
-                "docs/reviews/2026-10-07-review-runtime-followup_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-08-review-runtime-continuation.md",
-                "docs/reviews/2026-10-08-review-runtime-continuation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-09-free-qa-skills-learning-review.md",
-                "docs/reviews/2026-10-09-free-qa-skills-learning-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-16-ai-native-qa-development-landscape.md",
-                "docs/reviews/2026-10-16-ai-native-qa-development-landscape_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-16-all-skills-review-update.md",
-                "docs/reviews/2026-10-16-all-skills-review-update_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-25-github-qa-skills-iteration-research.md",
-                "docs/reviews/2026-10-25-github-qa-skills-iteration-research_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-23-ai-native-qa-skill-gap-review.md",
-                "docs/reviews/2026-11-23-ai-native-qa-skill-gap-review_EN.md",
-            ),
-        )
+        for stem in (
+            "2026-12-06-v39-p1-capability-overlap-review",
+            "2026-12-07-v39-qa115-dependency-eval",
+            "2026-12-14-v39-quality-score-final",
+            "2026-12-19-skill-distribution-performance-review",
+        ):
+            self.assertIn((f"docs/reviews/{stem}.md", f"docs/reviews/{stem}_EN.md"), PROJECT_PAIRS)
 
-        for pair in expected_pairs:
-            with self.subTest(pair=pair):
-                self.assertIn(pair, PROJECT_PAIRS)
+    def test_unregistered_docs_are_checked_in_both_directions(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "docs").mkdir()
+            (root / "docs/new.md").write_text("# New")
+            (root / "docs/orphan_EN.md").write_text("# Orphan")
+            findings = check_project_pairs(root)
+            self.assertIn("missing English mirror: docs/new_EN.md", findings)
+            self.assertIn("missing primary document: docs/orphan.md", findings)
+
+    def test_switch_must_link_to_the_actual_peer(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "README.md").write_text("[README_EN.md](other.md)")
+            (root / "README_EN.md").write_text('<a href="./README.md">中文</a>')
+            findings = check_project_pairs(root)
+            self.assertIn("missing English switch link: README.md", findings)
+            self.assertNotIn("missing Chinese switch link: README_EN.md", findings)
+
+    def test_draft_and_raw_run_files_are_rejected_but_summaries_are_allowed(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            unwanted = (
+                "docs/archive/internal/draft.md",
+                "docs/reviews/sample/frozen-packages/en/example/SKILL.md",
+                "evidence/skill-quality/sample/artifacts/transcript.json",
+            )
+            for rel in (*unwanted, "evidence/skill-quality/sample/summary.json"):
+                (root / rel).parent.mkdir(parents=True, exist_ok=True)
+                (root / rel).write_text("example")
+            self.assertCountEqual(check_process_artifacts(root),
+                                  [f"process artifact in repository: {rel}" for rel in unwanted])
+
+    def test_local_doc_line_numbers_and_missing_html_targets_fail(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "guide.md").write_text(
+                '## Overview\n[old](guide.md#L4-L6) [ok](guide.md#overview) <a href="./missing.md">x</a>'
+            )
+            self.assertCountEqual(check_relative_links(root, ("guide.md",)), [
+                "unstable document line link in guide.md: guide.md#L4-L6",
+                "broken relative link in guide.md: ./missing.md",
+            ])
+
+    def test_sections_support_chinese_duplicates_and_explicit_ids(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "guide.md").write_text(
+                '## 中文 Guide\n## 中文 Guide\n<a id="ledger"></a>\n'
+                '[one](#中文-guide) [two](#中文-guide-1) [id](#ledger) [missing](#stale)\n'
+                '```md\n## Stale\n```\n', encoding="utf-8"
+            )
+            self.assertEqual(check_relative_links(root, ("guide.md",)),
+                             ["missing section in guide.md: #stale"])
+
+    def test_registry_sources_survive_pair_retirement(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry = root / "docs/governance/skill-governance-registry.yaml"
+            registry.parent.mkdir(parents=True)
+            registry.write_text('{"source": "docs/decision.md#v1", "url": "https://example.org/docs/external.md"}')
+            self.assertEqual(check_registry_sources(root), ["missing registry source: docs/decision.md"])
+            (root / "docs/decision.md").write_text("# V1")
+            self.assertEqual(check_registry_sources(root), [])
 
     def test_sqet_entrypoints_are_registered_as_bilingual_project_pairs(self):
         expected_pairs = (
@@ -221,7 +153,6 @@ class DocsBilingualCheckTest(unittest.TestCase):
             ("docs/skill-quality-engineering/templates/JUDGE_CALIBRATION_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/JUDGE_CALIBRATION_TEMPLATE.md"),
             ("docs/skill-quality-engineering/templates/PILOT_DECISION_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/PILOT_DECISION_TEMPLATE.md"),
             ("docs/skill-quality-engineering/WORKED_EXAMPLE.md", "docs/skill-quality-engineering/WORKED_EXAMPLE_EN.md"),
-            ("docs/skill-quality-engineering/CURRENT_EVIDENCE_REVIEW.md", "docs/skill-quality-engineering/CURRENT_EVIDENCE_REVIEW_EN.md"),
             ("docs/skill-quality-engineering/PRACTICE_GUIDE.md", "docs/skill-quality-engineering/PRACTICE_GUIDE_EN.md"),
             ("docs/skill-quality-engineering/templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE.md"),
             ("docs/skill-quality-engineering/templates/SKILL_EVIDENCE_REPORT_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md"),

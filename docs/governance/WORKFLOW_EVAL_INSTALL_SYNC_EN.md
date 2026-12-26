@@ -2,9 +2,9 @@
 
 # Workflow / Eval / Installation Synchronization Checklist
 
-This checklist keeps the physical paths, bilingual directories, minimum Eval artifacts, and installation entry points for the 15 current `testing-workflows` packages together. They include a router, staged Workflows, and quality-perspective collections; this checklist is documentation and structural evidence, not proof that each package ran in a real project.
+This checklist keeps the physical paths, bilingual directories, minimum Eval artifacts, and installation entry points for all `testing-workflows` packages together. They include a router, staged Workflows, and quality-perspective collections; this checklist is documentation and structural evidence, not proof that each package ran in a real project.
 
-## 25 `testing-workflows` packages
+## `testing-workflows` packages
 
 | Workflow | Chinese path | English path | Eval structure |
 | --- | --- | --- | --- |
@@ -23,6 +23,16 @@ This checklist keeps the physical paths, bilingual directories, minimum Eval art
 | `tdd-quality-workflow` | `skills/zh/testing-workflows/tdd-quality-workflow` | `skills/en/testing-workflows/tdd-quality-workflow` | `eval.yaml` + three case classes |
 | `technical-quality-perspective` | `skills/zh/testing-workflows/technical-quality-perspective` | `skills/en/testing-workflows/technical-quality-perspective` | `eval.yaml` + three case classes |
 | `ux-quality-perspective` | `skills/zh/testing-workflows/ux-quality-perspective` | `skills/en/testing-workflows/ux-quality-perspective` | `eval.yaml` + three case classes |
+| `new-feature-testing-workflow` | `skills/zh/testing-workflows/new-feature-testing-workflow` | `skills/en/testing-workflows/new-feature-testing-workflow` | `evals/eval.yaml` |
+| `bug-fix-verification-workflow` | `skills/zh/testing-workflows/bug-fix-verification-workflow` | `skills/en/testing-workflows/bug-fix-verification-workflow` | `evals/eval.yaml` |
+| `regression-testing-workflow` | `skills/zh/testing-workflows/regression-testing-workflow` | `skills/en/testing-workflows/regression-testing-workflow` | `evals/eval.yaml` |
+| `api-testing-workflow` | `skills/zh/testing-workflows/api-testing-workflow` | `skills/en/testing-workflows/api-testing-workflow` | `evals/eval.yaml` |
+| `exploratory-testing-workflow` | `skills/zh/testing-workflows/exploratory-testing-workflow` | `skills/en/testing-workflows/exploratory-testing-workflow` | `evals/eval.yaml` |
+| `performance-testing-workflow` | `skills/zh/testing-workflows/performance-testing-workflow` | `skills/en/testing-workflows/performance-testing-workflow` | `evals/eval.yaml` |
+| `security-testing-workflow` | `skills/zh/testing-workflows/security-testing-workflow` | `skills/en/testing-workflows/security-testing-workflow` | `evals/eval.yaml` |
+| `mobile-testing-workflow` | `skills/zh/testing-workflows/mobile-testing-workflow` | `skills/en/testing-workflows/mobile-testing-workflow` | `evals/eval.yaml` |
+| `e2e-testing-workflow` | `skills/zh/testing-workflows/e2e-testing-workflow` | `skills/en/testing-workflows/e2e-testing-workflow` | `evals/eval.yaml` |
+| `automation-development-workflow` | `skills/zh/testing-workflows/automation-development-workflow` | `skills/en/testing-workflows/automation-development-workflow` | `evals/eval.yaml` |
 
 ## Installation entry points
 
@@ -51,14 +61,3 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/en/
 - [Quality Score and minimum Eval contract](./QUALITY_SCORE_EVAL_CONTRACT_EN.md)
 - [Bilingual consistency contract](./BILINGUAL_CONSISTENCY_CONTRACT_EN.md)
 - [v1.4 closeout](./PHASE_0_V1_4_CLOSEOUT_EN.md)
-
-- `new-feature-testing-workflow` · `skills/zh/testing-workflows/new-feature-testing-workflow` · `skills/en/testing-workflows/new-feature-testing-workflow` · evals/eval.yaml
-- `bug-fix-verification-workflow` · `skills/zh/testing-workflows/bug-fix-verification-workflow` · `skills/en/testing-workflows/bug-fix-verification-workflow` · evals/eval.yaml
-- `regression-testing-workflow` · `skills/zh/testing-workflows/regression-testing-workflow` · `skills/en/testing-workflows/regression-testing-workflow` · evals/eval.yaml
-- `api-testing-workflow` · `skills/zh/testing-workflows/api-testing-workflow` · `skills/en/testing-workflows/api-testing-workflow` · evals/eval.yaml
-- `exploratory-testing-workflow` · `skills/zh/testing-workflows/exploratory-testing-workflow` · `skills/en/testing-workflows/exploratory-testing-workflow` · evals/eval.yaml
-- `performance-testing-workflow` · `skills/zh/testing-workflows/performance-testing-workflow` · `skills/en/testing-workflows/performance-testing-workflow` · evals/eval.yaml
-- `security-testing-workflow` · `skills/zh/testing-workflows/security-testing-workflow` · `skills/en/testing-workflows/security-testing-workflow` · evals/eval.yaml
-- `mobile-testing-workflow` · `skills/zh/testing-workflows/mobile-testing-workflow` · `skills/en/testing-workflows/mobile-testing-workflow` · evals/eval.yaml
-- `e2e-testing-workflow` · `skills/zh/testing-workflows/e2e-testing-workflow` · `skills/en/testing-workflows/e2e-testing-workflow` · evals/eval.yaml
-- `automation-development-workflow` · `skills/zh/testing-workflows/automation-development-workflow` · `skills/en/testing-workflows/automation-development-workflow` · evals/eval.yaml
