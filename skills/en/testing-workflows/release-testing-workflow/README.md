@@ -10,18 +10,10 @@ Need a structured release testing workflow flow instead of a single testing task
 2. In your AI tool, call `@skill release-testing-workflow`, then add your real project context and goal.
 3. If you need a specific output format (table, checklist, report), include it directly in your request.
 
-## One-Click Install Script
+## Installation
 
-Run from the repository root:
-
-### macOS / Linux
+Use `npx skills` to install the English package in the current project. Add `-g` for a global installation. Choose one language per target.
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang en --skill release-testing-workflow
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang en -Skill release-testing-workflow
+npx skills add naodeng/awesome-qa-skills --skill release-testing-workflow
 ```

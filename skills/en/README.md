@@ -38,6 +38,21 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | AI Feature Release Workflow | [`ai-feature-release-workflow`](testing-workflows/ai-feature-release-workflow/) |
 | Multi-Role Quality Synthesis | [`multi-role-quality-synthesis`](testing-workflows/multi-role-quality-synthesis/) |
 
+### Specialist workflows
+
+| Skill | Directory |
+| --- | --- |
+| New feature testing workflow | [`new-feature-testing-workflow`](testing-workflows/new-feature-testing-workflow/) |
+| Bug fix verification workflow | [`bug-fix-verification-workflow`](testing-workflows/bug-fix-verification-workflow/) |
+| Regression testing workflow | [`regression-testing-workflow`](testing-workflows/regression-testing-workflow/) |
+| API testing workflow | [`api-testing-workflow`](testing-workflows/api-testing-workflow/) |
+| Exploratory testing workflow | [`exploratory-testing-workflow`](testing-workflows/exploratory-testing-workflow/) |
+| Performance testing workflow | [`performance-testing-workflow`](testing-workflows/performance-testing-workflow/) |
+| Security testing workflow | [`security-testing-workflow`](testing-workflows/security-testing-workflow/) |
+| Mobile testing workflow | [`mobile-testing-workflow`](testing-workflows/mobile-testing-workflow/) |
+| End to end testing workflow | [`e2e-testing-workflow`](testing-workflows/e2e-testing-workflow/) |
+| Automation development workflow | [`automation-development-workflow`](testing-workflows/automation-development-workflow/) |
+
 ## Four Capability Stages × R&D and Testing Lifecycle
 
 ### Core QA Skills — Quality foundation
@@ -80,7 +95,6 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Test Obligation Extraction | [`test-obligation-extraction`](testing-types/test-obligation-extraction/) |
 | Test Oracle Design | [`test-oracle-design`](testing-types/test-oracle-design/) |
 | Fake Test Detection | [`fake-test-detection`](testing-types/fake-test-detection/) |
-
 | Test Oracle Validation | [`test-oracle-validation`](testing-types/test-oracle-validation/) |
 | Test Implementation Coupling Review | [`test-implementation-coupling-review`](testing-types/test-implementation-coupling-review/) |
 | Test Mock Effectiveness Analysis | [`test-mock-effectiveness-analysis`](testing-types/test-mock-effectiveness-analysis/) |
@@ -89,6 +103,7 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Test Boundary Coverage Review | [`test-boundary-coverage-review`](testing-types/test-boundary-coverage-review/) |
 | Test Negative Path Effectiveness | [`test-negative-path-effectiveness`](testing-types/test-negative-path-effectiveness/) |
 | Test Coverage Illusion Analysis | [`test-coverage-illusion-analysis`](testing-types/test-coverage-illusion-analysis/) |
+
 #### Test Execution and Analysis
 
 | Skill | Directory |
@@ -106,12 +121,12 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | AI Test Repair | [`ai-test-repair`](testing-types/ai-test-repair/) |
 | Test Repair Validation | [`test-repair-validation`](testing-types/test-repair-validation/) |
 | Self-Healing Test Review | [`self-healing-test-review`](testing-types/self-healing-test-review/) |
-
 | Contract Drift Analysis | [`contract-drift-analysis`](testing-types/contract-drift-analysis/) |
 | Business Workflow Testing | [`business-workflow-testing`](testing-types/business-workflow-testing/) |
 | Cross-System E2E Testing | [`cross-system-e2e-testing`](testing-types/cross-system-e2e-testing/) |
 | Distributed Transaction Testing | [`distributed-transaction-testing`](testing-types/distributed-transaction-testing/) |
 | Business State Consistency Testing | [`business-state-consistency-testing`](testing-types/business-state-consistency-testing/) |
+
 #### Release, Defects, and Reporting
 
 | Skill | Directory |
@@ -201,7 +216,6 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Test Runtime Optimization | [`test-runtime-optimization`](testing-types/test-runtime-optimization/) |
 | Test Maintenance Cost Analysis | [`test-maintenance-cost-analysis`](testing-types/test-maintenance-cost-analysis/) |
 | Quality Productivity Metrics | [`quality-productivity-metrics`](testing-types/quality-productivity-metrics/) |
-
 | Evaluation Regression Analysis | [`evaluation-regression-analysis`](testing-types/evaluation-regression-analysis/) |
 | Evaluation Failure Taxonomy | [`evaluation-failure-taxonomy`](testing-types/evaluation-failure-taxonomy/) |
 | Evaluation Result Variance Analysis | [`evaluation-result-variance-analysis`](testing-types/evaluation-result-variance-analysis/) |
@@ -222,6 +236,7 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Cross-Provider Evaluation | [`cross-provider-evaluation`](testing-types/cross-provider-evaluation/) |
 | Evaluation Cost Optimization | [`evaluation-cost-optimization`](testing-types/evaluation-cost-optimization/) |
 | Evaluation Replay Validation | [`evaluation-replay-validation`](testing-types/evaluation-replay-validation/) |
+
 #### Development and Continuous Integration
 
 | Skill | Directory |
@@ -239,11 +254,11 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | API Rate Limit Testing | [`api-rate-limit-testing`](testing-types/api-rate-limit-testing/) |
 | API Version Compatibility Testing | [`api-version-compatibility-testing`](testing-types/api-version-compatibility-testing/) |
 | API Error Contract Testing | [`api-error-contract-testing`](testing-types/api-error-contract-testing/) |
-
 | AI Code Change Verification | [`ai-code-change-verification`](testing-types/ai-code-change-verification/) |
 | Agent-Generated PR Validation | [`agent-generated-pr-validation`](testing-types/agent-generated-pr-validation/) |
 | AI Bugfix Verification | [`ai-bugfix-verification`](testing-types/ai-bugfix-verification/) |
 | AI-Generated Code Verification | [`ai-generated-code-verification`](testing-types/ai-generated-code-verification/) |
+
 #### Test Data and Automation Implementation
 
 | Skill | Directory |
@@ -266,13 +281,13 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | UI Test Wait Strategy Review | [`ui-test-wait-strategy-review`](testing-types/ui-test-wait-strategy-review/) |
 | Visual Regression Testing | [`visual-regression-testing`](testing-types/visual-regression-testing/) |
 | Cross-Browser Testing | [`cross-browser-testing`](testing-types/cross-browser-testing/) |
-
 | Data Pipeline Testing | [`data-pipeline-testing`](testing-types/data-pipeline-testing/) |
 | Data Reconciliation Testing | [`data-reconciliation-testing`](testing-types/data-reconciliation-testing/) |
 | Data Migration Validation | [`data-migration-validation`](testing-types/data-migration-validation/) |
 | Data Quality Rule Design | [`data-quality-rule-design`](testing-types/data-quality-rule-design/) |
 | CDC Consistency Testing | [`cdc-consistency-testing`](testing-types/cdc-consistency-testing/) |
 | Test Environment Readiness Review | [`test-environment-readiness-review`](testing-types/test-environment-readiness-review/) |
+
 #### Test Execution and Regression Intelligence
 
 | Skill | Directory |
@@ -331,7 +346,6 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Skill | Directory |
 | --- | --- |
 | AI Feature Testing | [`ai-feature-testing`](testing-types/ai-feature-testing/) |
-
 | AI Coding Task Quality Review | [`ai-coding-task-quality-review`](testing-types/ai-coding-task-quality-review/) |
 | AI Implementation Plan Review | [`ai-implementation-plan-review`](testing-types/ai-implementation-plan-review/) |
 | AI Test Generation Strategy | [`ai-test-generation-strategy`](testing-types/ai-test-generation-strategy/) |
@@ -343,6 +357,7 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | AI E2E Test Generation | [`ai-e2e-test-generation`](testing-types/ai-e2e-test-generation/) |
 | AI Test Data Synthesis | [`ai-test-data-synthesis`](testing-types/ai-test-data-synthesis/) |
 | AI Test Generation Benchmarking | [`ai-test-generation-benchmarking`](testing-types/ai-test-generation-benchmarking/) |
+
 #### LLM and Prompt Evaluation Design
 
 | Skill | Directory |
@@ -355,9 +370,6 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | RAG Retrieval Testing | [`rag-retrieval-testing`](testing-types/rag-retrieval-testing/) |
 | LLM Hallucination Testing | [`llm-hallucination-testing`](testing-types/llm-hallucination-testing/) |
 | LLM Consistency Testing | [`llm-consistency-testing`](testing-types/llm-consistency-testing/) |
-
-> `prompt-regression-testing` is an enhancement mode named `prompt-regression` inside `prompt-testing`; no alias directory is created.
-
 | LLM Groundedness Evaluation | [`llm-groundedness-evaluation`](testing-types/llm-groundedness-evaluation/) |
 | LLM Faithfulness Evaluation | [`llm-faithfulness-evaluation`](testing-types/llm-faithfulness-evaluation/) |
 | LLM Long-Context Evaluation | [`llm-long-context-evaluation`](testing-types/llm-long-context-evaluation/) |
@@ -375,6 +387,9 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | RAG Knowledge Freshness Testing | [`rag-knowledge-freshness-testing`](testing-types/rag-knowledge-freshness-testing/) |
 | RAG Failure Diagnosis | [`rag-failure-diagnosis`](testing-types/rag-failure-diagnosis/) |
 | Multimodal AI Evaluation | [`multimodal-ai-evaluation`](testing-types/multimodal-ai-evaluation/) |
+
+> `prompt-regression-testing` is an enhancement mode named `prompt-regression` inside `prompt-testing`; no alias directory is created.
+
 #### Agent, Tool, and Safety Testing
 
 | Skill | Directory |
@@ -400,7 +415,6 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Agent Long-Running Testing | [`agent-long-running-testing`](testing-types/agent-long-running-testing/) |
 | Multi-Agent Testing | [`multi-agent-testing`](testing-types/multi-agent-testing/) |
 | AI Safety Testing | [`ai-safety-testing`](testing-types/ai-safety-testing/) |
-
 | Agent Scope Drift Review | [`agent-scope-drift-review`](testing-types/agent-scope-drift-review/) |
 | Agent Task Completion Verification | [`agent-task-completion-verification`](testing-types/agent-task-completion-verification/) |
 | AI Data Leakage Testing | [`ai-data-leakage-testing`](testing-types/ai-data-leakage-testing/) |
@@ -426,6 +440,7 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Multi-Agent Error Propagation Testing | [`multi-agent-error-propagation-testing`](testing-types/multi-agent-error-propagation-testing/) |
 | Multi-Agent Responsibility Tracing | [`multi-agent-responsibility-tracing`](testing-types/multi-agent-responsibility-tracing/) |
 | Judge Prompt Injection Testing | [`judge-prompt-injection-testing`](testing-types/judge-prompt-injection-testing/) |
+
 ## Skill Engineering (Cross-cutting Governance)
 
 | Skill | Directory |
@@ -438,16 +453,3 @@ Each language provides **317** Skills: 25 workflows + 286 testing types + 6 Skil
 | Skill Supply-Chain Security Review | [`skill-security-review`](skill-engineering/skill-security-review/) |
 
 Physical directories do not change with logical classification. See the [complete English index](../../docs/catalog/skills-index_EN.md).
-
-## Specialist workflows
-
-- [New feature testing workflow](testing-workflows/new-feature-testing-workflow/)
-- [Bug fix verification workflow](testing-workflows/bug-fix-verification-workflow/)
-- [Regression testing workflow](testing-workflows/regression-testing-workflow/)
-- [API testing workflow](testing-workflows/api-testing-workflow/)
-- [Exploratory testing workflow](testing-workflows/exploratory-testing-workflow/)
-- [Performance testing workflow](testing-workflows/performance-testing-workflow/)
-- [Security testing workflow](testing-workflows/security-testing-workflow/)
-- [Mobile testing workflow](testing-workflows/mobile-testing-workflow/)
-- [End to end testing workflow](testing-workflows/e2e-testing-workflow/)
-- [Automation development workflow](testing-workflows/automation-development-workflow/)

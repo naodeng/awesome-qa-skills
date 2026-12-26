@@ -18,8 +18,8 @@
 - 307 项较低语言静态总分区间（包含尚未赋等级的部分评分项）：≥80 **307**，70–79 **0**，60–69 **0**，<60 **0**；不得把部分评分项的区间计数称为正式等级分布。
 - 较低语言静态分范围 **80–95**；EN 平均 **88.1**，ZH 平均 **85.2**。
 - ZH 总分：修复前低于 80 的 **139/139** 项已修复；全库 **307/307** 个 ZH Skill 当前均 ≥80。全部 canonical 静态总分均达到 80；这些项目仍无正式等级。
-- 历史 W3 审计曾覆盖旧哈希下的 **262/262 language targets、806/806 case IDs**，其中 PASS-only、FAIL-only 与 1 个 PASS/FAIL 冲突均保留；由于本轮所有目标包目录均有内容变更，旧结果不再代表当前包。Raw manifest、readiness 和原始结果未改写。本轮未重跑 W3；当前哈希覆盖为 **0/262 targets、0/806 cases**。详见 [历史 W3 覆盖审计](2026-12-07-v39-w3-stability-sampling.md)。
-- 人工盲审按署名自述达到阈值，一致率 57/61、κ 0.8691、边界 20/20。详见[人工提交记录](2026-12-15-v39-judge-human-submission.md)。
+- 历史 W3 审计曾覆盖旧哈希下的 **262/262 language targets、806/806 case IDs**，其中 PASS-only、FAIL-only 与 1 个 PASS/FAIL 冲突均保留；由于本轮所有目标包目录均有内容变更，旧结果不再代表当前包。Raw manifest、readiness 和原始结果未改写。本轮未重跑 W3；当前哈希覆盖为 **0/262 targets、0/806 cases**。详见 [历史 W3 覆盖审计](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-07-v39-w3-stability-sampling.md)。
+- 人工盲审按署名自述达到阈值，一致率 57/61、κ 0.8691、边界 20/20。详见[人工提交记录](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-judge-human-submission.md)。
 
 ## 评分口径
 
@@ -5403,10 +5403,10 @@ Registry #176 · 状态 `PARTIALLY_SCORED` · EN **88/100** · ZH **87/100** · 
 
 ## 未完成事项
 
-- 历史 AI 辅助审查有 18 条分歧。后续人工提交按署名自述达到校准阈值，见[人工提交记录](2026-12-15-v39-judge-human-submission.md)。
+- 历史 AI 辅助审查有 18 条分歧。后续人工提交按署名自述达到校准阈值，见[人工提交记录](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-judge-human-submission.md)。
 - 用户要求本轮不重跑 W3；如之后需要为新版本恢复 `SCORED`/等级，应另行执行当前包 W3 并保留现有 FAIL。
 - 本报告与 Registry 已随 PR #54 提交并推送。
 
-2026-12-15 校准修复更新。已修订 14 对 Skill 并升 patch 版本，详见[分歧修复记录](2026-12-15-v39-judge-remediation.md)。历史评分与 W3 标签保留。已复核受影响的静态 Eval Coverage，计划评估双语由 8/10 调为 6/10。后续人工校准按自述达标。当前包运行证据仍不完整，M6 保持开放。
+2026-12-15 校准修复更新。已修订 14 对 Skill 并升 patch 版本，详见[分歧修复记录](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-judge-remediation.md)。历史评分与 W3 标签保留。已复核受影响的静态 Eval Coverage，计划评估双语由 8/10 调为 6/10。后续人工校准按自述达标。当前包运行证据仍不完整，M6 保持开放。
 
-2026-12-15 canonical 复核。剩余 5 项已修复并重评。最终包的 10 个开发定向用例各单轮通过，详见[复核记录](2026-12-15-v39-canonical-score-followup.md)。未重跑 W3。
+2026-12-15 canonical 复核。剩余 5 项已修复并重评。最终包的 10 个开发定向用例各单轮通过，详见[复核记录](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-15-v39-canonical-score-followup.md)。未重跑 W3。

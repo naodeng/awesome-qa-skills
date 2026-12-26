@@ -159,15 +159,19 @@ If the main goal is identifiable, give the best current primary, mark assumption
 ## Output
 
 ### 1. Primary Recommendation
+
 - skill name + one-line purpose
 
 ### 2. Optional Supporting Skill
+
 - skill name + why; or “none”
 
 ### 3. Why This Fits
+
 - 3–6 short bullets tied to decision rules
 
 ### 4. Next Step Plan
+
 - inputs to bring into the primary skill
 - expected output
 - if support exists: order of use

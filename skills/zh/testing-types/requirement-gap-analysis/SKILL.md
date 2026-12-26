@@ -3,7 +3,7 @@ name: requirement-gap-analysis
 description: Use this skill when you need to find missing, conflicting, or untestable requirement information; triggers include 需求缺口分析 and requirement gap analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

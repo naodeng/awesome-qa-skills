@@ -3,7 +3,7 @@ name: code-review
 description: Use this skill when you need a risk-driven code review of a PR/diff with severity-ranked findings and actionable fixes; triggers include code review, PR review,.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

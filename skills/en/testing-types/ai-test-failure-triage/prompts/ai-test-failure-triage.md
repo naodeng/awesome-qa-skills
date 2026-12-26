@@ -43,12 +43,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Failure Facts and Scope
+
 ### 2. Input Audit
+
 ### 3. `TFT-##` Triage Contract
 
 Each entry includes at least: failure ID, test/command, target assertion and actual result, environment/run_id, reproduction, differential evidence, class, evidence, confidence, alternatives, route, owner, stop condition, follow-up.
 
 ### 4. Reproduction and Differences
+
 ### 5. Human Decisions
 
 Keep facts, inferences, classes, and pending decisions visible.

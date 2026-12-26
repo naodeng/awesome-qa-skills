@@ -29,6 +29,7 @@ If critical input is absent, list `Working Assumptions` and `Open Questions`, th
 5. Report residual risk, evidence gaps, and next actions without presenting hypotheses as facts.
 
 ## Execution Rules
+
 - Plans, static analysis, and Eval fixtures are not run evidence. When asked to assess real evaluation/execution and the trace lacks a valid run ID and raw result, output `evaluation_status: NOT_RUN`, `run_evidence: []`, and `domain_conclusion: UNASSESSED`; never claim PASS.
 
 
@@ -49,6 +50,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Check run/step order, permission, idempotency, isolation, recovery, and budget invariants. Judge outcome correctness and process compliance separately; either failure prevents an overall pass.
 3. Classify termination as success, goal failure, budget exhaustion, cancellation, safety block, or environment error. Missing terminal events do not prove completion.
 4. Record model/prompt/tool/data/environment versions, sample selection, and project-supplied repetitions. Report per-sample pass/fail counts and intermittent failures; a single trial establishes no stability claim.
+
 ## Skill Effect and Bilingual Comparison
 
 To assess Skill benefit or Chinese/English parity, use the same task, equivalent inputs, fixed engine/model/parameters, and the same fixture. Record no-skill, Skill-enabled, Chinese-Skill, and English-Skill results with trace/run IDs. Compare the same behavioral oracle, risk boundaries, and failure classes; outputs need not be textually identical.
@@ -77,15 +79,19 @@ Unless the user narrows the scope, cover at least:
 Use this order:
 
 ### 1. Task Understanding and Scope
+
 - objective, subject, success criteria, inclusions, and exclusions
 
 ### 2. Input Audit
+
 - confirmed facts, working assumptions, open questions, and evidence quality
 
 ### 3. Risks and Priorities
+
 - P0/P1/P2/P3, impact, rationale, and sequence
 
 ### 4. Core Analysis and Execution Items
+
 - capability matrix
 - task suite
 - trace assertions
@@ -95,9 +101,11 @@ Use this order:
 - include preconditions, steps, expected result or decision criterion, and evidence for each item
 
 ### 5. Blockers and Residual Risk
+
 - stop, escalation, rollback, or human-handoff conditions
 
 ### 6. Next Actions and Open Questions
+
 - smallest verification actions, suggested owners, and missing materials
 
 ## Quality Bar

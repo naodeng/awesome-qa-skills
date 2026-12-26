@@ -120,4 +120,4 @@ v1.1.3 与 v1.1.4 的包哈希见历史运行记录；最新 v1.1.5 full EN/ZH �
 
 1. v1.1.10 双语完整套件已运行，with-skill 目标两侧均 8/8 PASS，no-skill 对照各有 4 个静态 gate FAIL，0 ERROR；v1.1.9 full 的 deadline 未在 focused 或 v1.1.10 full 中复现。对照 static gate 仍未提供语义 judge 结果；如需比较 Skill uplift，应校准 no-skill 控制断言后再跑可比 benchmark。单次完整运行不证明长期稳定。
 2. 按 raw report 区分 no-skill 结果：静态 `expect.must_contain` FAIL 会跳过 judge；v1.1.7 trajectory 对照已进入 judge。保留为对照证据，不混同目标 Skill 失败；ERROR 不计作 FAIL 或 PASS。
-3. W3 稳定性重复、独立人工 judge 校准及九维评分仍未完成；见[W3 稳定性抽样记录](./2026-12-07-v39-w3-stability-sampling.md)。
+3. W3 稳定性重复、独立人工 judge 校准及九维评分仍未完成；见[W3 稳定性抽样记录](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/reviews/2026-12-07-v39-w3-stability-sampling.md)。

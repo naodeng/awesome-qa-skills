@@ -22,21 +22,25 @@ owasp-zap-scan/
 ## 🎯 安全测试类型
 
 ### 1. 基线扫描 (Baseline Scan)
+
 快速扫描，识别常见的安全问题。
 
 **适用场景**: CI/CD 集成、快速验证
 
 ### 2. 完整扫描 (Full Scan)
+
 深度扫描，包含主动攻击测试。
 
 **适用场景**: 发布前安全审计
 
 ### 3. API 扫描 (API Scan)
+
 针对 REST API 的安全测试。
 
 **适用场景**: API 安全验证
 
 ### 4. 爬虫扫描 (Spider Scan)
+
 发现应用的所有页面和端点。
 
 **适用场景**: 全面的安全评估
@@ -247,6 +251,7 @@ curl -H "Authorization: Bearer invalid_token" http://example.com/api/admin
 ### 常见告警
 
 #### SQL Injection
+
 ```
 风险: High
 描述: 应用可能存在 SQL 注入漏洞
@@ -256,6 +261,7 @@ URL: http://example.com/user?id=1
 ```
 
 #### XSS (Reflected)
+
 ```
 风险: High
 描述: 应用存在反射型 XSS 漏洞
@@ -265,6 +271,7 @@ URL: http://example.com/search?q=test
 ```
 
 #### Missing Anti-CSRF Tokens
+
 ```
 风险: Medium
 描述: 表单缺少 CSRF 保护
@@ -319,6 +326,7 @@ zap-baseline.py \
 ### 4. 集成到 CI/CD
 
 #### GitHub Actions
+
 ```yaml
 name: Security Scan
 
@@ -339,6 +347,7 @@ jobs:
 ```
 
 #### GitLab CI
+
 ```yaml
 zap_scan:
   image: owasp/zap2docker-stable

@@ -3,7 +3,7 @@ name: requirements-analysis
 description: Use this skill when you need to analyze requirements, identify test points, boundaries, dependencies, and risks before test design; triggers include requirements analysis and test point analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.3"
+  version: "1.1.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

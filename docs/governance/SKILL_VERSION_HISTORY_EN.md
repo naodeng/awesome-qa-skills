@@ -4,6 +4,177 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-26 · Default installation with `npx skills`
+
+The following 38 pairs now show language-specific `npx skills` commands in their READMEs. Skill behavior and evaluation cases are unchanged.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.3` → `1.0.4` |
+| `ai-assisted-testing` | `2.0.5` → `2.0.6` |
+| `api-test-bruno` | `1.0.1` → `1.0.2` |
+| `api-test-postman` | `1.0.3` → `1.0.4` |
+| `api-test-pytest` | `1.0.1` → `1.0.2` |
+| `api-test-restassure` | `1.0.1` → `1.0.2` |
+| `api-test-supertest` | `1.0.1` → `1.0.2` |
+| `api-testing` | `1.0.4` → `1.0.5` |
+| `automation-testing` | `1.0.4` → `1.0.5` |
+| `bug-reporting` | `1.0.3` → `1.0.4` |
+| `code-review` | `1.1.3` → `1.1.4` |
+| `daily-testing-workflow` | `1.0.5` → `1.0.6` |
+| `discover-testing` | `2.3.6` → `2.3.7` |
+| `functional-testing` | `1.1.6` → `1.1.7` |
+| `manual-testing` | `1.0.3` → `1.0.4` |
+| `mobile-testing` | `1.0.4` → `1.0.5` |
+| `performance-test-gatling` | `1.0.2` → `1.0.3` |
+| `performance-test-jmeter` | `1.0.3` → `1.0.4` |
+| `performance-test-k6` | `1.0.1` → `1.0.2` |
+| `performance-testing` | `1.0.5` → `1.0.6` |
+| `release-testing-workflow` | `1.2.6` → `1.2.7` |
+| `requirements-analysis` | `1.1.4` → `1.1.5` |
+| `requirements-analysis-plus` | `1.0.2` → `1.0.3` |
+| `security-testing` | `1.0.3` → `1.0.4` |
+| `sprint-testing-workflow` | `1.0.5` → `1.0.6` |
+| `test-case-reviewer` | `1.1.4` → `1.1.5` |
+| `test-case-reviewer-plus` | `1.0.2` → `1.0.3` |
+| `test-case-writing` | `1.1.3` → `1.1.4` |
+| `test-reporting` | `1.1.3` → `1.1.4` |
+| `test-strategy` | `1.0.3` → `1.0.4` |
+| `test-strategy-plus` | `1.0.1` → `1.0.2` |
+| `testcase-writer-plus` | `1.0.3` → `1.0.4` |
+| `ui-test-cypress` | `1.0.3` → `1.0.4` |
+| `ui-test-playwright` | `1.0.3` → `1.0.4` |
+| `ui-test-puppeteer` | `1.0.3` → `1.0.4` |
+| `ui-test-selenium` | `1.0.4` → `1.0.5` |
+| `ui-test-testcafe` | `1.0.3` → `1.0.4` |
+| `ui-test-webdriverio` | `1.0.3` → `1.0.4` |
+
+## 2026-12-26 · Markdown formatting and standalone use
+
+| Skill | zh/en | Changes |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `accessibility-testing` | `1.0.2` → `1.0.3` | Link bundled output templates. Fix quick-start paths or sections. |
+| `agent-context-integrity-testing` | `1.0.4` → `1.0.5` | Normalize Markdown heading spacing. |
+| `agent-failure-recovery-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `agent-goal-drift-detection` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `agent-instruction-adherence-evaluation` | `1.0.4` → `1.0.5` | Normalize Markdown heading spacing. |
+| `agent-long-running-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `agent-loop-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `agent-memory-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `agent-permission-testing` | `1.0.3` → `1.0.4` | Normalize Markdown heading spacing. |
+| `agent-planning-evaluation` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `agent-tool-testing` | `1.0.9` → `1.0.10` | Normalize Markdown heading spacing. |
+| `agent-trajectory-evaluation` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `agent-untrusted-context-testing` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `ai-agent-testing` | `1.1.8` → `1.1.9` | Normalize Markdown heading spacing. |
+| `ai-assisted-testing` | `2.0.4` → `2.0.5` | Link bundled output templates. |
+| `ai-e2e-test-generation` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `ai-feature-testing` | `1.1.8` → `1.1.9` | Normalize Markdown heading spacing. |
+| `ai-generated-test-review` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `ai-human-oversight-validation` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `ai-test-data-synthesis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `ai-test-failure-triage` | `1.0.3` → `1.0.4` | Normalize Markdown heading spacing. |
+| `ai-test-repair` | `1.0.3` → `1.0.4` | Normalize Markdown heading spacing. |
+| `api-contract-testing` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `api-test-bruno` | `1.0.0` → `1.0.1` | Normalize Markdown heading spacing. |
+| `api-test-postman` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `api-test-pytest` | `1.0.0` → `1.0.1` | Normalize Markdown heading spacing. |
+| `api-test-restassure` | `1.0.0` → `1.0.1` | Normalize Markdown heading spacing. |
+| `api-test-supertest` | `1.0.0` → `1.0.1` | Normalize Markdown heading spacing. |
+| `api-testing` | `1.0.3` → `1.0.4` | Link bundled output templates. Fix quick-start paths or sections. |
+| `automation-roi-analysis` | `1.1.1` → `1.1.2` | Normalize Markdown heading spacing. |
+| `automation-testing` | `1.0.3` → `1.0.4` | Link bundled output templates. Fix quick-start paths or sections. |
+| `bug-reporting` | `1.0.2` → `1.0.3` | Repair example fences and template paths and identify simulated evidence. Link bundled output templates. Fix quick-start paths or sections. |
+| `capacity-planning-analysis` | `1.0.7` → `1.0.8` | Normalize Markdown heading spacing. |
+| `change-impact-analysis` | `1.0.7` → `1.0.8` | Normalize Markdown heading spacing. |
+| `ci-test-optimization` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `code-review` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `daily-testing-workflow` | `1.0.4` → `1.0.5` | Normalize Markdown heading spacing. |
+| `data-migration-validation` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `data-quality-rule-design` | `1.0.5` → `1.0.6` | Normalize Markdown heading spacing. |
+| `disaster-recovery-testing` | `1.0.0` → `1.0.1` | Distinguish service recovery, disaster recovery and failover with decision examples. |
+| `discover-testing` | `2.3.5` → `2.3.6` | Normalize Markdown heading spacing. |
+| `distributed-trace-analysis` | `1.0.7` → `1.0.8` | Normalize Markdown heading spacing. |
+| `evaluation-dataset-quality-review` | `1.0.3` → `1.0.4` | Normalize Markdown heading spacing. |
+| `evaluation-metric-design` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `evaluation-rubric-design` | `1.0.3` → `1.0.4` | Normalize Markdown heading spacing. |
+| `failover-testing` | `1.0.0` → `1.0.1` | Distinguish service recovery, disaster recovery and failover with decision examples. |
+| `flaky-test-analysis` | `1.0.7` → `1.0.8` | Normalize Markdown heading spacing. |
+| `functional-testing` | `1.1.5` → `1.1.6` | Check the bundled scenario and handoff fixture offline. Fix quick-start paths or sections. |
+| `golden-dataset-construction` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `llm-evaluation-design` | `1.1.7` → `1.1.8` | Normalize Markdown heading spacing. |
+| `llm-hallucination-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `llm-judge-calibration` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `llm-judge-design` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `llm-output-stability-evaluation` | `1.0.11` → `1.0.12` | Normalize Markdown heading spacing. |
+| `llm-testing` | `1.1.7` → `1.1.8` | Normalize Markdown heading spacing. |
+| `llm-uncertainty-calibration` | `1.0.5` → `1.0.6` | Normalize Markdown heading spacing. |
+| `log-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `manual-testing` | `1.0.2` → `1.0.3` | Link bundled output templates. |
+| `metrics-anomaly-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `mobile-testing` | `1.0.3` → `1.0.4` | Link bundled output templates. Fix quick-start paths or sections. |
+| `multi-agent-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `multimodal-ai-evaluation` | `1.0.3` → `1.0.4` | Normalize Markdown heading spacing. |
+| `performance-bottleneck-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `performance-regression-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `performance-result-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `performance-test-gatling` | `1.0.1` → `1.0.2` | Require explicit test targets and correct runner guidance. |
+| `performance-test-jmeter` | `1.0.2` → `1.0.3` | Require a readable JMX plan and isolate each run’s reports. |
+| `performance-test-k6` | `1.0.0` → `1.0.1` | Require explicit test targets and correct runner guidance. |
+| `performance-testing` | `1.0.4` → `1.0.5` | Clarify tool ownership and remove default external example targets. Link bundled output templates. Fix quick-start paths or sections. |
+| `performance-workload-modeling` | `1.0.8` → `1.0.9` | Normalize Markdown heading spacing. |
+| `pr-quality-review` | `1.1.4` → `1.1.5` | Normalize Markdown heading spacing. |
+| `pr-test-impact-analysis` | `1.1.6` → `1.1.7` | Normalize Markdown heading spacing. |
+| `production-incident-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `production-verification` | `1.1.6` → `1.1.7` | Normalize Markdown heading spacing. |
+| `prompt-injection-testing` | `1.0.9` → `1.0.10` | Normalize Markdown heading spacing. |
+| `prompt-testing` | `1.1.7` → `1.1.8` | Normalize Markdown heading spacing. |
+| `quality-friction-analysis` | `1.0.4` → `1.0.5` | Normalize Markdown heading spacing. |
+| `quality-risk-analysis` | `1.0.7` → `1.0.8` | Normalize Markdown heading spacing. |
+| `rag-failure-diagnosis` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `rag-quality-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `rag-retrieval-testing` | `1.1.2` → `1.1.3` | Normalize Markdown heading spacing. |
+| `recovery-testing` | `1.0.0` → `1.0.1` | Distinguish service recovery, disaster recovery and failover with decision examples. |
+| `regression-scope-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `regression-test-selection` | `1.0.5` → `1.0.6` | Normalize Markdown heading spacing. |
+| `release-testing-workflow` | `1.2.5` → `1.2.6` | Normalize Markdown heading spacing. |
+| `requirement-ambiguity-analysis` | `1.0.1` → `1.0.2` | Distinguish the repository trace tool from bundled fixtures. |
+| `requirement-conflict-detection` | `1.0.1` → `1.0.2` | Distinguish the repository trace tool from bundled fixtures. |
+| `requirement-consistency-analysis` | `1.0.1` → `1.0.2` | Distinguish the repository trace tool from bundled fixtures. |
+| `requirement-gap-analysis` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `requirement-quality-review` | `1.1.2` → `1.1.3` | Distinguish the repository trace tool from bundled fixtures. |
+| `requirement-traceability-analysis` | `1.0.1` → `1.0.2` | Distinguish the repository trace tool from bundled fixtures. |
+| `requirements-analysis` | `1.1.3` → `1.1.4` | Normalize Markdown heading spacing. |
+| `requirements-analysis-plus` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `root-cause-analysis` | `1.0.7` → `1.0.8` | Normalize Markdown heading spacing. |
+| `security-testing` | `1.0.2` → `1.0.3` | Link bundled output templates. Fix quick-start paths or sections. |
+| `self-healing-test-review` | `1.0.5` → `1.0.6` | Normalize Markdown heading spacing. |
+| `sprint-testing-workflow` | `1.0.4` → `1.0.5` | Normalize Markdown heading spacing. |
+| `tdd-quality-workflow` | `1.0.1` → `1.0.2` | Align evidence report table columns. |
+| `test-boundary-coverage-review` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `test-case-reviewer` | `1.1.3` → `1.1.4` | Normalize Markdown heading spacing. |
+| `test-case-reviewer-plus` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `test-case-semantic-deduplication` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `test-case-writing` | `1.1.2` → `1.1.3` | Fix quick-start paths or sections. |
+| `test-data-generation` | `1.1.6` → `1.1.7` | Normalize Markdown heading spacing. |
+| `test-evidence-integrity-review` | `1.0.6` → `1.0.7` | Normalize Markdown heading spacing. |
+| `test-execution-evidence-collection` | `1.0.8` → `1.0.9` | Normalize Markdown heading spacing. |
+| `test-repair-validation` | `1.0.4` → `1.0.5` | Normalize Markdown heading spacing. |
+| `test-reporting` | `1.1.2` → `1.1.3` | Link bundled output templates. |
+| `test-result-provenance-review` | `1.0.5` → `1.0.6` | Normalize Markdown heading spacing. |
+| `test-runtime-optimization` | `1.0.1` → `1.0.2` | Normalize Markdown heading spacing. |
+| `test-strategy` | `1.0.2` → `1.0.3` | Link bundled output templates. Fix quick-start paths or sections. |
+| `test-strategy-plus` | `1.0.0` → `1.0.1` | Normalize Markdown heading spacing. |
+| `testability-analysis` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `testcase-writer-plus` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `ui-test-cypress` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `ui-test-playwright` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `ui-test-puppeteer` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `ui-test-selenium` | `1.0.3` → `1.0.4` | Normalize Markdown heading spacing. |
+| `ui-test-testcafe` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+| `ui-test-webdriverio` | `1.0.2` → `1.0.3` | Normalize Markdown heading spacing. |
+
 ## 2026-12-23 · CA-01 / EV-04 / CA-02
 
 | Skill | zh/en | Changes |

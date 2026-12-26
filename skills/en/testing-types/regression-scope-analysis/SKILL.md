@@ -3,7 +3,7 @@ name: regression-scope-analysis
 description: Use this skill when you need to define risk-based regression scope after a change or release; triggers include regression scope analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

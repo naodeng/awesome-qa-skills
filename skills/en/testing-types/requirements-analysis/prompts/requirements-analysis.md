@@ -54,12 +54,17 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Requirement Understanding
+
 ### 2. Gaps and Ambiguities
+
 ### 3. Risk Assessment
+
 ### 4. Testability Impact
+
 ### 5. Open Questions
 
 Keep this section title exactly "Open Questions" and make each question specific enough for a product, technical, or business owner to confirm a rule.
+
 ### 6. Recommended Next Steps
 
 ## Quality Bar

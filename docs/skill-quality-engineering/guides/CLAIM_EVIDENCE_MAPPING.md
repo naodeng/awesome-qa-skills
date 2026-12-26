@@ -26,4 +26,4 @@
 
 证据层级按声明和范围记录。静态校验、配置校验、运行 Eval、宿主 Trace、真实项目证据各自能证明的内容不同。引用只允许仓库相对路径和来源哈希。包版本改变后，重新评估旧证据适用性。
 
-格式见[证据报告模板](../templates/SKILL_EVIDENCE_REPORT_TEMPLATE_ZH.md)，声明规则见[评测模型](../SKILL_QUALITY_EVALUATION_MODEL.md#13-quality-claim-gate)。
+格式见[证据报告模板](../templates/SKILL_EVIDENCE_REPORT_TEMPLATE_ZH.md)，声明规则见[评测模型](../SKILL_QUALITY_EVALUATION_MODEL.md#quality-claim-gate)。

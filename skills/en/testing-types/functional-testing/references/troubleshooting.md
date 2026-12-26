@@ -1,23 +1,21 @@
 ## Troubleshooting
 
-### Issue 1: Code Examples Won't Run
+### Issue 1: Check the example offline
 
-**Symptoms:** Error `Cannot find module` or `Command not found` when running examples
+Run this from the Skill root to compare the [scenarios](../examples/scenarios.md) with the [handoff data](../examples/handoff.json). SC1 starts at quantity 2. Submitting 11 should be rejected and a fresh read should still show 2.
 
-**Solution:**
-1. Ensure dependencies are installed:
-   ```bash
-   cd examples/playwright-login
-   npm install
-   ```
-2. Check Node.js version (requires >= 16):
-   ```bash
-   node --version
-   ```
-3. If using Playwright, install browsers:
-   ```bash
-   npx playwright install
-   ```
+```bash
+python3 - <<'PY'
+import json
+from pathlib import Path
+case = next(c for c in json.loads(Path("examples/handoff.json").read_text(encoding="utf-8")) if c["id"] == "SC1")
+assert case["Trace"] == ["R1", "TP1"] and case["priority"] == "P1"
+assert case["data"] == 11 and case["executionStatus"] == "NOT_RUN"
+print(case["expected"])
+PY
+```
+
+This checks only the fixture. Browser execution requires a separately configured UI automation environment.
 
 ### Issue 2: Incomplete Test Case Design
 
@@ -135,7 +133,7 @@
 
 If the issue persists:
 1. Check [FAQ.md](local/FAQ.md)
-2. Check example README.md files
+2. Check the [scenario and handoff fields](../examples/scenarios.md)
 3. Search [GitHub Issues](https://github.com/naodeng/awesome-qa-skills/issues)
 4. Submit a new Issue with detailed information
 

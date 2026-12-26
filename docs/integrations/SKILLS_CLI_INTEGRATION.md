@@ -18,7 +18,7 @@ npx skills add naodeng/awesome-qa-skills --skill functional-testing
 npx skills add naodeng/awesome-qa-skills --skill functional-testing -a codex
 
 # 安装 English 全量集合
-npx skills add naodeng/awesome-qa-skills
+npx skills add naodeng/awesome-qa-skills --skill '*' -a codex
 ```
 
 中文必须显式选择语言源；同一 target 默认只安装一种语言：
@@ -50,7 +50,7 @@ npx --yes skills@1.11.0 add naodeng/awesome-qa-skills --skill functional-testing
 npx --yes skills@1.11.0 add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing -g -a codex -y
 
 # 查看记录、更新和移除
-npx --yes skills@1.11.0 list --json
+npx --yes skills@1.11.0 list -g --json
 npx --yes skills@1.11.0 update -g -y
 npx --yes skills@1.11.0 remove functional-testing -g -y
 ```
@@ -81,22 +81,15 @@ YAML frontmatter 静态校验使用 `requirements-dev.txt` 中固定版本的 Py
 - **Tested by this repository**：固定 `skills@1.11.0`、仓库级 English discovery、上述代表性名称和 English `functional-testing` Codex 安装 smoke。
 - **Ecosystem compatible**：上游 CLI 声明可用但没有本仓库持续 gate 证据的 Agent、版本或路径。不能把它写成项目 Tested。
 
-## 旧安装器与手工路径
+## 备用安装方式
 
-CLI 是首选分发层，但现有路径继续保留：
-
-```bash
-cp -r skills/zh/testing-types/functional-testing ~/.cursor/skills/
-bash scripts/install-skills-mac.sh --tool codex --lang zh
-```
-
-Windows 安装器和手工复制同样不因 CLI 引入而删除。它们是兼容性备用路径，不改变 canonical name 或目录布局。
+单个和批量安装都推荐 `npx skills`。每个 Skill 只维护双语源包。没有 Node.js 或需要自定义目标、预览与重装备份时，可使用通用 Bash 或 PowerShell 脚本。仓库根目录同名入口保留兼容转发。详见[安装说明](../../scripts/INSTALL_SKILLS.md)。
 
 ## V2 明确不做
 
 - 不新增 `skills-manifest.json`、`package.json`、CLI runtime dependency 或自有包管理器。
 - 不重构 `skills/en` / `skills/zh`、不改 canonical name、不引入 `-en` / `-zh` 后缀。
-- 不删除旧安装器，不新增独立 canary workflow，不做复杂 Canary 或多 Agent 全矩阵。
+- 保留两个通用备用脚本，不新增独立 canary workflow，不做复杂 Canary 或多 Agent 全矩阵。
 - 不要求对整个 Skill 集合进行真实安装，不把 trigger eval 扩建或 `skill-up` 架构改造混入本迭代。
 
 ## 排障
@@ -104,7 +97,7 @@ Windows 安装器和手工复制同样不因 CLI 引入而删除。它们是兼�
 - 静态检查失败：先修 `CONTRACT`、`BILINGUAL` 或 `DISCOVERY` 输出，再重跑完整质量门禁。
 - discovery 找不到代表性 Skill：确认仓库根入口、canonical name 和远程分支内容，而不是改成叶子 URL 绕过检查。
 - EN/ZH 覆盖：清理目标中的已有语言后只安装一个语言集合；不要假设同名 Skill 会自动隔离。
-- CLI 上游破坏：保留静态契约和旧安装器，暂停推荐 CLI 的发布性声明；固定 pin 不自动升级。
+- CLI 上游破坏：保留静态契约和通用备用脚本，暂停推荐 CLI 的发布性声明；固定 pin 不自动升级。
 
 ## 独立远程探针（P1）
 

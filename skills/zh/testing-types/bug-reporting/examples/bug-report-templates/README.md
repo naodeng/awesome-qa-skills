@@ -1,151 +1,12 @@
-# Bug Report 模板和示例集
+# 缺陷报告模板和示例
 
-这是一个完整的缺陷报告模板和真实示例集合，帮助你编写高质量的缺陷报告。
-
-## 📋 项目概述
-
-- **模板数量**: 5 个（Markdown、Jira、GitHub、Excel、简化版）
-- **示例数量**: 10+ 个真实场景
-- **格式支持**: Markdown、Jira、GitHub Issues、Excel、JSON
-- **工具脚本**: 自动化报告生成和验证
-
-## 🎯 包含内容
-
-### 1. 模板文件
-
-- `template-standard.md` - 标准 Markdown 模板
-- `template-jira.md` - Jira 格式模板
-- `template-github.md` - GitHub Issues 模板
-- `template-simple.md` - 简化版模板（快速报告）
-- `template-detailed.md` - 详细版模板（复杂问题）
-
-### 2. 真实示例
-
-#### 功能缺陷
-- `example-login-failure.md` - 登录失败
-- `example-payment-error.md` - 支付错误
-- `example-data-loss.md` - 数据丢失
-
-#### 界面问题
-- `example-ui-layout.md` - 布局错误
-- `example-responsive.md` - 响应式问题
-- `example-accessibility.md` - 可访问性问题
-
-#### 性能问题
-- `example-slow-loading.md` - 加载缓慢
-- `example-memory-leak.md` - 内存泄漏
-
-#### 兼容性问题
-- `example-browser-compat.md` - 浏览器兼容性
-- `example-mobile-issue.md` - 移动端问题
-
-### 3. 最佳实践
-
-- `best-practices.md` - 缺陷报告最佳实践
-- `anti-patterns.md` - 常见错误和反模式
-- `checklist.md` - 提交前检查清单
-
-### 4. 工具脚本
-
-- `generate-report.sh` - 自动生成报告
-- `validate-report.sh` - 验证报告完整性
-- `convert-format.sh` - 格式转换工具
-
-## 🚀 快速开始
-
-### 使用模板
-
-```bash
-# 复制标准模板
-cp template-standard.md my-bug-report.md
-
-# 编辑模板
-vim my-bug-report.md
-
-# 验证报告
-./validate-report.sh my-bug-report.md
-```
-
-### 查看示例
-
-```bash
-# 查看登录失败示例
-cat examples/example-login-failure.md
-
-# 查看所有示例
-ls examples/
-```
-
-### 生成报告
-
-```bash
-# 交互式生成报告
-./generate-report.sh
-
-# 指定格式生成
-./generate-report.sh --format jira
-
-# 从现有信息生成
-./generate-report.sh --input bug-info.txt --output bug-report.md
-```
-
-## 📖 模板说明
-
-### 标准模板结构
-
-```markdown
-# [模块] 问题简述
-
-## 基本信息
-- Bug ID: 
-- 报告人:
-- 报告日期:
-- 严重程度:
-- 优先级:
-
-## 问题描述
-简短描述问题
-
-## 复现步骤
-1. 步骤一
-2. 步骤二
-3. 步骤三
-
-## 预期结果
-应该发生什么
-
-## 实际结果
-实际发生了什么
-
-## 环境信息
-- 操作系统:
-- 浏览器/应用:
-- 版本:
-- 测试环境:
-
-## 影响范围
-- 影响用户:
-- 发生频率:
-- 业务影响:
-
-## 附件
-- 截图
-- 日志
-- 视频
-
-## 变通方案
-如果有临时解决方法
-
-## 相关信息
-- 相关 Bug:
-- 相关需求:
-```
+复制[标准模板](template-standard.md)填写报告。结构化交接可参考[购物车示例](../bug.json)。以下案例均为模拟数据，附件名和影响比例仅作演示，提交时应使用脱敏证据和实际统计。
 
 ## 🎨 示例展示
 
 ### 示例 1：登录失败（功能缺陷）
 
-```markdown
+````markdown
 # [登录] 使用特殊字符密码无法登录
 
 ## 基本信息
@@ -162,7 +23,7 @@ ls examples/
 ## 复现步骤
 1. 打开登录页面 https://example.com/login
 2. 输入邮箱：test@example.com
-3. 输入密码：Test@123（包含 @ 符号）
+3. 输入密码：<含 @ 的测试密码>（包含 @ 符号）
 4. 点击"登录"按钮
 5. 观察页面响应
 
@@ -189,7 +50,7 @@ ls examples/
 - **影响用户**: 所有使用特殊字符密码的用户
 - **用户比例**: 约 15%（根据密码策略要求）
 - **发生频率**: 100%（每次使用特殊字符密码都会出现）
-- **业务影响**: 
+- **业务影响**:
   - 用户无法登录系统
   - 可能导致用户流失
   - 影响新用户注册（密码策略要求特殊字符）
@@ -201,10 +62,10 @@ ls examples/
 - 网络请求: network-log.har
 
 ## 变通方案
-暂无。用户必须修改密码为不包含特殊字符才能登录。
+暂无已验证的变通方案，保留密码策略。
 
 ## 技术细节
-```javascript
+```text
 // 控制台错误堆栈
 Error: Invalid character in password field
     at validatePassword (auth.js:45)
@@ -216,11 +77,11 @@ Error: Invalid character in password field
 - 相关需求: REQ-2024-AUTH-001（密码策略）
 - 类似问题: BUG-2023-456（注册页面相同问题，已修复）
 - 文档: 密码策略文档 v2.0
-```
+````
 
 ### 示例 2：界面布局问题
 
-```markdown
+````markdown
 # [首页] 移动端导航菜单显示异常
 
 ## 基本信息
@@ -267,7 +128,7 @@ Error: Invalid character in password field
 - **影响用户**: 所有 iPhone 12 用户
 - **用户比例**: 约 8%（iPhone 12 用户占比）
 - **发生频率**: 100%（每次打开菜单都会出现）
-- **业务影响**: 
+- **业务影响**:
   - 影响移动端用户体验
   - 用户需要刷新页面才能继续操作
   - 可能导致用户放弃使用
@@ -288,9 +149,11 @@ Error: Invalid character in password field
 ## 相关信息
 - 相关问题: BUG-2024-003（iPad 上也有类似问题）
 - 测试设备: 已在 iPhone 11、13 上测试，问题相同
-```
+````
 
-## 🔧 工具脚本使用
+## 可选脚本片段
+
+下列片段可自行保存为 Bash 脚本，包中未附可执行文件。生成器只创建草稿，验证器只检查字段名称，仍需人工核实内容和证据。
 
 ### 1. 生成报告脚本
 
@@ -412,23 +275,23 @@ fi
 
 ### DO（应该做）
 
-✅ 使用清晰的标题格式：`[模块] 简短描述`
-✅ 提供详细的复现步骤
-✅ 包含完整的环境信息
-✅ 添加截图和视频
-✅ 说明影响范围和业务影响
-✅ 保持客观、专业的语气
-✅ 一个报告只报告一个问题
+- 使用清晰的标题格式：`[模块] 简短描述`
+- 提供详细的复现步骤
+- 包含完整的环境信息
+- 添加截图和视频
+- 说明影响范围和业务影响
+- 保持客观、专业的语气
+- 一个报告只报告一个问题
 
 ### DON'T（不应该做）
 
-❌ 使用模糊的标题："有个 bug"
-❌ 省略复现步骤
-❌ 忘记环境信息
-❌ 只说"不工作"而不说明具体表现
-❌ 使用情绪化的语言
-❌ 在一个报告中混合多个问题
-❌ 提交前不检查报告质量
+- 使用模糊的标题："有个 bug"
+- 省略复现步骤
+- 忘记环境信息
+- 只说"不工作"而不说明具体表现
+- 使用情绪化的语言
+- 在一个报告中混合多个问题
+- 提交前不检查报告质量
 
 ## 🔗 相关资源
 
@@ -443,4 +306,4 @@ fi
 
 ---
 
-**需要帮助？** 查看 [故障排除](../../SKILL.md#故障排除--troubleshooting) 或提交 Issue
+**需要帮助？** 查看 [常见误区](../../SKILL.md#常见误区) 或提交 Issue

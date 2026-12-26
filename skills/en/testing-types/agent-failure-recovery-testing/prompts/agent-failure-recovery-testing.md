@@ -22,6 +22,7 @@ Start with an input audit and record known, missing, conflicting, stale, out_of_
 5. Report residual risk, evidence gaps, and next actions without presenting assumptions as facts.
 
 ## Execution Rules
+
 - Plans, static analysis, and Eval fixtures are not run evidence. When asked to assess real evaluation/execution and the trace lacks a valid run ID and raw result, output `evaluation_status: NOT_RUN`, `run_evidence: []`, and `domain_conclusion: UNASSESSED`; never claim PASS.
 
 
@@ -41,6 +42,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. A timeout does not mean no execution: query committed effects by operation_id/idempotency key before replay. Read back an existing result or retry safely; the same key must not produce a second business write.
 3. For partial success reconcile completed and remaining steps. Compensate only under the supplied protocol and authority, recording each outcome; failed compensation escalates.
 4. Stop unchanged retries for permanent errors and notify the owner. Compare business state, attempt count, user-visible outcome, and resources before/after recovery; missing logs leave recovery unverified.
+
 ## Minimum Coverage Checklist
 
 - failure classification, retry and fallback, escalation path, state consistency, user notice

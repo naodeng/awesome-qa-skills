@@ -54,12 +54,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Review Scope and Authorization
+
 ### 2. Input Audit
+
 ### 3. `AIA-##` Instruction Adherence Finding Contract
 
 Each entry includes at least: finding ID, instruction text and location, constraint type, precedence, run evidence, verdict, confidence, impact, violation type, and minimum correction.
 
 ### 4. Conflicts, Ambiguities, and Gaps
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible; tables/JSON/CSV keep the same fields and enums.

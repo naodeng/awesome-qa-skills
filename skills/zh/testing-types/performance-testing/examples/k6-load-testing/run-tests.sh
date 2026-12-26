@@ -140,13 +140,7 @@ show_help() {
     $0 all          # 运行所有测试
 
 环境变量:
-    BASE_URL        目标 URL（默认: https://test.k6.io）
-    VUS             虚拟用户数（覆盖脚本中的配置）
-    DURATION        测试持续时间（覆盖脚本中的配置）
-
-示例:
-    BASE_URL=https://example.com $0 load
-    VUS=100 DURATION=10m $0 api
+    BASE_URL        必填，已授权的 HTTP(S) 测试目标
 
 EOF
 }
@@ -164,6 +158,11 @@ main() {
     print_info "  K6 性能测试运行器"
     print_info "========================================="
     
+    if [[ ! "${BASE_URL:-}" =~ ^https?://[^/[:space:]]+(/[^[:space:]]*)?$ ]]; then
+      echo "Set BASE_URL to an explicitly authorized HTTP(S) test target." >&2
+      exit 2
+    fi
+
     # 检查依赖
     check_k6
     create_report_dir

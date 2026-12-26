@@ -3,7 +3,7 @@ name: automation-roi-analysis
 description: Use this skill when you need evidence-bounded automation candidates, build/run/maintenance costs, benefit assumptions, time horizon, and sensitivity; triggers include 自动化投资回报 and automation ROI.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 以同一时间窗计算净节省 = 次数×(人工单次成本−自动单次成本)−维护成本−建设成本；ROI 的分子/分母须明示，未有货币换算只报工时。
 3. 若每窗净运行节省 >0，break-even 窗口数 = 建设成本/每窗净运行节省；整数执行窗口向上取整。<=0 时在该假设下无回本点。
 4. 对频率和变更引起的维护成本分别做项目给定的低/基准/高情景，记录来源及结论翻转点；缺数据输出公式/条件范围而非伪精确回报或自动采纳决定。
+
 ## 核心约束
 
 - 只分析自动化候选、建设/运行/维护成本、收益假设、时间窗与敏感性，不替代业务负责人或 Human 的风险接受、例外批准和发布决定。

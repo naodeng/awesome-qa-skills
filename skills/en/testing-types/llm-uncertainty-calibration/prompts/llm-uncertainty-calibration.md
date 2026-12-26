@@ -58,12 +58,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Calibration Goal and Authorization
+
 ### 2. Input Audit
+
 ### 3. `LUC-##` Uncertainty Calibration Contract
 
 Even when confidence, labels, authorization, or other required evidence is missing, return at least one contract and put the `INCONCLUSIVE` or `NOT_RUN` verdict and its gaps in that contract. Each entry includes at least: contract ID, labeled-set version, confidence definition, model config, bins and per-bin n, ECE, Brier, over/under-confidence, abstention and coverage, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Bin and Verdict Boundary
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible; tables or JSON use the same fields and enums.

@@ -8,8 +8,11 @@
 
 ## Suggested Run Command
 
+From the Skill root, first set the path of the reviewed JMX plan. Each run has its own `reports/run.*/` directory for `results.jtl`, `jmeter.log` and `html/`. Tool success alone does not establish that business thresholds passed.
+
 ```bash
-jmeter -n -t "${TEST_PLAN:-test-plan.jmx}" -l "$REPORT_DIR/results.jtl" -e -o "$REPORT_DIR/html"
+export TEST_PLAN
+bash scripts/run-tests.sh
 ```
 
 ## CI Guidance

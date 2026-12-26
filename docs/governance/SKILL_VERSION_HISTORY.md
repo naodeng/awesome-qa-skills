@@ -4,6 +4,177 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-26 · 统一安装入口
+
+以下 38 对包的 README 改用对应语言的 `npx skills` 命令。Skill 行为与评测用例保持不变。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.3` → `1.0.4` |
+| `ai-assisted-testing` | `2.0.5` → `2.0.6` |
+| `api-test-bruno` | `1.0.1` → `1.0.2` |
+| `api-test-postman` | `1.0.3` → `1.0.4` |
+| `api-test-pytest` | `1.0.1` → `1.0.2` |
+| `api-test-restassure` | `1.0.1` → `1.0.2` |
+| `api-test-supertest` | `1.0.1` → `1.0.2` |
+| `api-testing` | `1.0.4` → `1.0.5` |
+| `automation-testing` | `1.0.4` → `1.0.5` |
+| `bug-reporting` | `1.0.3` → `1.0.4` |
+| `code-review` | `1.1.3` → `1.1.4` |
+| `daily-testing-workflow` | `1.0.5` → `1.0.6` |
+| `discover-testing` | `2.3.6` → `2.3.7` |
+| `functional-testing` | `1.1.6` → `1.1.7` |
+| `manual-testing` | `1.0.3` → `1.0.4` |
+| `mobile-testing` | `1.0.4` → `1.0.5` |
+| `performance-test-gatling` | `1.0.2` → `1.0.3` |
+| `performance-test-jmeter` | `1.0.3` → `1.0.4` |
+| `performance-test-k6` | `1.0.1` → `1.0.2` |
+| `performance-testing` | `1.0.5` → `1.0.6` |
+| `release-testing-workflow` | `1.2.6` → `1.2.7` |
+| `requirements-analysis` | `1.1.4` → `1.1.5` |
+| `requirements-analysis-plus` | `1.0.2` → `1.0.3` |
+| `security-testing` | `1.0.3` → `1.0.4` |
+| `sprint-testing-workflow` | `1.0.5` → `1.0.6` |
+| `test-case-reviewer` | `1.1.4` → `1.1.5` |
+| `test-case-reviewer-plus` | `1.0.2` → `1.0.3` |
+| `test-case-writing` | `1.1.3` → `1.1.4` |
+| `test-reporting` | `1.1.3` → `1.1.4` |
+| `test-strategy` | `1.0.3` → `1.0.4` |
+| `test-strategy-plus` | `1.0.1` → `1.0.2` |
+| `testcase-writer-plus` | `1.0.3` → `1.0.4` |
+| `ui-test-cypress` | `1.0.3` → `1.0.4` |
+| `ui-test-playwright` | `1.0.3` → `1.0.4` |
+| `ui-test-puppeteer` | `1.0.3` → `1.0.4` |
+| `ui-test-selenium` | `1.0.4` → `1.0.5` |
+| `ui-test-testcafe` | `1.0.3` → `1.0.4` |
+| `ui-test-webdriverio` | `1.0.3` → `1.0.4` |
+
+## 2026-12-26 · Markdown 排版与独立使用检查
+
+| Skill | zh/en | 说明 |
+| --- | --- | --- |
+| `acceptance-criteria-review` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `accessibility-testing` | `1.0.2` → `1.0.3` | 改用包内输出模板。 修复上手指南路径或章节。 |
+| `agent-context-integrity-testing` | `1.0.4` → `1.0.5` | 规范 Markdown 标题间距。 |
+| `agent-failure-recovery-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `agent-goal-drift-detection` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `agent-instruction-adherence-evaluation` | `1.0.4` → `1.0.5` | 规范 Markdown 标题间距。 |
+| `agent-long-running-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `agent-loop-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `agent-memory-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `agent-permission-testing` | `1.0.3` → `1.0.4` | 规范 Markdown 标题间距。 |
+| `agent-planning-evaluation` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `agent-tool-testing` | `1.0.9` → `1.0.10` | 规范 Markdown 标题间距。 |
+| `agent-trajectory-evaluation` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `agent-untrusted-context-testing` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `ai-agent-testing` | `1.1.8` → `1.1.9` | 规范 Markdown 标题间距。 |
+| `ai-assisted-testing` | `2.0.4` → `2.0.5` | 改用包内输出模板。 |
+| `ai-e2e-test-generation` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `ai-feature-testing` | `1.1.8` → `1.1.9` | 规范 Markdown 标题间距。 |
+| `ai-generated-test-review` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `ai-human-oversight-validation` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `ai-test-data-synthesis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `ai-test-failure-triage` | `1.0.3` → `1.0.4` | 规范 Markdown 标题间距。 |
+| `ai-test-repair` | `1.0.3` → `1.0.4` | 规范 Markdown 标题间距。 |
+| `api-contract-testing` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `api-test-bruno` | `1.0.0` → `1.0.1` | 规范 Markdown 标题间距。 |
+| `api-test-postman` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `api-test-pytest` | `1.0.0` → `1.0.1` | 规范 Markdown 标题间距。 |
+| `api-test-restassure` | `1.0.0` → `1.0.1` | 规范 Markdown 标题间距。 |
+| `api-test-supertest` | `1.0.0` → `1.0.1` | 规范 Markdown 标题间距。 |
+| `api-testing` | `1.0.3` → `1.0.4` | 改用包内输出模板。 修复上手指南路径或章节。 |
+| `automation-roi-analysis` | `1.1.1` → `1.1.2` | 规范 Markdown 标题间距。 |
+| `automation-testing` | `1.0.3` → `1.0.4` | 改用包内输出模板。 修复上手指南路径或章节。 |
+| `bug-reporting` | `1.0.2` → `1.0.3` | 修复示例围栏和模板路径，标明模拟证据。 改用包内输出模板。 修复上手指南路径或章节。 |
+| `capacity-planning-analysis` | `1.0.7` → `1.0.8` | 规范 Markdown 标题间距。 |
+| `change-impact-analysis` | `1.0.7` → `1.0.8` | 规范 Markdown 标题间距。 |
+| `ci-test-optimization` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `code-review` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `daily-testing-workflow` | `1.0.4` → `1.0.5` | 规范 Markdown 标题间距。 |
+| `data-migration-validation` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `data-quality-rule-design` | `1.0.5` → `1.0.6` | 规范 Markdown 标题间距。 |
+| `disaster-recovery-testing` | `1.0.0` → `1.0.1` | 区分服务恢复、区域灾备与主备切换，补充判定示例。 |
+| `discover-testing` | `2.3.5` → `2.3.6` | 规范 Markdown 标题间距。 |
+| `distributed-trace-analysis` | `1.0.7` → `1.0.8` | 规范 Markdown 标题间距。 |
+| `evaluation-dataset-quality-review` | `1.0.3` → `1.0.4` | 规范 Markdown 标题间距。 |
+| `evaluation-metric-design` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `evaluation-rubric-design` | `1.0.3` → `1.0.4` | 规范 Markdown 标题间距。 |
+| `failover-testing` | `1.0.0` → `1.0.1` | 区分服务恢复、区域灾备与主备切换，补充判定示例。 |
+| `flaky-test-analysis` | `1.0.7` → `1.0.8` | 规范 Markdown 标题间距。 |
+| `functional-testing` | `1.1.5` → `1.1.6` | 改用包内场景与交接数据做离线核对。 修复上手指南路径或章节。 |
+| `golden-dataset-construction` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `llm-evaluation-design` | `1.1.7` → `1.1.8` | 规范 Markdown 标题间距。 |
+| `llm-hallucination-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `llm-judge-calibration` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `llm-judge-design` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `llm-output-stability-evaluation` | `1.0.11` → `1.0.12` | 规范 Markdown 标题间距。 |
+| `llm-testing` | `1.1.7` → `1.1.8` | 规范 Markdown 标题间距。 |
+| `llm-uncertainty-calibration` | `1.0.5` → `1.0.6` | 规范 Markdown 标题间距。 |
+| `log-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `manual-testing` | `1.0.2` → `1.0.3` | 改用包内输出模板。 |
+| `metrics-anomaly-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `mobile-testing` | `1.0.3` → `1.0.4` | 改用包内输出模板。 修复上手指南路径或章节。 |
+| `multi-agent-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `multimodal-ai-evaluation` | `1.0.3` → `1.0.4` | 规范 Markdown 标题间距。 |
+| `performance-bottleneck-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `performance-regression-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `performance-result-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `performance-test-gatling` | `1.0.1` → `1.0.2` | 运行前要求显式设置目标并修正执行说明。 |
+| `performance-test-jmeter` | `1.0.2` → `1.0.3` | 要求指定可读 JMX，隔离每次执行的报告。 |
+| `performance-test-k6` | `1.0.0` → `1.0.1` | 运行前要求显式设置目标并修正执行说明。 |
+| `performance-testing` | `1.0.4` → `1.0.5` | 明确与工具包的分工，移除示例默认外部目标。 改用包内输出模板。 修复上手指南路径或章节。 |
+| `performance-workload-modeling` | `1.0.8` → `1.0.9` | 规范 Markdown 标题间距。 |
+| `pr-quality-review` | `1.1.4` → `1.1.5` | 规范 Markdown 标题间距。 |
+| `pr-test-impact-analysis` | `1.1.6` → `1.1.7` | 规范 Markdown 标题间距。 |
+| `production-incident-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `production-verification` | `1.1.6` → `1.1.7` | 规范 Markdown 标题间距。 |
+| `prompt-injection-testing` | `1.0.9` → `1.0.10` | 规范 Markdown 标题间距。 |
+| `prompt-testing` | `1.1.7` → `1.1.8` | 规范 Markdown 标题间距。 |
+| `quality-friction-analysis` | `1.0.4` → `1.0.5` | 规范 Markdown 标题间距。 |
+| `quality-risk-analysis` | `1.0.7` → `1.0.8` | 规范 Markdown 标题间距。 |
+| `rag-failure-diagnosis` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `rag-quality-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `rag-retrieval-testing` | `1.1.2` → `1.1.3` | 规范 Markdown 标题间距。 |
+| `recovery-testing` | `1.0.0` → `1.0.1` | 区分服务恢复、区域灾备与主备切换，补充判定示例。 |
+| `regression-scope-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `regression-test-selection` | `1.0.5` → `1.0.6` | 规范 Markdown 标题间距。 |
+| `release-testing-workflow` | `1.2.5` → `1.2.6` | 规范 Markdown 标题间距。 |
+| `requirement-ambiguity-analysis` | `1.0.1` → `1.0.2` | 区分仓库追踪工具与包内评测资源。 |
+| `requirement-conflict-detection` | `1.0.1` → `1.0.2` | 区分仓库追踪工具与包内评测资源。 |
+| `requirement-consistency-analysis` | `1.0.1` → `1.0.2` | 区分仓库追踪工具与包内评测资源。 |
+| `requirement-gap-analysis` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `requirement-quality-review` | `1.1.2` → `1.1.3` | 区分仓库追踪工具与包内评测资源。 |
+| `requirement-traceability-analysis` | `1.0.1` → `1.0.2` | 区分仓库追踪工具与包内评测资源。 |
+| `requirements-analysis` | `1.1.3` → `1.1.4` | 规范 Markdown 标题间距。 |
+| `requirements-analysis-plus` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `root-cause-analysis` | `1.0.7` → `1.0.8` | 规范 Markdown 标题间距。 |
+| `security-testing` | `1.0.2` → `1.0.3` | 改用包内输出模板。 修复上手指南路径或章节。 |
+| `self-healing-test-review` | `1.0.5` → `1.0.6` | 规范 Markdown 标题间距。 |
+| `sprint-testing-workflow` | `1.0.4` → `1.0.5` | 规范 Markdown 标题间距。 |
+| `tdd-quality-workflow` | `1.0.1` → `1.0.2` | 对齐证据报告模板表格列数。 |
+| `test-boundary-coverage-review` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `test-case-reviewer` | `1.1.3` → `1.1.4` | 规范 Markdown 标题间距。 |
+| `test-case-reviewer-plus` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `test-case-semantic-deduplication` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `test-case-writing` | `1.1.2` → `1.1.3` | 修复上手指南路径或章节。 |
+| `test-data-generation` | `1.1.6` → `1.1.7` | 规范 Markdown 标题间距。 |
+| `test-evidence-integrity-review` | `1.0.6` → `1.0.7` | 规范 Markdown 标题间距。 |
+| `test-execution-evidence-collection` | `1.0.8` → `1.0.9` | 规范 Markdown 标题间距。 |
+| `test-repair-validation` | `1.0.4` → `1.0.5` | 规范 Markdown 标题间距。 |
+| `test-reporting` | `1.1.2` → `1.1.3` | 改用包内输出模板。 |
+| `test-result-provenance-review` | `1.0.5` → `1.0.6` | 规范 Markdown 标题间距。 |
+| `test-runtime-optimization` | `1.0.1` → `1.0.2` | 规范 Markdown 标题间距。 |
+| `test-strategy` | `1.0.2` → `1.0.3` | 改用包内输出模板。 修复上手指南路径或章节。 |
+| `test-strategy-plus` | `1.0.0` → `1.0.1` | 规范 Markdown 标题间距。 |
+| `testability-analysis` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `testcase-writer-plus` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `ui-test-cypress` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `ui-test-playwright` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `ui-test-puppeteer` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `ui-test-selenium` | `1.0.3` → `1.0.4` | 规范 Markdown 标题间距。 |
+| `ui-test-testcafe` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+| `ui-test-webdriverio` | `1.0.2` → `1.0.3` | 规范 Markdown 标题间距。 |
+
 ## 2026-12-23 · CA-01 / EV-04 / CA-02
 
 | Skill | zh/en | 说明 |

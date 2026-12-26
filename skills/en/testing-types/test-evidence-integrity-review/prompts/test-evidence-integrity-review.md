@@ -43,12 +43,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Conclusion and Claim Split
+
 ### 2. Input Audit
+
 ### 3. `TEI-##` Evidence-Chain Contract
 
 Each entry includes at least: claim, evidence chain, artifact and hash, run/source, approval, missing links, contradictions, provenance reference, verdict, confidence, follow-up.
 
 ### 4. Gaps and Follow-up
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

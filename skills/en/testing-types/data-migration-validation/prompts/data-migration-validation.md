@@ -46,12 +46,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `DMV-##` Data Migration Validation Finding Contract
 
 Each entry includes at least: object/rule, source, trigger or applicability, expected concern/rationale, evidence state, impact/priority, owner role, close condition, validation method, verdict, confidence, gaps.
 
 ### 4. Differences and Follow-up Evidence
+
 ### 5. Human Decisions
 
 Keep visible: facts, evidence-backed inferences, candidate recommendations, Human decisions.

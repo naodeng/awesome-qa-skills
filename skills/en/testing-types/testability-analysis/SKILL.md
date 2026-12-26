@@ -3,7 +3,7 @@ name: testability-analysis
 description: Use this skill when you need to assess whether a requirement or design can be efficiently and reliably tested; triggers include testability analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

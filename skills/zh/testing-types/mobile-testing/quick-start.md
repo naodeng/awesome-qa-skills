@@ -36,14 +36,9 @@ adb version
 adb devices
 ```
 
-### 步骤 3：运行示例
+### 步骤 3：核对示例
 
-```bash
-cd skills/testing-types/mobile-testing/examples/appium-android
-pip install -r requirements.txt
-appium &
-pytest
-```
+阅读 [Appium Android 代码片段](examples/appium-android/README.md)，核对驱动、设备、应用包和元素定位。目录仅含说明文档。先在自己的测试工程中补齐依赖、配置、夹具与用例，再在授权设备上验证。
 
 ## 📝 核心概念
 
@@ -93,7 +88,7 @@ actions.click_and_hold(element).perform()
 
 ## ❓ 遇到问题？
 
-1. 查看 [SKILL.md#故障排除](SKILL.md#故障排除)
+1. 查看 [常见误区](SKILL.md#常见误区)
 2. 查看 [examples/appium-android/](examples/appium-android/)
 3. 参考 [Appium 文档](http://appium.io/docs/)
 

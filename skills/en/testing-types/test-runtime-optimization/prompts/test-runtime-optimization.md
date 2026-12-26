@@ -39,6 +39,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Separate cold/warm cache, runner limits, concurrency, isolated data, and contention. Record changed factors; different test volumes/environments cannot prove speedups.
 3. Recheck the same business fault against effective assertions while retaining failures/logs/traces. Parallelism cannot share conflicting accounts or swallow errors; faster time cannot offset lost protection.
 4. Give baseline/candidate duration, resource cost, percentage gain, and rollback signals. Comparable actual runs establish observed gains; estimates remain candidates, not production guarantees.
+
 ## Minimum Coverage Checklist
 
 - slow test, profiling evidence, setup and teardown, parallelism, isolation

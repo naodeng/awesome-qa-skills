@@ -1,7 +1,7 @@
 {
   "schema": "skill-quality-profile/v1",
   "skill_dir": "skills/zh/testing-types/functional-testing",
-  "package_sha256": "57c386ea5187bfd13ba8ad93a6358b43a6e43b5774c99a70fdfc06dfdfcf9295",
+  "package_sha256": "b702a8a7d31f6c89234f893e2eb8baea83d8438546914c71ecebb44e5a397aa5",
   "language": "zh",
   "scope": "static package checks only",
   "target_level": "L2",

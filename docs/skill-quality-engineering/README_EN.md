@@ -13,14 +13,12 @@ SQET is the Skill quality-engineering methodology layer for Awesome QA Skills. I
 - [Skill Quality Evaluation Model (SQEM)](./SKILL_QUALITY_EVALUATION_MODEL_EN.md): seven quality domains, L1-L4 validation levels, E1-E4 evidence levels, and the Quality Claim Gate.
 - [Skill Eval Contract](./SKILL_EVAL_CONTRACT_EN.md): case types, judges, run metadata, failure classification, and evidence states.
 - [SQEM Pilot](./SKILL_QUALITY_PILOT_EN.md): five SQEM methodology Pilot candidates, stages, metrics, and exit criteria.
-- [2026-10-03 Codex Pilot evidence](../../evidence/skill-quality/2026-10-03-codex-pilot/README_EN.md): real bilingual text runs, selected single-trial Benchmarks, second-model sampling, and explicit unverified items; not business or release approval.
-- [2026-10-05 Benchmark repeated sampling](../../evidence/skill-quality/2026-10-05-codex-benchmark-repeat/README_EN.md): two more pairs per existing Chinese task, retaining per-sample differences, interrupted costs, and unfinished acceptance.
 
 Start with the [Quick Start](./QUICK_START_EN.md) for a worked path from risk to evidence.
 
 The [Practice Guide](./PRACTICE_GUIDE_EN.md) summarizes the full workflow. Topic guidance is in the [guide index](./guides/README_EN.md).
 
-The [current evidence review](./CURRENT_EVIDENCE_REVIEW_EN.md) records differences from the historical snapshot.
+The [evidence index](../../evidence/skill-quality/README_EN.md) explains the scope and limits of historical runs.
 
 The [analytical example](./examples/analytical-skill_EN.md) links behaviors to cases and historical evidence.
 

@@ -46,12 +46,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Task and Scope
+
 ### 2. Input Audit
+
 ### 3. `MAE-##` Evaluation Contract
 
 Each entry includes at least: sample ID, task and `MODALITY`, annotations and versions, coverage item, recognition/localization result, cross-modal consistency, grounding `EVIDENCE`, refusal and safety, human-review finding, verdict, confidence, gaps, and improvements.
 
 ### 4. Modality Coverage and Evidence
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, pending decisions, and human-review disagreements visible.

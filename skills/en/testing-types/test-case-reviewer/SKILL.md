@@ -3,7 +3,7 @@ name: test-case-reviewer
 description: Use this skill when you need to review test cases for completeness, clarity, maintainability, and missing scenarios; triggers include test case review and test case QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.3"
+  version: "1.1.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

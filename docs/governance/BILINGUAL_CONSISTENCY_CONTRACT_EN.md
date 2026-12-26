@@ -18,7 +18,7 @@ This contract defines structural consistency for current project documents and S
 ## Current coverage
 
 - Compare canonical names across both language trees against the [catalog](../catalog/skills-index_EN.md). Count each pair once.
-- All 15 current `testing-workflows` packages appear individually in the bilingual installation/Eval checklist.
+- Every `testing-workflows` package appears exactly once in the [bilingual installation/Eval checklist](WORKFLOW_EVAL_INSTALL_SYNC_EN.md), in the same order with both paths and Eval files matching the packages.
 - Generated governance views are determined by the Registry, Virtual Domain manifest, and generators; every source change requires regeneration and `--check`.
 
 ## Quality gate

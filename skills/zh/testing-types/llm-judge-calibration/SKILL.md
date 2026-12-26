@@ -3,7 +3,7 @@ name: llm-judge-calibration
 description: Use this skill when an LLM judge must be calibrated against a frozen human-labeled set and admitted through pre-agreed risk thresholds; triggers include LLM Judge 校准, Judge 准入校准, LLM judge calibration, and judge confusion matrix review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

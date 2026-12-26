@@ -44,12 +44,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 Provide the complete manifest inline by default and do not create a file. If the user explicitly requests an artifact file, create it and still summarize the manifest and link its location in the response.
 
 ### 1. Task Understanding and Scope
+
 ### 2. Input Audit
+
 ### 3. `TEC-##` Collection Manifest
 
 Each entry includes at least: evidence ID, run identity, evidence type, source/path, command and exit code, hash and algorithm, time, environment, state (CAPTURED/MISSING/NOT_APPLICABLE), missing impact, redaction/retention, handoff.
 
 ### 4. Gaps and Follow-up Collection
+
 ### 5. Human Decisions
 
 Keep facts, inferences, missing items, and pending decisions visible.

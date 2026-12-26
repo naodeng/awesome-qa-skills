@@ -46,12 +46,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Journey and Scope
+
 ### 2. Input Audit
+
 ### 3. `AEG-##` E2E Test Findings Contract
 
 Each entry includes at least: case ID, journey goal, preconditions, steps, selectors, waits, assertions, isolation and cleanup, evidence plan, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Selectors, Waits, and Evidence
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

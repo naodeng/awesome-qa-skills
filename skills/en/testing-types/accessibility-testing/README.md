@@ -10,18 +10,10 @@ Need help with accessibility testing in a real project context; Need an output t
 2. In your AI tool, call `@skill accessibility-testing`, then add your real project context and goal.
 3. If you need a specific output format (table, checklist, report), include it directly in your request.
 
-## One-Click Install Script
+## Installation
 
-Run from the repository root:
-
-### macOS / Linux
+Use `npx skills` to install the English package in the current project. Add `-g` for a global installation. Choose one language per target.
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang en --skill accessibility-testing
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang en -Skill accessibility-testing
+npx skills add naodeng/awesome-qa-skills --skill accessibility-testing
 ```

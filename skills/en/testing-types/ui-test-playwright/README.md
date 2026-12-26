@@ -10,18 +10,10 @@ Design Playwright Test suites with fixtures, projects, traces, screenshots, API 
 2. In your AI tool, call `@skill ui-test-playwright`, then add your real project context and goal.
 3. If you need a specific output shape, include it directly in your request.
 
-## One-Click Install Script
+## Installation
 
-Run from the repository root:
-
-### macOS / Linux
+Use `npx skills` to install the English package in the current project. Add `-g` for a global installation. Choose one language per target.
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang en --skill ui-test-playwright
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang en -Skill ui-test-playwright
+npx skills add naodeng/awesome-qa-skills --skill ui-test-playwright
 ```

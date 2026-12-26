@@ -3,7 +3,7 @@ name: performance-test-k6
 description: Use this skill when you need k6 load/stress/spike/soak scope, scripts, or runnable entry points; triggers include k6、k6 性能测试 and k6 performance testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -17,6 +17,8 @@ metadata:
 **英文版：** 见对应英文技能。
 
 ## 何时使用
+
+- 先确认目标、流量上限、停止条件与授权。`scripts/run-tests.sh` 必须显式设置 `BASE_URL`；缺少目标时仅做静态检查。
 
 - 需要把性能测试结果落到 k6 结构里。
 - 项目已经在用 k6，或希望输出直接适配 k6。

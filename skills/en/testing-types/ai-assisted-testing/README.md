@@ -11,18 +11,10 @@ Use AI to assist requirements analysis, test design, data preparation, script dr
 3. Review `AIA-##` findings and provenance; without real run evidence, keep the result `NOT_RUN` or `BLOCKED`.
 4. If you need a specific output format (table, checklist, report), include it directly in your request.
 
-## One-Click Install Script
+## Installation
 
-Run from the repository root:
-
-### macOS / Linux
+Use `npx skills` to install the English package in the current project. Add `-g` for a global installation. Choose one language per target.
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang en --skill ai-assisted-testing
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang en -Skill ai-assisted-testing
+npx skills add naodeng/awesome-qa-skills --skill ai-assisted-testing
 ```

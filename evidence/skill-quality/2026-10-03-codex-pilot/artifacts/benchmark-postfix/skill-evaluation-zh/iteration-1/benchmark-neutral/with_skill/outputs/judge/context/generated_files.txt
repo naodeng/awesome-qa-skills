@@ -1,4 +1,0 @@
-<WORKSPACE>/outputs/run-1791028089878-codex-events.jsonl
-<WORKSPACE>/outputs/run-1791028089878-codex-stderr.log
-<WORKSPACE>/outputs/run-1791028089878-metadata.json
-<WORKSPACE>/outputs/run-1791028089878-response.md

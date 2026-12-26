@@ -45,12 +45,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Scope and Case Baseline
+
 ### 2. Input Audit
+
 ### 3. `TCD-##` Test Case Semantic Deduplication Findings Contract
 
 Each entry includes at least: contract ID, case group and IDs, equivalence rationale (preconditions/actions/oracles/data/permissions/environment), variant differences, merge proposal, unique-obligation carriers, coverage preservation, evidence anchors, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Coverage and Risks
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

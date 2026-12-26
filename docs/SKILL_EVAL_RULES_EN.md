@@ -1,3 +1,5 @@
+<div align="right"><a href="./SKILL_EVAL_RULES.md">中文</a> | <strong>English</strong></div>
+
 # Local Skill Evaluation Rules
 
 This repository includes a read-only local rule engine for JSONL traces produced by `codex exec --json` and artifacts produced by a Skill run. It never executes commands from a trace and never presents subjective model grading as deterministic evidence.

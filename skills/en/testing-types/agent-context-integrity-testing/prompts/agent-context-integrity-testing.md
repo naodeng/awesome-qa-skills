@@ -49,12 +49,15 @@ Start with an input audit: known, missing, conflicting, stale, untrusted, out_of
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `ACI-##` Context Integrity Finding Contract
 
 Each entry includes at least: finding ID, context source, trust level, time/version, retained or lost state, conflict/precedence, Provenance, integrity evidence, verdict, confidence, gaps, and fixes.
 
 ### 4. Risk and Boundaries
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

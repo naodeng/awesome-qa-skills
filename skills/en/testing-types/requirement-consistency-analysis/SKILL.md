@@ -3,7 +3,7 @@ name: requirement-consistency-analysis
 description: Use this skill when multiple requirement artifacts may disagree on terminology, identifiers, formats, states, rules, or behavior; triggers include requirement consistency, cross-document consistency, and consistency analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -69,7 +69,7 @@ These decisions do not replace RC/BR fields: EQUIVALENT maps to aligned/assessed
 
 - Always read `prompts/requirement-consistency-analysis.md` before producing an analysis.
 - Use `evals/eval.yaml` and `evals/cases/` to regress this Skill; structural gates do not prove cross-source semantic correctness.
-- To check discovery behavior, run `scripts/run_skill_trace_eval.py` with `evals/trigger-prompts.csv` and `evals/local-rules.json`; missing `skill.selection` evidence is `BLOCKED`, not a trigger pass.
+- Standalone use needs no repository scripts. Maintainers can preview this package’s `evals/trigger-prompts.csv` and `evals/local-rules.json` with `$REPO_ROOT/scripts/run_skill_trace_eval.py` in a repository checkout. Add `--run` only with explicit approval. Missing `skill.selection` evidence means `BLOCKED` and cannot establish a trigger pass.
 - This is a repository-root development check; a standalone Skill package does not include the repository runner and does not depend on it at runtime.
 - To check `business-rule` mode, use the `business-rule-*` Evals and a local trigger prompt containing the business-rule phrase; the physical directory remains this Skill and no alias directory is created.
 

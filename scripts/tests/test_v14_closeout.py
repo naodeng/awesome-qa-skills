@@ -359,11 +359,31 @@ class V14CloseoutContractTest(unittest.TestCase):
             pairs,
         )
 
-        install_sync = (ROOT / "docs/governance/WORKFLOW_EVAL_INSTALL_SYNC.md").read_text(encoding="utf-8")
-        workflows = sorted(path.name for path in (ROOT / "skills/zh/testing-workflows").iterdir() if path.is_dir())
-        for workflow in workflows:
-            self.assertIn(f"`{workflow}`", install_sync)
-        self.assertEqual(len(workflows), 25)
+    def test_workflow_checklists_match_bilingual_packages(self):
+        by_language = {}
+        for lang in ("zh", "en"):
+            directory = ROOT / "skills" / lang / "testing-workflows"
+            by_language[lang] = {p.name for p in directory.iterdir() if (p / "SKILL.md").is_file()}
+        self.assertTrue(by_language["zh"])
+        self.assertEqual(by_language["zh"], by_language["en"])
+        names = by_language["zh"]
+        tables = []
+        for suffix in ("", "_EN"):
+            path = ROOT / f"docs/governance/WORKFLOW_EVAL_INSTALL_SYNC{suffix}.md"
+            rows = []
+            for line in path.read_text(encoding="utf-8").splitlines():
+                if not line.startswith("| `"):
+                    continue
+                name, zh, en, cases = [cell.strip().strip("`") for cell in line.strip("|").split("|")]
+                self.assertEqual(zh, f"skills/zh/testing-workflows/{name}")
+                self.assertEqual(en, f"skills/en/testing-workflows/{name}")
+                self.assertIn("eval.yaml", cases)
+                for package in (zh, en):
+                    self.assertTrue((ROOT / package / "evals/eval.yaml").is_file(), package)
+                rows.append(name)
+            self.assertCountEqual(rows, names, path)
+            tables.append(rows)
+        self.assertEqual(*tables)
 
     def test_reader_facing_governance_counts_do_not_call_79_current(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

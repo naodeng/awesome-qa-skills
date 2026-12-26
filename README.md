@@ -21,7 +21,7 @@
 
 **最新发布：** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest)
 
-[v3.9-RC 总体计划与审查证据](docs/governance/V39_RC_MASTER_PLAN.md)
+[治理路线图](docs/governance/SKILL_GOVERNANCE_ROADMAP.md)
 
 ---
 
@@ -79,6 +79,8 @@ Spend less time filling out forms and more time preparing for your next opportun
 不确定从哪里开始？使用[测试技能路由](skills/zh/testing-workflows/discover-testing/)。
 
 ## 快速开始
+
+推荐用 `npx skills`。需要 Node.js 和 `npx`。按所需语言选择下面一条命令。
 
 ### 安装一个英文 Skill
 
@@ -574,18 +576,9 @@ Skill Engineering 服务所有能力层，不改变产品能力分类。英文 S
 
 ## 支持的 AI 工具
 
-这些工具有对应的一键安装器；也可以按[安装说明](scripts/INSTALL_SKILLS.md)使用 `npx skills` 或手动复制。
+推荐用 `npx skills` 安装一个或多个 Skill。默认安装到当前项目，添加 `-g` 可全局安装，添加 `-a codex` 可指定 Codex。中文和英文包同名，同一目标只安装一种语言。
 
-| 工具 | 默认安装目标 | 支持方式 |
-| --- | --- | --- |
-| Codex | `~/.codex/skills/` | 一键脚本、`npx skills`、手动复制 |
-| Cursor | `~/.cursor/skills/` | 一键脚本、`npx skills`、手动复制 |
-| Claude Code | `~/.claude/skills/` | 一键脚本、`npx skills`、手动复制 |
-| Kiro | `~/.kiro/skills/` | 一键脚本、手动复制 |
-| OpenCode | `~/.opencode/skills/` | 一键脚本、手动复制 |
-| Trae | `~/.trae/skills/` | 一键脚本、手动复制 |
-
-Skill 目录遵循 Agent Skills 约定。其他兼容工具可以参考其 Skill 目录要求，直接复制对应语言目录或单个 Skill。
+没有 Node.js、需要自定义目录或重装前备份时，可从仓库使用备用 Bash 或 PowerShell 脚本。脚本支持 Codex、Cursor、Claude Code、Kiro、OpenCode 和 Trae。具体路径与手动复制方式见[安装说明](scripts/INSTALL_SKILLS.md)。
 
 ## 仓库结构
 
@@ -598,7 +591,6 @@ awesome-qa-skills/
 │   │   └── skill-engineering/   # 技能工程
 │   └── en/                      # 英文技能（结构同上）
 ├── scripts/                     # 安装、校验、评测辅助脚本
-├── installers/                  # 按 skill / 工具生成的安装快捷脚本
 ├── resources/                   # 业务评测源夹具与工作流契约
 ├── AGENTS.md                    # Coding Agent 操作约定
 ├── docs/catalog/                # 全量索引与关系图
@@ -681,7 +673,7 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 | [SKILL_EVAL_RULES.md](docs/SKILL_EVAL_RULES.md) | `codex exec --json` trace 的 20 条本地确定性 Skill 评测规则 |
 | [skills/DIRECTORY_GUIDE.md](skills/DIRECTORY_GUIDE.md) | 目录与命名规范 |
 | [skills/SKILL_AUTHORING.md](skills/SKILL_AUTHORING.md) | 编写与 skill-up 评测约定 |
-| [scripts/INSTALL_SKILLS.md](scripts/INSTALL_SKILLS.md) | CLI、仓库脚本、快捷安装器与手动复制的中文安装指南 |
+| [scripts/INSTALL_SKILLS.md](scripts/INSTALL_SKILLS.md) | `npx skills`、备用脚本与手动复制 |
 | [FAQ.md](FAQ.md) | 常见问题 |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献流程 |
 | [skills-graph.md](docs/catalog/skills-graph.md) | 技能关系图（参考） |

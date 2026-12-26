@@ -161,15 +161,19 @@ AI Native QA 请求先读取 `references/ai-capability-routing.json`：它包含
 ## 输出
 
 ### 1. 主推荐
+
 - skill 名 + 一句话用途
 
 ### 2. 可选辅助 skill
+
 - skill 名 + 为何需要；不需要则写「无」
 
 ### 3. 推荐原因
+
 - 对应决策规则的关键判断（3–6 条短句）
 
 ### 4. 下一步计划
+
 - 调用主 skill 时应提供的输入
 - 期望产出
 - 若有辅助 skill：先后顺序

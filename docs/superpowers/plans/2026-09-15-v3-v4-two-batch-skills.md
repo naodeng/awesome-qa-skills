@@ -1,3 +1,5 @@
+<div align="right"><strong>中文</strong> | <a href="./2026-09-15-v3-v4-two-batch-skills_EN.md">English</a></div>
+
 # v3-v4 两批 Skill 实施计划
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox ([ ]) syntax for tracking.

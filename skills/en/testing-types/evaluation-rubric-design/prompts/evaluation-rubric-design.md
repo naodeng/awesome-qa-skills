@@ -51,12 +51,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `EVR-##` Evaluation Rubric Contract
 
 Each entry includes at least: rubric ID, task goal, dimensions, levels, observable anchors, hard fails, abstention, weighting stance, scoring examples, calibration evidence, verdict, confidence, gaps, and corrections.
 
 ### 4. Anchors and Hard Fails
+
 ### 5. Gaps and Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

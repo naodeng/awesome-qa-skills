@@ -3,7 +3,7 @@ name: test-boundary-coverage-review
 description: Use this skill when test coverage of numeric, state, date, and permission boundaries must be reviewed for on/off points, nearest values, missing edges, and risk; triggers include 测试边界覆盖评审, 边界值覆盖, test boundary coverage review, and boundary value coverage review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

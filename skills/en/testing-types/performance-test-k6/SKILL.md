@@ -3,7 +3,7 @@ name: performance-test-k6
 description: Use this skill when you need k6 load/stress/spike/soak scope, scripts, or runnable entry points; triggers include k6, k6 scripts, and k6 performance testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -17,6 +17,8 @@ metadata:
 **Chinese version：** See the corresponding Chinese skill.
 
 ## When to Use
+
+- Confirm target authorization, load limits and stop conditions. Set `BASE_URL` explicitly for `scripts/run-tests.sh`. Without a target, use static checks only.
 
 - Need performance outputs that should land in k6 structure.
 - The project already uses k6 or wants k6-ready scenarios.

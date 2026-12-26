@@ -3,7 +3,7 @@ name: performance-regression-analysis
 description: Use this skill when you need to compare performance evidence across versions and assess regression risk; triggers include 性能回归分析 and performance regression analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

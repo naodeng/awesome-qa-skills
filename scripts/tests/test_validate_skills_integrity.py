@@ -25,3 +25,67 @@ class MinimalSkillIntegrityTests(unittest.TestCase):
             findings = scan_skill(skill, tmp_path)
 
             self.assertEqual([f.detail for f in findings], [])
+
+    def test_sibling_prefix_is_not_inside_the_leaf(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "skills/en/testing-types/plan"
+            sibling = skill.with_name("plan-plus")
+            skill.mkdir(parents=True)
+            sibling.mkdir()
+            (sibling / "notes.md").write_text("example")
+            (skill / "SKILL.md").write_text("[notes](../plan-plus/notes.md)")
+            self.assertIn("external_link", {item.kind for item in scan_skill(skill, root)})
+
+    def test_detects_missing_prompt_reference_and_empty_examples(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "skills/en/testing-types/demo"
+            (skill / "examples").mkdir(parents=True)
+            (skill / "SKILL.md").write_text("Read `prompts/missing.md`. Then `examples/` if present.")
+            (skill / "examples/bad.json").write_text("{")
+            (skill / "examples/bad.py").write_text("if:")
+            (skill / "examples/empty.md").write_text("")
+            kinds = [item.kind for item in scan_skill(skill, root)]
+            self.assertIn("missing_resource", kinds)
+            self.assertEqual(kinds.count("invalid_example"), 3)
+
+    def test_obsolete_skill_paths_in_commands_and_inline_examples(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "skills/zh/testing-types/demo"
+            skill.mkdir(parents=True)
+            (skill / "SKILL.md").write_text("# Demo")
+            doc = skill / "quick-start.md"
+            doc.write_text("`skills/testing-types/_output-formats-template-zh.md`\n\n"
+                           "```bash\ncd skills/testing-types/demo/examples/project\n```\n")
+            self.assertEqual([item.kind for item in scan_skill(skill, root)].count("obsolete_path"), 2)
+
+    def test_table_fences_and_headings(self):
+        from scripts.validate_skills_integrity import markdown_issues
+        good = "# Title\n\n| A | B |\n| --- | --- |\n| 1 | 2 |\n"
+        self.assertEqual(markdown_issues(good + "\n```md\n| sample |\n## x\n```\n"), [])
+        for broken in (good+"\n| orphan | row |", good+"| extra | in | row |",
+                       good+"## Next", good+"\n~~~text\nunterminated"):
+            with self.subTest(broken=broken):
+                self.assertTrue(markdown_issues(broken))
+
+    def test_language_indexes_match_packages_in_order(self):
+        from scripts.validate_skills_integrity import check_language_indexes
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for lang in ("zh", "en"):
+                base = root / "skills" / lang
+                for slug in ("alpha", "beta"):
+                    pkg = base / "testing-types" / slug
+                    pkg.mkdir(parents=True)
+                    (pkg / "SKILL.md").write_text("# Example")
+                rows = [f"| {slug} | [`{slug}`](testing-types/{slug}/) |" for slug in ("alpha","beta")]
+                (base / "README.md").write_text("| Skill | Path |\n| --- | --- |\n" + "\n".join(rows))
+            self.assertFalse(check_language_indexes(root))
+            index = root / "skills/en/README.md"
+            text = index.read_text()
+            index.write_text(text.replace("alpha", "beta"))
+            self.assertTrue(check_language_indexes(root))
+            index.write_text(text.replace("alpha", "swap").replace("beta", "alpha").replace("swap", "beta"))
+            self.assertTrue(check_language_indexes(root))

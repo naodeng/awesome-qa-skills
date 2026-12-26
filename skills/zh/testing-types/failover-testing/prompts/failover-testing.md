@@ -1,5 +1,9 @@
 # 故障切换测试 Prompt
 
+## 判定示例
+
+流量已全部切至备节点，但旧主仍接受写入。记录双写风险，不能据此认定切换安全。验证旧主拒写、新主读写一致后再评估回切条件。
+
 ## 输入
 
 先做输入审计，逐项记录 known、missing、conflicting、stale、out_of_scope、assumptions：

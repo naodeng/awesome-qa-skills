@@ -3,7 +3,7 @@ name: test-runtime-optimization
 description: Use this skill when you need evidence-bounded slow tests, profiling evidence, setup/teardown, parallelism, isolation, and baselines; triggers include 测试运行时间 and test runtime.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 单列cold/warm缓存、runner上限、并发、独立数据与资源争用；候选改变的因素有记录，不能用不同测试规模或环境推断提速。
 3. 对照相同业务故障是否仍由有效断言检出，失败与日志/trace保留；加并行不能共享账号或吞异常，耗时改善不抵消失去保护。
 4. 给基线/候选时长、资源成本、收益比例与回滚信号；只有实际可比运行才叫观察到收益，设计推算保持候选，不当生产保证。
+
 ## 核心约束
 
 - 只分析慢测试、分析证据、setup/teardown、并行、隔离与基线，不替代业务负责人或 Human 的风险接受、例外批准和发布决定。

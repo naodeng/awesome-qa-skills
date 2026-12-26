@@ -3,7 +3,7 @@ metadata:
   key: failover-testing
 interface:
   display_name: "Failover Testing"
-  short_description: "Evidence-bounded failover-testing analysis and validation preparation"
-  default_prompt: "Use the failover-testing skill for evidence-bounded analysis."
+  short_description: "Check traffic transfer, writer fencing and failback safety"
+  default_prompt: "Use the failover-testing skill to check traffic transfer, writer fencing and failback safety. Separate verified facts from evidence gaps."
 policy:
   allow_implicit_invocation: true

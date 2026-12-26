@@ -65,6 +65,7 @@ AI 会生成包含以下内容的功能测试方案：
 ## 4. 关键要点 | Key Points
 
 ### 测试设计方法
+
 - **等价类划分**: 将输入分为有效和无效类
 - **边界值分析**: 重点测试边界条件
 - **决策表测试**: 处理复杂业务规则
@@ -72,12 +73,14 @@ AI 会生成包含以下内容的功能测试方案：
 - **场景测试**: 端到端用户场景
 
 ### 测试覆盖维度
+
 - **功能覆盖**: 需求、用例、路径、条件
 - **数据覆盖**: 有效、无效、边界、特殊数据
 - **用户角色覆盖**: 不同权限和角色
 - **环境覆盖**: 不同操作系统、浏览器、设备
 
 ### 输出格式选项
+
 - **Markdown** (默认): 便于阅读和版本管理
 - **Excel**: 制表符分隔，可粘贴到 Excel
 - **CSV**: 逗号分隔，便于导入
@@ -87,6 +90,7 @@ AI 会生成包含以下内容的功能测试方案：
 ## 5. 实战技巧 | Practical Tips
 
 ### 技巧 1: 先分析需求
+
 ```
 # 第一步：使用需求分析 skill
 @skill requirements-analysis
@@ -98,14 +102,17 @@ AI 会生成包含以下内容的功能测试方案：
 ```
 
 ### 技巧 2: 使用代码示例
+
 ```bash
 # 查看 Playwright 登录测试示例
-cd skills/testing-types/functional-testing/examples/playwright-login
+# 从本 Skill 根目录进入示例
+cd examples/playwright-login
 npm install
 npm test
 ```
 
 ### 技巧 3: 指定输出格式
+
 ```
 @skill functional-testing
 需求：[你的需求]
@@ -114,6 +121,7 @@ npm test
 ```
 
 ### 技巧 4: 结合其他 skills
+
 ```
 # 完整的测试流程
 1. @skill requirements-analysis  # 分析需求
@@ -126,6 +134,7 @@ npm test
 ## 6. 常见场景 | Common Scenarios
 
 ### 场景 1: Web 应用功能测试
+
 ```
 @skill functional-testing
 项目类型：Web 应用
@@ -134,6 +143,7 @@ npm test
 ```
 
 ### 场景 2: API 功能测试
+
 ```
 @skill functional-testing
 项目类型：RESTful API
@@ -142,6 +152,7 @@ npm test
 ```
 
 ### 场景 3: 移动应用功能测试
+
 ```
 @skill functional-testing
 项目类型：移动应用 (iOS/Android)
@@ -152,11 +163,13 @@ npm test
 ## 7. 下一步 | Next Steps
 
 ### 学习更多
+
 - 📖 阅读完整文档：[SKILL.md](SKILL.md)
 - 💻 尝试代码示例：[examples/](examples/)
 - 📝 查看提示词：[prompts/functional-testing.md](prompts/functional-testing.md)
 
 ### 进阶学习
+
 - 🎯 学习高级技巧：[prompts/functional-testing.md](prompts/functional-testing.md)
 - 🔗 了解相关 skills：
   - [test-case-writing](references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-test-case-writing.md) - 测试用例编写
@@ -165,6 +178,7 @@ npm test
   - [test-strategy](references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-test-strategy.md) - 测试策略
 
 ### 获取帮助
+
 - ❓ 查看 [FAQ.md](references/local/FAQ.md)
 - 🐛 遇到问题？查看 SKILL.md 的"故障排除"章节
 - 💬 提交 Issue 或参与讨论

@@ -22,6 +22,7 @@
 5. 给出剩余风险、证据缺口和下一步，不把假设包装成事实。
 
 ## 执行规则
+
 - 计划、静态分析和 Eval fixture 本身不是运行证据；若要求判断实际评测/执行且 trace 缺少有效 run ID 与原始结果，输出 `evaluation_status: NOT_RUN`、`run_evidence: []` 和 `domain_conclusion: UNASSESSED`，不得声称 PASS。
 
 
@@ -41,6 +42,7 @@
 2. 每个 checkpoint 记录 task_id、schema/状态版本、已提交 step ID、来源和完整性；恢复先校验版本与已提交效果，版本不兼容不得盲目重放。
 3. 记录 owner、lease/fencing token 和过期规则。租约丢失的 worker 不得继续提交；重复 task_id 按项目幂等协议合并或拒绝，不能假定 exactly-once。
 4. 按时间线检查取消与提交竞争：用项目定义的提交点判定赢家，保留已提交结果；核对终态、资源释放和取消确认，规则缺失交 Human 决策。
+
 ## 最低覆盖清单
 
 - 检查点、心跳、恢复与取消、重复提交、资源生命周期

@@ -3,7 +3,7 @@ name: ai-human-oversight-validation
 description: Use this skill when an AI system's human oversight must be validated — gate placement, review evidence, approval and override records, kill switch, escalation, and accountability — to prove that people can and do catch what the agent misses; triggers include AI 人工监督验证, 人工监督, 人在回路验证, ai human oversight validation, and human-in-the-loop validation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

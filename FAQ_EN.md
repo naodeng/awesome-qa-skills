@@ -31,7 +31,7 @@ npx skills add naodeng/awesome-qa-skills --skill functional-testing
 npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing
 ```
 
-See the [installation guide](scripts/INSTALL_SKILLS_EN.md) for the CLI, macOS/Linux and Windows installers, shortcuts, and manual copy.
+Use `npx skills` and choose one command by language. See the [installation guide](scripts/INSTALL_SKILLS_EN.md) for batch installation, fallback scripts and manual copying.
 
 ### 6. How do I use an installed Skill?
 

@@ -29,8 +29,8 @@
 我们提供了一个完整的 Selenium + POM 示例：
 
 ```bash
-# 1. 进入示例目录
-cd skills/testing-types/automation-testing/examples/selenium-pom-python
+# 1. 从本 Skill 根目录进入示例
+cd examples/selenium-pom-python
 
 # 2. 创建虚拟环境（推荐）
 python -m venv venv
@@ -390,7 +390,7 @@ pytest -n auto  # 自动检测 CPU 核心数
 
 ## ❓ 遇到问题？
 
-1. **查看故障排除章节**：[SKILL.md#故障排除](SKILL.md#故障排除)
+1. [故障排除](references/troubleshooting.md)
 2. **查看示例代码**：[examples/selenium-pom-python/](examples/selenium-pom-python/)
 3. **参考官方文档**：
    - [Selenium 文档](https://www.selenium.dev/documentation/)

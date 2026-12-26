@@ -27,8 +27,8 @@
 我们提供了一个完整的 Postman + Newman 示例：
 
 ```bash
-# 1. 进入示例目录
-cd skills/testing-types/api-testing/examples/postman-rest-api
+# 1. 从本 Skill 根目录进入示例
+cd examples/postman-rest-api
 
 # 2. 安装 Newman（如果还没安装）
 npm install -g newman
@@ -157,11 +157,13 @@ API 端点：GET /api/v1/products
 每个 API 测试应该覆盖：
 
 ### 1. 功能测试
+
 - ✅ 正常场景：有效输入，验证正确响应
 - ✅ 边界值：最小值、最大值、空值
 - ✅ 异常场景：无效输入、缺失参数
 
 ### 2. 状态码验证
+
 ```javascript
 // Postman Tests 示例
 pm.test("Status code is 200", function () {
@@ -170,6 +172,7 @@ pm.test("Status code is 200", function () {
 ```
 
 ### 3. 响应结构验证
+
 ```javascript
 pm.test("Response has correct structure", function () {
     var jsonData = pm.response.json();
@@ -180,6 +183,7 @@ pm.test("Response has correct structure", function () {
 ```
 
 ### 4. 响应数据验证
+
 ```javascript
 pm.test("Username is correct", function () {
     var jsonData = pm.response.json();
@@ -188,6 +192,7 @@ pm.test("Username is correct", function () {
 ```
 
 ### 5. 响应时间验证
+
 ```javascript
 pm.test("Response time is less than 500ms", function () {
     pm.expect(pm.response.responseTime).to.be.below(500);
@@ -280,7 +285,7 @@ Postman 内置动态变量：
 
 ## ❓ 遇到问题？
 
-1. **查看故障排除章节**：[SKILL.md#故障排除](SKILL.md#故障排除)
+1. [故障排除](references/troubleshooting.md)
 2. **查看示例文档**：[examples/postman-rest-api/README.md](examples/postman-rest-api/README.md)
 3. **参考官方文档**：
    - [Postman 文档](https://learning.postman.com/)

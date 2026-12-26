@@ -3,7 +3,7 @@ name: bug-reporting
 description: Use this skill when you need to write clear, reproducible bug reports with steps, environment details, and evidence; triggers include 缺陷上报 and bug reporting.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -20,6 +20,10 @@ metadata:
 
 - 需要在真实项目里处理 bug reporting 相关任务。
 - 需要一份可以直接用于执行、评审或跟进的结果。
+
+## 报告示例
+
+[BUG-1](examples/bug.json) 关联 TC-1。在 demo-1 空购物车中添加 2 件商品，预期数量为 2，实际为 1。保留版本、步骤和读数，根因待核实。另见[登录和移动端菜单示例](examples/bug-report-templates/README.md)。
 
 ## 执行流程
 

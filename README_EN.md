@@ -21,7 +21,7 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 **Latest release:** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest)
 
-[v3.9-RC plan and review evidence](docs/governance/V39_RC_MASTER_PLAN_EN.md)
+[Governance roadmap](docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
 
 ---
 
@@ -79,6 +79,8 @@ Skill names are shared canonical names across Chinese and English. Browse the [c
 Not sure where to start? Use [discover-testing](skills/en/testing-workflows/discover-testing/).
 
 ## Quick start
+
+Use `npx skills` with Node.js and `npx` installed. Choose the command for your preferred language.
 
 ### Install one English Skill
 
@@ -574,18 +576,9 @@ Skill Engineering supports every capability stage without changing product-capab
 
 ## Supported AI tools
 
-These tools have included one-click installers. You can also use `npx skills` or copy a Skill manually as described in the [installation guide](scripts/INSTALL_SKILLS_EN.md).
+Use `npx skills` to install one or more Skills. It targets the current project by default. Add `-g` for a global installation or `-a codex` to select Codex. Choose one language per target because both packages share the same name.
 
-| Tool | Default install target | Supported methods |
-| --- | --- | --- |
-| Codex | `~/.codex/skills/` | One-click script, `npx skills`, manual copy |
-| Cursor | `~/.cursor/skills/` | One-click script, `npx skills`, manual copy |
-| Claude Code | `~/.claude/skills/` | One-click script, `npx skills`, manual copy |
-| Kiro | `~/.kiro/skills/` | One-click script, manual copy |
-| OpenCode | `~/.opencode/skills/` | One-click script, manual copy |
-| Trae | `~/.trae/skills/` | One-click script, manual copy |
-
-The Skill directories follow Agent Skills conventions. For another compatible tool, check its expected Skill directory and copy either a language directory or one Skill.
+For environments without Node.js, custom destinations or backups before reinstalling, use the fallback Bash or PowerShell scripts from a checkout. They support Codex, Cursor, Claude Code, Kiro, OpenCode and Trae. See the [installation guide](scripts/INSTALL_SKILLS_EN.md) for paths and manual copying.
 
 ## Repository layout
 
@@ -598,7 +591,6 @@ awesome-qa-skills/
 │   │   └── skill-engineering/
 │   └── en/                      # English skills (same shape)
 ├── scripts/                     # Install, validate, and eval helpers
-├── installers/                  # Generated per-skill / per-tool shortcuts
 ├── resources/                   # Business evaluation fixtures and workflow contracts
 ├── AGENTS.md                    # Conventions for coding agents
 ├── docs/catalog/                # Full index and relationship graph
@@ -681,7 +673,7 @@ Suggested pilots: `functional-testing`, `api-testing`, `api-test-bruno`, `bug-re
 | [SKILL_EVAL_RULES_EN.md](docs/SKILL_EVAL_RULES_EN.md) | Twenty local deterministic evaluation rules for `codex exec --json` Skill traces |
 | [skills/DIRECTORY_GUIDE_EN.md](skills/DIRECTORY_GUIDE_EN.md) | Directory and naming rules |
 | [skills/SKILL_AUTHORING_EN.md](skills/SKILL_AUTHORING_EN.md) | Authoring and skill-up eval conventions |
-| [scripts/INSTALL_SKILLS_EN.md](scripts/INSTALL_SKILLS_EN.md) | English guide to the CLI, repository scripts, shortcuts, and manual copying |
+| [scripts/INSTALL_SKILLS_EN.md](scripts/INSTALL_SKILLS_EN.md) | `npx skills`, fallback scripts and manual copying |
 | [FAQ_EN.md](FAQ_EN.md) | FAQ (English) |
 | [CONTRIBUTING_EN.md](CONTRIBUTING_EN.md) | Contribution guide (English) |
 | [skills-graph_EN.md](docs/catalog/skills-graph_EN.md) | Skill relationship graph (reference) |

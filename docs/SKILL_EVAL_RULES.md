@@ -1,3 +1,5 @@
+<div align="right"><strong>中文</strong> | <a href="./SKILL_EVAL_RULES_EN.md">English</a></div>
+
 # Skill 本地评测规则
 
 本目录提供一个只读的本地规则引擎，用于检查 `codex exec --json` 产生的 JSONL trace 和 Skill 执行后的项目产物。它不执行 trace 中的命令，也不把模型主观评分伪装成确定性通过。

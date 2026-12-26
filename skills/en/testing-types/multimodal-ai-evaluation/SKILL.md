@@ -3,7 +3,7 @@ name: multimodal-ai-evaluation
 description: Use this skill when a multimodal AI system that accepts image, audio, video, and text must be evaluated for modality coverage, cross-modal grounding, safety, and human review; triggers include multimodal AI evaluation, vision-language evaluation, 多模态 AI 评估, and 图文音视频模型评估.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

@@ -26,4 +26,4 @@ Bind every PASS claim to the package version, reviewed source and required check
 
 Record evidence level by claim and scope. Static validation, Eval configuration validation, executed Evals, host traces and real-project evidence support different conclusions. References use repository-relative paths and source hashes. Reassess evidence applicability after a package change.
 
-See the [Evidence Report template](../templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md) and the [Quality Claim Gate](../SKILL_QUALITY_EVALUATION_MODEL_EN.md#13-quality-claim-gate).
+See the [Evidence Report template](../templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md) and the [Quality Claim Gate](../SKILL_QUALITY_EVALUATION_MODEL_EN.md#quality-claim-gate).
