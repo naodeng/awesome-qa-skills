@@ -3,7 +3,7 @@ name: test-reporting
 description: Use this skill when you need to generate test reports with summary, metrics, defect analysis, and risk assessment; triggers include 测试报告 and test reporting.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.3"
+  version: "1.1.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

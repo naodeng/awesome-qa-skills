@@ -3,7 +3,7 @@ name: requirements-analysis-plus
 description: Use this skill when you need to parse Word/HTML/JSON/Markdown/Excel requirements and produce a structured analysis; triggers include requirements analysis plus and requirement document parsing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

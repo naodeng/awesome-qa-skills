@@ -3,7 +3,7 @@ name: functional-testing
 description: Use this skill when designing risk-based functional coverage and scenario plans for business flows, UI, data and integrations; triggers include functional testing and functional coverage. Use test-case-writing for step-by-step cases.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.6"
+  version: "1.1.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

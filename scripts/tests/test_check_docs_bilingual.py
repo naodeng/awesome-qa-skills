@@ -5,6 +5,7 @@ import unittest
 from scripts.check_docs_bilingual import (
     PROJECT_PAIRS,
     check_catalog,
+    check_installation_docs,
     check_chinese_readme_metadata_leak,
     check_project_pairs,
     check_registry_sources,
@@ -15,6 +16,59 @@ from scripts.check_docs_bilingual import (
 
 
 class DocsBilingualCheckTest(unittest.TestCase):
+    def test_installation_docs_reject_retired_files_and_commands(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            for rel in ("installers/en/demo/mac/codex.sh", "scripts/generate-install-shortcuts.sh"):
+                path = root / rel
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.touch()
+                self.assertTrue(check_installation_docs(root, ()))
+                path.unlink()
+            guide = root / "FAQ.md"
+            for ref in ("bash installers/en/demo/mac/codex.sh", r".\installers\zh\demo\windows\codex.ps1",
+                        "bash scripts/generate-install-shortcuts.sh"):
+                guide.write_text(ref)
+                self.assertTrue(check_installation_docs(root, ("FAQ.md",)))
+            guide.write_text("bash scripts/install-skills-mac.sh --dry-run")
+            self.assertFalse(check_installation_docs(root, ("FAQ.md",)))
+
+    def test_install_guides_require_both_language_sources(self):
+        self.assertIn(("scripts/INSTALL_SKILLS.md", "scripts/INSTALL_SKILLS_EN.md"), PROJECT_PAIRS)
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            guide = root / "README.md"
+            en = "npx skills add naodeng/awesome-qa-skills --skill functional-testing"
+            zh = "npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing"
+            guide.write_text(en)
+            self.assertEqual(len(check_installation_docs(root, ("README.md",))), 1)
+            guide.write_text(en + "\n" + zh)
+            self.assertFalse(check_installation_docs(root, ("README.md",)))
+
+    def test_leaf_install_examples_use_current_name_and_language(self):
+        from scripts.scaffold_tool_specific_skills import SKILLS, readme_md
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            spec = SKILLS[0]
+            for lang in ("zh", "en"):
+                doc = root / "skills" / lang / "testing-types" / spec.skill_id / "README.md"
+                doc.parent.mkdir(parents=True)
+                paths = (doc.relative_to(root).as_posix(),)
+                text = readme_md(spec, lang)
+                self.assertIn("npx skills add ", text)
+                doc.write_text(text)
+                self.assertFalse(check_installation_docs(root, paths))
+                doc.write_text(text.replace("--skill " + spec.skill_id, "--skill " + spec.skill_id + " -a codex -g"))
+                self.assertFalse(check_installation_docs(root, paths))
+                doc.write_text(text.replace("npx skills add", "invalid"))
+                self.assertTrue(check_installation_docs(root, paths))
+                doc.write_text(text.replace("--skill " + spec.skill_id, "--skill wrong"))
+                self.assertTrue(check_installation_docs(root, paths))
+                doc.write_text(readme_md(spec, "en" if lang == "zh" else "zh"))
+                self.assertTrue(check_installation_docs(root, paths))
+                doc.write_text("bash ./scripts/install-skills-mac.sh --skill demo")
+                self.assertTrue(check_installation_docs(root, paths))
+
     def test_validate_checks_sections_inside_skill_examples(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)

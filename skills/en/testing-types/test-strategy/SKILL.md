@@ -3,7 +3,7 @@ name: test-strategy
 description: Use this skill when you need to define a test strategy covering scope, methods, resources, risks, and quality gates; triggers include test strategy and QA planning.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

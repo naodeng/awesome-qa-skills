@@ -36,19 +36,16 @@ This checklist keeps the physical paths, bilingual directories, minimum Eval art
 
 ## Installation entry points
 
+Use `npx skills`. Choose one command by language.
+
 ```bash
-# macOS / Linux
-bash scripts/install-skills-mac.sh --tool codex --lang zh
-bash scripts/install-skills-mac.sh --tool codex --lang en --dry-run
-
-# Windows
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang zh
-
-# npx skills
-npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/en/testing-workflows/discover-testing -g -a codex -y
+# English
+npx skills add naodeng/awesome-qa-skills --skill discover-testing
+# 中文
+npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill discover-testing
 ```
 
-`--lang zh|en|all` selects the source language and `--skill` uses the physical slug. Install Chinese and English same-named packages separately to avoid overwriting each other. The root installers, Windows script, and per-Skill shortcuts are documented in the [installation guide](../../scripts/INSTALL_SKILLS_EN.md).
+Pass the workflow directory name to `--skill`. Install one language per target. For offline copying, backups or previews, see the [fallback scripts](../../scripts/INSTALL_SKILLS_EN.md#use-the-repository-installers).
 
 ## Acceptance
 

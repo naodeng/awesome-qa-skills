@@ -39,7 +39,7 @@ Open a package guide when needed. The standalone prompts have been consolidated 
 - [Skill relationship graph](./catalog/skills-graph_EN.md): browse directory and capability relationships.
 - [Skills CLI integration guide](./integrations/SKILLS_CLI_INTEGRATION_EN.md): CLI distribution contract, compatibility gate, and validation boundaries.
 - [Agent compatibility matrix](./integrations/AGENT_COMPATIBILITY_MATRIX_EN.md): separates installer, CLI, and in-Host execution evidence.
-- [Installation guide](../scripts/INSTALL_SKILLS_EN.md): CLI, repository installers, per-Skill shortcuts, cloning, submodules, and manual copying.
+- [Installation guide](../scripts/INSTALL_SKILLS_EN.md): Start with `npx skills`. Also covers fallback scripts, cloning, submodules and manual copying.
 - [Supported AI tools](../README_EN.md#supported-ai-tools): review installation methods by tool.
 
 ## Author and evaluate Skills

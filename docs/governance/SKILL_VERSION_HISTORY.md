@@ -4,6 +4,51 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-26 · 统一安装入口
+
+以下 38 对包的 README 改用对应语言的 `npx skills` 命令。Skill 行为与评测用例保持不变。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.3` → `1.0.4` |
+| `ai-assisted-testing` | `2.0.5` → `2.0.6` |
+| `api-test-bruno` | `1.0.1` → `1.0.2` |
+| `api-test-postman` | `1.0.3` → `1.0.4` |
+| `api-test-pytest` | `1.0.1` → `1.0.2` |
+| `api-test-restassure` | `1.0.1` → `1.0.2` |
+| `api-test-supertest` | `1.0.1` → `1.0.2` |
+| `api-testing` | `1.0.4` → `1.0.5` |
+| `automation-testing` | `1.0.4` → `1.0.5` |
+| `bug-reporting` | `1.0.3` → `1.0.4` |
+| `code-review` | `1.1.3` → `1.1.4` |
+| `daily-testing-workflow` | `1.0.5` → `1.0.6` |
+| `discover-testing` | `2.3.6` → `2.3.7` |
+| `functional-testing` | `1.1.6` → `1.1.7` |
+| `manual-testing` | `1.0.3` → `1.0.4` |
+| `mobile-testing` | `1.0.4` → `1.0.5` |
+| `performance-test-gatling` | `1.0.2` → `1.0.3` |
+| `performance-test-jmeter` | `1.0.3` → `1.0.4` |
+| `performance-test-k6` | `1.0.1` → `1.0.2` |
+| `performance-testing` | `1.0.5` → `1.0.6` |
+| `release-testing-workflow` | `1.2.6` → `1.2.7` |
+| `requirements-analysis` | `1.1.4` → `1.1.5` |
+| `requirements-analysis-plus` | `1.0.2` → `1.0.3` |
+| `security-testing` | `1.0.3` → `1.0.4` |
+| `sprint-testing-workflow` | `1.0.5` → `1.0.6` |
+| `test-case-reviewer` | `1.1.4` → `1.1.5` |
+| `test-case-reviewer-plus` | `1.0.2` → `1.0.3` |
+| `test-case-writing` | `1.1.3` → `1.1.4` |
+| `test-reporting` | `1.1.3` → `1.1.4` |
+| `test-strategy` | `1.0.3` → `1.0.4` |
+| `test-strategy-plus` | `1.0.1` → `1.0.2` |
+| `testcase-writer-plus` | `1.0.3` → `1.0.4` |
+| `ui-test-cypress` | `1.0.3` → `1.0.4` |
+| `ui-test-playwright` | `1.0.3` → `1.0.4` |
+| `ui-test-puppeteer` | `1.0.3` → `1.0.4` |
+| `ui-test-selenium` | `1.0.4` → `1.0.5` |
+| `ui-test-testcafe` | `1.0.3` → `1.0.4` |
+| `ui-test-webdriverio` | `1.0.3` → `1.0.4` |
+
 ## 2026-12-26 · Markdown 排版与独立使用检查
 
 | Skill | zh/en | 说明 |

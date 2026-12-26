@@ -36,19 +36,16 @@
 
 ## 安装入口
 
+推荐使用 `npx skills`。以下命令按语言二选一。
+
 ```bash
-# macOS / Linux
-bash scripts/install-skills-mac.sh --tool codex --lang zh
-bash scripts/install-skills-mac.sh --tool codex --lang en --dry-run
-
-# Windows
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang zh
-
-# npx skills
-npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh/testing-workflows/discover-testing -g -a codex -y
+# English
+npx skills add naodeng/awesome-qa-skills --skill discover-testing
+# 中文
+npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill discover-testing
 ```
 
-`--lang zh|en|all` 只控制源语言，`--skill` 使用物理 slug；中文和英文同名包建议分开安装，避免互相覆盖。根安装脚本、Windows 脚本和每 Skill shortcut 均以 [安装说明](../../scripts/INSTALL_SKILLS.md) 为准。
+`--skill` 使用工作流目录名。同一目标安装一种语言。需要离线复制、备份或预览时见[备用脚本](../../scripts/INSTALL_SKILLS.md#使用仓库安装脚本)。
 
 ## 验收
 

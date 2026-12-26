@@ -13,7 +13,7 @@
 | 工作流 | `skills/{zh,en}/testing-workflows/`（日常 / 迭代 / 发布 / 路由） |
 | 测试类型 | `skills/{zh,en}/testing-types/`（功能、API、性能、安全等） |
 | Skill Engineering | `skills/{zh,en}/skill-engineering/`（Skill 编写与仓库治理） |
-| 安装脚本 | 根目录 `install-skills-*.sh` + `scripts/` + `installers/` |
+| 安装入口 | 首选 `npx skills`，备用脚本为 `scripts/install-skills-mac.sh` 与 `scripts/install-skills-windows.ps1` |
 | 共享契约 | `resources/` 只保留业务评测源夹具与工作流契约。场景、示例与模板随所属 Skill 安装。 |
 
 在线站点：https://inaodeng.com/qaskills/
@@ -154,7 +154,7 @@ python3 scripts/check_docs_bilingual.py --repo-root .
 
 ```bash
 bash scripts/install-skills-mac.sh --tool cursor --lang zh --dry-run
-bash scripts/generate-install-shortcuts.sh   # 若改了安装器生成逻辑
+pwsh -NoProfile -File scripts/install-skills-windows.ps1 -Tool cursor -Lang zh -DryRun
 ```
 
 改脚本、安装器或目录生成逻辑后，至少跑一次相关命令做基本验证，确认没有改坏安装路径、语言分区或工具名。
@@ -182,7 +182,7 @@ bash scripts/setup-git-hooks.sh
 3. 补齐 `evals/eval.yaml` 和 `evals/cases/*.yaml`，新增 skill 不允许没有测试用例。
 4. 按需补 `output-formats.md`、`examples/`、`scripts/`。
 5. 更新索引文档：`docs/catalog/skills-index.md`、`skills/zh/README.md` / `skills/en/README.md`、根 `README.md` / `README_EN.md`（若新增对外入口）。
-6. 若影响安装入口，检查 `scripts/` 与 `installers/`。
+6. 安装示例使用 `npx skills add` 和当前 Skill 名。英文从仓库入口发现，中文显式指定 `skills/zh`。无需生成单包安装脚本。备用安装与迁移说明见双语安装指南。
 7. 跑 `bash scripts/check_skills_quality.sh` 并修到绿。
 
 增强版 skill（如 `*-plus`）视为独立 skill，仍遵循同一目录与元数据规范。

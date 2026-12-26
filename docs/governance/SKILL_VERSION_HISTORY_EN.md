@@ -4,6 +4,51 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-26 · Default installation with `npx skills`
+
+The following 38 pairs now show language-specific `npx skills` commands in their READMEs. Skill behavior and evaluation cases are unchanged.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.3` → `1.0.4` |
+| `ai-assisted-testing` | `2.0.5` → `2.0.6` |
+| `api-test-bruno` | `1.0.1` → `1.0.2` |
+| `api-test-postman` | `1.0.3` → `1.0.4` |
+| `api-test-pytest` | `1.0.1` → `1.0.2` |
+| `api-test-restassure` | `1.0.1` → `1.0.2` |
+| `api-test-supertest` | `1.0.1` → `1.0.2` |
+| `api-testing` | `1.0.4` → `1.0.5` |
+| `automation-testing` | `1.0.4` → `1.0.5` |
+| `bug-reporting` | `1.0.3` → `1.0.4` |
+| `code-review` | `1.1.3` → `1.1.4` |
+| `daily-testing-workflow` | `1.0.5` → `1.0.6` |
+| `discover-testing` | `2.3.6` → `2.3.7` |
+| `functional-testing` | `1.1.6` → `1.1.7` |
+| `manual-testing` | `1.0.3` → `1.0.4` |
+| `mobile-testing` | `1.0.4` → `1.0.5` |
+| `performance-test-gatling` | `1.0.2` → `1.0.3` |
+| `performance-test-jmeter` | `1.0.3` → `1.0.4` |
+| `performance-test-k6` | `1.0.1` → `1.0.2` |
+| `performance-testing` | `1.0.5` → `1.0.6` |
+| `release-testing-workflow` | `1.2.6` → `1.2.7` |
+| `requirements-analysis` | `1.1.4` → `1.1.5` |
+| `requirements-analysis-plus` | `1.0.2` → `1.0.3` |
+| `security-testing` | `1.0.3` → `1.0.4` |
+| `sprint-testing-workflow` | `1.0.5` → `1.0.6` |
+| `test-case-reviewer` | `1.1.4` → `1.1.5` |
+| `test-case-reviewer-plus` | `1.0.2` → `1.0.3` |
+| `test-case-writing` | `1.1.3` → `1.1.4` |
+| `test-reporting` | `1.1.3` → `1.1.4` |
+| `test-strategy` | `1.0.3` → `1.0.4` |
+| `test-strategy-plus` | `1.0.1` → `1.0.2` |
+| `testcase-writer-plus` | `1.0.3` → `1.0.4` |
+| `ui-test-cypress` | `1.0.3` → `1.0.4` |
+| `ui-test-playwright` | `1.0.3` → `1.0.4` |
+| `ui-test-puppeteer` | `1.0.3` → `1.0.4` |
+| `ui-test-selenium` | `1.0.4` → `1.0.5` |
+| `ui-test-testcafe` | `1.0.3` → `1.0.4` |
+| `ui-test-webdriverio` | `1.0.3` → `1.0.4` |
+
 ## 2026-12-26 · Markdown formatting and standalone use
 
 | Skill | zh/en | Changes |

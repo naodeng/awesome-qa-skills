@@ -3,7 +3,7 @@ name: ai-assisted-testing
 description: Use this skill when you want AI to draft, analyze, review, or prioritize ordinary QA work under human verification; triggers include AI-assisted testing and AI for QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.0.5"
+  version: "2.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

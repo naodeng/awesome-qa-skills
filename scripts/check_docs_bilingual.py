@@ -34,6 +34,7 @@ PROJECT_PAIRS = (
         "docs/contributing/EXTERNAL_SKILL_SUBMISSION_EN.md",
     ),
     ("FAQ.md", "FAQ_EN.md"),
+    ("scripts/INSTALL_SKILLS.md", "scripts/INSTALL_SKILLS_EN.md"),
     ("docs/catalog/skills-index.md", "docs/catalog/skills-index_EN.md"),
     ("docs/catalog/skills-graph.md", "docs/catalog/skills-graph_EN.md"),
     ("docs/catalog/skills-composition.md", "docs/catalog/skills-composition_EN.md"),
@@ -219,6 +220,41 @@ def project_pairs(root: Path) -> list[tuple[str, str]]:
     return sorted(pairs)
 
 
+def check_installation_docs(root: Path, paths: tuple[str, ...]) -> list[str]:
+    """防止复活按包生成的脚本，核对安装命令的来源语言和包名。"""
+    findings = []
+    for path in ("scripts/generate-install-shortcuts.sh", "scripts/tests/test_install_shortcuts.py"):
+        if (root / path).exists():
+            findings.append(f"retired installer artifact: {path}")
+    if any(p.is_file() for p in (root / "installers").rglob("*")):
+        findings.append("retired per-Skill installers directory")
+    sources = {
+        "en": "naodeng/awesome-qa-skills",
+        "zh": "https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh",
+    }
+    for rel in paths:
+        doc = root / rel
+        if rel.startswith(("docs/reviews/", "evidence/")) or not doc.is_file():
+            continue
+        text = doc.read_text(encoding="utf-8")
+        if re.search(r"(?<![\w-])installers[/\\]|generate-install-shortcuts\.sh", text):
+            findings.append(f"retired installer reference in {rel}")
+        if rel in {"README.md", "README_EN.md", "scripts/INSTALL_SKILLS.md", "scripts/INSTALL_SKILLS_EN.md"}:
+            for lang, source in sources.items():
+                if f"npx skills add {source} --skill functional-testing" not in text.splitlines():
+                    findings.append(f"missing {lang} CLI example in {rel}")
+        leaf = re.fullmatch(r"skills/(zh|en)/[^/]+/([^/]+)/README\.md", rel)
+        if leaf:
+            lang, name = leaf.groups()
+            expected = f"npx skills add {sources[lang]} --skill {name}"
+            commands = re.findall(r"^[ \t]*npx skills add [^\n]+", text, re.M)
+            has_install = re.search(r"^## (?:安装|Installation)$", text, re.M)
+            invalid = any(not (cmd.strip() + " ").startswith(expected + " ") for cmd in commands)
+            if "install-skills-" in text or (has_install and not commands) or invalid:
+                findings.append(f"incorrect Skill install command in {rel}: expected {expected}")
+    return findings
+
+
 def check_process_artifacts(root: Path) -> list[str]:
     """拦截历史草稿、冻结副本和原始运行输出，保留可复核的摘要。"""
     findings = []
@@ -375,9 +411,11 @@ def validate(root: Path) -> list[str]:
         rel = path.relative_to(root)
         if "node_modules" not in rel.parts and not any(part.endswith("-workspace") for part in rel.parts):
             project_paths.add(rel.as_posix())
+    paths = tuple(sorted(project_paths))
     return (
         check_project_pairs(root)
-        + check_relative_links(root, tuple(sorted(project_paths)))
+        + check_relative_links(root, paths)
+        + check_installation_docs(root, (*paths, "AGENTS.md"))
         + check_process_artifacts(root)
         + check_registry_sources(root)
         + check_skill_parity(root)

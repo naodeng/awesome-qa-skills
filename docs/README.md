@@ -39,7 +39,7 @@
 - [Skill 关系图](./catalog/skills-graph.md)：查看目录与能力关系。
 - [Skills CLI 集成指南](./integrations/SKILLS_CLI_INTEGRATION.md)：CLI 分发契约、兼容性门禁和验证边界。
 - [Agent 兼容矩阵](./integrations/AGENT_COMPATIBILITY_MATRIX.md)：区分安装器、CLI 与 Host 内运行证据。
-- [安装手册](../scripts/INSTALL_SKILLS.md)：CLI、仓库脚本、单 Skill 快捷脚本、克隆、子模块和手动复制。
+- [安装手册](../scripts/INSTALL_SKILLS.md)：首选 `npx skills`，另有备用脚本、克隆、子模块和手动复制。
 - [支持的 AI 工具](../README.md#支持的-ai-工具)：查看工具对应的安装方式。
 
 ## 编写和评测 Skill
