@@ -4,6 +4,37 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-27 · Standalone reference cleanup
+
+Removed legacy reference stubs and linked to packaged guidance where needed. Related Skills are optional recommendations. Both languages use the same patch version. Prompts and Eval cases are unchanged.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.5` → `1.0.6` |
+| `ai-assisted-testing` | `2.0.7` → `2.0.8` |
+| `api-test-bruno` | `1.0.3` → `1.0.4` |
+| `api-test-pytest` | `1.0.2` → `1.0.3` |
+| `api-test-restassure` | `1.0.2` → `1.0.3` |
+| `api-test-supertest` | `1.0.2` → `1.0.3` |
+| `api-testing` | `1.0.6` → `1.0.7` |
+| `automation-testing` | `1.0.6` → `1.0.7` |
+| `bug-reporting` | `1.0.5` → `1.0.6` |
+| `functional-testing` | `1.1.8` → `1.1.9` |
+| `manual-testing` | `1.0.5` → `1.0.6` |
+| `mobile-testing` | `1.0.5` → `1.0.6` |
+| `performance-test-gatling` | `1.0.3` → `1.0.4` |
+| `performance-test-k6` | `1.0.2` → `1.0.3` |
+| `performance-testing` | `1.0.6` → `1.0.7` |
+| `requirements-analysis` | `1.1.6` → `1.1.7` |
+| `requirements-analysis-plus` | `1.0.3` → `1.0.4` |
+| `security-testing` | `1.0.4` → `1.0.5` |
+| `test-case-reviewer` | `1.1.6` → `1.1.7` |
+| `test-case-writing` | `1.1.5` → `1.1.6` |
+| `test-reporting` | `1.1.5` → `1.1.6` |
+| `test-strategy` | `1.0.5` → `1.0.6` |
+| `test-strategy-plus` | `1.0.2` → `1.0.3` |
+| `testcase-writer-plus` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-27 · Example links and local references
 
 Quick starts link to packaged examples. Redundant local snapshots and placeholder indexes were removed. Prompts and Eval cases are unchanged.

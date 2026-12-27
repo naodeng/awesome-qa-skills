@@ -50,44 +50,6 @@ def discover_skill_dirs(repo_root: Path) -> list[Path]:
     return deduped
 
 
-def _skill_identity(path: Path) -> tuple[str, str] | None:
-    parts = path.parts
-    if "testing-types" in parts:
-        i = parts.index("testing-types")
-        if i + 1 < len(parts):
-            return ("testing-types", parts[i + 1])
-    if "testing-workflows" in parts:
-        i = parts.index("testing-workflows")
-        if i + 1 < len(parts):
-            return ("testing-workflows", parts[i + 1])
-    if "skill-engineering" in parts:
-        i = parts.index("skill-engineering")
-        if i + 1 < len(parts):
-            return ("skill-engineering", parts[i + 1])
-    return None
-
-
-def _is_allowed_cross_language_prompt_link(source: Path, target: Path) -> bool:
-    # Keep existing policy: allow direct zh/en counterpart links for prompt files.
-    if source.parent.name != "prompts" or target.parent.name != "prompts":
-        return False
-    sid = _skill_identity(source)
-    tid = _skill_identity(target)
-    if not sid or not tid or sid[0] != tid[0]:
-        return False
-    s_name = sid[1]
-    t_name = tid[1]
-    # New canonical layout: same skill name under zh/en folders.
-    if s_name == t_name:
-        return True
-    # Legacy layout: language split by -en suffix.
-    if s_name.endswith("-en"):
-        return s_name[:-3] == t_name
-    if t_name.endswith("-en"):
-        return t_name[:-3] == s_name
-    return False
-
-
 def markdown_issues(text: str) -> list[str]:
     """只检查正文中的标题与完整管道表格，忽略 YAML 头及围栏示例。"""
     issues = []
@@ -215,9 +177,15 @@ def scan_skill(skill_dir: Path, repo_root: Path) -> list[Finding]:
     if not eval_cases.exists() or not any(eval_cases.glob("*.yaml")):
         findings.append(Finding("high", "missing", rel_skill, rel_skill, "Missing evals/cases/*.yaml"))
 
-    # 仅检查包内缓存的本地参考，不要求不同语言复制相同的可选资产。
+    references = skill_dir / "references"
+    retired = references / "local"
+    if retired.exists() or retired.is_symlink():
+        findings.append(Finding("high", "retired_reference", rel_skill, str(retired.relative_to(repo_root)),
+                                "Link directly to resources in this package"))
+
+    # 只在同一个语言包内检查重复资料。
     seen: dict[bytes, str] = {}
-    for ref in sorted((skill_dir / "references/local").rglob("*.md")):
+    for ref in sorted(references.rglob("*.md")):
         if not ref.is_file() or ref.is_symlink():
             continue
         name = ref.relative_to(repo_root).as_posix()
@@ -266,6 +234,9 @@ def scan_skill(skill_dir: Path, repo_root: Path) -> list[Finding]:
         if "node_modules" in md.parts:
             continue
         text = md.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r"(?<![\w.-])references[/\\]local(?:[/\\]|(?![\w.-]))", text):
+            findings.append(Finding("high", "retired_reference", rel_skill, str(md.relative_to(repo_root)),
+                                    "Replace obsolete references/local path"))
         for problem in markdown_issues(text):
             findings.append(Finding("medium", "markdown", rel_skill, str(md.relative_to(repo_root)), problem))
         # 旧的无语言分区路径在独立安装及当前仓库中都无法使用。
@@ -284,8 +255,6 @@ def scan_skill(skill_dir: Path, repo_root: Path) -> list[Finding]:
                 findings.append(Finding("high", "broken_link", rel_skill, rel_md, f"{raw} -> {target}"))
                 continue
             if not target.is_relative_to(skill_dir.resolve()):
-                if _is_allowed_cross_language_prompt_link(md, target):
-                    continue
                 findings.append(
                     Finding(
                         "medium",

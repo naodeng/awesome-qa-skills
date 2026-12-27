@@ -20,46 +20,6 @@ class Finding:
     skill_root: str
 
 
-def _skill_identity(path: Path) -> tuple[str, str] | None:
-    parts = path.parts
-    if "testing-types" in parts:
-        i = parts.index("testing-types")
-        if i + 1 < len(parts):
-            return ("testing-types", parts[i + 1])
-    if "testing-workflows" in parts:
-        i = parts.index("testing-workflows")
-        if i + 1 < len(parts):
-            return ("testing-workflows", parts[i + 1])
-    if "skill-engineering" in parts:
-        i = parts.index("skill-engineering")
-        if i + 1 < len(parts):
-            return ("skill-engineering", parts[i + 1])
-    return None
-
-
-def _is_allowed_cross_language_prompt_link(source: Path, target: Path) -> bool:
-    # Allow direct zh/en counterpart links for prompt files only.
-    if source.parent.name != "prompts" or target.parent.name != "prompts":
-        return False
-    sid = _skill_identity(source)
-    tid = _skill_identity(target)
-    if not sid or not tid:
-        return False
-    if sid[0] != tid[0]:
-        return False
-    s_name = sid[1]
-    t_name = tid[1]
-    # New canonical layout: same skill name across zh/en folders.
-    if s_name == t_name:
-        return True
-    # Legacy layout: zh/en distinguished by -en suffix.
-    if s_name.endswith("-en"):
-        return s_name[:-3] == t_name
-    if t_name.endswith("-en"):
-        return t_name[:-3] == s_name
-    return False
-
-
 def iter_skill_markdown(skills_root: Path):
     canonical_bases = [
         skills_root / "zh" / "testing-types",
@@ -110,8 +70,6 @@ def scan(skills_root: Path) -> list[Finding]:
                 )
                 continue
             if not target.is_relative_to(skill_root.resolve()):
-                if _is_allowed_cross_language_prompt_link(md, target):
-                    continue
                 findings.append(
                     Finding(
                         kind="external",

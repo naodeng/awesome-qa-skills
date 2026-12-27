@@ -121,7 +121,7 @@ policy:
 校验脚本会检查跨 skill 依赖：
 
 - **禁止** skill A 的 markdown 链接指向 skill B 的内部文件（破坏独立安装）。
-- **允许** 同一 skill 的 zh/en 对应 `prompts/` 互链。
+- 同名 Skill 的中英文包须能各自独立安装。相对链接只能指向当前语言的本包文件，包含 `prompts/`。禁止使用 `references/local/` 缓存快照。
 - 跨 skill 推荐关系写在文案里即可，不要用相对路径硬绑其它 skill 目录。
 - 外部 URL 快照/镜像保持精简（见 `scripts/check_external_snapshots.py`）。
 

@@ -179,8 +179,8 @@ npm test
 
 ### 获取帮助
 
-- ❓ 查看 [FAQ.md](references/local/FAQ.md)
-- 🐛 遇到问题？查看 SKILL.md 的"故障排除"章节
+- ❓ 查看 [常见误区](SKILL.md#常见误区)
+- 🐛 遇到问题？查看[故障排除](references/troubleshooting.md)
 - 💬 提交 Issue 或参与讨论
 
 ## 8. 快速检查清单 | Quick Checklist

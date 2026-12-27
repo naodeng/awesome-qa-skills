@@ -572,9 +572,9 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
-- 探索 [移动测试教程](references/local/testing-types-mobile-testing-tutorial.md)
-- 查看 [可访问性测试教程](references/local/testing-types-accessibility-testing-SKILL.md)
+- 评估权限与数据暴露风险，可另选 `security-testing`
+- 验证移动设备与平台兼容性，可另选 `mobile-testing`
+- 检查键盘操作与读屏支持，可另选 `accessibility-testing`
 
 ---
 

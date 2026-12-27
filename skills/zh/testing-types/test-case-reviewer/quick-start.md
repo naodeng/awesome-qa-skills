@@ -123,4 +123,4 @@ Consistency (一致性)
 
 ---
 
-**需要帮助？** 查看 [FAQ](references/local/FAQ.md)
+**需要帮助？** 查看 [常见误区](SKILL.md#常见误区)

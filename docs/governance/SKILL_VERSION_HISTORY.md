@@ -4,6 +4,37 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-27 · 清理旧参考与独立安装依赖
+
+移除历史参考占位页，必要入口直达包内说明。关联 Skill 只按名称推荐。双语同步升补丁版本，主提示词与 Eval 用例保持不变。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.5` → `1.0.6` |
+| `ai-assisted-testing` | `2.0.7` → `2.0.8` |
+| `api-test-bruno` | `1.0.3` → `1.0.4` |
+| `api-test-pytest` | `1.0.2` → `1.0.3` |
+| `api-test-restassure` | `1.0.2` → `1.0.3` |
+| `api-test-supertest` | `1.0.2` → `1.0.3` |
+| `api-testing` | `1.0.6` → `1.0.7` |
+| `automation-testing` | `1.0.6` → `1.0.7` |
+| `bug-reporting` | `1.0.5` → `1.0.6` |
+| `functional-testing` | `1.1.8` → `1.1.9` |
+| `manual-testing` | `1.0.5` → `1.0.6` |
+| `mobile-testing` | `1.0.5` → `1.0.6` |
+| `performance-test-gatling` | `1.0.3` → `1.0.4` |
+| `performance-test-k6` | `1.0.2` → `1.0.3` |
+| `performance-testing` | `1.0.6` → `1.0.7` |
+| `requirements-analysis` | `1.1.6` → `1.1.7` |
+| `requirements-analysis-plus` | `1.0.3` → `1.0.4` |
+| `security-testing` | `1.0.4` → `1.0.5` |
+| `test-case-reviewer` | `1.1.6` → `1.1.7` |
+| `test-case-writing` | `1.1.5` → `1.1.6` |
+| `test-reporting` | `1.1.5` → `1.1.6` |
+| `test-strategy` | `1.0.5` → `1.0.6` |
+| `test-strategy-plus` | `1.0.2` → `1.0.3` |
+| `testcase-writer-plus` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-27 · 示例入口与包内参考
 
 快速入门直达包内示例，清理重复快照与空白示例索引。主提示词和 Eval 用例保持不变。

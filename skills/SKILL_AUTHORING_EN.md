@@ -117,7 +117,7 @@ This repository follows a compatible-not-coupled model: the `skills` CLI is the 
 - A leaf Skill must be independently installable or copyable, with a self-contained `SKILL.md`, prompts, metadata, and required resources.
 - EN and ZH may share a canonical name, but both languages must keep the same ID; names must be unique within each language, and one target should use one language by default.
 - `description` is both trigger guidance and discovery metadata: state capability, trigger intent, and QA differentiation instead of only naming a feature.
-- `SKILL.md`, prompts, examples, references, and scripts must not hard-link to another Skill's internal files; installation must not implicitly execute scripts.
+- Relative links in `SKILL.md`, prompts, examples, references, and scripts must resolve within a standalone copy of the current language package, including links to prompts. Installation must not implicitly execute scripts.
 - Before submitting, run `bash scripts/check_skills_quality.sh` and `bash scripts/check_skills_cli_compatibility.sh`.
 
 After creating or substantially changing a Skill, also run that Skill's `skill-up` eval; the compatibility gate does not replace behavioral evaluation.

@@ -253,8 +253,8 @@
 
 - [完整 SKILL 文档](SKILL.md)
 - [缺陷报告模板](examples/bug-report-templates/)
-- [常见问题 FAQ](references/local/FAQ.md)
-- [团队规范文档](references/local/CONTRIBUTING.md)
+- [交付前自检](SKILL.md#交付前自检)
+- 提交前按团队规范核对必填字段，脱敏日志与截图。
 
 ## ⚠️ 常见错误
 
@@ -266,4 +266,4 @@
 
 ---
 
-**需要帮助？** 查看 [常见误区](SKILL.md#常见误区) 或 [FAQ](references/local/FAQ.md)
+**需要帮助？** 查看 [常见误区](SKILL.md#常见误区)

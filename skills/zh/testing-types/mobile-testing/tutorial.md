@@ -749,9 +749,9 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [可访问性测试教程](references/local/testing-types-accessibility-testing-SKILL.md)
-- 探索 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
-- 查看 [性能测试教程](references/local/testing-types-performance-testing-tutorial.md)
+- 检查键盘操作与读屏支持，可另选 `accessibility-testing`
+- 评估权限与数据暴露风险，可另选 `security-testing`
+- 分析延迟与吞吐量，可另选 `performance-testing`
 
 ---
 

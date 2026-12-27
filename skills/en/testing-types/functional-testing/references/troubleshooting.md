@@ -132,7 +132,7 @@ This checks only the fixture. Browser execution requires a separately configured
 ### Get More Help
 
 If the issue persists:
-1. Check [FAQ.md](local/FAQ.md)
+1. Check [common pitfalls](../SKILL.md#common-pitfalls)
 2. Check the [scenario and handoff fields](../examples/scenarios.md)
 3. Search [GitHub Issues](https://github.com/naodeng/awesome-qa-skills/issues)
 4. Submit a new Issue with detailed information

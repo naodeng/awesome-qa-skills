@@ -187,8 +187,8 @@
 ### Get More Help
 
 If the issue persists:
-1. Check [FAQ.md](local/FAQ.md)
-2. Review example README.md files
+1. Check [common pitfalls](../SKILL.md#common-pitfalls)
+2. Compare the [keyboard and screen reader scenarios](scenario-guide.md)
 3. Reference WCAG 2.1 official documentation
 4. Use WebAIM resources
 5. Submit a new Issue with detailed information

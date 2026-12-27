@@ -336,4 +336,4 @@ background: #fff;
 
 ---
 
-**需要帮助？** 查看 [故障排除](references/troubleshooting.md) 或 [FAQ](references/local/FAQ.md)
+**需要帮助？** 查看 [故障排除](references/troubleshooting.md)

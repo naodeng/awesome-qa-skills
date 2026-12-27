@@ -297,8 +297,8 @@ fi
 
 - [完整 SKILL 文档](../../SKILL.md)
 - [快速上手指南](../../quick-start.md)
-- [常见问题 FAQ](../../references/local/FAQ.md)
-- [贡献指南](../../references/local/CONTRIBUTING.md)
+- [交付前自检](../../SKILL.md#交付前自检)
+- [标准缺陷报告模板](template-standard.md)
 
 ## 📄 许可证
 

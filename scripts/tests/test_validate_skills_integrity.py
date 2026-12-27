@@ -2,9 +2,44 @@ from pathlib import Path
 import tempfile
 import unittest
 from scripts.validate_skills_integrity import scan_skill
+from scripts.validate_skills_independence import scan
 
 
 class MinimalSkillIntegrityTests(unittest.TestCase):
+    def test_retired_local_snapshot_directory_and_inline_paths(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "skills/zh/testing-types/sample"
+            refs = skill / "references"
+            refs.mkdir(parents=True)
+            entry = skill / "SKILL.md"
+            entry.write_text("Read `references/scenario.md`")
+            (refs / "scenario.md").write_text("Sample input and result.")
+            self.assertNotIn("retired_reference", {f.kind for f in scan_skill(skill, root)})
+            (refs / "local").mkdir()
+            (refs / "local/data.json").write_text("{}")
+            self.assertIn("retired_reference", {f.kind for f in scan_skill(skill, root)})
+            (refs / "local/data.json").unlink()
+            (refs / "local").rmdir()
+            entry.write_text("See `references/local/FAQ.md`")
+            self.assertIn("retired_reference", {f.kind for f in scan_skill(skill, root)})
+
+    def test_same_skill_in_another_language_is_not_an_installed_dependency(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for lang in ("en", "zh"):
+                package = root / f"skills/{lang}/testing-types/sample"
+                (package / "prompts").mkdir(parents=True)
+                (package / "SKILL.md").write_text("[Prompt](prompts/sample.md)")
+                (package / "prompts/sample.md").write_text("[Entry](../SKILL.md)")
+            self.assertEqual(scan(root / "skills"), [])
+            self.assertNotIn("external_link", {f.kind for f in scan_skill(package, root)})
+            (package / "prompts/sample.md").write_text(
+                "[English](../../../../en/testing-types/sample/prompts/sample.md)"
+            )
+            self.assertEqual([f.kind for f in scan(root / "skills")], ["external"])
+            self.assertIn("external_link", {f.kind for f in scan_skill(package, root)})
+
     def test_installed_examples_and_local_references(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

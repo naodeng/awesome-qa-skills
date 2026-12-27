@@ -278,7 +278,7 @@
 
 - [完整 SKILL 文档](SKILL.md)
 - [用例 JSON 示例](examples/testSuite.json)
-- [常见问题 FAQ](references/local/FAQ.md)
+- [交付前自检](SKILL.md#交付前自检)
 
 ## ⚠️ 常见错误
 
@@ -290,4 +290,4 @@
 
 ---
 
-**需要帮助？** 查看 [常见误区](SKILL.md#常见误区) 或 [FAQ](references/local/FAQ.md)
+**需要帮助？** 查看 [常见误区](SKILL.md#常见误区)

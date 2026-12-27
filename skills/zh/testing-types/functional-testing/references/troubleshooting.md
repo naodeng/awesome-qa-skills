@@ -132,7 +132,7 @@ PY
 ### 获取更多帮助
 
 如果问题仍未解决：
-1. 查看 [FAQ.md](local/FAQ.md)
+1. 核对[常见误区](../SKILL.md#常见误区)
 2. 核对[场景与交接字段](../examples/scenarios.md)
 3. 搜索 [GitHub Issues](https://github.com/naodeng/awesome-qa-skills/issues)
 4. 提交新的 Issue 并附上详细信息

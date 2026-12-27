@@ -709,7 +709,7 @@ A:
 
 完成本教程后，你可以：
 - 学习 性能测试（可另选 `performance-testing`）
-- 探索 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
+- 评估权限与数据暴露风险，可另选 `security-testing`
 - 查看 移动测试（可另选 `mobile-testing`）
 
 ---

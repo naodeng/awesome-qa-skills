@@ -572,7 +572,7 @@ A:
 完成本教程后，你可以：
 - 学习 自动化测试（可另选 `automation-testing`）
 - 探索 性能测试（可另选 `performance-testing`）
-- 查看 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
+- 评估权限与数据暴露风险，可另选 `security-testing`
 
 ---
 
