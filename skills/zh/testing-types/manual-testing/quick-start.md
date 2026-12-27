@@ -145,7 +145,7 @@ T - Time (时间): 测试时间相关
 ## 📚 下一步
 
 1. 阅读 [SKILL.md](SKILL.md)
-2. 查看 [examples/](examples/)
+2. 查看 [探索测试判定示例](references/domain-decision-example.md)
 3. 实践探索性测试
 
 ---

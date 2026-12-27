@@ -2,6 +2,8 @@
 
 Use the `test-strategy` Skill to define a risk-based approach across levels, types, environments, data, automation, and gates.
 
+[Example test plan in JSON](examples/testPlan.json)
+
 ## 1. Prepare the Minimum Context
 
 Provide what is available from this list:

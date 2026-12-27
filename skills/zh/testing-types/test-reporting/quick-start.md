@@ -198,7 +198,7 @@ Week 2: 87%
 ## 📚 下一步
 
 1. 阅读 [SKILL.md](SKILL.md)
-2. 查看 [examples/](examples/)
+2. 查看 [测试报告示例](examples/report.html)
 3. 实践编写测试报告
 
 ---

@@ -63,7 +63,7 @@ SQET reuses the repository's existing governance contracts instead of redefining
 - [Quality Score and minimum Eval contract](../governance/QUALITY_SCORE_EVAL_CONTRACT_EN.md) owns upstream static Quality Score, legacy nine-dimensional history and minimum Eval requirements; new tasks no longer assign nine-dimensional manual scores.
 - [Skill Evaluation Contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md) owns evidence states, failure classification, and structured Router `skill.selection` / `selected_skills` evidence.
 - [Skill Evaluation Quality Loop](../governance/SKILL_EVALUATION_DESIGN_EN.md) owns the existing `skill-up`, local trace rules, and evaluation workflow boundaries.
-- [Existing Skill Evaluation Pilots](../governance/SKILL_EVALUATION_PILOTS_EN.md) records the existing `requirements-analysis`, `ui-test-playwright`, and `discover-testing` Pilots.
+- [Existing Skill Evaluation Pilots](../governance/SKILL_EVALUATION_CONTRACT_EN.md#pilot-contracts) records the existing `requirements-analysis`, `ui-test-playwright`, and `discover-testing` Pilots.
 
 The current SQET conclusion is therefore **Pilot validation**, not repository-wide runtime-quality proof, cross-model compatibility proof, business acceptance, or release approval. The central rule is:
 

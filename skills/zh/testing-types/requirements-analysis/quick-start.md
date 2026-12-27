@@ -141,7 +141,7 @@ How: 如何实现
 ## 📚 下一步
 
 1. 阅读 [SKILL.md](SKILL.md)
-2. 查看 [examples/](examples/)
+2. 查看 [需求分析示例](examples/scenarios.md)
 3. 实践分析真实需求
 
 ---

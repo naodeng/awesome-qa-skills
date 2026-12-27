@@ -36,4 +36,4 @@ A passing check proves reproducible structure, mirrors, and links only. Semantic
 
 - [Bilingual documentation policy](./DOCUMENTATION_POLICY_EN.md)
 - [Workflow/Eval installation synchronization](./WORKFLOW_EVAL_INSTALL_SYNC_EN.md)
-- [v1.4 closeout](./PHASE_0_V1_4_CLOSEOUT_EN.md)
+- [Release checks](./SKILL_GOVERNANCE_V1_EN.md#release-checks)

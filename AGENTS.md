@@ -146,7 +146,7 @@ python3 scripts/check_skills_cli_compatibility.py --skills-root skills --fail-on
 python3 scripts/validate_skills_integrity.py --fail-on-findings
 python3 scripts/check_external_snapshots.py --skills-root skills --max-per-skill 5
 bash scripts/validate_skill_evals.sh
-python3 scripts/generate_project_4_skill_card_closeout.py --check  # 若更新 Project #4 批次卡片复核来源
+python3 scripts/generate_skill_governance_matrix.py --check
 python3 scripts/check_docs_bilingual.py --repo-root .
 ```
 
@@ -200,7 +200,8 @@ bash scripts/setup-git-hooks.sh
 - 开发分支约定：`develop` 是唯一持续开发分支；所有实现提交直接在 `develop` 上完成；不要创建临时 `codex/*` 功能分支或功能 worktree。
 - Commit 遵循 [Conventional Commits](https://www.conventionalcommits.org/)：`feat|fix|docs|refactor(scope): subject`
 - Scope 常用 skill 名或区域，例如：`feat(functional-testing): ...`、`docs(readme): ...`
-- PR 说明应写清：改了哪些 skill / 语言、是否双端同步、质量脚本是否通过。
+- 本项目自行创建或更新的 PR 必须使用英文标题。正文必须同时提供英文和中文两个完整版本，两种语言的范围、验证结果和限制保持一致。
+- PR 正文应写明涉及的 Skill 和语言、双语同步情况、质量检查结果，以及未运行或受阻的检查。
 - 不要提交密钥、本机绝对路径、或仅本地有效的安装路径。
 - 未经用户明确要求，不要 `git push`、不要改 git config。
 

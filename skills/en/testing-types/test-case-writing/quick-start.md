@@ -6,6 +6,8 @@ Structured export fields — `id, title, priority, source_role, Trace, risk_tags
 
 Use the `test-case-writing` Skill to convert requirements and risks into concrete, traceable, executable test cases.
 
+[Example cases in CSV](examples/cases.csv)
+
 ## 1. Prepare the Minimum Context
 
 Provide what is available from this list:

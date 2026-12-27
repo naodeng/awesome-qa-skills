@@ -1,10 +1,10 @@
 <div align="right"><strong>🇨🇳 中文</strong> | <a href="./SKILL_GOVERNANCE_V1_EN.md">🇬🇧 English</a></div>
 
-# v1.0 Skill 治理基线
+# Skill 治理与发布标准
 
 ## 目的与边界
 
-v1.0 为当前仓库的 169 个逻辑中英文 Skill 对建立可复现的**源代码治理记录**。早期基线曾覆盖 79 个逻辑对；当前树已包含后续 v1.1、v2.0、v3-v4 和 v1.5.1 交付，当前数量以生成器实时盘点为准。本文只审查包目录、`SKILL.md`、`agents/openai.yaml` 和 `evals/` 的声明与结构；不运行 Skill 提示词、辅助脚本、模型或真实测试目标。
+以双语 Skill 包为维护单位。当前数量从生成清单读取。静态检查覆盖结构、版本、引用和分发，运行效果需要对应版本的执行证据。
 
 因此，本基线不提供 Quality Score，也不将静态记录表述为运行效果、测试通过率或能力质量结论。运行行为、语义等价、模型评测与效果均在没有相应执行证据时标为 `UNASSESSED`。
 
@@ -45,10 +45,9 @@ v1.0 为当前仓库的 169 个逻辑中英文 Skill 对建立可复现的**源�
 
 ## 可复现清单
 
-- [逐项治理清单](../generated/skill-governance-inventory.md)：每个逻辑 Skill 一行，共 169 个逻辑双语对。
+- [逐项治理清单](../generated/skill-governance-inventory.md)：每个逻辑 Skill 一行。
 - [治理矩阵](../SKILL_MATRIX.md)：显示 D01–D16 标签、优先级和证据边界。
-- [典型 Match/Merge 复核](./PHASE_0_MATCH_MERGE_REVIEW.md)：展示 Registry 中 20 条关系及其后续动作。
-- [v1.4 Phase 0 收口](./PHASE_0_V1_4_CLOSEOUT.md)：登记 35 张 Project 卡的证据、验收状态和版本边界。
+- [典型 Match/Merge 复核](../SKILL_MATCHING_REGISTER.md#mappings)：展示 Registry 中 20 条关系及其后续动作。
 - [分类源](./virtual-domains.yaml)：Domain 定义、目录默认映射和 slug 覆盖规则。
 - 生成：`python3 scripts/generate_skill_governance_inventory.py`
 - 新鲜度检查：`python3 scripts/generate_skill_governance_inventory.py --check`
@@ -56,10 +55,13 @@ v1.0 为当前仓库的 169 个逻辑中英文 Skill 对建立可复现的**源�
 
 生成器以当前 `skills/{zh,en}/{testing-workflows,testing-types,skill-engineering}` 为输入，并复用分类源解析目录标题和 slug 覆盖。目录增删、名称变更或 Eval 结构变更后必须重新生成；缺失 Domain 映射或生成物漂移都会由质量门禁拦截。
 
-## Project 卡
+<a id="release-checks"></a>
 
-| 项目 | 状态 | 验收证据 | 明确不包含 |
-| --- | --- | --- | --- |
-| v1.0 source-governance closeout | `LOCALLY_VERIFIED` | 当前 169 条逐项记录、D01–D16 分类源、双语入口、Catalog/Graph 链接、可复现生成器、`--check` 和完整本地质量门禁 | Skill/模型/脚本执行、运行质量评分、发布、push |
+## 发布验收
 
-`LOCALLY_VERIFIED` 仅代表完整质量门禁、生成物新鲜度和 Git 差异检查均有当次证据；它不等同于运行效果或发布状态。
+1. 明确交付范围、风险和回滚方式。核对 Prompt、Non-goals、Workflow 交接及 Deprecation 迁移。需求、变更影响与回归范围可组合使用。候选与现有能力重叠时，先增强现有包。
+2. 修改包须同步双语补丁或更高版本、版本历史、示例、索引和可独立安装资源。Eval 覆盖成功、信息不足和风险边界。对生成文件的用例检查产物、来源和失败对照。
+3. 在目标提交运行 `bash scripts/check_skills_quality.sh` 和 `SKILLS_CLI_PACKAGE="$PWD" bash scripts/check_skills_cli_compatibility.sh`。安装改动核对 Windows 双运行时和安全回归。缺包、源文件被改写、错误放行或必需门禁失败时暂缓相关交付。
+4. 核对 PR、CI、剩余风险、审批和发布说明，按授权发布。无关项注明 `N/A`，受阻项注明 `BLOCKED`，未执行项保留 `NOT_RUN`，未评分项保留 `NOT_SCORED`。静态评分只作参考。仅对重大行为变化或明确反馈按授权抽样，结论限于实际版本和用例。
+
+Project #4 的卡片范围、重复组和状态以 Registry 为准。`Done` 只说明卡片完成。AI 质量需求先由 `discover-testing` 的 `ai-feature-validation` 路由交给专项 Skill。建立新流程须有独立的阶段、输入输出和宿主执行证据。

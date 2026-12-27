@@ -3,7 +3,7 @@ name: ai-assisted-testing
 description: Use this skill when you want AI to draft, analyze, review, or prioritize ordinary QA work under human verification; triggers include AI 辅助测试, AI-assisted testing, and AI for QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.0.6"
+  version: "2.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -47,7 +47,6 @@ metadata:
 - 需要按产物和阶段分工时，读取 [references/ai-delegation-matrix.md](references/ai-delegation-matrix.md)。
 - 评估假绿、虚假提效或未经复核的采纳时，读取 [references/false-confidence-catalog.md](references/false-confidence-catalog.md)。
 - 校准逐项判定和成本计算时，读取 [references/domain-decision-example.md](references/domain-decision-example.md)。
-- 需要对照已有项目样例时，读取 `examples/` 中相关内容；只读与当前任务匹配的文件。
 - 用户要求 Excel、CSV、JSON、Word 等格式时，读取 `output-formats.md`；格式转换脚本和模板仍是可选工具。
 - 需要格式转换或辅助检查时，使用 `scripts/` 中现有工具；用户只要最短上手路径时，读取 `quick-start.md`。
 - 评测本 Skill 时使用 `evals/`；行为评测需要模型或凭据时，未授权前标记 `NOT_RUN`。

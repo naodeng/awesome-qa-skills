@@ -241,7 +241,7 @@
 
 1. **深入学习**
    - 阅读 [SKILL.md](SKILL.md)
-   - 查看 [examples/](examples/) 模板
+   - 查看 [测试计划 JSON 示例](examples/testPlan.json)
    - 学习风险评估方法
 
 2. **实践应用**
@@ -257,7 +257,7 @@
 ## 🔗 有用资源
 
 - [完整 SKILL 文档](SKILL.md)
-- [测试策略模板](examples/test-strategy-templates/)
+- [计划字段约束](examples/testPlan.schema.json)
 - [常见问题 FAQ](references/local/FAQ.md)
 
 ## ⚠️ 常见错误

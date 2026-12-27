@@ -407,9 +407,9 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [API 测试教程](references/local/testing-types-api-testing-tutorial.md)
-- 探索 [自动化测试教程](references/local/testing-types-automation-testing-tutorial.md)
-- 查看 [性能测试教程](references/local/testing-types-performance-testing-tutorial.md)
+- 学习 API 测试（可另选 `api-testing`）
+- 探索 自动化测试（可另选 `automation-testing`）
+- 查看 性能测试（可另选 `performance-testing`）
 
 ---
 

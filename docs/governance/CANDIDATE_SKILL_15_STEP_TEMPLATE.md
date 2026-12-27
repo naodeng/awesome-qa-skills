@@ -28,4 +28,4 @@
 
 - [能力匹配指南](../SKILL_MATCHING_GUIDE.md)
 - [Skill 生命周期](../SKILL_LIFECYCLE.md)
-- [Enhancement Sprint 节奏](./ENHANCEMENT_SPRINT.md)
+- [发布验收](./SKILL_GOVERNANCE_V1.md#release-checks)

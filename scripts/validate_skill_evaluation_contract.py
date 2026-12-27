@@ -16,8 +16,6 @@ REQUIRED_DOCUMENTS = (
     "docs/governance/SKILL_EVALUATION_DESIGN_EN.md",
     "docs/governance/SKILL_EVALUATION_CONTRACT.md",
     "docs/governance/SKILL_EVALUATION_CONTRACT_EN.md",
-    "docs/governance/SKILL_EVALUATION_PILOTS.md",
-    "docs/governance/SKILL_EVALUATION_PILOTS_EN.md",
 )
 REQUIRED_STATUS_MARKERS = (
     "PASS",
@@ -70,17 +68,12 @@ def validate(root: Path) -> list[str]:
         if marker not in design_text:
             findings.append(f"evaluation design is missing marker: {marker}")
 
-    pilot_text = "\n".join(
-        _text(root, relative)
-        for relative in REQUIRED_DOCUMENTS
-        if "PILOTS" in relative
-    )
-    for pilot in REQUIRED_PILOTS:
-        if pilot not in pilot_text:
-            findings.append(f"evaluation pilot record is missing: {pilot}")
-    for marker in ("NOT_RUN", "agent_judge", "script"):
-        if marker not in pilot_text:
-            findings.append(f"evaluation pilot record is missing marker: {marker}")
+    for relative in REQUIRED_DOCUMENTS:
+        if "CONTRACT" in relative:
+            text = _text(root, relative)
+            for marker in (*REQUIRED_PILOTS, "NOT_RUN", "agent_judge", "script"):
+                if marker not in text:
+                    findings.append(f"missing evaluation example in {relative}: {marker}")
 
     for language in LANGUAGES:
         for skill in META_SKILLS:

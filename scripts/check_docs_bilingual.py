@@ -10,6 +10,8 @@ from urllib.parse import unquote
 
 
 PROJECT_PAIRS = (
+    ("docs/SKILL_MATCHING_GUIDE.md", "docs/SKILL_MATCHING_GUIDE_EN.md"),
+    ("docs/SKILL_MATCHING_REGISTER.md", "docs/SKILL_MATCHING_REGISTER_EN.md"),
     (
         "docs/integrations/SKILLEVALUATOR_INTEGRATION.md",
         "docs/integrations/SKILLEVALUATOR_INTEGRATION_EN.md",
@@ -39,10 +41,6 @@ PROJECT_PAIRS = (
     ("docs/catalog/skills-graph.md", "docs/catalog/skills-graph_EN.md"),
     ("docs/catalog/skills-composition.md", "docs/catalog/skills-composition_EN.md"),
     (
-        "docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md",
-        "docs/governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md",
-    ),
-    (
         "docs/governance/DOCUMENTATION_POLICY.md",
         "docs/governance/DOCUMENTATION_POLICY_EN.md",
     ),
@@ -69,10 +67,6 @@ PROJECT_PAIRS = (
     (
         "docs/governance/SKILL_EVALUATION_CONTRACT.md",
         "docs/governance/SKILL_EVALUATION_CONTRACT_EN.md",
-    ),
-    (
-        "docs/governance/SKILL_EVALUATION_PILOTS.md",
-        "docs/governance/SKILL_EVALUATION_PILOTS_EN.md",
     ),
     (
         "docs/skill-quality-engineering/README.md",
@@ -127,32 +121,8 @@ PROJECT_PAIRS = (
         "docs/governance/SKILL_VERSION_HISTORY_EN.md",
     ),
     (
-        "docs/governance/ENHANCEMENT_SPRINT.md",
-        "docs/governance/ENHANCEMENT_SPRINT_EN.md",
-    ),
-    (
         "docs/governance/CANDIDATE_SKILL_15_STEP_TEMPLATE.md",
         "docs/governance/CANDIDATE_SKILL_15_STEP_TEMPLATE_EN.md",
-    ),
-    (
-        "docs/governance/SHIFT_LEFT_MILESTONE.md",
-        "docs/governance/SHIFT_LEFT_MILESTONE_EN.md",
-    ),
-    (
-        "docs/governance/PHASE_0_V1_4_CLOSEOUT.md",
-        "docs/governance/PHASE_0_V1_4_CLOSEOUT_EN.md",
-    ),
-    (
-        "docs/governance/PHASE_0_MATCH_MERGE_REVIEW.md",
-        "docs/governance/PHASE_0_MATCH_MERGE_REVIEW_EN.md",
-    ),
-    (
-        "docs/governance/RELEASE_DOD_V1_0.md",
-        "docs/governance/RELEASE_DOD_V1_0_EN.md",
-    ),
-    (
-        "docs/governance/RELEASE_DOD_V1_4.md",
-        "docs/governance/RELEASE_DOD_V1_4_EN.md",
     ),
     (
         "docs/reviews/2026-12-06-v39-p1-capability-overlap-review.md",
@@ -258,12 +228,18 @@ def check_installation_docs(root: Path, paths: tuple[str, ...]) -> list[str]:
 def check_process_artifacts(root: Path) -> list[str]:
     """拦截历史草稿、冻结副本和原始运行输出，保留可复核的摘要。"""
     findings = []
-    for folder in ("docs/archive", "docs/reviews", "evidence/skill-quality"):
+    for pattern in ("docs/governance/PHASE_[013]_*.md", "docs/governance/RELEASE_DOD_V1_*.md",
+                    "docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT*.md", "scripts/generate_v14_closeout.py",
+                    "scripts/generate_project_4_skill_card_closeout.py"):
+        for path in sorted(root.glob(pattern)):
+            if path.is_file():
+                findings.append(f"retired process view: {path.relative_to(root).as_posix()}")
+    for folder in ("docs/archive", "docs/superpowers", "docs/reviews", "evidence/skill-quality"):
         for path in sorted((root / folder).rglob("*")):
             if not path.is_file() or path.name == ".DS_Store":
                 continue
             parts = path.relative_to(root / folder).parts
-            if (folder == "docs/archive" or "frozen-packages" in parts
+            if (folder in {"docs/archive", "docs/superpowers"} or "frozen-packages" in parts
                     or path.name in {"transcript.json", "events.jsonl", "console.log"}
                     or (folder == "evidence/skill-quality" and {"artifacts", "reproduction"} & set(parts[:-1]))):
                 findings.append(f"process artifact in repository: {path.relative_to(root).as_posix()}")
@@ -367,6 +343,57 @@ def check_skill_parity(root: Path) -> list[str]:
     return findings
 
 
+def check_skill_indexes(root: Path) -> list[str]:
+    """总索引必须逐项指向两种语言的真实包，允许专题分组，不允许漏项或乱序。"""
+    findings = []
+    packages = {
+        lang: {p.parent.relative_to(root / "skills" / lang).as_posix()
+               for p in (root / "skills" / lang).glob("*/*/SKILL.md")}
+        for lang in ("zh", "en")
+    }
+    row = re.compile(r"\| `([\w-]+)` \| \[中文\]\(\.\./\.\./skills/zh/([\w-]+)/\1/\) "
+                     r"\| \[English\]\(\.\./\.\./skills/en/\2/\1/\) \|")
+    sections = ("testing-workflows", "testing-types", "skill-engineering")
+    counts = [sum(path.startswith(section + "/") for path in packages["zh"]) for section in sections]
+    total = sum(counts)
+    order = []
+    for suffix in ("", "_EN"):
+        index = root / f"docs/catalog/skills-index{suffix}.md"
+        if not index.is_file():
+            findings.append(f"missing index: {index.name}")
+            continue
+        rows = []
+        text = index.read_text(encoding="utf-8")
+        # 目录摘要按三类、单语言总数、双语总数排列。缺少摘要时仍校验表格。
+        for summary in re.findall(r"^(?:每种语言包含|Each language contains).+", text, re.M):
+            actual = [int(n) for n in re.findall(r"\d+", summary.split("。")[0].split(". ")[0])]
+            if actual != [*counts, total, total * 2]:
+                findings.append(f"stale package counts in {index.name}: {actual}")
+        readme = root / f"README{suffix}.md"
+        if readme.is_file():
+            column = re.findall(r"^\| [^|]+ \| (\d+) (?:/ 语言|per language) \|", readme.read_text(encoding="utf-8"), re.M)
+            if list(map(int, column)) != counts:
+                findings.append(f"stale category counts in {readme.name}: expected {counts}")
+        for line in text.splitlines():
+            if not line.startswith("| `"):
+                continue
+            match = row.fullmatch(line)
+            if not match:
+                findings.append(f"invalid package links in {index.name}: {line}")
+                continue
+            rows.append(f"{match[2]}/{match[1]}")
+        paths = set(rows)
+        if len(rows) != len(paths):
+            findings.append(f"duplicate package in {index.name}")
+        for lang, expected in packages.items():
+            if paths != expected:
+                findings.append(f"{index.name} differs from {lang}: {sorted(paths ^ expected)}")
+        order.append(rows)
+    if len(order) == 2 and order[0] != order[1]:
+        findings.append("bilingual catalog order differs")
+    return findings
+
+
 def check_catalog(root: Path) -> list[str]:
     findings: list[str] = []
     actual_zh = {p.name for p in (root / "skills/zh/testing-types").iterdir() if p.is_dir()}
@@ -420,6 +447,7 @@ def validate(root: Path) -> list[str]:
         + check_registry_sources(root)
         + check_skill_parity(root)
         + check_catalog(root)
+        + check_skill_indexes(root)
         + check_chinese_readme_metadata_leak(root)
     )
 

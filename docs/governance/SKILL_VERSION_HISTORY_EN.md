@@ -4,6 +4,26 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-27 · Example links and local references
+
+Quick starts link to packaged examples. Redundant local snapshots and placeholder indexes were removed. Prompts and Eval cases are unchanged.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.4` → `1.0.5` |
+| `ai-assisted-testing` | `2.0.6` → `2.0.7` |
+| `api-test-bruno` | `1.0.2` → `1.0.3` |
+| `api-testing` | `1.0.5` → `1.0.6` |
+| `automation-testing` | `1.0.5` → `1.0.6` |
+| `bug-reporting` | `1.0.4` → `1.0.5` |
+| `functional-testing` | `1.1.7` → `1.1.8` |
+| `manual-testing` | `1.0.4` → `1.0.5` |
+| `requirements-analysis` | `1.1.5` → `1.1.6` |
+| `test-case-reviewer` | `1.1.5` → `1.1.6` |
+| `test-case-writing` | `1.1.4` → `1.1.5` |
+| `test-reporting` | `1.1.4` → `1.1.5` |
+| `test-strategy` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-26 · Default installation with `npx skills`
 
 The following 38 pairs now show language-specific `npx skills` commands in their READMEs. Skill behavior and evaluation cases are unchanged.

@@ -42,4 +42,4 @@ python3 scripts/check_docs_bilingual.py --repo-root .
 
 - [Governance Matrix](../SKILL_MATRIX_EN.md)
 - [Matching Register](../SKILL_MATCHING_REGISTER_EN.md)
-- [v1.4 closeout](./PHASE_0_V1_4_CLOSEOUT_EN.md)
+- [Release checks](./SKILL_GOVERNANCE_V1_EN.md#release-checks)

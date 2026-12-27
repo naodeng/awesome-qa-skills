@@ -4,6 +4,26 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-27 · 示例入口与包内参考
+
+快速入门直达包内示例，清理重复快照与空白示例索引。主提示词和 Eval 用例保持不变。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.4` → `1.0.5` |
+| `ai-assisted-testing` | `2.0.6` → `2.0.7` |
+| `api-test-bruno` | `1.0.2` → `1.0.3` |
+| `api-testing` | `1.0.5` → `1.0.6` |
+| `automation-testing` | `1.0.5` → `1.0.6` |
+| `bug-reporting` | `1.0.4` → `1.0.5` |
+| `functional-testing` | `1.1.7` → `1.1.8` |
+| `manual-testing` | `1.0.4` → `1.0.5` |
+| `requirements-analysis` | `1.1.5` → `1.1.6` |
+| `test-case-reviewer` | `1.1.5` → `1.1.6` |
+| `test-case-writing` | `1.1.4` → `1.1.5` |
+| `test-reporting` | `1.1.4` → `1.1.5` |
+| `test-strategy` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-26 · 统一安装入口
 
 以下 38 对包的 README 改用对应语言的 `npx skills` 命令。Skill 行为与评测用例保持不变。

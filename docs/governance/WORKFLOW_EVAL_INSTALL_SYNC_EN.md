@@ -57,4 +57,4 @@ Pass the workflow directory name to `--skill`. Install one language per target. 
 
 - [Quality Score and minimum Eval contract](./QUALITY_SCORE_EVAL_CONTRACT_EN.md)
 - [Bilingual consistency contract](./BILINGUAL_CONSISTENCY_CONTRACT_EN.md)
-- [v1.4 closeout](./PHASE_0_V1_4_CLOSEOUT_EN.md)
+- [Release checks](./SKILL_GOVERNANCE_V1_EN.md#release-checks)

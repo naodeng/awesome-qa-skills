@@ -36,4 +36,4 @@ bash scripts/check_skills_quality.sh
 
 - [双语文档维护策略](./DOCUMENTATION_POLICY.md)
 - [Workflow/Eval 安装同步清单](./WORKFLOW_EVAL_INSTALL_SYNC.md)
-- [v1.4 收口](./PHASE_0_V1_4_CLOSEOUT.md)
+- [发布验收](./SKILL_GOVERNANCE_V1.md#release-checks)

@@ -56,17 +56,16 @@ Open a package guide when needed. The standalone prompts have been consolidated 
 
 - [Bilingual documentation policy](./governance/DOCUMENTATION_POLICY_EN.md): which documents need bilingual mirrors and the exceptions.
 - [Bilingual consistency contract](./governance/BILINGUAL_CONSISTENCY_CONTRACT_EN.md): reproducible checks for paths, entry points, directories, and links.
-- [QA Skills evolution roadmap](./governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md): capability stages and R&D/testing lifecycle navigation.
 - [Current decisions, backlog and release criteria](./governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
 - [Audit and installer fixes](./reviews/2026-12-19-v22-audit-remediation_EN.md) · [Business case evidence](./reviews/2026-12-20-v22-business-eval-batches_EN.md) · [Original audit baseline](../evidence/skill-quality/2026-12-18-audit-baseline.json)
-- [Skill governance baseline](./governance/SKILL_GOVERNANCE_V1_EN.md): source-structure records and evidence boundaries.
+- [Skill governance and release criteria](./governance/SKILL_GOVERNANCE_V1_EN.md): source-structure records and evidence boundaries.
 - [Skill deprecation guide](./SKILL_DEPRECATION_GUIDE_EN.md): deprecation, archiving, and replacement paths.
 - [Workflow / Eval / installation checklist](./governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md): synchronization requirements for workflows and bilingual installation/Eval entry points.
 - [Skill Lifecycle Governance](./governance/SKILL_LIFECYCLE_POLICY_EN.md): lifecycle states, adoption evidence, retirement, and read-only residual install checks.
 - [Workflow Reliability Enhancement v1.0](./governance/WORKFLOW_RELIABILITY_ENHANCEMENT_V1_EN.md): baseline audit, 12 implementation decisions, and completion criteria.
 - [Workflow Contract](./workflows/WORKFLOW_CONTRACT_EN.md): Workflow, evidence, and recovery data contracts and validator.
 - [Local Workflow State CLI](./workflows/WORKFLOW_STATE_RUNTIME_EN.md): Run State, checkpoints, stale detection, approval records, and host-runtime boundaries.
-- [Governance and version documents](./governance/): quality contracts, version closeouts, plans, and other governance material.
+- [Governance and version documents](./governance/): quality contracts, version history and the current roadmap.
 
 ## Reviews and generated material
 

@@ -211,7 +211,7 @@ AI 输出：
 ## 📚 下一步
 
 1. 阅读 [SKILL.md](SKILL.md)
-2. 查看 [examples/](examples/)
+2. 查看 [判定与成本示例](references/domain-decision-example.md)
 3. 实践 AI 辅助测试
 4. 学习提示词工程
 

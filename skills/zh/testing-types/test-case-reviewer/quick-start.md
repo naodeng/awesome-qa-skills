@@ -118,7 +118,7 @@ Consistency (一致性)
 ## 📚 下一步
 
 1. 阅读 [SKILL.md](SKILL.md)
-2. 查看 [examples/](examples/)
+2. 查看 [评审示例](examples/scenarios.md)
 3. 实践评审真实用例
 
 ---

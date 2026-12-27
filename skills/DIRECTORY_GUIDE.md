@@ -22,7 +22,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 - `testing-types` 承载具体质量能力。
 - `testing-workflows` 负责跨阶段编排、节奏、门禁和交接。
 - `skill-engineering` 负责 Skill 编写与仓库治理。
-- 新增 Skill 前，先查看[演进路线图](../docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md)和已有 Skill。只有输入、主要产物和路由触发条件具有独立边界时才新增；否则作为已有 Skill 的模式补充。
+- 新增 Skill 前，先查看[治理路线图](../docs/governance/SKILL_GOVERNANCE_ROADMAP.md)和已有 Skill。只有输入、主要产物和路由触发条件具有独立边界时才新增；否则作为已有 Skill 的模式补充。
 
 ## 单个 Skill 的目录结构
 

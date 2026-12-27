@@ -56,17 +56,16 @@
 
 - [双语文档维护策略](./governance/DOCUMENTATION_POLICY.md)：哪些文档需要双语镜像，以及例外范围。
 - [中英文一致性契约](./governance/BILINGUAL_CONSISTENCY_CONTRACT.md)：路径、入口、目录和链接的可复现检查。
-- [QA Skills 演进路线图](./governance/QA_SKILLS_EVOLUTION_ROADMAP.md)：能力层与研发测试阶段导航。
 - [当前决策、需求池与发布条件](./governance/SKILL_GOVERNANCE_ROADMAP.md)
 - [审计与安装整改](./reviews/2026-12-19-v22-audit-remediation.md) · [业务用例证据](./reviews/2026-12-20-v22-business-eval-batches.md) · [原审计基线](../evidence/skill-quality/2026-12-18-audit-baseline.json)
-- [Skill 治理基线](./governance/SKILL_GOVERNANCE_V1.md)：源代码结构记录和证据边界。
+- [Skill 治理与发布标准](./governance/SKILL_GOVERNANCE_V1.md)：源代码结构记录和证据边界。
 - [Skill 弃用指南](./SKILL_DEPRECATION_GUIDE.md)：弃用、归档和替代路径。
 - [Workflow / Eval / 安装同步清单](./governance/WORKFLOW_EVAL_INSTALL_SYNC.md)：工作流与双语安装、评测入口的同步要求。
 - [Skill 生命周期治理](./governance/SKILL_LIFECYCLE_POLICY.md)：生命周期状态、采用证据、弃用迁移与只读残留检查。
 - [Workflow Reliability Enhancement v1.0](./governance/WORKFLOW_RELIABILITY_ENHANCEMENT_V1.md)：本轮审计、12 项实施决策和完成标准。
 - [Workflow Contract](./workflows/WORKFLOW_CONTRACT.md)：工作流、证据和恢复的数据契约与验证器。
 - [本地 Workflow 状态 CLI](./workflows/WORKFLOW_STATE_RUNTIME.md)：Run State、Checkpoint、失效检测和显式审批记录工具及其宿主边界。
-- [治理和版本文档](./governance/)：质量契约、版本收口、计划和其他治理资料。
+- [治理和版本文档](./governance/)：质量契约、版本历史与当前路线图。
 
 ## 评审记录与生成资料
 

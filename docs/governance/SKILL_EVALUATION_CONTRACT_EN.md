@@ -85,3 +85,11 @@ A strong regression claim requires comparable Skill commit, Eval dataset, engine
 ```
 
 Quality Score remains governed by [`QUALITY_SCORE_EVAL_CONTRACT_EN.md`](./QUALITY_SCORE_EVAL_CONTRACT_EN.md); this contract adds no scoring system.
+
+<a id="pilot-contracts"></a>
+
+## Evaluation examples and boundaries
+
+- The `requirements-analysis` `agent_judge` checks gaps, risks and assumptions. Model outcomes remain `NOT_RUN` after configuration checks alone.
+- The `ui-test-playwright` `script` checks JavaScript syntax, test declarations, navigation and assertions. Record browser execution and business acceptance separately.
+- The `discover-testing` cases `route-new-feature-quality`, `route-api-delivery`, `route-change-regression`, `route-performance-decision` and `route-ai-feature` declare `expected_selection`. Check `route`, `primary`, `optional` and `selected_skills` using a `skill.selection` event or an explicit adapter. Require one primary and at most one helper. Missing fields are `BLOCKED`. Mismatches or extra choices are `FAIL`. Route metadata triggers no downstream execution and adds no engine or Quality Score.

@@ -40,6 +40,8 @@ The gate rejects files under `docs/archive/`, `frozen-packages` copies and `tran
 
 The gate checks local Markdown sections and Registry document sources. See the [bilingual consistency contract](BILINGUAL_CONSISTENCY_CONTRACT_EN.md) for Skill, workflow and catalog checks.
 
+Check both catalogs against package paths, order and counts. Derive README category counts from package directories. Link the FAQ to the index. Avoid machine-specific filenames and duplicate local references. Examples are optional unless the entry requires them.
+
 ## Ownership and retirement
 
 - README and [catalog](../catalog/skills-index_EN.md) guide discovery. Package files and Registry drive generated views. CI and scripts define executable gates. [GitHub Releases](https://github.com/naodeng/awesome-qa-skills/releases) is the repository changelog. Record package changes separately in [version history](SKILL_VERSION_HISTORY_EN.md).
@@ -61,3 +63,5 @@ Current status and future tasks live in the [governance roadmap](SKILL_GOVERNANC
 | Cleanup process report | Its unique rules and evidence index are merged into this policy, with current tasks in the roadmap. The duplicate report pair is retired; details remain in its [Git version](https://github.com/naodeng/awesome-qa-skills/blob/ca23ecbe/docs/reviews/2026-12-19-process-document-cleanup_EN.md). |
 | Historical plans and evaluations | The [pre-cleanup snapshot](https://github.com/naodeng/awesome-qa-skills/tree/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs) retains superseded plans, batch reports and the unblinded W3 packet. Registry sources, score dimensions and calibration JSON remain available. Run `python3 scripts/v39_independent_judge_review.py score-submission` to recompute the original submission offline. Packet preparation retired with the snapshot. |
 | Raw run directories | The [evidence index](../../evidence/skill-quality/README_EN.md) identifies the scope and location of October experiments. Retain necessary conclusions, hashes, failures and open issues. |
+
+See the [pinned governance snapshot](https://github.com/naodeng/awesome-qa-skills/tree/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance) for version plans, phase acceptance, Project #4 and earlier release criteria. [Historical designs](https://github.com/naodeng/awesome-qa-skills/tree/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers) provide provenance. The Registry generates current mappings. Documentation checks reject retired directories and closeout views.

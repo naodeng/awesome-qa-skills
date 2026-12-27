@@ -5,6 +5,27 @@ from scripts.validate_skills_integrity import scan_skill
 
 
 class MinimalSkillIntegrityTests(unittest.TestCase):
+    def test_installed_examples_and_local_references(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "skills/en/testing-types/sample"
+            refs = skill / "references/local"
+            refs.mkdir(parents=True)
+            (refs / "Users-demo-project.md").write_text("# Reference")
+            (refs / "duplicate.md").write_text("# Reference")
+            (skill / "SKILL.md").write_text("Read `examples/` for a sample.")
+            kinds = {item.kind for item in scan_skill(skill, root)}
+            self.assertTrue({"local_snapshot", "duplicate_reference", "missing_examples"} <= kinds)
+            (skill / "examples").mkdir()
+            sample = skill / "examples/README.md"
+            sample.write_text("# 示例\n\n本技能的示例目录。\n")
+            self.assertIn("empty_examples", {item.kind for item in scan_skill(skill, root)})
+            sample.write_text("# Example\nInput 2, expected 4.")
+            self.assertNotIn("missing_examples", {item.kind for item in scan_skill(skill, root)})
+            sample.unlink()
+            (skill / "SKILL.md").write_text("Read `examples/` only if present.")
+            self.assertNotIn("missing_examples", {item.kind for item in scan_skill(skill, root)})
+
     def test_optional_support_dirs_do_not_fail_minimal_skill(self):
         with tempfile.TemporaryDirectory() as temporary:
             tmp_path = Path(temporary)

@@ -3,7 +3,7 @@ name: ai-assisted-testing
 description: Use this skill when you want AI to draft, analyze, review, or prioritize ordinary QA work under human verification; triggers include AI-assisted testing and AI for QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.0.6"
+  version: "2.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -47,7 +47,6 @@ metadata:
 - For artifact-by-stage ownership, read [references/ai-delegation-matrix.md](references/ai-delegation-matrix.md).
 - For false greens, unsupported productivity claims, or unreviewed adoption, read [references/false-confidence-catalog.md](references/false-confidence-catalog.md).
 - For per-item decisions and cost calculations, read [references/domain-decision-example.md](references/domain-decision-example.md).
-- To compare an existing project example, read only the relevant material under `examples/`.
 - When Excel, CSV, JSON, or Word is requested, read `output-formats.md`; format-conversion scripts and templates remain optional tools.
 - For format conversion or helper checks, use existing tools under `scripts/`; for the shortest onboarding path, read `quick-start.md`.
 - Use `evals/` to evaluate this Skill. If behavior evaluation needs a model or credentials, mark it `NOT_RUN` until authorized.

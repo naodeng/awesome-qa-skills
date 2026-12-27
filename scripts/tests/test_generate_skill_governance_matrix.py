@@ -7,7 +7,6 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts import generate_skill_governance_matrix as matrix
-from scripts import generate_project_4_skill_card_closeout as project_4_closeout
 from scripts.tests.v3_v4_skill_contracts import CARD_IDS as V34_CANDIDATE_SLUGS
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -328,8 +327,8 @@ class GovernanceMatrixTest(unittest.TestCase):
         matrix_en = matrix.render_matrix(registry, "en", ROOT)
         self.assertIn("Project #4 卡片复核", matrix_zh)
         self.assertIn("Project #4 card review", matrix_en)
-        self.assertIn("PROJECT_4_SKILL_CARDS_CLOSEOUT.md", matrix_zh)
-        self.assertIn("PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md", matrix_en)
+        self.assertIn("SKILL_MATCHING_REGISTER.md", matrix_zh)
+        self.assertIn("SKILL_MATCHING_REGISTER_EN.md", matrix_en)
         requirement_row_zh = next(
             line for line in matrix_zh.splitlines() if line.startswith("| `requirement-quality-review` |")
         )
@@ -394,22 +393,29 @@ class GovernanceMatrixTest(unittest.TestCase):
                 errors = matrix.validate_registry(matrix.parse_registry(mutated), physical, ROOT)
                 self.assertTrue(any("project_4_batch" in error for error in errors), errors)
 
-    def test_project_4_closeout_documents_are_registry_generated_and_bilingual(self):
-        data = json.loads((ROOT / "docs/governance/skill-governance-registry.yaml").read_text(encoding="utf-8"))
-        zh = project_4_closeout.render_closeout(data, "zh")
-        en = project_4_closeout.render_closeout(data, "en")
-        self.assertEqual(zh, (ROOT / "docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md").read_text(encoding="utf-8"))
-        self.assertEqual(en, (ROOT / "docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md").read_text(encoding="utf-8"))
-        card_section_zh = zh.split("## 范围外 Todo 状态快照", 1)[0]
-        card_section_en = en.split("## Out-of-scope Todo status snapshot", 1)[0]
-        ids_zh = re.findall(r"PVTI_lAHOAHP1as4BjBhVzg6S[A-Za-z0-9_]+", card_section_zh)
-        ids_en = re.findall(r"PVTI_lAHOAHP1as4BjBhVzg6S[A-Za-z0-9_]+", card_section_en)
-        self.assertEqual(len(ids_zh), 23)
-        self.assertEqual(sorted(ids_zh), sorted(ids_en))
-        self.assertEqual(len(set(ids_zh)), 23)
-        for item_id in EXPECTED_PROJECT_4_OUT_OF_SCOPE_TODO_STATUSES:
-            self.assertIn(f"| `{item_id}` | `Todo` |", zh)
-            self.assertIn(f"| `{item_id}` | `Todo` |", en)
+    def test_matching_register_keeps_multiline_evidence_in_one_cell(self):
+        registry = matrix.load_registry(ROOT / "docs/governance/skill-governance-registry.yaml")
+        candidate = deepcopy(registry.candidates[0])
+        candidate["candidate_source"] = "draft | evidence"
+        candidate["evidence"]["purpose"] = "first\r\n## next"
+        for lang in ("zh", "en"):
+            text = matrix.render_matching_register(replace(registry, candidates=(candidate,)), lang)
+            row = text.splitlines()[6]
+            self.assertIn(r"draft \| evidence", row)
+            self.assertIn("first<br>## next", row)
+            register = matrix.render_matching_register(registry, lang).split('<a id="mappings">')[0]
+            rows = register.splitlines()[6:]
+            self.assertEqual(len([line for line in rows if line]), len(registry.candidates))
+            for line in rows:
+                if line:
+                    self.assertEqual(len(re.findall(r"(?<!\\)\|", line)), 8, line[:100])
+
+    def test_mapping_rows_are_part_of_the_matching_register(self):
+        registry = matrix.load_registry(ROOT / "docs/governance/skill-governance-registry.yaml")
+        for locale in ("zh", "en"):
+            register = matrix.render_matching_register(registry, locale)
+            self.assertEqual(register.count(matrix.render_match_review(registry, locale)), 1)
+            self.assertIn('id="mappings"', register)
 
     def test_repository_match_reviews_cover_the_twenty_roadmap_mappings(self):
         registry = matrix.load_registry(ROOT / "docs/governance/skill-governance-registry.yaml")
@@ -511,8 +517,8 @@ class GovernanceMatrixTest(unittest.TestCase):
         self.assertEqual(len({candidate["slug"] for candidate in registry.candidates}), len(registry.candidates))
         candidate_slugs = {candidate["slug"] for candidate in registry.candidates}
         self.assertTrue(V20_CANDIDATE_SLUGS <= candidate_slugs)
-        self.assertTrue((ROOT / "docs/governance/PHASE_0_PROMPT_BASELINE_SOURCES.md").is_file())
-        self.assertTrue((ROOT / "docs/governance/PHASE_0_PROMPT_BASELINE_SOURCES_EN.md").is_file())
+        self.assertTrue((ROOT / "docs/SKILL_MATCHING_GUIDE.md").is_file())
+        self.assertTrue((ROOT / "docs/SKILL_MATCHING_GUIDE_EN.md").is_file())
         proposed_v1_1 = {
             "requirement-quality-review": "NEW",
             "requirement-ambiguity-analysis": "NEW",
@@ -558,14 +564,12 @@ class GovernanceMatrixTest(unittest.TestCase):
             if candidate["slug"] in V11_REVIEWED_CANDIDATE_SLUGS:
                 self.assertEqual(candidate["decision_state"], "REVIEWED")
                 self.assertEqual(candidate["conclusion"], "NEW")
+                self.assertIn("local bilingual package review", candidate["candidate_source"])
                 self.assertIn(
+                    "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/"
                     "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md",
                     candidate["candidate_source"],
                 )
-                self.assertIn("local bilingual package review", candidate["candidate_source"])
-                source_paths = re.findall(r"docs/[A-Za-z0-9_./-]+\.md", candidate["candidate_source"])
-                self.assertTrue(source_paths)
-                self.assertTrue(all((ROOT / path).is_file() for path in source_paths))
                 continue
             if candidate["decision_state"] == "PROPOSED":
                 self.assertIn(candidate["slug"], proposed_v1_1)
@@ -593,9 +597,14 @@ class GovernanceMatrixTest(unittest.TestCase):
                         candidate["candidate_source"],
                     )
                 else:
-                    source_paths = re.findall(r"(?:docs|skills)/[A-Za-z0-9_./-]+", candidate["candidate_source"])
-                    self.assertTrue(source_paths, candidate["slug"])
-                    self.assertTrue(all((ROOT / path).is_file() for path in source_paths), candidate["slug"])
+                    source = candidate["candidate_source"]
+                    paths = re.findall(r"(?<![\w-])(?:docs|skills)/[A-Za-z0-9_./-]+", source)
+                    self.assertTrue(paths, candidate["slug"])
+                    for path in paths:
+                        if path.startswith(("docs/superpowers/", "docs/governance/PHASE_")):
+                            self.assertIn(f"/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/{path}", source)
+                        else:
+                            self.assertTrue((ROOT / path).is_file(), path)
                 target_paths = candidate["target_evidence_paths"]
                 self.assertTrue(target_paths)
                 self.assertTrue(all((ROOT / path).is_file() for path in target_paths))
@@ -677,8 +686,8 @@ class GovernanceMatrixTest(unittest.TestCase):
         register_en = matrix.render_matching_register(registry, "en")
         review_zh = matrix.render_match_review(registry, "zh")
         review_en = matrix.render_match_review(registry, "en")
-        phase1_zh = (ROOT / "docs/governance/PHASE_1_MATCH_REVIEW.md").read_text(encoding="utf-8")
-        phase1_en = (ROOT / "docs/governance/PHASE_1_MATCH_REVIEW_EN.md").read_text(encoding="utf-8")
+        phase1_zh = (ROOT / "docs/SKILL_MATCHING_GUIDE.md").read_text(encoding="utf-8")
+        phase1_en = (ROOT / "docs/SKILL_MATCHING_GUIDE_EN.md").read_text(encoding="utf-8")
         for slug in V16_CANDIDATE_SLUGS:
             self.assertIn("v1.6", matrix_zh)
             self.assertIn("v1.6", matrix_en)
@@ -686,12 +695,12 @@ class GovernanceMatrixTest(unittest.TestCase):
             self.assertIn(slug, register_en)
             self.assertIn(slug, phase1_zh)
             self.assertIn(slug, phase1_en)
-        self.assertIn("PHASE_1_MATCH_REVIEW.md", matrix_zh)
-        self.assertIn("PHASE_1_MATCH_REVIEW_EN.md", matrix_en)
+        self.assertIn("SKILL_MATCHING_GUIDE.md", matrix_zh)
+        self.assertIn("SKILL_MATCHING_GUIDE_EN.md", matrix_en)
         self.assertIn("UNASSESSED", phase1_zh)
         self.assertIn("UNASSESSED", phase1_en)
-        self.assertIn("[Phase 1 证据](./PHASE_1_MATCH_REVIEW.md)", review_zh)
-        self.assertIn("[Phase 1 evidence](./PHASE_1_MATCH_REVIEW_EN.md)", review_en)
+        self.assertIn("[Phase 1 证据](./SKILL_MATCHING_GUIDE.md)", review_zh)
+        self.assertIn("[Phase 1 evidence](./SKILL_MATCHING_GUIDE_EN.md)", review_en)
 
     def test_v16_phase1_review_is_required_for_the_four_candidates(self):
         registry = matrix.load_registry(ROOT / "docs/governance/skill-governance-registry.yaml")
@@ -709,7 +718,7 @@ class GovernanceMatrixTest(unittest.TestCase):
         registry = matrix.load_registry(ROOT / "docs/governance/skill-governance-registry.yaml")
         candidates = [deepcopy(candidate) for candidate in registry.candidates]
         target = next(candidate for candidate in candidates if candidate["slug"] == "capacity-planning")
-        target["phase_1_review"]["evidence_paths"] = "docs/governance/PHASE_1_MATCH_REVIEW.md"
+        target["phase_1_review"]["evidence_paths"] = "docs/SKILL_MATCHING_GUIDE.md"
         errors = matrix.validate_registry(
             replace(registry, candidates=tuple(candidates)),
             matrix.discover_physical_skills(ROOT),
@@ -724,7 +733,7 @@ class GovernanceMatrixTest(unittest.TestCase):
         registry = matrix.load_registry(ROOT / "docs/governance/skill-governance-registry.yaml")
         reviews = [deepcopy(review) for review in registry.match_reviews]
         target = next(review for review in reviews if review["candidate"] == "capacity-planning")
-        target["phase_1_evidence_paths"] = ["docs/governance/PHASE_1_MATCH_REVIEW.md"]
+        target["phase_1_evidence_paths"] = ["docs/SKILL_MATCHING_GUIDE.md"]
 
         errors = matrix.validate_registry(
             replace(registry, match_reviews=tuple(reviews)),
@@ -795,11 +804,11 @@ class GovernanceMatrixTest(unittest.TestCase):
 
     def test_phase0_source_register_does_not_duplicate_candidate_decisions(self):
         for filename in (
-            "docs/governance/PHASE_0_PROMPT_BASELINE_SOURCES.md",
-            "docs/governance/PHASE_0_PROMPT_BASELINE_SOURCES_EN.md",
+            "docs/SKILL_MATCHING_GUIDE.md",
+            "docs/SKILL_MATCHING_GUIDE_EN.md",
         ):
             text = (ROOT / filename).read_text(encoding="utf-8")
-            self.assertNotIn("| Candidate |", text)
+            self.assertNotIn("| Candidate | Decision state |", text)
             self.assertNotIn("| Target |", text)
             self.assertNotIn("| Conclusion |", text)
             self.assertTrue("single source" in text.lower() or "唯一事实源" in text)

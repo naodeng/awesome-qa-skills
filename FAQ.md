@@ -6,7 +6,7 @@
 
 ### 1. 这个项目包含什么？
 
-这是面向 AI 编码 Agent 的双语 QA Agent Skills 库。每种语言有 169 个 Skill：14 个 `testing-workflows` 包、150 个测试类型和 5 个 Skill Engineering；中英文合计 338 个 Skill 目录。查看[完整索引](docs/catalog/skills-index.md)。
+这是面向 AI 编码 Agent 的双语 QA 技能库，涵盖测试工作流、专项测试与 Skill 工程。查看[完整索引](docs/catalog/skills-index.md)了解当前数量和中英文入口。
 
 ### 2. 支持哪些 AI 工具？
 

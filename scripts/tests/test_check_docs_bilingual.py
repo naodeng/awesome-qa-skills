@@ -5,6 +5,7 @@ import unittest
 from scripts.check_docs_bilingual import (
     PROJECT_PAIRS,
     check_catalog,
+    check_skill_indexes,
     check_installation_docs,
     check_chinese_readme_metadata_leak,
     check_project_pairs,
@@ -15,7 +16,51 @@ from scripts.check_docs_bilingual import (
 )
 
 
+ROOT = Path(__file__).resolve().parents[2]
+
+
 class DocsBilingualCheckTest(unittest.TestCase):
+    def test_full_catalog_uses_real_packages_and_order(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            rows = []
+            for name in ("a", "b"):
+                for lang in ("en", "zh"):
+                    path = root / f"skills/{lang}/testing-workflows/{name}"
+                    path.mkdir(parents=True)
+                    (path / "SKILL.md").touch()
+                rows.append(f"| `{name}` | [中文](../../skills/zh/testing-workflows/{name}/) "
+                            f"| [English](../../skills/en/testing-workflows/{name}/) |")
+            folder = root / "docs/catalog"
+            folder.mkdir(parents=True)
+            zh, en = folder / "skills-index.md", folder / "skills-index_EN.md"
+            for doc in (zh, en):
+                doc.write_text("\n".join(rows))
+            self.assertEqual(check_skill_indexes(root), [])
+            en.write_text("Each language contains 1 workflow, 0 types, 0 other: 1 per language and 2 total.\n" + "\n".join(rows))
+            self.assertTrue(any("stale package counts" in item for item in check_skill_indexes(root)))
+            en.write_text("\n".join(rows))
+            readme = root / "README_EN.md"
+            readme.write_text("| Workflows | 1 per language |\n| Types | 0 per language |\n| Other | 0 per language |")
+            self.assertTrue(any("stale category counts" in item for item in check_skill_indexes(root)))
+            readme.write_text(readme.read_text().replace("1 per", "2 per"))
+            self.assertEqual(check_skill_indexes(root), [])
+            for invalid in (rows[:1], rows[::-1], rows + rows[:1], [rows[0].replace("/en/", "/zh/"), rows[1]]):
+                en.write_text("\n".join(invalid))
+                self.assertTrue(check_skill_indexes(root), invalid)
+
+    def test_retired_process_views_cannot_return(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            for name in ("docs/superpowers/plans/obsolete.md", "docs/governance/RELEASE_DOD_V1_4_EN.md",
+                         "scripts/generate_v14_closeout.py", "docs/governance/PHASE_1_MATCH_REVIEW.md"):
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.touch()
+                self.assertTrue(any(name in item for item in check_process_artifacts(root)))
+            (root / "docs/governance/SKILL_GOVERNANCE_V1.md").touch()
+            self.assertFalse(any("SKILL_GOVERNANCE_V1.md" in item for item in check_process_artifacts(root)))
+
     def test_installation_docs_reject_retired_files_and_commands(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)
@@ -317,6 +362,88 @@ class DocsBilingualCheckTest(unittest.TestCase):
             (root / "README_EN.md").write_text("", encoding="utf-8")
             findings = check_catalog(root)
             self.assertIn("zh/en testing-type directory names differ", findings)
+
+    def test_governance_contracts_and_install_sync_are_registered(self):
+        pairs = set(PROJECT_PAIRS)
+        self.assertIn(
+            ("docs/governance/DEPRECATION_DECISION_CONTRACT.md", "docs/governance/DEPRECATION_DECISION_CONTRACT_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/governance/BILINGUAL_CONSISTENCY_CONTRACT.md", "docs/governance/BILINGUAL_CONSISTENCY_CONTRACT_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/governance/QUALITY_SCORE_EVAL_CONTRACT.md", "docs/governance/QUALITY_SCORE_EVAL_CONTRACT_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/governance/WORKFLOW_EVAL_INSTALL_SYNC.md", "docs/governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/SKILL_MATCHING_REGISTER.md", "docs/SKILL_MATCHING_REGISTER_EN.md"),
+            pairs,
+        )
+
+    def test_workflow_checklists_match_bilingual_packages(self):
+        by_language = {}
+        for lang in ("zh", "en"):
+            directory = ROOT / "skills" / lang / "testing-workflows"
+            by_language[lang] = {p.name for p in directory.iterdir() if (p / "SKILL.md").is_file()}
+        self.assertTrue(by_language["zh"])
+        self.assertEqual(by_language["zh"], by_language["en"])
+        names = by_language["zh"]
+        tables = []
+        for suffix in ("", "_EN"):
+            path = ROOT / f"docs/governance/WORKFLOW_EVAL_INSTALL_SYNC{suffix}.md"
+            rows = []
+            for line in path.read_text(encoding="utf-8").splitlines():
+                if not line.startswith("| `"):
+                    continue
+                name, zh, en, cases = [cell.strip().strip("`") for cell in line.strip("|").split("|")]
+                self.assertEqual(zh, f"skills/zh/testing-workflows/{name}")
+                self.assertEqual(en, f"skills/en/testing-workflows/{name}")
+                self.assertIn("eval.yaml", cases)
+                for package in (zh, en):
+                    self.assertTrue((ROOT / package / "evals/eval.yaml").is_file(), package)
+                rows.append(name)
+            self.assertCountEqual(rows, names, path)
+            tables.append(rows)
+        self.assertEqual(*tables)
+
+    def test_bilingual_project_pairs_are_unique(self):
+        self.assertEqual(
+            len(PROJECT_PAIRS),
+            len(set(PROJECT_PAIRS)),
+        )
+        self.assertIn(
+            ("docs/SKILL_MATCHING_REGISTER.md", "docs/SKILL_MATCHING_REGISTER_EN.md"),
+            PROJECT_PAIRS,
+        )
+
+    def test_governance_contracts_expose_required_rules(self):
+        required_terms = {
+            "docs/governance/DEPRECATION_DECISION_CONTRACT.md": (
+                "Deprecated", "Archived", "replacement", "retained_boundary", "migration", "human_decision", "UNASSESSED",
+            ),
+            "docs/governance/BILINGUAL_CONSISTENCY_CONTRACT.md": (
+                "NAME.md", "NAME_EN.md", "SKILL.md", "data-skill", "Generated", "check_docs_bilingual.py",
+            ),
+            "docs/governance/QUALITY_SCORE_EVAL_CONTRACT.md": (
+                "Problem Value", "Scope Clarity", "Eval Coverage", ">=80 Stable", "成功路径", "信息不完整", "范围或风险边界", "NOT_SCORED", "NOT_RUN",
+            ),
+            "docs/governance/CANDIDATE_SKILL_15_STEP_TEMPLATE.md": (
+                "Identify Quality Gap", "Capability Match", "Define Non-goals", "Implement", "Eval", "Observe Usage", "Re-evaluate",
+            ),
+            "docs/governance/SKILL_GOVERNANCE_V1.md": (
+                "Prompt", "Non-goals", "Workflow", "Deprecation", "NOT_RUN", "NOT_SCORED", "release-checks",
+            ),
+        }
+        for rel_path, terms in required_terms.items():
+            content = (ROOT / rel_path).read_text(encoding="utf-8")
+            for term in terms:
+                self.assertIn(term, content, f"{term} missing from {rel_path}")
 
 
 if __name__ == "__main__":

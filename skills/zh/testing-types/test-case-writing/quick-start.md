@@ -261,7 +261,7 @@
 
 1. **深入学习**
    - 阅读 [SKILL.md](SKILL.md)
-   - 查看 [examples/](examples/) 示例
+   - 查看 [用例 CSV 示例](examples/cases.csv)
    - 学习测试设计方法
 
 2. **实践练习**
@@ -277,7 +277,7 @@
 ## 🔗 有用资源
 
 - [完整 SKILL 文档](SKILL.md)
-- [测试用例模板](examples/test-case-patterns/)
+- [用例 JSON 示例](examples/testSuite.json)
 - [常见问题 FAQ](references/local/FAQ.md)
 
 ## ⚠️ 常见错误

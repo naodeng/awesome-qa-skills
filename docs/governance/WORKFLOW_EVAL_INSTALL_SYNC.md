@@ -57,4 +57,4 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh 
 
 - [Quality Score 与最低 Eval 契约](./QUALITY_SCORE_EVAL_CONTRACT.md)
 - [双语一致性契约](./BILINGUAL_CONSISTENCY_CONTRACT.md)
-- [v1.4 收口](./PHASE_0_V1_4_CLOSEOUT.md)
+- [发布验收](./SKILL_GOVERNANCE_V1.md#release-checks)

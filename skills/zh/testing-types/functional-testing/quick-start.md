@@ -172,10 +172,10 @@ npm test
 
 - 🎯 学习高级技巧：[prompts/functional-testing.md](prompts/functional-testing.md)
 - 🔗 了解相关 skills：
-  - [test-case-writing](references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-test-case-writing.md) - 测试用例编写
-  - [requirements-analysis](references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-requirements-analysis.md) - 需求分析
-  - [automation-testing](references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-automation-testing.md) - 自动化测试
-  - [test-strategy](references/local/Users-nao.deng-awsomeCode-awesome-qa-skills-skills-testing-types-test-strategy.md) - 测试策略
+  - `test-case-writing` - 测试用例编写
+  - `requirements-analysis` - 需求分析
+  - `automation-testing` - 自动化测试
+  - `test-strategy` - 测试策略
 
 ### 获取帮助
 

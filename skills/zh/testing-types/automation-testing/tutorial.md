@@ -14,7 +14,7 @@
 - 掌握至少一门编程语言（JavaScript/Python/Java）
 - 了解 Web 技术基础（HTML、CSS、JavaScript）
 - 熟悉测试基础概念
-- 完成 [功能测试教程](references/local/testing-types-functional-testing-tutorial.md)
+- 完成 功能测试（可另选 `functional-testing`）
 
 ## 📖 教程内容
 
@@ -708,9 +708,9 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [性能测试教程](references/local/testing-types-performance-testing-tutorial.md)
+- 学习 性能测试（可另选 `performance-testing`）
 - 探索 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
-- 查看 [移动测试教程](references/local/testing-types-mobile-testing-tutorial.md)
+- 查看 移动测试（可另选 `mobile-testing`）
 
 ---
 

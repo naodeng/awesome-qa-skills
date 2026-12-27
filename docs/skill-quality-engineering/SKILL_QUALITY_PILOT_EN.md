@@ -11,7 +11,7 @@ The Pilot determines whether SQEM is understandable, practical, cost-effective, 
 
 The Pilot does not assume that SQEM v1.0 is correct. SQEM itself is a system under test.
 
-The five Skills listed here are SQEM methodology Pilot candidates. They do not replace the repository's existing `requirements-analysis` analysis Pilot, `ui-test-playwright` executable Pilot, or `discover-testing` Router Composition Pilot. The existing Pilot configuration, evidence states, and execution boundaries are owned by the [existing Pilot contract](../governance/SKILL_EVALUATION_PILOTS_EN.md); this document adds SQEM quality-domain, risk, and method validation only.
+The five Skills listed here are SQEM methodology Pilot candidates. They do not replace the repository's existing `requirements-analysis` analysis Pilot, `ui-test-playwright` executable Pilot, or `discover-testing` Router Composition Pilot. The existing Pilot configuration, evidence states, and execution boundaries are owned by the [existing Pilot contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md#pilot-contracts); this document adds SQEM quality-domain, risk, and method validation only.
 
 ## 2. Pilot Skills
 

@@ -2,11 +2,11 @@
 
 # Skill Governance and Long-Term Roadmap
 
-This is the context entry for future governance. `QA_SKILLS_EVOLUTION_ROADMAP.md` remains the historical record of completed earlier iterations; neither document replaces the other.
+This page owns the active backlog and iterations. Run static checks across the catalog, inspect changed content and verify behavior on demand.
 
 ## Principles
 
-Match before enhancement; merge before adding. Stable physical directories preserve compatibility, while virtual Domains, the Matrix, metadata, Workflows, and documentation provide governance and discovery.
+Match first, enhance next and add a package only for a distinct need. Use the catalog and matrix for core QA, engineering, production and AI quality. Keep canonical names and installation boundaries stable.
 
 ## Current baseline
 
@@ -22,10 +22,16 @@ Match before enhancement; merge before adding. Stable physical directories prese
 | --- | --- | --- |
 | P0 · On defect | Installation, data and grading safety | Block affected delivery on package loss, source overwrite or reproducible false acceptance. Preserve the failing input, verify the fix with it and reject invalid controls. |
 | P1 · Maintenance | Documentation and engineering standards | Maintainers keep active rules in the [documentation policy](DOCUMENTATION_POLICY_EN.md) and scripts. Pass bilingual navigation, link, standalone install, configuration and quality checks. Update the Matrix, catalogs, install entry points and contribution guidance as affected. |
-| P1 · Integrity | BI-01/02/03, EV-03 | Prioritize actual behavior gaps among 78 assertion differences across 42 pairs and 64 example differences across 15 packages. Two pairs and three paired cases reviewed. Check 3–5 pairs per batch for usable standalone examples and equivalent essential steps and results. Inspect real files for generation cases and reject missing files, wrong sources and duplicate keys. |
+| P1 · Integrity | BI-01/02/03, EV-03 | Screened example paths in 15 pairs and references in 22 pairs. Removed empty entries and duplicate references. Differences remain in 8 pairs of optional examples and 20 pairs of references. Review the original 78 assertion differences across 42 pairs for user impact, allowing language variation. Add bilingual positive and negative cases for differences that affect use. Verify actual outputs, provenance and failure paths for generators. Path parity alone cannot establish semantic equivalence. |
 | P2 · Usability | H01, CA-03, D02 | Use misrouting reports to clarify ownership, primary Skill and handoffs. Decide eight proposed merges as needed. Changes require bilingual positive and neighboring negative controls plus standalone installation. Natural routing needs a host and separate authorization. |
 
 Skill maintainers record original IDs, scope, bilingual versions and positive and negative cases per batch. Run static checks across the catalog and target behavior checks to actual changes. Mark unexecuted work NOT_RUN. Verify target CI, open risks and approval before release.
+
+## Iterations and exit criteria
+
+1. **Governance P1**. Verify documentation, static gates, installation and CI for the target commit against the [release checks](SKILL_GOVERNANCE_V1_EN.md#release-checks). Confirm merge and release separately.
+2. **Integrity P1**. Compare catalogs, links, examples and versions with installed packages in both languages. Reproduce defects with failing cases and retest standalone copies. Skip retrospective runs.
+3. **Usability P2**. Use real feedback to select common workflows, ambiguous routes or generated artifacts. Close when entry points, handoffs and outputs can be checked. Full-catalog model scoring is outside release criteria.
 
 ## Evidence and on-demand follow-up
 
@@ -37,4 +43,3 @@ Skill maintainers record original IDs, scope, bilingual versions and positive an
 ## Deferred scope and historical constraints
 
 - Keep `xxx-plus` to mode migration, server-side semantic routing, automatic target execution, multi-agent orchestration and usage analytics for future scope review after H01 and real-project evidence. No architecture expansion in this phase.
-- This cleanup does not change prior Project version resequencing or card decisions. [Phase 1](PHASE_1_REQUIREMENTS_QUALITY_EN.md), [Phase 3](PHASE_3_V3_V4_EN.md), [project-context review](PHASE_1_MATCH_REVIEW_EN.md) and Git retain historical implementations and limits. Done does not establish model or production acceptance.

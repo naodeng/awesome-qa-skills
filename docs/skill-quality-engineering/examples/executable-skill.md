@@ -12,4 +12,4 @@
 
 [主用例](../../../skills/zh/testing-types/ui-test-playwright/evals/cases/basic-script-artifact.yaml)使用[脚本 grader](../../../skills/zh/testing-types/ui-test-playwright/evals/fixtures/scripts/check_playwright_output.sh)。先执行配置校验，再在授权环境运行 Eval。保存提取工件、语法结果、退出码和限制。
 
-[既有 Pilot](../../governance/SKILL_EVALUATION_PILOTS.md)说明静态工件检查的范围。当前 Runtime、浏览器和业务结果为 NOT_RUN。真实执行需记录目标、状态前后与清理结果。
+[既有 Pilot](../../governance/SKILL_EVALUATION_CONTRACT.md#pilot-contracts)说明静态工件检查的范围。当前 Runtime、浏览器和业务结果为 NOT_RUN。真实执行需记录目标、状态前后与清理结果。

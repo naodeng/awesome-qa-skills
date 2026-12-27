@@ -85,3 +85,11 @@ Router Pilot 不新增 Engine、Judge、Benchmark runner 或 Quality Score 维�
 ```
 
 Quality Score 继续使用 [`QUALITY_SCORE_EVAL_CONTRACT.md`](./QUALITY_SCORE_EVAL_CONTRACT.md)，本契约不新增评分体系。
+
+<a id="pilot-contracts"></a>
+
+## 评测示例与边界
+
+- `requirements-analysis` 的 `agent_judge` 检查需求缺口、风险与假设。仅验证配置时，模型效果为 `NOT_RUN`。
+- `ui-test-playwright` 的 `script` 检查 JavaScript 语法、测试声明、导航与断言。浏览器运行与业务验收单独记录。
+- `discover-testing` 的 `route-new-feature-quality`、`route-api-delivery`、`route-change-regression`、`route-performance-decision`、`route-ai-feature` 使用 `expected_selection`。以 `skill.selection` 事件或显式适配器核对 `route`、`primary`、`optional` 和 `selected_skills`。只允许一个主 Skill 和至多一个辅助 Skill。缺字段为 `BLOCKED`，不匹配或多选为 `FAIL`。路由配置不触发下游执行，不新增 Engine 或 Quality Score。

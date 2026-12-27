@@ -2,6 +2,8 @@
 
 Use the `test-reporting` Skill to summarize execution evidence, coverage, defects, risk, and release implications.
 
+[Example report](examples/report.html)
+
 ## 1. Prepare the Minimum Context
 
 Provide what is available from this list:

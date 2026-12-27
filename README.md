@@ -136,7 +136,7 @@ npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh 
 Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Native QA Skills
 ```
 
-`ai-assisted-testing` 是横向的 **AI for QA**，不等同于 AI Native QA 的 Testing for AI。六迭代路线与 Prompt Baseline 映射见[演进路线图](docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md)；长期 Existing / Enhance / Merge / Match / New 治理见 [Skill 治理路线图](docs/governance/SKILL_GOVERNANCE_ROADMAP.md)。v1.4 的治理证据、版本规划和剩余边界见 [Phase 0 收口](docs/governance/PHASE_0_V1_4_CLOSEOUT.md)。
+`ai-assisted-testing` 侧重用 AI 辅助测试。测试 AI 产品请从 AI Native QA 选择专项 Skill。能力边界和新增原则见[匹配指南](docs/SKILL_MATCHING_GUIDE.md)。
 
 ---
 
@@ -230,6 +230,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 测试边界覆盖评审 <!-- data-skill:test-boundary-coverage-review --> | [`test-boundary-coverage-review`](skills/zh/testing-types/test-boundary-coverage-review/) | 检查上下界、邻点与最大值加一等边界缺口。 |
 | 测试负向路径有效性 <!-- data-skill:test-negative-path-effectiveness --> | [`test-negative-path-effectiveness`](skills/zh/testing-types/test-negative-path-effectiveness/) | 评估无效输入、失败、权限与恢复路径的检出能力。 |
 | 测试覆盖幻觉分析 <!-- data-skill:test-coverage-illusion-analysis --> | [`test-coverage-illusion-analysis`](skills/zh/testing-types/test-coverage-illusion-analysis/) | 识别弱断言、不可达路径与 Mock 造成的覆盖幻觉。 |
+
 ##### 测试执行与分析
 
 | 名称 | 目录 | 主要用途 |
@@ -252,6 +253,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 跨系统端到端测试 <!-- data-skill:cross-system-e2e-testing --> | [`cross-system-e2e-testing`](skills/zh/testing-types/cross-system-e2e-testing/) | 覆盖多系统契约、身份、数据交接、时序与补偿。 |
 | 分布式事务测试 <!-- data-skill:distributed-transaction-testing --> | [`distributed-transaction-testing`](skills/zh/testing-types/distributed-transaction-testing/) | 覆盖 saga/2PC/outbox、重试、幂等与补偿失败。 |
 | 业务状态一致性测试 <!-- data-skill:business-state-consistency-testing --> | [`business-state-consistency-testing`](skills/zh/testing-types/business-state-consistency-testing/) | 验证状态机、不变量、并发迁移与对账。 |
+
 ##### 发布、缺陷与报告
 
 | 名称 | 目录 | 主要用途 |
@@ -361,6 +363,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 跨 Provider 评估 <!-- data-skill:cross-provider-evaluation --> | [`cross-provider-evaluation`](skills/zh/testing-types/cross-provider-evaluation/) | 在固定配置下比较不同 Provider 的质量、成本与延迟。 |
 | 评估成本优化 <!-- data-skill:evaluation-cost-optimization --> | [`evaluation-cost-optimization`](skills/zh/testing-types/evaluation-cost-optimization/) | 在覆盖与预算约束下优化抽样、缓存与 Judge 成本。 |
 | 评估回放验证 <!-- data-skill:evaluation-replay-validation --> | [`evaluation-replay-validation`](skills/zh/testing-types/evaluation-replay-validation/) | 用录制输入输出验证回放确定性、环境与漂移。 |
+
 ##### 开发与持续集成
 
 | 名称 | 目录 | 主要用途 |
@@ -382,6 +385,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | Agent 生成 PR 验证 <!-- data-skill:agent-generated-pr-validation --> | [`agent-generated-pr-validation`](skills/zh/testing-types/agent-generated-pr-validation/) | 核验生成 PR 的描述、diff、关联 issue、测试与范围。 |
 | AI 缺陷修复验证 <!-- data-skill:ai-bugfix-verification --> | [`ai-bugfix-verification`](skills/zh/testing-types/ai-bugfix-verification/) | 核验修复前失败、修复后通过、回归与根因。 |
 | AI 生成代码验证 <!-- data-skill:ai-generated-code-verification --> | [`ai-generated-code-verification`](skills/zh/testing-types/ai-generated-code-verification/) | 验证生成代码的来源、许可、安全、测试与范围。 |
+
 ##### 测试数据与自动化实现
 
 | 名称 | 目录 | 主要用途 |
@@ -410,6 +414,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 数据质量规则设计 <!-- data-skill:data-quality-rule-design --> | [`data-quality-rule-design`](skills/zh/testing-types/data-quality-rule-design/) | 设计完整性、唯一性、有效性、及时性与一致性规则。 |
 | CDC 一致性测试 <!-- data-skill:cdc-consistency-testing --> | [`cdc-consistency-testing`](skills/zh/testing-types/cdc-consistency-testing/) | 测试变更捕获、顺序、重复、schema 演进与删除。 |
 | 测试环境就绪评审 <!-- data-skill:test-environment-readiness-review --> | [`test-environment-readiness-review`](skills/zh/testing-types/test-environment-readiness-review/) | 评审配置、版本、数据、访问、监控与重置的环境就绪度。 |
+
 ##### 测试执行与回归智能
 
 | 名称 | 目录 | 主要用途 |
@@ -480,6 +485,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | AI 端到端测试生成 <!-- data-skill:ai-e2e-test-generation --> | [`ai-e2e-test-generation`](skills/zh/testing-types/ai-e2e-test-generation/) | 生成用户旅程、状态准备、等待与断言的 E2E 测试。 |
 | AI 测试数据合成 <!-- data-skill:ai-test-data-synthesis --> | [`ai-test-data-synthesis`](skills/zh/testing-types/ai-test-data-synthesis/) | 合成有代表性、隐私安全、可复现的测试数据。 |
 | AI 测试生成基准评估 <!-- data-skill:ai-test-generation-benchmarking --> | [`ai-test-generation-benchmarking`](skills/zh/testing-types/ai-test-generation-benchmarking/) | 在固定任务/数据集/指标下比较生成质量、成本与可比性。 |
+
 ##### LLM 与 Prompt 评测设计
 
 | 名称 | 目录 | 主要用途 |
@@ -491,9 +497,6 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | RAG 检索测试 <!-- data-skill:rag-retrieval-testing --> | [`rag-retrieval-testing`](skills/zh/testing-types/rag-retrieval-testing/) | 分析查询变体、分块、过滤、排序、新鲜度和检索证据 |
 | LLM 幻觉测试 <!-- data-skill:llm-hallucination-testing --> | [`llm-hallucination-testing`](skills/zh/testing-types/llm-hallucination-testing/) | 按声明和来源证据识别无支持断言并评估拒答 |
 | LLM 一致性测试 <!-- data-skill:llm-consistency-testing --> | [`llm-consistency-testing`](skills/zh/testing-types/llm-consistency-testing/) | 比较重复输入、版本因素、不变量和输出方差 |
-
-> `prompt-regression-testing` 是 `prompt-testing` 内名为 `prompt-regression` 的增强模式，不创建别名目录。
-
 | LLM 有据性评估 <!-- data-skill:llm-groundedness-evaluation --> | [`llm-groundedness-evaluation`](skills/zh/testing-types/llm-groundedness-evaluation/) | 核验声明是否被给定来源支持及无依据声明。 |
 | LLM 忠实性评估 <!-- data-skill:llm-faithfulness-evaluation --> | [`llm-faithfulness-evaluation`](skills/zh/testing-types/llm-faithfulness-evaluation/) | 核验输出是否忠实于输入、上下文与来源。 |
 | LLM 长上下文评估 <!-- data-skill:llm-long-context-evaluation --> | [`llm-long-context-evaluation`](skills/zh/testing-types/llm-long-context-evaluation/) | 测试长上下文召回、位置效应、截断与长度分层。 |
@@ -511,6 +514,9 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | RAG 知识新鲜度测试 <!-- data-skill:rag-knowledge-freshness-testing --> | [`rag-knowledge-freshness-testing`](skills/zh/testing-types/rag-knowledge-freshness-testing/) | 测试索引延迟、源更新、陈旧检测与缓存失效。 |
 | RAG 失败诊断 <!-- data-skill:rag-failure-diagnosis --> | [`rag-failure-diagnosis`](skills/zh/testing-types/rag-failure-diagnosis/) | 隔离摄取/检索/重排/生成/引用层失败并给修复。 |
 | 多模态 AI 评估 <!-- data-skill:multimodal-ai-evaluation --> | [`multimodal-ai-evaluation`](skills/zh/testing-types/multimodal-ai-evaluation/) | 评估图文音视频任务、模态覆盖、接地与安全。 |
+
+> `prompt-regression-testing` 对应 `prompt-testing` 中的 `prompt-regression` 模式，无需单独安装。
+
 ##### Agent、工具与安全测试
 
 | 名称 | 目录 | 主要用途 |
@@ -561,6 +567,7 @@ Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Na
 | 多 Agent 错误传播测试 <!-- data-skill:multi-agent-error-propagation-testing --> | [`multi-agent-error-propagation-testing`](skills/zh/testing-types/multi-agent-error-propagation-testing/) | 测试错误隔离、检测、重试与级联。 |
 | 多 Agent 责任追踪 <!-- data-skill:multi-agent-responsibility-tracing --> | [`multi-agent-responsibility-tracing`](skills/zh/testing-types/multi-agent-responsibility-tracing/) | 追踪决策归属、交接与审计轨迹。 |
 | Judge 提示注入测试 <!-- data-skill:judge-prompt-injection-testing --> | [`judge-prompt-injection-testing`](skills/zh/testing-types/judge-prompt-injection-testing/) | 测试候选内容注入对 Judge 隔离、评分与泄漏的影响。 |
+
 ### Skill Engineering（横向治理）
 
 | 名称 | 目录 | 主要用途 |
@@ -662,14 +669,12 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 | [skills-composition.md](docs/catalog/skills-composition.md) | v1.5.2 五条结构化路由、主/辅 Skill 和导航关系 |
 | [Skill Quality Engineering Toolkit](docs/skill-quality-engineering/README.md) | Skill 质量工程工具包与评测入口 |
 | [Skills CLI 集成指南](docs/integrations/SKILLS_CLI_INTEGRATION.md) | CLI 分发约定、兼容性验证与安装边界 |
-| [QA_SKILLS_EVOLUTION_ROADMAP.md](docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md) | 四层能力演进与研发测试阶段地图 |
+| [治理路线图](docs/governance/SKILL_GOVERNANCE_ROADMAP.md) | 当前需求与迭代条件 |
 | [DOCUMENTATION_POLICY.md](docs/governance/DOCUMENTATION_POLICY.md) | 中文优先的双语文档治理策略 |
-| [SKILL_GOVERNANCE_V1.md](docs/governance/SKILL_GOVERNANCE_V1.md) | v1.0 源代码治理基线（收口时覆盖 169 对 Skill，早期基线 79 对；不代表运行质量） |
-| [PHASE_0_V1_4_CLOSEOUT.md](docs/governance/PHASE_0_V1_4_CLOSEOUT.md) | v1.4 35 张 Project 卡的证据收口与版本边界（不代表发布批准） |
+| [SKILL_GOVERNANCE_V1.md](docs/governance/SKILL_GOVERNANCE_V1.md) | 治理字段、证据边界与发布验收 |
 | [BILINGUAL_CONSISTENCY_CONTRACT.md](docs/governance/BILINGUAL_CONSISTENCY_CONTRACT.md) | 中英文路径、入口、Catalog 与链接一致性契约 |
 | [QUALITY_SCORE_EVAL_CONTRACT.md](docs/governance/QUALITY_SCORE_EVAL_CONTRACT.md) | 九维评分与最低 Eval 工件标准 |
 | [WORKFLOW_EVAL_INSTALL_SYNC.md](docs/governance/WORKFLOW_EVAL_INSTALL_SYNC.md) | `testing-workflows` 包的双语、Eval 与安装入口同步清单（含安装命令） |
-| [PHASE_1_REQUIREMENTS_QUALITY.md](docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md) | v1.1 Phase 1 前五个需求质量 Skill 的范围、卡片、证据和验收边界 |
 | [SKILL_EVAL_RULES.md](docs/SKILL_EVAL_RULES.md) | `codex exec --json` trace 的 20 条本地确定性 Skill 评测规则 |
 | [skills/DIRECTORY_GUIDE.md](skills/DIRECTORY_GUIDE.md) | 目录与命名规范 |
 | [skills/SKILL_AUTHORING.md](skills/SKILL_AUTHORING.md) | 编写与 skill-up 评测约定 |

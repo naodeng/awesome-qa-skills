@@ -215,17 +215,47 @@ def scan_skill(skill_dir: Path, repo_root: Path) -> list[Finding]:
     if not eval_cases.exists() or not any(eval_cases.glob("*.yaml")):
         findings.append(Finding("high", "missing", rel_skill, rel_skill, "Missing evals/cases/*.yaml"))
 
+    # 仅检查包内缓存的本地参考，不要求不同语言复制相同的可选资产。
+    seen: dict[bytes, str] = {}
+    for ref in sorted((skill_dir / "references/local").rglob("*.md")):
+        if not ref.is_file() or ref.is_symlink():
+            continue
+        name = ref.relative_to(repo_root).as_posix()
+        if ref.name.startswith(("Users-", "Users_", "home-")):
+            findings.append(Finding("high", "local_snapshot", rel_skill, name, "Machine-specific filename"))
+        body = ref.read_bytes()
+        if body in seen:
+            findings.append(Finding("high", "duplicate_reference", rel_skill, name, seen[body]))
+        seen[body] = name
+
+    has_example = False
     for example in (skill_dir / "examples").rglob("*"):
         if not example.is_file() or "node_modules" in example.parts or example.name == ".DS_Store":
             continue
+        if "__pycache__" in example.parts:
+            continue
+        if example.name == "README.md" and re.fullmatch(
+            r"# [^\n]+\s+(?:本技能的示例目录|本目录包含[^\n。]+示例)。",
+            example.read_text(encoding="utf-8").strip(),
+        ):
+            findings.append(Finding("high", "empty_examples", rel_skill, str(example.relative_to(repo_root)), "Placeholder index"))
+            continue
         try:
             check_example(example)
+            if not example.name.startswith(".") and example.stat().st_size:
+                has_example = True
         except (ValueError, SyntaxError, ET.ParseError, csv.Error, yaml.YAMLError, zipfile.BadZipFile, KeyError) as exc:
             findings.append(Finding("high", "invalid_example", rel_skill, str(example.relative_to(repo_root)), str(exc)))
 
     entry = skill_dir / "SKILL.md"
     if entry.is_file():
         text = entry.read_text(encoding="utf-8")
+        if not has_example:
+            for line in text.splitlines():
+                if "`examples/`" in line and not re.search(
+                    r"\b(?:exists?|present|available|contains)\b|存在|包含|可用|提供", line, re.I
+                ):
+                    findings.append(Finding("high", "missing_examples", rel_skill, str(entry.relative_to(repo_root)), line))
         for name in set(re.findall(r"(?<![\w/.-])((?:prompts|references|examples|scripts|evals)/[\w./-]+\.(?:md|js|py|sh|json|yaml|csv))\b", text)):
             target = (skill_dir / name).resolve()
             if not target.is_relative_to(skill_dir.resolve()) or not target.is_file():
@@ -280,7 +310,15 @@ def main() -> int:
     skill_dirs = discover_skill_dirs(repo_root)
     findings: list[Finding] = []
     findings.extend(check_language_indexes(repo_root))
-    for path in sorted((repo_root / "skills").glob("*.md")):
+    # 数量对账看不到表格中途被说明段落截断，因此分发入口也要检查 Markdown。
+    guides = list((repo_root / "skills").glob("*.md"))
+    for suffix in ("", "_EN"):
+        for stem in ("README", "docs/catalog/skills-index", "docs/SKILL_MATCHING_REGISTER", "docs/SKILL_MATRIX"):
+            guides.append(repo_root / f"{stem}{suffix}.md")
+    for path in sorted(guides):
+        if not path.is_file():
+            findings.append(Finding("high", "missing", "catalog", str(path.relative_to(repo_root)), "Missing guide"))
+            continue
         for problem in markdown_issues(path.read_text(encoding="utf-8")):
             findings.append(Finding("medium", "markdown", "skills", str(path.relative_to(repo_root)), problem))
     for d in skill_dirs:

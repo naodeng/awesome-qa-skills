@@ -570,8 +570,8 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [自动化测试教程](references/local/testing-types-automation-testing-tutorial.md)
-- 探索 [性能测试教程](references/local/testing-types-performance-testing-tutorial.md)
+- 学习 自动化测试（可另选 `automation-testing`）
+- 探索 性能测试（可另选 `performance-testing`）
 - 查看 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
 
 ---

@@ -52,7 +52,7 @@ class RequirementsAnalysisEvalContractTest(unittest.TestCase):
 
     def test_phase1_strict_replay_is_distinct_from_historical_passes(self):
         for suffix in ("", "_EN"):
-            review = ROOT / f"docs/governance/PHASE_1_MATCH_REVIEW{suffix}.md"
+            review = ROOT / f"docs/SKILL_MATCHING_GUIDE{suffix}.md"
             text = review.read_text(encoding="utf-8")
             for marker in ("32/32", "720s", "ERROR", "INSUFFICIENT_EVIDENCE"):
                 self.assertIn(marker, text, review)
