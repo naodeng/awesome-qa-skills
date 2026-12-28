@@ -14,7 +14,7 @@ import { test, expect } from '@playwright/test';
 test.describe('用户登录功能', () => {
   // 每个测试前访问登录页面
   test.beforeEach(async ({ page }) => {
-    await page.goto('https://demo.playwright.dev/login');
+    await page.goto('/login');
   });
 
   test('TC-001: 使用有效凭据成功登录', async ({ page }) => {
@@ -182,7 +182,7 @@ test.describe('用户登录功能', () => {
 
 test.describe('登录页面可访问性', () => {
   test('TC-011: 表单元素具有正确的 ARIA 标签', async ({ page }) => {
-    await page.goto('https://demo.playwright.dev/login');
+    await page.goto('/login');
     
     // 验证表单可访问性
     const usernameInput = page.locator('[data-testid="username"]');
@@ -196,7 +196,7 @@ test.describe('登录页面可访问性', () => {
   });
 
   test('TC-012: 键盘焦点顺序正确', async ({ page }) => {
-    await page.goto('https://demo.playwright.dev/login');
+    await page.goto('/login');
     
     // Tab 键导航
     await page.keyboard.press('Tab');
@@ -215,7 +215,7 @@ test.describe('登录页面可访问性', () => {
 
 test.describe('登录安全性', () => {
   test('TC-013: 多次失败登录后账户锁定', async ({ page }) => {
-    await page.goto('https://demo.playwright.dev/login');
+    await page.goto('/login');
     
     // 尝试5次错误登录
     for (let i = 0; i < 5; i++) {
@@ -234,7 +234,7 @@ test.describe('登录安全性', () => {
   });
 
   test('TC-014: SQL 注入防护', async ({ page }) => {
-    await page.goto('https://demo.playwright.dev/login');
+    await page.goto('/login');
     
     // 尝试 SQL 注入
     await page.fill('[data-testid="username"]', "admin' OR '1'='1");

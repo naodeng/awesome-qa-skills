@@ -4,6 +4,19 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-27 · Standalone execution and example paths
+
+Fixed Gatling injection and run limits, isolated local smoke targets, and corrected quick-start and report paths. Updated the paired packages together.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.6` → `1.0.7` |
+| `api-testing` | `1.0.7` → `1.0.8` |
+| `automation-testing` | `1.0.7` → `1.0.8` |
+| `functional-testing` | `1.1.9` → `1.1.10` |
+| `performance-test-gatling` | `1.0.4` → `1.0.5` |
+| `performance-test-k6` | `1.0.3` → `1.0.4` |
+
 ## 2026-12-27 · Standalone reference cleanup
 
 Removed legacy reference stubs and linked to packaged guidance where needed. Related Skills are optional recommendations. Both languages use the same patch version. Prompts and Eval cases are unchanged.

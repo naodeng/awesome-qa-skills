@@ -11,12 +11,13 @@ class LoadSimulation extends BaseSimulation {
     }
 
   setUp(
-    loadScenario.injectOpen(
+    loadScenario.inject(
       rampUsersPerSec(1).to(30).during(2.minutes),
       constantUsersPerSec(40).during(5.minutes),
       rampUsersPerSec(40).to(1).during(2.minutes)
     )
   ).protocols(httpProtocol)
+    .maxDuration(10.minutes)
     .assertions(
       global.failedRequests.percent.lt(1.0),
       global.responseTime.percentile3.lt(800),

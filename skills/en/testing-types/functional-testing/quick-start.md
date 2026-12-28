@@ -65,3 +65,5 @@ Unless the request narrows scope, cover:
 ## 6. Continue
 
 Add missing evidence and ask the Skill to refine the same artifact. Keep confirmed facts separate from newly introduced assumptions so changes remain reviewable.
+
+For Playwright examples, set an authorized target through the project's BASE_URL configuration and use relative page paths so the configured target applies to each navigation.

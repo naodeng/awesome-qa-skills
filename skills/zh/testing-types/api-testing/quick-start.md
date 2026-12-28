@@ -62,6 +62,7 @@ newman run User-API-Tests.postman_collection.json \
 
 1. **打开提示词文件**
    ```bash
+   cd ../..
    cat prompts/api-testing.md
    ```
 

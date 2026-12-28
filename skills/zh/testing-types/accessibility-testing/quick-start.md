@@ -36,7 +36,7 @@ npm test -- --reporter=html
 测试完成后，查看：
 - 终端输出：违规项摘要
 - `playwright-report/index.html`：详细的 HTML 报告
-- `a11y-violations.json`：JSON 格式的违规详情
+- `a11y-reports/login-form.json` 和 `.html`：登录表单扫描发现违规时生成的详细报告；同一目录还保存截图
 
 ### 步骤 4: 理解测试结果（1分钟）
 

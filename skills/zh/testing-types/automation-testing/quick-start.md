@@ -101,6 +101,7 @@ def test_valid_login(self):
 
 1. **打开提示词文件**
    ```bash
+   cd ../..
    cat prompts/automation-testing.md
    ```
 

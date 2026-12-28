@@ -15,22 +15,22 @@ class ApiSmokeSimulation extends BaseSimulation {
 
   private val apiScenario = scenario(s"api-smoke-$envName")
     .feed(feeder)
-    .forever {
-      apiProbeChain("smoke")
-        .exec(
-          http("smoke-api-login")
-            .post("/api/login/")
-            .body(StringBody("""{"skuId":"${skuId}","userTier":"${userTier}"}""")).asJson
-            .check(status.in(200, 201, 204))
-            .check(responseTimeInMillis.lte(1000))
-        )
-        .pause(200.millis, 600.millis)
-    }
+    .exec(
+      http("smoke-homepage")
+        .get("/")
+        .check(status.in(200, 201, 204))
+    )
+    .exec(
+      http("smoke-api-login")
+        .post("/api/login/")
+        .body(StringBody("""{"skuId":"${skuId}","userTier":"${userTier}"}""")).asJson
+        .check(status.in(200, 201, 204))
+        .check(responseTimeInMillis.lte(1000))
+    )
+    .pause(200.millis, 600.millis)
 
   setUp(
-    apiScenario.injectOpen(
-      constantUsersPerSec(10).during(3.minutes)
-    )
+    apiScenario.inject(atOnceUsers(1))
   ).protocols(httpProtocol)
     .assertions(
       global.failedRequests.percent.lt(1.0),

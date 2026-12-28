@@ -11,10 +11,11 @@ class SoakSimulation extends BaseSimulation {
     }
 
   setUp(
-    soakScenario.injectOpen(
+    soakScenario.inject(
       constantUsersPerSec(60).during(30.minutes)
     )
   ).protocols(httpProtocol)
+    .maxDuration(31.minutes)
     .assertions(
       global.failedRequests.percent.lt(2.0),
       global.responseTime.percentile3.lt(900),

@@ -11,13 +11,14 @@ class StressSimulation extends BaseSimulation {
     }
 
   setUp(
-    stressScenario.injectOpen(
+    stressScenario.inject(
       rampUsersPerSec(1).to(80).during(2.minutes),
       rampUsersPerSec(80).to(180).during(3.minutes),
       rampUsersPerSec(180).to(260).during(3.minutes),
       rampUsersPerSec(260).to(1).during(2.minutes)
     )
   ).protocols(httpProtocol)
+    .maxDuration(11.minutes)
     .assertions(
       global.failedRequests.percent.lt(3.0),
       global.responseTime.percentile3.lt(1200),

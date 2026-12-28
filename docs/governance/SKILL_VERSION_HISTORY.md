@@ -4,6 +4,19 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-27 · 独立运行与示例路径
+
+修正 Gatling 注入与运行上限，隔离本地冒烟目标，并校正快速入门与报告路径。中英文配对包同步更新。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.6` → `1.0.7` |
+| `api-testing` | `1.0.7` → `1.0.8` |
+| `automation-testing` | `1.0.7` → `1.0.8` |
+| `functional-testing` | `1.1.9` → `1.1.10` |
+| `performance-test-gatling` | `1.0.4` → `1.0.5` |
+| `performance-test-k6` | `1.0.3` → `1.0.4` |
+
 ## 2026-12-27 · 清理旧参考与独立安装依赖
 
 移除历史参考占位页，必要入口直达包内说明。关联 Skill 只按名称推荐。双语同步升补丁版本，主提示词与 Eval 用例保持不变。

@@ -38,7 +38,7 @@ export default defineConfig({
   // 全局测试配置
   use: {
     // 基础 URL
-    baseURL: 'https://demo.playwright.dev',
+    baseURL: process.env.BASE_URL || 'https://demo.playwright.dev',
     
     // 首次重试时记录 trace
     trace: 'on-first-retry',
