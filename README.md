@@ -598,7 +598,9 @@ awesome-qa-skills/
 │   │   └── skill-engineering/   # 技能工程
 │   └── en/                      # 英文技能（结构同上）
 ├── scripts/                     # 安装、校验、评测辅助脚本
-├── resources/                   # 业务评测源夹具与工作流契约
+│   ├── schemas/workflows/       # 工作流、证据和运行状态的结构定义
+│   ├── templates/workflows/     # 工作流编写模板
+│   └── tests/fixtures/          # 业务评测源数据与工作流示例
 ├── AGENTS.md                    # Coding Agent 操作约定
 ├── docs/catalog/                # 全量索引与关系图
 ├── README.md / README_EN.md
@@ -655,7 +657,7 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 
 `scripts/codex_eval_shim.py` 为显式推理档位设置 Codex 参数，并记录沙箱调用。
 
-业务评测维护脚本 `scripts/upgrade_audit_business_evals.py --batch N` 从 `resources/audit-business-fixtures-v22.json` 生成对应批次的双语自包含夹具与判分器，同步独立版本及版本历史；它是维护工具，不在安装时执行。
+业务评测维护脚本 `scripts/upgrade_audit_business_evals.py --batch N` 从 `scripts/tests/fixtures/audit-business-fixtures-v22.json` 生成对应批次的双语自包含夹具与判分器，同步独立版本及版本历史；它是维护工具，不在安装时执行。
 
 推荐试点：`functional-testing`、`api-testing`、`api-test-bruno`、`bug-reporting`、`performance-test-k6`。说明见 [skills/SKILL_AUTHORING.md](skills/SKILL_AUTHORING.md)。
 

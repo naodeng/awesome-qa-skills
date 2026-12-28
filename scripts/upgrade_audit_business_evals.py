@@ -112,7 +112,7 @@ def package_files(row, language):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument("--batch",type=int,required=True,choices=range(1,7));parser.add_argument("--summary-zh",default='用有界夹具替换关键词成功判分，检查业务决策、算式、来源、未知与未执行边界；语义理由单列评审。');parser.add_argument("--summary-en",default='Replace keyword-only success with bounded decisions, arithmetic, sources, unknowns and non-execution; review semantic reasoning separately.');args=parser.parse_args()
-    records=json.loads((ROOT/"resources/audit-business-fixtures-v22.json").read_text())["fixtures"]
+    records=json.loads((ROOT/"scripts/tests/fixtures/audit-business-fixtures-v22.json").read_text())["fixtures"]
     changed=[]
     for row in records:
         if row["batch"]!=args.batch:continue

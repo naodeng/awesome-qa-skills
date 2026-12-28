@@ -63,7 +63,7 @@
         "evidence": [
           "docs/governance/SKILL_EVALUATION_CONTRACT.md",
           "docs/workflows/WORKFLOW_CONTRACT.md",
-          "resources/workflows/schemas/evidence.schema.json"
+          "scripts/schemas/workflows/evidence.schema.json"
         ],
         "coverage": "PARTIAL",
         "action": "ENHANCE",

@@ -14,7 +14,7 @@
 | 测试类型 | `skills/{zh,en}/testing-types/`（功能、API、性能、安全等） |
 | Skill Engineering | `skills/{zh,en}/skill-engineering/`（Skill 编写与仓库治理） |
 | 安装入口 | 首选 `npx skills`，备用脚本为 `scripts/install-skills-mac.sh` 与 `scripts/install-skills-windows.ps1` |
-| 共享契约 | `resources/` 只保留业务评测源夹具与工作流契约。场景、示例与模板随所属 Skill 安装。 |
+| 共享契约 | 工作流 Schema 和模板分别放在 `scripts/schemas/workflows/` 和 `scripts/templates/workflows/`，业务评测源数据与工作流示例放在 `scripts/tests/fixtures/`。 |
 
 在线站点：https://inaodeng.com/qaskills/
 
@@ -193,7 +193,7 @@ bash scripts/setup-git-hooks.sh
 - 示例 curl / 配置必须脱敏。
 - Prompt 与文档默认中文优先写 `skills/zh`，英文写 `skills/en`；术语（k6、Playwright、API）可保留英文。
 - 不要大范围重写无关 skill；改动范围只服务当前需求。
-- 不要把 `resources/` 下的大段示例无必要地复制进多个 skill。
+- Skill 运行所需的示例和模板随包分发，禁止依赖仓库级脚本或测试夹具。
 
 ## Commit & PR instructions
 

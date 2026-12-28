@@ -228,6 +228,8 @@ def check_installation_docs(root: Path, paths: tuple[str, ...]) -> list[str]:
 def check_process_artifacts(root: Path) -> list[str]:
     """拦截历史草稿、冻结副本和原始运行输出，保留可复核的摘要。"""
     findings = []
+    if any(path.is_file() and path.name != ".DS_Store" for path in (root / "resources").rglob("*")):
+        findings.append("retired resources/ directory: keep contracts and test fixtures under scripts/")
     for pattern in ("docs/governance/PHASE_[013]_*.md", "docs/governance/RELEASE_DOD_V1_*.md",
                     "docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT*.md", "scripts/generate_v14_closeout.py",
                     "scripts/generate_project_4_skill_card_closeout.py"):

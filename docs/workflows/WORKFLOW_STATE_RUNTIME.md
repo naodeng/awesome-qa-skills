@@ -60,7 +60,7 @@ python3 scripts/workflow_run_state.py resume \
 - `permission: write` 或 `approval_required: true` 的阶段必须显式传入 `--confirm --approved-by <标识>`。这会在状态中记录时间、范围和操作者填写的标识。
 - `--approved-by` 是审计文本，不是已验证身份。外部写入、删除、发布和正式放行仍必须由 Agent Host 通过可信的人类确认实施；本地 CLI 本身不是安全授权边界。
 
-详细字段约束见 [Workflow Contract](./WORKFLOW_CONTRACT.md) 和 [Run State Schema](../../resources/workflows/schemas/run-state.schema.json)。本工具是 Python 标准库脚本，无需新增 Skill 安装依赖。
+详细字段约束见 [Workflow Contract](./WORKFLOW_CONTRACT.md) 和 [Run State Schema](../../scripts/schemas/workflows/run-state.schema.json)。本工具是 Python 标准库脚本，无需新增 Skill 安装依赖。
 
 ## 验证
 

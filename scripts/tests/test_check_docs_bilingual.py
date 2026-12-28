@@ -49,6 +49,18 @@ class DocsBilingualCheckTest(unittest.TestCase):
                 en.write_text("\n".join(invalid))
                 self.assertTrue(check_skill_indexes(root), invalid)
 
+    def test_contract_fixtures_stay_under_scripts(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            fixture = root / "scripts/tests/fixtures/workflows/evidence.example.json"
+            fixture.parent.mkdir(parents=True)
+            fixture.touch()
+            self.assertEqual(check_process_artifacts(root), [])
+            legacy = root / "resources/workflows/examples/evidence.example.json"
+            legacy.parent.mkdir(parents=True)
+            legacy.touch()
+            self.assertTrue(any("resources/" in item for item in check_process_artifacts(root)))
+
     def test_retired_process_views_cannot_return(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)

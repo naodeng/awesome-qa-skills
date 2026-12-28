@@ -15,7 +15,7 @@
   ],
   "artifacts": [
     {"id": "source-inventory", "location": "artifacts/source-inventory.json"},
-    {"id": "focused-tests", "location": "resources/workflows/examples/evidence.example.json"}
+    {"id": "focused-tests", "location": "scripts/tests/fixtures/workflows/evidence.example.json"}
   ],
   "idempotency_keys": ["example-not-a-real-run:diff-review:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]
 }

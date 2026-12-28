@@ -2,9 +2,9 @@
 
 # QA Workflow Contract v1.0
 
-新建 `workflow.yaml` 时从 [`workflow.template.json`](../../resources/workflows/templates/workflow.template.json) 复制。完整实例见中英文 `pr-quality-review/workflow.yaml`，其中定义阶段依赖、专业 Skill ID、失败规则和权限策略。
+新建 `workflow.yaml` 时从 [`workflow.template.json`](../../scripts/templates/workflows/workflow.template.json) 复制。完整实例见中英文 `pr-quality-review/workflow.yaml`，其中定义阶段依赖、专业 Skill ID、失败规则和权限策略。
 
-`workflow.yaml`、`evidence.json` 和 `run-state.json` 是可移交的数据契约，不是工作流执行引擎。仓库另提供可选的本地状态 CLI，用于持久化检查点、校验失效和记录人工确认；它不调度或执行 Skill，也不能验证 `--approved-by` 的身份。Schema 位于 [`resources/workflows/schemas/`](../../resources/workflows/schemas/)，示例位于相邻的 `examples/`。工作流叶子 Skill 只依赖自己目录中的 prompt/reference；运行时不需要 Schema 文件。
+`workflow.yaml`、`evidence.json` 和 `run-state.json` 是可移交的数据契约，不是工作流执行引擎。仓库另提供可选的本地状态 CLI，用于持久化检查点、校验失效和记录人工确认；它不调度或执行 Skill，也不能验证 `--approved-by` 的身份。Schema 位于 [`scripts/schemas/workflows/`](../../scripts/schemas/workflows/)，示例位于 [工作流测试夹具](../../scripts/tests/fixtures/workflows/)。工作流叶子 Skill 只依赖自己目录中的 prompt/reference；运行时不需要 Schema 文件。
 
 为让仓库质量门禁在无额外 Python 包时也能检查契约，`workflow.yaml` 使用 JSON 语法（JSON 是 YAML 的子集）。仓库校验器会检查字段、步骤引用、相对资源路径、中英文镜像和示例；消费者可使用标准 JSON Schema Draft 2020-12 validator 做更严格校验。
 

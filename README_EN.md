@@ -598,7 +598,9 @@ awesome-qa-skills/
 │   │   └── skill-engineering/
 │   └── en/                      # English skills (same shape)
 ├── scripts/                     # Install, validate, and eval helpers
-├── resources/                   # Business evaluation fixtures and workflow contracts
+│   ├── schemas/workflows/       # Workflow, evidence and run state schemas
+│   ├── templates/workflows/     # Workflow authoring template
+│   └── tests/fixtures/          # Business evaluation inputs and workflow examples
 ├── AGENTS.md                    # Conventions for coding agents
 ├── docs/catalog/                # Full index and relationship graph
 ├── README.md / README_EN.md
@@ -655,7 +657,7 @@ Without Claude, use `scripts/run_skill_eval_codex.py`: explicitly select cases a
 
 `scripts/codex_eval_shim.py` applies explicit reasoning effort and records sandbox invocations.
 
-The maintenance tool `scripts/upgrade_audit_business_evals.py --batch N` builds bilingual self-contained fixtures/graders from `resources/audit-business-fixtures-v22.json`, updating package versions and history. It is not executed during installation.
+The maintenance tool `scripts/upgrade_audit_business_evals.py --batch N` builds bilingual self-contained fixtures/graders from `scripts/tests/fixtures/audit-business-fixtures-v22.json`, updating package versions and history. It is not executed during installation.
 
 Suggested pilots: `functional-testing`, `api-testing`, `api-test-bruno`, `bug-reporting`, `performance-test-k6`. See [skills/SKILL_AUTHORING_EN.md](skills/SKILL_AUTHORING_EN.md).
 
