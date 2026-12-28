@@ -44,12 +44,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Healing Change Restatement
+
 ### 2. Input Audit
+
 ### 3. `SHR-##` Review Contract
 
 Each entry includes at least: healing ID, policy/trigger, original failure, diff, scope, oracle impact, negative control, retries/skips, rollback, approval, verdict, confidence, gaps, recommendation.
 
 ### 4. Risk and Rollback
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

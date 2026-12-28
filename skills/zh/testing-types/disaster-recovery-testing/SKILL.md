@@ -1,9 +1,9 @@
 ---
 name: disaster-recovery-testing
-description: Use this skill when you need evidence-bounded disaster-recovery-testing analysis and validation preparation; triggers include 灾备测试 and disaster-recovery-testing.
+description: Use this skill when assessing a regional disaster runbook, backup restore points and RPO/RTO compliance. Triggers include 灾备测试 and disaster-recovery-testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -16,7 +16,8 @@ metadata:
 
 ## 何时使用
 
-- 需要围绕灾难场景、恢复优先级、备份证据、Runbook 和恢复验证设计测试分析或验证准备。
+- 评估区域灾备预案、备份恢复点与 RPO/RTO 达标证据。
+- 核对服务重启、数据对账和业务恢复时间线时使用 `recovery-testing`。 检查主备流量切换、旧主写入隔离和回切条件时使用 `failover-testing`。
 - 需要在资料不完整时交付可复核的初版，并明确假设、缺口和人工决策。
 - 需要区分静态设计证据、计划中的验证和已经发生的执行。
 

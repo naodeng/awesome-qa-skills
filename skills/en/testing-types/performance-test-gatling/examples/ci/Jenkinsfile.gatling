@@ -19,19 +19,13 @@ pipeline {
 
     stage('Run Gatling') {
       steps {
-        dir('explore/performance-test-gatling/scripts') {
+        dir('scripts') {
           sh '''
             export BASE_URL="${PERF_BASE_URL}"
-            ./run-tests.sh "${TEST_TYPE}"
+            bash run-tests.sh "${TEST_TYPE}"
           '''
         }
       }
-    }
-  }
-
-  post {
-    always {
-      archiveArtifacts artifacts: 'explore/performance-test-gatling/reports/**/*', fingerprint: true
     }
   }
 }

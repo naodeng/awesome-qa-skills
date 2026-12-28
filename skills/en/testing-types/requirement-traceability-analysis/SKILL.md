@@ -3,7 +3,7 @@ name: requirement-traceability-analysis
 description: Use this skill when requirements, acceptance criteria, design, code, tests, defects, or evidence must be mapped bidirectionally and coverage gaps made explicit; triggers include requirement traceability, traceability analysis, and traceability matrix.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -52,6 +52,7 @@ RT/TC relationship types remain direct/derived/indirect/contradictory/missing an
 2. Deduplicate obligation denominators when multiple tests protect one obligation, preserving layers/assertions. Same ID with conflicting content is IDENTITY_CONFLICT, not a mergeable duplicate.
 3. Separate MAPPED, EXECUTED, and SATISFIED. Mapping is no run; a passed run without an effective obligation assertion is no satisfaction. Old-version edges cannot satisfy new versions.
 4. Check both directions for unlinked obligations, orphan tests, and stale edges. Coverage reports use current unique obligations with explicit exclusions/UNKNOWN; gaps cannot become PASS.
+
 ## Core Constraints
 
 - Use `RT-##` finding IDs; each row includes requirement/control, source, linked artifact, relationship type, coverage status, evidence, and gap action.
@@ -69,7 +70,7 @@ RT/TC relationship types remain direct/derived/indirect/contradictory/missing an
 
 - Always read `prompts/requirement-traceability-analysis.md` before producing an analysis.
 - Use `evals/eval.yaml` and `evals/cases/` to regress this Skill; configuration and static mappings do not prove real system execution.
-- To check discovery behavior, run `scripts/run_skill_trace_eval.py` with `evals/trigger-prompts.csv` and `evals/local-rules.json`; missing `skill.selection` evidence is `BLOCKED`, not a trigger pass.
+- Standalone use needs no repository scripts. Maintainers can preview this package’s `evals/trigger-prompts.csv` and `evals/local-rules.json` with `$REPO_ROOT/scripts/run_skill_trace_eval.py` in a repository checkout. Add `--run` only with explicit approval. Missing `skill.selection` evidence means `BLOCKED` and cannot establish a trigger pass.
 - This is a repository-root development check; a standalone Skill package does not include the repository runner and does not depend on it at runtime.
 - To regress `test-coverage-analysis`, use the `coverage-*` Evals and a local trigger prompt containing “coverage analysis”; the target remains this physical Skill directory and no alias directory is created.
 

@@ -71,7 +71,7 @@ flowchart LR
 | AI Native quality | `rag-retrieval-testing` → `rag-quality-testing` → `llm-hallucination-testing` / `llm-consistency-testing`；`prompt-testing` 的 `prompt-regression` 模式用于版本对比 | RAG 与 LLM 的检索、grounding、声明证据和一致性分析 |
 | Agent quality and safety | `agent-loop-testing` → `agent-memory-testing` / `agent-permission-testing` → `agent-failure-recovery-testing` / `agent-long-running-testing` / `multi-agent-testing` / `ai-safety-testing` | Agent 状态、工具权限、恢复、协作、长运行和安全边界 |
 
-当前 Project 快照显示 v3-v4 Phase 3 的 17 个 Batch 1 卡片和 25 个 Batch 2 卡片均为 `Done`；仓库记录了 `Match → RED 契约 → 实现 → 质量门禁` 的交付物，但 `In Progress → Done` 的历史转移仍为 `UNASSESSED`。`prompt-regression-testing` 作为 `prompt-testing` 的增强模式交付，不创建别名目录。
+历史 Project 快照显示 v3-v4 Phase 3 的 17 个 Batch 1 卡片和 25 个 Batch 2 卡片均为 `Done`；仓库记录了 `Match → RED 契约 → 实现 → 质量门禁` 的交付物，但 `In Progress → Done` 的历史转移仍为 `UNASSESSED`。`prompt-regression-testing` 作为 `prompt-testing` 的增强模式交付，不创建别名目录。
 
 ## 使用边界
 
@@ -89,11 +89,6 @@ flowchart LR
 ## 导航
 
 - [全量索引](skills-index.md)
-- [中文演进路线图](../governance/QA_SKILLS_EVOLUTION_ROADMAP.md)
-- [English roadmap](../governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md)
-- [v1.1 需求质量 Phase 1](../governance/PHASE_1_REQUIREMENTS_QUALITY.md)
-- [v3-v4 Phase 3](../governance/PHASE_3_V3_V4.md)
-- [v1.0 源代码治理基线与逐项记录](../governance/SKILL_GOVERNANCE_V1.md)（静态证据，不代表运行质量）
-- [v1.4 Phase 0 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)（治理证据，不代表发布批准）
-- [v1.1–v1.4 Shift Left 里程碑](../governance/SHIFT_LEFT_MILESTONE.md)
+- [治理与发布标准](../governance/SKILL_GOVERNANCE_V1.md)（静态证据，不代表运行质量）
 - [候选 Skill 15 步模板](../governance/CANDIDATE_SKILL_15_STEP_TEMPLATE.md)
+- [治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)

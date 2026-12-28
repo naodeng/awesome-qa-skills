@@ -3,7 +3,7 @@ name: change-impact-analysis
 description: Use this skill when you need to analyze how a code, configuration, or requirement change affects quality scope; triggers include 变更影响分析 and change impact analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

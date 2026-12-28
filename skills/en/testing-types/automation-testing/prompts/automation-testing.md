@@ -53,10 +53,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. What to Automate First
+
 ### 3. What Not to Automate Yet
+
 ### 4. Recommended Approach
+
 ### 5. Execution Plan
+
 ### 6. Risks and Guardrails
 
 ## Quality Bar

@@ -2,6 +2,8 @@
 
 Use the `ai-assisted-testing` Skill to use AI to accelerate QA work without delegating evidence, approval, or risk ownership.
 
+[Decision and cost example](references/domain-decision-example.md)
+
 ## 1. Prepare the Minimum Context
 
 Provide what is available from this list:

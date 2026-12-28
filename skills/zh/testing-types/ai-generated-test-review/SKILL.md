@@ -3,7 +3,7 @@ name: ai-generated-test-review
 description: Use this skill when reviewing AI-generated unit, functional, API, or end-to-end tests for false confidence, weak assertions, missing risks, or unsafe test behavior; triggers include AI 生成测试评审, AI-generated test review, and functional test review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -35,6 +35,7 @@ metadata:
 2. 边界 mock 可替代已确认的外部依赖，但被测生产逻辑必须真实执行；mock 被测对象并断言它返回的预设值才缺乏保护。
 3. 快照需基于独立审核的业务结构、稳定字段且错误结果会产生差异；忽略所有业务字段的快照无保护。状态码足以完整表达所给契约时可为 STRONG；持久化义务存在则需追加业务后置条件。
 4. 每个分类给具体可逃逸缺陷或会被检出的变异，以及契约来源；证据不足保留置信度和缺口，中英文采用同一分类理由。
+
 ## 核心约束
 
 - 以可观察行为、失败信号和风险覆盖为准，不能只评价行覆盖率、测试名称或 mock 调用次数。

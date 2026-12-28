@@ -3,7 +3,7 @@ name: ui-test-testcafe
 description: Use this skill when you need to design TestCafe UI automation with fixtures, selectors, roles, browser matrix execution, and reports; triggers include TestCafe UI testing, UI automation testing, and ui-test-testcafe.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

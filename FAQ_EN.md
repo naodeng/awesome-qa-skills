@@ -6,7 +6,7 @@
 
 ### 1. What does this project contain?
 
-A bilingual QA Agent Skills library for AI coding agents. Each language has 169 Skills: 14 `testing-workflows` packages, 150 testing types, and 5 Skill Engineering packages, for 338 Skill directories total. Browse the [complete index](docs/catalog/skills-index_EN.md).
+This bilingual QA library covers testing workflows, specialist testing and Skill engineering for AI coding agents. See the [complete index](docs/catalog/skills-index_EN.md) for current counts and links to both languages.
 
 ### 2. Which AI tools are supported?
 
@@ -31,7 +31,7 @@ npx skills add naodeng/awesome-qa-skills --skill functional-testing
 npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing
 ```
 
-See the [installation guide](scripts/INSTALL_SKILLS_EN.md) for the CLI, macOS/Linux and Windows installers, shortcuts, and manual copy.
+Use `npx skills` and choose one command by language. See the [installation guide](scripts/INSTALL_SKILLS_EN.md) for batch installation, fallback scripts and manual copying.
 
 ### 6. How do I use an installed Skill?
 

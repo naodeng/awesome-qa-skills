@@ -39746,7 +39746,7 @@
         "inputs": "candidate_source Standard-version ChangeImpactAnalyzerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md and skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md sections 输入 / Input",
         "outputs": "candidate_source Standard-version ChangeImpactAnalyzerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md and skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md sections 输出 / Output",
         "decision_logic": "candidate_source Standard-version ChangeImpactAnalyzerPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md and skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source ChangeImpactAnalyzer baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:46 (Change Intelligence); target: skills/zh/testing-types/change-impact-analysis/SKILL.md and skills/en/testing-types/change-impact-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md and skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
+        "workflow_role": "candidate_source ChangeImpactAnalyzer baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md (Change Intelligence); target: skills/zh/testing-types/change-impact-analysis/SKILL.md and skills/en/testing-types/change-impact-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md and skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
       },
       "next_action": "Use the pinned baseline in Phase 1; retain business/runtime semantic equivalence as UNASSESSED and do not create or change a Skill from this row alone.",
       "target_evidence_paths": [
@@ -39767,8 +39767,8 @@
         "observed_contract": "The change surface includes panel/slot ownership, root-scoped main slots, MutationObserver lifecycle, custom active-state protocol, preserved iframe/API boundaries, and real-host validation.",
         "semantic_state": "UNASSESSED",
         "evidence_paths": [
-          "docs/governance/PHASE_1_MATCH_REVIEW.md",
-          "docs/governance/PHASE_1_MATCH_REVIEW_EN.md",
+          "docs/SKILL_MATCHING_GUIDE.md",
+          "docs/SKILL_MATCHING_GUIDE_EN.md",
           "skills/zh/testing-types/change-impact-analysis/evals/cases/phase-1-project-context.yaml",
           "skills/en/testing-types/change-impact-analysis/evals/cases/phase-1-project-context.yaml"
         ],
@@ -39797,7 +39797,7 @@
         "inputs": "candidate_source ChangeImpactAnalyzerPrompt.md and PRRiskAnalyzerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md, skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md, skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md, and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md sections 输入 / Input",
         "outputs": "candidate_source ChangeImpactAnalyzerPrompt.md and PRRiskAnalyzerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md, skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md, skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md, and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md sections 输出 / Output",
         "decision_logic": "candidate_source both Standard-version methods, focused scopes, and degradation rules; target: skills/zh/testing-types/change-impact-analysis/prompts/change-impact-analysis.md, skills/en/testing-types/change-impact-analysis/prompts/change-impact-analysis.md, skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md, and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md sections 执行规则 / Execution Rules and 最低覆盖清单 / Minimum Coverage Checklist",
-        "workflow_role": "candidate_source ChangeImpactAnalyzer and PRRiskAnalyzer baseline workflow roles; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:46-49; target: skills/zh/testing-types/change-impact-analysis/SKILL.md, skills/en/testing-types/change-impact-analysis/SKILL.md, skills/zh/testing-types/pr-test-impact-analysis/SKILL.md, and skills/en/testing-types/pr-test-impact-analysis/SKILL.md 如何使用 / How to Use sections and separate change-impact from PR test-impact roles"
+        "workflow_role": "candidate_source ChangeImpactAnalyzer and PRRiskAnalyzer baseline workflow roles; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/change-impact-analysis/SKILL.md, skills/en/testing-types/change-impact-analysis/SKILL.md, skills/zh/testing-types/pr-test-impact-analysis/SKILL.md, and skills/en/testing-types/pr-test-impact-analysis/SKILL.md 如何使用 / How to Use sections and separate change-impact from PR test-impact roles"
       },
       "next_action": "Use both pinned baselines in Phase 1; review the merge boundary against real PR/test assets before changing a Skill.",
       "target_evidence_paths": [
@@ -39823,7 +39823,7 @@
         "inputs": "candidate_source PRRiskAnalyzerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md sections 输入 / Input",
         "outputs": "candidate_source PRRiskAnalyzerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md sections 输出 / Output",
         "decision_logic": "candidate_source PRRiskAnalyzerPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source PRRiskAnalyzer baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:47; target: skills/zh/testing-types/pr-test-impact-analysis/SKILL.md and skills/en/testing-types/pr-test-impact-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
+        "workflow_role": "candidate_source PRRiskAnalyzer baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/pr-test-impact-analysis/SKILL.md and skills/en/testing-types/pr-test-impact-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md and skills/en/testing-types/pr-test-impact-analysis/prompts/pr-test-impact-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
       },
       "next_action": "Use the pinned PR baseline in Phase 1; compare against real repository and test-asset contracts before changing a Skill.",
       "target_evidence_paths": [
@@ -39845,7 +39845,7 @@
         "inputs": "candidate_source WorkloadModelDesignerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md and skills/en/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md sections 输入 / Input",
         "outputs": "candidate_source WorkloadModelDesignerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md and skills/en/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md sections 输出 / Output",
         "decision_logic": "candidate_source WorkloadModelDesignerPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md and skills/en/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source WorkloadModelDesigner baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:55; target: skills/zh/testing-types/performance-workload-modeling/SKILL.md and skills/en/testing-types/performance-workload-modeling/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md and skills/en/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
+        "workflow_role": "candidate_source WorkloadModelDesigner baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/performance-workload-modeling/SKILL.md and skills/en/testing-types/performance-workload-modeling/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md and skills/en/testing-types/performance-workload-modeling/prompts/performance-workload-modeling.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
       },
       "next_action": "Use the pinned workload baseline in Phase 1; validate workload assumptions against project evidence before changing a Skill.",
       "target_evidence_paths": [
@@ -39866,8 +39866,8 @@
         "observed_contract": "The workload surface requires separating transaction mix, arrival/concurrency behavior, preview pressure, queueing, and terminal-state behavior; the runner has one active run per project and two globally.",
         "semantic_state": "UNASSESSED",
         "evidence_paths": [
-          "docs/governance/PHASE_1_MATCH_REVIEW.md",
-          "docs/governance/PHASE_1_MATCH_REVIEW_EN.md",
+          "docs/SKILL_MATCHING_GUIDE.md",
+          "docs/SKILL_MATCHING_GUIDE_EN.md",
           "skills/zh/testing-types/performance-workload-modeling/evals/cases/phase-1-project-context.yaml",
           "skills/en/testing-types/performance-workload-modeling/evals/cases/phase-1-project-context.yaml"
         ],
@@ -39896,7 +39896,7 @@
         "inputs": "candidate_source CapacityPlanningAnalyzerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md and skills/en/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md sections 输入 / Input",
         "outputs": "candidate_source CapacityPlanningAnalyzerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md and skills/en/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md sections 输出 / Output",
         "decision_logic": "candidate_source CapacityPlanningAnalyzerPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md and skills/en/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source CapacityPlanningAnalyzer baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:59; target: skills/zh/testing-types/capacity-planning-analysis/SKILL.md and skills/en/testing-types/capacity-planning-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md and skills/en/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
+        "workflow_role": "candidate_source CapacityPlanningAnalyzer baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/capacity-planning-analysis/SKILL.md and skills/en/testing-types/capacity-planning-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md and skills/en/testing-types/capacity-planning-analysis/prompts/capacity-planning-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
       },
       "next_action": "Use the pinned capacity baseline in Phase 1; validate growth and resource evidence before changing a Skill.",
       "target_evidence_paths": [
@@ -39917,8 +39917,8 @@
         "observed_contract": "The capacity surface must connect concurrency, throughput, resource/preview limits, scaling or queue behavior, and SLO or degradation outcomes instead of inventing numeric headroom.",
         "semantic_state": "UNASSESSED",
         "evidence_paths": [
-          "docs/governance/PHASE_1_MATCH_REVIEW.md",
-          "docs/governance/PHASE_1_MATCH_REVIEW_EN.md",
+          "docs/SKILL_MATCHING_GUIDE.md",
+          "docs/SKILL_MATCHING_GUIDE_EN.md",
           "skills/zh/testing-types/capacity-planning-analysis/evals/cases/phase-1-project-context.yaml",
           "skills/en/testing-types/capacity-planning-analysis/evals/cases/phase-1-project-context.yaml"
         ],
@@ -39947,7 +39947,7 @@
         "inputs": "candidate_source RegressionScopeAnalyzerPrompt.md and RegressionTestSelectorPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/regression-scope-analysis/prompts/regression-scope-analysis.md, skills/en/testing-types/regression-scope-analysis/prompts/regression-scope-analysis.md, skills/zh/testing-types/regression-test-selection/prompts/regression-test-selection.md, and skills/en/testing-types/regression-test-selection/prompts/regression-test-selection.md sections 输入 / Input",
         "outputs": "candidate_source RegressionScopeAnalyzerPrompt.md and RegressionTestSelectorPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/regression-scope-analysis/prompts/regression-scope-analysis.md, skills/en/testing-types/regression-scope-analysis/prompts/regression-scope-analysis.md, skills/zh/testing-types/regression-test-selection/prompts/regression-test-selection.md, and skills/en/testing-types/regression-test-selection/prompts/regression-test-selection.md sections 输出 / Output",
         "decision_logic": "candidate_source both regression methods, focused scopes, and degradation rules; target: skills/zh/testing-types/regression-scope-analysis/prompts/regression-scope-analysis.md, skills/en/testing-types/regression-scope-analysis/prompts/regression-scope-analysis.md, skills/zh/testing-types/regression-test-selection/prompts/regression-test-selection.md, and skills/en/testing-types/regression-test-selection/prompts/regression-test-selection.md sections 执行规则 / Execution Rules and 最低覆盖清单 / Minimum Coverage Checklist",
-        "workflow_role": "candidate_source RegressionScopeAnalyzer and RegressionTestSelector baseline workflow roles; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:48-49; target: skills/zh/testing-types/regression-scope-analysis/SKILL.md, skills/en/testing-types/regression-scope-analysis/SKILL.md, skills/zh/testing-types/regression-test-selection/SKILL.md, and skills/en/testing-types/regression-test-selection/SKILL.md 如何使用 / How to Use sections, defining regression scope before selecting an execution set"
+        "workflow_role": "candidate_source RegressionScopeAnalyzer and RegressionTestSelector baseline workflow roles; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/regression-scope-analysis/SKILL.md, skills/en/testing-types/regression-scope-analysis/SKILL.md, skills/zh/testing-types/regression-test-selection/SKILL.md, and skills/en/testing-types/regression-test-selection/SKILL.md 如何使用 / How to Use sections, defining regression scope before selecting an execution set"
       },
       "next_action": "Use both pinned regression baselines in Phase 1; verify the scope/selection split against real test assets before changing a Skill.",
       "target_evidence_paths": [
@@ -39973,7 +39973,7 @@
         "inputs": "candidate_source AIGeneratedTestReviewPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/ai-generated-test-review/prompts/review-test.md and skills/en/testing-types/ai-generated-test-review/prompts/review-test.md section 输入 / Input",
         "outputs": "candidate_source AIGeneratedTestReviewPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/ai-generated-test-review/prompts/review-test.md and skills/en/testing-types/ai-generated-test-review/prompts/review-test.md sections 输出 / Output and per-test verdict",
         "decision_logic": "candidate_source AIGeneratedTestReviewPrompt.md sections 审核方法 / Review Rules, 专项聚焦, and degradation rules; target: skills/zh/testing-types/ai-generated-test-review/prompts/review-test.md and skills/en/testing-types/ai-generated-test-review/prompts/review-test.md 审查规则 / Review Rules and 质量要求 / Quality Bar",
-        "workflow_role": "candidate_source AIGeneratedTestReview baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:64-70; target: skills/zh/testing-types/ai-generated-test-review/SKILL.md and skills/en/testing-types/ai-generated-test-review/SKILL.md 如何使用 / How to Use sections and generated-test review workflow"
+        "workflow_role": "candidate_source AIGeneratedTestReview baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/ai-generated-test-review/SKILL.md and skills/en/testing-types/ai-generated-test-review/SKILL.md 如何使用 / How to Use sections and generated-test review workflow"
       },
       "next_action": "Use the pinned review baseline in Phase 1; validate supplied requirements and technical evidence before changing a Skill.",
       "target_evidence_paths": [
@@ -39995,7 +39995,7 @@
         "inputs": "candidate_source LogAnalyzerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/log-analysis/prompts/log-analysis.md and skills/en/testing-types/log-analysis/prompts/log-analysis.md sections 输入 / Input",
         "outputs": "candidate_source LogAnalyzerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/log-analysis/prompts/log-analysis.md and skills/en/testing-types/log-analysis/prompts/log-analysis.md sections 输出 / Output",
         "decision_logic": "candidate_source LogAnalyzerPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/log-analysis/prompts/log-analysis.md and skills/en/testing-types/log-analysis/prompts/log-analysis.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source LogAnalyzer baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:54; target: skills/zh/testing-types/log-analysis/SKILL.md and skills/en/testing-types/log-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/log-analysis/prompts/log-analysis.md and skills/en/testing-types/log-analysis/prompts/log-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
+        "workflow_role": "candidate_source LogAnalyzer baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/log-analysis/SKILL.md and skills/en/testing-types/log-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/log-analysis/prompts/log-analysis.md and skills/en/testing-types/log-analysis/prompts/log-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
       },
       "next_action": "Use the pinned log baseline in Phase 1; validate real events and correlated evidence before changing a Skill.",
       "target_evidence_paths": [
@@ -40017,7 +40017,7 @@
         "inputs": "candidate_source RootCauseAnalyzerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/root-cause-analysis/prompts/root-cause-analysis.md and skills/en/testing-types/root-cause-analysis/prompts/root-cause-analysis.md sections 输入 / Input",
         "outputs": "candidate_source RootCauseAnalyzerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/root-cause-analysis/prompts/root-cause-analysis.md and skills/en/testing-types/root-cause-analysis/prompts/root-cause-analysis.md sections 输出 / Output",
         "decision_logic": "candidate_source RootCauseAnalyzerPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/root-cause-analysis/prompts/root-cause-analysis.md and skills/en/testing-types/root-cause-analysis/prompts/root-cause-analysis.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source RootCauseAnalyzer baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:53; target: skills/zh/testing-types/root-cause-analysis/SKILL.md and skills/en/testing-types/root-cause-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/root-cause-analysis/prompts/root-cause-analysis.md and skills/en/testing-types/root-cause-analysis/prompts/root-cause-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
+        "workflow_role": "candidate_source RootCauseAnalyzer baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/root-cause-analysis/SKILL.md and skills/en/testing-types/root-cause-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/root-cause-analysis/prompts/root-cause-analysis.md and skills/en/testing-types/root-cause-analysis/prompts/root-cause-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
       },
       "next_action": "Use the pinned root-cause baseline in Phase 1; validate hypotheses with project evidence before changing a Skill.",
       "target_evidence_paths": [
@@ -40039,7 +40039,7 @@
         "inputs": "candidate_source QualityRiskAnalyzerPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md and skills/en/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md sections 输入 / Input",
         "outputs": "candidate_source QualityRiskAnalyzerPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md and skills/en/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md sections 输出 / Output",
         "decision_logic": "candidate_source QualityRiskAnalyzerPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md and skills/en/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source QualityRiskAnalyzer baseline workflow role; docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:44; target: skills/zh/testing-types/quality-risk-analysis/SKILL.md and skills/en/testing-types/quality-risk-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md and skills/en/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
+        "workflow_role": "candidate_source QualityRiskAnalyzer baseline workflow role; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md; target: skills/zh/testing-types/quality-risk-analysis/SKILL.md and skills/en/testing-types/quality-risk-analysis/SKILL.md 如何使用 / How to Use sections, plus skills/zh/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md and skills/en/testing-types/quality-risk-analysis/prompts/quality-risk-analysis.md 阻塞条件与剩余风险 / Blockers and Residual Risk"
       },
       "next_action": "Use the pinned risk baseline in Phase 1; validate risk evidence and mitigation options against the project context.",
       "target_evidence_paths": [
@@ -40060,8 +40060,8 @@
         "observed_contract": "The risk surface requires failure modes, likelihood and impact, detectability, exposure windows, existing controls, rollback or containment, and residual risk across UI lifecycle and run-capacity behavior.",
         "semantic_state": "UNASSESSED",
         "evidence_paths": [
-          "docs/governance/PHASE_1_MATCH_REVIEW.md",
-          "docs/governance/PHASE_1_MATCH_REVIEW_EN.md",
+          "docs/SKILL_MATCHING_GUIDE.md",
+          "docs/SKILL_MATCHING_GUIDE_EN.md",
           "skills/zh/testing-types/quality-risk-analysis/evals/cases/phase-1-project-context.yaml",
           "skills/en/testing-types/quality-risk-analysis/evals/cases/phase-1-project-context.yaml"
         ],
@@ -40090,7 +40090,7 @@
         "inputs": "candidate_source TestDataGeneratorPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/test-data-generation/prompts/test-data-generation.md and skills/en/testing-types/test-data-generation/prompts/test-data-generation.md sections 输入 / Input",
         "outputs": "candidate_source TestDataGeneratorPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/test-data-generation/prompts/test-data-generation.md and skills/en/testing-types/test-data-generation/prompts/test-data-generation.md sections 输出 / Output",
         "decision_logic": "candidate_source TestDataGeneratorPrompt.md sections 分析方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/test-data-generation/prompts/test-data-generation.md and skills/en/testing-types/test-data-generation/prompts/test-data-generation.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source test-data-generation baseline workflow role; target: docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:50 and skills/zh/testing-types/test-data-generation/SKILL.md and skills/en/testing-types/test-data-generation/SKILL.md 如何使用 / How to Use sections"
+        "workflow_role": "candidate_source test-data-generation baseline workflow role; target: https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md and skills/zh/testing-types/test-data-generation/SKILL.md and skills/en/testing-types/test-data-generation/SKILL.md 如何使用 / How to Use sections"
       },
       "next_action": "Use the pinned data-generation baseline in Phase 1; validate privacy, constraints, and traceability against project material.",
       "target_evidence_paths": [
@@ -40112,7 +40112,7 @@
         "inputs": "candidate_source LLMOutputQualityEvaluatorPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/llm-testing/prompts/llm-testing.md and skills/en/testing-types/llm-testing/prompts/llm-testing.md sections 输入 / Input",
         "outputs": "candidate_source LLMOutputQualityEvaluatorPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/llm-testing/prompts/llm-testing.md and skills/en/testing-types/llm-testing/prompts/llm-testing.md sections 输出 / Output",
         "decision_logic": "candidate_source LLMOutputQualityEvaluatorPrompt.md sections 分析与设计方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/llm-testing/prompts/llm-testing.md and skills/en/testing-types/llm-testing/prompts/llm-testing.md sections 执行规则, 最低覆盖清单, Quality Bar",
-        "workflow_role": "candidate_source LLMOutputQualityEvaluator baseline workflow role; target: docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:65-66 and skills/zh/testing-types/llm-testing/SKILL.md and skills/en/testing-types/llm-testing/SKILL.md 如何使用 / How to Use sections"
+        "workflow_role": "candidate_source LLMOutputQualityEvaluator baseline workflow role; target: https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md and skills/zh/testing-types/llm-testing/SKILL.md and skills/en/testing-types/llm-testing/SKILL.md 如何使用 / How to Use sections"
       },
       "next_action": "Use the pinned LLM quality baseline in Phase 1; separate designed criteria from executed evaluation results.",
       "target_evidence_paths": [
@@ -40134,7 +40134,7 @@
         "inputs": "candidate_source AIEvaluationDesignerPrompt.md and LLMOutputQualityEvaluatorPrompt.md sections 必要输入 / Required Inputs; target: skills/zh/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md and skills/en/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md sections 输入 / Input",
         "outputs": "candidate_source AIEvaluationDesignerPrompt.md and LLMOutputQualityEvaluatorPrompt.md sections 执行指令 / Execution Instructions; target: skills/zh/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md and skills/en/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md sections 输出 / Output",
         "decision_logic": "candidate_source AIEvaluationDesignerPrompt.md and LLMOutputQualityEvaluatorPrompt.md sections 分析与设计方法, 专项聚焦, 使用约束与降级规则; target: skills/zh/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md and skills/en/testing-types/llm-evaluation-design/prompts/llm-evaluation-design.md sections 执行规则, 最低覆盖清单, Quality Bar; metrics and reproducibility",
-        "workflow_role": "candidate_source AIEvaluationDesigner and LLMOutputQualityEvaluator baseline workflow roles; target: docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md:66 and skills/zh/testing-types/llm-evaluation-design/SKILL.md and skills/en/testing-types/llm-evaluation-design/SKILL.md 如何使用 / How to Use sections"
+        "workflow_role": "candidate_source AIEvaluationDesigner and LLMOutputQualityEvaluator baseline workflow roles; target: https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md and skills/zh/testing-types/llm-evaluation-design/SKILL.md and skills/en/testing-types/llm-evaluation-design/SKILL.md 如何使用 / How to Use sections"
       },
       "next_action": "Use the pinned evaluation baselines in Phase 1; validate datasets, thresholds, and review policy before changing a Skill.",
       "target_evidence_paths": [
@@ -40167,7 +40167,7 @@
         "skills/zh/testing-types/requirement-quality-review/prompts/requirement-quality-review.md",
         "skills/en/testing-types/requirement-quality-review/prompts/requirement-quality-review.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
     },
     {
       "slug": "requirement-ambiguity-analysis",
@@ -40191,7 +40191,7 @@
         "skills/zh/testing-types/requirement-ambiguity-analysis/prompts/requirement-ambiguity-analysis.md",
         "skills/en/testing-types/requirement-ambiguity-analysis/prompts/requirement-ambiguity-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
     },
     {
       "slug": "requirement-consistency-analysis",
@@ -40215,7 +40215,7 @@
         "skills/zh/testing-types/requirement-consistency-analysis/prompts/requirement-consistency-analysis.md",
         "skills/en/testing-types/requirement-consistency-analysis/prompts/requirement-consistency-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
     },
     {
       "slug": "requirement-conflict-detection",
@@ -40239,7 +40239,7 @@
         "skills/zh/testing-types/requirement-conflict-detection/prompts/requirement-conflict-detection.md",
         "skills/en/testing-types/requirement-conflict-detection/prompts/requirement-conflict-detection.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_1_REQUIREMENTS_QUALITY.md; local bilingual package review"
     },
     {
       "slug": "requirement-traceability-analysis",
@@ -40263,7 +40263,7 @@
         "skills/zh/testing-types/requirement-traceability-analysis/prompts/requirement-traceability-analysis.md",
         "skills/en/testing-types/requirement-traceability-analysis/prompts/requirement-traceability-analysis.md"
       ],
-      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c requirement-traceability baseline; docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; local bilingual package review"
+      "candidate_source": "awesome-qa-prompt@554178fe9b93d851ec01388597ceb7996d22bd1c requirement-traceability baseline; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-requirements-quality-skills-design.md; local bilingual package review"
     },
     {
       "slug": "business-rule-extraction",
@@ -40287,7 +40287,7 @@
         "skills/zh/testing-types/business-rule-extraction/prompts/business-rule-extraction.md",
         "skills/en/testing-types/business-rule-extraction/prompts/business-rule-extraction.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-next-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-next-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "technical-design-quality-review",
@@ -40311,7 +40311,7 @@
         "skills/zh/testing-types/technical-design-quality-review/prompts/technical-design-quality-review.md",
         "skills/en/testing-types/technical-design-quality-review/prompts/technical-design-quality-review.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-next-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-next-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "api-design-quality-review",
@@ -40335,7 +40335,7 @@
         "skills/zh/testing-types/api-design-quality-review/prompts/api-design-quality-review.md",
         "skills/en/testing-types/api-design-quality-review/prompts/api-design-quality-review.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-next-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-next-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "database-design-quality-review",
@@ -40359,7 +40359,7 @@
         "skills/zh/testing-types/database-design-quality-review/prompts/database-design-quality-review.md",
         "skills/en/testing-types/database-design-quality-review/prompts/database-design-quality-review.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "observability-design-review",
@@ -40383,7 +40383,7 @@
         "skills/zh/testing-types/observability-design-review/prompts/observability-design-review.md",
         "skills/en/testing-types/observability-design-review/prompts/observability-design-review.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "error-handling-design-review",
@@ -40407,7 +40407,7 @@
         "skills/zh/testing-types/error-handling-design-review/prompts/error-handling-design-review.md",
         "skills/en/testing-types/error-handling-design-review/prompts/error-handling-design-review.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "test-scope-analysis",
@@ -40431,7 +40431,7 @@
         "skills/zh/testing-types/test-scope-analysis/prompts/test-scope-analysis.md",
         "skills/en/testing-types/test-scope-analysis/prompts/test-scope-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "business-rule-consistency-review",
@@ -40453,7 +40453,7 @@
         "skills/zh/testing-types/requirement-consistency-analysis/prompts/requirement-consistency-analysis.md",
         "skills/en/testing-types/requirement-consistency-analysis/prompts/requirement-consistency-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "architecture-testability-review",
@@ -40475,7 +40475,7 @@
         "skills/zh/testing-types/testability-analysis/prompts/testability-analysis.md",
         "skills/en/testing-types/testability-analysis/prompts/testability-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "test-coverage-analysis",
@@ -40497,7 +40497,7 @@
         "skills/zh/testing-types/requirement-traceability-analysis/prompts/requirement-traceability-analysis.md",
         "skills/en/testing-types/requirement-traceability-analysis/prompts/requirement-traceability-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-following-five-quality-skills-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-ten-quality-skills.md; local bilingual package review"
     },
     {
       "slug": "test-gap-analysis",
@@ -40521,7 +40521,7 @@
         "skills/zh/testing-types/test-gap-analysis/prompts/test-gap-analysis.md",
         "skills/en/testing-types/test-gap-analysis/prompts/test-gap-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
     },
     {
       "slug": "risk-based-testing",
@@ -40545,7 +40545,7 @@
         "skills/zh/testing-types/risk-based-testing/prompts/risk-based-testing.md",
         "skills/en/testing-types/risk-based-testing/prompts/risk-based-testing.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
     },
     {
       "slug": "edge-case-discovery",
@@ -40569,7 +40569,7 @@
         "skills/zh/testing-types/edge-case-discovery/prompts/edge-case-discovery.md",
         "skills/en/testing-types/edge-case-discovery/prompts/edge-case-discovery.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
     },
     {
       "slug": "negative-scenario-discovery",
@@ -40593,7 +40593,7 @@
         "skills/zh/testing-types/negative-scenario-discovery/prompts/negative-scenario-discovery.md",
         "skills/en/testing-types/negative-scenario-discovery/prompts/negative-scenario-discovery.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
     },
     {
       "slug": "test-data-requirement-analysis",
@@ -40617,7 +40617,7 @@
         "skills/zh/testing-types/test-data-requirement-analysis/prompts/test-data-requirement-analysis.md",
         "skills/en/testing-types/test-data-requirement-analysis/prompts/test-data-requirement-analysis.md"
       ],
-      "candidate_source": "docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
+      "candidate_source": "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-14-v1-1-test-design-discovery-five-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-14-v1-1-test-design-discovery-five.md; local bilingual package review"
     },
     {
       "slug": "decision-table-testing",
@@ -40641,7 +40641,7 @@
         "skills/zh/testing-types/decision-table-testing/prompts/decision-table-testing.md",
         "skills/en/testing-types/decision-table-testing/prompts/decision-table-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40684,7 +40684,7 @@
         "skills/zh/testing-types/state-transition-testing/prompts/state-transition-testing.md",
         "skills/en/testing-types/state-transition-testing/prompts/state-transition-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40727,7 +40727,7 @@
         "skills/zh/testing-types/boundary-value-testing/prompts/boundary-value-testing.md",
         "skills/en/testing-types/boundary-value-testing/prompts/boundary-value-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40770,7 +40770,7 @@
         "skills/zh/testing-types/equivalence-partitioning/prompts/equivalence-partitioning.md",
         "skills/en/testing-types/equivalence-partitioning/prompts/equivalence-partitioning.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40813,7 +40813,7 @@
         "skills/zh/testing-types/pairwise-testing/prompts/pairwise-testing.md",
         "skills/en/testing-types/pairwise-testing/prompts/pairwise-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40856,7 +40856,7 @@
         "skills/zh/testing-types/combinatorial-testing/prompts/combinatorial-testing.md",
         "skills/en/testing-types/combinatorial-testing/prompts/combinatorial-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40899,7 +40899,7 @@
         "skills/zh/testing-types/model-based-testing/prompts/model-based-testing.md",
         "skills/en/testing-types/model-based-testing/prompts/model-based-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40942,7 +40942,7 @@
         "skills/zh/testing-types/property-based-testing/prompts/property-based-testing.md",
         "skills/en/testing-types/property-based-testing/prompts/property-based-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -40985,7 +40985,7 @@
         "skills/zh/testing-types/metamorphic-testing/prompts/metamorphic-testing.md",
         "skills/en/testing-types/metamorphic-testing/prompts/metamorphic-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41028,7 +41028,7 @@
         "skills/zh/testing-types/api-schema-validation/prompts/api-schema-validation.md",
         "skills/en/testing-types/api-schema-validation/prompts/api-schema-validation.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41071,7 +41071,7 @@
         "skills/zh/testing-types/api-negative-testing/prompts/api-negative-testing.md",
         "skills/en/testing-types/api-negative-testing/prompts/api-negative-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41114,7 +41114,7 @@
         "skills/zh/testing-types/api-idempotency-testing/prompts/api-idempotency-testing.md",
         "skills/en/testing-types/api-idempotency-testing/prompts/api-idempotency-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41157,7 +41157,7 @@
         "skills/zh/testing-types/api-pagination-testing/prompts/api-pagination-testing.md",
         "skills/en/testing-types/api-pagination-testing/prompts/api-pagination-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41200,7 +41200,7 @@
         "skills/zh/testing-types/api-rate-limit-testing/prompts/api-rate-limit-testing.md",
         "skills/en/testing-types/api-rate-limit-testing/prompts/api-rate-limit-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41243,7 +41243,7 @@
         "skills/zh/testing-types/api-version-compatibility-testing/prompts/api-version-compatibility-testing.md",
         "skills/en/testing-types/api-version-compatibility-testing/prompts/api-version-compatibility-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41286,7 +41286,7 @@
         "skills/zh/testing-types/api-error-contract-testing/prompts/api-error-contract-testing.md",
         "skills/en/testing-types/api-error-contract-testing/prompts/api-error-contract-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41329,7 +41329,7 @@
         "skills/zh/testing-types/ui-test-strategy/prompts/ui-test-strategy.md",
         "skills/en/testing-types/ui-test-strategy/prompts/ui-test-strategy.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41374,7 +41374,7 @@
         "skills/zh/testing-types/ui-test-selector-review/prompts/ui-test-selector-review.md",
         "skills/en/testing-types/ui-test-selector-review/prompts/ui-test-selector-review.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41417,7 +41417,7 @@
         "skills/zh/testing-types/ui-test-wait-strategy-review/prompts/ui-test-wait-strategy-review.md",
         "skills/en/testing-types/ui-test-wait-strategy-review/prompts/ui-test-wait-strategy-review.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41460,7 +41460,7 @@
         "skills/zh/testing-types/visual-regression-testing/prompts/visual-regression-testing.md",
         "skills/en/testing-types/visual-regression-testing/prompts/visual-regression-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41503,7 +41503,7 @@
         "skills/zh/testing-types/cross-browser-testing/prompts/cross-browser-testing.md",
         "skills/en/testing-types/cross-browser-testing/prompts/cross-browser-testing.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41546,7 +41546,7 @@
         "skills/zh/testing-types/test-code-review/prompts/test-code-review.md",
         "skills/en/testing-types/test-code-review/prompts/test-code-review.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41590,7 +41590,7 @@
         "skills/zh/testing-types/mutation-testing-analysis/prompts/mutation-testing-analysis.md",
         "skills/en/testing-types/mutation-testing-analysis/prompts/mutation-testing-analysis.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41633,7 +41633,7 @@
         "skills/zh/testing-types/mock-quality-review/prompts/mock-quality-review.md",
         "skills/en/testing-types/mock-quality-review/prompts/mock-quality-review.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41676,7 +41676,7 @@
         "skills/zh/testing-types/test-suite-health-analysis/prompts/test-suite-health-analysis.md",
         "skills/en/testing-types/test-suite-health-analysis/prompts/test-suite-health-analysis.md"
       ],
-      "candidate_source": "Project #4 v2 P1 candidate card; docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
+      "candidate_source": "Project #4 v2 P1 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v2-test-engineering-two-batch-design.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41720,7 +41720,7 @@
         "skills/zh/testing-types/reliability-testing/prompts/reliability-testing.md",
         "skills/en/testing-types/reliability-testing/prompts/reliability-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41765,7 +41765,7 @@
         "skills/zh/testing-types/resilience-testing/prompts/resilience-testing.md",
         "skills/en/testing-types/resilience-testing/prompts/resilience-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41810,7 +41810,7 @@
         "skills/zh/testing-types/chaos-testing/prompts/chaos-testing.md",
         "skills/en/testing-types/chaos-testing/prompts/chaos-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41853,7 +41853,7 @@
         "skills/zh/testing-types/failover-testing/prompts/failover-testing.md",
         "skills/en/testing-types/failover-testing/prompts/failover-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41898,7 +41898,7 @@
         "skills/zh/testing-types/recovery-testing/prompts/recovery-testing.md",
         "skills/en/testing-types/recovery-testing/prompts/recovery-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41941,7 +41941,7 @@
         "skills/zh/testing-types/retry-testing/prompts/retry-testing.md",
         "skills/en/testing-types/retry-testing/prompts/retry-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -41986,7 +41986,7 @@
         "skills/zh/testing-types/timeout-testing/prompts/timeout-testing.md",
         "skills/en/testing-types/timeout-testing/prompts/timeout-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42031,7 +42031,7 @@
         "skills/zh/testing-types/circuit-breaker-testing/prompts/circuit-breaker-testing.md",
         "skills/en/testing-types/circuit-breaker-testing/prompts/circuit-breaker-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42076,7 +42076,7 @@
         "skills/zh/testing-types/dependency-failure-testing/prompts/dependency-failure-testing.md",
         "skills/en/testing-types/dependency-failure-testing/prompts/dependency-failure-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42121,7 +42121,7 @@
         "skills/zh/testing-types/disaster-recovery-testing/prompts/disaster-recovery-testing.md",
         "skills/en/testing-types/disaster-recovery-testing/prompts/disaster-recovery-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42166,7 +42166,7 @@
         "skills/zh/testing-types/authentication-testing/prompts/authentication-testing.md",
         "skills/en/testing-types/authentication-testing/prompts/authentication-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42211,7 +42211,7 @@
         "skills/zh/testing-types/authorization-testing/prompts/authorization-testing.md",
         "skills/en/testing-types/authorization-testing/prompts/authorization-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42256,7 +42256,7 @@
         "skills/zh/testing-types/session-security-testing/prompts/session-security-testing.md",
         "skills/en/testing-types/session-security-testing/prompts/session-security-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42299,7 +42299,7 @@
         "skills/zh/testing-types/api-security-testing/prompts/api-security-testing.md",
         "skills/en/testing-types/api-security-testing/prompts/api-security-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42344,7 +42344,7 @@
         "skills/zh/testing-types/security-requirement-review/prompts/security-requirement-review.md",
         "skills/en/testing-types/security-requirement-review/prompts/security-requirement-review.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42389,7 +42389,7 @@
         "skills/zh/testing-types/threat-modeling/prompts/threat-modeling.md",
         "skills/en/testing-types/threat-modeling/prompts/threat-modeling.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42434,7 +42434,7 @@
         "skills/zh/testing-types/secrets-exposure-review/prompts/secrets-exposure-review.md",
         "skills/en/testing-types/secrets-exposure-review/prompts/secrets-exposure-review.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42479,7 +42479,7 @@
         "skills/zh/testing-types/quality-gate-design/prompts/quality-gate-design.md",
         "skills/en/testing-types/quality-gate-design/prompts/quality-gate-design.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42524,7 +42524,7 @@
         "skills/zh/testing-types/quality-metrics-design/prompts/quality-metrics-design.md",
         "skills/en/testing-types/quality-metrics-design/prompts/quality-metrics-design.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42569,7 +42569,7 @@
         "skills/zh/testing-types/quality-dashboard-design/prompts/quality-dashboard-design.md",
         "skills/en/testing-types/quality-dashboard-design/prompts/quality-dashboard-design.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42614,7 +42614,7 @@
         "skills/zh/testing-types/quality-debt-analysis/prompts/quality-debt-analysis.md",
         "skills/en/testing-types/quality-debt-analysis/prompts/quality-debt-analysis.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42659,7 +42659,7 @@
         "skills/zh/testing-types/quality-maturity-assessment/prompts/quality-maturity-assessment.md",
         "skills/en/testing-types/quality-maturity-assessment/prompts/quality-maturity-assessment.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42704,7 +42704,7 @@
         "skills/zh/testing-types/test-effectiveness-analysis/prompts/test-effectiveness-analysis.md",
         "skills/en/testing-types/test-effectiveness-analysis/prompts/test-effectiveness-analysis.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42749,7 +42749,7 @@
         "skills/zh/testing-types/automation-roi-analysis/prompts/automation-roi-analysis.md",
         "skills/en/testing-types/automation-roi-analysis/prompts/automation-roi-analysis.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42794,7 +42794,7 @@
         "skills/zh/testing-types/testing-bottleneck-analysis/prompts/testing-bottleneck-analysis.md",
         "skills/en/testing-types/testing-bottleneck-analysis/prompts/testing-bottleneck-analysis.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42839,7 +42839,7 @@
         "skills/zh/testing-types/regression-optimization/prompts/regression-optimization.md",
         "skills/en/testing-types/regression-optimization/prompts/regression-optimization.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42884,7 +42884,7 @@
         "skills/zh/testing-types/ci-test-optimization/prompts/ci-test-optimization.md",
         "skills/en/testing-types/ci-test-optimization/prompts/ci-test-optimization.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42929,7 +42929,7 @@
         "skills/zh/testing-types/test-runtime-optimization/prompts/test-runtime-optimization.md",
         "skills/en/testing-types/test-runtime-optimization/prompts/test-runtime-optimization.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -42974,7 +42974,7 @@
         "skills/zh/testing-types/test-maintenance-cost-analysis/prompts/test-maintenance-cost-analysis.md",
         "skills/en/testing-types/test-maintenance-cost-analysis/prompts/test-maintenance-cost-analysis.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43019,7 +43019,7 @@
         "skills/zh/testing-types/quality-productivity-metrics/prompts/quality-productivity-metrics.md",
         "skills/en/testing-types/quality-productivity-metrics/prompts/quality-productivity-metrics.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43064,7 +43064,7 @@
         "skills/zh/testing-types/rag-quality-testing/prompts/rag-quality-testing.md",
         "skills/en/testing-types/rag-quality-testing/prompts/rag-quality-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43109,7 +43109,7 @@
         "skills/zh/testing-types/rag-retrieval-testing/prompts/rag-retrieval-testing.md",
         "skills/en/testing-types/rag-retrieval-testing/prompts/rag-retrieval-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43154,7 +43154,7 @@
         "skills/zh/testing-types/agent-loop-testing/prompts/agent-loop-testing.md",
         "skills/en/testing-types/agent-loop-testing/prompts/agent-loop-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43199,7 +43199,7 @@
         "skills/zh/testing-types/agent-memory-testing/prompts/agent-memory-testing.md",
         "skills/en/testing-types/agent-memory-testing/prompts/agent-memory-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43242,7 +43242,7 @@
         "skills/zh/testing-types/agent-permission-testing/prompts/agent-permission-testing.md",
         "skills/en/testing-types/agent-permission-testing/prompts/agent-permission-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43287,7 +43287,7 @@
         "skills/zh/testing-types/agent-failure-recovery-testing/prompts/agent-failure-recovery-testing.md",
         "skills/en/testing-types/agent-failure-recovery-testing/prompts/agent-failure-recovery-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43332,7 +43332,7 @@
         "skills/zh/testing-types/agent-long-running-testing/prompts/agent-long-running-testing.md",
         "skills/en/testing-types/agent-long-running-testing/prompts/agent-long-running-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43377,7 +43377,7 @@
         "skills/zh/testing-types/multi-agent-testing/prompts/multi-agent-testing.md",
         "skills/en/testing-types/multi-agent-testing/prompts/multi-agent-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43422,7 +43422,7 @@
         "skills/zh/testing-types/llm-hallucination-testing/prompts/llm-hallucination-testing.md",
         "skills/en/testing-types/llm-hallucination-testing/prompts/llm-hallucination-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43467,7 +43467,7 @@
         "skills/zh/testing-types/llm-consistency-testing/prompts/llm-consistency-testing.md",
         "skills/en/testing-types/llm-consistency-testing/prompts/llm-consistency-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43512,7 +43512,7 @@
         "skills/zh/testing-types/ai-safety-testing/prompts/ai-safety-testing.md",
         "skills/en/testing-types/ai-safety-testing/prompts/ai-safety-testing.md"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "NEW",
         "existing_targets": [
@@ -43561,7 +43561,7 @@
         "skills/zh/testing-types/prompt-testing/evals/cases/prompt-regression-basic-success.yaml",
         "skills/en/testing-types/prompt-testing/evals/cases/prompt-regression-basic-success.yaml"
       ],
-      "candidate_source": "Project #4 v3-v4 P2 candidate card; docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
+      "candidate_source": "Project #4 v3-v4 P2 candidate card; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/specs/2026-09-15-v3-v4-two-batch-design.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers/plans/2026-09-15-v3-v4-two-batch-skills.md; https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_3_V3_V4.md; local bilingual package review",
       "capability_match": {
         "decision": "ENHANCE",
         "existing_targets": [
@@ -43608,7 +43608,7 @@
         "skills/en/testing-types/ai-agent-testing/evals/eval.yaml",
         "skills/en/testing-types/ai-agent-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6Sd_E (v4.1｜Existing Enhance Review｜ai-agent-testing); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6Sd_E (v4.1｜Existing Enhance Review｜ai-agent-testing); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43642,7 +43642,7 @@
         "skills/en/testing-types/agent-tool-testing/evals/eval.yaml",
         "skills/en/testing-types/agent-tool-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeBc (v4.1｜Existing Enhance Review｜agent-tool-testing); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeBc (v4.1｜Existing Enhance Review｜agent-tool-testing); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43676,7 +43676,7 @@
         "skills/en/testing-types/ai-assisted-testing/evals/eval.yaml",
         "skills/en/testing-types/ai-assisted-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeDE (v4.1｜Existing Enhance Review｜ai-assisted-testing); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeDE (v4.1｜Existing Enhance Review｜ai-assisted-testing); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43710,7 +43710,7 @@
         "skills/en/testing-types/ai-feature-testing/evals/eval.yaml",
         "skills/en/testing-types/ai-feature-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeEo (v4.1｜Existing Enhance Review｜ai-feature-testing); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeEo (v4.1｜Existing Enhance Review｜ai-feature-testing); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43744,7 +43744,7 @@
         "skills/en/testing-types/ai-generated-test-review/evals/eval.yaml",
         "skills/en/testing-types/ai-generated-test-review/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeF8 (v4.1｜Existing Enhance Review｜ai-generated-test-review); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeF8 (v4.1｜Existing Enhance Review｜ai-generated-test-review); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43778,7 +43778,7 @@
         "skills/en/testing-types/llm-testing/evals/eval.yaml",
         "skills/en/testing-types/llm-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeHo (v4.1｜Existing Enhance Review｜llm-testing); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeHo (v4.1｜Existing Enhance Review｜llm-testing); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43812,7 +43812,7 @@
         "skills/en/testing-types/llm-evaluation-design/evals/eval.yaml",
         "skills/en/testing-types/llm-evaluation-design/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeJc (v4.1｜Existing Enhance Review｜llm-evaluation-design); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeJc (v4.1｜Existing Enhance Review｜llm-evaluation-design); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43846,7 +43846,7 @@
         "skills/en/testing-types/prompt-testing/evals/eval.yaml",
         "skills/en/testing-types/prompt-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeK0 (v4.1｜Existing Enhance Review｜prompt-testing); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeK0 (v4.1｜Existing Enhance Review｜prompt-testing); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43880,7 +43880,7 @@
         "skills/en/testing-types/prompt-injection-testing/evals/eval.yaml",
         "skills/en/testing-types/prompt-injection-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeMg (v4.1｜Existing Enhance Review｜prompt-injection-testing); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeMg (v4.1｜Existing Enhance Review｜prompt-injection-testing); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "EXISTING",
         "existing_targets": [
@@ -43954,7 +43954,7 @@
         "skills/en/testing-workflows/requirement-to-test/evals/eval.yaml",
         "skills/en/testing-workflows/requirement-to-test/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3fA (v1.1｜Enhance Review｜Requirement Strategy Impact); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3fA (v1.1｜Enhance Review｜Requirement Strategy Impact); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44030,7 +44030,7 @@
         "skills/en/testing-types/ai-generated-test-review/evals/eval.yaml",
         "skills/en/testing-types/ai-generated-test-review/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3gw (v2.4｜Enhance Review｜Test Case 能力边界); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3gw (v2.4｜Enhance Review｜Test Case 能力边界); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44120,7 +44120,7 @@
         "skills/en/testing-types/api-test-supertest/evals/eval.yaml",
         "skills/en/testing-types/api-test-supertest/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3iU (v2.4｜Enhance Review｜API 方法论与 Tool Adapter); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3iU (v2.4｜Enhance Review｜API 方法论与 Tool Adapter); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44230,7 +44230,7 @@
         "skills/en/testing-types/ui-test-wait-strategy-review/evals/eval.yaml",
         "skills/en/testing-types/ui-test-wait-strategy-review/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3kE (v2.4｜Enhance Review｜UI E2E 方法论与 Tool Adapter); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3kE (v2.4｜Enhance Review｜UI E2E 方法论与 Tool Adapter); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44344,7 +44344,7 @@
         "skills/en/testing-types/performance-test-gatling/evals/eval.yaml",
         "skills/en/testing-types/performance-test-gatling/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3mo (v3.4｜Enhance Review｜Performance 能力分层); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3mo (v3.4｜Enhance Review｜Performance 能力分层); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44458,7 +44458,7 @@
         "skills/en/testing-types/prompt-injection-testing/evals/eval.yaml",
         "skills/en/testing-types/prompt-injection-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3og (v4.1｜Enhance Review｜AI LLM Agent 能力边界); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3og (v4.1｜Enhance Review｜AI LLM Agent 能力边界); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44556,7 +44556,7 @@
         "skills/en/testing-types/requirement-traceability-analysis/evals/eval.yaml",
         "skills/en/testing-types/requirement-traceability-analysis/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3qc (v1.1｜Workflow｜requirement-quality-workflow); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3qc (v1.1｜Workflow｜requirement-quality-workflow); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MATCH",
         "existing_targets": [
@@ -44626,7 +44626,7 @@
         "skills/en/testing-types/test-gap-analysis/evals/eval.yaml",
         "skills/en/testing-types/test-gap-analysis/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3sc (v1.3｜Workflow｜test-analysis-workflow); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3sc (v1.3｜Workflow｜test-analysis-workflow); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44706,7 +44706,7 @@
         "skills/en/testing-types/test-runtime-optimization/evals/eval.yaml",
         "skills/en/testing-types/test-runtime-optimization/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3uU (v2.3｜Workflow｜automation-quality-workflow); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3uU (v2.3｜Workflow｜automation-quality-workflow); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44750,7 +44750,7 @@
         "skills/en/testing-workflows/release-testing-workflow/evals/eval.yaml",
         "skills/en/testing-workflows/release-testing-workflow/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3v8 (v2.3｜Workflow｜release-quality-workflow); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6S3v8 (v2.3｜Workflow｜release-quality-workflow); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MATCH",
         "existing_targets": [
@@ -44824,7 +44824,7 @@
         "skills/en/testing-workflows/release-testing-workflow/evals/eval.yaml",
         "skills/en/testing-workflows/release-testing-workflow/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeOA, PVTI_lAHOAHP1as4BjBhVzg6S3xM (v4.0｜Workflow｜continuous-quality-workflow; v3.4｜Workflow｜continuous-quality-workflow); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SeOA, PVTI_lAHOAHP1as4BjBhVzg6S3xM (v4.0｜Workflow｜continuous-quality-workflow; v3.4｜Workflow｜continuous-quality-workflow); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -44940,7 +44940,7 @@
         "skills/en/testing-types/prompt-injection-testing/evals/eval.yaml",
         "skills/en/testing-types/prompt-injection-testing/agents/openai.yaml"
       ],
-      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SePg, PVTI_lAHOAHP1as4BjBhVzg6S3y4 (v4.0｜Workflow｜ai-native-quality-workflow; v4.0｜Workflow｜ai-native-quality-workflow); bounded repository review recorded in docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
+      "candidate_source": "GitHub Project #4 card(s) PVTI_lAHOAHP1as4BjBhVzg6SePg, PVTI_lAHOAHP1as4BjBhVzg6S3y4 (v4.0｜Workflow｜ai-native-quality-workflow; v4.0｜Workflow｜ai-native-quality-workflow); bounded repository review recorded in https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md and https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md.",
       "capability_match": {
         "decision": "MERGE",
         "existing_targets": [
@@ -52250,8 +52250,8 @@
         "skills/en/testing-types/prompt-injection-testing/prompts/prompt-injection-testing.md",
         "skills/en/testing-types/prompt-injection-testing/evals/eval.yaml",
         "skills/en/testing-types/prompt-injection-testing/agents/openai.yaml",
-        "docs/governance/PHASE_3_V3_V4.md",
-        "docs/governance/PHASE_3_V3_V4_EN.md",
+        "docs/governance/SKILL_GOVERNANCE_V1.md",
+        "docs/governance/SKILL_GOVERNANCE_V1_EN.md",
         "docs/governance/skill-composition.yaml"
       ],
       "next_action": "合并到列出的现有专业包/Workflow 角色；不新增包。若后续项目材料证明存在独立合同，再建立具体范围和 Eval 的后续卡。 Merge into the listed existing specialist packages/workflow roles; add no package. Create a scoped follow-up with Evals only if later project material proves a distinct contract.",
@@ -52697,8 +52697,8 @@
         "skills/en/testing-types/prompt-injection-testing/prompts/prompt-injection-testing.md",
         "skills/en/testing-types/prompt-injection-testing/evals/eval.yaml",
         "skills/en/testing-types/prompt-injection-testing/agents/openai.yaml",
-        "docs/governance/PHASE_3_V3_V4.md",
-        "docs/governance/PHASE_3_V3_V4_EN.md",
+        "docs/governance/SKILL_GOVERNANCE_V1.md",
+        "docs/governance/SKILL_GOVERNANCE_V1_EN.md",
         "docs/governance/skill-composition.yaml"
       ],
       "next_action": "合并到列出的现有专业包/Workflow 角色；不新增包。若后续项目材料证明存在独立合同，再建立具体范围和 Eval 的后续卡。 Merge into the listed existing specialist packages/workflow roles; add no package. Create a scoped follow-up with Evals only if later project material proves a distinct contract.",

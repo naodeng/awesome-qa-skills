@@ -77,16 +77,20 @@ Unless the user explicitly narrows scope, cover:
 Return in this order:
 
 ### 1. Context and Objectives
+
 - business goals, quality goals, hard constraints; inventory the sources and role reports used
 - show source-attributed delivery constraints separately from quality facts/conclusions so neither overrides the other
 
 ### 2. Risk-Based Priorities
+
 - P0–P3 areas/threats with rationale
 
 ### 3. Recommended Strategy (by area)
+
 - describe each Area with structured fields
 
 ### 4. Execution Milestones and Gates
+
 For each key gate:
 - time anchor (or relative phase)
 - entry criteria
@@ -94,9 +98,11 @@ For each key gate:
 - failure actions (slip / cut scope / add testing)
 
 ### 5. Ownership and Resource Notes
+
 - who owns what; bottlenecks and dependencies
 
 ### 6. Open Risks and Assumptions
+
 - unresolved risks, acceptance approach, authorized risk-acceptor role and conditions, information gaps
 
 ## Quality Bar

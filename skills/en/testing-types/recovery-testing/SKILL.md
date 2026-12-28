@@ -1,9 +1,9 @@
 ---
 name: recovery-testing
-description: Use this skill when you need evidence-bounded recovery-testing analysis and validation preparation; triggers include 恢复测试 and recovery-testing.
+description: Use this skill when reconstructing service recovery from restart, data reconciliation and business readback timestamps. Triggers include 恢复测试 and recovery-testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -16,7 +16,8 @@ metadata:
 
 ## When to Use
 
-- Use this Skill when the work needs evidence-bounded analysis of recovery point, recovery time, recovery steps, validation evidence, and human takeover.
+- Reconstruct service recovery through business readback.
+- For assessing a regional disaster runbook, backup restore points and RPO/RTO compliance, use `disaster-recovery-testing`. For checking active/standby traffic transfer, writer fencing and failback safety, use `failover-testing`.
 - Use it when the input is incomplete but a reviewable first draft with assumptions and gaps is still useful.
 - Use it when static design evidence must remain separate from planned validation and completed execution.
 

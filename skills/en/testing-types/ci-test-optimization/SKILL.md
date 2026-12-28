@@ -3,7 +3,7 @@ name: ci-test-optimization
 description: Use this skill when you need evidence-bounded pipeline stages, feedback latency, resources, flakiness, caching/sharding, and rollback boundaries; triggers include CI 测试流水线 and CI test pipeline.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -49,6 +49,7 @@ metadata:
 2. Compute the actual DAG critical path without summing overlapping jobs. Preserve retry counts and original failures; retry green cannot erase first failure.
 3. Cache keys include relevant lockfile/toolchain/config identity. Compare cold/warm runs, hits, and invalidation evidence; mismatched cache cannot bypass dependency validation.
 4. Match before/after protection obligations, tests, fault detection, resources, and windows. Reject speedups through dropped tests/swallowed failures; propose measurable gains and rollback signals.
+
 ## Core Constraints
 
 - Keep the analysis focused on pipeline stages, feedback latency, resources, flakiness, caching/sharding, and rollback boundaries; do not replace business owners or Human risk acceptance, exception approval, or release decisions.

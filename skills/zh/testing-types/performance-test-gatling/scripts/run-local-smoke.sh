@@ -4,7 +4,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 TOOLS_DIR="$SCRIPT_DIR/tools"
 MOCK_PORT="${MOCK_PORT:-18080}"
-BASE_URL="${BASE_URL:-http://127.0.0.1:${MOCK_PORT}}"
+BASE_URL="http://127.0.0.1:${MOCK_PORT}"
 FALLBACK_ON_BLOCKED="${FALLBACK_ON_BLOCKED:-1}"
 
 python3 "$TOOLS_DIR/local_mock_server.py" --port "$MOCK_PORT" >/tmp/perf-mock-${MOCK_PORT}.log 2>&1 &

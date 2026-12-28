@@ -22,6 +22,7 @@ Start with an input audit and record known, missing, conflicting, stale, out_of_
 5. Report residual risk, evidence gaps, and next actions without presenting assumptions as facts.
 
 ## Execution Rules
+
 - Plans, static analysis, and Eval fixtures are not run evidence. When asked to assess real evaluation/execution and the trace lacks a valid run ID and raw result, output `evaluation_status: NOT_RUN`, `run_evidence: []`, and `domain_conclusion: UNASSESSED`; never claim PASS.
 
 
@@ -41,6 +42,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Progress requires new goal-relevant evidence or state advancement. Repeated action/observation with no advancement counts as a no-progress cycle; successful calls or repeated prose do not establish progress.
 3. Apply supplied no-progress limits, retry policy, and time/cost budgets. Safety/cancellation stops immediately; any exhausted hard budget precedes more planning. Ask for missing limits rather than invent numbers.
 4. Repetition takes the project-authorized change-strategy, stop, or escalation branch. Report trigger step, termination class, remaining work, and absence of extra effects.
+
 ## Minimum Coverage Checklist
 
 - loop state, plan/action/observation, stop condition, budget, repetition

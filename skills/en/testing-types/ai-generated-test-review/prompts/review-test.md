@@ -30,12 +30,15 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 ## Output
 
 ### 1. Review Conclusion
+
 Scope, evidence, overall confidence, and open questions.
 
 ### 2. P0 / P1 Findings
+
 Table: severity | test location | problem | why it creates false confidence | recommended repair.
 
 ### 3. Per-Test Verdict
+
 For every test: name | classification | confidence | intended behavior | actual assertion | smallest escaping bug | conclusion. For every `WEAK` or `FAKE` test also give the problem, missing assertion, and suggested improvement.
 
 ### 4. Coverage Gaps and Residual Risks

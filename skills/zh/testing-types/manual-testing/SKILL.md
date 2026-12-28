@@ -3,7 +3,7 @@ name: manual-testing
 description: Use this skill when you need to plan manual or exploratory testing with charters, heuristics, and session records; triggers include 手动测试 and exploratory testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -51,7 +51,6 @@ metadata:
 - 产出前必须阅读并遵循 `prompts/manual-testing.md`（最低覆盖清单、输出结构、质量要求）。
 - 需要 Excel/CSV/JSON/Word 等格式时：读 `output-formats.md`，并按用户格式要求输出。
 - 需要套用现成模板时：读 `output-templates/` 中匹配的模板，不要自创冲突结构。
-- 用户要示例或对标现有资产时：读 `examples/` 中相关样例。
 - 需要框架规范、排障、报告 schema 等深资料时：只读 `references/` 里与当前问题相关的文件，不要整目录通读。
 - 需要格式转换或辅助校验时：优先使用 `scripts/` 中已有脚本，而不是重写一遍。
 - 需要评测/回归本 skill 时：使用 `evals/`，并用 skill-up 校验与运行。

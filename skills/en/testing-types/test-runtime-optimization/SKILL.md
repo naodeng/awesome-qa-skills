@@ -3,7 +3,7 @@ name: test-runtime-optimization
 description: Use this skill when you need evidence-bounded slow tests, profiling evidence, setup/teardown, parallelism, isolation, and baselines; triggers include 测试运行时间 and test runtime.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -48,6 +48,7 @@ metadata:
 2. Separate cold/warm cache, runner limits, concurrency, isolated data, and contention. Record changed factors; different test volumes/environments cannot prove speedups.
 3. Recheck the same business fault against effective assertions while retaining failures/logs/traces. Parallelism cannot share conflicting accounts or swallow errors; faster time cannot offset lost protection.
 4. Give baseline/candidate duration, resource cost, percentage gain, and rollback signals. Comparable actual runs establish observed gains; estimates remain candidates, not production guarantees.
+
 ## Core Constraints
 
 - Keep the analysis focused on slow tests, profiling evidence, setup/teardown, parallelism, isolation, and baselines; do not replace business owners or Human risk acceptance, exception approval, or release decisions.

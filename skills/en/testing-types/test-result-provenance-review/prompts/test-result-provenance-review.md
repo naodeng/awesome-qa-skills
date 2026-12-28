@@ -44,12 +44,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Claim and Scope
+
 ### 2. Input Audit
+
 ### 3. `TPR-##` Provenance Contract
 
 Each entry includes at least: claim, target version/environment, artifact path, hash algorithm and result, run_id/CI job, time, environment, verdict, confidence, evidence, limitations, follow-up.
 
 ### 4. Mismatches and Follow-up
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

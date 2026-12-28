@@ -44,10 +44,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. Performance Risks and Priorities
+
 ### 3. Recommended Test Types
+
 ### 4. Scenario Plan
+
 ### 5. Metrics and Exit Criteria
+
 ### 6. Execution Notes
 
 ## Quality Bar

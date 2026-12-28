@@ -33,16 +33,25 @@
 
 `REVIEWED_WITH_LIMITATION` 表示六项证据已定位并完成结构化比较，但仍缺少项目上下文、语义等价、运行结果或 Eval 证据。它不是批准或可执行状态；其中的 `MATCH`、`MERGE`、`ENHANCE`、`NEW` 只能作为 Phase 1 复核前的候选结论，不能仅凭 Registry 创建、修改或删除 Skill。
 
-## Phase 0 典型映射复核
+## 典型映射
 
-[20 条典型映射复核记录](./governance/PHASE_0_MATCH_MERGE_REVIEW.md)由 Registry 生成，覆盖 13 条候选映射和 7 条 Existing 自映射。Matrix 的 `Related / Workflow` 列会展示目标 Skill 的关系摘要；候选的六项证据仍以 [Matching Register](./SKILL_MATCHING_REGISTER.md) 为准。
+[20 条典型映射复核记录](./SKILL_MATCHING_REGISTER.md#mappings)由 Registry 生成，覆盖 13 条候选映射和 7 条 Existing 自映射。Matrix 的 `Related / Workflow` 列会展示目标 Skill 的关系摘要；候选的六项证据仍以 [Matching Register](./SKILL_MATCHING_REGISTER.md) 为准。
 
 复核只固化导航和后续动作：`EXISTING` / `MATCH` 不创建重复目录，`MERGE` 进入 mode、规则或子流程评估，`ENHANCE` 进入既有 Skill 增强复核。所有结论仍是 `REVIEWED_WITH_LIMITATION`，不能替代项目语义复核、运行评测或人工审批。
 
 复现：`python3 scripts/generate_skill_governance_matrix.py --check`，并运行 `python3 scripts/check_docs_bilingual.py --repo-root .`。
 
-## Phase 1 项目上下文复核
+## 来源与证据
 
-v1.6 的四条 Match 记录已进入 [Phase 1 项目上下文复核](./governance/PHASE_1_MATCH_REVIEW.md)：以 `naodeng/dsh-qa@6d650cae72be8fc582bc4f47d6ba48e3fc28157d` 为固定项目证据，为 `change-impact-analysis`、`performance-workload-modeling`、`capacity-planning-analysis` 和 `quality-risk-analysis` 各增加一条双语 `phase-1-project-context` Eval。该阶段只验证目标 Skill 能否处理项目输入并保留证据边界；四条结论仍为 `MATCH` / `REVIEWED_WITH_LIMITATION`，semantic state 保持 `UNASSESSED`。
+Registry 是候选映射的唯一事实源。早期 Prompt 取自 [awesome-qa-prompt 固定版本](https://github.com/naodeng/awesome-qa-prompt/tree/554178fe9b93d851ec01388597ceb7996d22bd1c)。从 README 和 Prompt 读取名称与目的，从必要输入、执行指令和分析方法核对输入、输出与决策逻辑，结合阶段边界确认 Workflow 角色。只引用来源，禁止把上游目录、变体或跨仓库相对路径作为安装依赖。
 
-项目上下文 Eval、静态文档和 Project `Done` 不能替代真实模型回放、外部目标执行、生产观测、人工审批或业务验收；若出现差异，应在现有目标 Skill 上建立 enhancement/implementation card，不创建重复目录。
+## 项目约束示例
+
+`naodeng/dsh-qa@6d650cae72be8fc582bc4f47d6ba48e3fc28157d` 用于核对以下四项项目约束。目标 Skill 和双语用例见登记表。
+
+- `requirement-change-impact-analysis` 核对面板迁移、iframe 和 API 边界。
+- `workload-modeling` 核对单项目一个运行、全局两个运行、20 个预览及队列状态。
+- `capacity-planning` 核对预留槽位和 `QUALITY_RUN_CAPACITY_EXCEEDED`。
+- `quality-risk-identification` 核对生命周期、隔离和运行容量风险。
+
+历史 32/32 在断言加固前通过。加固后首次回放达到 `720s` 并返回 `ERROR`，当前行为证据为 `INSUFFICIENT_EVIDENCE`，语义等价为 `UNASSESSED`。

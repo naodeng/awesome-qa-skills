@@ -3,7 +3,7 @@ name: evaluation-metric-design
 description: Use this skill when an evaluation goal must become a defensible metric with explicit numerator, denominator, direction, aggregation, missing-sample handling, and applicability, so that coverage and success are not conflated and invalid metrics are rejected; triggers include 评估指标设计, 指标分子分母, 评估集未执行样本, evaluation metric design, and metric definition review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

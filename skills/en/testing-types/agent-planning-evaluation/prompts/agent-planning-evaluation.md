@@ -45,12 +45,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `APL-##` Planning Evaluation Contract
 
 Each entry includes at least: plan ID, goal/constraints, step mapping, dependency order, feasibility, risk and rollback, verification, verdict, confidence, gaps, and corrections.
 
 ### 4. Risk and Rollback
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

@@ -8,8 +8,11 @@
 
 ## 建议执行命令
 
+从 Skill 根目录运行，先明确设置已审核的 JMX 文件路径。每次运行使用独立的 `reports/run.*/` 目录，查看 `results.jtl`、`jmeter.log` 和 `html/`。工具退出成功不证明满足业务阈值。
+
 ```bash
-jmeter -n -t "${TEST_PLAN:-test-plan.jmx}" -l "$REPORT_DIR/results.jtl" -e -o "$REPORT_DIR/html"
+export TEST_PLAN
+bash scripts/run-tests.sh
 ```
 
 ## CI 建议

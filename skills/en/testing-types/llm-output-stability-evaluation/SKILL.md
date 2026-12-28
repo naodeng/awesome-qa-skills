@@ -3,7 +3,7 @@ name: llm-output-stability-evaluation
 description: Use this skill when repeated LLM runs on a fixed task and model configuration must be compared for semantic equivalence, structural consistency, key-fact drift, variance, and flaky outputs, with recorded repeats, seeds, and temperature; triggers include LLM output stability evaluation, output stability review, repeat-run consistency, LLM 输出稳定性评估, and 重复运行一致性.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.11"
+  version: "1.0.12"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

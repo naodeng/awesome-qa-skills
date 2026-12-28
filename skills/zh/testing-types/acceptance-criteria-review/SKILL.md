@@ -3,7 +3,7 @@ name: acceptance-criteria-review
 description: Use this skill when you need to review acceptance criteria for ambiguity, missing rules, and verifiability; triggers include 验收标准评审 and acceptance criteria review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 逐条输出：AC ID | 原标准 | 模式 | 可观察预期 | 建议文本 | 差异原因 | 待产品确认。无规则的格子保持待确认。
 3. 对比较符按原文拆出小于、等于、大于三个输入；对重复请求记录业务键、累计退款、剩余可退额和最终状态。响应成功不等于账务正确。
 4. 建议改写应包含 Given/When/Then、可观察数据与错误路径；确认充分的原标准标为可测试，不为凑问题制造歧义。
+
 ## 核心约束
 
 - 不要替产品方决定缺失的业务规则

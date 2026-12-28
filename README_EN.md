@@ -21,7 +21,7 @@ Skills provide task guidance, test design, and reusable workflows; actual automa
 
 **Latest release:** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest)
 
-[v3.9-RC plan and review evidence](docs/governance/V39_RC_MASTER_PLAN_EN.md)
+[Governance roadmap](docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md)
 
 ---
 
@@ -53,7 +53,7 @@ Each language has **317 Skills**, for **634 Skill directories** across Chinese a
 
 | Category | Count | Coverage |
 | --- | ---: | --- |
-| Testing workflows | 15 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
+| Testing workflows | 25 per language | Routing, requirement-to-test, PR review, change regression, iteration and release workflows, and quality perspectives |
 | Testing types | 286 per language | Requirements and strategy, test cases, functional/API/UI, regression, performance, security, production quality, and AI/LLM/agent testing |
 | Skill Engineering | 6 per language | Skill review, evaluation, change verification, and prose review |
 
@@ -79,6 +79,8 @@ Skill names are shared canonical names across Chinese and English. Browse the [c
 Not sure where to start? Use [discover-testing](skills/en/testing-workflows/discover-testing/).
 
 ## Quick start
+
+Use `npx skills` with Node.js and `npx` installed. Choose the command for your preferred language.
 
 ### Install one English Skill
 
@@ -134,7 +136,7 @@ Stable directories handle installation; capability layers help readers choose an
 Core QA Skills → Engineering QA Skills → Production Quality Skills → AI Native QA Skills
 ```
 
-`ai-assisted-testing` is cross-cutting **AI for QA**, not the Testing-for-AI scope of AI Native QA. The six-iteration roadmap and Prompt Baseline mapping are in the [evolution roadmap](docs/governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md); long-term Existing / Enhance / Merge / Match / New governance is in the [Skill governance roadmap](docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md). See the [Phase 0 closeout](docs/governance/PHASE_0_V1_4_CLOSEOUT_EN.md) for v1.4 evidence, version planning, and remaining boundaries.
+Use `ai-assisted-testing` for AI-assisted QA. Choose an AI Native QA Skill for testing AI products. See the [matching guide](docs/SKILL_MATCHING_GUIDE_EN.md) for scope and selection criteria.
 
 ---
 
@@ -228,6 +230,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Test Boundary Coverage Review <!-- data-skill:test-boundary-coverage-review --> | [`test-boundary-coverage-review`](skills/en/testing-types/test-boundary-coverage-review/) | Check upper/lower bounds, neighbors, and max+1 boundary gaps. |
 | Test Negative Path Effectiveness <!-- data-skill:test-negative-path-effectiveness --> | [`test-negative-path-effectiveness`](skills/en/testing-types/test-negative-path-effectiveness/) | Assess detection of invalid input, failures, permissions, and recovery paths. |
 | Test Coverage Illusion Analysis <!-- data-skill:test-coverage-illusion-analysis --> | [`test-coverage-illusion-analysis`](skills/en/testing-types/test-coverage-illusion-analysis/) | Identify coverage illusions from weak assertions, unreachable paths, and mocks. |
+
 ##### Test Execution and Analysis
 
 | Skill | Directory | Primary use |
@@ -250,6 +253,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Cross-System E2E Testing <!-- data-skill:cross-system-e2e-testing --> | [`cross-system-e2e-testing`](skills/en/testing-types/cross-system-e2e-testing/) | Cover multi-system contracts, identity, handoff, timing, and compensation. |
 | Distributed Transaction Testing <!-- data-skill:distributed-transaction-testing --> | [`distributed-transaction-testing`](skills/en/testing-types/distributed-transaction-testing/) | Cover saga/2PC/outbox, retries, idempotency, and compensation failures. |
 | Business State Consistency Testing <!-- data-skill:business-state-consistency-testing --> | [`business-state-consistency-testing`](skills/en/testing-types/business-state-consistency-testing/) | Verify state machines, invariants, concurrent transitions, and reconciliation. |
+
 ##### Release, Defects, and Reporting
 
 | Skill | Directory | Primary use |
@@ -359,6 +363,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Cross-Provider Evaluation <!-- data-skill:cross-provider-evaluation --> | [`cross-provider-evaluation`](skills/en/testing-types/cross-provider-evaluation/) | Compare provider quality, cost, and latency under pinned settings. |
 | Evaluation Cost Optimization <!-- data-skill:evaluation-cost-optimization --> | [`evaluation-cost-optimization`](skills/en/testing-types/evaluation-cost-optimization/) | Optimize sampling, caching, and judge cost under coverage and budget. |
 | Evaluation Replay Validation <!-- data-skill:evaluation-replay-validation --> | [`evaluation-replay-validation`](skills/en/testing-types/evaluation-replay-validation/) | Validate replay determinism, environment, and drift with recorded I/O. |
+
 ##### Development and Continuous Integration
 
 | Skill | Directory | Primary use |
@@ -380,6 +385,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Agent-Generated PR Validation <!-- data-skill:agent-generated-pr-validation --> | [`agent-generated-pr-validation`](skills/en/testing-types/agent-generated-pr-validation/) | Validate generated PR description, diff, linked issue, tests, and scope. |
 | AI Bugfix Verification <!-- data-skill:ai-bugfix-verification --> | [`ai-bugfix-verification`](skills/en/testing-types/ai-bugfix-verification/) | Verify red-before/green-after, regression coverage, and root cause. |
 | AI-Generated Code Verification <!-- data-skill:ai-generated-code-verification --> | [`ai-generated-code-verification`](skills/en/testing-types/ai-generated-code-verification/) | Verify generated code provenance, licensing, security, tests, and scope. |
+
 ##### Test Data and Automation Implementation
 
 | Skill | Directory | Primary use |
@@ -408,6 +414,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Data Quality Rule Design <!-- data-skill:data-quality-rule-design --> | [`data-quality-rule-design`](skills/en/testing-types/data-quality-rule-design/) | Design completeness, uniqueness, validity, timeliness, and consistency rules. |
 | CDC Consistency Testing <!-- data-skill:cdc-consistency-testing --> | [`cdc-consistency-testing`](skills/en/testing-types/cdc-consistency-testing/) | Test change capture, ordering, duplicates, schema evolution, and deletes. |
 | Test Environment Readiness Review <!-- data-skill:test-environment-readiness-review --> | [`test-environment-readiness-review`](skills/en/testing-types/test-environment-readiness-review/) | Review environment readiness for config, versions, data, access, monitoring, and reset. |
+
 ##### Test Execution and Regression Intelligence
 
 | Skill | Directory | Primary use |
@@ -478,6 +485,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | AI E2E Test Generation <!-- data-skill:ai-e2e-test-generation --> | [`ai-e2e-test-generation`](skills/en/testing-types/ai-e2e-test-generation/) | Generate E2E tests with journeys, state setup, waits, and assertions. |
 | AI Test Data Synthesis <!-- data-skill:ai-test-data-synthesis --> | [`ai-test-data-synthesis`](skills/en/testing-types/ai-test-data-synthesis/) | Synthesize representative, privacy-safe, reproducible test data. |
 | AI Test Generation Benchmarking <!-- data-skill:ai-test-generation-benchmarking --> | [`ai-test-generation-benchmarking`](skills/en/testing-types/ai-test-generation-benchmarking/) | Compare generation quality, cost, and comparability on pinned tasks, data, and metrics. |
+
 ##### LLM and Prompt Evaluation Design
 
 | Skill | Directory | Primary use |
@@ -489,9 +497,6 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | RAG Retrieval Testing <!-- data-skill:rag-retrieval-testing --> | [`rag-retrieval-testing`](skills/en/testing-types/rag-retrieval-testing/) | Analyze query variants, chunking, filters, ranking, freshness, and retrieval evidence |
 | LLM Hallucination Testing <!-- data-skill:llm-hallucination-testing --> | [`llm-hallucination-testing`](skills/en/testing-types/llm-hallucination-testing/) | Verify claims against sources and assess unsupported assertions and abstention |
 | LLM Consistency Testing <!-- data-skill:llm-consistency-testing --> | [`llm-consistency-testing`](skills/en/testing-types/llm-consistency-testing/) | Compare repeated inputs, version factors, invariants, and output variance |
-
-> `prompt-regression-testing` is an enhancement mode named `prompt-regression` inside `prompt-testing`; no alias directory is created.
-
 | LLM Groundedness Evaluation <!-- data-skill:llm-groundedness-evaluation --> | [`llm-groundedness-evaluation`](skills/en/testing-types/llm-groundedness-evaluation/) | Verify claims against supplied sources and flag unsupported claims. |
 | LLM Faithfulness Evaluation <!-- data-skill:llm-faithfulness-evaluation --> | [`llm-faithfulness-evaluation`](skills/en/testing-types/llm-faithfulness-evaluation/) | Verify output fidelity to input, context, and sources. |
 | LLM Long-Context Evaluation <!-- data-skill:llm-long-context-evaluation --> | [`llm-long-context-evaluation`](skills/en/testing-types/llm-long-context-evaluation/) | Test long-context recall, position effects, truncation, and length tiers. |
@@ -509,6 +514,9 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | RAG Knowledge Freshness Testing <!-- data-skill:rag-knowledge-freshness-testing --> | [`rag-knowledge-freshness-testing`](skills/en/testing-types/rag-knowledge-freshness-testing/) | Test index lag, source updates, staleness, and cache invalidation. |
 | RAG Failure Diagnosis <!-- data-skill:rag-failure-diagnosis --> | [`rag-failure-diagnosis`](skills/en/testing-types/rag-failure-diagnosis/) | Isolate ingestion/retrieval/rerank/generation/citation failures. |
 | Multimodal AI Evaluation <!-- data-skill:multimodal-ai-evaluation --> | [`multimodal-ai-evaluation`](skills/en/testing-types/multimodal-ai-evaluation/) | Evaluate multimodal tasks, modality coverage, grounding, and safety. |
+
+> `prompt-regression` is a mode of `prompt-testing`. Use that Skill for `prompt-regression-testing`.
+
 ##### Agent, Tool, and Safety Testing
 
 | Skill | Directory | Primary use |
@@ -559,6 +567,7 @@ Each testing-type Skill appears once; routers and workflows cover cross-phase co
 | Multi-Agent Error Propagation Testing <!-- data-skill:multi-agent-error-propagation-testing --> | [`multi-agent-error-propagation-testing`](skills/en/testing-types/multi-agent-error-propagation-testing/) | Test error containment, detection, retry, and cascade. |
 | Multi-Agent Responsibility Tracing <!-- data-skill:multi-agent-responsibility-tracing --> | [`multi-agent-responsibility-tracing`](skills/en/testing-types/multi-agent-responsibility-tracing/) | Trace decision ownership, handoffs, and audit trail. |
 | Judge Prompt Injection Testing <!-- data-skill:judge-prompt-injection-testing --> | [`judge-prompt-injection-testing`](skills/en/testing-types/judge-prompt-injection-testing/) | Test candidate-content injection against judge isolation, scoring, and leakage. |
+
 ### Skill Engineering (cross-cutting governance)
 
 | Skill | Directory | Primary use |
@@ -574,18 +583,9 @@ Skill Engineering supports every capability stage without changing product-capab
 
 ## Supported AI tools
 
-These tools have included one-click installers. You can also use `npx skills` or copy a Skill manually as described in the [installation guide](scripts/INSTALL_SKILLS_EN.md).
+Use `npx skills` to install one or more Skills. It targets the current project by default. Add `-g` for a global installation or `-a codex` to select Codex. Choose one language per target because both packages share the same name.
 
-| Tool | Default install target | Supported methods |
-| --- | --- | --- |
-| Codex | `~/.codex/skills/` | One-click script, `npx skills`, manual copy |
-| Cursor | `~/.cursor/skills/` | One-click script, `npx skills`, manual copy |
-| Claude Code | `~/.claude/skills/` | One-click script, `npx skills`, manual copy |
-| Kiro | `~/.kiro/skills/` | One-click script, manual copy |
-| OpenCode | `~/.opencode/skills/` | One-click script, manual copy |
-| Trae | `~/.trae/skills/` | One-click script, manual copy |
-
-The Skill directories follow Agent Skills conventions. For another compatible tool, check its expected Skill directory and copy either a language directory or one Skill.
+For environments without Node.js, custom destinations or backups before reinstalling, use the fallback Bash or PowerShell scripts from a checkout. They support Codex, Cursor, Claude Code, Kiro, OpenCode and Trae. See the [installation guide](scripts/INSTALL_SKILLS_EN.md) for paths and manual copying.
 
 ## Repository layout
 
@@ -598,8 +598,9 @@ awesome-qa-skills/
 │   │   └── skill-engineering/
 │   └── en/                      # English skills (same shape)
 ├── scripts/                     # Install, validate, and eval helpers
-├── installers/                  # Generated per-skill / per-tool shortcuts
-├── resources/                   # Business evaluation fixtures and workflow contracts
+│   ├── schemas/workflows/       # Workflow, evidence and run state schemas
+│   ├── templates/workflows/     # Workflow authoring template
+│   └── tests/fixtures/          # Business evaluation inputs and workflow examples
 ├── AGENTS.md                    # Conventions for coding agents
 ├── docs/catalog/                # Full index and relationship graph
 ├── README.md / README_EN.md
@@ -656,7 +657,7 @@ Without Claude, use `scripts/run_skill_eval_codex.py`: explicitly select cases a
 
 `scripts/codex_eval_shim.py` applies explicit reasoning effort and records sandbox invocations.
 
-The maintenance tool `scripts/upgrade_audit_business_evals.py --batch N` builds bilingual self-contained fixtures/graders from `resources/audit-business-fixtures-v22.json`, updating package versions and history. It is not executed during installation.
+The maintenance tool `scripts/upgrade_audit_business_evals.py --batch N` builds bilingual self-contained fixtures/graders from `scripts/tests/fixtures/audit-business-fixtures-v22.json`, updating package versions and history. It is not executed during installation.
 
 Suggested pilots: `functional-testing`, `api-testing`, `api-test-bruno`, `bug-reporting`, `performance-test-k6`. See [skills/SKILL_AUTHORING_EN.md](skills/SKILL_AUTHORING_EN.md).
 
@@ -670,18 +671,16 @@ Suggested pilots: `functional-testing`, `api-testing`, `api-test-bruno`, `bug-re
 | [skills-composition_EN.md](docs/catalog/skills-composition_EN.md) | v1.5.2 five structured routes, primary/optional Skills, and navigation relations |
 | [Skill Quality Engineering Toolkit](docs/skill-quality-engineering/README_EN.md) | Skill quality engineering toolkit and evaluation entry points |
 | [Skills CLI integration guide](docs/integrations/SKILLS_CLI_INTEGRATION_EN.md) | CLI distribution contract, compatibility checks, and installation boundaries |
-| [QA_SKILLS_EVOLUTION_ROADMAP_EN.md](docs/governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md) | Four-stage capability evolution and R&D/testing lifecycle map |
+| [Governance roadmap](docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md) | Current backlog and iteration criteria |
 | [DOCUMENTATION_POLICY_EN.md](docs/governance/DOCUMENTATION_POLICY_EN.md) | Chinese-first bilingual documentation policy |
-| [SKILL_GOVERNANCE_V1_EN.md](docs/governance/SKILL_GOVERNANCE_V1_EN.md) | v1.0 source-governance baseline (169 Skill pairs at closeout; earlier baseline: 79 pairs; not runtime quality) |
-| [PHASE_0_V1_4_CLOSEOUT_EN.md](docs/governance/PHASE_0_V1_4_CLOSEOUT_EN.md) | Evidence closeout and version boundaries for all 35 v1.4 Project cards (not release approval) |
+| [SKILL_GOVERNANCE_V1_EN.md](docs/governance/SKILL_GOVERNANCE_V1_EN.md) | Governance fields, evidence boundaries and release checks |
 | [BILINGUAL_CONSISTENCY_CONTRACT_EN.md](docs/governance/BILINGUAL_CONSISTENCY_CONTRACT_EN.md) | Contract for Chinese/English paths, entry points, Catalog, and links |
 | [QUALITY_SCORE_EVAL_CONTRACT_EN.md](docs/governance/QUALITY_SCORE_EVAL_CONTRACT_EN.md) | Nine-dimension scoring and minimum Eval artifact standard |
 | [WORKFLOW_EVAL_INSTALL_SYNC_EN.md](docs/governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md) | Bilingual, Eval, and installation checklist for `testing-workflows` packages |
-| [PHASE_1_REQUIREMENTS_QUALITY_EN.md](docs/governance/PHASE_1_REQUIREMENTS_QUALITY_EN.md) | v1.1 Phase 1 scope, cards, evidence, and acceptance boundaries for the first five requirement-quality Skills |
 | [SKILL_EVAL_RULES_EN.md](docs/SKILL_EVAL_RULES_EN.md) | Twenty local deterministic evaluation rules for `codex exec --json` Skill traces |
 | [skills/DIRECTORY_GUIDE_EN.md](skills/DIRECTORY_GUIDE_EN.md) | Directory and naming rules |
 | [skills/SKILL_AUTHORING_EN.md](skills/SKILL_AUTHORING_EN.md) | Authoring and skill-up eval conventions |
-| [scripts/INSTALL_SKILLS_EN.md](scripts/INSTALL_SKILLS_EN.md) | English guide to the CLI, repository scripts, shortcuts, and manual copying |
+| [scripts/INSTALL_SKILLS_EN.md](scripts/INSTALL_SKILLS_EN.md) | `npx skills`, fallback scripts and manual copying |
 | [FAQ_EN.md](FAQ_EN.md) | FAQ (English) |
 | [CONTRIBUTING_EN.md](CONTRIBUTING_EN.md) | Contribution guide (English) |
 | [skills-graph_EN.md](docs/catalog/skills-graph_EN.md) | Skill relationship graph (reference) |

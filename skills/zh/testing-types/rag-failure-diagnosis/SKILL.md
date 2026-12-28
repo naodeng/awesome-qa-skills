@@ -3,7 +3,7 @@ name: rag-failure-diagnosis
 description: Use this skill when a RAG answer fails and the failure must be isolated to ingestion, retrieval, rerank, generation, or citation with evidence and remediation; triggers include RAG 失败诊断, 检索增强生成故障定位, RAG failure diagnosis, and RAG root cause isolation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

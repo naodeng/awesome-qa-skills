@@ -92,6 +92,7 @@ Unless the user explicitly narrows scope, the result must cover:
 Return results in this order:
 
 ### 1. Task Understanding
+
 - API / domain under test
 - test goal
 - in-scope endpoints or flows
@@ -100,6 +101,7 @@ Return results in this order:
 - chosen entry mode (app instance / baseUrl) and why
 
 ### 2. Supertest Test Plan or Structure
+
 - proposed tree and file responsibilities
 - Jest (or existing runner) config highlights
 - env var contract
@@ -107,6 +109,7 @@ Return results in this order:
 - alignment with an existing Node suite (if any)
 
 ### 3. Priority Coverage
+
 For each P0/P1 case:
 - file name and `test` title
 - method / path (confirmed only)
@@ -116,17 +119,20 @@ For each P0/P1 case:
 - required headers / prerequisite data
 
 ### 4. Setup and Data Notes
+
 - local vs CI environment differences
 - test-data setup and cleanup
 - parallelism limits (why runInBand is suggested)
 
 ### 5. Execution Suggestions
+
 - local: `npm test` / path-filtered runs
 - smoke vs regression scope
 - minimal CI steps and secret variable names
 - release-blocking checks
 
 ### 6. Open Questions
+
 - gaps and assumptions used this round
 
 ## Pre-delivery checklist

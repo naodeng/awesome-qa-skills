@@ -1,5 +1,9 @@
 # 恢复测试 Prompt
 
+## 判定示例
+
+故障从 10:00 开始，10:10 进程就绪，10:18 完成对账并通过业务重读。若恢复标准要求两项均通过，恢复用时为 18 分钟。缺少重读证据时只报告进程就绪。
+
 ## 输入
 
 先做输入审计，逐项记录 known、missing、conflicting、stale、out_of_scope、assumptions：

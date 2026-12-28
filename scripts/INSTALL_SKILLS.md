@@ -2,15 +2,14 @@
 
 # 安装 Skills
 
-本指南介绍如何把仓库中的 QA Skills 安装到 AI 编码工具。一般先用 `skills` CLI 安装单个 Skill；需要批量安装时使用仓库脚本；也可以手动复制单个 Skill 目录。
+推荐用 `npx skills` 安装单个、多个或整套 QA Skills。默认安装到当前项目，添加 `-g` 可全局安装。使用任一命令前，先选择一种语言和目标工具。
 
 Clone 超时、本地来源更新限制与远程探针见[安装排障说明](../docs/integrations/SKILLS_INSTALL_TROUBLESHOOTING.md)。
 
 | 方式 | 适用场景 |
 | --- | --- |
-| [`skills` CLI](#使用-skills-cli) | 推荐方式，安装单个 Skill 或整套英文 Skills |
-| [仓库安装脚本](#使用仓库安装脚本) | 在 macOS、Linux 或 Windows 上按工具和语言批量安装 |
-| [单 Skill 快捷安装器](#使用单-skill-快捷安装器) | 从仓库提供的快捷脚本安装一个 Skill |
+| [`npx skills`](#使用-skills-cli) | 首选，按名称选择一个、多个或全部中文或英文 Skill |
+| [备用安装脚本](#使用仓库安装脚本) | 无 Node.js、自定义目录、复制预览或重装备份 |
 | [克隆完整仓库](#克隆完整仓库) | 将全部 Skill 和文档保留在项目内 |
 | [Git 子模块](#添加为-git-子模块) | 在 Git 项目中跟踪本仓库版本 |
 | [手动复制](#手动复制) | 自行选择目标路径，或使用未列出的兼容工具 |
@@ -35,8 +34,11 @@ npx skills add naodeng/awesome-qa-skills --skill functional-testing
 # 安装英文 Skill，并指定 Codex
 npx skills add naodeng/awesome-qa-skills --skill functional-testing -a codex
 
-# 安装英文 Skills 集合
-npx skills add naodeng/awesome-qa-skills
+# 一次选择两个英文 Skill
+npx skills add naodeng/awesome-qa-skills --skill functional-testing api-testing
+
+# 选择全部英文 Skill，目标为 Codex
+npx skills add naodeng/awesome-qa-skills --skill '*' -a codex
 ```
 
 中文 Skill 要指定 `skills/zh` 来源：
@@ -45,9 +47,14 @@ npx skills add naodeng/awesome-qa-skills
 # 安装一个中文 Skill
 npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing
 
-# 安装整套中文 Skills
-npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh
+# 一次选择两个中文 Skill
+npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing api-testing
+
+# 选择全部中文 Skill，目标为 Codex
+npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill '*' -a codex
 ```
+
+`--list` 只列出可发现的 Skill。安装整套时用引号包住 `'*'`，避免 Shell 展开。原来使用单个快捷脚本的用户，可在上面的命令中替换 `--skill` 后的名称，再用 `-a` 选择工具。旧脚本复制的文件不一定有 CLI 安装记录，迁移前先核对目标目录并备份本地改动。
 
 ### 固定 CLI 版本和管理已安装的 Skill
 
@@ -78,7 +85,7 @@ npx --yes skills@1.11.0 use https://github.com/naodeng/awesome-qa-skills --skill
 
 ## 使用仓库安装脚本
 
-仓库脚本可按工具、语言和 Skill 筛选。执行前可加 `--dry-run` 预览；预览不会写入文件。
+没有 Node.js，或需要自定义路径、复制预览或旧包备份时，可从完整仓库根目录运行以下通用脚本。先用 `--dry-run` 或 `-DryRun` 核对目标。根目录同名文件仅为旧调用转发参数。下表的默认路径只适用于这些脚本，CLI 路径以工具和安装作用域为准。
 
 ### macOS / Linux
 
@@ -140,27 +147,7 @@ Bash 与 PowerShell 安装器先暂存并过滤缓存，复制失败时保留原
 | OpenCode | `~/.opencode/skills/` | `%USERPROFILE%\.opencode\skills\` |
 | Trae | `~/.trae/skills/` | `%USERPROFILE%\.trae\skills\` |
 
-指定 `--dest` / `-Dest` 时，脚本会在该目录下继续按语言、类别和 Skill 名称分层，例如 `<目标目录>/zh/testing-types/functional-testing/`。
-
-## 使用单 Skill 快捷安装器
-
-`installers/` 下的快捷脚本由 `scripts/generate-install-shortcuts.sh` 生成。不要手工编辑生成文件；如需修改生成逻辑，请编辑生成器并重新生成。快捷脚本应从仓库检出目录运行，以便读取对应的 Skill 源文件。
-
-```bash
-# macOS / Linux：安装中文 functional-testing 到 Codex
-bash installers/zh/functional-testing/mac/codex.sh
-```
-
-```powershell
-# Windows：安装中文 functional-testing 到 Codex
-powershell -ExecutionPolicy Bypass -File .\installers\zh\functional-testing\windows\codex.ps1
-```
-
-快捷脚本目录结构：
-
-```text
-installers/{zh|en}/{skill-name}/{mac|windows}/{tool-script}
-```
+默认目录和 `--dest` / `-Dest` 自定义目录都是安装根目录。脚本会在其下创建语言、类别和 Skill 三级目录，例如 `<目标目录>/zh/testing-types/functional-testing/`。切换到 CLI 时先核对两种方式的实际路径，避免同一工具重复发现同名包。
 
 ## 手动复制
 

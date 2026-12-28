@@ -3,7 +3,7 @@ name: data-quality-rule-design
 description: Use this skill when data quality rules must be designed for completeness, uniqueness, validity, timeliness, consistency, thresholds, ownership, and false-positive handling; triggers include data quality rule design, data quality thresholds, 数据质量规则设计, and 质量规则评审.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

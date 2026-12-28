@@ -29,6 +29,7 @@ If critical input is absent, list `Working Assumptions` and `Open Questions`, th
 5. Report residual risk, evidence gaps, and next actions without presenting hypotheses as facts.
 
 ## Execution Rules
+
 - Plans, static analysis, and Eval fixtures are not run evidence. When asked to assess real evaluation/execution and the trace lacks a valid run ID and raw result, output `evaluation_status: NOT_RUN`, `run_evidence: []`, and `domain_conclusion: UNASSESSED`; never claim PASS.
 
 
@@ -49,6 +50,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Give Human rubric dimensions observable anchors, labelers, disagreement handling, and reference provenance. Calibrate examples before project-defined scores/weights; undefined scoring stays open.
 3. Separate task quality, safety/privacy, required refusal versus answerable controls, and fallback gates. Record source, denominator, and version for each gate; more refusal is not inherently safer.
 4. Missing slice samples or thresholds yield UNKNOWN/open questions. Release recommendations retain unresolved gates and Human decisions; static plans do not establish passed execution.
+
 ## Minimum Coverage Checklist
 
 Unless the user narrows the scope, cover at least:
@@ -70,15 +72,19 @@ Unless the user narrows the scope, cover at least:
 Use this order:
 
 ### 1. Task Understanding and Scope
+
 - objective, subject, success criteria, inclusions, and exclusions
 
 ### 2. Input Audit
+
 - confirmed facts, working assumptions, open questions, and evidence quality
 
 ### 3. Risks and Priorities
+
 - P0/P1/P2/P3, impact, rationale, and sequence
 
 ### 4. Core Analysis and Execution Items
+
 - quality dimensions
 - test dataset
 - risk scenarios
@@ -88,9 +94,11 @@ Use this order:
 - include preconditions, steps, expected result or decision criterion, and evidence for each item
 
 ### 5. Blockers and Residual Risk
+
 - stop, escalation, rollback, or human-handoff conditions
 
 ### 6. Next Actions and Open Questions
+
 - smallest verification actions, suggested owners, and missing materials
 
 ## Quality Bar

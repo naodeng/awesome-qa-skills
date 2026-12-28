@@ -17,7 +17,7 @@ Pilot 用于判断 SQEM 是否：
 
 Pilot 不假设 SQEM v1.0 已经正确。**SQEM 自己也是被测试对象。**
 
-本文件列出的五个 Skill 是 SQEM 方法论 Pilot 候选，不替换仓库已有的 `requirements-analysis` 分析 Pilot、`ui-test-playwright` 可执行 Pilot 或 `discover-testing` Router Composition Pilot。现有 Pilot 的配置、证据状态和执行边界以[既有 Pilot 契约](../governance/SKILL_EVALUATION_PILOTS.md)为准；本文件只补充 SQEM 的质量域、风险和方法验证。
+本文件列出的五个 Skill 是 SQEM 方法论 Pilot 候选，不替换仓库已有的 `requirements-analysis` 分析 Pilot、`ui-test-playwright` 可执行 Pilot 或 `discover-testing` Router Composition Pilot。现有 Pilot 的配置、证据状态和执行边界以[既有 Pilot 契约](../governance/SKILL_EVALUATION_CONTRACT.md#pilot-contracts)为准；本文件只补充 SQEM 的质量域、风险和方法验证。
 
 ## 2. Pilot Skills
 

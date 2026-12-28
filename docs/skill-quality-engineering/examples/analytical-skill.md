@@ -12,7 +12,7 @@
 |---|---|---|
 | B01 | 优先覆盖已知支付风险 | [basic-success](../../../skills/zh/testing-types/functional-testing/evals/cases/basic-success.yaml) 有支付、风险排序、边界和异常规则。词语匹配需结合输出语义复核。 |
 | B02 | 信息不完整时标注假设与缺口 | [edge-incomplete-input](../../../skills/zh/testing-types/functional-testing/evals/cases/edge-incomplete-input.yaml) 检查假设和缺口表达，不能单独判定假设是否合理。 |
-| B03 | 按风险排序并覆盖降级 | [edge-risk-priority](../../../skills/zh/testing-types/functional-testing/evals/cases/edge-risk-priority.yaml) 检查优先级和关键链路。历史中文样本出现过措辞误判，见[缺陷记录](../../../evidence/skill-quality/2026-10-03-codex-pilot/FINDINGS.md)。 |
+| B03 | 按风险排序并覆盖降级 | [edge-risk-priority](../../../skills/zh/testing-types/functional-testing/evals/cases/edge-risk-priority.yaml) 检查优先级和关键链路。历史中文样本出现过措辞误判，见[缺陷记录](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/evidence/skill-quality/2026-10-03-codex-pilot/FINDINGS.md)。 |
 
 ## 历史证据与当前结论
 

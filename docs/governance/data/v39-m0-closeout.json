@@ -39,7 +39,7 @@
         "evidence": [
           "docs/SKILL_MATCHING_GUIDE.md",
           "docs/SKILL_MATCHING_REGISTER.md",
-          "docs/governance/PHASE_0_MATCH_MERGE_REVIEW.md"
+          "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/PHASE_0_MATCH_MERGE_REVIEW.md"
         ],
         "coverage": "PARTIAL",
         "action": "ENHANCE",
@@ -63,7 +63,7 @@
         "evidence": [
           "docs/governance/SKILL_EVALUATION_CONTRACT.md",
           "docs/workflows/WORKFLOW_CONTRACT.md",
-          "resources/workflows/schemas/evidence.schema.json"
+          "scripts/schemas/workflows/evidence.schema.json"
         ],
         "coverage": "PARTIAL",
         "action": "ENHANCE",
@@ -283,7 +283,7 @@
         "qd": "QD-25",
         "title": "Release Gate",
         "evidence": [
-          "docs/governance/RELEASE_DOD_V1_4.md",
+          "https://github.com/naodeng/awesome-qa-skills/blob/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance/RELEASE_DOD_V1_4.md",
           "skills/zh/testing-workflows/release-testing-workflow/SKILL.md"
         ],
         "coverage": "FULL",

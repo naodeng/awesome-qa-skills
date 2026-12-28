@@ -1,9 +1,9 @@
 ---
 name: failover-testing
-description: Use this skill when you need evidence-bounded failover-testing analysis and validation preparation; triggers include 故障切换测试 and failover-testing.
+description: Use this skill when checking active/standby traffic transfer, writer fencing and failback safety. Triggers include 故障切换测试 and failover-testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -16,7 +16,8 @@ metadata:
 
 ## 何时使用
 
-- 需要围绕主备切换触发、流量转移、数据一致性和恢复证据设计测试分析或验证准备。
+- 检查主备流量切换、旧主写入隔离和回切条件。
+- 核对服务重启、数据对账和业务恢复时间线时使用 `recovery-testing`。 评估区域灾备预案、备份恢复点与 RPO/RTO 达标证据时使用 `disaster-recovery-testing`。
 - 需要在资料不完整时交付可复核的初版，并明确假设、缺口和人工决策。
 - 需要区分静态设计证据、计划中的验证和已经发生的执行。
 

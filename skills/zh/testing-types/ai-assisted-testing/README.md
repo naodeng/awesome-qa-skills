@@ -11,18 +11,10 @@
 3. 复核 `AIA-##` 发现及来源链；没有真实运行证据的结果保持 `NOT_RUN` 或 `BLOCKED`。
 4. 如果有格式要求（如表格、清单、报告），把要求直接写在需求里。
 
-## 一键安装脚本
+## 安装
 
-在仓库根目录执行：
-
-### macOS / Linux
+推荐使用 `npx skills` 安装中文版。默认安装到当前项目，全局安装可加 `-g`。同一目标只选一种语言。
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang zh --skill ai-assisted-testing
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang zh -Skill ai-assisted-testing
+npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill ai-assisted-testing
 ```

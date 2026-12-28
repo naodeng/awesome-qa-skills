@@ -3,7 +3,7 @@ metadata:
   key: disaster-recovery-testing
 interface:
   display_name: "灾备测试"
-  short_description: "依据输入证据进行灾备测试分析与验证准备"
-  default_prompt: "使用 disaster-recovery-testing 技能，根据已提供证据开展分析，并明确假设、缺口和验证边界。"
+  short_description: "评估区域灾备预案、备份恢复点与 RPO/RTO 达标证据"
+  default_prompt: "请使用 disaster-recovery-testing 技能评估区域灾备预案、备份恢复点与 RPO/RTO 达标证据，区分已验证事实与证据缺口。"
 policy:
   allow_implicit_invocation: true

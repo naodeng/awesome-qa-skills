@@ -782,7 +782,7 @@ skill-change-verification
 
 Pilot 不仅测试 Skill，也测试 SQEM 本身是否实用、成本是否可接受。Pilot 结果进入 SQEM v1.1。
 
-其中附件方法名 `skill-evaluation-design` 映射到仓库现有 canonical Skill `skill-evaluation`；不创建别名目录。这些五个候选是 SQEM 方法论 Pilot，不替换仓库已有的 `requirements-analysis`、`ui-test-playwright` 和 `discover-testing` Pilot 记录；它们的运行状态仍须服从 [既有 Pilot 契约](../governance/SKILL_EVALUATION_PILOTS.md)。
+其中附件方法名 `skill-evaluation-design` 映射到仓库现有 canonical Skill `skill-evaluation`；不创建别名目录。这些五个候选是 SQEM 方法论 Pilot，不替换仓库已有的 `requirements-analysis`、`ui-test-playwright` 和 `discover-testing` Pilot 记录；它们的运行状态仍须服从 [既有 Pilot 契约](../governance/SKILL_EVALUATION_CONTRACT.md#pilot-contracts)。
 
 ## 19. 参考体系
 

@@ -71,7 +71,7 @@ Every composition is optional. Use `discover-testing` when the entry point or se
 | AI Native quality | `rag-retrieval-testing` → `rag-quality-testing` → `llm-hallucination-testing` / `llm-consistency-testing`; use the `prompt-regression` mode in `prompt-testing` for version comparison | Retrieval, grounding, claim evidence, and consistency analysis for RAG and LLM systems |
 | Agent quality and safety | `agent-loop-testing` → `agent-memory-testing` / `agent-permission-testing` → `agent-failure-recovery-testing` / `agent-long-running-testing` / `multi-agent-testing` / `ai-safety-testing` | Agent state, tool permissions, recovery, coordination, long-running, and safety boundaries |
 
-The current Project snapshot shows all 17 v3-v4 Phase 3 Batch 1 cards and 25 Batch 2 cards as `Done`; the repository records delivery artifacts for `Match → RED contract → implementation → quality gate`, but the historical `In Progress → Done` transition remains `UNASSESSED`. `prompt-regression-testing` is delivered as an enhancement mode inside `prompt-testing`, with no alias directory.
+The historical Project snapshot shows all 17 v3-v4 Phase 3 Batch 1 cards and 25 Batch 2 cards as `Done`; the repository records delivery artifacts for `Match → RED contract → implementation → quality gate`, but the historical `In Progress → Done` transition remains `UNASSESSED`. `prompt-regression-testing` is delivered as an enhancement mode inside `prompt-testing`, with no alias directory.
 
 ## Boundaries
 
@@ -88,12 +88,7 @@ The current Project snapshot shows all 17 v3-v4 Phase 3 Batch 1 cards and 25 Bat
 
 ## Navigation
 
-- [Complete index](skills-index.md)
-- [Chinese roadmap](../governance/QA_SKILLS_EVOLUTION_ROADMAP.md)
-- [English roadmap](../governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md)
-- [v1.1 requirement-quality Phase 1](../governance/PHASE_1_REQUIREMENTS_QUALITY_EN.md)
-- [v3-v4 Phase 3](../governance/PHASE_3_V3_V4_EN.md)
-- [v1.0 source-governance baseline and per-package records](../governance/SKILL_GOVERNANCE_V1_EN.md) (static evidence, not runtime quality)
-- [v1.4 Phase 0 closeout](../governance/PHASE_0_V1_4_CLOSEOUT_EN.md) (governance evidence, not release approval)
-- [v1.1–v1.4 Shift Left milestone](../governance/SHIFT_LEFT_MILESTONE_EN.md)
+- [Complete index](skills-index_EN.md)
+- [Governance and release criteria](../governance/SKILL_GOVERNANCE_V1_EN.md) (static evidence, not runtime quality)
 - [Candidate Skill 15-step template](../governance/CANDIDATE_SKILL_15_STEP_TEMPLATE_EN.md)
+- [Governance roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md)

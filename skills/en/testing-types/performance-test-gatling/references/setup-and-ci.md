@@ -1,48 +1,20 @@
-# Gatling Setup and CI Guide
+# Gatling local checks and CI
 
-## 1. Local Setup
-
-### macOS (Homebrew)
-```bash
-brew install gatling
-gatling --help
-```
-
-### Linux (manual)
-1. Download Gatling bundle from the official site.
-2. Unzip and add `bin/gatling` to `PATH`.
-3. Verify:
-```bash
-gatling --help
-```
-
-## 2. Running Simulations
+From the Skill root, confirm the project JDK, Gatling CLI and Scala DSL versions. The CLI must support `--simulation` and `--sources-folder`. Shell syntax checks need no target.
 
 ```bash
-cd scripts
-./run-tests.sh load
-./run-tests.sh stress
-./run-tests.sh spike
-./run-tests.sh soak
-./run-tests.sh smoke
+bash -n scripts/run-tests.sh
 ```
 
-If `gatling` is not in PATH:
+## Execution and acceptance
+
+Set `BASE_URL` only for an authorized isolated environment. Confirm writes, load limits and stop conditions. Select the CLI with `GATLING_BIN` if needed. Run smoke first and use load, stress, spike or soak only within the approved scope. Gatling controls its results directory. Inspect achieved throughput, errors, thresholds and reports before judging business results.
+
 ```bash
-GATLING_BIN=/opt/gatling/bin/gatling ./run-tests.sh load
+export BASE_URL
+bash scripts/run-tests.sh smoke
 ```
 
-## 3. CI Strategy
+CI templates · [GitHub Actions](../examples/ci/github-actions-gatling.yml) · [Jenkins](../examples/ci/Jenkinsfile.gatling)
 
-- PR pipeline:
-  - run `smoke` or light `load`
-  - fail fast on hard assertions
-- Nightly / release pipeline:
-  - run `stress`, `spike`, `soak`
-  - archive full HTML reports and JSON stats
-
-## 4. Artifact Recommendation
-
-- Keep raw Gatling output per run
-- Extract metrics into summary JSON
-- Track trend deltas against last stable baseline
+The templates assume the package is the checkout root and a compatible Gatling CLI is installed on the runner. Adjust the working directory for a nested checkout and configure artifact collection for your actual results path.

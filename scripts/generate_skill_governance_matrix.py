@@ -715,11 +715,11 @@ def render_review_relationship(review: dict[str, object], locale: str) -> str:
     if locale == "zh":
         text = f"{conclusion} 复核：`{candidate}` → {targets}；{review_action(conclusion, locale)}"
         if phase == "v1.6":
-            text += " [v1.6 Phase 1](governance/PHASE_1_MATCH_REVIEW.md)：项目上下文已登记，语义等价仍为 `UNASSESSED`。"
+            text += " [v1.6 Phase 1](SKILL_MATCHING_GUIDE.md)：项目上下文已登记，语义等价仍为 `UNASSESSED`。"
         return text
     text = f"{conclusion} review: `{candidate}` -> {targets}; {review_action(conclusion, locale)}"
     if phase == "v1.6":
-        text += " [v1.6 Phase 1](governance/PHASE_1_MATCH_REVIEW_EN.md): project context is recorded; semantic equivalence remains `UNASSESSED`."
+        text += " [v1.6 Phase 1](SKILL_MATCHING_GUIDE_EN.md): project context is recorded; semantic equivalence remains `UNASSESSED`."
     return text
 
 
@@ -754,9 +754,9 @@ def render_matrix(registry: GovernanceRegistry, locale: str, root: Path | None =
             related_lines = []
         if project_review_rows:
             closeout = (
-                "governance/PROJECT_4_SKILL_CARDS_CLOSEOUT_EN.md"
+                "SKILL_MATCHING_REGISTER_EN.md"
                 if english
-                else "governance/PROJECT_4_SKILL_CARDS_CLOSEOUT.md"
+                else "SKILL_MATCHING_REGISTER.md"
             )
             closeout_text = (
                 f"Project #4 card review: [card decisions and scope limits]({closeout}); "
@@ -813,7 +813,7 @@ def render_matching_register(registry: GovernanceRegistry, locale: str) -> str:
             )
         phase_review = candidate.get("phase_1_review")
         if isinstance(phase_review, dict):
-            phase_target = "governance/PHASE_1_MATCH_REVIEW_EN.md" if english else "governance/PHASE_1_MATCH_REVIEW.md"
+            phase_target = "SKILL_MATCHING_GUIDE_EN.md" if english else "SKILL_MATCHING_GUIDE.md"
             phase_paths = "<br>".join(str(path) for path in phase_review.get("evidence_paths", []))
             source = (
                 f"{source}<br>v1.6 Phase 1: `{phase_review.get('review_id', 'UNASSESSED')}`; "
@@ -822,22 +822,21 @@ def render_matching_register(registry: GovernanceRegistry, locale: str) -> str:
                 f"[{phase_review.get('review_state', 'UNASSESSED')}]({phase_target})<br>"
                 f"Phase 1 evidence:<br>{phase_paths}"
             )
-        lines.append(f"| `{candidate.get('slug', '')}` | `{candidate.get('decision_state', 'UNASSESSED')}` | `{candidate.get('conclusion', 'UNASSESSED')}` | `{candidate.get('target', 'UNASSESSED')}` | {source}<br>{targets} | {evidence_text} | {candidate.get('next_action', 'UNASSESSED')} |")
+        cells = (
+            f"`{candidate.get('slug', '')}`", f"`{candidate.get('decision_state', 'UNASSESSED')}`",
+            f"`{candidate.get('conclusion', 'UNASSESSED')}`", f"`{candidate.get('target', 'UNASSESSED')}`",
+            f"{source}<br>{targets}", evidence_text, str(candidate.get("next_action", "UNASSESSED")),
+        )
+        # Registry 保留原文，仅在 Markdown 表格中转义分隔符与换行。
+        rendered = (re.sub(r"(?<!\\)\|", r"\\|", "<br>".join(cell.splitlines())) for cell in cells)
+        lines.append("| " + " | ".join(rendered) + " |")
     if not registry.candidates:
         lines.append("| _No candidate decisions recorded yet_ | `UNASSESSED` | — | — | Six-field evidence pending | Record evidence before implementation |")
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines) + "\n\n" + render_match_review(registry, locale)
 
 
 def render_match_review(registry: GovernanceRegistry, locale: str) -> str:
     english = locale == "en"
-    switch = "中文" if english else "English"
-    target = "PHASE_0_MATCH_MERGE_REVIEW.md" if english else "PHASE_0_MATCH_MERGE_REVIEW_EN.md"
-    title = "Phase 0 Typical Match / Merge Review" if english else "Phase 0 典型 Match / Merge 映射复核"
-    intro = (
-        "Generated from `docs/governance/skill-governance-registry.yaml`; this is a bounded source review, not semantic, runtime, model, or release evidence."
-        if english else
-        "由 `docs/governance/skill-governance-registry.yaml` 生成；这是有边界的来源复核，不是语义、运行时、模型或发布证据。"
-    )
     reviews = sorted(registry.match_reviews, key=lambda item: str(item.get("candidate", "")))
     counts: dict[str, int] = {}
     for review in reviews:
@@ -856,20 +855,12 @@ def render_match_review(registry: GovernanceRegistry, locale: str) -> str:
             "All rows remain `REVIEWED_WITH_LIMITATION`: the review records names, scope, inputs, outputs, decision logic, and Workflow role where candidate evidence exists, "
             "but does not authorize directory creation, modification, deletion, semantic-equivalence claims, runtime execution, model evaluation, or release approval."
         )
-        evidence_label = "Matching Register / Matrix evidence"
         action_label = "Next action"
         candidate_label = "Candidate"
         conclusion_label = "Conclusion"
         state_label = "Review state"
         target_label = "Target Skills"
         paths_label = "Evidence paths"
-        source_note = (
-            "The Registry is authoritative; the [Matrix](../SKILL_MATRIX_EN.md), [Matching Register](../SKILL_MATCHING_REGISTER_EN.md), and this review are generated views. "
-            "A physical Skill directory is not created by MATCH, MERGE, ENHANCE, or EXISTING alone."
-        )
-        follow_up = (
-            "Next Phase 0 cards remain separate: Deprecation rules, bilingual consistency, and Quality Score/minimum Eval."
-        )
     else:
         summary = (
             f"本次复核覆盖 {len(reviews)} 条映射：EXISTING {counts.get('EXISTING', 0)} 条、MATCH {counts.get('MATCH', 0)} 条、"
@@ -882,34 +873,21 @@ def render_match_review(registry: GovernanceRegistry, locale: str) -> str:
             "所有行均保持 `REVIEWED_WITH_LIMITATION`：候选项有证据时记录名称、目的、输入、输出、决策逻辑和 Workflow 角色，"
             "但不授权创建、修改或删除目录，不证明语义等价、运行效果、模型评测或发布批准。"
         )
-        evidence_label = "Matching Register / Matrix 证据"
         action_label = "后续动作"
         candidate_label = "Candidate"
         conclusion_label = "Conclusion"
         state_label = "Review state"
         target_label = "Target Skills"
         paths_label = "Evidence paths"
-        source_note = (
-            "Registry 是唯一事实源；[Matrix](../SKILL_MATRIX.md)、[Matching Register](../SKILL_MATCHING_REGISTER.md) 和本文均为生成视图。"
-            "单独的 MATCH、MERGE、ENHANCE 或 EXISTING 结论不会创建物理 Skill 目录。"
-        )
-        follow_up = "后续 Phase 0 卡片保持独立：Deprecation 规则、中英文一致性、Quality Score 与最低 Eval。"
     lines = [
-        f'<div align="right"><a href="./{target}">{switch}</a></div>',
+        '<a id="mappings"></a>',
         "",
-        f"# {title}",
-        "",
-        intro,
-        "",
-        "## Scope" if english else "## 范围",
+        "## Match and merge decisions" if english else "## 匹配与合并决策",
         "",
         summary,
         scope,
         "",
-        "## Decision boundary" if english else "## 决策边界",
-        "",
         boundaries,
-        source_note,
         "",
         f"| {candidate_label} | {conclusion_label} | {state_label} | {target_label} | {paths_label} | {action_label} |",
         "| --- | --- | --- | --- | --- | --- |",
@@ -923,14 +901,11 @@ def render_match_review(registry: GovernanceRegistry, locale: str) -> str:
         candidate = str(review.get("candidate", ""))
         targets = "<br>".join(f"`{target}`" for target in review.get("target_skills", []))
         evidence = "<br>".join(str(path) for path in review.get("evidence_paths", []))
-        if candidate in candidate_slugs:
-            register = "../SKILL_MATCHING_REGISTER_EN.md" if english else "../SKILL_MATCHING_REGISTER.md"
-            evidence = f"[Generated candidate evidence]({register})<br>{evidence}"
-        else:
-            matrix = "../SKILL_MATRIX_EN.md" if english else "../SKILL_MATRIX.md"
+        if candidate not in candidate_slugs:
+            matrix = "./SKILL_MATRIX_EN.md" if english else "./SKILL_MATRIX.md"
             evidence = f"[Target package evidence]({matrix})<br>{evidence}"
         if review.get("phase") == "v1.6" and isinstance(phase_reviews.get(candidate), dict):
-            phase_target = "PHASE_1_MATCH_REVIEW_EN.md" if english else "PHASE_1_MATCH_REVIEW.md"
+            phase_target = "SKILL_MATCHING_GUIDE_EN.md" if english else "SKILL_MATCHING_GUIDE.md"
             phase_label = "Phase 1 evidence" if english else "Phase 1 证据"
             evidence += f'<br>[{phase_label}](./{phase_target})'
         lines.append(
@@ -940,16 +915,6 @@ def render_match_review(registry: GovernanceRegistry, locale: str) -> str:
         )
     if not reviews:
         lines.append("| _No focused mappings recorded_ | `UNASSESSED` | `UNASSESSED` | — | Record evidence before review | Record evidence before implementation |")
-    lines.extend([
-        "",
-        "## Reproduction" if english else "## 复现",
-        "",
-        "- `python3 scripts/generate_skill_governance_matrix.py`",
-        "- `python3 scripts/generate_skill_governance_matrix.py --check`",
-        "- `python3 scripts/check_docs_bilingual.py --repo-root .`",
-        "",
-        follow_up,
-    ])
     return "\n".join(lines) + "\n"
 
 
@@ -958,22 +923,15 @@ def output_paths(root: Path, locale: str) -> tuple[Path, Path]:
     return root / f"docs/SKILL_MATRIX{suffix}.md", root / f"docs/SKILL_MATCHING_REGISTER{suffix}.md"
 
 
-def review_output_path(root: Path, locale: str) -> Path:
-    suffix = "" if locale == "zh" else "_EN"
-    return root / f"docs/governance/PHASE_0_MATCH_MERGE_REVIEW{suffix}.md"
-
-
 def check_outputs(root: Path, registry: GovernanceRegistry) -> int:
     stale = []
     for locale in ("zh", "en"):
         matrix_path, register_path = output_paths(root, locale)
-        review_path = review_output_path(root, locale)
         expected = (
             render_matrix(registry, locale, root),
             render_matching_register(registry, locale),
-            render_match_review(registry, locale),
         )
-        for path, content in zip((matrix_path, register_path, review_path), expected):
+        for path, content in zip((matrix_path, register_path), expected):
             if not path.is_file() or path.read_text(encoding="utf-8") != content:
                 stale.append(str(path.relative_to(root)))
     if stale:
@@ -998,13 +956,10 @@ def main() -> int:
         return check_outputs(root, registry)
     for locale in ("zh", "en"):
         matrix_path, register_path = output_paths(root, locale)
-        review_path = review_output_path(root, locale)
         matrix_path.write_text(render_matrix(registry, locale, root), encoding="utf-8")
         register_path.write_text(render_matching_register(registry, locale), encoding="utf-8")
-        review_path.write_text(render_match_review(registry, locale), encoding="utf-8")
         print(f"generated={matrix_path.relative_to(root)}")
         print(f"generated={register_path.relative_to(root)}")
-        print(f"generated={review_path.relative_to(root)}")
     return 0
 
 

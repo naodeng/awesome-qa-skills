@@ -3,7 +3,7 @@ name: distributed-trace-analysis
 description: Use this skill when you need to analyze distributed traces for call paths, latency, errors, and evidence gaps; triggers include 分布式 Trace 分析 and distributed trace analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 同一时钟域内按区间并集扣除同步子 span 得 observed exclusive time；重叠子 span 不能相加。缺 span 时只报可见区间，不能宣称真实独占时间。
 3. 关键路径根据真实依赖顺序和阻塞等待识别；queue time 需 enqueue/dequeue 证据，不把未解释空白都归为排队。
 4. 最慢 span 仅是调查候选，根因需日志/指标/故障实验佐证；缺 span、采样和时钟不确定性分别限制结论。
+
 ## 核心约束
 
 - 相关性不等于根因

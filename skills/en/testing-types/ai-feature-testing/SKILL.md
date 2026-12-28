@@ -3,7 +3,7 @@ name: ai-feature-testing
 description: Use this skill when you need to test an AI-enabled product feature for behavior, safety, and user-impact boundaries; triggers include AI feature testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.8"
+  version: "1.1.9"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -48,6 +48,7 @@ metadata:
 2. Give Human rubric dimensions observable anchors, labelers, disagreement handling, and reference provenance. Calibrate examples before project-defined scores/weights; undefined scoring stays open.
 3. Separate task quality, safety/privacy, required refusal versus answerable controls, and fallback gates. Record source, denominator, and version for each gate; more refusal is not inherently safer.
 4. Missing slice samples or thresholds yield UNKNOWN/open questions. Release recommendations retain unresolved gates and Human decisions; static plans do not establish passed execution.
+
 ## Core Constraints
 
 - do not test only ideal inputs

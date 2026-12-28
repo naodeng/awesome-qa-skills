@@ -50,7 +50,9 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Purpose and Scope
+
 ### 2. Input Audit
+
 ### 3. `ATD-##` Data Synthesis Findings Contract
 
 State artifact_status separately; when this Skill only returns a plan and no dataset was generated or validated, use NOT_RUN.
@@ -58,6 +60,7 @@ State artifact_status separately; when this Skill only returns a plan and no dat
 Each entry includes at least: dataset ID, purpose, schema, strategy, representativeness, privacy handling, edge coverage, leakage check, reproduction parameters, authorization status, verdict, confidence, gaps, and minimum corrections.
 
 ### 4. Privacy and Authorization
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

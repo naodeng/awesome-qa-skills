@@ -1,6 +1,7 @@
 import { SharedArray } from 'k6/data';
 
-const target = __ENV.BASE_URL || 'https://test.k6.io';
+const target = __ENV.BASE_URL;
+if (!target || !/^https?:\/\/[^/\s]+(?:\/\S*)?$/.test(target)) throw new Error('Set BASE_URL to an authorized HTTP(S) test target');
 const envName = __ENV.ENV || 'staging';
 
 export const common = {

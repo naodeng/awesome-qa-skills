@@ -45,12 +45,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Failure and Scope
+
 ### 2. Input Audit
+
 ### 3. `RFD-##` Diagnosis Contract
 
 Each entry includes at least: query ID, symptom, failed layer, an explicit `EVIDENCE` field, counterfactual or substitution result, verdict, confidence, remediation, and residual uncertainty.
 
 ### 4. Layer Evidence and Controlled Substitutions
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

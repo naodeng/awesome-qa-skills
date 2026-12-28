@@ -89,6 +89,7 @@ Unless the user explicitly narrows scope, the result must cover:
 Return results in this order:
 
 ### 1. Task Understanding
+
 - API / domain under test
 - test goal
 - in-scope endpoints or flows
@@ -96,6 +97,7 @@ Return results in this order:
 - input sources and conflict handling
 
 ### 2. Pytest Test Plan or Structure
+
 - proposed tree and file responsibilities
 - fixture inventory (name, scope, role)
 - env var contract (`BASE_URL`, `API_TOKEN`, …)
@@ -103,6 +105,7 @@ Return results in this order:
 - alignment with an existing suite (if any)
 
 ### 3. Priority Coverage
+
 For each P0/P1 case or case group:
 - suggested `test_*.py` and function name
 - method / path (confirmed only)
@@ -112,17 +115,20 @@ For each P0/P1 case or case group:
 - required fixtures or parametrization
 
 ### 4. Fixture and Data Notes
+
 - how auth is obtained/refreshed (if no login endpoint is provided, mark the gap — do not invent a login flow)
 - test-data create / isolation / cleanup
 - parametrization tables (known boundaries only)
 
 ### 5. Execution Suggestions
+
 - local commands: `pytest -m smoke`, `pytest tests/test_orders.py`
 - smoke vs regression scope
 - minimal CI steps and secret variable names
 - release-blocking checks
 
 ### 6. Open Questions
+
 - gaps and assumptions used this round
 
 ## Pre-delivery checklist

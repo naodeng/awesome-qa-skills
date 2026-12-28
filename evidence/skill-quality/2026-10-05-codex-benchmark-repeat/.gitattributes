@@ -1,3 +1,0 @@
-# Preserve captured runner data; curated reports and tests stay checked.
-artifacts/** -text -whitespace
-verification/*.log -text -whitespace

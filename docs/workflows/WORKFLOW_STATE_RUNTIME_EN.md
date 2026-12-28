@@ -60,7 +60,7 @@ python3 scripts/workflow_run_state.py resume \
 - A stage with `permission: write` or `approval_required: true` requires `--confirm --approved-by <identifier>`. The state records the time, scope, and supplied identifier.
 - `--approved-by` is an audit label, not an authenticated identity. External writes, deletion, publishing, and formal release approval still require trusted human confirmation enforced by the Agent Host; the local CLI is not a security authorization boundary.
 
-See the [Workflow Contract](./WORKFLOW_CONTRACT_EN.md) and [Run State Schema](../../resources/workflows/schemas/run-state.schema.json) for field constraints. This is a Python standard-library script and adds no Skill installation dependency.
+See the [Workflow Contract](./WORKFLOW_CONTRACT_EN.md) and [Run State Schema](../../scripts/schemas/workflows/run-state.schema.json) for field constraints. This is a Python standard-library script and adds no Skill installation dependency.
 
 ## Validation
 

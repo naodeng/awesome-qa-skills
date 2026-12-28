@@ -151,7 +151,7 @@ npx skills add https://github.com/alibaba/skill-up/tree/main/skills/skill-upper 
 - leaf Skill 必须可以独立安装或复制，包含自洽的 `SKILL.md`、prompt、metadata 和所需资源。
 - EN/ZH 可以共享 canonical name，但两种语言应保持相同 ID；同一语言内不得重复，默认一个 target 只选一种语言。
 - `description` 同时是触发提示和 discovery metadata，必须说明能力、触发时机和 QA 区分度。
-- `SKILL.md`、prompt、examples、references 和 scripts 不得通过相对链接硬依赖另一个 Skill 的内部文件；安装不应隐式执行脚本。
+- `SKILL.md`、prompt、examples、references 和 scripts 中的相对链接必须在单独复制当前语言包后仍可解析，包括指向 Prompt 的链接。安装不应隐式执行脚本。
 - 提交前运行 `bash scripts/check_skills_quality.sh` 和 `bash scripts/check_skills_cli_compatibility.sh`。
 
 新建或明显修改 Skill 后，还要运行该 Skill 对应的 `skill-up` eval；兼容性 gate 不替代行为评测。

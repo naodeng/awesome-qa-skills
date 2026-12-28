@@ -3,7 +3,7 @@ name: capacity-planning-analysis
 description: Use this skill when you need to assess capacity demand, headroom, constraints, and planning assumptions; triggers include capacity planning analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -48,6 +48,7 @@ metadata:
 2. Estimate only within measured SLO-acceptable regions. CPU percentage cannot linearly predict throughput; unmeasured points remain candidates constrained by downstream saturation/scaling delay.
 3. Under supplied constant-rate/queue assumptions, scaling-wait backlog=max(0,arrivals−validated service rate)×wait seconds; check backlog latency/recovery, not only totals.
 4. Use measured or explicitly conditional capacity after project-specified instance/dependency failure. Missing failure data cannot establish adequate headroom; margin, growth, cost, and acceptance come from the project.
+
 ## Core Constraints
 
 - use ranges instead of false precision when data is missing

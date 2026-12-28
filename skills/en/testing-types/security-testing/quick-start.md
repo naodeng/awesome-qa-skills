@@ -60,3 +60,5 @@ Unless the request narrows scope, cover:
 ## 6. Continue
 
 Add missing evidence and ask the Skill to refine the same artifact. Keep confirmed facts separate from newly introduced assumptions so changes remain reviewable.
+
+[Troubleshooting](references/troubleshooting.md)

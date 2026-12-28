@@ -73,34 +73,43 @@ Unless the user explicitly narrows scope, cover:
 Return in this order:
 
 ### 1. Review Conclusion
+
 - `ai_recommendation`: Pass / Conditional Pass / Reject
 - `human_final_decision: pending`
 - state that this is an AI recommendation and a Human owns the final decision
 - main blockers as a gate asset (if any)
 
 ### 2. Input and Source Coverage
+
 - direct materials, role reports and their `source_id` / `source_role`, missing fields, and conflicts
 
 ### 3. Release Blockers (Blocker)
+
 For each: `Severity | Finding | Evidence | Business impact | Recommended fix`
 
 ### 4. High-Risk Coverage Gaps (Critical / Major)
+
 - positive, negative, boundary, and specialist-risk gaps with suggested Priority and Trace targets
 
 ### 5. Maintainability Findings
+
 - structure, data reuse, step stability, and other maintenance-cost concerns only
 
 ### 6. Low-Value or Duplicate Cases
+
 - cases to merge, remove, or downgrade, with decision evidence; keep separate from maintainability findings
 
 ### 7. Other Major / Minor Findings
+
 - step, expectation, or traceability issues not covered by the four categories above
 
 ### 8. Fix Priority and Retest Order
+
 - fix batches (Blockers first…)
 - retest/regression order after fixes
 
 ### 9. Residual Risks
+
 - areas undecidable due to missing info; accepted risks
 
 ## Quality Bar

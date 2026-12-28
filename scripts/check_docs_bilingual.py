@@ -10,12 +10,13 @@ from urllib.parse import unquote
 
 
 PROJECT_PAIRS = (
+    ("docs/SKILL_MATCHING_GUIDE.md", "docs/SKILL_MATCHING_GUIDE_EN.md"),
+    ("docs/SKILL_MATCHING_REGISTER.md", "docs/SKILL_MATCHING_REGISTER_EN.md"),
     (
         "docs/integrations/SKILLEVALUATOR_INTEGRATION.md",
         "docs/integrations/SKILLEVALUATOR_INTEGRATION_EN.md",
     ),
     ("docs/governance/SKILL_GOVERNANCE_ROADMAP.md", "docs/governance/SKILL_GOVERNANCE_ROADMAP_EN.md"),
-    ("docs/governance/V39_RC_FOLLOWUP_PLAN.md", "docs/governance/V39_RC_FOLLOWUP_PLAN_EN.md"),
     ("docs/reviews/2026-12-19-v22-audit-remediation.md", "docs/reviews/2026-12-19-v22-audit-remediation_EN.md"),
     ("docs/reviews/2026-12-20-v22-business-eval-batches.md", "docs/reviews/2026-12-20-v22-business-eval-batches_EN.md"),
     (
@@ -35,13 +36,10 @@ PROJECT_PAIRS = (
         "docs/contributing/EXTERNAL_SKILL_SUBMISSION_EN.md",
     ),
     ("FAQ.md", "FAQ_EN.md"),
+    ("scripts/INSTALL_SKILLS.md", "scripts/INSTALL_SKILLS_EN.md"),
     ("docs/catalog/skills-index.md", "docs/catalog/skills-index_EN.md"),
     ("docs/catalog/skills-graph.md", "docs/catalog/skills-graph_EN.md"),
     ("docs/catalog/skills-composition.md", "docs/catalog/skills-composition_EN.md"),
-    (
-        "docs/governance/QA_SKILLS_EVOLUTION_ROADMAP.md",
-        "docs/governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md",
-    ),
     (
         "docs/governance/DOCUMENTATION_POLICY.md",
         "docs/governance/DOCUMENTATION_POLICY_EN.md",
@@ -69,10 +67,6 @@ PROJECT_PAIRS = (
     (
         "docs/governance/SKILL_EVALUATION_CONTRACT.md",
         "docs/governance/SKILL_EVALUATION_CONTRACT_EN.md",
-    ),
-    (
-        "docs/governance/SKILL_EVALUATION_PILOTS.md",
-        "docs/governance/SKILL_EVALUATION_PILOTS_EN.md",
     ),
     (
         "docs/skill-quality-engineering/README.md",
@@ -107,7 +101,6 @@ PROJECT_PAIRS = (
     ("docs/skill-quality-engineering/templates/JUDGE_CALIBRATION_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/JUDGE_CALIBRATION_TEMPLATE.md"),
     ("docs/skill-quality-engineering/templates/PILOT_DECISION_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/PILOT_DECISION_TEMPLATE.md"),
     ("docs/skill-quality-engineering/WORKED_EXAMPLE.md", "docs/skill-quality-engineering/WORKED_EXAMPLE_EN.md"),
-    ("docs/skill-quality-engineering/CURRENT_EVIDENCE_REVIEW.md", "docs/skill-quality-engineering/CURRENT_EVIDENCE_REVIEW_EN.md"),
     ("docs/skill-quality-engineering/PRACTICE_GUIDE.md", "docs/skill-quality-engineering/PRACTICE_GUIDE_EN.md"),
     ("docs/skill-quality-engineering/templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE.md"),
     ("docs/skill-quality-engineering/templates/SKILL_EVIDENCE_REPORT_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md"),
@@ -128,217 +121,20 @@ PROJECT_PAIRS = (
         "docs/governance/SKILL_VERSION_HISTORY_EN.md",
     ),
     (
-        "docs/governance/ENHANCEMENT_SPRINT.md",
-        "docs/governance/ENHANCEMENT_SPRINT_EN.md",
-    ),
-    (
         "docs/governance/CANDIDATE_SKILL_15_STEP_TEMPLATE.md",
         "docs/governance/CANDIDATE_SKILL_15_STEP_TEMPLATE_EN.md",
-    ),
-    (
-        "docs/governance/SHIFT_LEFT_MILESTONE.md",
-        "docs/governance/SHIFT_LEFT_MILESTONE_EN.md",
-    ),
-    (
-        "docs/governance/PHASE_0_V1_4_CLOSEOUT.md",
-        "docs/governance/PHASE_0_V1_4_CLOSEOUT_EN.md",
-    ),
-    (
-        "docs/governance/PHASE_0_MATCH_MERGE_REVIEW.md",
-        "docs/governance/PHASE_0_MATCH_MERGE_REVIEW_EN.md",
-    ),
-    (
-        "docs/governance/RELEASE_DOD_V1_0.md",
-        "docs/governance/RELEASE_DOD_V1_0_EN.md",
-    ),
-    (
-        "docs/governance/RELEASE_DOD_V1_4.md",
-        "docs/governance/RELEASE_DOD_V1_4_EN.md",
-    ),
-    ("docs/reviews/2026-08-29-new-skills-audit.md", "docs/reviews/2026-08-29-new-skills-audit_EN.md"),
-    (
-        "docs/reviews/2026-08-30-all-testing-skills-audit.md",
-        "docs/reviews/2026-08-30-all-testing-skills-audit_EN.md",
-    ),
-    (
-        "docs/reviews/2026-09-10-requirement-strategy-governance.md",
-        "docs/reviews/2026-09-10-requirement-strategy-governance_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-06-all-skills-review.md",
-        "docs/reviews/2026-10-06-all-skills-review_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-07-all-skills-repair-review.md",
-        "docs/reviews/2026-10-07-all-skills-repair-review_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-07-review-runtime-followup.md",
-        "docs/reviews/2026-10-07-review-runtime-followup_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-08-review-runtime-continuation.md",
-        "docs/reviews/2026-10-08-review-runtime-continuation_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-09-free-qa-skills-learning-review.md",
-        "docs/reviews/2026-10-09-free-qa-skills-learning-review_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-16-ai-native-qa-development-landscape.md",
-        "docs/reviews/2026-10-16-ai-native-qa-development-landscape_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-16-all-skills-review-update.md",
-        "docs/reviews/2026-10-16-all-skills-review-update_EN.md",
-    ),
-    (
-        "docs/reviews/2026-10-25-github-qa-skills-iteration-research.md",
-        "docs/reviews/2026-10-25-github-qa-skills-iteration-research_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-23-ai-native-qa-skill-gap-review.md",
-        "docs/reviews/2026-11-23-ai-native-qa-skill-gap-review_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md",
-        "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-first-batch.md",
-        "docs/reviews/2026-11-30-v3.9-rc-first-batch_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-batch-2.md",
-        "docs/reviews/2026-11-30-v3.9-rc-batch-2_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-batch-3.md",
-        "docs/reviews/2026-11-30-v3.9-rc-batch-3_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-batch-4.md",
-        "docs/reviews/2026-11-30-v3.9-rc-batch-4_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness.md",
-        "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-eval-results.md",
-        "docs/reviews/2026-11-30-v3.9-rc-eval-results_EN.md",
-    ),
-    (
-        "docs/governance/V39_RC_MASTER_PLAN.md",
-        "docs/governance/V39_RC_MASTER_PLAN_EN.md",
-    ),
-    (
-        "docs/governance/V39_RC_NEXT_ROUND_PLAN.md",
-        "docs/governance/V39_RC_NEXT_ROUND_PLAN_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-01-explore-round-closeout.md",
-        "docs/reviews/2026-12-01-explore-round-closeout_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-m0-closeout.md",
-        "docs/reviews/2026-11-30-v3.9-rc-m0-closeout_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-batch-5.md",
-        "docs/reviews/2026-11-30-v3.9-rc-batch-5_EN.md",
-    ),
-    (
-        "docs/reviews/2026-11-30-v3.9-rc-batch-6.md",
-        "docs/reviews/2026-11-30-v3.9-rc-batch-6_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md",
-        "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review_EN.md",
     ),
     (
         "docs/reviews/2026-12-06-v39-p1-capability-overlap-review.md",
         "docs/reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md",
     ),
     (
-        "docs/reviews/2026-12-06-v39-script-grader-calibration.md",
-        "docs/reviews/2026-12-06-v39-script-grader-calibration_EN.md",
-    ),
-    (
         "docs/reviews/2026-12-07-v39-qa115-dependency-eval.md",
         "docs/reviews/2026-12-07-v39-qa115-dependency-eval_EN.md",
     ),
     (
-        "docs/reviews/2026-12-07-v39-w3-stability-sampling.md",
-        "docs/reviews/2026-12-07-v39-w3-stability-sampling_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-14-v39-human-judge-calibration/README.md",
-        "docs/reviews/2026-12-14-v39-human-judge-calibration/README_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-14-v39-quality-score-batch-01.md",
-        "docs/reviews/2026-12-14-v39-quality-score-batch-01_EN.md",
-    ),
-    (
         "docs/reviews/2026-12-14-v39-quality-score-final.md",
         "docs/reviews/2026-12-14-v39-quality-score-final_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-15-v39-canonical-score-followup.md",
-        "docs/reviews/2026-12-15-v39-canonical-score-followup_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-15-v39-independent-review-preparation.md",
-        "docs/reviews/2026-12-15-v39-independent-review-preparation_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-15-v39-judge-assisted-recheck.md",
-        "docs/reviews/2026-12-15-v39-judge-assisted-recheck_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-15-v39-judge-calibration.md",
-        "docs/reviews/2026-12-15-v39-judge-calibration_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-15-v39-judge-human-submission.md",
-        "docs/reviews/2026-12-15-v39-judge-human-submission_EN.md",
-    ),
-    (
-        "docs/reviews/2026-12-15-v39-judge-remediation.md",
-        "docs/reviews/2026-12-15-v39-judge-remediation_EN.md",
-    ),
-    (
-        "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design.md",
-        "docs/superpowers/specs/2026-08-29-four-stage-qa-skills-evolution-design_EN.md",
-    ),
-    (
-        "docs/superpowers/plans/2026-08-29-four-stage-qa-skills-evolution.md",
-        "docs/superpowers/plans/2026-08-29-four-stage-qa-skills-evolution_EN.md",
-    ),
-    (
-        "docs/superpowers/specs/2026-08-29-bilingual-lifecycle-navigation-design.md",
-        "docs/superpowers/specs/2026-08-29-bilingual-lifecycle-navigation-design_EN.md",
-    ),
-    (
-        "docs/superpowers/plans/2026-08-29-bilingual-lifecycle-navigation.md",
-        "docs/superpowers/plans/2026-08-29-bilingual-lifecycle-navigation_EN.md",
-    ),
-    (
-        "docs/superpowers/specs/2026-08-29-project-structure-and-bilingual-docs-design.md",
-        "docs/superpowers/specs/2026-08-29-project-structure-and-bilingual-docs-design_EN.md",
-    ),
-    (
-        "docs/superpowers/plans/2026-08-29-project-structure-and-bilingual-docs.md",
-        "docs/superpowers/plans/2026-08-29-project-structure-and-bilingual-docs_EN.md",
-    ),
-    (
-        "docs/superpowers/plans/2026-09-10-v1-governance-closeout.md",
-        "docs/superpowers/plans/2026-09-10-v1-governance-closeout_EN.md",
-    ),
-    (
-        "docs/superpowers/plans/2026-09-16-v1-4-closeout.md",
-        "docs/superpowers/plans/2026-09-16-v1-4-closeout_EN.md",
     ),
     (
         "docs/integrations/SKILLS_CLI_INTEGRATION.md",
@@ -360,7 +156,8 @@ MAINTAINED_NAMES = {
 }
 
 SKILL_MARKER = re.compile(r"<!--\s*data-skill:([a-z0-9-]+)\s*-->")
-MARKDOWN_LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]*)\)")
+MARKDOWN_LINK = re.compile(r"\[[^\]]*\]\(([^)]*)\)")
+HTML_LINK = re.compile(r"""<a\s+[^>]*?\bhref\s*=\s*["']([^"']*)["']""", re.IGNORECASE)
 FENCED_CODE = re.compile(r"```.*?```|~~~.*?~~~", re.DOTALL)
 
 
@@ -380,9 +177,93 @@ def maintained_skill_markdown(root: Path, lang: str) -> set[Path]:
     return found
 
 
+def project_pairs(root: Path) -> list[tuple[str, str]]:
+    """固定入口即使两端同时丢失也会报错。新文档从任一语言自动发现。"""
+    pairs = set(PROJECT_PAIRS)
+    known = {name for pair in pairs for name in pair}
+    for path in (root / "docs").rglob("*.md"):
+        rel = path.relative_to(root).as_posix()
+        if rel in known or rel.startswith("docs/generated/"):
+            continue
+        stem = rel.removesuffix(".md").removesuffix("_EN")
+        pairs.add((stem + ".md", stem + "_EN.md"))
+    return sorted(pairs)
+
+
+def check_installation_docs(root: Path, paths: tuple[str, ...]) -> list[str]:
+    """防止复活按包生成的脚本，核对安装命令的来源语言和包名。"""
+    findings = []
+    for path in ("scripts/generate-install-shortcuts.sh", "scripts/tests/test_install_shortcuts.py"):
+        if (root / path).exists():
+            findings.append(f"retired installer artifact: {path}")
+    if any(p.is_file() for p in (root / "installers").rglob("*")):
+        findings.append("retired per-Skill installers directory")
+    sources = {
+        "en": "naodeng/awesome-qa-skills",
+        "zh": "https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh",
+    }
+    for rel in paths:
+        doc = root / rel
+        if rel.startswith(("docs/reviews/", "evidence/")) or not doc.is_file():
+            continue
+        text = doc.read_text(encoding="utf-8")
+        if re.search(r"(?<![\w-])installers[/\\]|generate-install-shortcuts\.sh", text):
+            findings.append(f"retired installer reference in {rel}")
+        if rel in {"README.md", "README_EN.md", "scripts/INSTALL_SKILLS.md", "scripts/INSTALL_SKILLS_EN.md"}:
+            for lang, source in sources.items():
+                if f"npx skills add {source} --skill functional-testing" not in text.splitlines():
+                    findings.append(f"missing {lang} CLI example in {rel}")
+        leaf = re.fullmatch(r"skills/(zh|en)/[^/]+/([^/]+)/README\.md", rel)
+        if leaf:
+            lang, name = leaf.groups()
+            expected = f"npx skills add {sources[lang]} --skill {name}"
+            commands = re.findall(r"^[ \t]*npx skills add [^\n]+", text, re.M)
+            has_install = re.search(r"^## (?:安装|Installation)$", text, re.M)
+            invalid = any(not (cmd.strip() + " ").startswith(expected + " ") for cmd in commands)
+            if "install-skills-" in text or (has_install and not commands) or invalid:
+                findings.append(f"incorrect Skill install command in {rel}: expected {expected}")
+    return findings
+
+
+def check_process_artifacts(root: Path) -> list[str]:
+    """拦截历史草稿、冻结副本和原始运行输出，保留可复核的摘要。"""
+    findings = []
+    if any(path.is_file() and path.name != ".DS_Store" for path in (root / "resources").rglob("*")):
+        findings.append("retired resources/ directory: keep contracts and test fixtures under scripts/")
+    for pattern in ("docs/governance/PHASE_[013]_*.md", "docs/governance/RELEASE_DOD_V1_*.md",
+                    "docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT*.md", "scripts/generate_v14_closeout.py",
+                    "scripts/generate_project_4_skill_card_closeout.py"):
+        for path in sorted(root.glob(pattern)):
+            if path.is_file():
+                findings.append(f"retired process view: {path.relative_to(root).as_posix()}")
+    for folder in ("docs/archive", "docs/superpowers", "docs/reviews", "evidence/skill-quality"):
+        for path in sorted((root / folder).rglob("*")):
+            if not path.is_file() or path.name == ".DS_Store":
+                continue
+            parts = path.relative_to(root / folder).parts
+            if (folder in {"docs/archive", "docs/superpowers"} or "frozen-packages" in parts
+                    or path.name in {"transcript.json", "events.jsonl", "console.log"}
+                    or (folder == "evidence/skill-quality" and {"artifacts", "reproduction"} & set(parts[:-1]))):
+                findings.append(f"process artifact in repository: {path.relative_to(root).as_posix()}")
+    return findings
+
+
+def link_targets(document: Path) -> list[str]:
+    text = FENCED_CODE.sub("", document.read_text(encoding="utf-8"))
+    return MARKDOWN_LINK.findall(text) + HTML_LINK.findall(text)
+
+
+def has_switch(document: Path, peer: Path) -> bool:
+    for target in link_targets(document):
+        path = unquote(target.split("#", 1)[0].split("?", 1)[0])
+        if path.endswith(peer.name) and (document.parent / path).resolve() == peer.resolve():
+            return True
+    return False
+
+
 def check_project_pairs(root: Path) -> list[str]:
     findings: list[str] = []
-    for primary_rel, english_rel in PROJECT_PAIRS:
+    for primary_rel, english_rel in project_pairs(root):
         primary = root / primary_rel
         english = root / english_rel
         if not primary.is_file():
@@ -391,31 +272,68 @@ def check_project_pairs(root: Path) -> list[str]:
         if not english.is_file():
             findings.append(f"missing English mirror: {english_rel}")
             continue
-        if Path(english_rel).name not in primary.read_text(encoding="utf-8"):
+        if not has_switch(primary, english):
             findings.append(f"missing English switch link: {primary_rel}")
-        if Path(primary_rel).name not in english.read_text(encoding="utf-8"):
+        if not has_switch(english, primary):
             findings.append(f"missing Chinese switch link: {english_rel}")
     return findings
 
 
+def check_registry_sources(root: Path) -> list[str]:
+    """Registry 的来源包含自由文本。即使文档双端同时删除，也要检查本地来源。"""
+    registry = root / "docs/governance/skill-governance-registry.yaml"
+    if not registry.is_file():
+        return ["missing governance registry"]
+    sources = set(re.findall(r"(?<![\w/])docs/[\w./-]+?\.md\b", registry.read_text(encoding="utf-8")))
+    return [f"missing registry source: {name}" for name in sorted(sources) if not (root / name).is_file()]
+
+
+def section_ids(document: Path) -> set[str]:
+    """识别项目采用的 Markdown 标题、重名标题后缀和显式 HTML ID。"""
+    text = FENCED_CODE.sub("", document.read_text(encoding="utf-8"))
+    anchors = set(re.findall(r"""<[^>]+\sid=["']([^"']+)["']""", text))
+    for heading in re.findall(r"^#{1,6}[ \t]+(.+)$", text, re.MULTILINE):
+        title = re.sub(r"<[^>]+>", "", heading.strip().lower())
+        slug = re.sub(r"[^\w -]", "", title).replace(" ", "-")
+        candidate = slug
+        number = 0
+        while candidate in anchors:
+            number += 1
+            candidate = f"{slug}-{number}"
+        anchors.add(candidate)
+    return anchors
+
+
 def check_relative_links(root: Path, paths: tuple[str, ...]) -> list[str]:
     findings: list[str] = []
+    sections: dict[Path, set[str]] = {}
+    root = root.resolve()
     for rel in paths:
         document = root / rel
         if not document.is_file():
             continue
-        text = FENCED_CODE.sub("", document.read_text(encoding="utf-8"))
-        for raw_target in MARKDOWN_LINK.findall(text):
+        for raw_target in link_targets(document):
             parts = raw_target.strip().strip("<>").split(maxsplit=1)
             if not parts:
                 findings.append(f"empty relative link in {rel}")
                 continue
             target = parts[0]
-            if target.startswith(("#", "/", "http://", "https://", "mailto:")):
+            if target.startswith(("/", "http://", "https://", "mailto:")):
                 continue
-            path_part = unquote(target.split("#", 1)[0].split("?", 1)[0])
-            if path_part and not (document.parent / path_part).resolve().exists():
+            location, _, fragment = target.partition("#")
+            path_part = unquote(location.split("?", 1)[0])
+            dest = (document.parent / path_part).resolve() if path_part else document
+            if not dest.is_relative_to(root) or not dest.exists():
                 findings.append(f"broken relative link in {rel}: {target}")
+            elif fragment and dest.suffix == ".md" and dest.is_file():
+                anchor = unquote(fragment)
+                if re.fullmatch(r"L\d+(?:-L?\d+)?", anchor):
+                    findings.append(f"unstable document line link in {rel}: {target}")
+                    continue
+                if dest not in sections:
+                    sections[dest] = section_ids(dest)
+                if anchor not in sections[dest]:
+                    findings.append(f"missing section in {rel}: {target}")
     return findings
 
 
@@ -424,6 +342,57 @@ def check_skill_parity(root: Path) -> list[str]:
     en = maintained_skill_markdown(root, "en")
     findings = [f"missing English Skill document: {p}" for p in sorted(zh - en)]
     findings.extend(f"missing Chinese Skill document: {p}" for p in sorted(en - zh))
+    return findings
+
+
+def check_skill_indexes(root: Path) -> list[str]:
+    """总索引必须逐项指向两种语言的真实包，允许专题分组，不允许漏项或乱序。"""
+    findings = []
+    packages = {
+        lang: {p.parent.relative_to(root / "skills" / lang).as_posix()
+               for p in (root / "skills" / lang).glob("*/*/SKILL.md")}
+        for lang in ("zh", "en")
+    }
+    row = re.compile(r"\| `([\w-]+)` \| \[中文\]\(\.\./\.\./skills/zh/([\w-]+)/\1/\) "
+                     r"\| \[English\]\(\.\./\.\./skills/en/\2/\1/\) \|")
+    sections = ("testing-workflows", "testing-types", "skill-engineering")
+    counts = [sum(path.startswith(section + "/") for path in packages["zh"]) for section in sections]
+    total = sum(counts)
+    order = []
+    for suffix in ("", "_EN"):
+        index = root / f"docs/catalog/skills-index{suffix}.md"
+        if not index.is_file():
+            findings.append(f"missing index: {index.name}")
+            continue
+        rows = []
+        text = index.read_text(encoding="utf-8")
+        # 目录摘要按三类、单语言总数、双语总数排列。缺少摘要时仍校验表格。
+        for summary in re.findall(r"^(?:每种语言包含|Each language contains).+", text, re.M):
+            actual = [int(n) for n in re.findall(r"\d+", summary.split("。")[0].split(". ")[0])]
+            if actual != [*counts, total, total * 2]:
+                findings.append(f"stale package counts in {index.name}: {actual}")
+        readme = root / f"README{suffix}.md"
+        if readme.is_file():
+            column = re.findall(r"^\| [^|]+ \| (\d+) (?:/ 语言|per language) \|", readme.read_text(encoding="utf-8"), re.M)
+            if list(map(int, column)) != counts:
+                findings.append(f"stale category counts in {readme.name}: expected {counts}")
+        for line in text.splitlines():
+            if not line.startswith("| `"):
+                continue
+            match = row.fullmatch(line)
+            if not match:
+                findings.append(f"invalid package links in {index.name}: {line}")
+                continue
+            rows.append(f"{match[2]}/{match[1]}")
+        paths = set(rows)
+        if len(rows) != len(paths):
+            findings.append(f"duplicate package in {index.name}")
+        for lang, expected in packages.items():
+            if paths != expected:
+                findings.append(f"{index.name} differs from {lang}: {sorted(paths ^ expected)}")
+        order.append(rows)
+    if len(order) == 2 and order[0] != order[1]:
+        findings.append("bilingual catalog order differs")
     return findings
 
 
@@ -465,12 +434,22 @@ def check_chinese_readme_metadata_leak(root: Path) -> list[str]:
 
 
 def validate(root: Path) -> list[str]:
-    project_paths = tuple(path for pair in PROJECT_PAIRS for path in pair)
+    project_paths = {path for pair in project_pairs(root) for path in pair}
+    # 包内示例与参考资料也可能指向已迁移的章节。
+    for path in (root / "skills").rglob("*.md"):
+        rel = path.relative_to(root)
+        if "node_modules" not in rel.parts and not any(part.endswith("-workspace") for part in rel.parts):
+            project_paths.add(rel.as_posix())
+    paths = tuple(sorted(project_paths))
     return (
         check_project_pairs(root)
-        + check_relative_links(root, project_paths)
+        + check_relative_links(root, paths)
+        + check_installation_docs(root, (*paths, "AGENTS.md"))
+        + check_process_artifacts(root)
+        + check_registry_sources(root)
         + check_skill_parity(root)
         + check_catalog(root)
+        + check_skill_indexes(root)
         + check_chinese_readme_metadata_leak(root)
     )
 

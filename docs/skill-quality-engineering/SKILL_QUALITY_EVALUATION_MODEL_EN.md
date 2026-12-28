@@ -774,7 +774,7 @@ skill-change-verification
 
 The Pilot should measure both Skill quality and SQEM practicality. Pilot results should feed into SQEM v1.1.
 
-The attachment method name `skill-evaluation-design` maps to the existing canonical repository Skill `skill-evaluation`; no alias directory is created. These five candidates are SQEM methodology Pilots. They do not replace the repository's existing `requirements-analysis`, `ui-test-playwright`, and `discover-testing` Pilot records; their execution status remains governed by the [existing Pilot contract](../governance/SKILL_EVALUATION_PILOTS_EN.md).
+The attachment method name `skill-evaluation-design` maps to the existing canonical repository Skill `skill-evaluation`; no alias directory is created. These five candidates are SQEM methodology Pilots. They do not replace the repository's existing `requirements-analysis`, `ui-test-playwright`, and `discover-testing` Pilot records; their execution status remains governed by the [existing Pilot contract](../governance/SKILL_EVALUATION_CONTRACT_EN.md#pilot-contracts).
 
 ## 19. Reference Families
 

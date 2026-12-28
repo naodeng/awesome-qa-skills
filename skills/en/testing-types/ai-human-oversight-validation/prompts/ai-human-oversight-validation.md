@@ -53,12 +53,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `AHO-##` Human Oversight Finding Contract
 
 Every finding must include: finding ID, action and risk, gate and trigger condition, review material, decision record, override and stop, escalation, accountability, rubber-stamping signal, verdict, confidence, gap, and minimum fix.
 
 ### 4. Drills, Residual Risk, and Evidence Gaps
+
 ### 5. Human Decisions
 
 Keep facts, evidence-backed inferences, verdicts, and pending decisions separate; tables, JSON, and CSV keep the same fields and enums.

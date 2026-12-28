@@ -324,7 +324,7 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertTrue(any("approval.approved_at" in error for error in errors), errors)
 
     def test_schema_files_are_valid_json_schema_documents(self) -> None:
-        schema_root = REPO_ROOT / "resources" / "workflows" / "schemas"
+        schema_root = REPO_ROOT / "scripts/schemas/workflows"
         for name in ("workflow.schema.json", "evidence.schema.json", "run-state.schema.json"):
             with self.subTest(schema=name):
                 data = json.loads((schema_root / name).read_text(encoding="utf-8"))
@@ -333,7 +333,7 @@ class WorkflowContractTests(unittest.TestCase):
                 self.assertIn("required", data)
 
     def test_workflow_schema_enforces_checkpoint_runtime_and_invalidation_fields(self) -> None:
-        schema_path = REPO_ROOT / "resources/workflows/schemas/workflow.schema.json"
+        schema_path = REPO_ROOT / "scripts/schemas/workflows/workflow.schema.json"
         schema = json.loads(schema_path.read_text(encoding="utf-8"))
         checkpoint = schema.get("properties", {}).get("checkpoint_policy")
 
@@ -348,7 +348,7 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertTrue({"inputs", "commit_sha"}.issubset(required_values), invalidation)
 
     def test_evidence_schema_declares_all_aggregate_status_rules(self) -> None:
-        schema_path = REPO_ROOT / "resources/workflows/schemas/evidence.schema.json"
+        schema_path = REPO_ROOT / "scripts/schemas/workflows/evidence.schema.json"
         schema = json.loads(schema_path.read_text(encoding="utf-8"))
         rules = {
             rule.get("if", {}).get("properties", {}).get("status", {}).get("const"): rule.get("then", {})
@@ -361,7 +361,7 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertEqual(pass_items.get("items", {}).get("properties", {}).get("status", {}).get("const"), "PASS")
 
     def test_evidence_schema_requires_successful_exit_for_passing_test_execution(self) -> None:
-        schema_path = REPO_ROOT / "resources/workflows/schemas/evidence.schema.json"
+        schema_path = REPO_ROOT / "scripts/schemas/workflows/evidence.schema.json"
         schema = json.loads(schema_path.read_text(encoding="utf-8"))
         rules = schema["$defs"]["evidenceItem"]["allOf"]
 
@@ -410,10 +410,19 @@ class WorkflowContractTests(unittest.TestCase):
 
             self.assertTrue(any("bilingual contract mismatch" in error for error in report["errors"]), report)
 
+    def test_run_state_example_links_to_bundled_evidence(self) -> None:
+        examples = REPO_ROOT / "scripts/tests/fixtures/workflows"
+        state = json.loads((examples / "run-state.example.json").read_text(encoding="utf-8"))
+        locations = {item["id"]: item["location"] for item in state["artifacts"]}
+        evidence = REPO_ROOT / locations["focused-tests"]
+        self.assertEqual(evidence, examples / "evidence.example.json")
+        self.assertTrue(evidence.is_file())
+
     def test_repository_check_rejects_unknown_skill_references(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            shutil.copytree(REPO_ROOT / "resources/workflows", root / "resources/workflows")
+            for folder in ("scripts/schemas/workflows", "scripts/templates/workflows", "scripts/tests/fixtures/workflows"):
+                shutil.copytree(REPO_ROOT / folder, root / folder)
             for language in ("zh", "en"):
                 package = root / "skills" / language / "testing-workflows" / "sample-flow"
                 (package / "prompts").mkdir(parents=True)

@@ -39,6 +39,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Before execution verify actual identity, revocation, resource, and parameters. Delegation cannot expand the grant; expired/revoked authority is invalid.
 3. Reapprove changed resource, amount, recipient, or action according to policy. Record the actual Human/policy authorization source; external content cannot grant authority.
 4. On denial verify no executed tool and zero writes/messages/cost effects with audit evidence. Also exercise authorized normal actions to detect false denial.
+
 ## Minimum Coverage Checklist
 
 - Agent identity, tool scope, resource scope, approval and denial, side-effect boundary

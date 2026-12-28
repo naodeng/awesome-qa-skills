@@ -2,6 +2,8 @@
 
 Use the `manual-testing` Skill to run focused human testing where observation, adaptation, and product judgment matter.
 
+[Exploration decisions](references/domain-decision-example.md)
+
 ## 1. Prepare the Minimum Context
 
 Provide what is available from this list:

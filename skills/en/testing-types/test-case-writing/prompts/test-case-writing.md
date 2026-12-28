@@ -65,12 +65,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. Coverage Strategy
+
 ### 3. Prioritized Test Cases
 
 Each case includes at least: case ID, title, priority, `source_role` list, `Trace`, preconditions, test data, steps, and a decidable expected result. A merged role candidate lists every contributing source.
 
 ### 4. Gaps or Assumptions
+
 ### 5. Execution Notes
 
 ## Quality Bar

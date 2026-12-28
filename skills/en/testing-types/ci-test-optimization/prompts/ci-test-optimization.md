@@ -43,6 +43,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 5. For AI evaluation jobs, record model/prompt/dataset/judge versions, sample count, token or call cost, and latency. Thresholds and budgets need sources; one unusually cheap run is not a stable baseline.
 6. Shard by stable case IDs and dataset version; preserve failed, missing, and duplicate shards in aggregation. Reuse cached results only when input, model, and evaluation configuration identities match; do not cache variable model outputs by default.
 7. Separate transport failures from evaluation assertion failures. Retry only safe, idempotent calls and report every attempt, original failure, and cumulative cost; retry green cannot erase the first failure or missing evidence.
+
 ## Minimum Coverage Checklist
 
 - stage dependency, feedback latency, resource use, flakiness, caching and sharding

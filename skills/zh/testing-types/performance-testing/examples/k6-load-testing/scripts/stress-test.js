@@ -32,7 +32,8 @@ export const options = {
   },
 };
 
-const BASE_URL = __ENV.BASE_URL || 'https://test.k6.io';
+const BASE_URL = __ENV.BASE_URL;
+if (!BASE_URL || !/^https?:\/\/[^/\s]+(?:\/\S*)?$/.test(BASE_URL)) throw new Error('请设置已授权的 HTTP(S) 测试目标 BASE_URL');
 
 export default function () {
   const res = http.get(`${BASE_URL}/`);

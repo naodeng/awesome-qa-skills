@@ -3,7 +3,7 @@ name: ai-e2e-test-generation
 description: Use this skill when end-to-end test cases must be generated from a user journey and self-assessed for journey scope, preconditions and state, selector strategy, wait strategy, flake control, assertions, and evidence; triggers include AI 端到端测试生成, E2E 测试生成, 用户旅程测试生成, AI E2E test generation, and end-to-end test case generation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

@@ -14,7 +14,7 @@
 - 掌握至少一门编程语言（JavaScript/Python/Java）
 - 了解 Web 技术基础（HTML、CSS、JavaScript）
 - 熟悉测试基础概念
-- 完成 [功能测试教程](references/local/testing-types-functional-testing-tutorial.md)
+- 完成 功能测试（可另选 `functional-testing`）
 
 ## 📖 教程内容
 
@@ -655,16 +655,19 @@ docker-compose up --abort-on-container-exit
 ## 🎓 练习任务
 
 ### 初级练习
+
 1. 为一个简单的表单创建 Page Object
 2. 实现基本的数据驱动测试
 3. 添加测试报告生成
 
 ### 中级练习
+
 1. 构建完整的 POM 框架
 2. 实现关键字驱动测试
 3. 集成测试到 CI/CD
 
 ### 高级练习
+
 1. 实现混合测试框架（POM + 数据驱动 + 关键字驱动）
 2. 添加并行测试和测试分片
 3. 实现自定义测试报告和仪表板
@@ -685,14 +688,17 @@ docker-compose up --abort-on-container-exit
 ## ❓ 常见问题
 
 ### Q: 何时使用 POM 模式？
+
 A: 当你有多个测试用例需要操作同一个页面时，使用 POM 可以提高代码复用性和可维护性。
 
 ### Q: 数据驱动和关键字驱动有什么区别？
+
 A: 
 - 数据驱动：相同的测试逻辑，不同的测试数据
 - 关键字驱动：将测试步骤抽象为关键字，非技术人员也能编写测试
 
 ### Q: 如何提高测试执行速度？
+
 A: 
 - 使用并行执行
 - 优化等待策略
@@ -702,9 +708,9 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [性能测试教程](references/local/testing-types-performance-testing-tutorial.md)
-- 探索 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
-- 查看 [移动测试教程](references/local/testing-types-mobile-testing-tutorial.md)
+- 学习 性能测试（可另选 `performance-testing`）
+- 评估权限与数据暴露风险，可另选 `security-testing`
+- 查看 移动测试（可另选 `mobile-testing`）
 
 ---
 

@@ -18,7 +18,7 @@
 ## 当前覆盖
 
 - 按 canonical name 比对两种语言的包与[目录](../catalog/skills-index.md)，每对只计一次。
-- `testing-workflows` 当前 15 个工作流包必须在双语安装/Eval 清单中逐项出现。
+- `testing-workflows` 的每个工作流包必须在[双语安装/Eval 清单](WORKFLOW_EVAL_INSTALL_SYNC.md)中恰好出现一次，顺序一致，两侧路径和 Eval 文件与实际包一致。
 - 生成治理视图由 Registry、虚拟 Domain manifest 和生成器共同决定；任何源变更都必须重新生成并执行 `--check`。
 
 ## 质量门禁
@@ -36,4 +36,4 @@ bash scripts/check_skills_quality.sh
 
 - [双语文档维护策略](./DOCUMENTATION_POLICY.md)
 - [Workflow/Eval 安装同步清单](./WORKFLOW_EVAL_INSTALL_SYNC.md)
-- [v1.4 收口](./PHASE_0_V1_4_CLOSEOUT.md)
+- [发布验收](./SKILL_GOVERNANCE_V1.md#release-checks)

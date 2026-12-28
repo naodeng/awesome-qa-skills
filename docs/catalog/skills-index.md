@@ -2,7 +2,7 @@
 
 # Skills 全量索引
 
-每种语言包含 25 个工作流、286 个测试类型和 6 个 Skill Engineering，共 317 个；中英文合计 634 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md) 和 [v1.4 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)。
+每种语言包含 25 个工作流、286 个测试类型和 6 个 Skill Engineering，共 317 个；中英文合计 634 个目录。以下是逻辑导航，实际目录不变。长期治理入口见 [Skill 治理路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)、[治理矩阵](../SKILL_MATRIX.md)、[匹配登记表](../SKILL_MATCHING_REGISTER.md)。
 
 Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composition.md)；它是导航元数据，不是安装依赖或自动执行链。
 
@@ -37,6 +37,21 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `release-testing-workflow` | [中文](../../skills/zh/testing-workflows/release-testing-workflow/) | [English](../../skills/en/testing-workflows/release-testing-workflow/) |
 | `ai-feature-release-workflow` | [中文](../../skills/zh/testing-workflows/ai-feature-release-workflow/) | [English](../../skills/en/testing-workflows/ai-feature-release-workflow/) |
 | `multi-role-quality-synthesis` | [中文](../../skills/zh/testing-workflows/multi-role-quality-synthesis/) | [English](../../skills/en/testing-workflows/multi-role-quality-synthesis/) |
+
+### 专项流程
+
+| Skill | 中文 | English |
+| --- | --- | --- |
+| `new-feature-testing-workflow` | [中文](../../skills/zh/testing-workflows/new-feature-testing-workflow/) | [English](../../skills/en/testing-workflows/new-feature-testing-workflow/) |
+| `bug-fix-verification-workflow` | [中文](../../skills/zh/testing-workflows/bug-fix-verification-workflow/) | [English](../../skills/en/testing-workflows/bug-fix-verification-workflow/) |
+| `regression-testing-workflow` | [中文](../../skills/zh/testing-workflows/regression-testing-workflow/) | [English](../../skills/en/testing-workflows/regression-testing-workflow/) |
+| `api-testing-workflow` | [中文](../../skills/zh/testing-workflows/api-testing-workflow/) | [English](../../skills/en/testing-workflows/api-testing-workflow/) |
+| `exploratory-testing-workflow` | [中文](../../skills/zh/testing-workflows/exploratory-testing-workflow/) | [English](../../skills/en/testing-workflows/exploratory-testing-workflow/) |
+| `performance-testing-workflow` | [中文](../../skills/zh/testing-workflows/performance-testing-workflow/) | [English](../../skills/en/testing-workflows/performance-testing-workflow/) |
+| `security-testing-workflow` | [中文](../../skills/zh/testing-workflows/security-testing-workflow/) | [English](../../skills/en/testing-workflows/security-testing-workflow/) |
+| `mobile-testing-workflow` | [中文](../../skills/zh/testing-workflows/mobile-testing-workflow/) | [English](../../skills/en/testing-workflows/mobile-testing-workflow/) |
+| `e2e-testing-workflow` | [中文](../../skills/zh/testing-workflows/e2e-testing-workflow/) | [English](../../skills/en/testing-workflows/e2e-testing-workflow/) |
+| `automation-development-workflow` | [中文](../../skills/zh/testing-workflows/automation-development-workflow/) | [English](../../skills/en/testing-workflows/automation-development-workflow/) |
 
 ## 四层能力体系 × 研发测试阶段
 
@@ -88,6 +103,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `test-boundary-coverage-review` | [中文](../../skills/zh/testing-types/test-boundary-coverage-review/) | [English](../../skills/en/testing-types/test-boundary-coverage-review/) |
 | `test-negative-path-effectiveness` | [中文](../../skills/zh/testing-types/test-negative-path-effectiveness/) | [English](../../skills/en/testing-types/test-negative-path-effectiveness/) |
 | `test-coverage-illusion-analysis` | [中文](../../skills/zh/testing-types/test-coverage-illusion-analysis/) | [English](../../skills/en/testing-types/test-coverage-illusion-analysis/) |
+
 #### 测试执行与分析
 
 | Skill | 中文 | English |
@@ -110,6 +126,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `cross-system-e2e-testing` | [中文](../../skills/zh/testing-types/cross-system-e2e-testing/) | [English](../../skills/en/testing-types/cross-system-e2e-testing/) |
 | `distributed-transaction-testing` | [中文](../../skills/zh/testing-types/distributed-transaction-testing/) | [English](../../skills/en/testing-types/distributed-transaction-testing/) |
 | `business-state-consistency-testing` | [中文](../../skills/zh/testing-types/business-state-consistency-testing/) | [English](../../skills/en/testing-types/business-state-consistency-testing/) |
+
 #### 发布、缺陷与报告
 
 | Skill | 中文 | English |
@@ -221,6 +238,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `cross-provider-evaluation` | [中文](../../skills/zh/testing-types/cross-provider-evaluation/) | [English](../../skills/en/testing-types/cross-provider-evaluation/) |
 | `evaluation-cost-optimization` | [中文](../../skills/zh/testing-types/evaluation-cost-optimization/) | [English](../../skills/en/testing-types/evaluation-cost-optimization/) |
 | `evaluation-replay-validation` | [中文](../../skills/zh/testing-types/evaluation-replay-validation/) | [English](../../skills/en/testing-types/evaluation-replay-validation/) |
+
 #### 开发与持续集成
 
 | Skill | 中文 | English |
@@ -242,6 +260,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `agent-generated-pr-validation` | [中文](../../skills/zh/testing-types/agent-generated-pr-validation/) | [English](../../skills/en/testing-types/agent-generated-pr-validation/) |
 | `ai-bugfix-verification` | [中文](../../skills/zh/testing-types/ai-bugfix-verification/) | [English](../../skills/en/testing-types/ai-bugfix-verification/) |
 | `ai-generated-code-verification` | [中文](../../skills/zh/testing-types/ai-generated-code-verification/) | [English](../../skills/en/testing-types/ai-generated-code-verification/) |
+
 #### 测试数据与自动化实现
 
 | Skill | 中文 | English |
@@ -270,6 +289,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `data-quality-rule-design` | [中文](../../skills/zh/testing-types/data-quality-rule-design/) | [English](../../skills/en/testing-types/data-quality-rule-design/) |
 | `cdc-consistency-testing` | [中文](../../skills/zh/testing-types/cdc-consistency-testing/) | [English](../../skills/en/testing-types/cdc-consistency-testing/) |
 | `test-environment-readiness-review` | [中文](../../skills/zh/testing-types/test-environment-readiness-review/) | [English](../../skills/en/testing-types/test-environment-readiness-review/) |
+
 #### 测试执行与回归智能
 
 | Skill | 中文 | English |
@@ -339,6 +359,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `ai-e2e-test-generation` | [中文](../../skills/zh/testing-types/ai-e2e-test-generation/) | [English](../../skills/en/testing-types/ai-e2e-test-generation/) |
 | `ai-test-data-synthesis` | [中文](../../skills/zh/testing-types/ai-test-data-synthesis/) | [English](../../skills/en/testing-types/ai-test-data-synthesis/) |
 | `ai-test-generation-benchmarking` | [中文](../../skills/zh/testing-types/ai-test-generation-benchmarking/) | [English](../../skills/en/testing-types/ai-test-generation-benchmarking/) |
+
 #### LLM 与 Prompt 评测设计
 
 | Skill | 中文 | English |
@@ -351,9 +372,6 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `rag-retrieval-testing` | [中文](../../skills/zh/testing-types/rag-retrieval-testing/) | [English](../../skills/en/testing-types/rag-retrieval-testing/) |
 | `llm-hallucination-testing` | [中文](../../skills/zh/testing-types/llm-hallucination-testing/) | [English](../../skills/en/testing-types/llm-hallucination-testing/) |
 | `llm-consistency-testing` | [中文](../../skills/zh/testing-types/llm-consistency-testing/) | [English](../../skills/en/testing-types/llm-consistency-testing/) |
-
-> `prompt-regression-testing` is an enhancement mode named `prompt-regression` inside `prompt-testing`; no alias directory is created.
-
 | `llm-groundedness-evaluation` | [中文](../../skills/zh/testing-types/llm-groundedness-evaluation/) | [English](../../skills/en/testing-types/llm-groundedness-evaluation/) |
 | `llm-faithfulness-evaluation` | [中文](../../skills/zh/testing-types/llm-faithfulness-evaluation/) | [English](../../skills/en/testing-types/llm-faithfulness-evaluation/) |
 | `llm-long-context-evaluation` | [中文](../../skills/zh/testing-types/llm-long-context-evaluation/) | [English](../../skills/en/testing-types/llm-long-context-evaluation/) |
@@ -371,6 +389,9 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `rag-knowledge-freshness-testing` | [中文](../../skills/zh/testing-types/rag-knowledge-freshness-testing/) | [English](../../skills/en/testing-types/rag-knowledge-freshness-testing/) |
 | `rag-failure-diagnosis` | [中文](../../skills/zh/testing-types/rag-failure-diagnosis/) | [English](../../skills/en/testing-types/rag-failure-diagnosis/) |
 | `multimodal-ai-evaluation` | [中文](../../skills/zh/testing-types/multimodal-ai-evaluation/) | [English](../../skills/en/testing-types/multimodal-ai-evaluation/) |
+
+> `prompt-regression-testing` 对应 `prompt-testing` 中的 `prompt-regression` 模式，无需单独安装。
+
 #### Agent、工具与安全测试
 
 | Skill | 中文 | English |
@@ -421,6 +442,7 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `multi-agent-error-propagation-testing` | [中文](../../skills/zh/testing-types/multi-agent-error-propagation-testing/) | [English](../../skills/en/testing-types/multi-agent-error-propagation-testing/) |
 | `multi-agent-responsibility-tracing` | [中文](../../skills/zh/testing-types/multi-agent-responsibility-tracing/) | [English](../../skills/en/testing-types/multi-agent-responsibility-tracing/) |
 | `judge-prompt-injection-testing` | [中文](../../skills/zh/testing-types/judge-prompt-injection-testing/) | [English](../../skills/en/testing-types/judge-prompt-injection-testing/) |
+
 ## Skill Engineering（横向治理）
 
 | Skill | 中文 | English |
@@ -432,24 +454,4 @@ Composition 路由和组合关系见 [v1.5.2 Composition Catalog](skills-composi
 | `skill-prose-trim` | [中文](../../skills/zh/skill-engineering/skill-prose-trim/) | [English](../../skills/en/skill-engineering/skill-prose-trim/) |
 | `skill-security-review` | [中文](../../skills/zh/skill-engineering/skill-security-review/) | [English](../../skills/en/skill-engineering/skill-security-review/) |
 
-完整演进说明：
-
-- [中文路线图](../governance/QA_SKILLS_EVOLUTION_ROADMAP.md)
-- [English roadmap](../governance/QA_SKILLS_EVOLUTION_ROADMAP_EN.md)
-- [v1.0 源代码治理基线与逐项记录](../governance/SKILL_GOVERNANCE_V1.md)（静态证据，不代表运行质量）
-- [v1.4 Phase 0 收口](../governance/PHASE_0_V1_4_CLOSEOUT.md)（35 张 Project 卡的证据表，不代表发布批准）
-
-## 专项流程 / Specialist workflows
-
-| Skill | 中文 | English |
-| --- | --- | --- |
-| `new-feature-testing-workflow` | [中文](../../skills/zh/testing-workflows/new-feature-testing-workflow/) | [English](../../skills/en/testing-workflows/new-feature-testing-workflow/) |
-| `bug-fix-verification-workflow` | [中文](../../skills/zh/testing-workflows/bug-fix-verification-workflow/) | [English](../../skills/en/testing-workflows/bug-fix-verification-workflow/) |
-| `regression-testing-workflow` | [中文](../../skills/zh/testing-workflows/regression-testing-workflow/) | [English](../../skills/en/testing-workflows/regression-testing-workflow/) |
-| `api-testing-workflow` | [中文](../../skills/zh/testing-workflows/api-testing-workflow/) | [English](../../skills/en/testing-workflows/api-testing-workflow/) |
-| `exploratory-testing-workflow` | [中文](../../skills/zh/testing-workflows/exploratory-testing-workflow/) | [English](../../skills/en/testing-workflows/exploratory-testing-workflow/) |
-| `performance-testing-workflow` | [中文](../../skills/zh/testing-workflows/performance-testing-workflow/) | [English](../../skills/en/testing-workflows/performance-testing-workflow/) |
-| `security-testing-workflow` | [中文](../../skills/zh/testing-workflows/security-testing-workflow/) | [English](../../skills/en/testing-workflows/security-testing-workflow/) |
-| `mobile-testing-workflow` | [中文](../../skills/zh/testing-workflows/mobile-testing-workflow/) | [English](../../skills/en/testing-workflows/mobile-testing-workflow/) |
-| `e2e-testing-workflow` | [中文](../../skills/zh/testing-workflows/e2e-testing-workflow/) | [English](../../skills/en/testing-workflows/e2e-testing-workflow/) |
-| `automation-development-workflow` | [中文](../../skills/zh/testing-workflows/automation-development-workflow/) | [English](../../skills/en/testing-workflows/automation-development-workflow/) |
+- [治理与发布标准](../governance/SKILL_GOVERNANCE_V1.md)（静态证据，不代表运行质量）

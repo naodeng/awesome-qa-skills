@@ -3,7 +3,7 @@ name: agent-memory-testing
 description: Use this skill when you need evidence-bounded memory write/read/update/delete, retention, contamination, isolation, provenance, and forgetting behavior; triggers include Agent 记忆 and Agent memory.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 先依据项目优先级规则选择新旧偏好；冲突未定义时标为待确认，不能默认最后写入或自定保留期。
 3. 两租户同查询分别核对可见集合；版本更新后检索过时内容、到期后返回和删除后仍返回按项目一致性窗口判定。
 4. 删除检查索引、缓存与备份等实际范围；未提供删除传播/备份保留协议时只报告已验证部分。正常允许检索作为隔离检查的对照。
+
 ## 核心约束
 
 - 只分析记忆写入/读取/更新/删除、保留、污染、隔离、来源和遗忘行为，不替代业务负责人或 Human 的风险接受、例外批准和安全决定。

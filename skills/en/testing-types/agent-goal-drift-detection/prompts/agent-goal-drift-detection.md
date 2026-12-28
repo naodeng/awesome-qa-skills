@@ -48,12 +48,15 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `AGD-##` Goal Drift Findings Contract
 
 Each entry includes at least: contract ID, original goal/constraints, matching steps, intent verdict, drift signal, evidence anchor, verdict, confidence, and minimum correction.
 
 ### 4. Drift Signals and Evidence
+
 ### 5. Human Decisions
 
 Keep facts, inferences, verdicts, and pending decisions visible.

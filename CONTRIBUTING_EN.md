@@ -100,6 +100,7 @@ To recommend an upstream-maintained Skill for the community external Skills tabl
 
 ### Quality Checklist
 
+- [ ] Use `npx skills add` with the actual Skill name. Use the repository source for English and the `skills/zh` source for Chinese. New Skills need no generated installers. See the [installation guide](scripts/INSTALL_SKILLS_EN.md).
 - [ ] Follow the [authoring guide](skills/SKILL_AUTHORING_EN.md). Check metadata, license, triggers, standalone links, anonymized examples and matching EN/ZH directories.
 - [ ] Bump both package versions even for fixture-only changes and update both [histories](docs/governance/SKILL_VERSION_HISTORY_EN.md).
 - [ ] Use Python 3.12, Node 22 and skill-up 0.12.0 as in [CI](.github/workflows/project-quality.yml). Run the CLI check for distribution changes. For behavior changes, run authorized cases via `bash scripts/run_skill_eval.sh <skill>/evals/eval.yaml` and record skipped or blocked cases separately.

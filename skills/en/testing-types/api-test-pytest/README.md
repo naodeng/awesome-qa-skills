@@ -10,18 +10,10 @@ Need API outputs that should land in pytest-based automation; The project is alr
 2. In your AI tool, call `@skill api-test-pytest`, then add your real project context and goal.
 3. If you need a specific output format (table, checklist, report), include it directly in your request.
 
-## One-Click Install Script
+## Installation
 
-Run from the repository root:
-
-### macOS / Linux
+Use `npx skills` to install the English package in the current project. Add `-g` for a global installation. Choose one language per target.
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang en --skill api-test-pytest
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\install-skills-windows.ps1 -Tool codex -Lang en -Skill api-test-pytest
+npx skills add naodeng/awesome-qa-skills --skill api-test-pytest
 ```

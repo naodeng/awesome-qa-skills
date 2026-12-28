@@ -2,9 +2,9 @@
 
 # QA Workflow Contract v1.0
 
-Start a new `workflow.yaml` from [`workflow.template.json`](../../resources/workflows/templates/workflow.template.json). The bilingual `pr-quality-review/workflow.yaml` is a complete example with stage dependencies, specialist Skill IDs, failure behavior, and permission policy.
+Start a new `workflow.yaml` from [`workflow.template.json`](../../scripts/templates/workflows/workflow.template.json). The bilingual `pr-quality-review/workflow.yaml` is a complete example with stage dependencies, specialist Skill IDs, failure behavior, and permission policy.
 
-`workflow.yaml`, `evidence.json`, and `run-state.json` are portable data contracts, not a workflow execution engine. The repository also provides an optional local state CLI to persist checkpoints, detect staleness, and record human approval. It does not schedule or execute Skills, and it cannot authenticate the identity supplied through `--approved-by`. Schemas live in [`resources/workflows/schemas/`](../../resources/workflows/schemas/), with examples beside them. A leaf workflow Skill depends only on prompts and references inside its own package; runtime use does not require the schema files.
+`workflow.yaml`, `evidence.json`, and `run-state.json` are portable data contracts, not a workflow execution engine. The repository also provides an optional local state CLI to persist checkpoints, detect staleness, and record human approval. It does not schedule or execute Skills, and it cannot authenticate the identity supplied through `--approved-by`. Schemas live in [`scripts/schemas/workflows/`](../../scripts/schemas/workflows/), with examples in the [workflow test fixtures](../../scripts/tests/fixtures/workflows/). A leaf workflow Skill depends only on prompts and references inside its own package; runtime use does not require the schema files.
 
 To let the repository quality gate validate contracts without extra Python packages, `workflow.yaml` uses JSON syntax (JSON is a subset of YAML). The repository validator checks fields, step references, package-relative resources, bilingual parity, and examples. Consumers can apply a standard JSON Schema Draft 2020-12 validator for stricter validation.
 

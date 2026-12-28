@@ -13,7 +13,8 @@
 ### 步骤 1: 安装依赖（1分钟）
 
 ```bash
-cd skills/testing-types/accessibility-testing/examples/axe-playwright
+# 从本 Skill 根目录进入示例
+cd examples/axe-playwright
 npm install
 ```
 
@@ -35,7 +36,7 @@ npm test -- --reporter=html
 测试完成后，查看：
 - 终端输出：违规项摘要
 - `playwright-report/index.html`：详细的 HTML 报告
-- `a11y-violations.json`：JSON 格式的违规详情
+- `a11y-reports/login-form.json` 和 `.html`：登录表单扫描发现违规时生成的详细报告；同一目录还保存截图
 
 ### 步骤 4: 理解测试结果（1分钟）
 
@@ -228,6 +229,7 @@ await new AxeBuilder({ page })
 自动化工具只能检测约 30% 的可访问性问题，还需要手工测试：
 
 ### 键盘导航
+
 - [ ] 所有交互元素可通过 Tab 键访问
 - [ ] Tab 顺序符合逻辑
 - [ ] 焦点指示器清晰可见
@@ -235,6 +237,7 @@ await new AxeBuilder({ page })
 - [ ] 可使用 Esc 关闭模态框
 
 ### 屏幕阅读器
+
 - [ ] 使用 NVDA/JAWS（Windows）测试
 - [ ] 使用 VoiceOver（macOS/iOS）测试
 - [ ] 使用 TalkBack（Android）测试
@@ -242,6 +245,7 @@ await new AxeBuilder({ page })
 - [ ] 交互元素有清晰的标签
 
 ### 视觉
+
 - [ ] 文本可缩放至 200% 而不丢失内容
 - [ ] 颜色不是传达信息的唯一方式
 - [ ] 动画可以暂停或禁用
@@ -332,4 +336,4 @@ background: #fff;
 
 ---
 
-**需要帮助？** 查看 [故障排除](SKILL.md#故障排除--troubleshooting) 或 [FAQ](references/local/FAQ.md)
+**需要帮助？** 查看 [故障排除](references/troubleshooting.md)

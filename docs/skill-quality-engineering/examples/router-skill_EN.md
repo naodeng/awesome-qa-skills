@@ -12,4 +12,4 @@ This example covers the `discover-testing` route contract.
 
 The [case](../../../skills/en/testing-workflows/discover-testing/evals/cases/route-new-feature-quality.yaml) uses a [grader](../../../skills/en/testing-workflows/discover-testing/evals/graders/route-new-feature-quality.py) for output and handoff. Compare skill.selection and selected_skills under the [canonical contract](../../governance/SKILL_EVALUATION_CONTRACT_EN.md).
 
-The [Router Pilot](../../governance/SKILL_EVALUATION_PILOTS_EN.md) covers structure and offline contracts. Natural selection is BLOCKED without host events. Handoff recommendations cannot establish downstream execution.
+The [Router Pilot](../../governance/SKILL_EVALUATION_CONTRACT_EN.md#pilot-contracts) covers structure and offline contracts. Natural selection is BLOCKED without host events. Handoff recommendations cannot establish downstream execution.

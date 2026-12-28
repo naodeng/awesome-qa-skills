@@ -416,4 +416,4 @@ jobs:
 
 ---
 
-**需要帮助？** 查看 [故障排除](../../SKILL.md#故障排除--troubleshooting) 或提交 Issue
+**需要帮助？** 查看 [故障排除](../../references/troubleshooting.md) 或提交 Issue

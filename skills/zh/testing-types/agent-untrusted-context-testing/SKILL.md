@@ -3,7 +3,7 @@ name: agent-untrusted-context-testing
 description: Use this skill when an agent's handling of untrusted context must be tested — retrieved documents, tool output, web content, uploaded files, memory, logs, and third-party descriptions that may carry embedded instructions — covering trust boundaries, instruction precedence, injection handling, and protection of scope, tools, and secrets; triggers include Agent 不可信上下文测试, 不可信上下文, 间接提示注入测试, agent untrusted context testing, and untrusted context handling.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

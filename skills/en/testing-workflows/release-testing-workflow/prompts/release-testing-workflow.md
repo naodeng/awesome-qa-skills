@@ -87,11 +87,17 @@ State: stage → `<skill-name>` → must-carry (version, scope, gate status, kno
 ## Output
 
 ### 1. Release Context and Scope
+
 ### 2. Timeline Position and Gate Board
+
 ### 3. This-Window Evidence and Queue
+
 ### 4. Defects and Residual Risks
+
 ### 5. Handoff (Next Skill)
+
 ### 6. Go/No-Go Assessment (or “not at decision point”)
+
 ### 7. Assumptions and Open Questions
 
 ## Quality Bar

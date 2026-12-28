@@ -1,5 +1,9 @@
 # Disaster-Recovery Testing Prompt
 
+## Decision example
+
+A region fails at 10:00. The latest verified restore point is 09:52. The 8-minute exposure exceeds a 5-minute RPO. RTO remains unknown without a business recovery timestamp.
+
 ## Input
 
 Start with an input audit and record known, missing, conflicting, stale, out_of_scope, and assumptions:

@@ -59,3 +59,7 @@ Unless the request narrows scope, cover:
 ## 6. Continue
 
 Add missing evidence and ask the Skill to refine the same artifact. Keep confirmed facts separate from newly introduced assumptions so changes remain reviewable.
+
+Report paths are configured by your test runner and helper. Read the emitted path instead of assuming a fixed JSON filename.
+
+[Troubleshooting](references/troubleshooting.md)

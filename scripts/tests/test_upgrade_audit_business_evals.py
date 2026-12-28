@@ -15,13 +15,13 @@ class AuditGenerationSafetyTests(unittest.TestCase):
     def setUp(self):
         self.temporary=tempfile.TemporaryDirectory();self.addCleanup(self.temporary.cleanup)
         self.root=Path(self.temporary.name)
-        for folder in ("scripts","resources","docs/governance","evidence/skill-quality/2026-12-20-v22-business-batches"):
+        for folder in ("scripts/tests/fixtures","docs/governance","evidence/skill-quality/2026-12-20-v22-business-batches"):
             (self.root/folder).mkdir(parents=True)
         for script in ("upgrade_audit_business_evals.py","run_skill_eval_with_evidence.py"):
             shutil.copy2(ROOT/"scripts"/script,self.root/"scripts"/script)
-        data=json.loads((ROOT/"resources/audit-business-fixtures-v22.json").read_text())
+        data=json.loads((ROOT/"scripts/tests/fixtures/audit-business-fixtures-v22.json").read_text())
         data["fixtures"]=[row for row in data["fixtures"] if row["skill"]=="production-verification"]
-        (self.root/"resources/audit-business-fixtures-v22.json").write_text(json.dumps(data))
+        (self.root/"scripts/tests/fixtures/audit-business-fixtures-v22.json").write_text(json.dumps(data))
         for language in ("zh","en"):
             source=ROOT/"skills"/language/"testing-types/production-verification"
             target=self.root/"skills"/language/"testing-types/production-verification"

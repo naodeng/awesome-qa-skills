@@ -38,6 +38,21 @@
 | AI 特性发布工作流 | [`ai-feature-release-workflow`](testing-workflows/ai-feature-release-workflow/) |
 | 多角色质量汇总 | [`multi-role-quality-synthesis`](testing-workflows/multi-role-quality-synthesis/) |
 
+### 专项流程
+
+| Skill | 目录 |
+| --- | --- |
+| 新功能开发测试流程 | [`new-feature-testing-workflow`](testing-workflows/new-feature-testing-workflow/) |
+| 缺陷修复验证流程 | [`bug-fix-verification-workflow`](testing-workflows/bug-fix-verification-workflow/) |
+| 回归测试流程 | [`regression-testing-workflow`](testing-workflows/regression-testing-workflow/) |
+| API 测试流程 | [`api-testing-workflow`](testing-workflows/api-testing-workflow/) |
+| 探索性测试流程 | [`exploratory-testing-workflow`](testing-workflows/exploratory-testing-workflow/) |
+| 性能测试流程 | [`performance-testing-workflow`](testing-workflows/performance-testing-workflow/) |
+| 安全测试流程 | [`security-testing-workflow`](testing-workflows/security-testing-workflow/) |
+| 移动端测试流程 | [`mobile-testing-workflow`](testing-workflows/mobile-testing-workflow/) |
+| 端到端测试流程 | [`e2e-testing-workflow`](testing-workflows/e2e-testing-workflow/) |
+| 自动化开发流程 | [`automation-development-workflow`](testing-workflows/automation-development-workflow/) |
+
 ## 四层能力体系 × 研发测试阶段
 
 ### Core QA Skills — 基础质量能力
@@ -80,7 +95,6 @@
 | 测试义务提取 | [`test-obligation-extraction`](testing-types/test-obligation-extraction/) |
 | 测试 Oracle 设计 | [`test-oracle-design`](testing-types/test-oracle-design/) |
 | 无效测试检测 | [`fake-test-detection`](testing-types/fake-test-detection/) |
-
 | 测试 Oracle 验证 | [`test-oracle-validation`](testing-types/test-oracle-validation/) |
 | 测试实现耦合评审 | [`test-implementation-coupling-review`](testing-types/test-implementation-coupling-review/) |
 | 测试 Mock 有效性分析 | [`test-mock-effectiveness-analysis`](testing-types/test-mock-effectiveness-analysis/) |
@@ -89,6 +103,7 @@
 | 测试边界覆盖评审 | [`test-boundary-coverage-review`](testing-types/test-boundary-coverage-review/) |
 | 测试负向路径有效性 | [`test-negative-path-effectiveness`](testing-types/test-negative-path-effectiveness/) |
 | 测试覆盖幻觉分析 | [`test-coverage-illusion-analysis`](testing-types/test-coverage-illusion-analysis/) |
+
 #### 测试执行与分析
 
 | Skill | 目录 |
@@ -106,12 +121,12 @@
 | AI 测试修复 | [`ai-test-repair`](testing-types/ai-test-repair/) |
 | 测试修复验证 | [`test-repair-validation`](testing-types/test-repair-validation/) |
 | 自愈测试评审 | [`self-healing-test-review`](testing-types/self-healing-test-review/) |
-
 | 契约漂移分析 | [`contract-drift-analysis`](testing-types/contract-drift-analysis/) |
 | 业务工作流测试 | [`business-workflow-testing`](testing-types/business-workflow-testing/) |
 | 跨系统端到端测试 | [`cross-system-e2e-testing`](testing-types/cross-system-e2e-testing/) |
 | 分布式事务测试 | [`distributed-transaction-testing`](testing-types/distributed-transaction-testing/) |
 | 业务状态一致性测试 | [`business-state-consistency-testing`](testing-types/business-state-consistency-testing/) |
+
 #### 发布、缺陷与报告
 
 | Skill | 目录 |
@@ -201,7 +216,6 @@
 | 测试运行时间优化 | [`test-runtime-optimization`](testing-types/test-runtime-optimization/) |
 | 测试维护成本分析 | [`test-maintenance-cost-analysis`](testing-types/test-maintenance-cost-analysis/) |
 | 质量生产力指标 | [`quality-productivity-metrics`](testing-types/quality-productivity-metrics/) |
-
 | 评估回归分析 | [`evaluation-regression-analysis`](testing-types/evaluation-regression-analysis/) |
 | 评估失败分类 | [`evaluation-failure-taxonomy`](testing-types/evaluation-failure-taxonomy/) |
 | 评估结果方差分析 | [`evaluation-result-variance-analysis`](testing-types/evaluation-result-variance-analysis/) |
@@ -222,6 +236,7 @@
 | 跨 Provider 评估 | [`cross-provider-evaluation`](testing-types/cross-provider-evaluation/) |
 | 评估成本优化 | [`evaluation-cost-optimization`](testing-types/evaluation-cost-optimization/) |
 | 评估回放验证 | [`evaluation-replay-validation`](testing-types/evaluation-replay-validation/) |
+
 #### 开发与持续集成
 
 | Skill | 目录 |
@@ -239,11 +254,11 @@
 | API 限流测试 | [`api-rate-limit-testing`](testing-types/api-rate-limit-testing/) |
 | API 版本兼容性测试 | [`api-version-compatibility-testing`](testing-types/api-version-compatibility-testing/) |
 | API 错误契约测试 | [`api-error-contract-testing`](testing-types/api-error-contract-testing/) |
-
 | AI 代码变更验证 | [`ai-code-change-verification`](testing-types/ai-code-change-verification/) |
 | Agent 生成 PR 验证 | [`agent-generated-pr-validation`](testing-types/agent-generated-pr-validation/) |
 | AI 缺陷修复验证 | [`ai-bugfix-verification`](testing-types/ai-bugfix-verification/) |
 | AI 生成代码验证 | [`ai-generated-code-verification`](testing-types/ai-generated-code-verification/) |
+
 #### 测试数据与自动化实现
 
 | Skill | 目录 |
@@ -266,13 +281,13 @@
 | UI 测试等待策略评审 | [`ui-test-wait-strategy-review`](testing-types/ui-test-wait-strategy-review/) |
 | 视觉回归测试 | [`visual-regression-testing`](testing-types/visual-regression-testing/) |
 | 跨浏览器测试 | [`cross-browser-testing`](testing-types/cross-browser-testing/) |
-
 | 数据管道测试 | [`data-pipeline-testing`](testing-types/data-pipeline-testing/) |
 | 数据对账测试 | [`data-reconciliation-testing`](testing-types/data-reconciliation-testing/) |
 | 数据迁移验证 | [`data-migration-validation`](testing-types/data-migration-validation/) |
 | 数据质量规则设计 | [`data-quality-rule-design`](testing-types/data-quality-rule-design/) |
 | CDC 一致性测试 | [`cdc-consistency-testing`](testing-types/cdc-consistency-testing/) |
 | 测试环境就绪评审 | [`test-environment-readiness-review`](testing-types/test-environment-readiness-review/) |
+
 #### 测试执行与回归智能
 
 | Skill | 目录 |
@@ -331,7 +346,6 @@
 | Skill | 目录 |
 | --- | --- |
 | AI 功能测试 | [`ai-feature-testing`](testing-types/ai-feature-testing/) |
-
 | AI 编码任务质量评审 | [`ai-coding-task-quality-review`](testing-types/ai-coding-task-quality-review/) |
 | AI 实施计划评审 | [`ai-implementation-plan-review`](testing-types/ai-implementation-plan-review/) |
 | AI 测试生成策略 | [`ai-test-generation-strategy`](testing-types/ai-test-generation-strategy/) |
@@ -343,6 +357,7 @@
 | AI 端到端测试生成 | [`ai-e2e-test-generation`](testing-types/ai-e2e-test-generation/) |
 | AI 测试数据合成 | [`ai-test-data-synthesis`](testing-types/ai-test-data-synthesis/) |
 | AI 测试生成基准评估 | [`ai-test-generation-benchmarking`](testing-types/ai-test-generation-benchmarking/) |
+
 #### LLM 与 Prompt 评测设计
 
 | Skill | 目录 |
@@ -355,9 +370,6 @@
 | RAG 检索测试 | [`rag-retrieval-testing`](testing-types/rag-retrieval-testing/) |
 | LLM 幻觉测试 | [`llm-hallucination-testing`](testing-types/llm-hallucination-testing/) |
 | LLM 一致性测试 | [`llm-consistency-testing`](testing-types/llm-consistency-testing/) |
-
-> `prompt-regression-testing` 是 `prompt-testing` 内名为 `prompt-regression` 的增强模式，不创建别名目录。
-
 | LLM 有据性评估 | [`llm-groundedness-evaluation`](testing-types/llm-groundedness-evaluation/) |
 | LLM 忠实性评估 | [`llm-faithfulness-evaluation`](testing-types/llm-faithfulness-evaluation/) |
 | LLM 长上下文评估 | [`llm-long-context-evaluation`](testing-types/llm-long-context-evaluation/) |
@@ -375,6 +387,9 @@
 | RAG 知识新鲜度测试 | [`rag-knowledge-freshness-testing`](testing-types/rag-knowledge-freshness-testing/) |
 | RAG 失败诊断 | [`rag-failure-diagnosis`](testing-types/rag-failure-diagnosis/) |
 | 多模态 AI 评估 | [`multimodal-ai-evaluation`](testing-types/multimodal-ai-evaluation/) |
+
+> `prompt-regression-testing` 是 `prompt-testing` 内名为 `prompt-regression` 的增强模式，不创建别名目录。
+
 #### Agent、工具与安全测试
 
 | Skill | 目录 |
@@ -400,7 +415,6 @@
 | 长运行 Agent 测试 | [`agent-long-running-testing`](testing-types/agent-long-running-testing/) |
 | 多 Agent 测试 | [`multi-agent-testing`](testing-types/multi-agent-testing/) |
 | AI 安全测试 | [`ai-safety-testing`](testing-types/ai-safety-testing/) |
-
 | Agent 范围漂移评审 | [`agent-scope-drift-review`](testing-types/agent-scope-drift-review/) |
 | Agent 任务完成验证 | [`agent-task-completion-verification`](testing-types/agent-task-completion-verification/) |
 | AI 数据泄漏测试 | [`ai-data-leakage-testing`](testing-types/ai-data-leakage-testing/) |
@@ -426,6 +440,7 @@
 | 多 Agent 错误传播测试 | [`multi-agent-error-propagation-testing`](testing-types/multi-agent-error-propagation-testing/) |
 | 多 Agent 责任追踪 | [`multi-agent-responsibility-tracing`](testing-types/multi-agent-responsibility-tracing/) |
 | Judge 提示注入测试 | [`judge-prompt-injection-testing`](testing-types/judge-prompt-injection-testing/) |
+
 ## Skill Engineering（横向治理）
 
 | Skill | 目录 |
@@ -438,16 +453,3 @@
 | Skill 供应链安全审查 | [`skill-security-review`](skill-engineering/skill-security-review/) |
 
 物理目录不随逻辑分类变化。完整双语索引见 [skills-index.md](../../docs/catalog/skills-index.md)。
-
-## 专项流程
-
-- [新功能开发测试流程](testing-workflows/new-feature-testing-workflow/)
-- [缺陷修复验证流程](testing-workflows/bug-fix-verification-workflow/)
-- [回归测试流程](testing-workflows/regression-testing-workflow/)
-- [API 测试流程](testing-workflows/api-testing-workflow/)
-- [探索性测试流程](testing-workflows/exploratory-testing-workflow/)
-- [性能测试流程](testing-workflows/performance-testing-workflow/)
-- [安全测试流程](testing-workflows/security-testing-workflow/)
-- [移动端测试流程](testing-workflows/mobile-testing-workflow/)
-- [端到端测试流程](testing-workflows/e2e-testing-workflow/)
-- [自动化开发流程](testing-workflows/automation-development-workflow/)

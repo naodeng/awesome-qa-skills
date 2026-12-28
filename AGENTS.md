@@ -13,8 +13,8 @@
 | 工作流 | `skills/{zh,en}/testing-workflows/`（日常 / 迭代 / 发布 / 路由） |
 | 测试类型 | `skills/{zh,en}/testing-types/`（功能、API、性能、安全等） |
 | Skill Engineering | `skills/{zh,en}/skill-engineering/`（Skill 编写与仓库治理） |
-| 安装脚本 | 根目录 `install-skills-*.sh` + `scripts/` + `installers/` |
-| 共享契约 | `resources/` 只保留业务评测源夹具与工作流契约。场景、示例与模板随所属 Skill 安装。 |
+| 安装入口 | 首选 `npx skills`，备用脚本为 `scripts/install-skills-mac.sh` 与 `scripts/install-skills-windows.ps1` |
+| 共享契约 | 工作流 Schema 和模板分别放在 `scripts/schemas/workflows/` 和 `scripts/templates/workflows/`，业务评测源数据与工作流示例放在 `scripts/tests/fixtures/`。 |
 
 在线站点：https://inaodeng.com/qaskills/
 
@@ -121,7 +121,7 @@ policy:
 校验脚本会检查跨 skill 依赖：
 
 - **禁止** skill A 的 markdown 链接指向 skill B 的内部文件（破坏独立安装）。
-- **允许** 同一 skill 的 zh/en 对应 `prompts/` 互链。
+- 同名 Skill 的中英文包须能各自独立安装。相对链接只能指向当前语言的本包文件，包含 `prompts/`。禁止使用 `references/local/` 缓存快照。
 - 跨 skill 推荐关系写在文案里即可，不要用相对路径硬绑其它 skill 目录。
 - 外部 URL 快照/镜像保持精简（见 `scripts/check_external_snapshots.py`）。
 
@@ -146,7 +146,7 @@ python3 scripts/check_skills_cli_compatibility.py --skills-root skills --fail-on
 python3 scripts/validate_skills_integrity.py --fail-on-findings
 python3 scripts/check_external_snapshots.py --skills-root skills --max-per-skill 5
 bash scripts/validate_skill_evals.sh
-python3 scripts/generate_project_4_skill_card_closeout.py --check  # 若更新 Project #4 批次卡片复核来源
+python3 scripts/generate_skill_governance_matrix.py --check
 python3 scripts/check_docs_bilingual.py --repo-root .
 ```
 
@@ -154,7 +154,7 @@ python3 scripts/check_docs_bilingual.py --repo-root .
 
 ```bash
 bash scripts/install-skills-mac.sh --tool cursor --lang zh --dry-run
-bash scripts/generate-install-shortcuts.sh   # 若改了安装器生成逻辑
+pwsh -NoProfile -File scripts/install-skills-windows.ps1 -Tool cursor -Lang zh -DryRun
 ```
 
 改脚本、安装器或目录生成逻辑后，至少跑一次相关命令做基本验证，确认没有改坏安装路径、语言分区或工具名。
@@ -182,7 +182,7 @@ bash scripts/setup-git-hooks.sh
 3. 补齐 `evals/eval.yaml` 和 `evals/cases/*.yaml`，新增 skill 不允许没有测试用例。
 4. 按需补 `output-formats.md`、`examples/`、`scripts/`。
 5. 更新索引文档：`docs/catalog/skills-index.md`、`skills/zh/README.md` / `skills/en/README.md`、根 `README.md` / `README_EN.md`（若新增对外入口）。
-6. 若影响安装入口，检查 `scripts/` 与 `installers/`。
+6. 安装示例使用 `npx skills add` 和当前 Skill 名。英文从仓库入口发现，中文显式指定 `skills/zh`。无需生成单包安装脚本。备用安装与迁移说明见双语安装指南。
 7. 跑 `bash scripts/check_skills_quality.sh` 并修到绿。
 
 增强版 skill（如 `*-plus`）视为独立 skill，仍遵循同一目录与元数据规范。
@@ -193,14 +193,15 @@ bash scripts/setup-git-hooks.sh
 - 示例 curl / 配置必须脱敏。
 - Prompt 与文档默认中文优先写 `skills/zh`，英文写 `skills/en`；术语（k6、Playwright、API）可保留英文。
 - 不要大范围重写无关 skill；改动范围只服务当前需求。
-- 不要把 `resources/` 下的大段示例无必要地复制进多个 skill。
+- Skill 运行所需的示例和模板随包分发，禁止依赖仓库级脚本或测试夹具。
 
 ## Commit & PR instructions
 
 - 开发分支约定：`develop` 是唯一持续开发分支；所有实现提交直接在 `develop` 上完成；不要创建临时 `codex/*` 功能分支或功能 worktree。
 - Commit 遵循 [Conventional Commits](https://www.conventionalcommits.org/)：`feat|fix|docs|refactor(scope): subject`
 - Scope 常用 skill 名或区域，例如：`feat(functional-testing): ...`、`docs(readme): ...`
-- PR 说明应写清：改了哪些 skill / 语言、是否双端同步、质量脚本是否通过。
+- 本项目自行创建或更新的 PR 必须使用英文标题。正文必须同时提供英文和中文两个完整版本，两种语言的范围、验证结果和限制保持一致。
+- PR 正文应写明涉及的 Skill 和语言、双语同步情况、质量检查结果，以及未运行或受阻的检查。
 - 不要提交密钥、本机绝对路径、或仅本地有效的安装路径。
 - 未经用户明确要求，不要 `git push`、不要改 git config。
 

@@ -3,7 +3,7 @@ name: golden-dataset-construction
 description: Use this skill when a golden dataset must be built from candidate samples with an authoritative basis and labeling rules, through double independent labeling, adjudication, and frozen answers with provenance; triggers include 黄金数据集构建, 黄金集冻结, golden dataset construction, and golden dataset review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

@@ -11,7 +11,7 @@ class SpikeSimulation extends BaseSimulation {
     }
 
   setUp(
-    spikeScenario.injectOpen(
+    spikeScenario.inject(
       rampUsersPerSec(1).to(20).during(1.minute),
       rampUsersPerSec(20).to(250).during(30.seconds),
       constantUsersPerSec(250).during(2.minutes),
@@ -19,6 +19,7 @@ class SpikeSimulation extends BaseSimulation {
       constantUsersPerSec(20).during(2.minutes)
     )
   ).protocols(httpProtocol)
+    .maxDuration(7.minutes)
     .assertions(
       global.failedRequests.percent.lt(5.0),
       global.responseTime.percentile3.lt(1500),

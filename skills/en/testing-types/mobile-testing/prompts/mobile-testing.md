@@ -53,10 +53,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. Recommended Device Matrix
+
 ### 3. High-Risk Mobile Checks
+
 ### 4. Core Scenario Coverage
+
 ### 5. Execution Order
+
 ### 6. Open Questions
 
 ## Quality Bar

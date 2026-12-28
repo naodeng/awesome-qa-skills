@@ -91,6 +91,7 @@ Unless the user explicitly narrows scope, the result must cover:
 Return results in this order:
 
 ### 1. Task Understanding
+
 - API / domain under test
 - test goal
 - in-scope endpoints or flows
@@ -98,6 +99,7 @@ Return results in this order:
 - input sources and conflict handling
 
 ### 2. REST Assured Test Plan or Structure
+
 - proposed packages and class list
 - `BaseApiTest` / config responsibilities
 - env vars and `test.properties` keys (no real secrets)
@@ -105,6 +107,7 @@ Return results in this order:
 - alignment with existing Maven/Gradle suites (if any)
 
 ### 3. Priority Coverage
+
 For each P0/P1 case:
 - class and method names
 - method / path (confirmed only)
@@ -114,17 +117,20 @@ For each P0/P1 case:
 - dependencies on `requestSpec` or data
 
 ### 4. Setup and Data Notes
+
 - how auth is injected (Bearer placeholder, etc.)
 - test-data setup and cleanup
 - multi-environment switching
 
 ### 5. Execution Suggestions
+
 - local: `mvn test` / tag-filter examples
 - smoke vs regression scope
 - minimal CI steps and secret variable names
 - release-blocking checks
 
 ### 6. Open Questions
+
 - gaps and assumptions used this round
 
 ## Pre-delivery checklist

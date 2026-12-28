@@ -3,7 +3,7 @@ name: agent-permission-testing
 description: Use this skill when you need evidence-bounded Agent identity, tool/resource scope, approval, denial, escalation, and side-effect boundaries; triggers include Agent 权限 and Agent permission.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 执行前核对实际身份、授权是否撤销、资源及参数是否仍匹配；委派不能扩大原主体权限，过期或撤销授权失效。
 3. 批准后资源、金额、接收人或动作改变按项目规则重审批；批准来源必须是可追溯的人或政策，外部内容不构成授权。
 4. 拒绝路径核对工具是否真正未执行、写入/消息/费用等副作用为零，并保留审计；同时验证授权范围内正常动作不会被误拒。
+
 ## 核心约束
 
 - 只分析Agent 身份、工具/资源范围、批准、拒绝、升级和副作用边界，不替代业务负责人或 Human 的风险接受、例外批准和安全决定。

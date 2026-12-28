@@ -3,7 +3,7 @@ name: discover-testing
 description: Use this skill when you need to route a request to the right testing skill before execution, including case import and retrieval; triggers include discover testing, testing skill router, and which testing skill.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "2.3.5"
+  version: "2.3.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"

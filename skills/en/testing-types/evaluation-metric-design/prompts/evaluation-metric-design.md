@@ -50,7 +50,9 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Goal and Scope
+
 ### 2. Input Audit
+
 ### 3. `EVM-##` Metric Design Findings Contract
 
 Each entry includes at least: contract ID, goal/decision, label type, error cost, metric name, numerator, denominator, direction, aggregation, missing/unexecuted handling, applicability, verdict, confidence, gaps, and minimum correction.

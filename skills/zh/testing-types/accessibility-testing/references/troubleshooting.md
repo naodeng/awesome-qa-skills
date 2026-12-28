@@ -187,8 +187,8 @@
 ### 获取更多帮助
 
 如果问题仍未解决：
-1. 查看 [FAQ.md](local/FAQ.md)
-2. 查看示例的 README.md 文件
+1. 核对[常见误区](../SKILL.md#常见误区)
+2. 对照[键盘和读屏场景](scenario-guide.md)
 3. 参考 WCAG 2.1 官方文档
 4. 使用 WebAIM 资源
 5. 提交新的 Issue 并附上详细信息

@@ -33,6 +33,7 @@ Apply these steps as design or static comparison of supplied material. Keep fixt
 2. Build criterion ID | user task/state | input/assistive technology/version | steps | evidence type | outcome. Keep automated scan, keyboard, screen-reader, and manual visual evidence separate.
 3. Exercise keyboard navigation, opening, operation, closing, and focus restoration. Check screen-reader name/role/state and dynamic announcements. Prioritize inaccessible critical actions by user impact.
 4. A scan with zero findings establishes only the scanned result. Preserve manual FAIL and unexecuted NOT_RUN; aggregate evidence by criterion without promoting a partial scan to conformance.
+
 ## Minimum Coverage Checklist
 
 Unless the user explicitly narrows the scope, make sure the result addresses these items:
@@ -54,10 +55,15 @@ Unless the user explicitly narrows the scope, make sure the result addresses the
 Return the result in this order:
 
 ### 1. Task Understanding
+
 ### 2. Information Gaps
+
 ### 3. Top Accessibility Risks
+
 ### 4. Core Checks or Findings
+
 ### 5. Execution or Fix Priority
+
 ### 6. Next-Step Recommendations
 
 ## Quality Bar

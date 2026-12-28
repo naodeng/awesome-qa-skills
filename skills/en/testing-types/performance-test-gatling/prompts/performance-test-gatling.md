@@ -124,6 +124,7 @@ Unless the user explicitly narrows scope, the result must cover:
 Return in this order (keep the sections; fill concrete fields):
 
 ### 1. Task Understanding
+
 - System / domain under test
 - Performance goals (latency / error rate / throughput / capacity)
 - Included APIs or journeys (**confirmed only**)
@@ -131,6 +132,7 @@ Return in this order (keep the sections; fill concrete fields):
 - Input sources and conflict handling
 
 ### 2. Gatling Scenario Plan
+
 - Selected scenario type(s) (usually 1–2) and rationale
 - Explicitly state **which scenario types are deferred this round and why**
 - Suggested Simulation / resources layout
@@ -139,24 +141,28 @@ Return in this order (keep the sections; fill concrete fields):
 - Alignment with existing Gatling assets (if any)
 
 ### 3. Load Model and Thresholds
+
 - Injection model: ramp, hold, spike shape, total duration (label assumptions)
 - Assertion structure: `responseTime` percentile(95), `failedRequests` percent (and per-request splits if any)
 - How to interpret pass/fail
 - Without SLA: gates remain unconfigured/UNKNOWN; do not fill default numbers
 
 ### 4. Environment and Data Notes
+
 - `baseUrl` / env limits / whether load is allowed
 - Auth and secrets: property or env var names + placeholders — no real secrets
 - Feeders: file placeholders, required columns, circular/random strategy
 - Monitoring to watch (app, gateway, DB, queue — only from provided architecture; do not invent)
 
 ### 5. Execution Suggestions
+
 - Suggested order (tiny-user smoke → chosen scenario → optional push)
 - Local / CI minimal run shape (Maven/Gradle/Gatling plugin command-level is enough)
 - Release-blocking checks
 - Report fields to keep (p95, failure rate, critical request splits)
 
 ### 6. Open Questions
+
 - Information gaps
 - Unconfigured inputs and authorized assumptions (itemized; missing SLA/traffic stays variable-based without default numbers)
 

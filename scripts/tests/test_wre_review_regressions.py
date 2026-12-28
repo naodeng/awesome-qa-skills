@@ -90,7 +90,7 @@ class WREReviewRegressionTests(unittest.TestCase):
 
     def test_workflow_outputs_do_not_label_composite_results_as_facts(self):
         paths = sorted((REPO_ROOT / "skills").glob("*/testing-workflows/*/workflow.yaml"))
-        paths.append(REPO_ROOT / "resources/workflows/templates/workflow.template.json")
+        paths.append(REPO_ROOT / "scripts/templates/workflows/workflow.template.json")
         for path in paths:
             workflow = json.loads(path.read_text(encoding="utf-8"))
             with self.subTest(path=path.relative_to(REPO_ROOT)):

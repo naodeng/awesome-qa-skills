@@ -6,7 +6,7 @@ This repository keeps every Skill self-contained and maintainable.
 
 ## Rules
 
-1. Prefer approved direct source links or formal files inside the Skill.
+1. Prefer approved direct source links or formal files inside the Skill. Bundle required material and link directly to it. Do not store snapshots or redirects in `references/local/`.
 2. `_external` snapshots are discouraged by default.
 3. If `_external` is temporarily necessary:
    - use readable names rather than hash-only names;

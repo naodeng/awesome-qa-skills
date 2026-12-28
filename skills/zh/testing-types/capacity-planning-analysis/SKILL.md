@@ -3,7 +3,7 @@ name: capacity-planning-analysis
 description: Use this skill when you need to assess capacity demand, headroom, constraints, and planning assumptions; triggers include 容量规划分析 and capacity planning analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 仅使用已测 SLO 可接受区间估计；CPU 百分比不能线性换算吞吐，未测点为候选，受下游、饱和与伸缩时延限制。
 3. 按项目假设复算扩容等待期积压 = max(0,到达率−已验证服务率)×等待秒数；仅在速率恒定/队列模型适用时使用，并检查积压时延与恢复。
 4. 故障余量用失去项目指定实例/依赖后的实际测量或明确条件模型；无故障数据不能宣布容量足够。安全余量、增长、成本及接受条件来自项目。
+
 ## 核心约束
 
 - 没有数据时给区间而非伪精确数字

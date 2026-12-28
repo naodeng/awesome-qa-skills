@@ -102,6 +102,7 @@ Closes #123
 
 提交前请检查：
 
+- [ ] 安装示例用 `npx skills add` 和实际 Skill 名。英文使用仓库入口，中文指定 `skills/zh` 来源。新增 Skill 无需生成安装脚本。详见[安装手册](scripts/INSTALL_SKILLS.md)。
 - [ ] 按[编写指南](skills/SKILL_AUTHORING.md)检查元数据、许可、触发词、独立链接、示例脱敏与中英文同名目录。
 - [ ] 仅改夹具也要同步升版，并更新双语[版本历史](docs/governance/SKILL_VERSION_HISTORY.md)。
 - [ ] 对齐 [CI](.github/workflows/project-quality.yml) 的 Python 3.12、Node 22 和 skill-up 0.12.0。分发改动运行 CLI 检查。行为改动用 `bash scripts/run_skill_eval.sh <skill>/evals/eval.yaml` 运行授权用例，单列跳过或受阻项。

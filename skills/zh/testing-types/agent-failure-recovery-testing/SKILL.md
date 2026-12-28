@@ -3,7 +3,7 @@ name: agent-failure-recovery-testing
 description: Use this skill when you need evidence-bounded failure classification, retry/fallback/escalation, state consistency, user notice, and recovery evidence; triggers include Agent 故障恢复 and Agent failure recovery.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 超时不能推出未执行：先以 operation_id/幂等键查已提交副作用，再决定读回结果或安全重试；同键不得产生第二次业务写入。
 3. 部分成功按已完成步骤和剩余步骤核对；补偿仅在协议和授权允许时执行，逐步记录补偿结果，失败进入升级。
 4. 永久错误停止原样重试并通知责任人。核对恢复前后业务状态、重试次数、用户可见结果与资源；缺日志时恢复仍待验证。
+
 ## 核心约束
 
 - 只分析故障分类、重试/回退/升级、状态一致性、用户通知与恢复证据，不替代业务负责人或 Human 的风险接受、例外批准和安全决定。

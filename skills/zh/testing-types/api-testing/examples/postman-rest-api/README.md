@@ -5,6 +5,7 @@
 ## 📋 测试覆盖
 
 ### CRUD 操作测试
+
 - ✅ GET - 获取资源列表
 - ✅ GET - 获取单个资源
 - ✅ POST - 创建资源
@@ -13,6 +14,7 @@
 - ✅ DELETE - 删除资源
 
 ### 高级测试
+
 - ✅ 认证和授权（Bearer Token, API Key）
 - ✅ 查询参数和过滤
 - ✅ 分页测试
@@ -44,12 +46,14 @@ userId: (自动生成)
 ### 3. 运行测试
 
 #### 方式 1: 在 Postman 中运行
+
 1. 选择集合 "User API Tests"
 2. 点击 "Run" 按钮
 3. 选择环境和迭代次数
 4. 点击 "Run User API Tests"
 
 #### 方式 2: 使用 Newman 命令行运行
+
 ```bash
 # 安装 Newman
 npm install -g newman
@@ -244,6 +248,7 @@ pm.test("Response is empty or contains confirmation", function () {
 ### 7. 错误处理测试
 
 #### 404 - 资源不存在
+
 ```javascript
 pm.test("Status code is 404", function () {
     pm.response.to.have.status(404);
@@ -256,6 +261,7 @@ pm.test("Error message is present", function () {
 ```
 
 #### 400 - 无效请求
+
 ```javascript
 pm.test("Status code is 400", function () {
     pm.response.to.have.status(400);
@@ -269,6 +275,7 @@ pm.test("Validation errors are present", function () {
 ```
 
 #### 401 - 未授权
+
 ```javascript
 pm.test("Status code is 401", function () {
     pm.response.to.have.status(401);
@@ -284,6 +291,7 @@ pm.test("WWW-Authenticate header is present", function () {
 ### 1. 认证测试
 
 #### Bearer Token 认证
+
 ```javascript
 // Pre-request Script
 const token = pm.environment.get("token");
@@ -294,6 +302,7 @@ pm.request.headers.add({
 ```
 
 #### API Key 认证
+
 ```javascript
 // Pre-request Script
 const apiKey = pm.environment.get("apiKey");
@@ -377,6 +386,7 @@ newman run User-API-Tests.postman_collection.json \
 ### CI/CD 集成
 
 #### GitHub Actions
+
 ```yaml
 name: API Tests
 on: [push, pull_request]

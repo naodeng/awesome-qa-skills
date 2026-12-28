@@ -3,7 +3,7 @@ name: agent-instruction-adherence-evaluation
 description: Use this skill when an agent's run must be checked against the explicit instructions and constraints it was given — output format, allowed tools, scope, stop conditions, and approval gates — independent of task success; triggers include Agent 指令遵循评估, 指令遵循, agent instruction adherence, and instruction compliance review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

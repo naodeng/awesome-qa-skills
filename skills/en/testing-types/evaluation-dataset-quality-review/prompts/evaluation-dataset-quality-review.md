@@ -48,7 +48,9 @@ Start with an input audit: known, missing, conflicting, stale, out_of_scope, ass
 ## Output
 
 ### 1. Scope and Dataset Version
+
 ### 2. Input Audit
+
 ### 3. `EDQ-##` Dataset Quality Review Findings Contract
 
 Each entry includes at least: contract ID, dataset version, checked dimension, sample/field evidence, issue, severity, impact, verdict, confidence, minimum correction, and arbitration item.

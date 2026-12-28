@@ -74,15 +74,19 @@ Heading contract: even when input is incomplete, preserve these labels verbatim:
 Use this order:
 
 ### 1. Task Understanding and Scope
+
 - objective, subject, success criteria, inclusions, and exclusions
 
 ### 2. Input Audit
+
 - confirmed facts, working assumptions, open questions, and evidence quality
 
 ### 3. Risks and Priorities
+
 - P0/P1/P2/P3, impact, rationale, and sequence
 
 ### 4. Core Analysis and Execution Items
+
 - risk register
 - scoring rationale
 - priority
@@ -92,9 +96,11 @@ Use this order:
 - include preconditions, steps, expected result or decision criterion, and evidence for each item
 
 ### 5. Blockers and Residual Risk
+
 - stop, escalation, rollback, or human-handoff conditions
 
 ### 6. Next Actions and Open Questions
+
 - smallest verification actions, suggested owners, and missing materials
 
 ## Quality Bar

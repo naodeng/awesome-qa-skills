@@ -471,20 +471,12 @@ def readme_md(spec: SkillSpec, lang: str) -> str:
 2. 在 AI 工具里调用 `@skill {spec.skill_id}`，再补充你的真实业务背景和目标。
 3. 如果你有格式要求（如表格、清单、报告），把要求直接写在需求里。
 
-## 一键安装脚本
+## 安装
 
-在仓库根目录执行：
-
-### macOS / Linux
+推荐使用 `npx skills` 安装中文版。默认安装到当前项目，全局安装可加 `-g`。同一目标只选一种语言。
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang zh --skill {spec.skill_id}
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\\scripts\\install-skills-windows.ps1 -Tool codex -Lang zh -Skill {spec.skill_id}
+npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill {spec.skill_id}
 ```
 """
     return f"""# {spec.skill_id} (EN)
@@ -499,20 +491,12 @@ powershell -ExecutionPolicy Bypass -File .\\scripts\\install-skills-windows.ps1 
 2. In your AI tool, call `@skill {spec.skill_id}`, then add your real project context and goal.
 3. If you need a specific output shape, include it directly in your request.
 
-## One-Click Install Script
+## Installation
 
-Run from the repository root:
-
-### macOS / Linux
+Use `npx skills` to install the English package in the current project. Add `-g` for a global installation. Choose one language per target.
 
 ```bash
-bash ./scripts/install-skills-mac.sh --tool codex --lang en --skill {spec.skill_id}
-```
-
-### Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\\scripts\\install-skills-windows.ps1 -Tool codex -Lang en -Skill {spec.skill_id}
+npx skills add naodeng/awesome-qa-skills --skill {spec.skill_id}
 ```
 """
 

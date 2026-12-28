@@ -519,16 +519,19 @@ if (response.status === 200) {
 ## 🎓 练习任务
 
 ### 初级练习
+
 1. 为一个简单的 API 编写负载测试
 2. 测试不同并发用户数下的性能
 3. 生成性能测试报告
 
 ### 中级练习
+
 1. 实现完整的用户场景测试
 2. 使用数据驱动测试
 3. 设置性能阈值和告警
 
 ### 高级练习
+
 1. 实现复杂的电商场景测试
 2. 集成 Grafana 实时监控
 3. 进行性能瓶颈分析和优化
@@ -549,15 +552,18 @@ if (response.status === 200) {
 ## ❓ 常见问题
 
 ### Q: 需要多少虚拟用户？
+
 A: 根据预期的并发用户数和业务场景确定。通常从小规模开始，逐步增加。
 
 ### Q: 如何确定性能基准？
+
 A: 
 - 分析历史数据
 - 参考行业标准
 - 根据业务需求设定 SLA
 
 ### Q: 测试应该运行多久？
+
 A: 
 - 负载测试：5-30 分钟
 - 压力测试：30-60 分钟
@@ -566,9 +572,9 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
-- 探索 [移动测试教程](references/local/testing-types-mobile-testing-tutorial.md)
-- 查看 [可访问性测试教程](references/local/testing-types-accessibility-testing-SKILL.md)
+- 评估权限与数据暴露风险，可另选 `security-testing`
+- 验证移动设备与平台兼容性，可另选 `mobile-testing`
+- 检查键盘操作与读屏支持，可另选 `accessibility-testing`
 
 ---
 

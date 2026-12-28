@@ -3,7 +3,7 @@ name: llm-judge-design
 description: Use this skill when an LLM judge must be designed or reviewed for rubric coverage, isolated inputs, structured scoring, cited evidence, and abstention; triggers include LLM Judge 设计, Judge 评分设计, LLM judge design, and judge rubric review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

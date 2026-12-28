@@ -3,7 +3,7 @@ name: agent-planning-evaluation
 description: Use this skill when an agent's plan must be assessed for goal coverage, decomposition, dependencies, feasibility, risk controls, verification, and safe execution order; triggers include Agent 计划评估, 规划质量评审, agent planning evaluation, and plan quality review.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

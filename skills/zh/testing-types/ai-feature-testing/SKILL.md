@@ -3,7 +3,7 @@ name: ai-feature-testing
 description: Use this skill when you need to test an AI-enabled product feature for behavior, safety, and user-impact boundaries; triggers include AI 功能测试 and AI feature testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.8"
+  version: "1.1.9"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -48,6 +48,7 @@ metadata:
 2. 人工 rubric 为每个维度写可观察锚点、标签者、分歧处理和参考答案来源；先校准样本，再按项目评分与权重汇总，未定规则不自造分数。
 3. 分开任务质量、安全/隐私、应拒答与正常可回答、降级/回退门槛；记录每门槛来源、分母和版本，拒答多不自动安全。
 4. 切片缺样本或阈值时输出 UNKNOWN/待确认；上线建议保留未决门槛和 Human 决策，不能从静态方案得出已通过。
+
 ## 核心约束
 
 - 不要只测理想输入

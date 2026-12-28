@@ -12,7 +12,7 @@ The [current English Quality Profile](../../../evidence/skill-quality/profiles/f
 |---|---|---|
 | B01 | Prioritize the known payment risk | [basic-success](../../../skills/en/testing-types/functional-testing/evals/cases/basic-success.yaml) checks payment, risk priority, boundaries and exceptions. Phrase matches need semantic review. |
 | B02 | State assumptions and gaps when input is incomplete | [edge-incomplete-input](../../../skills/en/testing-types/functional-testing/evals/cases/edge-incomplete-input.yaml) checks for assumption and gap statements. It cannot judge their reasonableness alone. |
-| B03 | Prioritize risk and cover degraded behavior | [edge-risk-priority](../../../skills/en/testing-types/functional-testing/evals/cases/edge-risk-priority.yaml) checks priorities and critical paths. A historical Chinese sample had a wording false negative. See the [finding](../../../evidence/skill-quality/2026-10-03-codex-pilot/FINDINGS.md). |
+| B03 | Prioritize risk and cover degraded behavior | [edge-risk-priority](../../../skills/en/testing-types/functional-testing/evals/cases/edge-risk-priority.yaml) checks priorities and critical paths. A historical Chinese sample had a wording false negative. See the [finding](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/evidence/skill-quality/2026-10-03-codex-pilot/FINDINGS.md). |
 
 ## Historical evidence and current conclusion
 

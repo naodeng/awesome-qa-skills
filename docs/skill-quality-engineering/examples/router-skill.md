@@ -12,4 +12,4 @@
 
 [用例](../../../skills/zh/testing-workflows/discover-testing/evals/cases/route-new-feature-quality.yaml)使用[grader](../../../skills/zh/testing-workflows/discover-testing/evals/graders/route-new-feature-quality.py)检查输出及交接。真实选择须按[主契约](../../governance/SKILL_EVALUATION_CONTRACT.md)比对 skill.selection 和 selected_skills。
 
-[Router Pilot](../../governance/SKILL_EVALUATION_PILOTS.md)仅提供结构与离线契约范围。缺少宿主事件时自然选择为 BLOCKED。交接建议无法证明下游 Skill 已执行。
+[Router Pilot](../../governance/SKILL_EVALUATION_CONTRACT.md#pilot-contracts)仅提供结构与离线契约范围。缺少宿主事件时自然选择为 BLOCKED。交接建议无法证明下游 Skill 已执行。

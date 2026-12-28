@@ -6,4 +6,4 @@ This skill **defaults to Markdown**. To get **Excel**, **CSV**, or **JSON**, add
 - **CSV:** "Please output as CSV (comma-separated, header row first)."
 - **JSON:** "Please output as JSON."
 
-See repo `skills/testing-types/_output-formats-template-en.md` for examples.
+Bundled templates · [Markdown](output-templates/template-markdown.md) · [Excel](output-templates/template-excel.tsv) · [CSV](output-templates/template-csv.csv) · [JSON](output-templates/template-json.json)

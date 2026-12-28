@@ -10,7 +10,7 @@ import unittest
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-FIXTURES = json.loads((ROOT/"resources/audit-business-fixtures-v22.json").read_text())["fixtures"]
+FIXTURES = json.loads((ROOT/"scripts/tests/fixtures/audit-business-fixtures-v22.json").read_text())["fixtures"]
 if os.environ.get("QA_AUDIT_BATCH"):
     FIXTURES = [row for row in FIXTURES if row["batch"] == int(os.environ["QA_AUDIT_BATCH"])]
 

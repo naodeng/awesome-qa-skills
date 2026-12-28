@@ -3,7 +3,7 @@ name: production-incident-analysis
 description: Use this skill when you need to analyze production-incident evidence, impact, and follow-up actions; triggers include 生产事故分析 and production incident analysis.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"

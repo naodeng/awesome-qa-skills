@@ -28,4 +28,4 @@ Directory presence, trigger matches, passing static tests, or a Done Project car
 
 - [Capability Matching Guide](../SKILL_MATCHING_GUIDE_EN.md)
 - [Skill Lifecycle](../SKILL_LIFECYCLE_EN.md)
-- [Enhancement Sprint cadence](./ENHANCEMENT_SPRINT_EN.md)
+- [Release checks](./SKILL_GOVERNANCE_V1_EN.md#release-checks)

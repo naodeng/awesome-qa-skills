@@ -11,7 +11,7 @@ from typing import Any
 
 
 SCHEMA_VERSION = "1.0.0"
-SCHEMA_ROOT = Path("resources/workflows/schemas")
+SCHEMA_ROOT = Path("scripts/schemas/workflows")
 SCHEMAS = ("workflow.schema.json", "evidence.schema.json", "run-state.schema.json")
 EVIDENCE_STATES = {"PASS", "FAIL", "BLOCKED", "UNKNOWN"}
 RUN_STATES = {"NOT_STARTED", "RUNNING", "COMPLETED", "FAILED", "BLOCKED", "STALE"}
@@ -499,7 +499,7 @@ def validate_repo(repo_root: Path) -> dict[str, Any]:
         if schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema" or schema.get("type") != "object" or not schema.get("required"):
             errors.append(f"schema {path.relative_to(root)}: expected a Draft 2020-12 object schema with required fields")
 
-    template_path = root / "resources" / "workflows" / "templates" / "workflow.template.json"
+    template_path = root / "scripts/templates/workflows/workflow.template.json"
     if not template_path.is_file():
         errors.append(f"missing workflow template: {template_path.relative_to(root)}")
     else:
@@ -546,7 +546,7 @@ def validate_repo(repo_root: Path) -> dict[str, Any]:
         if zh_workflow != en_workflow:
             errors.append(f"bilingual contract mismatch for {package_name}: {zh_path.relative_to(root)} vs {en_path.relative_to(root)}")
 
-    examples = root / "resources" / "workflows" / "examples"
+    examples = root / "scripts/tests/fixtures/workflows"
     for name, validator in (("evidence.example.json", validate_evidence), ("run-state.example.json", validate_run_state)):
         path = examples / name
         if not path.is_file():

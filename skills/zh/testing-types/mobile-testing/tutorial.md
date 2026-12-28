@@ -691,16 +691,19 @@ jobs:
 ## 🎓 练习任务
 
 ### 初级练习
+
 1. 为一个简单的登录页面编写测试
 2. 测试基本的 UI 交互（点击、输入）
 3. 验证文本和元素可见性
 
 ### 中级练习
+
 1. 实现 Page Object 模式
 2. 测试手势操作（滑动、长按）
 3. 处理中断场景（来电、旋转）
 
 ### 高级练习
+
 1. 实现跨平台测试框架
 2. 添加性能测试
 3. 集成到 CI/CD 流程
@@ -722,18 +725,21 @@ jobs:
 ## ❓ 常见问题
 
 ### Q: 真机测试还是模拟器测试？
+
 A: 
 - 开发阶段：使用模拟器快速迭代
 - 发布前：在真机上进行完整测试
 - 关键功能：必须在真机上测试
 
 ### Q: 如何处理不同屏幕尺寸？
+
 A: 
 - 使用相对定位而非绝对坐标
 - 测试多种屏幕尺寸
 - 使用响应式设计
 
 ### Q: 如何提高测试稳定性？
+
 A: 
 - 使用显式等待
 - 添加重试机制
@@ -743,9 +749,9 @@ A:
 ## 🎉 下一步
 
 完成本教程后，你可以：
-- 学习 [可访问性测试教程](references/local/testing-types-accessibility-testing-SKILL.md)
-- 探索 [安全测试教程](references/local/testing-types-security-testing-SKILL.md)
-- 查看 [性能测试教程](references/local/testing-types-performance-testing-tutorial.md)
+- 检查键盘操作与读屏支持，可另选 `accessibility-testing`
+- 评估权限与数据暴露风险，可另选 `security-testing`
+- 分析延迟与吞吐量，可另选 `performance-testing`
 
 ---
 

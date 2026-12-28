@@ -3,7 +3,7 @@ name: pr-quality-review
 description: Use this skill when you need to review PR code, test impact, test effectiveness, and evidence; triggers include pr-quality-review and PR 质量审查工作流.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.4"
+  version: "1.1.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -11,6 +11,7 @@ metadata:
   source: "https://github.com/naodeng/awesome-qa-skills"
   license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
 ---
+
 # PR 质量审查工作流
 
 ## 何时使用

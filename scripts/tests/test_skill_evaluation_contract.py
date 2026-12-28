@@ -47,7 +47,7 @@ class SkillEvaluationContractTest(unittest.TestCase):
             "selected_skills",
             "NOT_RUN",
         )
-        for relative in ("docs/governance/SKILL_EVALUATION_PILOTS.md", "docs/governance/SKILL_EVALUATION_PILOTS_EN.md"):
+        for relative in ("docs/governance/SKILL_EVALUATION_CONTRACT.md", "docs/governance/SKILL_EVALUATION_CONTRACT_EN.md"):
             text = (ROOT / relative).read_text(encoding="utf-8")
             for marker in required_markers:
                 self.assertIn(marker, text, f"{marker} missing from {relative}")

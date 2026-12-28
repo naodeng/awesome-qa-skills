@@ -6,4 +6,4 @@
 - **CSV**：在末尾加「请以 CSV 格式（逗号分隔，首行为表头）输出」。
 - **JSON**：在末尾加「请以 JSON 形式输出」。
 
-详见仓库 `skills/testing-types/_output-formats-template-zh.md`。
+本包模板 · [Markdown](output-templates/template-markdown.md) · [Excel](output-templates/template-excel.tsv) · [CSV](output-templates/template-csv.csv) · [JSON](output-templates/template-json.json)

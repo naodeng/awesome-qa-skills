@@ -5,17 +5,145 @@ import unittest
 from scripts.check_docs_bilingual import (
     PROJECT_PAIRS,
     check_catalog,
+    check_skill_indexes,
+    check_installation_docs,
     check_chinese_readme_metadata_leak,
     check_project_pairs,
+    check_registry_sources,
+    check_process_artifacts,
     check_relative_links,
+    validate,
 )
 
 
+ROOT = Path(__file__).resolve().parents[2]
+
+
 class DocsBilingualCheckTest(unittest.TestCase):
+    def test_full_catalog_uses_real_packages_and_order(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            rows = []
+            for name in ("a", "b"):
+                for lang in ("en", "zh"):
+                    path = root / f"skills/{lang}/testing-workflows/{name}"
+                    path.mkdir(parents=True)
+                    (path / "SKILL.md").touch()
+                rows.append(f"| `{name}` | [中文](../../skills/zh/testing-workflows/{name}/) "
+                            f"| [English](../../skills/en/testing-workflows/{name}/) |")
+            folder = root / "docs/catalog"
+            folder.mkdir(parents=True)
+            zh, en = folder / "skills-index.md", folder / "skills-index_EN.md"
+            for doc in (zh, en):
+                doc.write_text("\n".join(rows))
+            self.assertEqual(check_skill_indexes(root), [])
+            en.write_text("Each language contains 1 workflow, 0 types, 0 other: 1 per language and 2 total.\n" + "\n".join(rows))
+            self.assertTrue(any("stale package counts" in item for item in check_skill_indexes(root)))
+            en.write_text("\n".join(rows))
+            readme = root / "README_EN.md"
+            readme.write_text("| Workflows | 1 per language |\n| Types | 0 per language |\n| Other | 0 per language |")
+            self.assertTrue(any("stale category counts" in item for item in check_skill_indexes(root)))
+            readme.write_text(readme.read_text().replace("1 per", "2 per"))
+            self.assertEqual(check_skill_indexes(root), [])
+            for invalid in (rows[:1], rows[::-1], rows + rows[:1], [rows[0].replace("/en/", "/zh/"), rows[1]]):
+                en.write_text("\n".join(invalid))
+                self.assertTrue(check_skill_indexes(root), invalid)
+
+    def test_contract_fixtures_stay_under_scripts(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            fixture = root / "scripts/tests/fixtures/workflows/evidence.example.json"
+            fixture.parent.mkdir(parents=True)
+            fixture.touch()
+            self.assertEqual(check_process_artifacts(root), [])
+            legacy = root / "resources/workflows/examples/evidence.example.json"
+            legacy.parent.mkdir(parents=True)
+            legacy.touch()
+            self.assertTrue(any("resources/" in item for item in check_process_artifacts(root)))
+
+    def test_retired_process_views_cannot_return(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            for name in ("docs/superpowers/plans/obsolete.md", "docs/governance/RELEASE_DOD_V1_4_EN.md",
+                         "scripts/generate_v14_closeout.py", "docs/governance/PHASE_1_MATCH_REVIEW.md"):
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.touch()
+                self.assertTrue(any(name in item for item in check_process_artifacts(root)))
+            (root / "docs/governance/SKILL_GOVERNANCE_V1.md").touch()
+            self.assertFalse(any("SKILL_GOVERNANCE_V1.md" in item for item in check_process_artifacts(root)))
+
+    def test_installation_docs_reject_retired_files_and_commands(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            for rel in ("installers/en/demo/mac/codex.sh", "scripts/generate-install-shortcuts.sh"):
+                path = root / rel
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.touch()
+                self.assertTrue(check_installation_docs(root, ()))
+                path.unlink()
+            guide = root / "FAQ.md"
+            for ref in ("bash installers/en/demo/mac/codex.sh", r".\installers\zh\demo\windows\codex.ps1",
+                        "bash scripts/generate-install-shortcuts.sh"):
+                guide.write_text(ref)
+                self.assertTrue(check_installation_docs(root, ("FAQ.md",)))
+            guide.write_text("bash scripts/install-skills-mac.sh --dry-run")
+            self.assertFalse(check_installation_docs(root, ("FAQ.md",)))
+
+    def test_install_guides_require_both_language_sources(self):
+        self.assertIn(("scripts/INSTALL_SKILLS.md", "scripts/INSTALL_SKILLS_EN.md"), PROJECT_PAIRS)
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            guide = root / "README.md"
+            en = "npx skills add naodeng/awesome-qa-skills --skill functional-testing"
+            zh = "npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill functional-testing"
+            guide.write_text(en)
+            self.assertEqual(len(check_installation_docs(root, ("README.md",))), 1)
+            guide.write_text(en + "\n" + zh)
+            self.assertFalse(check_installation_docs(root, ("README.md",)))
+
+    def test_leaf_install_examples_use_current_name_and_language(self):
+        from scripts.scaffold_tool_specific_skills import SKILLS, readme_md
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            spec = SKILLS[0]
+            for lang in ("zh", "en"):
+                doc = root / "skills" / lang / "testing-types" / spec.skill_id / "README.md"
+                doc.parent.mkdir(parents=True)
+                paths = (doc.relative_to(root).as_posix(),)
+                text = readme_md(spec, lang)
+                self.assertIn("npx skills add ", text)
+                doc.write_text(text)
+                self.assertFalse(check_installation_docs(root, paths))
+                doc.write_text(text.replace("--skill " + spec.skill_id, "--skill " + spec.skill_id + " -a codex -g"))
+                self.assertFalse(check_installation_docs(root, paths))
+                doc.write_text(text.replace("npx skills add", "invalid"))
+                self.assertTrue(check_installation_docs(root, paths))
+                doc.write_text(text.replace("--skill " + spec.skill_id, "--skill wrong"))
+                self.assertTrue(check_installation_docs(root, paths))
+                doc.write_text(readme_md(spec, "en" if lang == "zh" else "zh"))
+                self.assertTrue(check_installation_docs(root, paths))
+                doc.write_text("bash ./scripts/install-skills-mac.sh --skill demo")
+                self.assertTrue(check_installation_docs(root, paths))
+
+    def test_validate_checks_sections_inside_skill_examples(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "skills/en/testing-types").mkdir(parents=True)
+            package = root / "skills/zh/testing-types/demo"
+            (package / "examples").mkdir(parents=True)
+            (package / "SKILL.md").write_text("# Demo\n\n## 常见误区\n")
+            example = package / "examples/README.md"
+            example.write_text("[帮助](../SKILL.md#故障排除)")
+            self.assertTrue(any("missing section in skills/zh/testing-types/demo/examples" in f
+                                for f in validate(root)))
+            example.write_text("[帮助](../SKILL.md#常见误区)")
+            self.assertFalse(any("missing section" in f for f in validate(root)))
+
     def test_active_governance_and_remediation_have_checked_mirrors(self):
         for stem in (
             "docs/governance/SKILL_GOVERNANCE_ROADMAP",
-            "docs/governance/V39_RC_FOLLOWUP_PLAN",
+            "docs/governance/DOCUMENTATION_POLICY",
             "docs/reviews/2026-12-19-v22-audit-remediation",
             "docs/reviews/2026-12-20-v22-business-eval-batches",
         ):
@@ -43,148 +171,78 @@ class DocsBilingualCheckTest(unittest.TestCase):
         )
 
     def test_current_review_reports_are_registered_as_bilingual_pairs(self):
-        expected_pairs = (
-            (
-                "docs/reviews/2026-09-10-requirement-strategy-governance.md",
-                "docs/reviews/2026-09-10-requirement-strategy-governance_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-06-all-skills-review.md",
-                "docs/reviews/2026-10-06-all-skills-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-07-all-skills-repair-review.md",
-                "docs/reviews/2026-10-07-all-skills-repair-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation.md",
-                "docs/reviews/2026-11-30-v3.9-rc-candidate-reconciliation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-first-batch.md",
-                "docs/reviews/2026-11-30-v3.9-rc-first-batch_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-2.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-2_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-3.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-3_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-4.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-4_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness.md",
-                "docs/reviews/2026-11-30-v3.9-rc-evidence-readiness_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-eval-results.md",
-                "docs/reviews/2026-11-30-v3.9-rc-eval-results_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-m0-closeout.md",
-                "docs/reviews/2026-11-30-v3.9-rc-m0-closeout_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-5.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-5_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-30-v3.9-rc-batch-6.md",
-                "docs/reviews/2026-11-30-v3.9-rc-batch-6_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review.md",
-                "docs/reviews/2026-12-05-v39-rc-p1-unknown-semantic-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-06-v39-p1-capability-overlap-review.md",
-                "docs/reviews/2026-12-06-v39-p1-capability-overlap-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-06-v39-script-grader-calibration.md",
-                "docs/reviews/2026-12-06-v39-script-grader-calibration_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-07-v39-qa115-dependency-eval.md",
-                "docs/reviews/2026-12-07-v39-qa115-dependency-eval_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-07-v39-w3-stability-sampling.md",
-                "docs/reviews/2026-12-07-v39-w3-stability-sampling_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-14-v39-human-judge-calibration/README.md",
-                "docs/reviews/2026-12-14-v39-human-judge-calibration/README_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-14-v39-quality-score-batch-01.md",
-                "docs/reviews/2026-12-14-v39-quality-score-batch-01_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-14-v39-quality-score-final.md",
-                "docs/reviews/2026-12-14-v39-quality-score-final_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-canonical-score-followup.md",
-                "docs/reviews/2026-12-15-v39-canonical-score-followup_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-independent-review-preparation.md",
-                "docs/reviews/2026-12-15-v39-independent-review-preparation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-assisted-recheck.md",
-                "docs/reviews/2026-12-15-v39-judge-assisted-recheck_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-calibration.md",
-                "docs/reviews/2026-12-15-v39-judge-calibration_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-human-submission.md",
-                "docs/reviews/2026-12-15-v39-judge-human-submission_EN.md",
-            ),
-            (
-                "docs/reviews/2026-12-15-v39-judge-remediation.md",
-                "docs/reviews/2026-12-15-v39-judge-remediation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-07-review-runtime-followup.md",
-                "docs/reviews/2026-10-07-review-runtime-followup_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-08-review-runtime-continuation.md",
-                "docs/reviews/2026-10-08-review-runtime-continuation_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-09-free-qa-skills-learning-review.md",
-                "docs/reviews/2026-10-09-free-qa-skills-learning-review_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-16-ai-native-qa-development-landscape.md",
-                "docs/reviews/2026-10-16-ai-native-qa-development-landscape_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-16-all-skills-review-update.md",
-                "docs/reviews/2026-10-16-all-skills-review-update_EN.md",
-            ),
-            (
-                "docs/reviews/2026-10-25-github-qa-skills-iteration-research.md",
-                "docs/reviews/2026-10-25-github-qa-skills-iteration-research_EN.md",
-            ),
-            (
-                "docs/reviews/2026-11-23-ai-native-qa-skill-gap-review.md",
-                "docs/reviews/2026-11-23-ai-native-qa-skill-gap-review_EN.md",
-            ),
-        )
+        for stem in (
+            "2026-12-06-v39-p1-capability-overlap-review",
+            "2026-12-07-v39-qa115-dependency-eval",
+            "2026-12-14-v39-quality-score-final",
+            "2026-12-19-skill-distribution-performance-review",
+        ):
+            self.assertIn((f"docs/reviews/{stem}.md", f"docs/reviews/{stem}_EN.md"), PROJECT_PAIRS)
 
-        for pair in expected_pairs:
-            with self.subTest(pair=pair):
-                self.assertIn(pair, PROJECT_PAIRS)
+    def test_unregistered_docs_are_checked_in_both_directions(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "docs").mkdir()
+            (root / "docs/new.md").write_text("# New")
+            (root / "docs/orphan_EN.md").write_text("# Orphan")
+            findings = check_project_pairs(root)
+            self.assertIn("missing English mirror: docs/new_EN.md", findings)
+            self.assertIn("missing primary document: docs/orphan.md", findings)
+
+    def test_switch_must_link_to_the_actual_peer(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "README.md").write_text("[README_EN.md](other.md)")
+            (root / "README_EN.md").write_text('<a href="./README.md">中文</a>')
+            findings = check_project_pairs(root)
+            self.assertIn("missing English switch link: README.md", findings)
+            self.assertNotIn("missing Chinese switch link: README_EN.md", findings)
+
+    def test_draft_and_raw_run_files_are_rejected_but_summaries_are_allowed(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            unwanted = (
+                "docs/archive/internal/draft.md",
+                "docs/reviews/sample/frozen-packages/en/example/SKILL.md",
+                "evidence/skill-quality/sample/artifacts/transcript.json",
+            )
+            for rel in (*unwanted, "evidence/skill-quality/sample/summary.json"):
+                (root / rel).parent.mkdir(parents=True, exist_ok=True)
+                (root / rel).write_text("example")
+            self.assertCountEqual(check_process_artifacts(root),
+                                  [f"process artifact in repository: {rel}" for rel in unwanted])
+
+    def test_local_doc_line_numbers_and_missing_html_targets_fail(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "guide.md").write_text(
+                '## Overview\n[old](guide.md#L4-L6) [ok](guide.md#overview) <a href="./missing.md">x</a>'
+            )
+            self.assertCountEqual(check_relative_links(root, ("guide.md",)), [
+                "unstable document line link in guide.md: guide.md#L4-L6",
+                "broken relative link in guide.md: ./missing.md",
+            ])
+
+    def test_sections_support_chinese_duplicates_and_explicit_ids(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "guide.md").write_text(
+                '## 中文 Guide\n## 中文 Guide\n<a id="ledger"></a>\n'
+                '[one](#中文-guide) [two](#中文-guide-1) [id](#ledger) [missing](#stale)\n'
+                '```md\n## Stale\n```\n', encoding="utf-8"
+            )
+            self.assertEqual(check_relative_links(root, ("guide.md",)),
+                             ["missing section in guide.md: #stale"])
+
+    def test_registry_sources_survive_pair_retirement(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            registry = root / "docs/governance/skill-governance-registry.yaml"
+            registry.parent.mkdir(parents=True)
+            registry.write_text('{"source": "docs/decision.md#v1", "url": "https://example.org/docs/external.md"}')
+            self.assertEqual(check_registry_sources(root), ["missing registry source: docs/decision.md"])
+            (root / "docs/decision.md").write_text("# V1")
+            self.assertEqual(check_registry_sources(root), [])
 
     def test_sqet_entrypoints_are_registered_as_bilingual_project_pairs(self):
         expected_pairs = (
@@ -221,7 +279,6 @@ class DocsBilingualCheckTest(unittest.TestCase):
             ("docs/skill-quality-engineering/templates/JUDGE_CALIBRATION_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/JUDGE_CALIBRATION_TEMPLATE.md"),
             ("docs/skill-quality-engineering/templates/PILOT_DECISION_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/PILOT_DECISION_TEMPLATE.md"),
             ("docs/skill-quality-engineering/WORKED_EXAMPLE.md", "docs/skill-quality-engineering/WORKED_EXAMPLE_EN.md"),
-            ("docs/skill-quality-engineering/CURRENT_EVIDENCE_REVIEW.md", "docs/skill-quality-engineering/CURRENT_EVIDENCE_REVIEW_EN.md"),
             ("docs/skill-quality-engineering/PRACTICE_GUIDE.md", "docs/skill-quality-engineering/PRACTICE_GUIDE_EN.md"),
             ("docs/skill-quality-engineering/templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_BEHAVIOR_CONTRACT_TEMPLATE.md"),
             ("docs/skill-quality-engineering/templates/SKILL_EVIDENCE_REPORT_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_EVIDENCE_REPORT_TEMPLATE.md"),
@@ -317,6 +374,88 @@ class DocsBilingualCheckTest(unittest.TestCase):
             (root / "README_EN.md").write_text("", encoding="utf-8")
             findings = check_catalog(root)
             self.assertIn("zh/en testing-type directory names differ", findings)
+
+    def test_governance_contracts_and_install_sync_are_registered(self):
+        pairs = set(PROJECT_PAIRS)
+        self.assertIn(
+            ("docs/governance/DEPRECATION_DECISION_CONTRACT.md", "docs/governance/DEPRECATION_DECISION_CONTRACT_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/governance/BILINGUAL_CONSISTENCY_CONTRACT.md", "docs/governance/BILINGUAL_CONSISTENCY_CONTRACT_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/governance/QUALITY_SCORE_EVAL_CONTRACT.md", "docs/governance/QUALITY_SCORE_EVAL_CONTRACT_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/governance/WORKFLOW_EVAL_INSTALL_SYNC.md", "docs/governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md"),
+            pairs,
+        )
+        self.assertIn(
+            ("docs/SKILL_MATCHING_REGISTER.md", "docs/SKILL_MATCHING_REGISTER_EN.md"),
+            pairs,
+        )
+
+    def test_workflow_checklists_match_bilingual_packages(self):
+        by_language = {}
+        for lang in ("zh", "en"):
+            directory = ROOT / "skills" / lang / "testing-workflows"
+            by_language[lang] = {p.name for p in directory.iterdir() if (p / "SKILL.md").is_file()}
+        self.assertTrue(by_language["zh"])
+        self.assertEqual(by_language["zh"], by_language["en"])
+        names = by_language["zh"]
+        tables = []
+        for suffix in ("", "_EN"):
+            path = ROOT / f"docs/governance/WORKFLOW_EVAL_INSTALL_SYNC{suffix}.md"
+            rows = []
+            for line in path.read_text(encoding="utf-8").splitlines():
+                if not line.startswith("| `"):
+                    continue
+                name, zh, en, cases = [cell.strip().strip("`") for cell in line.strip("|").split("|")]
+                self.assertEqual(zh, f"skills/zh/testing-workflows/{name}")
+                self.assertEqual(en, f"skills/en/testing-workflows/{name}")
+                self.assertIn("eval.yaml", cases)
+                for package in (zh, en):
+                    self.assertTrue((ROOT / package / "evals/eval.yaml").is_file(), package)
+                rows.append(name)
+            self.assertCountEqual(rows, names, path)
+            tables.append(rows)
+        self.assertEqual(*tables)
+
+    def test_bilingual_project_pairs_are_unique(self):
+        self.assertEqual(
+            len(PROJECT_PAIRS),
+            len(set(PROJECT_PAIRS)),
+        )
+        self.assertIn(
+            ("docs/SKILL_MATCHING_REGISTER.md", "docs/SKILL_MATCHING_REGISTER_EN.md"),
+            PROJECT_PAIRS,
+        )
+
+    def test_governance_contracts_expose_required_rules(self):
+        required_terms = {
+            "docs/governance/DEPRECATION_DECISION_CONTRACT.md": (
+                "Deprecated", "Archived", "replacement", "retained_boundary", "migration", "human_decision", "UNASSESSED",
+            ),
+            "docs/governance/BILINGUAL_CONSISTENCY_CONTRACT.md": (
+                "NAME.md", "NAME_EN.md", "SKILL.md", "data-skill", "Generated", "check_docs_bilingual.py",
+            ),
+            "docs/governance/QUALITY_SCORE_EVAL_CONTRACT.md": (
+                "Problem Value", "Scope Clarity", "Eval Coverage", ">=80 Stable", "成功路径", "信息不完整", "范围或风险边界", "NOT_SCORED", "NOT_RUN",
+            ),
+            "docs/governance/CANDIDATE_SKILL_15_STEP_TEMPLATE.md": (
+                "Identify Quality Gap", "Capability Match", "Define Non-goals", "Implement", "Eval", "Observe Usage", "Re-evaluate",
+            ),
+            "docs/governance/SKILL_GOVERNANCE_V1.md": (
+                "Prompt", "Non-goals", "Workflow", "Deprecation", "NOT_RUN", "NOT_SCORED", "release-checks",
+            ),
+        }
+        for rel_path, terms in required_terms.items():
+            content = (ROOT / rel_path).read_text(encoding="utf-8")
+            for term in terms:
+                self.assertIn(term, content, f"{term} missing from {rel_path}")
 
 
 if __name__ == "__main__":

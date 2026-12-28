@@ -4,10 +4,13 @@
 
 本目录用于存放经过审阅或由 runner 生成的 Skill 质量证据说明和报告资产。每份报告的运行范围、模型、版本、未执行项和可支持声明必须单独明确，不能从一个 Pilot 推断全仓库通过。
 
-## 已有报告
+## 可复核证据
 
-- [2026-10-05 Codex Benchmark 重复采样](./2026-10-05-codex-benchmark-repeat/README.md)：三个既有中文任务各补两轮；连同原单轮每侧三个样本，中断调用及成本独立保留；不代表业务验收或统计增益。
-- [2026-10-03 Codex SQET Pilot](./2026-10-03-codex-pilot/README.md)：五个 Skill 的双语文本核心运行、三个选定单次 Benchmark、第二模型代表采样、成本和原生证据。自然触发、受阻安全边界、Claude 与业务验收仍按报告的未验证状态保留。
+- [资源迁移](2026-12-22-content-migration.json)、[流程覆盖](workflow-template-coverage.json)与[历史回显回归](2026-12-22-ev01-final.json)记录确定性检查的范围。
+- [业务选例](2026-12-20-v22-business-batches/luna-max/index.json)和[产物验证](artifact-cost-batch1/validation.json)分别记录历史模型结果与本地验证。失败、包哈希和未验证项按原记录解释。
+- [十月试验与复测](https://github.com/naodeng/awesome-qa-skills/tree/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/evidence/skill-quality)仅保留在 Git。五个 Skill 的十个语言包在[快照复核](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/skill-quality-engineering/CURRENT_EVIDENCE_REVIEW.md)时均已变化。三个中文任务的重复采样不能证明当前效果或统计增益。
+
+原始输出、运行日志和重复采样留在本地或 CI 产物中。只有仍被引用的可复核结论、必要输入与失败证据进入仓库。
 
 ## 最低记录字段
 

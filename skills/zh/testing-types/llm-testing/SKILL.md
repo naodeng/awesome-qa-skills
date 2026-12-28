@@ -3,7 +3,7 @@ name: llm-testing
 description: Use this skill when you need to test LLM behavior, failure modes, and evidence-based quality boundaries; triggers include LLM 测试 and llm testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.1.7"
+  version: "1.1.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
