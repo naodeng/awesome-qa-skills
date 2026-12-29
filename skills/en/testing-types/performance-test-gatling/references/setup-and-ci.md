@@ -18,3 +18,5 @@ bash scripts/run-tests.sh smoke
 CI templates · [GitHub Actions](../examples/ci/github-actions-gatling.yml) · [Jenkins](../examples/ci/Jenkinsfile.gatling)
 
 The templates assume the package is the checkout root and a compatible Gatling CLI is installed on the runner. Adjust the working directory for a nested checkout and configure artifact collection for your actual results path.
+
+From the Skill root, `bash scripts/run-local-smoke.sh` requires Python 3, curl and the installed test tool. It targets only the local mock on port 18080 (override with `MOCK_PORT`). A busy port or failed service check returns 2 (`NOT_RUN`), never a pass.

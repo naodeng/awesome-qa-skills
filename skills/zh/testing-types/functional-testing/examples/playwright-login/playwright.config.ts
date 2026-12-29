@@ -12,6 +12,14 @@ import { defineConfig, devices } from '@playwright/test';
  * - projects: 多浏览器测试配置
  */
 
+const baseURL = process.env.BASE_URL?.trim();
+if (!baseURL) throw new Error('请通过 BASE_URL 指定已授权的测试站点');
+const target = new URL(baseURL);
+if (!['http:', 'https:'].includes(target.protocol) || target.username || target.password ||
+    target.pathname !== '/' || target.search || target.hash) {
+  throw new Error('BASE_URL 必须是无凭据、路径、查询参数和片段的 HTTP(S) 站点根地址');
+}
+
 export default defineConfig({
   // 测试文件目录
   testDir: './tests',
@@ -38,7 +46,7 @@ export default defineConfig({
   // 全局测试配置
   use: {
     // 基础 URL
-    baseURL: process.env.BASE_URL || 'https://demo.playwright.dev',
+    baseURL,
     
     // 首次重试时记录 trace
     trace: 'on-first-retry',
@@ -53,7 +61,6 @@ export default defineConfig({
     viewport: { width: 1280, height: 720 },
     
     // 忽略 HTTPS 错误
-    ignoreHTTPSErrors: true,
     
     // 默认超时时间
     actionTimeout: 10000,
@@ -66,10 +73,6 @@ export default defineConfig({
       name: 'chromium',
       use: { 
         ...devices['Desktop Chrome'],
-        // Chrome 特定配置
-        launchOptions: {
-          args: ['--disable-web-security'],
-        },
       },
     },
     

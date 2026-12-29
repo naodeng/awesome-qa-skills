@@ -8,8 +8,12 @@
 
 ## Suggested Run Command
 
+Run from the project root with dependencies installed. Set `SKILL_DIR` to the absolute path of this Skill. The script returns the project command’s exit code. Project settings control report generation.
+
 ```bash
-npx cypress run --browser "${BROWSER:-chrome}"
+bash "$SKILL_DIR/scripts/run-tests.sh"
+# Equivalent command
+# npx --no-install cypress run --browser "${BROWSER:-chrome}"
 ```
 
 ## CI Guidance

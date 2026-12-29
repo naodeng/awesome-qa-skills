@@ -103,13 +103,16 @@ AI 会生成包含以下内容的功能测试方案：
 
 ### 技巧 2: 使用代码示例
 
-示例默认使用 Playwright 演示站点。运行前可导出已获授权的测试环境 `BASE_URL`；登录测试通过相对路径使用此目标。
+登录测试通过相对路径访问指定环境。未设置 `BASE_URL` 时停止执行。
 
 ```bash
 # 查看 Playwright 登录测试示例
 # 从本 Skill 根目录进入示例
 cd examples/playwright-login
 npm install
+npx playwright install
+# 仅使用已获授权的 HTTP(S) 站点根地址，不含凭据或路径。按项目调整路由、选择器和测试数据。
+export BASE_URL="${BASE_URL:?请先设置已授权的测试站点地址}"
 npm test
 ```
 

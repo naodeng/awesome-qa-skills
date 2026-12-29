@@ -42,7 +42,7 @@
 
 用户已授权六批全部108例。现以 Codex 的 `gpt-6-luna` Max 档执行，语义 Judge 使用 `openai/gpt-6-luna`。108例均通过，轨迹中的模型、档位和沙箱已核对。原20个用例另行复测并通过。
 
-[逐批证据](../../evidence/skill-quality/2026-12-20-v22-business-batches/summary.json)
+[逐批证据](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/summary.json)
 
 ## Codex 替代原Claude阻塞
 
@@ -55,7 +55,7 @@
 
 模型反馈发现缺失记录、工作负载目标、调用链热点、观察单元和可选未知项的来源要求过严。修正后保留失败、配额错误和旧模型记录。最终索引只计当前包的 Luna Max 结果。执行与 Judge 使用同一模型，独立模型和人工校准仍待验证。
 
-[模型运行索引](../../evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json) · [原20例](../../evidence/skill-quality/2026-12-20-v22-business-batches/original-20-case-status.json) · [本地门禁](../../evidence/skill-quality/2026-12-20-v22-business-batches/final-checks.json)
+[模型运行索引](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json) · [原20例](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/original-20-case-status.json) · [本地门禁](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/final-checks.json)
 
 ## 原生 Windows CI 复核
 

@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -56,6 +57,18 @@ class DocsBilingualCheckTest(unittest.TestCase):
             fixture.parent.mkdir(parents=True)
             fixture.touch()
             self.assertEqual(check_process_artifacts(root), [])
+            local = root / "skills/en/testing-types/demo/evals/eval.yaml"
+            local.parent.mkdir(parents=True)
+            local.touch()
+            self.assertEqual(check_process_artifacts(root), [])
+            retired = root / "evals/benchmarks/example.json"
+            retired.parent.mkdir(parents=True)
+            retired.touch()
+            self.assertTrue(any("evals/" in item for item in check_process_artifacts(root)))
+            old = root / "evidence/skill-quality/summary.json"
+            old.parent.mkdir(parents=True)
+            old.touch()
+            self.assertTrue(any("retired evidence/" in item for item in check_process_artifacts(root)))
             legacy = root / "resources/workflows/examples/evidence.example.json"
             legacy.parent.mkdir(parents=True)
             legacy.touch()
@@ -198,15 +211,35 @@ class DocsBilingualCheckTest(unittest.TestCase):
             self.assertIn("missing English switch link: README.md", findings)
             self.assertNotIn("missing Chinese switch link: README_EN.md", findings)
 
+    def test_retained_governance_baselines_preserve_source_records(self):
+        data = ROOT / "docs/governance/data"
+        for filename, key, hash_key, count in (
+            ("2026-12-18-audit-baseline.json", "source_documents", "original_sha256", 9),
+            ("2026-12-22-content-migration.json", "sources", "source_sha256", 107),
+        ):
+            records = json.loads((data / filename).read_text(encoding="utf-8"))[key]
+            self.assertEqual(len(records), count)
+            for record in records:
+                self.assertRegex(record[hash_key], r"^[a-f0-9]{64}$")
+        decisions = json.loads((data / "r01-decisions.json").read_text(encoding="utf-8"))
+        self.assertEqual(len({row["id"] for row in decisions["rows"]}), 28)
+        self.assertCountEqual(
+            [row["decision"] for row in decisions["rows"]],
+            [key for key, count in decisions["counts"].items() for _ in range(count)],
+        )
+
     def test_draft_and_raw_run_files_are_rejected_but_summaries_are_allowed(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)
             unwanted = (
                 "docs/archive/internal/draft.md",
                 "docs/reviews/sample/frozen-packages/en/example/SKILL.md",
-                "evidence/skill-quality/sample/artifacts/transcript.json",
+                "docs/governance/data/sample/artifacts/transcript.json",
+                "docs/governance/data/sample/run-manifest.json",
+                "docs/skill-quality-engineering/runs/report.json",
+                "docs/reviews/sample/runner.log",
             )
-            for rel in (*unwanted, "evidence/skill-quality/sample/summary.json"):
+            for rel in (*unwanted, "docs/governance/data/sample/summary.json"):
                 (root / rel).parent.mkdir(parents=True, exist_ok=True)
                 (root / rel).write_text("example")
             self.assertCountEqual(check_process_artifacts(root),
@@ -285,11 +318,6 @@ class DocsBilingualCheckTest(unittest.TestCase):
             ("docs/skill-quality-engineering/templates/SKILL_QUALITY_CI_GUIDE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_QUALITY_CI_GUIDE.md"),
             ("docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_TEMPLATE.md"),
             ("docs/skill-quality-engineering/templates/SKILL_RISK_PROFILE_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_RISK_PROFILE_TEMPLATE.md"),
-            ("evals/README.md", "evals/README_EN.md"),
-            (
-                "evidence/skill-quality/README.md",
-                "evidence/skill-quality/README_EN.md",
-            ),
         )
 
         for pair in expected_pairs:

@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 class WorkflowTemplateCoverageTests(unittest.TestCase):
     def test_bilingual_packages_and_stage_handoffs(self):
-        mapping = json.loads((ROOT / 'evidence/skill-quality/workflow-template-coverage.json').read_text())
+        mapping = json.loads((ROOT / 'scripts/tests/fixtures/workflows/workflow-template-coverage.json').read_text())
         self.assertEqual(len(mapping['mapping']), 10)
         for row in mapping['mapping']:
             for lang in ['zh', 'en']:
@@ -24,7 +24,7 @@ class WorkflowTemplateCoverageTests(unittest.TestCase):
                     self.assertEqual(stage['on_failure'], 'stop')
 
     def test_each_grader_accepts_facts_and_rejects_echo_mutations(self):
-        mapping = json.loads((ROOT / 'evidence/skill-quality/workflow-template-coverage.json').read_text())
+        mapping = json.loads((ROOT / 'scripts/tests/fixtures/workflows/workflow-template-coverage.json').read_text())
         for row in mapping['mapping']:
             for lang in ['zh', 'en']:
                 root = ROOT / f'skills/{lang}/testing-workflows' / row['workflow']

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_date": "2026-12-23",
-  "source_revision": "working-tree workflow coverage additions; see evidence/skill-quality/workflow-template-coverage.json",
+  "source_revision": "workflow coverage snapshot preserved in awesome-qa-skills at 7fe54806629bf07eb0fd3124f6ab112ae8d759f1",
   "source": "awesome-qa-skills canonical catalog; snapshot of the working tree; update when names change",
   "installation_evidence": "UNKNOWN",
   "skills": [

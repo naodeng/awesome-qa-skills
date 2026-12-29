@@ -77,8 +77,8 @@ PASS 表示本次发现/文件校验通过；FAIL 表示命令失败、文件不
 
 ## 5. P1 初次 1.7.0 验证（2026-12-19）
 
-[验证摘要](../../evidence/skill-distribution/2026-12-19-p1-validation.json)：针对 SHA `458a06feb2d14014eac477a10cc23a58c0f08f4a`，远程发现三次、中英文安装各三次均通过，完整 leaf 文件哈希一致。完整质量门禁（473 项单元测试）与 checkout CLI 门禁通过。本地使用 Node 26.15.1、Python 3.12；配置中的 CI Node 22.20.0 和 GitHub Actions 尚未实际运行。未修改 Skill 包，模型行为 Eval 为 SKIPPED。
+[验证摘要](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-distribution/2026-12-19-p1-validation.json)：针对 SHA `458a06feb2d14014eac477a10cc23a58c0f08f4a`，远程发现三次、中英文安装各三次均通过，完整 leaf 文件哈希一致。完整质量门禁（473 项单元测试）与 checkout CLI 门禁通过。本地使用 Node 26.15.1、Python 3.12；配置中的 CI Node 22.20.0 和 GitHub Actions 尚未实际运行。未修改 Skill 包，模型行为 Eval 为 SKIPPED。
 
 ## 6. P1 复审与 CLI 升级（2026-12-19）
 
-[复审验证摘要](../../evidence/skill-distribution/2026-12-19-p1-review-validation.json)：当前 pin 升为 1.11.0。修复取消清理与证据丢失、来源漂移覆盖失败、符号链接漏检及归档日志被忽略；参考 SHA 查询纳入超时，CI 预算同步调整。10 项探针测试、完整质量门禁（477 项测试）、CLI 兼容性门禁和 actionlint v1.7.12 均通过；质量与 CLI 门禁也在配置的 Node 22.20.0/Python 3.12 下通过。Node 26.15.1 下三轮远程发现及中英文安装通过，完整 leaf 一致。GitHub Actions 本身仍为 NOT_RUN，分发地址未变更。
+[复审验证摘要](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-distribution/2026-12-19-p1-review-validation.json)：当前 pin 升为 1.11.0。修复取消清理与证据丢失、来源漂移覆盖失败、符号链接漏检及归档日志被忽略；参考 SHA 查询纳入超时，CI 预算同步调整。10 项探针测试、完整质量门禁（477 项测试）、CLI 兼容性门禁和 actionlint v1.7.12 均通过；质量与 CLI 门禁也在配置的 Node 22.20.0/Python 3.12 下通过。Node 26.15.1 下三轮远程发现及中英文安装通过，完整 leaf 一致。GitHub Actions 本身仍为 NOT_RUN，分发地址未变更。

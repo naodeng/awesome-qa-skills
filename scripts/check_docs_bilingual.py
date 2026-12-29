@@ -107,11 +107,6 @@ PROJECT_PAIRS = (
     ("docs/skill-quality-engineering/templates/SKILL_QUALITY_CI_GUIDE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_QUALITY_CI_GUIDE.md"),
     ("docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_TEMPLATE.md"),
     ("docs/skill-quality-engineering/templates/SKILL_RISK_PROFILE_TEMPLATE_ZH.md", "docs/skill-quality-engineering/templates/SKILL_RISK_PROFILE_TEMPLATE.md"),
-    ("evals/README.md", "evals/README_EN.md"),
-    (
-        "evidence/skill-quality/README.md",
-        "evidence/skill-quality/README_EN.md",
-    ),
     (
         "docs/governance/WORKFLOW_EVAL_INSTALL_SYNC.md",
         "docs/governance/WORKFLOW_EVAL_INSTALL_SYNC_EN.md",
@@ -204,7 +199,7 @@ def check_installation_docs(root: Path, paths: tuple[str, ...]) -> list[str]:
     }
     for rel in paths:
         doc = root / rel
-        if rel.startswith(("docs/reviews/", "evidence/")) or not doc.is_file():
+        if rel.startswith("docs/reviews/") or not doc.is_file():
             continue
         text = doc.read_text(encoding="utf-8")
         if re.search(r"(?<![\w-])installers[/\\]|generate-install-shortcuts\.sh", text):
@@ -228,22 +223,24 @@ def check_installation_docs(root: Path, paths: tuple[str, ...]) -> list[str]:
 def check_process_artifacts(root: Path) -> list[str]:
     """拦截历史草稿、冻结副本和原始运行输出，保留可复核的摘要。"""
     findings = []
-    if any(path.is_file() and path.name != ".DS_Store" for path in (root / "resources").rglob("*")):
-        findings.append("retired resources/ directory: keep contracts and test fixtures under scripts/")
+    for folder in ("resources", "evals", "evidence"):
+        if any(path.is_file() and path.name != ".DS_Store" for path in (root / folder).rglob("*")):
+            findings.append(f"retired {folder}/ directory: keep baselines under docs/governance/data/ and fixtures under scripts/tests/fixtures/")
     for pattern in ("docs/governance/PHASE_[013]_*.md", "docs/governance/RELEASE_DOD_V1_*.md",
                     "docs/governance/PROJECT_4_SKILL_CARDS_CLOSEOUT*.md", "scripts/generate_v14_closeout.py",
                     "scripts/generate_project_4_skill_card_closeout.py"):
         for path in sorted(root.glob(pattern)):
             if path.is_file():
                 findings.append(f"retired process view: {path.relative_to(root).as_posix()}")
-    for folder in ("docs/archive", "docs/superpowers", "docs/reviews", "evidence/skill-quality"):
+    for folder in ("docs/archive", "docs/superpowers", "docs/reviews", "docs/governance/data", "docs/skill-quality-engineering"):
         for path in sorted((root / folder).rglob("*")):
             if not path.is_file() or path.name == ".DS_Store":
                 continue
             parts = path.relative_to(root / folder).parts
             if (folder in {"docs/archive", "docs/superpowers"} or "frozen-packages" in parts
-                    or path.name in {"transcript.json", "events.jsonl", "console.log"}
-                    or (folder == "evidence/skill-quality" and {"artifacts", "reproduction"} & set(parts[:-1]))):
+                    or path.name in {"transcript.json", "events.jsonl", "console.log", "run-manifest.json", "report.json", "git-trace.jsonl"}
+                    or path.suffix == ".log"
+                    or {"artifacts", "reproduction"} & set(parts[:-1])):
                 findings.append(f"process artifact in repository: {path.relative_to(root).as_posix()}")
     return findings
 

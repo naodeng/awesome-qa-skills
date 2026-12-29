@@ -56,12 +56,12 @@ bash scripts/check_skills_quality.sh
 
 | 内容 | 保留方式与依据 |
 | --- | --- |
-| 九份未跟踪原审计 | 原始问题、矩阵、日志与源哈希合并到[审计基线](../../evidence/skill-quality/2026-12-18-audit-baseline.json)；26 个原 ID 在现有审计对照中保留。原文件未入 Git，不声称能从 Git 恢复全文。 |
-| legacy-prompts 与 resources | [迁移清单](../../evidence/skill-quality/2026-12-22-content-migration.json)记录100份合并退役文件与7份脚本/测试依赖保留资源。原稿按 ec0ba6d8 追溯。 |
+| 九份未跟踪原审计 | 原始问题、矩阵、日志与源哈希合并到[审计基线](data/2026-12-18-audit-baseline.json)；26 个原 ID 在现有审计对照中保留。原文件未入 Git，不声称能从 Git 恢复全文。 |
+| legacy-prompts 与 resources | [迁移清单](data/2026-12-22-content-migration.json)记录100份合并退役文件与7份脚本/测试依赖保留资源。原稿按 ec0ba6d8 追溯。 |
 | 已替代过程计划 | 7份计划和1份交接副本共66,940字节已退役；更早4份计划分别为工具专属、角色阶段及两份旧 CLI 计划。旧版本仅从 Git 追溯，不能当现行验收。 |
-| 分发实验 | 15份测量文件合并至 evidence/skill-distribution/2026-12-19-baseline/measurements.json；运行、失败、trace及完整性证据保留，不从清理推断 clone 性能提升。 |
+| 分发实验 | 15份测量文件合并至 [measurements.json](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-distribution/2026-12-19-baseline/measurements.json)；运行、失败、trace及完整性证据保留，不从清理推断 clone 性能提升。 |
 | 当前清理报告 | 本对过程报告的唯一规则与证据索引已合并至本策略，当前任务归入路线图，确认重复正文退役。历史细节见[保留的 Git 版本](https://github.com/naodeng/awesome-qa-skills/blob/ca23ecbe/docs/reviews/2026-12-19-process-document-cleanup.md)。 |
 | 历史计划与评测 | [清理前快照](https://github.com/naodeng/awesome-qa-skills/tree/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs)保留已替代的计划、批次报告和已揭盲的 W3 审查包。Registry 依赖的来源、评分维度和校准 JSON 继续保留。可用 `python3 scripts/v39_independent_judge_review.py score-submission` 离线复算原提交，历史盲审包准备命令随旧快照退役。 |
-| 原始运行目录 | [证据索引](../../evidence/skill-quality/README.md)说明十月实验的适用范围及历史位置。后续保留必要结论、哈希、失败和未决项。 |
+| 原始运行目录 | [证据索引](../skill-quality-engineering/README.md#证据与适用范围)说明十月实验的适用范围及历史位置。后续保留必要结论、哈希、失败和未决项。 |
 
 历史版本计划、阶段验收、Project #4 卡片与旧版 DoD 可查[固定版本](https://github.com/naodeng/awesome-qa-skills/tree/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/governance)。[设计来源](https://github.com/naodeng/awesome-qa-skills/tree/29e76dae3549909298907a1a17a9a6eedfd77a1f/docs/superpowers)仅作溯源。现行映射通过 Registry 生成，文档门禁拦截退役目录和旧版收尾页。

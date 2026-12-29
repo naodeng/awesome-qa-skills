@@ -12,7 +12,6 @@ LICENSE_URLS = {
     "MIT": "https://spdx.org/licenses/MIT.html",
     "PolyForm-Noncommercial-1.0.0": "https://polyformproject.org/licenses/noncommercial/1.0.0",
 }
-TOP_LEVEL_KEY_RE = re.compile(r"^([A-Za-z0-9_-]+):(?:[ \t].*)?$")
 
 
 @dataclass(frozen=True)
@@ -54,7 +53,7 @@ SKILLS = [
         inputs_zh=["OpenAPI、curl、Postman collection、接口说明或鉴权文档", "环境、发布范围和回归优先级", "现有 Newman 或 CI 约束"],
         outputs_en=["Postman collection plan", "environment and variable design", "assertion and script checklist", "Newman execution notes"],
         outputs_zh=["Postman 集合规划", "环境与变量设计", "断言与脚本清单", "Newman 执行说明"],
-        run_hint='newman run "${COLLECTION:-collection.json}" -e "${ENVIRONMENT:-environment.json}" --reporters cli,json --reporter-json-export "$REPORT_JSON"',
+        run_hint='newman run "${COLLECTION:-collection.json}" -e "${ENVIRONMENT:-environment.json}" --reporters cli,json --reporter-json-export "${REPORT_JSON:-newman-report.json}"',
     ),
     SkillSpec(
         skill_id="ui-test-selenium",
@@ -73,7 +72,7 @@ SKILLS = [
         inputs_zh=["关键用户流程和支持浏览器", "语言或框架偏好", "测试数据和环境约束"],
         outputs_en=["Selenium automation scope", "Page Object structure", "locator and wait rules", "Grid and CI notes"],
         outputs_zh=["Selenium 自动化范围", "Page Object 结构", "定位与等待规则", "Grid 与 CI 说明"],
-        run_hint='echo "Run your Selenium suite with the project command, for example: mvn test, pytest, gradle test, or npm test"',
+        run_hint='bash "$SKILL_DIR/scripts/run-tests.sh" pytest',
     ),
     SkillSpec(
         skill_id="ui-test-playwright",
@@ -187,7 +186,7 @@ SKILLS = [
         inputs_zh=["目标服务和流量模型", "性能阈值", "测试数据和环境限制"],
         outputs_en=["JMeter test plan outline", "load model", "assertion and timer strategy", "CLI and report notes"],
         outputs_zh=["JMeter 测试计划大纲", "负载模型", "断言与 timer 策略", "CLI 与报告说明"],
-        run_hint='jmeter -n -t "${TEST_PLAN:-test-plan.jmx}" -l "$REPORT_DIR/results.jtl" -e -o "$REPORT_DIR/html"',
+        run_hint='jmeter -n -t "${TEST_PLAN:-test-plan.jmx}" -l "${REPORT_DIR:-.}/results.jtl" -e -o "${REPORT_DIR:-.}/html"',
     ),
 ]
 
@@ -202,29 +201,6 @@ def lower_first(text: str) -> str:
 
 def strip_period(text: str) -> str:
     return text[:-1] if text.endswith(".") else text
-
-
-def frontmatter_field_blocks(header: str) -> list[tuple[str, str]]:
-    """Return raw top-level field blocks, including blank lines in nested values."""
-
-    lines = header.splitlines()
-    fields: list[tuple[str, str]] = []
-    index = 0
-    while index < len(lines):
-        match = TOP_LEVEL_KEY_RE.match(lines[index])
-        if not match:
-            index += 1
-            continue
-        key = match.group(1)
-        start = index
-        index += 1
-        while index < len(lines):
-            line = lines[index]
-            if line.strip() and not line[0].isspace() and TOP_LEVEL_KEY_RE.match(line):
-                break
-            index += 1
-        fields.append((key, "\n".join(lines[start:index]).rstrip()))
-    return fields
 
 
 def default_license_url(license_field: str) -> str:
@@ -896,19 +872,13 @@ judge:
 
 
 def run_script(spec: SkillSpec) -> str:
+    command = spec.run_hint
+    if spec.skill_id == "ui-test-selenium":
+        command = 'if [ "$#" -eq 0 ]; then echo "NOT_RUN: supply a suite command" >&2; exit 2; fi\nexec -- "$@"'
     return f"""#!/usr/bin/env bash
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-REPORT_DIR="$SCRIPT_DIR/../reports"
-mkdir -p "$REPORT_DIR"
-TS="$(date +%Y%m%d-%H%M%S)"
-REPORT_JSON="$REPORT_DIR/{spec.skill_id}-$TS.json"
-
-echo "Running {spec.skill_id} lightweight entry point"
-echo "Report path: $REPORT_JSON"
-
-{spec.run_hint}
+{command}
 """
 
 
@@ -920,28 +890,18 @@ def write(path: Path, content: str, executable: bool = False) -> None:
 
 
 def main() -> int:
+    created = 0
     for spec in SKILLS:
         for lang in ("zh", "en"):
             base = SKILLS_ROOT / lang / "testing-types" / spec.skill_id
-            skill_path = base / "SKILL.md"
-            metadata = None
-            license_field = "license: PolyForm-Noncommercial-1.0.0"
-            extra_frontmatter = ""
-            if skill_path.exists():
-                text = skill_path.read_text(encoding="utf-8")
-                header_end = text.find("\n---", 3)
-                header = text[3:header_end] if text.startswith("---") and header_end >= 0 else ""
-                preserved_fields = []
-                for key, block in frontmatter_field_blocks(header):
-                    if key == "metadata":
-                        metadata = block
-                    elif key == "license":
-                        license_field = block
-                    elif key not in {"name", "description"}:
-                        preserved_fields.append(block)
-                extra_frontmatter = "\n".join(preserved_fields)
+            # Existing packages can contain hand-maintained prompts, cases and runners.
+            try:
+                base.mkdir(parents=True)
+            except FileExistsError:
+                continue
+            created += 1
             write(base / "README.md", readme_md(spec, lang))
-            write(skill_path, skill_md(spec, lang, metadata, license_field, extra_frontmatter))
+            write(base / "SKILL.md", skill_md(spec, lang))
             write(base / "agents" / "openai.yaml", agent_yaml(spec, lang))
             write(base / "examples" / "sample-context.md", sample_context(spec, lang))
             write(base / "output-templates" / "template-markdown.md", output_template(lang))
@@ -953,7 +913,7 @@ def main() -> int:
             write(base / "evals" / "cases" / "basic-success.yaml", eval_basic_success(spec, lang))
             write(base / "evals" / "cases" / "edge-incomplete-input.yaml", eval_incomplete_input(spec, lang))
             write(base / "evals" / "cases" / "edge-scope-boundary.yaml", eval_scope_boundary(spec, lang))
-    print(f"scaffolded_skills={len(SKILLS) * 2}")
+    print(f"scaffolded_skills={created}")
     return 0
 
 

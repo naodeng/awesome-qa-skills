@@ -4,6 +4,31 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-29 · Catalog provenance
+
+Identify the workflow snapshot by commit so a standalone install does not point to a retired repository path.
+
+| Skill | zh/en |
+| --- | --- |
+| `discover-testing` | `2.3.7` → `2.3.8` |
+
+## 2026-12-28 · Runner status and test targets
+
+UI wrappers propagate the project command status without advertising uncreated reports. k6 and Gatling smoke runs verify the local service. Playwright examples require an explicitly authorized target. The Newman example forwards options, avoids implicit installation and checks requested HTML reports.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.7` → `1.0.8` |
+| `api-testing` | `1.0.8` → `1.0.9` |
+| `functional-testing` | `1.1.10` → `1.1.11` |
+| `performance-test-gatling` | `1.0.5` → `1.0.6` |
+| `performance-test-k6` | `1.0.4` → `1.0.5` |
+| `ui-test-cypress` | `1.0.4` → `1.0.5` |
+| `ui-test-puppeteer` | `1.0.4` → `1.0.5` |
+| `ui-test-selenium` | `1.0.5` → `1.0.6` |
+| `ui-test-testcafe` | `1.0.4` → `1.0.5` |
+| `ui-test-webdriverio` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-27 · Standalone execution and example paths
 
 Fixed Gatling injection and run limits, isolated local smoke targets, and corrected quick-start and report paths. Updated the paired packages together.

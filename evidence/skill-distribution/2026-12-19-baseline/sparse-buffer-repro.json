@@ -1,8 +1,0 @@
-{
-  "status": "FAIL",
-  "code": "ERR_CHILD_PROCESS_STDIO_MAXBUFFER",
-  "message": "stdout maxBuffer length exceeded",
-  "bufferedBytes": 1048576,
-  "unlimitedBytes": 1083823,
-  "symlinkEntries": 0
-}

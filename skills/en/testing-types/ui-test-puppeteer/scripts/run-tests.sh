@@ -1,13 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-REPORT_DIR="$SCRIPT_DIR/../reports"
-mkdir -p "$REPORT_DIR"
-TS="$(date +%Y%m%d-%H%M%S)"
-REPORT_JSON="$REPORT_DIR/ui-test-puppeteer-$TS.json"
-
-echo "Running ui-test-puppeteer lightweight entry point"
-echo "Report path: $REPORT_JSON"
-
-node "${TEST_FILE:-scripts/puppeteer-check.js}"
+TEST_FILE="${TEST_FILE:-scripts/puppeteer-check.js}"
+if [ ! -f "$TEST_FILE" ] || [ ! -r "$TEST_FILE" ]; then
+  echo "NOT_RUN: missing project file $TEST_FILE" >&2
+  exit 2
+fi
+exec -- node "$TEST_FILE"

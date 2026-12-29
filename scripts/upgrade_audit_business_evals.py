@@ -147,7 +147,7 @@ def main():
             if item["language"]!="zh":continue
             entry+='| `'+item["skill"]+'` | `'+item["old"]+'` → `'+item["new"]+'` / `'+item["old"]+'` → `'+item["new"]+'` | '+(args.summary_zh if zh else args.summary_en)+" |\n"
         p.write_text(text[:index]+entry+text[index:])
-    output=ROOT/"evidence/skill-quality/2026-12-20-v22-business-batches";output.mkdir(parents=True,exist_ok=True)
+    output=ROOT/".skill-up-workspaces/audit-business-batches";output.mkdir(parents=True,exist_ok=True)
     evidence_path=output/("batch-"+str(args.batch)+".json")
     revision=2
     while evidence_path.exists():

@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-INPUTS = ROOT / "evals/benchmarks/v39-m0/codex-inputs.json"
+INPUTS = ROOT / "scripts/tests/fixtures/v39-m0/codex-inputs.json"
 
 
 def render(case):

@@ -57,6 +57,8 @@ Unless the request narrows scope, cover:
 - The artifact can be executed or reviewed without guessing the next step.
 - Production, security, and privacy work uses least privilege and sanitized data.
 
+For Newman, verify the environment target and write permissions first. Use `newman run collection.json -e environment.json --reporters cli` with your own files. Set `--iteration-count 3 --delay-request 100 --bail` as needed. HTML export requires a separately installed `newman-reporter-html`. Verify the exported file before claiming a report.
+
 ## 6. Continue
 
 Add missing evidence and ask the Skill to refine the same artifact. Keep confirmed facts separate from newly introduced assumptions so changes remain reviewable.

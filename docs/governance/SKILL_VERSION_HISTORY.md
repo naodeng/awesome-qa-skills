@@ -4,6 +4,31 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-29 · 目录快照来源
+
+以提交号标识工作流目录快照，避免独立安装包引用已退役的仓库路径。
+
+| Skill | zh/en |
+| --- | --- |
+| `discover-testing` | `2.3.7` → `2.3.8` |
+
+## 2026-12-28 · 执行入口与测试目标
+
+UI 脚本返回项目命令的实际退出码，不再预告未生成的报告。k6 与 Gatling 冒烟检查本机服务归属，Playwright 示例要求显式配置授权目标。Newman 示例传递执行参数，取消隐式安装并按需核验 HTML 报告。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.7` → `1.0.8` |
+| `api-testing` | `1.0.8` → `1.0.9` |
+| `functional-testing` | `1.1.10` → `1.1.11` |
+| `performance-test-gatling` | `1.0.5` → `1.0.6` |
+| `performance-test-k6` | `1.0.4` → `1.0.5` |
+| `ui-test-cypress` | `1.0.4` → `1.0.5` |
+| `ui-test-puppeteer` | `1.0.4` → `1.0.5` |
+| `ui-test-selenium` | `1.0.5` → `1.0.6` |
+| `ui-test-testcafe` | `1.0.4` → `1.0.5` |
+| `ui-test-webdriverio` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-27 · 独立运行与示例路径
 
 修正 Gatling 注入与运行上限，隔离本地冒烟目标，并校正快速入门与报告路径。中英文配对包同步更新。

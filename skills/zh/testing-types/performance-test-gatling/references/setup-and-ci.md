@@ -18,3 +18,5 @@ bash scripts/run-tests.sh smoke
 CI 模板 · [GitHub Actions](../examples/ci/github-actions-gatling.yml) · [Jenkins](../examples/ci/Jenkinsfile.gatling)
 
 模板假设工作区根目录就是本包，执行节点已安装兼容的 Gatling CLI。嵌入其他仓库时调整工作目录，并按项目实际结果路径配置归档。
+
+在 Skill 根目录运行 `bash scripts/run-local-smoke.sh` 需要 Python 3、curl 和已安装的测试工具。仅访问本机模拟服务，默认端口 18080，可用 `MOCK_PORT` 修改。端口被占用或服务校验失败时返回 2（`NOT_RUN`），不能计为通过。

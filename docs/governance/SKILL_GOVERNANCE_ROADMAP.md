@@ -13,7 +13,7 @@
 [PR #74](https://github.com/naodeng/awesome-qa-skills/pull/74) 已合入 main。[质量门禁](https://github.com/naodeng/awesome-qa-skills/actions/runs/51761407496)覆盖 CLI、安装保护与原生 Windows 双运行时。合并与正式发布分开记录，版本以 [Releases](https://github.com/naodeng/awesome-qa-skills/releases) 为准。GitHub Project 用于执行跟踪，卡片完成不代表业务验收。
 
 - **已验证** · [审计](../reviews/2026-12-19-v22-audit-remediation.md) QA-01/02/08/09。安装保护、空匹配和测试收集见 [PR 门禁](https://github.com/naodeng/awesome-qa-skills/actions/runs/51006328353)，Windows 双运行时各 9 项含真实跨盘。[develop 推送](https://github.com/naodeng/awesome-qa-skills/actions/runs/51006325400)触发成功。QA-06/07 的全局作用域和发布入口已复核，CLI 1.11.0 隔离安装后项目列表为空，全局仅 functional-testing，移除后为空。
-- **限定范围完成** · QA-03/04/05 见[业务批次](../reviews/2026-12-20-v22-business-eval-batches.md)与[运行索引](../../evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json)。复算 108+20 条选例均 PASS，归档存在且迁移前源包哈希相符。64 次尝试中保留 3 次失败。同模型判分、显式路由只支持选例结论。Claude 路径仍受环境阻塞，当前无需重试。 场景迁移升版后，受影响包的旧记录只作历史证据，需重新执行才能证明现行版本。
+- **限定范围完成** · QA-03/04/05 见[业务批次](../reviews/2026-12-20-v22-business-eval-batches.md)与[运行索引](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json)。复算 108+20 条选例均 PASS，归档存在且迁移前源包哈希相符。64 次尝试中保留 3 次失败。同模型判分、显式路由只支持选例结论。Claude 路径仍受环境阻塞，当前无需重试。 场景迁移升版后，受影响包的旧记录只作历史证据，需重新执行才能证明现行版本。
 - **不再适用** · 旧 CLI 1.7.0 作为当前门禁、W3 全量重跑和由单轮推断稳定率均不纳入计划。暂未发现新增 P0，若可复现丢包、源包改写或错误放行，暂停对应交付，先补失败用例和双语回归。
 
 ## 当前需求池
@@ -35,10 +35,10 @@
 
 ## 证据与按需跟进
 
-- EV-01 的[离线回放](../../evidence/skill-quality/2026-12-22-ev01-final.json)拒绝全部 394 条已知回显。CA-01/02、EV-04 已完成选例验证。EV-06 显式化 42 条阈值，DT-03 要求 Python 3.12 及以上，BI/IS-05 移除本机引用，BI-04 统一为 600 秒，实际预算待超时反馈复核。
-- R01 的 28 项归属含 1 MATCH、1 ENHANCE、26 DEFER。[成本增强](../../evidence/skill-quality/artifact-cost-batch1/r01-enhancement.json)已落地，原始验收未核实。R05/E01 的[211 次拒绝](../../evidence/skill-quality/artifact-cost-batch1/r05-all211-gates.json)已按机制分类，6 次详细核对、205 次未逐项复核。按原因抽样，复现现行缺陷才启动 D01/E04/E05。保留失败，缺词不代表误判。
+- EV-01 的[离线回放](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-22-ev01-final.json)拒绝全部 394 条已知回显。CA-01/02、EV-04 已完成选例验证。EV-06 显式化 42 条阈值，DT-03 要求 Python 3.12 及以上，BI/IS-05 移除本机引用，BI-04 统一为 600 秒，实际预算待超时反馈复核。
+- R01 的 28 项归属含 1 MATCH、1 ENHANCE、26 DEFER。[成本增强](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/artifact-cost-batch1/r01-enhancement.json)已落地，原始验收未核实。R05/E01 的[211 次拒绝](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/artifact-cost-batch1/r05-all211-gates.json)已按机制分类，6 次详细核对、205 次未逐项复核。按原因抽样，复现现行缺陷才启动 D01/E04/E05。保留失败，缺词不代表误判。
 - EV-02/R02、EV-05 和 E06/R03/R04 暂缓大规模校准、全库对照和行为评分。旧 W3 自述 57/61 一致，独立性未核实。E02/E03 的 20 个冻结样本、新流程模型效果和自然发现保持 NOT_RUN。S01 按安装回退复测，X01 按许可与维护证据决定外部收录。
-- [本地生成物与判分验证](../../evidence/skill-quality/artifact-cost-batch1/validation.json)仅支持已测范围。[历史任务协议](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/governance/V39_RC_FOLLOWUP_PLAN.md)保留原 ID 与验收方法。
+- [本地生成物与判分验证](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/artifact-cost-batch1/validation.json)仅支持已测范围。[历史任务协议](https://github.com/naodeng/awesome-qa-skills/blob/ef49d0da844cbb2f1f7e20964896e59d4872c1bc/docs/governance/V39_RC_FOLLOWUP_PLAN.md)保留原 ID 与验收方法。
 
 ## 暂不实施与历史约束
 

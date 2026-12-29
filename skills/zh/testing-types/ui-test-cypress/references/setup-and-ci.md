@@ -8,8 +8,12 @@
 
 ## 建议执行命令
 
+在被测项目根目录执行，先安装项目依赖，并将 `SKILL_DIR` 设为本 Skill 的绝对路径。脚本返回项目命令的退出码，报告由项目配置决定。
+
 ```bash
-npx cypress run --browser "${BROWSER:-chrome}"
+bash "$SKILL_DIR/scripts/run-tests.sh"
+# 等价命令
+# npx --no-install cypress run --browser "${BROWSER:-chrome}"
 ```
 
 ## CI 建议

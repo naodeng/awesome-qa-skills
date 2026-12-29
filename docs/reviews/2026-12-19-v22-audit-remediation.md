@@ -10,7 +10,7 @@
 
 ## 原审计来源归并 · 2026-12-23
 
-12 月 18 日的两份报告和七份工作底稿已合并处理，不再作为平行计划。下表只负责原 ID 的去向，状态、优先级、迭代和当前验收统一维护在[路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)。[基线证据](../../evidence/skill-quality/2026-12-18-audit-baseline.json)保留原 26 项问题全部字段、基线统计、覆盖/能力/Eval/兼容性矩阵、关键复现、四份脱敏日志及源哈希；历史 Confirmed 与 Conditional Go/HOLD 不代表当前完成或新发布批准。
+12 月 18 日的两份报告和七份工作底稿已合并处理，不再作为平行计划。下表只负责原 ID 的去向，状态、优先级、迭代和当前验收统一维护在[路线图](../governance/SKILL_GOVERNANCE_ROADMAP.md)。[基线证据](../governance/data/2026-12-18-audit-baseline.json)保留原 26 项问题全部字段、基线统计、覆盖/能力/Eval/兼容性矩阵、关键复现、四份脱敏日志及源哈希；历史 Confirmed 与 Conditional Go/HOLD 不代表当前完成或新发布批准。
 
 | 原 ID | 当前跟踪 | 承接范围与证据边界 |
 | --- | --- | --- |
@@ -79,7 +79,7 @@
 
 最终结果：临时 Python 3.12 环境的完整质量门禁 **PASS**（481 个 unittest）；CLI 兼容性 **PASS**；双语文档与 diff 检查 **PASS**。日志中的单行 `FAIL: .../summary.json` 是负向测试刻意触发的探针输出，测试套件为 OK，门禁退出 0。
 
-[本轮证据与文件哈希](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/checks.json)
+[本轮证据与文件哈希](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/checks.json)
 
 
 ## 后续整改批次（2026-12-19）
@@ -117,7 +117,7 @@ Claude 首例 180 秒超时，旧 OpenAI Judge 模型与 Claude 协议冲突；C
 
 当前无提交、推送或发布。原主工作区未跟踪审查材料保持原样。当前功能包质量域仍 UNASSESSED，未因本地门禁或选定模型用例 PASS 自动恢复历史 L1/E1。
 
-[最终验证与六包哈希](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/checks.json) · [20 例逐项状态](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/final-case-status.json) · [全部运行及失败历史](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/model-runs-index.json)
+[最终验证与六包哈希](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/checks.json) · [20 例逐项状态](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/final-case-status.json) · [全部运行及失败历史](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/model-runs-index.json)
 
 ## 原生 Windows CI 复核
 
