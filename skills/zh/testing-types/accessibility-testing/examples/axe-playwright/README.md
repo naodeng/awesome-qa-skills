@@ -55,6 +55,9 @@
 
 ```bash
 npm install
+npx playwright install
+# 仅使用已获授权的 HTTP(S) 站点根地址，不含凭据或路径。按项目调整路由、选择器和测试数据。
+export BASE_URL="${BASE_URL:?请先设置已授权的测试站点地址}"
 ```
 
 ### 2. 运行测试
@@ -111,7 +114,7 @@ export default defineConfig({
   timeout: 30000,
   retries: 1,
   use: {
-    baseURL: 'https://example.com',
+    baseURL: process.env.BASE_URL,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
   },
@@ -336,6 +339,8 @@ jobs:
         run: npx playwright install --with-deps
       
       - name: Run accessibility tests
+        env:
+          BASE_URL: ${{ vars.BASE_URL }}
         run: npm test
       
       - name: Upload test results

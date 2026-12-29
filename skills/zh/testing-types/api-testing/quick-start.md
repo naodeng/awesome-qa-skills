@@ -33,7 +33,8 @@ cd examples/postman-rest-api
 # 2. 安装 Newman（如果还没安装）
 npm install -g newman
 
-# 3. 运行测试
+# 3. 先核对环境文件中的 baseUrl 和写操作授权。默认只输出到终端。
+# 如需 HTML，先手动安装 newman-reporter-html，再传入 --html。
 ./newman-run.sh
 
 # 或者手动运行

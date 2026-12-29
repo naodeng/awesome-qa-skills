@@ -60,6 +60,6 @@ Unless the request narrows scope, cover:
 
 Add missing evidence and ask the Skill to refine the same artifact. Keep confirmed facts separate from newly introduced assumptions so changes remain reviewable.
 
-Report paths are configured by your test runner and helper. Read the emitted path instead of assuming a fixed JSON filename.
+Report paths are configured by your test runner and helper. Read the emitted path instead of assuming a fixed JSON filename. Require an explicit `BASE_URL` with an authorized HTTP(S) origin (no path or credentials). Install browsers with `npx playwright install` and adapt routes, selectors and test data before running. Stop if the target is missing.
 
 [Troubleshooting](references/troubleshooting.md)

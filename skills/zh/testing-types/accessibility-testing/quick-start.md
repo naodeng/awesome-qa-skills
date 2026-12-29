@@ -16,6 +16,9 @@
 # 从本 Skill 根目录进入示例
 cd examples/axe-playwright
 npm install
+npx playwright install
+# 仅使用已获授权的 HTTP(S) 站点根地址，不含凭据或路径。按项目调整路由、选择器和测试数据。
+export BASE_URL="${BASE_URL:?请先设置已授权的测试站点地址}"
 ```
 
 ### 步骤 2: 运行示例测试（2分钟）

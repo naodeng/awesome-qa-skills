@@ -42,7 +42,7 @@ Each batch first reproduces original keyword false accepts, then checks correct 
 
 The user authorized all 108 cases in six batches. Codex ran `gpt-6-luna` at Max effort and the semantic Judge used `openai/gpt-6-luna`. All 108 passed with model, effort and sandbox verified in the recorded trajectories. The original 20 cases also passed in a separate rerun.
 
-[Per-batch evidence](../../evidence/skill-quality/2026-12-20-v22-business-batches/summary.json)
+[Per-batch evidence](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/summary.json)
 
 ## Codex alternative for the previous Claude block
 
@@ -55,7 +55,7 @@ Two initial root cause cases failed because runtime-results was omitted from unk
 
 Model feedback exposed overly strict source requirements for missing records, workload targets, trace hotspots, observed cells and optional unknowns. Earlier failures, quota errors and model attempts remain available. The final index counts Luna Max results for current packages. The agent and Judge use the same model. Independent model and human calibration remain unverified.
 
-[Model runs](../../evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json) · [Original 20 cases](../../evidence/skill-quality/2026-12-20-v22-business-batches/original-20-case-status.json) · [Local gates](../../evidence/skill-quality/2026-12-20-v22-business-batches/final-checks.json)
+[Model runs](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json) · [Original 20 cases](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/original-20-case-status.json) · [Local gates](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/final-checks.json)
 
 ## Native Windows CI review
 

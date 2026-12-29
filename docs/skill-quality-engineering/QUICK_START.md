@@ -23,19 +23,19 @@ bash scripts/check_skills_quality.sh
 ## 4. 有授权时运行并保留证据
 
 ```bash
-SKILL_UP_WORKSPACE_ROOT=evidence/skill-quality/runs \
-  bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/eval.yaml
+bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/eval.yaml
 ```
 
-命令会调用 Eval 配置指定的模型，可能产生费用。运行目录会写入 `evidence/skill-quality/runs/`。检查 `run-manifest.json`、原始报告、Case 状态和包指纹，再按[Skill-up 映射指南](./guides/SKILL_UP_MAPPING.md)登记报告和档案引用。不得把未运行的案例标成 PASS。
+命令会调用 Eval 配置指定的模型，可能产生费用。运行目录会写入 `.skill-up-workspaces/functional-testing/runs/`。检查 `run-manifest.json`、原始报告、Case 状态和包指纹，再按[Skill-up 映射指南](./guides/SKILL_UP_MAPPING.md)登记报告和档案引用。不得把未运行的案例标成 PASS。
 
 ## 5. 生成并复核质量档案
 
 复制[机器可读质量档案起始文件](./templates/SKILL_QUALITY_PROFILE_STARTER.json)，生成当前包指纹并编辑 JSON：
 
 ```bash
-cp docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_STARTER.json \
-  evidence/skill-quality/profiles/functional-testing-zh.json
+mkdir -p .skill-up-workspaces/profiles
+cp -n docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_STARTER.json \
+  .skill-up-workspaces/profiles/functional-testing-zh.json
 python3 scripts/check_skill_quality_profile.py fingerprint \
   skills/zh/testing-types/functional-testing
 ```
@@ -45,8 +45,8 @@ python3 scripts/check_skill_quality_profile.py fingerprint \
 保存并填写后运行：
 
 ```bash
-python3 scripts/check_skill_quality_profile.py validate evidence/skill-quality/profiles/functional-testing-zh.json
-python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/functional-testing-zh.json
+python3 scripts/check_skill_quality_profile.py validate .skill-up-workspaces/profiles/functional-testing-zh.json
+python3 scripts/check_skill_quality_profile.py summary .skill-up-workspaces/profiles/functional-testing-zh.json
 ```
 
 `validate` 检查结构与来源。评审者仍需核对原始产物和结论。Benchmark、Judge 与证据继承详见[指南目录](./guides/README.md)。

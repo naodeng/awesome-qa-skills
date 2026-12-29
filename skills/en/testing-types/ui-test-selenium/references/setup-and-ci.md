@@ -8,8 +8,10 @@
 
 ## Suggested Run Command
 
+Run from the project root with dependencies installed. Set `SKILL_DIR` to the absolute path of this Skill. The script returns the project command’s exit code. Project settings control report generation. Supply the suite command and arguments explicitly. This example uses pytest.
+
 ```bash
-echo "Run your Selenium suite with the project command, for example: mvn test, pytest, gradle test, or npm test"
+bash "$SKILL_DIR/scripts/run-tests.sh" pytest
 ```
 
 ## CI Guidance

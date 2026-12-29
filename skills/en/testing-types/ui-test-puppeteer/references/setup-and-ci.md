@@ -8,8 +8,12 @@
 
 ## Suggested Run Command
 
+Run from the project root with dependencies installed. Set `SKILL_DIR` to the absolute path of this Skill. The script returns the project command’s exit code. Project settings control report generation.
+
 ```bash
-node "${TEST_FILE:-scripts/puppeteer-check.js}"
+bash "$SKILL_DIR/scripts/run-tests.sh"
+# Equivalent command
+# node "$TEST_FILE"
 ```
 
 ## CI Guidance

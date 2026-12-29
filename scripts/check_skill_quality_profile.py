@@ -522,16 +522,26 @@ def main() -> int:
             print(json.dumps(audit_snapshot(root, manifest), ensure_ascii=False, indent=2))
             return 0
         if args.command == "validate-all":
-            paths = sorted((root / "evidence/skill-quality/profiles").rglob("*.json"))
-            findings = {}
+            directory = root / "docs/governance/data/skill-quality-profiles"
+            paths = sorted(directory.rglob("*.json"))
+            required = {directory / f"functional-testing-{lang}.json" for lang in ("zh", "en")}
+            findings = {
+                path.relative_to(root).as_posix(): ["missing registered profile"]
+                for path in sorted(required.difference(paths))
+            }
             for path in paths:
                 try:
-                    errors = validate_profile(read_object(repo_file(root, path.relative_to(root).as_posix())), root)
+                    profile = read_object(repo_file(root, path.relative_to(root).as_posix()))
+                    errors = validate_profile(profile, root)
+                    if path in required:
+                        lang = path.stem.rsplit("-", 1)[1]
+                        if profile.get("skill_dir") != f"skills/{lang}/testing-types/functional-testing":
+                            errors.append("registered profile does not match its language package")
                 except (OSError, ValueError) as exc:
                     errors = [str(exc)]
                 if errors:
                     findings[path.relative_to(root).as_posix()] = errors
-            print(json.dumps({"status": "FAIL" if findings else "PASS" if paths else "NOT_RUN",
+            print(json.dumps({"status": "FAIL" if findings else "PASS",
                               "profiles_checked": len(paths), "findings": findings}, ensure_ascii=False, indent=2))
             return int(bool(findings))
         if args.command == "impact":

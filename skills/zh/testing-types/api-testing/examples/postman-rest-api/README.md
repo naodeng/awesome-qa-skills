@@ -55,8 +55,11 @@ userId: (自动生成)
 #### 方式 2: 使用 Newman 命令行运行
 
 ```bash
-# 安装 Newman
-npm install -g newman
+# 仅使用命令行输出时只需 Newman。下方 HTML 示例还需要手动安装报告器。
+npm install -g newman newman-reporter-html
+
+# 默认仅输出到终端，使用 ./newman-run.sh --html 可额外生成报告
+./newman-run.sh --help
 
 # 运行测试
 newman run User-API-Tests.postman_collection.json \

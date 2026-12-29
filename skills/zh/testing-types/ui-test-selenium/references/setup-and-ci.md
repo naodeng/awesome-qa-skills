@@ -8,8 +8,10 @@
 
 ## 建议执行命令
 
+在被测项目根目录执行，先安装项目依赖，并将 `SKILL_DIR` 设为本 Skill 的绝对路径。脚本返回项目命令的退出码，报告由项目配置决定。 必须显式传入测试命令和参数。下面以 pytest 为例。
+
 ```bash
-echo "Run your Selenium suite with the project command, for example: mvn test, pytest, gradle test, or npm test"
+bash "$SKILL_DIR/scripts/run-tests.sh" pytest
 ```
 
 ## CI 建议

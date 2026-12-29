@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sys
 from tempfile import TemporaryDirectory
 import unittest
 
@@ -16,6 +17,27 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class QualityProfileTests(unittest.TestCase):
+    def test_validate_all_requires_both_registered_profiles(self):
+        profiles = self.root / "docs/governance/data/skill-quality-profiles"
+        profiles.mkdir(parents=True)
+        command = [sys.executable, str(REPO_ROOT / "scripts/check_skill_quality_profile.py"),
+                   "--root", str(self.root), "validate-all"]
+        for present in (None, "en", "zh"):
+            with self.subTest(present=present):
+                if present:
+                    path = profiles / f"functional-testing-{present}.json"
+                    path.write_text("{}")
+                result = subprocess.run(command, capture_output=True, text=True)
+                self.assertNotEqual(result.returncode, 0)
+                report = json.loads(result.stdout)
+                self.assertEqual(report["status"], "FAIL")
+                for lang in ("zh", "en"):
+                    if lang != present:
+                        key = f"docs/governance/data/skill-quality-profiles/functional-testing-{lang}.json"
+                        self.assertIn("missing registered profile", report["findings"][key])
+                if present:
+                    path.unlink()
+
     def setUp(self):
         self.temp = TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)

@@ -60,17 +60,13 @@ bash scripts/run_skill_eval.sh skills/zh/testing-types/functional-testing/evals/
 
 默认输出在 `.skill-up-workspaces/functional-testing/runs/<run-directory>/`。检查 `run-manifest.json` 和它所引用的原始 `report.json`。确认 Skill 包哈希、`input_fingerprint` 前后相同、运行状态、每个 Case 状态、引擎和模型信息。失败、中断或未报告的项目照实记录。
 
-## 4. 将完整运行目录归档
+## 4. 在本地保留运行文件
 
-运行前确保任务没有个人信息或受限业务数据。保留 `run-manifest.json` 与它引用的原始报告。运行目录内其它文件按仓库证据政策审查后再归档。
+将清单与原始报告保留在已忽略的工作目录，示例目录替换为实际运行 ID。此类引用只写入本地档案，干净检出无法访问忽略文件。不要提交原始报告、凭据或私有输入。
 
 ```bash
-mkdir -p evidence/skill-quality/runs
-cp -R .skill-up-workspaces/functional-testing/runs/<run-directory> evidence/skill-quality/runs/
-shasum -a 256 evidence/skill-quality/runs/<run-directory>/run-manifest.json
+shasum -a 256 ".skill-up-workspaces/functional-testing/runs/<run-directory>/run-manifest.json"
 ```
-
-保留目录结构，manifest 中的 `raw_report_path` 才能继续定位原始报告。不要编辑报告或 manifest。若内容需脱敏，基于不含敏感信息的任务重新运行并归档。
 
 ## 5. 将运行引用写入档案
 
@@ -85,7 +81,7 @@ python3 scripts/check_skill_quality_profile.py fingerprint skills/zh/testing-typ
 ```json
 {
   "id": "eval-run-<RUN_ID_SUFFIX>",
-  "path": "evidence/skill-quality/runs/<run-directory>/run-manifest.json",
+  "path": ".skill-up-workspaces/functional-testing/runs/<run-directory>/run-manifest.json",
   "sha256": "<运行 shasum 命令得到的 64 位摘要>"
 }
 ```
@@ -95,8 +91,8 @@ python3 scripts/check_skill_quality_profile.py fingerprint skills/zh/testing-typ
 ## 6. 校验档案并保留真实状态
 
 ```bash
-python3 scripts/check_skill_quality_profile.py validate evidence/skill-quality/profiles/functional-testing-zh.json
-python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/functional-testing-zh.json
+python3 scripts/check_skill_quality_profile.py validate .skill-up-workspaces/profiles/functional-testing-zh.json
+python3 scripts/check_skill_quality_profile.py summary .skill-up-workspaces/profiles/functional-testing-zh.json
 ```
 
 校验器检查包哈希、manifest、原始报告哈希和 Case 结果。提交前核对文件路径为仓库相对路径，并让评审者检查原始输出及 B01 的语义 Oracle。未运行时保留 NOT_RUN。运行无法判定时使用 BLOCKED。不能从静态配置推导 PASS。

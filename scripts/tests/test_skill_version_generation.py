@@ -8,6 +8,24 @@ from scripts import scaffold_tool_specific_skills as scaffold
 
 
 class SkillVersionGenerationTests(unittest.TestCase):
+    def test_tool_scaffold_only_creates_missing_packages(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            spec = scaffold.SKILLS[0]
+            existing = root / "en/testing-types" / spec.skill_id
+            existing.mkdir(parents=True)
+            sentinel = existing / "README.md"
+            sentinel.write_text("custom")
+            with patch.object(scaffold, "SKILLS_ROOT", root), patch.object(scaffold, "SKILLS", [spec]):
+                scaffold.main()
+                new = root / "zh/testing-types" / spec.skill_id
+                runner = new / "scripts/run-tests.sh"
+                runner.write_text("maintained")
+                scaffold.main()
+                self.assertEqual(runner.read_text(), "maintained")
+                self.assertEqual(sentinel.read_text(), "custom")
+                self.assertEqual(list(existing.iterdir()), [sentinel])
+
     def test_optimizer_preserves_existing_frontmatter_metadata(self):
         with TemporaryDirectory() as temporary:
             skill = Path(temporary) / "demo"

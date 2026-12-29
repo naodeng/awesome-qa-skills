@@ -3,7 +3,7 @@ name: performance-test-k6
 description: Use this skill when you need k6 load/stress/spike/soak scope, scripts, or runnable entry points; triggers include k6, k6 scripts, and k6 performance testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -19,6 +19,7 @@ metadata:
 ## When to Use
 
 - Confirm target authorization, load limits and stop conditions. Set `BASE_URL` explicitly for `scripts/run-tests.sh`. Without a target, use static checks only.
+- Run `bash scripts/run-local-smoke.sh` from the Skill root with Python 3, curl and k6. The local mock defaults to port 18080 (override with `MOCK_PORT`). A busy port or failed service check returns 2 (`NOT_RUN`), never a pass.
 
 - Need performance outputs that should land in k6 structure.
 - The project already uses k6 or wants k6-ready scenarios.

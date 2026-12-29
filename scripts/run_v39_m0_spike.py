@@ -8,7 +8,7 @@ from pathlib import Path
 import sqlite3
 
 ROOT = Path(__file__).resolve().parents[1]
-FIXTURES = ROOT / "evals/benchmarks/v39-m0/fixtures.json"
+FIXTURES = ROOT / "scripts/tests/fixtures/v39-m0/fixtures.json"
 RUNNER_VERSION = "1.0.0"
 
 

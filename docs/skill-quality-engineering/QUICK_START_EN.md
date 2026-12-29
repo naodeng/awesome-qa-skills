@@ -23,19 +23,19 @@ Use the [level acceptance guide](./guides/LEVEL_ACCEPTANCE_EN.md) to determine t
 ## 4. Run with authorization and preserve evidence
 
 ```bash
-SKILL_UP_WORKSPACE_ROOT=evidence/skill-quality/runs \
-  bash scripts/run_skill_eval.sh skills/en/testing-types/functional-testing/evals/eval.yaml
+bash scripts/run_skill_eval.sh skills/en/testing-types/functional-testing/evals/eval.yaml
 ```
 
-The command invokes the model configured by the Eval and may incur cost. It writes the run directory under `evidence/skill-quality/runs/`. Inspect `run-manifest.json`, the raw report, case states and package fingerprint. Register report and profile references as shown in the [skill-up mapping guide](./guides/SKILL_UP_MAPPING_EN.md). Never mark an unrun case PASS.
+The command invokes the model configured by the Eval and may incur cost. It writes the run directory under `.skill-up-workspaces/functional-testing/runs/`. Inspect `run-manifest.json`, the raw report, case states and package fingerprint. Register report and profile references as shown in the [skill-up mapping guide](./guides/SKILL_UP_MAPPING_EN.md). Never mark an unrun case PASS.
 
 ## 5. Create and review a quality profile
 
 Copy the [machine-readable Quality Profile starter](./templates/SKILL_QUALITY_PROFILE_STARTER.json), generate the current package fingerprint and edit the JSON:
 
 ```bash
-cp docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_STARTER.json \
-  evidence/skill-quality/profiles/functional-testing-en.json
+mkdir -p .skill-up-workspaces/profiles
+cp -n docs/skill-quality-engineering/templates/SKILL_QUALITY_PROFILE_STARTER.json \
+  .skill-up-workspaces/profiles/functional-testing-en.json
 python3 scripts/check_skill_quality_profile.py fingerprint \
   skills/en/testing-types/functional-testing
 ```
@@ -45,8 +45,8 @@ Put the output in `package_sha256` and confirm `skill_dir` and `language`. The M
 Save and complete the profile, then run:
 
 ```bash
-python3 scripts/check_skill_quality_profile.py validate evidence/skill-quality/profiles/functional-testing-en.json
-python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/functional-testing-en.json
+python3 scripts/check_skill_quality_profile.py validate .skill-up-workspaces/profiles/functional-testing-en.json
+python3 scripts/check_skill_quality_profile.py summary .skill-up-workspaces/profiles/functional-testing-en.json
 ```
 
 `validate` checks structure and provenance. Reviewers still inspect source artifacts and conclusions. See the [guide index](./guides/README_EN.md) for Benchmark, Judge and evidence inheritance guidance.

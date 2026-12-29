@@ -8,8 +8,12 @@
 
 ## Suggested Run Command
 
+Run from the project root with dependencies installed. Set `SKILL_DIR` to the absolute path of this Skill. The script returns the project command’s exit code. Project settings control report generation.
+
 ```bash
-npx wdio run "${CONFIG:-wdio.conf.js}"
+bash "$SKILL_DIR/scripts/run-tests.sh"
+# Equivalent command
+# npx --no-install wdio run "$CONFIG"
 ```
 
 ## CI Guidance

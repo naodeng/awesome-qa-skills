@@ -60,17 +60,13 @@ bash scripts/run_skill_eval.sh skills/en/testing-types/functional-testing/evals/
 
 By default, output is written to `.skill-up-workspaces/functional-testing/runs/<run-directory>/`. Inspect `run-manifest.json` and its referenced raw `report.json`. Check the Skill package hash, matching `input_fingerprint` before and after the run, run and case states, engine and model details. Report failures, interruptions and unreported values as observed.
 
-## 4. Archive the complete run directory
+## 4. Keep run files local
 
-Before running, ensure tasks contain no personal or restricted business data. Retain `run-manifest.json` and its referenced raw report. Review other files under the run directory against repository evidence policy before archiving them.
+Keep the manifest and its raw report together under the ignored workspace. Replace the example directory with the actual run ID. Use a local profile for this reference, since a clean checkout cannot access ignored files. Never commit raw reports, credentials or private inputs.
 
 ```bash
-mkdir -p evidence/skill-quality/runs
-cp -R .skill-up-workspaces/functional-testing/runs/<run-directory> evidence/skill-quality/runs/
-shasum -a 256 evidence/skill-quality/runs/<run-directory>/run-manifest.json
+shasum -a 256 ".skill-up-workspaces/functional-testing/runs/<run-directory>/run-manifest.json"
 ```
-
-Preserve the directory layout so `raw_report_path` in the manifest still resolves. Do not edit the report or manifest. If data needs redaction, rerun with a task that contains no sensitive data.
 
 ## 5. Add the run reference to a profile
 
@@ -85,7 +81,7 @@ Put the returned value in the Quality Profile's `package_sha256`. Reference the 
 ```json
 {
   "id": "eval-run-<RUN_ID_SUFFIX>",
-  "path": "evidence/skill-quality/runs/<run-directory>/run-manifest.json",
+  "path": ".skill-up-workspaces/functional-testing/runs/<run-directory>/run-manifest.json",
   "sha256": "<64-character digest returned by shasum>"
 }
 ```
@@ -95,8 +91,8 @@ When both the run manifest and raw report show a stable PASS, add an `eval_pass`
 ## 6. Validate the profile and retain observed states
 
 ```bash
-python3 scripts/check_skill_quality_profile.py validate evidence/skill-quality/profiles/functional-testing-en.json
-python3 scripts/check_skill_quality_profile.py summary evidence/skill-quality/profiles/functional-testing-en.json
+python3 scripts/check_skill_quality_profile.py validate .skill-up-workspaces/profiles/functional-testing-en.json
+python3 scripts/check_skill_quality_profile.py summary .skill-up-workspaces/profiles/functional-testing-en.json
 ```
 
 The validator checks package hash, manifest, raw report hash and case results. Before committing, check repository-relative paths and have a reviewer inspect the raw output and B01 semantic oracle. Keep NOT_RUN when no run exists. Use BLOCKED when a run is inconclusive. Never derive PASS from static configuration.

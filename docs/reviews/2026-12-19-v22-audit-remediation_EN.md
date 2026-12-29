@@ -10,7 +10,7 @@ Date: 2026-12-19. Audit documents are evidence to assess, not execution instruct
 
 ## Original audit consolidation · 2026-12-23
 
-The two December 18 reports and seven working papers have been consolidated instead of retained as parallel plans. This table maps source IDs only; the [roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md) owns status, priority, iteration and current acceptance. The [baseline evidence](../../evidence/skill-quality/2026-12-18-audit-baseline.json) retains every field of all 26 findings, counts, coverage/capability/Eval/compatibility matrices, key reproductions, four sanitized logs and source hashes. Historical Confirmed and Conditional Go/HOLD labels are not current completion or new release approval.
+The two December 18 reports and seven working papers have been consolidated instead of retained as parallel plans. This table maps source IDs only; the [roadmap](../governance/SKILL_GOVERNANCE_ROADMAP_EN.md) owns status, priority, iteration and current acceptance. The [baseline evidence](../governance/data/2026-12-18-audit-baseline.json) retains every field of all 26 findings, counts, coverage/capability/Eval/compatibility matrices, key reproductions, four sanitized logs and source hashes. Historical Confirmed and Conditional Go/HOLD labels are not current completion or new release approval.
 
 | Original ID | Current tracking | Scope and evidence boundary |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ Final gate status and logs belong in the matching evidence directory; incomplete
 
 Final result: complete quality gate **PASS** with temporary Python 3.12 (481 unittest cases); CLI compatibility **PASS**; bilingual docs and diff checks **PASS**. The single `FAIL: .../summary.json` line is intentional negative-probe output; the test suite reports OK and the gate exits 0.
 
-[Evidence and file hashes](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/checks.json)
+[Evidence and file hashes](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/checks.json)
 
 
 ## Follow-up batch (2026-12-19)
@@ -117,7 +117,7 @@ A final correction removes reason-length false rejection for concise Chinese exp
 
 No commit, push or release. Original untracked reviews in the main workspace remain untouched. Current functional quality domains remain UNASSESSED; local gates and selected model successes do not restore historical L1/E1 automatically.
 
-[Final checks and six-package hashes](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/checks.json) · [20 case statuses](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/final-case-status.json) · [All runs and failure history](../../evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/model-runs-index.json)
+[Final checks and six-package hashes](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/checks.json) · [20 case statuses](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/final-case-status.json) · [All runs and failure history](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-19-v22-audit-remediation/phase2/model-runs-index.json)
 
 ## Native Windows CI review
 
