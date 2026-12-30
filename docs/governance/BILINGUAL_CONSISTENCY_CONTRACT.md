@@ -11,7 +11,7 @@
 | 项目文档 | `NAME.md` 与 `NAME_EN.md` 成对存在，顶部互有语言切换链接 |
 | Skill 目录 | `skills/zh` 与 `skills/en` 使用相同物理 slug 和相同维护文件结构 |
 | Skill 内容 | `SKILL.md`、主 Prompt、README、quick-start、tutorial、output-formats、reference 和 Workflow reference 按相对路径镜像 |
-| Catalog | 中文/英文索引列出同一组 Skill；根 README 的 `data-skill` marker 不重复、不缺失、不引入未知项 |
+| Catalog | 两份索引维护相同的分类和顺序，并分别提供用途。运行 `python3 scripts/generate_readme_catalog.py` 同步首页。`--check` 核对生成区和每个包唯一的 `data-skill` 标记 |
 | Generated | Matrix、Inventory、Register 等生成物由事实源重建；生成产物不要求逐文件翻译，但必须有双语入口 |
 | Links | 当前入口中的相对链接必须可解析；跨 Skill 只使用导航链接，不链接另一个 Skill 的内部文件 |
 

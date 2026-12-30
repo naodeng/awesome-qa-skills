@@ -11,7 +11,7 @@ This contract defines structural consistency for current project documents and S
 | Project docs | `NAME.md` and `NAME_EN.md` exist as a pair and expose reciprocal language switches at the top |
 | Skill directories | `skills/zh` and `skills/en` use the same physical slugs and maintained-file structure |
 | Skill content | `SKILL.md`, primary Prompt, README, quick-start, tutorial, output-formats, reference, and Workflow references mirror by relative path |
-| Catalog | Chinese and English indexes list the same Skills; root README `data-skill` markers are unique, complete, and known |
+| Catalog | Both indexes maintain matching groups and order with localized purposes. Run `python3 scripts/generate_readme_catalog.py` to refresh the homepages. Use `--check` to verify generated content and one `data-skill` marker per package |
 | Generated views | Matrix, Inventory, Register, and similar views are rebuilt from sources; generated output need not be translated file-by-file but must have bilingual entry points |
 | Links | Relative links in current entry points resolve; cross-Skill navigation does not link into another Skill's internal files |
 

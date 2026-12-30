@@ -341,6 +341,12 @@ def check_skill_parity(root: Path) -> list[str]:
     return findings
 
 
+CATALOG_ROW = re.compile(
+    r"\| `([\w-]+)` \| \[中文\]\(\.\./\.\./skills/zh/([\w-]+)/\1/\) "
+    r"\| \[English\]\(\.\./\.\./skills/en/\2/\1/\) \| ([^|]+) \|"
+)
+
+
 def check_skill_indexes(root: Path) -> list[str]:
     """总索引必须逐项指向两种语言的真实包，允许专题分组，不允许漏项或乱序。"""
     findings = []
@@ -349,8 +355,6 @@ def check_skill_indexes(root: Path) -> list[str]:
                for p in (root / "skills" / lang).glob("*/*/SKILL.md")}
         for lang in ("zh", "en")
     }
-    row = re.compile(r"\| `([\w-]+)` \| \[中文\]\(\.\./\.\./skills/zh/([\w-]+)/\1/\) "
-                     r"\| \[English\]\(\.\./\.\./skills/en/\2/\1/\) \|")
     sections = ("testing-workflows", "testing-types", "skill-engineering")
     counts = [sum(path.startswith(section + "/") for path in packages["zh"]) for section in sections]
     total = sum(counts)
@@ -375,8 +379,8 @@ def check_skill_indexes(root: Path) -> list[str]:
         for line in text.splitlines():
             if not line.startswith("| `"):
                 continue
-            match = row.fullmatch(line)
-            if not match:
+            match = CATALOG_ROW.fullmatch(line)
+            if not match or not match[3].strip():
                 findings.append(f"invalid package links in {index.name}: {line}")
                 continue
             rows.append(f"{match[2]}/{match[1]}")
