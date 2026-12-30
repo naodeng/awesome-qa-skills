@@ -1,38 +1,33 @@
-name: API Bruno CI
+name: API bruno smoke
 
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - "explore/api-test-bruno/**"
+
+permissions:
+  contents: read
 
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: explore/api-test-bruno/scripts
+    env:
+      SKILL_DIR: qa/api-test-bruno
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: "20"
-
-      - name: Install Bruno CLI
-        run: npm i -g @usebruno/cli
-
-      - name: Run Bruno tests
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install -g @usebruno/cli@4.2.1
+      - name: Run reviewed smoke contract
         env:
           BASE_URL: ${{ secrets.API_BASE_URL }}
-          API_TOKEN: ${{ secrets.API_TOKEN }}
-        run: ./run-tests.sh ./templates/bruno staging
-
-      - name: Upload reports
+        run: |
+          : "${BASE_URL:?Set API_BASE_URL}"
+          bash "$SKILL_DIR/scripts/run.sh"
+      - uses: actions/upload-artifact@v4
         if: always()
-        uses: actions/upload-artifact@v4
         with:
           name: bruno-reports
-          path: explore/api-test-bruno/reports/**
+          path: ${{ env.SKILL_DIR }}/reports/run.*/bru-report.json

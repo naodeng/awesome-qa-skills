@@ -17,3 +17,5 @@
 ```bash
 npx skills add https://github.com/naodeng/awesome-qa-skills/tree/main/skills/zh --skill api-test-supertest
 ```
+
+[本地运行与 CI 配置](references/setup-and-ci.md)

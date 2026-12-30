@@ -1,37 +1,33 @@
-name: API RestAssured CI
+name: API restassure smoke
 
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - "explore/api-test-restassure/**"
+
+permissions:
+  contents: read
 
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: explore/api-test-restassure/scripts/templates/restassured
+    env:
+      SKILL_DIR: qa/api-test-restassure
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Java
-        uses: actions/setup-java@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
-          cache: maven
-
-      - name: Run tests
+      - name: Run reviewed smoke contract
         env:
           BASE_URL: ${{ secrets.API_BASE_URL }}
-          API_TOKEN: ${{ secrets.API_TOKEN }}
-        run: mvn -q test
-
-      - name: Upload surefire reports
+        run: |
+          : "${BASE_URL:?Set API_BASE_URL}"
+          bash "$SKILL_DIR/scripts/run.sh"
+      - uses: actions/upload-artifact@v4
         if: always()
-        uses: actions/upload-artifact@v4
         with:
-          name: surefire-reports
-          path: explore/api-test-restassure/scripts/templates/restassured/target/surefire-reports/**
+          name: restassure-reports
+          path: ${{ env.SKILL_DIR }}/scripts/templates/restassured/target/surefire-reports/**

@@ -1,35 +1,27 @@
 pipeline {
   agent any
-
+  options { skipDefaultCheckout(true) }
   environment {
-    BASE_URL = credentials('api-base-url')
-    API_TOKEN = credentials('api-token')
+    SKILL_DIR = 'qa/api-test-restassure'
   }
-
-  tools {
-    jdk 'jdk17'
-    maven 'maven3'
-  }
-
   stages {
     stage('Checkout') {
       steps {
         checkout scm
       }
     }
-
-    stage('Test') {
+    stage('Smoke') {
+      environment {
+        BASE_URL = credentials('api-base-url')
+      }
       steps {
-        dir('explore/api-test-restassure/scripts/templates/restassured') {
-          sh 'mvn -q test'
-        }
+        sh ': "${BASE_URL:?Set api-base-url}" && bash "$SKILL_DIR/scripts/run.sh"'
       }
     }
   }
-
   post {
     always {
-      archiveArtifacts artifacts: 'explore/api-test-restassure/scripts/templates/restassured/target/surefire-reports/**/*', fingerprint: true
+      archiveArtifacts artifacts: "${env.SKILL_DIR}/scripts/templates/restassured/target/surefire-reports/**", fingerprint: true
     }
   }
 }

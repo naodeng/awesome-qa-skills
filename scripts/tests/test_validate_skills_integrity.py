@@ -6,6 +6,24 @@ from scripts.validate_skills_independence import scan
 
 
 class MinimalSkillIntegrityTests(unittest.TestCase):
+    def test_ci_examples_resolve_package_scripts_only(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            skill = root / "skills/en/testing-types/sample"
+            ci = skill / "examples/ci"
+            ci.mkdir(parents=True)
+            script = skill / "scripts/run.sh"
+            script.parent.mkdir()
+            script.write_text("exit 0")
+            template = ci / "Jenkinsfile.sample"
+            for path, valid in (("$SKILL_DIR/scripts/run.sh", True),
+                                ("$SKILL_DIR/scripts/missing.sh", False),
+                                ("explore/sample/scripts/run.sh", False),
+                                ("$SKILL_DIR/scripts/../../other.sh", False)):
+                (skill.parent / "other.sh").write_text("exit 0")
+                template.write_text(f'bash "{path}"')
+                self.assertEqual(any(f.kind == "ci_path" for f in scan_skill(skill, root)), not valid, path)
+
     def test_retired_local_snapshot_directory_and_inline_paths(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

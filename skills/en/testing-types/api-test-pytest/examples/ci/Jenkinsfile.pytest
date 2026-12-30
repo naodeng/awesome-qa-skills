@@ -1,38 +1,33 @@
 pipeline {
   agent any
-
+  options { skipDefaultCheckout(true) }
   environment {
-    BASE_URL = credentials('api-base-url')
-    API_TOKEN = credentials('api-token')
+    SKILL_DIR = 'qa/api-test-pytest'
   }
-
   stages {
     stage('Checkout') {
       steps {
         checkout scm
       }
     }
-
     stage('Install') {
       steps {
-        dir('explore/api-test-pytest/scripts/templates/pytest') {
-          sh 'python3 -m pip install -r requirements.txt'
-        }
+        sh 'python3 -m pip install -r "$SKILL_DIR/scripts/templates/pytest/requirements.txt"'
       }
     }
-
-    stage('Test') {
+    stage('Smoke') {
+      environment {
+        BASE_URL = credentials('api-base-url')
+        PYTEST_ADDOPTS = '--junitxml=pytest-report.xml'
+      }
       steps {
-        dir('explore/api-test-pytest/scripts/templates/pytest') {
-          sh 'pytest -q --junitxml=pytest-report.xml'
-        }
+        sh ': "${BASE_URL:?Set api-base-url}" && bash "$SKILL_DIR/scripts/run.sh"'
       }
     }
   }
-
   post {
     always {
-      archiveArtifacts artifacts: 'explore/api-test-pytest/scripts/templates/pytest/pytest-report.xml', fingerprint: true
+      archiveArtifacts artifacts: "${env.SKILL_DIR}/scripts/templates/pytest/pytest-report.xml", fingerprint: true
     }
   }
 }

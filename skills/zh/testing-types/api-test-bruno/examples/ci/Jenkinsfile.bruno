@@ -1,36 +1,32 @@
 pipeline {
   agent any
-
+  options { skipDefaultCheckout(true) }
   environment {
-    BASE_URL = credentials('api-base-url')
-    API_TOKEN = credentials('api-token')
+    SKILL_DIR = 'qa/api-test-bruno'
   }
-
   stages {
     stage('Checkout') {
       steps {
         checkout scm
       }
     }
-
-    stage('Install Bruno') {
+    stage('Install') {
       steps {
-        sh 'npm i -g @usebruno/cli'
+        sh 'npm install -g @usebruno/cli@4.2.1'
       }
     }
-
-    stage('Run') {
+    stage('Smoke') {
+      environment {
+        BASE_URL = credentials('api-base-url')
+      }
       steps {
-        dir('explore/api-test-bruno/scripts') {
-          sh './run-tests.sh ./templates/bruno staging'
-        }
+        sh ': "${BASE_URL:?Set api-base-url}" && bash "$SKILL_DIR/scripts/run.sh"'
       }
     }
   }
-
   post {
     always {
-      archiveArtifacts artifacts: 'explore/api-test-bruno/reports/**/*', fingerprint: true
+      archiveArtifacts artifacts: "${env.SKILL_DIR}/reports/run.*/bru-report.json", fingerprint: true
     }
   }
 }

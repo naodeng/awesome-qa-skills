@@ -380,18 +380,21 @@ class DocsBilingualCheckTest(unittest.TestCase):
                 ["English Skill metadata leaked into README.md"],
             )
 
-    def test_catalog_reports_duplicate_and_missing_markers(self):
+    def test_readme_points_to_catalog_and_real_install_targets(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)
-            for lang in ("zh", "en"):
-                (root / f"skills/{lang}/testing-types/alpha").mkdir(parents=True)
-                (root / f"skills/{lang}/testing-types/beta").mkdir(parents=True)
-            body = "<!-- data-skill:alpha -->\n<!-- data-skill:alpha -->\n"
-            (root / "README.md").write_text(body, encoding="utf-8")
-            (root / "README_EN.md").write_text(body, encoding="utf-8")
+            for lang, suffix in (("zh", ""), ("en", "_EN")):
+                leaf = root / "skills" / lang / "testing-types" / "alpha"
+                leaf.mkdir(parents=True)
+                (leaf / "SKILL.md").touch()
+                (root / f"README{suffix}.md").write_text(
+                    f"[Catalog](docs/catalog/skills-index{suffix}.md)\\n"
+                    "npx skills add naodeng/awesome-qa-skills --skill alpha\\n")
+            self.assertEqual(check_catalog(root), [])
+            (root / "README.md").write_text("npx skills add naodeng/awesome-qa-skills --skill missing\\n")
             findings = check_catalog(root)
-            self.assertTrue(any("duplicate Skill markers" in item for item in findings))
-            self.assertTrue(any("missing Skill markers" in item for item in findings))
+            self.assertTrue(any("missing catalog link" in item for item in findings))
+            self.assertTrue(any("unknown Skill" in item for item in findings))
 
     def test_catalog_reports_language_directory_drift(self):
         with TemporaryDirectory() as temp:

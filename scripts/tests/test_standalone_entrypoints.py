@@ -8,6 +8,8 @@ import sys
 import tempfile
 import unittest
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[2]
 TYPES = [ROOT / "skills" / lang / "testing-types" for lang in ("en", "zh")]
 
@@ -102,6 +104,42 @@ class StandaloneEntrypoints(unittest.TestCase):
                         self.assertNotEqual(result.returncode, 0)
                         self.assertEqual(source.read_bytes(), original)
 
+    def test_ci_templates_use_the_copied_skill_entrypoint(self):
+        for root in TYPES:
+            for tool in ("pytest", "restassure", "supertest", "bruno"):
+                leaf = root / ("api-test-" + tool)
+                ci = leaf / "examples/ci"
+                target = "API_BASE_URL" if tool == "supertest" else "BASE_URL"
+                with self.subTest(leaf=leaf):
+                    workflow = yaml.safe_load((ci / f"github-actions-{tool}.yml").read_text())
+                    jenkins = (ci / f"Jenkinsfile.{tool}").read_text()
+                    job = workflow["jobs"]["test"]
+                    self.assertEqual(job["env"]["SKILL_DIR"], "qa/" + leaf.name)
+                    run = next(step for step in job["steps"] if "scripts/run.sh" in step.get("run", ""))
+                    self.assertIn("$SKILL_DIR/scripts/run.sh", run["run"])
+                    self.assertIn("secrets.API_BASE_URL", run["env"][target])
+                    self.assertIn(f"SKILL_DIR = 'qa/{leaf.name}'", jenkins)
+                    self.assertIn(f"{target} = credentials('api-base-url')", jenkins)
+                    self.assertIn("$SKILL_DIR/scripts/run.sh", jenkins)
+                    self.assertTrue((leaf / "scripts/run.sh").is_file())
+                    for path in ci.iterdir():
+                        self.assertNotIn("explore/", path.read_text())
+
+    def test_direct_bruno_target_is_explicit_and_passed_to_cli(self):
+        for root in TYPES:
+            with self.subTest(root=root), tempfile.TemporaryDirectory() as tmp:
+                cwd = Path(tmp)
+                leaf = copy_package(root / "api-test-bruno", tmp)
+                cmd = ["bash", leaf / "scripts/run-tests.sh"]
+                stub(cwd, "bru", 'printf "%s\\n" "$@" > "$HOME/args"\nexit 47')
+                for target in ("", "ftp://localhost", "http://user@localhost", "http://localhost:invalid"):
+                    self.assertNotEqual(invoke(cmd, cwd, BASE_URL=target).returncode, 0)
+                    self.assertFalse((cwd / "args").exists(), target)
+                target = "http://127.0.0.1:4040/app"
+                self.assertEqual(invoke(cmd, cwd, BASE_URL=target + "/").returncode, 47)
+                args = (cwd / "args").read_text().splitlines()
+                self.assertEqual(args[args.index("--env-var") + 1], "baseUrl=" + target)
+
     def test_bruno_report_paths_are_unique_even_in_the_same_second(self):
         for root in TYPES:
             with self.subTest(root=root), tempfile.TemporaryDirectory() as tmp:
@@ -110,7 +148,7 @@ class StandaloneEntrypoints(unittest.TestCase):
                 stub(cwd, "date", "echo constant")
                 stub(cwd, "bru", 'echo "$5" >> "$HOME/paths"')
                 for _ in range(2):
-                    result = invoke(["bash", leaf / "scripts/run-tests.sh"], cwd)
+                    result = invoke(["bash", leaf / "scripts/run-tests.sh"], cwd, BASE_URL="http://127.0.0.1:4040")
                     self.assertNotEqual(result.returncode, 0, "missing report must fail")
                 paths = (cwd / "paths").read_text().splitlines()
                 self.assertEqual(len(set(paths)), 2, paths)

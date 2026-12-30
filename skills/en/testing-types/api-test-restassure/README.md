@@ -17,3 +17,5 @@ Use `npx skills` to install the English package in the current project. Add `-g`
 ```bash
 npx skills add naodeng/awesome-qa-skills --skill api-test-restassure
 ```
+
+[Local execution and CI setup](references/setup-and-ci.md)
