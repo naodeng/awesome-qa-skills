@@ -67,6 +67,7 @@ python3 scripts/validate_skill_evaluation_contract.py --repo-root .
 
 echo "[9/11] Validate bilingual documentation and Skill catalog"
 python3 scripts/check_docs_bilingual.py --repo-root .
+python3 scripts/generate_readme_catalog.py --check
 
 echo "[10/11] Validate local Skill eval rule catalog"
 python3 scripts/validate_skill_eval_rules.py

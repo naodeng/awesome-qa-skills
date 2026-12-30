@@ -150,7 +150,6 @@ MAINTAINED_NAMES = {
     "reference.md",
 }
 
-SKILL_MARKER = re.compile(r"<!--\s*data-skill:([a-z0-9-]+)\s*-->")
 MARKDOWN_LINK = re.compile(r"\[[^\]]*\]\(([^)]*)\)")
 HTML_LINK = re.compile(r"""<a\s+[^>]*?\bhref\s*=\s*["']([^"']*)["']""", re.IGNORECASE)
 FENCED_CODE = re.compile(r"```.*?```|~~~.*?~~~", re.DOTALL)
@@ -342,6 +341,12 @@ def check_skill_parity(root: Path) -> list[str]:
     return findings
 
 
+CATALOG_ROW = re.compile(
+    r"\| `([\w-]+)` \| \[中文\]\(\.\./\.\./skills/zh/([\w-]+)/\1/\) "
+    r"\| \[English\]\(\.\./\.\./skills/en/\2/\1/\) \| ([^|]+) \|"
+)
+
+
 def check_skill_indexes(root: Path) -> list[str]:
     """总索引必须逐项指向两种语言的真实包，允许专题分组，不允许漏项或乱序。"""
     findings = []
@@ -350,8 +355,6 @@ def check_skill_indexes(root: Path) -> list[str]:
                for p in (root / "skills" / lang).glob("*/*/SKILL.md")}
         for lang in ("zh", "en")
     }
-    row = re.compile(r"\| `([\w-]+)` \| \[中文\]\(\.\./\.\./skills/zh/([\w-]+)/\1/\) "
-                     r"\| \[English\]\(\.\./\.\./skills/en/\2/\1/\) \|")
     sections = ("testing-workflows", "testing-types", "skill-engineering")
     counts = [sum(path.startswith(section + "/") for path in packages["zh"]) for section in sections]
     total = sum(counts)
@@ -376,8 +379,8 @@ def check_skill_indexes(root: Path) -> list[str]:
         for line in text.splitlines():
             if not line.startswith("| `"):
                 continue
-            match = row.fullmatch(line)
-            if not match:
+            match = CATALOG_ROW.fullmatch(line)
+            if not match or not match[3].strip():
                 findings.append(f"invalid package links in {index.name}: {line}")
                 continue
             rows.append(f"{match[2]}/{match[1]}")
@@ -399,25 +402,25 @@ def check_catalog(root: Path) -> list[str]:
     actual_en = {p.name for p in (root / "skills/en/testing-types").iterdir() if p.is_dir()}
     if actual_zh != actual_en:
         findings.append("zh/en testing-type directory names differ")
-    for readme_rel in ("README.md", "README_EN.md"):
-        readme = root / readme_rel
+    # 完整清单、去重及双语顺序由 check_skill_indexes 负责，首页只校验导航和可安装名称。
+    for lang, suffix in (("zh", ""), ("en", "_EN")):
+        readme = root / f"README{suffix}.md"
         if not readme.is_file():
-            findings.append(f"missing catalog: {readme_rel}")
+            findings.append(f"missing catalog: {readme.name}")
             continue
-        markers = SKILL_MARKER.findall(readme.read_text(encoding="utf-8"))
-        duplicates = sorted({name for name in markers if markers.count(name) > 1})
-        missing = sorted(actual_zh - set(markers))
-        unknown = sorted(set(markers) - actual_zh)
-        if duplicates:
-            findings.append(f"duplicate Skill markers in {readme_rel}: {', '.join(duplicates)}")
-        if missing:
-            findings.append(f"missing Skill markers in {readme_rel}: {', '.join(missing)}")
-        if unknown:
-            findings.append(f"unknown Skill markers in {readme_rel}: {', '.join(unknown)}")
-        if len(markers) != len(actual_zh):
-            findings.append(
-                f"catalog count mismatch in {readme_rel}: markers={len(markers)} actual={len(actual_zh)}"
-            )
+        text = readme.read_text(encoding="utf-8")
+        if f"](docs/catalog/skills-index{suffix}.md)" not in text:
+            findings.append(f"missing catalog link in {readme.name}")
+        packages = {p.parent.name for p in (root / "skills" / lang).glob("*/*/SKILL.md")}
+        for skill in re.findall(r"^npx skills add .+? --skill (\S+)", text, re.M):
+            if skill not in packages:
+                findings.append(f"unknown Skill in {readme.name}: {skill}")
+        for count in re.findall(r"badge/skills-(\d+)%20", text):
+            if int(count) != 2 * len(packages):
+                findings.append(f"stale package badge in {readme.name}")
+        for total, directories in re.findall(r"^(?:每种语言有|Each language has) \*\*(\d+).*?\*\*(\d+)", text, re.M):
+            if (int(total), int(directories)) != (len(packages), 2 * len(packages)):
+                findings.append(f"stale package counts in {readme.name}")
     return findings
 
 

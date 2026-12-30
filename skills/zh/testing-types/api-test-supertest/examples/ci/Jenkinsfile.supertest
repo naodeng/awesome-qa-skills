@@ -1,31 +1,21 @@
 pipeline {
   agent any
-
+  options { skipDefaultCheckout(true) }
   environment {
-    BASE_URL = credentials('api-base-url')
-    API_TOKEN = credentials('api-token')
+    SKILL_DIR = 'qa/api-test-supertest'
   }
-
   stages {
     stage('Checkout') {
       steps {
         checkout scm
       }
     }
-
-    stage('Install') {
-      steps {
-        dir('explore/api-test-supertest/scripts/templates/supertest') {
-          sh 'npm ci || npm install'
-        }
+    stage('Smoke') {
+      environment {
+        API_BASE_URL = credentials('api-base-url')
       }
-    }
-
-    stage('Test') {
       steps {
-        dir('explore/api-test-supertest/scripts/templates/supertest') {
-          sh 'npm test'
-        }
+        sh ': "${API_BASE_URL:?Set api-base-url}" && bash "$SKILL_DIR/scripts/run.sh"'
       }
     }
   }

@@ -4,6 +4,17 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-30 · API CI and target selection
+
+GitHub Actions and Jenkins run the reviewed smoke contract from a configurable package path. Bruno validates and forwards the target in both direct and generated runs.
+
+| Skill | zh/en |
+| --- | --- |
+| `api-test-bruno` | `1.0.5` → `1.0.6` |
+| `api-test-pytest` | `1.0.4` → `1.0.5` |
+| `api-test-restassure` | `1.0.4` → `1.0.5` |
+| `api-test-supertest` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-29 · Standalone execution and input protection
 
 Four API tools use a minimal contract and run only generated tests. Bruno isolates requests, targets and reports per run. Converters, Plus helpers and API tools protect input files. Release gates check approved, excluded and mandatory items separately. k6 enforces business checks. Both k6 and Playwright verify fresh reports.

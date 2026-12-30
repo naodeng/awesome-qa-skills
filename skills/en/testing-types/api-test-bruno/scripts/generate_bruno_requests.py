@@ -35,16 +35,24 @@ def _to_bru(method,path,name,endpoint=None):
     return '\n'.join(lines+['}',''])
 
 def _bruno_json(): return json.dumps({'version':'1','name':'generated-bruno-collection','type':'collection'},indent=2)+'\n'
+def checked_target(value):
+    target = urlsplit(value)
+    if (target.scheme not in ('http', 'https') or not target.hostname or target.username is not None
+            or target.port == 0 or re.search(r'[\s{}\\?#]', value)):
+        raise ValueError("Set BASE_URL to an authorized HTTP(S) target without credentials, query or fragment")
+    return value.rstrip('/')
+
+
 def main():
     parser=argparse.ArgumentParser(description='Generate contract-derived API smoke requests')
     parser.add_argument('--input',required=True,type=Path);parser.add_argument('--output-dir',required=True,type=Path)
     parser.add_argument('--base-url', default='')
     args=parser.parse_args();endpoints=endpoints_from(json.loads(args.input.read_text(encoding='utf-8')))
     if args.base_url:
-        target = urlsplit(args.base_url)
-        if (target.scheme not in ('http', 'https') or not target.hostname or target.username is not None
-                or target.query or target.fragment or re.search(r'[\s{}\\]', args.base_url)):
-            parser.error("Expected an authorized HTTP(S) base URL without credentials, query or fragment")
+        try:
+            args.base_url = checked_target(args.base_url)
+        except ValueError as error:
+            parser.error(str(error))
     if args.output_dir.exists() and any(args.output_dir.iterdir()):
         parser.error("Use a new or empty collection directory to avoid stale requests or overwritten environments")
     req_dir=args.output_dir/'requests';env_dir=args.output_dir/'environments'

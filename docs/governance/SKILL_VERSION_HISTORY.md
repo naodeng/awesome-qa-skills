@@ -4,6 +4,17 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-30 · API 持续集成与目标传递
+
+GitHub Actions 与 Jenkins 示例统一从可配置包路径执行已审定的冒烟合同。Bruno 直接运行与生成入口均校验并传递目标。
+
+| Skill | zh/en |
+| --- | --- |
+| `api-test-bruno` | `1.0.5` → `1.0.6` |
+| `api-test-pytest` | `1.0.4` → `1.0.5` |
+| `api-test-restassure` | `1.0.4` → `1.0.5` |
+| `api-test-supertest` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-29 · 独立运行与输入保护
 
 四个 API 工具改用最小合同并限定运行范围，Bruno 按次隔离请求、目标和报告。格式转换器、Plus 和 API 辅助脚本拒绝覆盖输入。发布门禁分别核对批准、排除与必发项。k6 对业务检查设置阈值，k6 与 Playwright 验证本次报告。

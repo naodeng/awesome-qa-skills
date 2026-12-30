@@ -3,6 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from scripts.generate_readme_catalog import START, END, render, update
 from scripts.check_docs_bilingual import (
     PROJECT_PAIRS,
     check_catalog,
@@ -21,6 +22,46 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class DocsBilingualCheckTest(unittest.TestCase):
+    def test_generated_catalog_is_complete_and_repeatable(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "docs/catalog").mkdir(parents=True)
+            for file in (ROOT / "skills").glob("*/*/*/SKILL.md"):
+                target = root / file.relative_to(ROOT)
+                target.parent.mkdir(parents=True)
+                target.touch()
+            for suffix in ("", "_EN"):
+                for stem in ("README", "docs/catalog/skills-index"):
+                    source = ROOT / f"{stem}{suffix}.md"
+                    (root / source.relative_to(ROOT)).write_bytes(source.read_bytes())
+            update(root, check=True)
+            page = root / "README.md"
+            expected = page.read_text()
+            changed = expected.replace("data-skill:discover-testing", "data-skill:wrong")
+            page.write_text(changed)
+            with self.assertRaisesRegex(ValueError, "Stale README"):
+                update(root, check=True)
+            self.assertEqual(page.read_text(), changed)
+            update(root, check=False)
+            self.assertEqual(page.read_text(), expected)
+            update(root, check=True)
+            for invalid in (expected.replace(END, ""), START + expected, "<!-- data-skill:stray -->" + expected):
+                page.write_text(invalid)
+                with self.assertRaisesRegex(ValueError, "marker"):
+                    update(root, check=False)
+                self.assertEqual(page.read_text(), invalid)
+
+    def test_catalog_rejects_mislabeled_layers(self):
+        for suffix, lang in (("", "zh"), ("_EN", "en")):
+            source = (ROOT / f"docs/catalog/skills-index{suffix}.md").read_text()
+            html, groups = render(source, lang)
+            names = {p.parent.name for p in (ROOT / "skills" / lang).glob("*/*/SKILL.md")}
+            self.assertEqual(html.count("<details>"), 6)
+            self.assertEqual(html.count("data-skill:"), len(names))
+            self.assertCountEqual([name for group in groups for name in group], names)
+            with self.assertRaisesRegex(ValueError, "layer"):
+                render(source.replace("### Core QA Skills", "### Engineering QA Skills"), lang)
+
     def test_full_catalog_uses_real_packages_and_order(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)
@@ -31,7 +72,7 @@ class DocsBilingualCheckTest(unittest.TestCase):
                     path.mkdir(parents=True)
                     (path / "SKILL.md").touch()
                 rows.append(f"| `{name}` | [中文](../../skills/zh/testing-workflows/{name}/) "
-                            f"| [English](../../skills/en/testing-workflows/{name}/) |")
+                            f"| [English](../../skills/en/testing-workflows/{name}/) | Purpose {name} |")
             folder = root / "docs/catalog"
             folder.mkdir(parents=True)
             zh, en = folder / "skills-index.md", folder / "skills-index_EN.md"
@@ -46,7 +87,7 @@ class DocsBilingualCheckTest(unittest.TestCase):
             self.assertTrue(any("stale category counts" in item for item in check_skill_indexes(root)))
             readme.write_text(readme.read_text().replace("1 per", "2 per"))
             self.assertEqual(check_skill_indexes(root), [])
-            for invalid in (rows[:1], rows[::-1], rows + rows[:1], [rows[0].replace("/en/", "/zh/"), rows[1]]):
+            for invalid in (rows[:1], rows[::-1], rows + rows[:1], [rows[0].replace("Purpose a", " "), rows[1]], [rows[0].replace("/en/", "/zh/"), rows[1]]):
                 en.write_text("\n".join(invalid))
                 self.assertTrue(check_skill_indexes(root), invalid)
 
@@ -380,18 +421,21 @@ class DocsBilingualCheckTest(unittest.TestCase):
                 ["English Skill metadata leaked into README.md"],
             )
 
-    def test_catalog_reports_duplicate_and_missing_markers(self):
+    def test_readme_points_to_catalog_and_real_install_targets(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)
-            for lang in ("zh", "en"):
-                (root / f"skills/{lang}/testing-types/alpha").mkdir(parents=True)
-                (root / f"skills/{lang}/testing-types/beta").mkdir(parents=True)
-            body = "<!-- data-skill:alpha -->\n<!-- data-skill:alpha -->\n"
-            (root / "README.md").write_text(body, encoding="utf-8")
-            (root / "README_EN.md").write_text(body, encoding="utf-8")
+            for lang, suffix in (("zh", ""), ("en", "_EN")):
+                leaf = root / "skills" / lang / "testing-types" / "alpha"
+                leaf.mkdir(parents=True)
+                (leaf / "SKILL.md").touch()
+                (root / f"README{suffix}.md").write_text(
+                    f"[Catalog](docs/catalog/skills-index{suffix}.md)\\n"
+                    "npx skills add naodeng/awesome-qa-skills --skill alpha\\n")
+            self.assertEqual(check_catalog(root), [])
+            (root / "README.md").write_text("npx skills add naodeng/awesome-qa-skills --skill missing\\n")
             findings = check_catalog(root)
-            self.assertTrue(any("duplicate Skill markers" in item for item in findings))
-            self.assertTrue(any("missing Skill markers" in item for item in findings))
+            self.assertTrue(any("missing catalog link" in item for item in findings))
+            self.assertTrue(any("unknown Skill" in item for item in findings))
 
     def test_catalog_reports_language_directory_drift(self):
         with TemporaryDirectory() as temp:

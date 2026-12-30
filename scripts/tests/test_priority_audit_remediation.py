@@ -45,11 +45,13 @@ class PriorityAuditTests(unittest.TestCase):
     def test_ai_mapping_covers_exact_current_catalog(self):
         pair=[]
         for lang in ('zh','en'):
-            source=(ROOT/('README.md' if lang=='zh' else 'README_EN.md')).read_text().split('#### AI Native QA Skills',1)[1].split('### Skill Engineering',1)[0]
-            ids=re.findall(r'data-skill:([a-z0-9-]+)',source)
+            catalog = 'skills-index.md' if lang == 'zh' else 'skills-index_EN.md'
+            source = (ROOT/'docs/catalog'/catalog).read_text().split('### AI Native QA Skills', 1)[1].split('## Skill Engineering', 1)[0]
+            ids = re.findall(r'^\| `([\w-]+)` \|', source, re.M)
             p=ROOT/f'skills/{lang}/testing-workflows/discover-testing'
             data=json.loads((p/'references/ai-capability-routing.json').read_text())
-            self.assertEqual([r['primary'] for r in data['routes']],ids)
+            # The catalog groups tasks by topic. Route order must match across languages.
+            self.assertCountEqual([r['primary'] for r in data['routes']], ids)
             self.assertEqual(len(ids),83)
             inventory={r['name'] for r in json.loads((p/'references/skill-capability-inventory.json').read_text())['skills']}
             for row in data['routes']:

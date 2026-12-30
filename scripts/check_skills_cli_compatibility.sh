@@ -104,3 +104,38 @@ PY_SCOPE
   test ! -e "${INSTALLED_SKILL}"
 )
 echo "[skills-cli] English functional-testing smoke passed"
+
+# 本地源额外验证中文同名安装、工作流和脚本资源，逐包卸载避免相互补齐。
+if [[ -n "$SOURCE_SKILL" ]]; then
+  (
+    export HOME="$SMOKE_HOME" XDG_CONFIG_HOME="$SMOKE_HOME/.config"
+    for leaf in zh/testing-types/functional-testing en/testing-workflows/regression-testing-workflow \
+                zh/testing-types/api-test-pytest en/testing-workflows/discover-testing; do
+      name="${leaf##*/}"
+      lang="${leaf%%/*}"
+      source_dir="$CLI_PACKAGE_ROOT/skills/$leaf"
+      installed="$HOME/.agents/skills/$name"
+      test -f "$source_dir/SKILL.md"
+      test ! -e "$installed"
+      run_cli add "$CLI_PACKAGE_ROOT/skills/$lang" --skill "$name" -g -a codex -y
+      python3 - "$source_dir" "$installed" <<'PY_PACKAGE'
+from pathlib import Path
+import sys
+
+source, installed = map(Path, sys.argv[1:])
+if installed.is_symlink() or not (installed / "SKILL.md").is_file():
+    raise SystemExit(f"Expected a standalone copy: {source.name}")
+for path in source.rglob("*"):
+    relative = path.relative_to(source)
+    if not path.is_file() or {"node_modules", "__pycache__", ".git"} & set(relative.parts):
+        continue
+    copy = installed / relative
+    if not copy.is_file() or not copy.resolve().is_relative_to(installed.resolve()) or copy.read_bytes() != path.read_bytes():
+        raise SystemExit(f"Missing, external or changed installed resource: {source.name}/{relative}")
+PY_PACKAGE
+      run_cli remove "$name" -g -y
+      test ! -e "$installed"
+      echo "[skills-cli] $leaf installation and removal passed"
+    done
+  )
+fi

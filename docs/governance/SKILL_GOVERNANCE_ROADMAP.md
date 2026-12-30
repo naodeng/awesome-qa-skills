@@ -10,7 +10,7 @@
 
 ## 当前基线
 
-[PR #74](https://github.com/naodeng/awesome-qa-skills/pull/74) 已合入 main。[质量门禁](https://github.com/naodeng/awesome-qa-skills/actions/runs/51761407496)覆盖 CLI、安装保护与原生 Windows 双运行时。合并与正式发布分开记录，版本以 [Releases](https://github.com/naodeng/awesome-qa-skills/releases) 为准。GitHub Project 用于执行跟踪，卡片完成不代表业务验收。
+当前发布基线为 [v2.5](https://github.com/naodeng/awesome-qa-skills/releases/tag/v2.5)，共 317 对中英文 Skill。[PR #86](https://github.com/naodeng/awesome-qa-skills/pull/86) 已合并。v2.6 开发中，范围限定为独立运行、安装验证和首页导航。
 
 - **已验证** · [审计](../reviews/2026-12-19-v22-audit-remediation.md) QA-01/02/08/09。安装保护、空匹配和测试收集见 [PR 门禁](https://github.com/naodeng/awesome-qa-skills/actions/runs/51006328353)，Windows 双运行时各 9 项含真实跨盘。[develop 推送](https://github.com/naodeng/awesome-qa-skills/actions/runs/51006325400)触发成功。QA-06/07 的全局作用域和发布入口已复核，CLI 1.11.0 隔离安装后项目列表为空，全局仅 functional-testing，移除后为空。
 - **限定范围完成** · QA-03/04/05 见[业务批次](../reviews/2026-12-20-v22-business-eval-batches.md)与[运行索引](https://github.com/naodeng/awesome-qa-skills/blob/7fe54806629bf07eb0fd3124f6ab112ae8d759f1/evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/index.json)。复算 108+20 条选例均 PASS，归档存在且迁移前源包哈希相符。64 次尝试中保留 3 次失败。同模型判分、显式路由只支持选例结论。Claude 路径仍受环境阻塞，当前无需重试。 场景迁移升版后，受影响包的旧记录只作历史证据，需重新执行才能证明现行版本。
@@ -21,6 +21,9 @@
 | 优先级与阶段 | ID 与价值 | 范围、依赖及验收 |
 | --- | --- | --- |
 | P0 · 按缺陷触发 | 安装、数据与判分安全 | 发现丢包、覆盖源文件或可复现错误放行时阻断相关交付。先保留失败输入，修复后同输入通过，错误对照仍须拒绝。 |
+| P1 · v2.6 | QA-01/02/03 · API 入口 | 四对工具包的 CI 模板使用配置的包路径。Bruno 必须拒绝无效地址，并在回环服务验证直连与生成入口。 |
+| P1 · v2.6 | QA-04/05 · 独立安装 | 保留英文默认发现，增加中文同名包、工作流、脚本和路由样本。隔离安装、比对资源并移除。 |
+| P1 · v2.6 | DOC-01/02/03 · 首次使用 | 首页按语言引导安装、核对列表和试用。从双语索引生成首页折叠目录，核对包名、用途和分类。双语链接、数量和命令通过静态检查。 |
 | P1 · 维护 | 文档与工程规范 | 维护者把现行规则归到[文档策略](DOCUMENTATION_POLICY.md)和脚本。双语入口、链接、独立安装、配置与质量门禁通过。按影响同步 Matrix、索引、安装入口与贡献说明。 |
 | P1 · 完整性 | BI-01/02/03、EV-03 | 已筛查 15 对示例和 22 对参考资料差异，已清理空入口、重复参考和历史跳转页。剩余路径差异涉及 8 对可选示例和 1 对参考资料（`requirements-analysis` 英文包的故障排查指南）。原 42 对包的 78 项断言差异按使用影响复核，不要求逐字对齐。后续仅对影响使用的差异补双语正反例。生成型包验证实际产物、来源与失败路径。路径一致不证明语义一致。 |
 | P2 · 使用体验 | H01、CA-03、D02 | 依据误路由反馈核对候选职责、主 Skill 和交接。8 项合并建议逐项按需决策。若调整，双语正例、近邻反例与独立安装通过。真实自然路由需宿主和单独授权。 |

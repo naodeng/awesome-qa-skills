@@ -210,6 +210,18 @@ def scan_skill(skill_dir: Path, repo_root: Path) -> list[Finding]:
             continue
         try:
             check_example(example)
+            # 只检查 CI 模板内明确引用的包资源，不推测用户项目的目录和运行产物。
+            if example.parent == skill_dir / "examples/ci" and (
+                example.name.startswith("Jenkinsfile") or example.suffix in {".yml", ".yaml"}
+            ):
+                source = example.read_text(encoding="utf-8")
+                rel = str(example.relative_to(repo_root))
+                if re.search(r"(?<![\w-])explore/", source):
+                    findings.append(Finding("high", "ci_path", rel_skill, rel, "Retired explore/ path"))
+                for path in re.findall(r"\$(?:SKILL_DIR|\{SKILL_DIR\})/(scripts/[\w./-]+)", source):
+                    target = (skill_dir / path).resolve()
+                    if not target.is_relative_to(skill_dir.resolve()) or not target.is_file():
+                        findings.append(Finding("high", "ci_path", rel_skill, rel, path))
             if not example.name.startswith(".") and example.stat().st_size:
                 has_example = True
         except (ValueError, SyntaxError, ET.ParseError, csv.Error, yaml.YAMLError, zipfile.BadZipFile, KeyError) as exc:
