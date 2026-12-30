@@ -13,8 +13,8 @@ if ! command -v bru >/dev/null 2>&1; then
   exit 1
 fi
 
-TS="$(date +%Y%m%d-%H%M%S)"
-REPORT_JSON="$REPORT_DIR/bru-report-${TS}.json"
+RUN_DIR="$(mktemp -d "$REPORT_DIR/run.XXXXXXXX")"
+REPORT_JSON="$RUN_DIR/bru-report.json"
 
 echo "Running Bruno collection: $COLLECTION_DIR (env=$ENV_NAME)"
 

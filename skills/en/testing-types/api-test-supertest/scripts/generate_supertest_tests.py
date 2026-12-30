@@ -37,7 +37,10 @@ def main():
         method,path=str(ep.get('method','')),str(ep.get('path',''))
         lines.append(_to_test(method,path,_safe_name(method,path,i),ep))
     lines.append('});');args.output_dir.mkdir(parents=True,exist_ok=True)
-    out=args.output_dir/'generated.api.test.js';out.write_text('\n'.join(lines)+'\n',encoding='utf-8');print(out)
+    out=args.output_dir/'generated.api.test.js'
+    if out.exists() and out.samefile(args.input):
+        parser.error("Output must not overwrite the input file")
+    out.write_text('\n'.join(lines)+'\n',encoding='utf-8');print(out)
     fail_incomplete(endpoints)
 
 if __name__ == '__main__': main()

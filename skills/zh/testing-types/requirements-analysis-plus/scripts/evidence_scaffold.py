@@ -4,6 +4,12 @@ import json
 import re
 
 
+def protect_output(output, *inputs):
+    """Reject aliases of any supplied source, including prompts and hard links."""
+    if output.exists() and any(path is not None and output.samefile(path) for path in inputs):
+        raise SystemExit("Output must not overwrite an input file")
+
+
 def digest(text):
     return hashlib.sha256(text.encode('utf-8')).hexdigest()
 

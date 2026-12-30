@@ -45,6 +45,8 @@ def main():
         method, path = str(ep.get('method', '')), str(ep.get('path', ''))
         lines.append(_case_block(method, path, _safe_name(method, path, i), ep))
     args.output.parent.mkdir(parents=True, exist_ok=True)
+    if args.output.exists() and args.output.samefile(args.input):
+        parser.error("Output must not overwrite the input file")
     args.output.write_text('\n'.join(lines), encoding='utf-8')
     print(args.output)
     fail_incomplete(endpoints)

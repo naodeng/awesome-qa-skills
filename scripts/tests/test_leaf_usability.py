@@ -3,12 +3,19 @@ from pathlib import Path
 import os
 import re
 import shutil
+import sys
 import subprocess
 import tempfile
 import unittest
 
 
 ROOT = Path(__file__).resolve().parents[2]
+
+
+K6_OUTPUT = """if [ -n "${K6_SUMMARY_EXPORT:-}" ]; then
+  echo '{"metrics":{"http_reqs":{"count":1},"checks":{"value":1,"passes":1,"fails":0}}}' > "$K6_SUMMARY_EXPORT"
+fi
+"""
 
 
 class LeafUsabilityTests(unittest.TestCase):
@@ -24,7 +31,7 @@ class LeafUsabilityTests(unittest.TestCase):
                     shutil.copytree(package, dest)
                     runner = dest / ("scripts/run-tests.sh" if package.name.startswith("performance-test-") else "run-tests.sh")
                     stub = Path(temp) / tool
-                    stub.write_text("#!/bin/sh\nprintf '%s\\n' \"$@\" > \"$HOME/marker\"\n")
+                    stub.write_text("#!/bin/sh\nprintf '%s\\n' \"$@\" > \"$HOME/marker\"\n" + K6_OUTPUT)
                     stub.chmod(0o755)
                     env = {"PATH": temp + os.pathsep + os.defpath, "HOME": temp}
                     result = subprocess.run(["bash", str(runner), "load"], cwd=temp, env=env,
@@ -182,9 +189,10 @@ class LeafUsabilityTests(unittest.TestCase):
                     for command in ("python3", "curl", tool):
                         stub = temp_path / command
                         body = {
-                            "python3": 'echo "local mock server listening on $BASE_URL"\nexec sleep 15\n',
+                            "python3": f'if [ "$1" != "-u" ]; then exec "{sys.executable}" "$@"; fi\n'
+                                       'echo "local mock server listening on $BASE_URL"\nexec sleep 15\n',
                             "curl": """echo '{"ok": true, "service": "local-perf-mock", "path": "/"}'\n""",
-                            tool: "exit 0\n",
+                            tool: K6_OUTPUT + "exit 0\n",
                         }
                         stub.write_text(stub_source.replace("exit 0\n", body[command]))
                         stub.chmod(0o755)

@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 from api_case_contract import contract_errors, endpoints_from, incomplete_message, fail_incomplete
 
 def _safe_slug(method,path,i):
@@ -22,8 +23,11 @@ def _to_bru(method,path,name,endpoint=None):
     if ep.get('headers'):
         lines+=['headers {']+[f'  {k}: {v}' for k,v in ep['headers'].items()]+['}', '']
     pre=[]
-    for k,v in ep.get('headers_env',{}).items():
-        pre += [f'  const {v} = bru.getProcessEnv({json.dumps(v)});',f'  if (!{v}) throw new Error("Missing credential environment variable: {v}");',f'  req.setHeader({json.dumps(k)}, {v});']
+    for index, (k, v) in enumerate(ep.get('headers_env', {}).items()):
+        key = f"headerValue{index}"
+        pre += [f'  const {key} = bru.getProcessEnv({json.dumps(v)});',
+                f'  if (!{key}) throw new Error("Missing credential environment variable: {v}");',
+                f'  req.setHeader({json.dumps(k)}, {key});']
     if pre: lines += ['script:pre-request {']+pre+['}', '']
     lines+=['tests {','  test("contract status", function() {',f"    expect({json.dumps(ep['expected_statuses'])}).to.include(res.getStatus());",'  });']
     if 'expected_json' in ep: lines += ['  test("contract body", function() {',f"    expect(res.getBody()).to.deep.equal({json.dumps(ep['expected_json'],ensure_ascii=False)});",'  });']
@@ -31,15 +35,21 @@ def _to_bru(method,path,name,endpoint=None):
     return '\n'.join(lines+['}',''])
 
 def _bruno_json(): return json.dumps({'version':'1','name':'generated-bruno-collection','type':'collection'},indent=2)+'\n'
-def _env_bru(): return 'vars {\n  baseUrl: http://127.0.0.1:8080\n}\n'
-
 def main():
     parser=argparse.ArgumentParser(description='Generate contract-derived API smoke requests')
     parser.add_argument('--input',required=True,type=Path);parser.add_argument('--output-dir',required=True,type=Path)
+    parser.add_argument('--base-url', default='')
     args=parser.parse_args();endpoints=endpoints_from(json.loads(args.input.read_text(encoding='utf-8')))
+    if args.base_url:
+        target = urlsplit(args.base_url)
+        if (target.scheme not in ('http', 'https') or not target.hostname or target.username is not None
+                or target.query or target.fragment or re.search(r'[\s{}\\]', args.base_url)):
+            parser.error("Expected an authorized HTTP(S) base URL without credentials, query or fragment")
+    if args.output_dir.exists() and any(args.output_dir.iterdir()):
+        parser.error("Use a new or empty collection directory to avoid stale requests or overwritten environments")
     req_dir=args.output_dir/'requests';env_dir=args.output_dir/'environments'
     req_dir.mkdir(parents=True,exist_ok=True);env_dir.mkdir(parents=True,exist_ok=True)
-    (args.output_dir/'bruno.json').write_text(_bruno_json(),encoding='utf-8');(env_dir/'staging.bru').write_text(_env_bru(),encoding='utf-8')
+    (args.output_dir/'bruno.json').write_text(_bruno_json(),encoding='utf-8');(env_dir/'staging.bru').write_text('vars {\n  baseUrl: '+args.base_url.rstrip('/')+'\n}\n',encoding='utf-8')
     for i,ep in enumerate(endpoints,1):
         method,path=str(ep.get('method','')),str(ep.get('path',''));name=_safe_slug(method,path,i)
         (req_dir/(name+'.bru')).write_text(_to_bru(method,path,name,ep),encoding='utf-8')

@@ -12,7 +12,7 @@ from common_formatter import (
     write_output,
 )
 from common_parser import PARSERS, detect_format
-from evidence_scaffold import prepare_documents, source_candidates, analysis_markdown
+from evidence_scaffold import protect_output, prepare_documents, source_candidates, analysis_markdown
 
 
 
@@ -80,6 +80,7 @@ def main() -> None:
     for candidate in cases:
         candidate["prompt_hash"] = hashlib.sha256(prompt_text.encode("utf-8")).hexdigest()
     output_path = args.output or _default_output_path(args.requirement, args.output_format)
+    protect_output(output_path, args.prompt, args.requirement, args.analysis)
     if args.output_format == "word":
         write_word_docx(cases, output_path)
     else:

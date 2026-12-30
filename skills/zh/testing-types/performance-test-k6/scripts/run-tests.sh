@@ -37,10 +37,10 @@ case "$TEST_TYPE" in
     ;;
 esac
 
-TS="$(date +%Y%m%d-%H%M%S)"
-SUMMARY_JSON="$REPORT_DIR/${TEST_TYPE}-${TS}-summary.json"
-
+RUN_DIR="$(mktemp -d "$REPORT_DIR/run.XXXXXXXX")"
+SUMMARY_JSON="$RUN_DIR/$TEST_TYPE-summary.json"
+command -v python3 >/dev/null || { echo "Python 3 required for report validation" >&2; exit 2; }
 echo "Running $TEST_TYPE test with entry: $ENTRY"
 K6_SUMMARY_EXPORT="$SUMMARY_JSON" k6 run "$ENTRY"
-
+python3 "$SCRIPT_DIR/tools/summarize_k6.py" --require-pass "$SUMMARY_JSON" >/dev/null
 echo "Summary exported: $SUMMARY_JSON"

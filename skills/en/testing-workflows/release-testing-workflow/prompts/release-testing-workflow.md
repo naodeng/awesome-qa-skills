@@ -39,7 +39,7 @@ T-14 and other dates are compressible examples. For a hotfix, preserve impact as
 
 ## Release gates
 
-1. **Scope gate**: ship contents match the written “not in this release” list.
+1. **Scope gate**: compare unique IDs for the same build across actual contents (actual), approved scope (approved), exclusions (excluded) and mandatory items (required). Require all three checks: `actual ⊆ approved`, `actual ∩ excluded = ∅`, `required ⊆ actual`. Mark missing lists, conflicting sources or mismatched builds `BLOCKED` and ask the approver to clarify. Recommend No-Go for unapproved, excluded or missing mandatory items. List the differing IDs and recheck after authorized revisions. Example: A and B approved, A mandatory, C excluded. A alone meets scope. A+C and B alone both fail. Passing scope does not authorize release.
 2. **Quality gate**: no unaccepted Blockers; P0 regression passed; agreed specialties have no unaccepted criticals.
 3. **Ops gate**: rollback drill or usable rollback steps; monitoring/alerts ready (per team reality).
 4. **Decision gate**: Go/No-Go has an evidence pack (result summary, defects, residual risks, conditions).

@@ -4,6 +4,43 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-29 · Standalone execution and input protection
+
+Four API tools use a minimal contract and run only generated tests. Bruno isolates requests, targets and reports per run. Converters, Plus helpers and API tools protect input files. Release gates check approved, excluded and mandatory items separately. k6 enforces business checks. Both k6 and Playwright verify fresh reports.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.8` → `1.0.9` |
+| `ai-assisted-testing` | `2.0.8` → `2.0.9` |
+| `api-test-bruno` | `1.0.4` → `1.0.5` |
+| `api-test-pytest` | `1.0.3` → `1.0.4` |
+| `api-test-restassure` | `1.0.3` → `1.0.4` |
+| `api-test-supertest` | `1.0.3` → `1.0.4` |
+| `api-testing` | `1.0.9` → `1.0.10` |
+| `automation-testing` | `1.0.8` → `1.0.9` |
+| `bug-reporting` | `1.0.6` → `1.0.7` |
+| `code-review` | `1.1.4` → `1.1.5` |
+| `daily-testing-workflow` | `1.0.6` → `1.0.7` |
+| `discover-testing` | `2.3.8` → `2.3.9` |
+| `functional-testing` | `1.1.11` → `1.1.12` |
+| `manual-testing` | `1.0.6` → `1.0.7` |
+| `mobile-testing` | `1.0.6` → `1.0.7` |
+| `performance-test-k6` | `1.0.5` → `1.0.6` |
+| `performance-testing` | `1.0.7` → `1.0.8` |
+| `release-testing-workflow` | `1.2.7` → `1.2.8` |
+| `requirements-analysis-plus` | `1.0.4` → `1.0.5` |
+| `requirements-analysis` | `1.1.7` → `1.1.8` |
+| `security-testing` | `1.0.5` → `1.0.6` |
+| `sprint-testing-workflow` | `1.0.6` → `1.0.7` |
+| `test-case-reviewer-plus` | `1.0.3` → `1.0.4` |
+| `test-case-reviewer` | `1.1.7` → `1.1.8` |
+| `test-case-writing` | `1.1.6` → `1.1.7` |
+| `test-reporting` | `1.1.6` → `1.1.7` |
+| `test-strategy-plus` | `1.0.3` → `1.0.4` |
+| `test-strategy` | `1.0.6` → `1.0.7` |
+| `testcase-writer-plus` | `1.0.5` → `1.0.6` |
+| `ui-test-playwright` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-29 · Catalog provenance
 
 Identify the workflow snapshot by commit so a standalone install does not point to a retired repository path.

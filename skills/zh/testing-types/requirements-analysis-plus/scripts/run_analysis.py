@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 from common_parser import PARSERS, detect_format
-from evidence_scaffold import prepare_documents, source_candidates, analysis_markdown
+from evidence_scaffold import protect_output, prepare_documents, source_candidates, analysis_markdown
 
 
 
@@ -49,6 +49,7 @@ def main() -> None:
     analysis = build_analysis(prompt_text, parsed_text, args.input, fmt)
 
     out = args.output or args.input.with_name(args.input.stem + ".analysis.md")
+    protect_output(out, args.prompt, args.input)
     out.write_text(analysis, encoding="utf-8")
     print(str(out))
 

@@ -64,6 +64,7 @@ perf/
 
 ```js
 thresholds: {
+  checks: ['rate==1'],
   http_req_failed: ['rate<0.01'],           // 失败率 < 1%（假设，待确认）
   http_req_duration: ['p(95)<500'],         // p95 < 500ms（假设，待确认）
 }
@@ -168,3 +169,5 @@ thresholds: {
 ## 负载达到与业务后置条件
 
 独立到达/RPS 目标采用 arrival-rate executor，给定并发用户节奏采用 closed VU 模型。报告实际达到负载和 dropped_iterations；计划到达率不是已达到证据，丢弃工作会限制目标结论。check 记录条件，只有相关 threshold 或配置失败规则才使其影响退出门禁。已提供契约 body/业务后置条件时除 HTTP 状态还需断言这些条件，不补未知字段。离线语法/结构检查不等于 k6 发压运行；eval 专用离线产物 grader 需要 Python 3 和 Node.js。
+
+包内示例将关键业务断言绑定到 `checks` 阈值，要求全部通过。该规则属于示例约束，项目门槛须另行确认。`scripts/run-tests.sh` 依赖 Python 3 校验本次摘要；缺报告、无请求或检查失败时返回非零。

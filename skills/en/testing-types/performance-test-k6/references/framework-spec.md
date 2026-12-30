@@ -5,7 +5,7 @@
 - `scripts/config.js`: shared configuration and thresholds
 - `scripts/helpers.js`: shared request wrappers, checks, and tags
 - `scripts/tests/*.js`: scenario-specific k6 entry scripts
-- `reports/`: generated outputs (summary json/html)
+- `reports/`: per-run JSON summaries verified by Python 3
 
 ## 2. Script Naming Convention
 

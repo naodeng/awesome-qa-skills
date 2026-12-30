@@ -243,6 +243,8 @@ def main() -> None:
 
     model = normalize(parsed)
     output = args.output or default_output(args.input, args.to)
+    if output.exists() and output.samefile(args.input):
+        parser.error("Output must not overwrite the input file")
 
     if args.to == "json":
         write_json(model, output)
