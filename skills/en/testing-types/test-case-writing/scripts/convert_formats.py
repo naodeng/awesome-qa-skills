@@ -245,6 +245,8 @@ def main() -> None:
 
     in_fmt = detect_in_format(args.input, args.from_fmt)
     output = args.output or default_output(args.input, args.to)
+    if output.exists() and output.samefile(args.input):
+        parser.error("Output must not overwrite the input file")
     if args.records:
         if in_fmt != "json" or args.to not in ("csv", "excel"):
             parser.error("--records supports JSON to CSV or Excel TSV")

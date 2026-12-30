@@ -95,6 +95,8 @@ allure-report/
 # Keep report documentation; ignore generated runtime artifacts.
 # -----------------------------------------------------------------------------
 **/reports/*.json
+**/reports/run.*/
+/skills/*/testing-types/api-test-bruno/generated-bruno/
 **/reports/*.log
 **/reports/*.csv
 **/reports/*.html

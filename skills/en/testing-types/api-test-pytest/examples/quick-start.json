@@ -1,0 +1,5 @@
+{
+  "endpoints": [
+    {"method": "GET", "path": "/health", "expected_statuses": [200]}
+  ]
+}

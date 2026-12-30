@@ -4,6 +4,43 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-29 · 独立运行与输入保护
+
+四个 API 工具改用最小合同并限定运行范围，Bruno 按次隔离请求、目标和报告。格式转换器、Plus 和 API 辅助脚本拒绝覆盖输入。发布门禁分别核对批准、排除与必发项。k6 对业务检查设置阈值，k6 与 Playwright 验证本次报告。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.8` → `1.0.9` |
+| `ai-assisted-testing` | `2.0.8` → `2.0.9` |
+| `api-test-bruno` | `1.0.4` → `1.0.5` |
+| `api-test-pytest` | `1.0.3` → `1.0.4` |
+| `api-test-restassure` | `1.0.3` → `1.0.4` |
+| `api-test-supertest` | `1.0.3` → `1.0.4` |
+| `api-testing` | `1.0.9` → `1.0.10` |
+| `automation-testing` | `1.0.8` → `1.0.9` |
+| `bug-reporting` | `1.0.6` → `1.0.7` |
+| `code-review` | `1.1.4` → `1.1.5` |
+| `daily-testing-workflow` | `1.0.6` → `1.0.7` |
+| `discover-testing` | `2.3.8` → `2.3.9` |
+| `functional-testing` | `1.1.11` → `1.1.12` |
+| `manual-testing` | `1.0.6` → `1.0.7` |
+| `mobile-testing` | `1.0.6` → `1.0.7` |
+| `performance-test-k6` | `1.0.5` → `1.0.6` |
+| `performance-testing` | `1.0.7` → `1.0.8` |
+| `release-testing-workflow` | `1.2.7` → `1.2.8` |
+| `requirements-analysis-plus` | `1.0.4` → `1.0.5` |
+| `requirements-analysis` | `1.1.7` → `1.1.8` |
+| `security-testing` | `1.0.5` → `1.0.6` |
+| `sprint-testing-workflow` | `1.0.6` → `1.0.7` |
+| `test-case-reviewer-plus` | `1.0.3` → `1.0.4` |
+| `test-case-reviewer` | `1.1.7` → `1.1.8` |
+| `test-case-writing` | `1.1.6` → `1.1.7` |
+| `test-reporting` | `1.1.6` → `1.1.7` |
+| `test-strategy-plus` | `1.0.3` → `1.0.4` |
+| `test-strategy` | `1.0.6` → `1.0.7` |
+| `testcase-writer-plus` | `1.0.5` → `1.0.6` |
+| `ui-test-playwright` | `1.0.4` → `1.0.5` |
+
 ## 2026-12-29 · 目录快照来源
 
 以提交号标识工作流目录快照，避免独立安装包引用已退役的仓库路径。

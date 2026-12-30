@@ -349,6 +349,10 @@ def main():
     parser.add_argument('--input',required=True,type=Path)
     parser.add_argument('--output',type=Path)
     args = parser.parse_args()
+    if args.output and args.output.exists():
+        sources = args.input.rglob("*") if args.input.is_dir() else [args.input]
+        if any(source.is_file() and args.output.samefile(source) for source in sources):
+            parser.error("Output must not overwrite an input file")
     endpoints = dedupe(parse_input(args.input))
     if not endpoints:raise ValueError('No supported endpoints found; no inventory was generated')
     payload = {'input':str(args.input),'count':len(endpoints),'endpoints':endpoints}

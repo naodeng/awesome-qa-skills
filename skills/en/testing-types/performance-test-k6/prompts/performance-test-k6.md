@@ -64,6 +64,7 @@ perf/
 
 ```js
 thresholds: {
+  checks: ['rate==1'],
   http_req_failed: ['rate<0.01'],           // error rate < 1% (assumption — confirm)
   http_req_duration: ['p(95)<500'],         // p95 < 500ms (assumption — confirm)
 }
@@ -168,3 +169,5 @@ Return in this order (keep the sections; fill concrete fields):
 ## Load delivery and business postconditions
 
 Choose an arrival-rate executor for an independently specified arrival/RPS target and a closed VU model for supplied concurrent-user pacing. Report achieved load and dropped_iterations; planned arrival rate is not proof of delivery, and dropped work limits target conclusions. A check records a condition; it affects an exit gate only through the relevant threshold or configured failure rule. When contract body or business postconditions are supplied, assert them as well as HTTP status; do not invent unknown fields. Offline syntax/structure checks are not a k6 load run. The eval-only offline artifact grader requires Python 3 and Node.js.
+
+Bundled scenarios require all business checks to pass via the `checks` threshold. Confirm project thresholds separately. `scripts/run-tests.sh` uses Python 3 to validate this run’s summary and exits nonzero for missing reports, zero requests or failed checks.

@@ -10,9 +10,12 @@ cd scripts
 
 ## One-Click Flow
 
+From the Skill root, use an authorized target with GET `/health` returning 200. The default input is `examples/quick-start.json`. Supply a reviewed contract as the first argument to replace it. The bundled examples directory selects this sample only. Other directories must contain API inputs only. Incomplete contracts stop before execution. Only generated tests run in this flow.
+
 ```bash
 cd scripts
-./run.sh ../examples
+export BASE_URL="${BASE_URL:?Set an authorized target}"
+./run.sh
 ```
 
 ## CI Recommendation
@@ -29,3 +32,5 @@ cd scripts
 ## Report Schema
 
 - `references/report-schema.md`
+
+Each run uses a fresh collection under `generated-bruno/`. Direct generation requires an empty destination. Supply `--base-url` for execution. Never embed credentials in the URL.

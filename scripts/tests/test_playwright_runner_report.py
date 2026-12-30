@@ -47,13 +47,19 @@ class PlaywrightRunnerReportTests(unittest.TestCase):
                 fake_bin = temp_root / "bin"
                 fake_bin.mkdir()
                 fake_npx = fake_bin / "npx"
+                expected = {
+                    "suites": [{"specs": [{"tests": [{"status": "expected", "expectedStatus": "passed",
+                                                        "results": [{"status": "passed"}]}]}]}],
+                    "stats": {"expected": 1, "unexpected": 0, "flaky": 0},
+                    "errors": [],
+                }
                 fake_npx.write_text(
                     f"#!{fixture_shell}\n"
                     "[ \"$1\" = playwright ] || exit 17\n"
                     "[ \"$2\" = test ] || exit 18\n"
                     "[ \"$3\" = --reporter=list,html,json ] || exit 19\n"
                     "[ -n \"${PLAYWRIGHT_JSON_OUTPUT_FILE:-}\" ] || exit 20\n"
-                    "printf '%s\\n' '{\"ok\":true}' > \"$PLAYWRIGHT_JSON_OUTPUT_FILE\"\n",
+                    f"printf '%s\\n' '{json.dumps(expected)}' > \"$PLAYWRIGHT_JSON_OUTPUT_FILE\"\n",
                     encoding="utf-8",
                 )
                 fake_npx.chmod(0o755)
@@ -75,7 +81,7 @@ class PlaywrightRunnerReportTests(unittest.TestCase):
                     report = json.loads(report_path.read_text(encoding="utf-8"))
                 except json.JSONDecodeError as error:
                     self.fail(f"npx fixture emitted invalid JSON under {fixture_shell}: {error}")
-                self.assertEqual(report, {"ok": True})
+                self.assertEqual(report, expected)
 
 
 if __name__ == "__main__":

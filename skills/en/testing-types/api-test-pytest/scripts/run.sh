@@ -3,16 +3,21 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
-INPUT_PATH="${1:-$ROOT_DIR/examples}"
-TMP_JSON="$ROOT_DIR/.tmp.normalized.json"
+INPUT_PATH="${1:-$ROOT_DIR/examples/quick-start.json}"
+# Legacy guides passed the bundled examples directory, which also contains CI YAML.
+if [[ "$INPUT_PATH" -ef "$ROOT_DIR/examples" ]]; then
+  INPUT_PATH="$ROOT_DIR/examples/quick-start.json"
+fi
+TMP_JSON="$(mktemp)"
+trap 'rm -f "$TMP_JSON"' EXIT
 OUT_TEST="$SCRIPT_DIR/templates/pytest/tests/test_generated_api.py"
 
+if [[ "$INPUT_PATH" -ef "$OUT_TEST" ]]; then
+  echo "Output must not overwrite the API input" >&2
+  exit 2
+fi
 python3 "$SCRIPT_DIR/parse_api_sources.py" --input "$INPUT_PATH" --output "$TMP_JSON"
 python3 "$SCRIPT_DIR/generate_pytest_tests.py" --input "$TMP_JSON" --output "$OUT_TEST"
 
 cd "$SCRIPT_DIR/templates/pytest"
-python3 -m pytest -q || {
-  echo "pytest run failed (likely missing dependencies). Install with:"
-  echo "pip install -r requirements.txt"
-  exit 1
-}
+python3 -m pytest -q tests/test_generated_api.py

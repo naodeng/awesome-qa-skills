@@ -8,8 +8,12 @@
 
 ## 建议执行命令
 
+在已安装 Playwright 的项目根目录执行，将 `SKILL_DIR` 设为本 Skill 的绝对路径。每次在 `reports/` 下新建目录。只有本次 JSON 报告含已执行测试且无意外失败和全局错误时才输出报告路径。保留 flaky 计数，按项目规则判断。
+
+在项目配置中用 `testDir` 或 `testMatch` 限定业务测试，避免把安装包的 `evals/fixtures/` 当作项目测试执行。
+
 ```bash
-npx playwright test --reporter=list,html
+bash "$SKILL_DIR/scripts/run-tests.sh"
 ```
 
 ## CI 建议

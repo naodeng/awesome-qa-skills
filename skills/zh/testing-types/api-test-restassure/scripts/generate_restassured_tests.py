@@ -39,6 +39,8 @@ def main():
     parser.add_argument('--input',required=True,type=Path);parser.add_argument('--output',required=True,type=Path)
     args=parser.parse_args();endpoints=endpoints_from(json.loads(args.input.read_text(encoding='utf-8')))
     code=build_java_class(endpoints);args.output.parent.mkdir(parents=True,exist_ok=True)
+    if args.output.exists() and args.output.samefile(args.input):
+        parser.error("Output must not overwrite the input file")
     args.output.write_text(code,encoding='utf-8');print(args.output);fail_incomplete(endpoints)
 
 if __name__ == '__main__': main()

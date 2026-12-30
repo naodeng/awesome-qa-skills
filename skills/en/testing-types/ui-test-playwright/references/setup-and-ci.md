@@ -8,8 +8,12 @@
 
 ## Suggested Run Command
 
+Run from a project with Playwright installed. Set `SKILL_DIR` to this Skill’s absolute path. Each invocation creates a new directory under `reports/`. The wrapper prints a path only after verifying completed tests and no unexpected failures or global errors in this run’s JSON. Review flaky counts against project policy.
+
+Scope discovery to project tests with `testDir` or `testMatch` so installed `evals/fixtures/` are not collected as application tests.
+
 ```bash
-npx playwright test --reporter=list,html
+bash "$SKILL_DIR/scripts/run-tests.sh"
 ```
 
 ## CI Guidance

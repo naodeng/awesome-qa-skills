@@ -11,7 +11,7 @@ from common_formatter import (
     write_word_docx,
 )
 from common_parser import PARSERS, detect_format
-from evidence_scaffold import prepare_documents, source_candidates, analysis_markdown
+from evidence_scaffold import protect_output, prepare_documents, source_candidates, analysis_markdown
 
 
 def _load_doc(path: Path, label: str) -> Tuple[str, str]:
@@ -89,6 +89,7 @@ def main() -> None:
     prompt_text = args.prompt.read_text(encoding="utf-8", errors="strict")
     review = build_review(prompt_text, docs)
     output_path = args.output or _default_output_path(args.testcase, args.output_format)
+    protect_output(output_path, args.prompt, args.requirement, args.testcase, args.analysis, args.tech, args.plan, args.strategy, *args.other)
 
     if args.output_format == "word":
         write_word_docx(review, output_path)
