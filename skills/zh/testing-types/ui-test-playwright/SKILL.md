@@ -3,7 +3,7 @@ name: ui-test-playwright
 description: Use this skill when you need to design Playwright Test suites with fixtures, projects, traces, screenshots, API plus UI coverage, and CI reporting; triggers include Playwright UI testing, UI automation testing, and ui-test-playwright.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -69,5 +69,5 @@ metadata:
 - 任务涉及“Playwright UI 自动化测试框架说明”时，再读取 [references/framework-spec.md](references/framework-spec.md)；其他任务无需加载。
 - 任务涉及“Playwright UI 自动化测试安装与 CI 说明”时，再读取 [references/setup-and-ci.md](references/setup-and-ci.md)；其他任务无需加载。
 - 需要核对示例格式或领域样例时，读取 `examples/sample-context.md`。
-- 只有任务需要且已获授权时才使用包内脚本；先检查脚本及参数，再按当前项目环境执行并如实报告结果。
+- 只有任务需要且已获授权时才使用包内脚本；先检查脚本及参数，再按当前项目环境执行并如实报告结果。Playwright 包装器只查找项目的 `node_modules/.bin/playwright`，不调用 `npx` 或安装依赖，会透传额外 CLI 参数；本地可执行文件缺失时以 127 退出并提示配置方式。
 - 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

@@ -3,7 +3,7 @@ name: ui-test-playwright
 description: Use this skill when you need to design Playwright Test suites with fixtures, projects, traces, screenshots, API plus UI coverage, and CI reporting; triggers include Playwright UI testing, UI automation testing, and ui-test-playwright.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -69,5 +69,5 @@ Markdown by default unless the request explicitly asks for another format.
 - For tasks involving “Playwright UI Testing Framework Notes”, load [references/framework-spec.md](references/framework-spec.md); skip it for unrelated tasks.
 - For tasks involving “Playwright UI Testing Setup and CI Notes”, load [references/setup-and-ci.md](references/setup-and-ci.md); skip it for unrelated tasks.
 - Read `examples/sample-context.md` when checking an example format or domain scenario.
-- Use packaged scripts only when the task needs them and execution is authorized; inspect the script and arguments first, then run them in the actual project environment and report the result.
+- Use packaged scripts only when the task needs them and execution is authorized; inspect the script and arguments first, then run them in the actual project environment and report the result. The Playwright wrapper looks for the project's `node_modules/.bin/playwright`, never invokes `npx` or installs dependencies, forwards additional CLI arguments, and exits 127 with a setup hint when the local executable is missing.
 - Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

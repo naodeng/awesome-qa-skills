@@ -10,6 +10,13 @@ pipeline {
         checkout scm
       }
     }
+    stage('Install') {
+      steps {
+        dir("${env.SKILL_DIR}/scripts/templates/supertest") {
+          sh 'npm install'
+        }
+      }
+    }
     stage('Smoke') {
       environment {
         API_BASE_URL = credentials('api-base-url')

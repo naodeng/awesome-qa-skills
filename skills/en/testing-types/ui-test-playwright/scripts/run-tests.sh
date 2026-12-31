@@ -1,13 +1,29 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+PROJECT_PLAYWRIGHT="$PWD/node_modules/.bin/playwright"
+if [[ ! -x "$PROJECT_PLAYWRIGHT" ]]; then
+  echo "Playwright is not installed in this project (expected executable: $PROJECT_PLAYWRIGHT)." >&2
+  echo "Install Playwright with the project's package manager, then rerun this wrapper." >&2
+  exit 127
+fi
+
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-REPORT_DIR="$SCRIPT_DIR/../reports"
-mkdir -p "$REPORT_DIR"
-RUN_DIR="$(mktemp -d "$REPORT_DIR/run.XXXXXXXX")"
+REPORT_ROOT="${PLAYWRIGHT_REPORT_DIR:-$SCRIPT_DIR/../reports}"
+CHECK_DIR="$REPORT_ROOT"
+[[ -d "$CHECK_DIR" ]] || CHECK_DIR="$SCRIPT_DIR/.."
+if [[ -z "${PLAYWRIGHT_REPORT_DIR:-}" && ! -w "$CHECK_DIR" ]]; then
+  REPORT_ROOT="${XDG_CACHE_HOME:-$HOME/.cache}/awesome-qa-skills/ui-test-playwright/reports"
+fi
+if ! mkdir -p "$REPORT_ROOT" || [[ ! -w "$REPORT_ROOT" ]]; then
+  echo "Set PLAYWRIGHT_REPORT_DIR to a writable directory." >&2
+  exit 2
+fi
+REPORT_ROOT="$(cd "$REPORT_ROOT" && pwd)"
+RUN_DIR="$(mktemp -d "$REPORT_ROOT/run.XXXXXXXX")"
 REPORT_JSON="$RUN_DIR/results.json"
 
-PLAYWRIGHT_JSON_OUTPUT_FILE="$REPORT_JSON" npx playwright test --reporter=list,html,json
+PLAYWRIGHT_HTML_OPEN=never PLAYWRIGHT_HTML_OUTPUT_DIR="$RUN_DIR/html" PLAYWRIGHT_JSON_OUTPUT_FILE="$REPORT_JSON" "$PROJECT_PLAYWRIGHT" test --reporter=list,html,json "$@"
 node - "$REPORT_JSON" <<'JS'
 const report = JSON.parse(require('node:fs').readFileSync(process.argv[2], 'utf8'));
 const { stats, suites, errors } = report;

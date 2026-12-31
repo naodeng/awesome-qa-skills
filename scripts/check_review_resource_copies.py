@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Check package-local copies of shared readers without coupling leaf Skills."""
+"""Check package-local copies of shared resources without coupling leaf Skills."""
 from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = ('xlsx_reader.py', 'api_case_contract.py', 'evidence_scaffold.py', 'parse_api_sources.py', 'check_bruno_report.py')
+NAMES = ('xlsx_reader.py', 'api_case_contract.py', 'evidence_scaffold.py', 'parse_api_sources.py', 'check_bruno_report.py', 'batch_convert_templates.py')
 
 
 def main():

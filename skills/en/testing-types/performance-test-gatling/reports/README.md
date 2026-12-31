@@ -1,50 +1,17 @@
-# Gatling Report Interpretation Guide
+# Gatling report evidence
 
-This guide standardizes how to interpret Gatling result artifacts.
+`run-tests.sh` creates a fresh result root for each invocation and prints the exact current-run `index.html` path. It reports `RUN_COMPLETED` only when the Gatling command exits 0 and one non-empty HTML report is present in that new root. Gatling's non-zero exit status is preserved.
 
-## 1. Required Metrics
+This proves command completion and report generation only. It does not establish that a service passed a performance target. Record a pass/fail verdict only against SLOs or assertions supplied or approved for the test; do not use default latency, error-rate, stability, recovery or regression cutoffs.
 
-- global success/failed request rate
-- response time p95 and p99
-- request throughput (req/s)
-- scenario-level assertion outcomes
-- optional custom business success ratio
+The optional JSON summary and comparison helpers consume JSON supplied explicitly by the user. The runner does not call them, and they are not part of standard Gatling HTML report generation.
 
-## 2. Default Pass/Fail Baseline
+When reviewing a run, record evidence available in the report and run context:
 
-- latency gate:
-  - p95 <= 800ms
-  - p99 <= 1500ms
-- error gate:
-  - failed requests < 1%
-- stability gate:
-  - no sustained degradation in soak run
-- recovery gate:
-  - spike run should recover near baseline after burst
+- simulation, environment, authorized base URL, run description, timestamp and build/commit
+- user injection profile, ramp and hold duration, and scenario mix
+- observed request counts, latency distributions, throughput and assertion outcomes
+- each declared gate and whether the available evidence supports it
+- infrastructure or application metrics needed before suggesting a bottleneck cause
 
-Use scenario-specific assertions where intentionally relaxed (for stress/spike exploration).
-
-## 3. Recommended Output Sections
-
-1. Test metadata:
-- simulation, env, base URL, timestamp, build/commit
-
-2. Workload profile:
-- users, ramp pattern, hold duration, scenario mix
-
-3. Key results:
-- p95, p99, failed %, throughput, assertion summary
-
-4. Verdict:
-- pass/fail against assertions and threshold rationale
-
-5. Bottleneck hints:
-- app CPU saturation, DB contention, cache miss surge, dependency timeout
-
-## 4. Trend Comparison Rules
-
-- Compare same simulation + same env + same profile first.
-- Regression candidate when:
-  - p95 increased > 15%, or
-  - failed % increased > 0.5 percentage point
-- Always correlate with infra/app metrics before root-cause conclusion.
+Compare runs only when their simulation, environment and workload are sufficiently aligned. A metric difference is an observation; it does not establish a regression or root cause by itself.

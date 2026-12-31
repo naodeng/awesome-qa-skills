@@ -4,6 +4,54 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-31 · Postman target preflight
+
+Reject non-empty pre-request handlers and external script sources before dispatch. Keep reviewed inline response assertions.
+
+| Skill | zh/en |
+| --- | --- |
+| `api-test-postman` | `1.0.5` → `1.0.6` |
+
+## 2026-12-31 · Standalone execution and template conversion
+
+Supertest and pytest check dependencies before generating tests. Gatling checks for a fresh report without inferring SLO compliance. The other 20 Skills resolve templates from the package, write to the user cache by default and protect source files from replacement.
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.9` → `1.0.10` |
+| `ai-assisted-testing` | `2.0.9` → `2.0.10` |
+| `api-test-pytest` | `1.0.5` → `1.0.6` |
+| `api-test-supertest` | `1.0.5` → `1.0.6` |
+| `api-testing` | `1.0.10` → `1.0.11` |
+| `automation-testing` | `1.0.9` → `1.0.10` |
+| `bug-reporting` | `1.0.7` → `1.0.8` |
+| `code-review` | `1.1.5` → `1.1.6` |
+| `functional-testing` | `1.1.12` → `1.1.13` |
+| `manual-testing` | `1.0.7` → `1.0.8` |
+| `mobile-testing` | `1.0.7` → `1.0.8` |
+| `performance-test-gatling` | `1.0.6` → `1.0.7` |
+| `performance-testing` | `1.0.8` → `1.0.9` |
+| `requirements-analysis` | `1.1.8` → `1.1.9` |
+| `security-testing` | `1.0.6` → `1.0.7` |
+| `test-case-reviewer` | `1.1.8` → `1.1.9` |
+| `test-case-writing` | `1.1.7` → `1.1.8` |
+| `test-reporting` | `1.1.7` → `1.1.8` |
+| `test-strategy` | `1.0.7` → `1.0.8` |
+| `daily-testing-workflow` | `1.0.7` → `1.0.8` |
+| `discover-testing` | `2.3.9` → `2.3.10` |
+| `release-testing-workflow` | `1.2.8` → `1.2.9` |
+| `sprint-testing-workflow` | `1.0.7` → `1.0.8` |
+
+## 2026-12-31 · Runner validation
+
+JMeter checks CSV/XML sample outcomes without claiming SLO compliance. Postman checks declared targets and Newman execution evidence. Playwright requires the project CLI and isolates HTML and JSON reports. JMeter and Playwright support external report directories and fall back to the user cache for read-only installs.
+
+| Skill | zh/en |
+| --- | --- |
+| `performance-test-jmeter` | `1.0.4` → `1.0.5` |
+| `api-test-postman` | `1.0.4` → `1.0.5` |
+| `ui-test-playwright` | `1.0.5` → `1.0.6` |
+
 ## 2026-12-30 · API CI and target selection
 
 GitHub Actions and Jenkins run the reviewed smoke contract from a configurable package path. Bruno validates and forwards the target in both direct and generated runs.

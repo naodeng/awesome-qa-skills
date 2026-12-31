@@ -18,6 +18,18 @@ fi
 """
 
 
+GATLING_OUTPUT = """while [ "$#" -gt 1 ]; do
+  if [ "$1" = --results-folder ]; then
+    mkdir -p "$2/simulation"
+    echo '<html><body>Gatling simulation</body></html>' > "$2/simulation/index.html"
+    exit 0
+  fi
+  shift
+done
+exit 2
+"""
+
+
 class LeafUsabilityTests(unittest.TestCase):
     def test_performance_runners_require_explicit_input_before_tool_invocation(self):
         for lang in ("en", "zh"):
@@ -31,7 +43,19 @@ class LeafUsabilityTests(unittest.TestCase):
                     shutil.copytree(package, dest)
                     runner = dest / ("scripts/run-tests.sh" if package.name.startswith("performance-test-") else "run-tests.sh")
                     stub = Path(temp) / tool
-                    stub.write_text("#!/bin/sh\nprintf '%s\\n' \"$@\" > \"$HOME/marker\"\n" + K6_OUTPUT)
+                    if tool == "jmeter":
+                        stub.write_text(
+                            "#!/bin/sh\n"
+                            "set -eu\n"
+                            "printf '%s\\n' \"$@\" > \"$HOME/marker\"\n"
+                            "report=\n"
+                            "while [ \"$#\" -gt 0 ]; do\n"
+                            "  if [ \"$1\" = -l ]; then report=$2; shift 2; else shift; fi\n"
+                            "done\n"
+                            "printf 'timeStamp,elapsed,label,responseCode,success\\n1710000000000,12,GET /health,200,true\\n' > \"$report\"\n"
+                        )
+                    else:
+                        stub.write_text("#!/bin/sh\nprintf '%s\\n' \"$@\" > \"$HOME/marker\"\n" + (GATLING_OUTPUT if tool == "gatling" else K6_OUTPUT))
                     stub.chmod(0o755)
                     env = {"PATH": temp + os.pathsep + os.defpath, "HOME": temp}
                     result = subprocess.run(["bash", str(runner), "load"], cwd=temp, env=env,
@@ -192,7 +216,7 @@ class LeafUsabilityTests(unittest.TestCase):
                             "python3": f'if [ "$1" != "-u" ]; then exec "{sys.executable}" "$@"; fi\n'
                                        'echo "local mock server listening on $BASE_URL"\nexec sleep 15\n',
                             "curl": """echo '{"ok": true, "service": "local-perf-mock", "path": "/"}'\n""",
-                            tool: K6_OUTPUT + "exit 0\n",
+                            tool: GATLING_OUTPUT if tool == "gatling" else K6_OUTPUT + "exit 0\n",
                         }
                         stub.write_text(stub_source.replace("exit 0\n", body[command]))
                         stub.chmod(0o755)

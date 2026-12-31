@@ -2,14 +2,13 @@
 
 在 Skill 根目录运行。需要 Bash、Python 3 和 Node.js 22 + npm。
 
-确认授权目标的 GET `/health` 返回 200。默认读取 `examples/quick-start.json`，也可将审定的合同路径作为第一个参数。指定自带示例目录时只读取该样例，其他目录应只含接口输入。合同不完整时停止，仅运行生成的测试。
+先安装依赖，再在 Skill 根目录使用已授权的目标，确认 GET `/health` 返回 200。默认读取 `examples/quick-start.json`，也可将审定的合同路径作为第一个参数。指定自带示例目录时只读取该样例，其他目录应只含接口输入。合同不完整时停止，仅运行生成的测试。缺少依赖时脚本会明确报错，不会自行安装。
 
 ```bash
+npm install --prefix scripts/templates/supertest
 export API_BASE_URL="${API_BASE_URL:?请指定已授权的测试目标}"
 bash scripts/run.sh
 ```
-
-首次运行会在模板目录缺少 `node_modules` 时执行 `npm install`。
 
 ## CI
 

@@ -67,7 +67,14 @@ class StandaloneEntrypoints(unittest.TestCase):
                 with self.subTest(package=name, root=root), tempfile.TemporaryDirectory() as tmp:
                     leaf = copy_package(root / ("api-test-" + name), tmp)
                     cwd = leaf / "scripts"
-                    (cwd / "templates/supertest/node_modules").mkdir(parents=True, exist_ok=True)
+                    if name == "supertest":
+                        modules = cwd / "templates/supertest/node_modules"
+                        for folder in (".bin", "supertest", "express"):
+                            (modules / folder).mkdir(parents=True, exist_ok=True)
+                        stub(modules / ".bin", "jest", "exit 1")
+                    elif name == "pytest":
+                        for module in ("pytest", "requests"):
+                            (cwd / (module + ".py")).touch()
                     body = 'echo "$@" >> "$HOME/calls"\nexit 47'
                     if tool == "python3":
                         body = 'if [ "$1" != -m ]; then exec "' + sys.executable + '" "$@"; fi\n' + body
@@ -185,14 +192,31 @@ class StandaloneEntrypoints(unittest.TestCase):
     def test_fresh_reports_and_tool_exit_codes(self):
         for package, command, variable, label in (
             ("performance-test-k6", "k6", "K6_SUMMARY_EXPORT", "Summary exported:"),
-            ("ui-test-playwright", "npx", "PLAYWRIGHT_JSON_OUTPUT_FILE", "Report path:"),
+            ("ui-test-playwright", "playwright", "PLAYWRIGHT_JSON_OUTPUT_FILE", "Report path:"),
         ):
             for root in TYPES:
                 with self.subTest(root=root, package=package), tempfile.TemporaryDirectory() as tmp:
                     cwd = Path(tmp)
                     leaf = copy_package(root / package, tmp)
-                    stub(cwd, command, 'if [ "$DATA" != missing ]; then printf "%s" "$DATA" > "$' + variable + '"; fi\nexit "$STATUS"')
+                    source = (leaf / "scripts/run-tests.sh").read_text()
+                    if command == "playwright":
+                        self.assertIn("node_modules/.bin/playwright", source)
+                        self.assertNotIn("npx playwright", source)
+                        self.assertIn('"$@"', source)
+                        bin_dir = cwd / "node_modules" / ".bin"
+                        bin_dir.mkdir(parents=True)
+                    else:
+                        bin_dir = cwd
+                    body = (
+                        'printf "%s\\n" "$PWD" > "$HOME/cwd"\n'
+                        'printf "%s\\n" "$@" > "$HOME/args"\n'
+                        'if [ "$DATA" != missing ]; then printf "%s" "$DATA" > "$' + variable + '"; fi\n'
+                        'exit "$STATUS"'
+                    )
+                    stub(bin_dir, command, body)
                     cmd = ["bash", leaf / "scripts/run-tests.sh"]
+                    if command == "playwright":
+                        cmd.extend(["--project", "chromium", "tests/smoke.spec.ts"])
                     if command == "k6":
                         config = (leaf / "scripts/config.js").read_text()
                         self.assertIn("checks: ['rate==1']", config)
@@ -210,3 +234,21 @@ class StandaloneEntrypoints(unittest.TestCase):
                         self.assertEqual(label in r.stdout, ok)
                         if status:
                             self.assertEqual(r.returncode, status)
+                        if command == "playwright":
+                            self.assertEqual((cwd / "cwd").read_text().strip(), str(cwd.resolve()))
+                            self.assertEqual(
+                                (cwd / "args").read_text().splitlines(),
+                                ["test", "--reporter=list,html,json", "--project", "chromium", "tests/smoke.spec.ts"],
+                            )
+
+                    if command == "playwright":
+                        with tempfile.TemporaryDirectory() as missing_tmp:
+                            missing_cwd = Path(missing_tmp)
+                            missing_leaf = copy_package(root / package, missing_tmp)
+                            stub(missing_cwd, "npx", 'printf called > "$HOME/npx-called"\nexit 29')
+                            missing = invoke(["bash", missing_leaf / "scripts/run-tests.sh"], missing_cwd)
+                            self.assertEqual(missing.returncode, 127, missing.stderr)
+                            self.assertIn("Playwright is not installed in this project", missing.stderr)
+                            self.assertFalse((missing_cwd / "npx-called").exists())
+                            self.assertFalse((missing_leaf / "reports").exists())
+                            self.assertNotIn("Report path:", missing.stdout)

@@ -3,7 +3,7 @@ name: sprint-testing-workflow
 description: Use this skill when you need a sprint-based QA workflow from planning through review and retrospective; triggers include 迭代测试工作流程 and sprint testing workflow.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -43,6 +43,7 @@ metadata:
 - 步骤与交接对照：读 `reference.md`。
 - 阶段深做：调用对应类型 skill，不要在本 skill 内展开完整产物。
 - 模板：`output-templates/`。
+- 可在任意工作目录运行 `python3 /path/to/<skill>/scripts/batch_convert_templates.py --targets json,csv --skip-same` 批量转换。默认使用本包模板并写入用户缓存；显式 `--templates-dir` 和 `--artifacts-dir` 相对调用者当前工作目录解析。替换已有输出需传入 `--overwrite`；随包模板始终受保护。
 
 ## 交付前自检
 

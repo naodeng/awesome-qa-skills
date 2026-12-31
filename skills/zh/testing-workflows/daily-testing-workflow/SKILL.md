@@ -3,7 +3,7 @@ name: daily-testing-workflow
 description: Use this skill when you need a day-by-day QA routine including planning, execution, bug reporting, and end-of-day wrap-up; triggers include 日常测试工作流程 and daily testing workflow.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -44,6 +44,7 @@ metadata:
 - 需要步骤与交接 skill 对照时：读 `reference.md`。
 - 进入某阶段深做时：调用对应类型 skill（如 `bug-reporting`），不要在本 skill 内展开完整产物。
 - 需要套用模板时：读 `output-templates/` 中匹配文件。
+- 可在任意工作目录运行 `python3 /path/to/<skill>/scripts/batch_convert_templates.py --targets json,csv --skip-same` 批量转换。默认使用本包模板并写入用户缓存；显式 `--templates-dir` 和 `--artifacts-dir` 相对调用者当前工作目录解析。替换已有输出需传入 `--overwrite`；随包模板始终受保护。
 
 ## 交付前自检
 

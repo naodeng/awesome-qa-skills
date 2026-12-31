@@ -4,6 +4,54 @@
 
 本记录跟踪各 Skill 包独立的 `metadata.version`，不代表仓库整体发布版本。新增 Skill 记录初始版本；修改 Skill 记录旧/新版本和本次更新摘要。
 
+## 2026-12-31 · Postman 请求目标预检
+
+在发送前拒绝非空请求前脚本和外部脚本源，保留已审核的内联响应断言。
+
+| Skill | zh/en |
+| --- | --- |
+| `api-test-postman` | `1.0.5` → `1.0.6` |
+
+## 2026-12-31 · 独立运行与模板转换
+
+Supertest 和 pytest 在生成测试前检查依赖。Gatling 核对本次报告，不推断 SLO 达标。其余 20 个 Skill 从包内定位模板，默认写入用户缓存，保护源文件免遭覆盖。
+
+| Skill | zh/en |
+| --- | --- |
+| `accessibility-testing` | `1.0.9` → `1.0.10` |
+| `ai-assisted-testing` | `2.0.9` → `2.0.10` |
+| `api-test-pytest` | `1.0.5` → `1.0.6` |
+| `api-test-supertest` | `1.0.5` → `1.0.6` |
+| `api-testing` | `1.0.10` → `1.0.11` |
+| `automation-testing` | `1.0.9` → `1.0.10` |
+| `bug-reporting` | `1.0.7` → `1.0.8` |
+| `code-review` | `1.1.5` → `1.1.6` |
+| `functional-testing` | `1.1.12` → `1.1.13` |
+| `manual-testing` | `1.0.7` → `1.0.8` |
+| `mobile-testing` | `1.0.7` → `1.0.8` |
+| `performance-test-gatling` | `1.0.6` → `1.0.7` |
+| `performance-testing` | `1.0.8` → `1.0.9` |
+| `requirements-analysis` | `1.1.8` → `1.1.9` |
+| `security-testing` | `1.0.6` → `1.0.7` |
+| `test-case-reviewer` | `1.1.8` → `1.1.9` |
+| `test-case-writing` | `1.1.7` → `1.1.8` |
+| `test-reporting` | `1.1.7` → `1.1.8` |
+| `test-strategy` | `1.0.7` → `1.0.8` |
+| `daily-testing-workflow` | `1.0.7` → `1.0.8` |
+| `discover-testing` | `2.3.9` → `2.3.10` |
+| `release-testing-workflow` | `1.2.8` → `1.2.9` |
+| `sprint-testing-workflow` | `1.0.7` → `1.0.8` |
+
+## 2026-12-31 · 执行入口与结果校验
+
+JMeter 校验 CSV/XML 样本结果，不推断 SLO 达标。Postman 核对声明目标和 Newman 执行证据。Playwright 使用项目本地 CLI，隔离 HTML 和 JSON 报告。JMeter 和 Playwright 可指定外部报告目录，安装目录只读时默认改用用户缓存。
+
+| Skill | zh/en |
+| --- | --- |
+| `performance-test-jmeter` | `1.0.4` → `1.0.5` |
+| `api-test-postman` | `1.0.4` → `1.0.5` |
+| `ui-test-playwright` | `1.0.5` → `1.0.6` |
+
 ## 2026-12-30 · API 持续集成与目标传递
 
 GitHub Actions 与 Jenkins 示例统一从可配置包路径执行已审定的冒烟合同。Bruno 直接运行与生成入口均校验并传递目标。

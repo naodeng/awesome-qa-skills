@@ -2,14 +2,13 @@
 
 Run from the Skill root with Bash, Python 3 and Node.js 22 + npm.
 
-From the Skill root, use an authorized target with GET `/health` returning 200. The default input is `examples/quick-start.json`. Supply a reviewed contract as the first argument to replace it. The bundled examples directory selects this sample only. Other directories must contain API inputs only. Incomplete contracts stop before execution. Only generated tests run in this flow.
+From the Skill root, install dependencies, then use an authorized target with GET `/health` returning 200. The default input is `examples/quick-start.json`. Supply a reviewed contract as the first argument to replace it. The bundled examples directory selects this sample only. Other directories must contain API inputs only. Incomplete contracts stop before execution. Only generated tests run in this flow. The runner reports missing dependencies and does not install packages itself.
 
 ```bash
+npm install --prefix scripts/templates/supertest
 export API_BASE_URL="${API_BASE_URL:?Set an authorized target}"
 bash scripts/run.sh
 ```
-
-The runner uses `npm install` when the template has no `node_modules`.
 
 ## CI
 
