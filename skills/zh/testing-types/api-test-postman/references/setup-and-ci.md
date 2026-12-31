@@ -5,7 +5,7 @@
 - 使用 Bash、Python 3，并显式安装 Newman，确保 `newman` 可从 `PATH` 找到；用 `newman --version` 记录已安装版本。包内 runner 只使用 Python 标准库，不会安装工具或依赖。
 - 提供 Postman Collection v2.0 或 v2.1 JSON 文件，以及导出的 Environment JSON 文件。环境文件必须包含 `_postman_variable_scope: "environment"`、名称和 `values` 数组。
 - 凭证放在受控环境文件或 CI secret 注入中，不要提交真实凭证。Newman JSON 报告可能包含敏感请求、响应和环境数据；上传 artifact 前先检查并脱敏。
-- 执行前检查集合中的 pre-request 和 test scripts，尤其是能重写 request URL 的代码。runner 会解析环境变量和集合变量后检查声明的请求主机，并阻止无法预先核验目标的 `pm.sendRequest`、`pm.request.url` 重写以及主机变量赋值；同时禁用重定向，避免已授权主机把 Newman 转到未授权主机。
+- 启动 Newman 前，入口拒绝集合、文件夹和请求上的非空请求前脚本，不支持外部脚本源。请通过环境提供已确定的输入。仅运行经过审查且可信的内联 `test` 脚本，静态检查无法隔离任意 JavaScript。入口使用 `POSTMAN_ALLOWED_HOSTS` 核对声明主机并禁用重定向。
 
 ## 授权后的本地执行
 

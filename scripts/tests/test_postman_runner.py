@@ -220,6 +220,33 @@ class PostmanRunnerTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn("can change a request host variable", result.stderr)
 
+    def test_unbounded_scripts_are_rejected_before_dispatch(self):
+        for scope in ("root", "folder", "request"):
+            for script in ({"exec": ["pm.request.url.update('https://other.example.test/health')"]},
+                           {"exec": "const url = pm.request.url; url.update(nextUrl)"},
+                           {"src": "https://other.example.test/script.js"}):
+                with self.subTest(scope=scope, script=script):
+                    data = json.loads(self.collection.read_text())
+                    item = data["item"][0]
+                    folder = {"name": "folder", "item": [item]}
+                    data["item"] = [folder]
+                    owner = {"root": data, "folder": folder, "request": item}[scope]
+                    owner["event"] = [{"listen": "prerequest", "script": script}]
+                    path = self.root / "preflight.json"
+                    path.write_text(json.dumps(data))
+                    result = self.run_runner(collection=path)
+                    self.assertEqual(result.returncode, 2, result.stderr)
+                    self.assertFalse(self.report_root.exists())
+
+    def test_empty_pre_request_and_inline_response_assertion_are_allowed(self):
+        data = json.loads(self.collection.read_text())
+        data["event"] = [{"listen": "prerequest", "script": {"exec": [" "]}},
+                         {"listen": "test", "script": {"exec": [
+                             'pm.test("ok", () => pm.response.to.have.status(200))']}}]
+        self.collection.write_text(json.dumps(data))
+        result = self.run_runner()
+        self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_folder_scripts_are_checked_for_dynamic_targets(self):
         data = json.loads(self.collection.read_text(encoding="utf-8"))
         request_item = data["item"][0]
@@ -276,7 +303,7 @@ class PostmanRunnerTests(unittest.TestCase):
             self.assertIn("REPORT_DIR", setup)
             self.assertIn("POSTMAN_ALLOWED_HOSTS", setup)
             self.assertIn("Newman", setup)
-            self.assertRegex(skill, r'version: "1\.0\.5"')
+            self.assertRegex(skill, r'version: "1\.0\.6"')
 
     def test_english_and_chinese_packages_ship_the_same_local_runner(self):
         for name in ("run-tests.sh", "run-newman.py"):

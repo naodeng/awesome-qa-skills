@@ -5,7 +5,7 @@
 - Use Bash, Python 3, and an explicitly installed Newman executable available on `PATH`; record the installed Newman version with `newman --version`. The packaged runner uses only Python's standard library and does not install tools or packages.
 - Provide a Postman Collection v2.0 or v2.1 JSON file and an exported Environment JSON file. The environment must have `_postman_variable_scope: "environment"`, a name, and a `values` array.
 - Keep credentials in a controlled environment file or CI secret injection. Do not commit live credentials. Newman JSON reports can contain sensitive request, response, and environment data; review and redact them before uploading artifacts.
-- Before execution, inspect the collection's pre-request and test scripts, especially any code that can rewrite request URLs. The runner checks declared request hosts after resolving environment and collection variables, and blocks `pm.sendRequest`, `pm.request.url` rewrites, and writes to host variables because their destinations cannot be preflighted. It also disables redirects so an approved server cannot send Newman to an unapproved host.
+- The runner rejects non-empty pre-request scripts on collections, folders and requests before starting Newman. External script sources are unsupported. Supply resolved inputs in the environment. Only run trusted inline `test` scripts after review. Static checks cannot sandbox JavaScript. The runner checks declared hosts against `POSTMAN_ALLOWED_HOSTS` and disables redirects.
 
 ## Authorized Local Run
 

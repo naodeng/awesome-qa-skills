@@ -109,19 +109,21 @@ def script_sources(container, where: str):
         script = event.get("script", {})
         if not isinstance(script, dict):
             fail(f"Collection {where} event script must be a JSON object")
+        if script.get("src"):
+            fail(f"Collection {where} external script sources cannot be preflighted")
         source = script.get("exec", [])
         if isinstance(source, str):
             source = [source]
         if not isinstance(source, list) or any(not isinstance(line, str) for line in source):
             fail(f"Collection {where} event script exec must be a string array")
-        yield "\n".join(source)
+        yield event.get("listen"), "\n".join(source)
 
 
 def inspect_scripts(collection: dict, items, guarded_variables: set[str]) -> None:
     containers = [(collection, "root")]
     containers.extend((item, location) for location, item in collection_containers(items))
     for container, location in containers:
-        for source in script_sources(container, location):
+        for listen, source in script_sources(container, location):
             if SEND_REQUEST.search(source):
                 fail(f"Collection script at {location} uses pm.sendRequest; its destination cannot be preflighted")
             if URL_ASSIGN.search(source):
@@ -133,6 +135,11 @@ def inspect_scripts(collection: dict, items, guarded_variables: set[str]) -> Non
                     fail(f"Collection script at {location} sets a variable with a dynamic name; target cannot be bounded")
                 if quoted_key.group(2) in guarded_variables:
                     fail(f"Collection script at {location} can change a request host variable")
+
+            # A pre-request handler can mutate the destination through SDK methods
+            # or aliases. Only reviewed inline response tests are supported.
+            if source.strip() and listen != "test":
+                fail(f"Collection {location} has a non-empty pre-request or unknown event script")
 
 
 def raw_request_url(value, location: str) -> str:

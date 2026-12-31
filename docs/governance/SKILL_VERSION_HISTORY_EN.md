@@ -4,6 +4,14 @@
 
 This history tracks each Skill package's independent `metadata.version`; it is not the repository-wide release version. New Skills record their initial version; modified Skills record the previous/current version and a concise update note.
 
+## 2026-12-31 · Postman target preflight
+
+Reject non-empty pre-request handlers and external script sources before dispatch. Keep reviewed inline response assertions.
+
+| Skill | zh/en |
+| --- | --- |
+| `api-test-postman` | `1.0.5` → `1.0.6` |
+
 ## 2026-12-31 · Standalone execution and template conversion
 
 Supertest and pytest check dependencies before generating tests. Gatling checks for a fresh report without inferring SLO compliance. The other 20 Skills resolve templates from the package, write to the user cache by default and protect source files from replacement.

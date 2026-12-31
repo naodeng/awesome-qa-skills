@@ -3,7 +3,7 @@ name: api-test-postman
 description: Use this skill when you need to design Postman collections, environments, scripts, and Newman-ready API regression plans; triggers include Postman API testing, API testing, and api-test-postman.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.5"
+  version: "1.0.6"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -58,5 +58,5 @@ Markdown by default unless the request explicitly asks for another format.
 - For tasks involving “Postman API Testing Framework Notes”, load [references/framework-spec.md](references/framework-spec.md); skip it for unrelated tasks.
 - For tasks involving “Postman API Testing Setup and CI Notes”, load [references/setup-and-ci.md](references/setup-and-ci.md); skip it for unrelated tasks.
 - Read `examples/sample-context.md` when checking an example format or domain scenario.
-- Use packaged scripts only when execution is authorized. For Newman, provide valid Collection and Environment JSON and an exact `POSTMAN_ALLOWED_HOSTS` allowlist; the runner will not install tools and only reports success after validating JSON execution evidence.
+- Use packaged scripts only when execution is authorized. For Newman, provide valid Collection and Environment JSON and an exact `POSTMAN_ALLOWED_HOSTS` allowlist; the runner will not install tools and only reports success after validating JSON execution evidence. Use only reviewed inline response tests. Remove non-empty pre-request scripts and external script sources before running Newman.
 - Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.
