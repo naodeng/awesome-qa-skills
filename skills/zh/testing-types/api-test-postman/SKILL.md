@@ -3,7 +3,7 @@ name: api-test-postman
 description: Use this skill when you need to design Postman collections, environments, scripts, and Newman-ready API regression plans; triggers include Postman API testing, API testing, and api-test-postman.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -37,13 +37,14 @@ metadata:
 - `references/framework-spec.md`：工具专项结构和覆盖说明。
 - `references/setup-and-ci.md`：安装、执行和 CI 说明。
 - `examples/sample-context.md`：示例请求上下文。
-- `scripts/run-tests.sh`：轻量本地执行入口。
+- `scripts/run-tests.sh`：需先授权目标的 Newman 执行入口，会校验 Collection、Environment 和执行报告。
 
 ## 常见误区
 
 - 不要在范围模糊且缺少上下文时直接给泛泛方案。
 - 不要把所有模块和场景视为同等重要。
 - 不要跳过假设和缺失信息说明。
+- 不能只凭 Newman 返回码为 0 就认定执行成功；还要确认 JSON 报告含有请求和断言证据。
 
 ## 最佳实践
 
@@ -57,5 +58,5 @@ metadata:
 - 任务涉及“Postman API 测试框架说明”时，再读取 [references/framework-spec.md](references/framework-spec.md)；其他任务无需加载。
 - 任务涉及“Postman API 测试安装与 CI 说明”时，再读取 [references/setup-and-ci.md](references/setup-and-ci.md)；其他任务无需加载。
 - 需要核对示例格式或领域样例时，读取 `examples/sample-context.md`。
-- 只有任务需要且已获授权时才使用包内脚本；先检查脚本及参数，再按当前项目环境执行并如实报告结果。
+- 只有执行已获授权时才使用包内脚本。运行 Newman 时提供有效的 Collection、Environment JSON 和精确的 `POSTMAN_ALLOWED_HOSTS` 允许列表；runner 不会安装工具，只有校验 JSON 执行证据后才报告成功。
 - 根据项目提供的工具、Host 和版本适配命令；先核实可用性与权限，不假定插件、凭证或运行环境已就绪。

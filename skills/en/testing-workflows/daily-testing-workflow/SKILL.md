@@ -3,7 +3,7 @@ name: daily-testing-workflow
 description: Use this skill when you need a day-by-day QA routine including planning, execution, bug reporting, and end-of-day wrap-up; triggers include daily testing workflow and daily QA routine.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -44,6 +44,7 @@ metadata:
 - For step ↔ handoff skill mapping: read `reference.md`.
 - When deep-diving a stage: invoke the matching type skill (e.g. `bug-reporting`); do not expand full artifacts here.
 - When a template fits: use matching files under `output-templates/`.
+- For batch conversion from any working directory, run `python3 /path/to/<skill>/scripts/batch_convert_templates.py --targets json,csv --skip-same`. Defaults use this package’s templates and the user cache; explicit `--templates-dir` and `--artifacts-dir` paths are resolved from the caller’s working directory. Existing outputs require `--overwrite`; bundled templates are protected.
 
 ## Pre-delivery Checklist
 

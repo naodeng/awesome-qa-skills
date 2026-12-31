@@ -3,7 +3,7 @@ name: performance-test-gatling
 description: Use this skill when you need Gatling performance scope, simulations, or runnable entry points; triggers include Gatling、Gatling 性能测试 and Gatling simulation.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "zh-CN"
@@ -44,6 +44,7 @@ metadata:
 - 不要编造用户未提供的接口、字段、环境或根因细节；密钥只用占位符 / 环境变量，禁止真实 token。
 - 结果必须可执行：场景具体、有优先级、能指导下一步。
 - 默认只选最关键的 1～2 类性能场景，不要默认基线/负载/压力/尖峰/稳定性全做。
+- CLI 退出码为 0 且生成报告只能证明执行，不代表 SLO 达标；仅按本次测试提供或批准的门槛判断。
 
 ## 按需加载
 
@@ -52,6 +53,7 @@ metadata:
 - 产出前必须阅读并遵循 `prompts/performance-test-gatling.md`（最低覆盖清单、输出结构、质量要求）。
 - 需要套用现成模板时：读 `output-templates/` 中匹配的模板，不要自创冲突结构。
 - 用户要示例或对标现有资产时：读 `examples/` 中相关样例。
+- 选择 CLI 启动器或复核运行结果前，读取 [references/setup-and-ci.md](references/setup-and-ci.md)，确认调用支持范围和本次报告契约。
 - 需要框架规范、排障、报告 schema 等深资料时：只读 `references/` 里与当前问题相关的文件，不要整目录通读。
 - 需要格式转换或辅助校验时：优先使用 `scripts/` 中已有脚本，而不是重写一遍。
 - 需要评测/回归本 skill 时：使用 `evals/`，并用 skill-up 校验与运行。

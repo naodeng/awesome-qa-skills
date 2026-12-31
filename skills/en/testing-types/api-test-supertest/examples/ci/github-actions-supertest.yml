@@ -19,6 +19,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Install Supertest dependencies
+        working-directory: ${{ env.SKILL_DIR }}/scripts/templates/supertest
+        run: npm install
       - name: Run reviewed smoke contract
         env:
           API_BASE_URL: ${{ secrets.API_BASE_URL }}

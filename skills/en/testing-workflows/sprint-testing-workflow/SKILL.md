@@ -3,7 +3,7 @@ name: sprint-testing-workflow
 description: Use this skill when you need a sprint-based QA workflow from planning through review and retrospective; triggers include sprint testing workflow and iteration QA workflow.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.7"
+  version: "1.0.8"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -43,6 +43,7 @@ metadata:
 - For step ↔ handoff mapping: read `reference.md`.
 - For stage deep-dives: invoke the matching type skill; do not expand full artifacts here.
 - Templates: `output-templates/`.
+- For batch conversion from any working directory, run `python3 /path/to/<skill>/scripts/batch_convert_templates.py --targets json,csv --skip-same`. Defaults use this package’s templates and the user cache; explicit `--templates-dir` and `--artifacts-dir` paths are resolved from the caller’s working directory. Existing outputs require `--overwrite`; bundled templates are protected.
 
 ## Pre-delivery Checklist
 

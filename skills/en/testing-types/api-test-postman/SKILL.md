@@ -3,7 +3,7 @@ name: api-test-postman
 description: Use this skill when you need to design Postman collections, environments, scripts, and Newman-ready API regression plans; triggers include Postman API testing, API testing, and api-test-postman.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.4"
+  version: "1.0.5"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -37,13 +37,14 @@ Markdown by default unless the request explicitly asks for another format.
 - `references/framework-spec.md`: tool-specific structure and coverage notes.
 - `references/setup-and-ci.md`: setup, execution, and CI notes.
 - `examples/sample-context.md`: sample request context.
-- `scripts/run-tests.sh`: lightweight local execution entry point.
+- `scripts/run-tests.sh`: authorized Newman execution entry point with Collection, Environment, and report verification.
 
 ## Common Pitfalls
 
 - Do not use it with vague scope and no context.
 - Do not treat every area as equally important.
 - Do not skip assumptions and missing information.
+- Do not treat a zero Newman exit code as proof of a successful run unless the JSON report confirms requests and assertions.
 
 ## Best Practices
 
@@ -57,5 +58,5 @@ Markdown by default unless the request explicitly asks for another format.
 - For tasks involving “Postman API Testing Framework Notes”, load [references/framework-spec.md](references/framework-spec.md); skip it for unrelated tasks.
 - For tasks involving “Postman API Testing Setup and CI Notes”, load [references/setup-and-ci.md](references/setup-and-ci.md); skip it for unrelated tasks.
 - Read `examples/sample-context.md` when checking an example format or domain scenario.
-- Use packaged scripts only when the task needs them and execution is authorized; inspect the script and arguments first, then run them in the actual project environment and report the result.
+- Use packaged scripts only when execution is authorized. For Newman, provide valid Collection and Environment JSON and an exact `POSTMAN_ALLOWED_HOSTS` allowlist; the runner will not install tools and only reports success after validating JSON execution evidence.
 - Adapt commands to the supplied host, tools, and versions. Verify availability and permissions; do not assume plugins, credentials, or a runtime are ready.

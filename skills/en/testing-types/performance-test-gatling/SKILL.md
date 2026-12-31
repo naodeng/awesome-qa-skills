@@ -3,7 +3,7 @@ name: performance-test-gatling
 description: Use this skill when you need Gatling performance scope, simulations, or runnable entry points; triggers include Gatling, Gatling simulations, and Gatling performance testing.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -44,6 +44,7 @@ metadata:
 - Do not invent endpoints, fields, environments, or root causes the user did not provide; secrets are placeholders / env vars only — never real tokens.
 - Keep output executable: concrete scenarios, clear priority, clear next steps.
 - Default to only the most critical 1–2 scenario types — do not run baseline/load/stress/spike/soak all by default.
+- A zero CLI exit plus a generated report proves execution evidence only. Judge SLO acceptance only against thresholds supplied or approved for the test.
 
 ## Progressive Disclosure
 
@@ -52,6 +53,7 @@ metadata:
 - Before producing output, read and follow `prompts/performance-test-gatling.md` (minimum coverage, output structure, quality bar).
 - When a ready-made template fits: use matching files under `output-templates/`.
 - When the user wants examples or alignment with existing assets: read relevant `examples/`.
+- Before selecting a CLI launcher or reviewing a run: read [references/setup-and-ci.md](references/setup-and-ci.md) for the supported invocation and current-run report contract.
 - For deep framework/troubleshoot/schema notes: read only the relevant file(s) under `references/`, do not load the whole directory.
 - For format conversion or helper checks: prefer existing `scripts/` over reinventing.
 - For evaluating/regressing this skill: use `evals/` with skill-up.

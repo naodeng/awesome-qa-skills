@@ -3,7 +3,7 @@ name: release-testing-workflow
 description: Use this skill when you need release-phase QA workflow from T-14 planning to go/no-go and post-release monitoring; triggers include release testing workflow and go/no-go QA.
 license: PolyForm-Noncommercial-1.0.0
 metadata:
-  version: "1.2.8"
+  version: "1.2.9"
   compatibility: ""
   author: "Awesome QA Skills contributors"
   language: "en"
@@ -47,6 +47,7 @@ Provide a release recommendation; formal approval requires an authorized owner a
 - For step ↔ handoff mapping: read `reference.md`.
 - For stage/specialty deep-dives: invoke the matching type skill; do not expand full specialty reports here.
 - Templates: `output-templates/`.
+- For batch conversion from any working directory, run `python3 /path/to/<skill>/scripts/batch_convert_templates.py --targets json,csv --skip-same`. Defaults use this package’s templates and the user cache; explicit `--templates-dir` and `--artifacts-dir` paths are resolved from the caller’s working directory. Existing outputs require `--overwrite`; bundled templates are protected.
 
 ## Pre-delivery Checklist
 
