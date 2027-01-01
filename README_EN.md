@@ -4,6 +4,15 @@
 
 **317 bilingual testing Skills** for Codex, Cursor, Claude Code and other AI tools. Install one Skill for a specific task or use a workflow to organize testing from requirements review to production verification.
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
+[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
+[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/en/testing-workflows/)
+[![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/en/testing-types/)
+[![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/en/skill-engineering/)
+[![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
+
+**Latest release:** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest) · **Online directory:** [https://inaodeng.com/qaskills/](https://inaodeng.com/qaskills/)
+
 [Quick start](#quick-start) · [Find a Skill](#find-a-skill-by-task) · [Workflows](#typical-workflows) · [All Skills](#complete-skill-catalog) · [Community](#community-recommended-external-skills) · [Installation](scripts/INSTALL_SKILLS_EN.md)
 
 <p align="center"><img src="social-preview.jpg" width="520" alt="Awesome QA Skills bilingual software testing library"></p>
@@ -113,15 +122,6 @@ flowchart TD
 | [Release](skills/en/testing-workflows/release-testing-workflow/) | Approved scope, results and rollback plan | Required items, exclusions and residual risk | Go/no-go advice and post-release checks |
 
 ## What's included
-
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index_EN.md)
-[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/en/testing-workflows/)
-[![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/en/testing-types/)
-[![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/en/skill-engineering/)
-[![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
-
-**Latest release:** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest) · **Online directory:** [https://inaodeng.com/qaskills/](https://inaodeng.com/qaskills/)
 
 Each language has **317 Skills**, for **634 Skill directories** across Chinese and English:
 

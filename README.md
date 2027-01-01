@@ -4,6 +4,15 @@
 
 为 Codex、Cursor、Claude Code 等 AI 工具提供 **317 对中英文测试技能**。可以单独安装一个 Skill 解决当前任务，也可以用工作流组织从需求评审到上线验证的测试活动。
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
+[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
+[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/zh/testing-workflows/)
+[![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/zh/testing-types/)
+[![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/zh/skill-engineering/)
+[![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
+
+**最新发布：** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest) · **在线目录：** [中文 Skill 目录](https://inaodeng.com/zh-cn/qaskills/)
+
 [快速开始](#快速开始) · [按任务选择](#按任务查找-skill) · [典型工作流](#典型工作流) · [全部技能](#完整技能目录) · [社区推荐](#社区推荐的外部-skills) · [安装指南](scripts/INSTALL_SKILLS.md)
 
 <p align="center"><img src="social-preview.jpg" width="520" alt="Awesome QA Skills 双语软件测试技能库"></p>
@@ -113,15 +122,6 @@ flowchart TD
 | [发布](skills/zh/testing-workflows/release-testing-workflow/) | 批准范围、测试结果、回滚方案 | 必发项、排除项和遗留风险 | Go/No-Go 建议、上线后检查项 |
 
 ## 项目包含什么
-
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](./LICENSE)
-[![Skills](https://img.shields.io/badge/skills-634%20(zh%2Ben)-0A7EA4)](./docs/catalog/skills-index.md)
-[![Workflows](https://img.shields.io/badge/workflows-25-informational)](./skills/zh/testing-workflows/)
-[![Testing types](https://img.shields.io/badge/testing%20types-286-informational)](./skills/zh/testing-types/)
-[![Skill engineering](https://img.shields.io/badge/skill%20engineering-6-informational)](./skills/zh/skill-engineering/)
-[![skills.sh](https://skills.sh/b/naodeng/awesome-qa-skills)](https://skills.sh/naodeng/awesome-qa-skills)
-
-**最新发布：** [Latest](https://github.com/naodeng/awesome-qa-skills/releases/latest) · **在线目录：** [中文 Skill 目录](https://inaodeng.com/zh-cn/qaskills/)
 
 每种语言有 **317 个 Skill**，中英文合计 **634 个 Skill 目录**：
 
